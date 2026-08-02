@@ -1,0 +1,432 @@
+                                                                          4th Class • Part B1
+
+                                                          CHAPTER 86
+
+
+                Basic Control Loop Components
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the basic types and functions of transmitters, recorders, controllers and
+    control valves.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the principle, construction and operation of instrumentation transmitters.
+
+    2. Describe the principle, construction and operation of instrumentation indicators
+       and recorders.
+
+    3. Describe the principle, construction and operation of instrumentation controllers
+       and control valves.
+
+
+
+
+                                                                                                335
+                                                        Unit 20 • Chapter 86 • Basic Control Loop Components
+336
+
+
+      INTRODUCTION
+      This chapter will present a brief survey of other major components of control loops, with some typical
+      examples of each. It will deal mainly with pneumatic control loop devices, since these are among the sim-
+      plest to understand. Although most control loops today are electronic or digital, their principles are similar
+      to those of the earlier pneumatic devices. Furthermore, many control loops, such as local level controls, still
+      employ pneumatic components
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 20 • Chapter 86 • Basic Control Loop Components                                                                337
+
+
+
+  O BJECTIVE 1
+    Describe the principle, construction and operation of instrumentation transmitters.
+
+
+
+
+TRANSMITTERS
+Transmitters are used to send information about some process variable to a desired location, such as a cen-
+tral control room, when the sensing elements are located at various distant locations.
+Pneumatic transmitters similar to those shown in Figure 1 can be used to transmit signals over long dis-
+tances. The mechanism basic to all pneumatic transmitters is the flapper-nozzle-restrictor assembly shown
+in Figure 1(a). Process conditions aﬀect the position on the link, and this motion is converted into a varying
+pneumatic output.
+A regulated air supply of approximately 140 kPa is furnished continuously, and allowed to expand through a
+restriction which has a smaller bore than that of the nozzle. If the flapper is moved far away from the nozzle,
+the air will bleed out of the nozzle faster than it can pass through the restriction, so the pressure below
+the capsule will be zero. When the flapper is moved towards the nozzle, the increased nozzle pressure will
+cause the capsule to move upward slightly to reduce the exhaust opening, and to increase the opening for
+the air supply to pass to the output and the feedback bellows. An increase in output pressure will cause the
+feedback bellows to expand slightly to the left to reposition the top end of the flapper. Reverse action takes
+place if the flapper-nozzle clearance is increased. The output of the transmitter is directly proportional to the
+flapper-nozzle clearance and nozzle pressure.
+The link of this basic transmitter is connected to a primary sensing element, such as a Bourdon tube or bel-
+lows. As the process variable changes from minimum to maximum desired value, the output of the transmit-
+ter will increase from 20 to 100 kPa.
+Figure 1(b) illustrates a simplified commercial diﬀerential pressure transmitter that can be used for level and
+flow measurement. For flow measurement, the high-pressure side would be connected to the upstream side
+of the flow restriction in the line. An increase in flow will lead to an increase in diﬀerential pressure.
+This, in turn, will cause the capsule or diaphragm to move slightly to the left, and there will be slight clock-
+wise rotation of the force bar that acts as a flapper.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                        Unit 20 • Chapter 86 • Basic Control Loop Components
+338
+
+
+      Figure 1            Basic Pneumatic Transmitter
+
+
+
+
+      This action causes a proportional decrease in the flapper-nozzle clearance and an increase in the transmitter
+      output pressure that will be proportional to the increase in diﬀerential pressure across an orifice plate. The
+      feedback bellows will expand slightly with an increase in output pressure to increase the flapper-nozzle clear-
+      ance a small amount to ensure proportional action of the transmitter.
+      When this transmitter is applied to level measurement, the high-pressure side is usually applied to the tank
+      level, so that an increase in level will cause a proportional increase in transmitter output.
+      Figure 2 shows how a diﬀerential pressure transmitter looks when installed in a flow measurement system.
+      Note the sensing lines from the high and low pressure sides of the orifice plate connecting to the transmitter,
+      and the supply and output air lines going to and from the transmitter.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 20 • Chapter 86 • Basic Control Loop Components         339
+
+
+Figure 2       Pneumatic Flow Transmitter
+
+
+
+
+                                    Fourth Class • Part B1
+                                                        Unit 20 • Chapter 86 • Basic Control Loop Components
+340
+
+
+
+        O BJECTIVE 2
+          Describe the principle, construction and operation of instrumentation indicators
+          and recorders.
+
+
+
+      INDICATORS                RECORDERS
+      There are many ways of presenting or indicating the values of variables that are measured. At times a simple
+      mechanical indicator such as a Bourdon tube is quite adequate to show the value of a variable, but at other
+      times it may be desirable to have a permanent record or a trended indication of performance that can be
+      used for future reference.
+
+      Recorders
+      Recorders are used to maintain a permanent record of certain variables for future reference. This collection
+      of data can be done digitally or using electromechanical devices. Digital or computer monitor data loggers
+      or recorders can be very versatile, giving the user much more information and various methods of display.
+      However, these digital information systems can be more costly in their initial installation. Electromechani-
+      cal devices, while of older design and technology, provide in many instances a self contained and low cost
+      alternative, and are still commonly used. The two most common electromechanical types are circular chart
+      and strip chart recorders.
+
+      Circular Chart Recorders
+      The circular chart recorder is an earlier design than the strip chart type. One that is designed to measure
+      static pressure is illustrated in Figure 3.
+      A spiral Bourdon tube is connected to a recording pen through a link-lever mechanism. When the pressure
+      in the sensing element increases, the movement of the pen will be proportional to the change in pressure in
+      the Bourdon tube. The chart is in the form of a circular paper disc with a hole in the centre which fits over
+      the chart drive motor. It also has concentric circles that form the scale on which the variable is read. The
+      “time arcs” laid out at uniform distances divide the full or concentric circles into appropriate time intervals
+      of the total period.
+      The chart usually makes one revolution every 24 hours, although some charts rotate up to 7 days. The clock
+      may be powered by manually wound springs, electricity or pressurized air or gas.
+
+      Figure 3          Circular Chart Recorder
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 20 • Chapter 86 • Basic Control Loop Components                                                                 341
+
+
+Strip Chart Recorders
+Over the years, very little has been done to reduce the size of circular chart recorders, but in the design of
+strip chart recorders, similar to the one in Figure 4, there has been a marked trend of size reduction.
+Figure 4          Strip Chart Recorder
+
+
+
+
+The standard strip chart recorder is characterized by the uniform linear motion of a strip of paper in a verti-
+cal or horizontal direction, as shown in Figure 4. The time lines always run perpendicular to the direction of
+motion of the chart, while the measurement lines can be straight or curved.
+Illustrated here is a three pen recorder that can record three diﬀerent variables at once. Each pen on this
+type of recorder is generally operated by a diﬀerent transmitter output. Instead of placing the primary sens-
+ing element directly in the recorder, as in the circular chart type, the output of a transmitter, which is propor-
+tional to the process variable, is admitted to the recorder. In most pneumatic recorders of this type, a bellows
+or capsule is used to position the recording pen.
+
+CRT/LCD Trend Displays
+Computerized control systems can display process conditions on a monitor (often referred to by its techni-
+cal name, either a Cathode Ray Tube (CRT), or a flatscreen Liquid Crystal Display (LCD)). The display looks
+similar to a strip chart record; several trends can be placed on the same screen and a printout can be taken
+if desired.
+This system has both advantages and limitations when compared to the dedicated paper type recorders dis-
+cussed above. The operator has the flexibility to assign any transmitter output from the process to the trend
+display, provided, of course, that the transmitter is connected to the computer system. This means the oper-
+ator can see the trend on almost any process condition, including the trend on things which are not normally
+recorded, such as valve positions, ambient weather conditions, and machinery speeds. Time periods can be
+assigned for the graph, stretching or compressing it, to get a closer look at rapidly changing conditions.
+Graph limits can be set higher or lower, so that small changes can be closely watched. The operator can also
+select the process conditions that appear on the screen, placing one above or below the other. This makes it
+possible to diagnose operating problems, since by visual comparison, the first upset condition and then the
+subsequent eﬀects can be determined.
+The major limitation of this system is that the computer can only show one screen at a time. If it is necessary
+to access other displays, such as control loops, the operator may need to go back and forth between screens
+or have extra screens installed. For this reason, computer control panels are often supplied with a few dedi-
+cated recorders which monitor critical operating conditions on a continual basis.
+
+
+
+
+                                            Fourth Class • Part B1
+                                                         Unit 20 • Chapter 86 • Basic Control Loop Components
+342
+
+
+
+        O BJECTIVE 3
+          Describe the principle, construction and operation of instrumentation controllers and
+          control valves.
+
+
+
+      CONTROLLERS
+      The controller is a key device in a control loop. It compares the actual process conditions to a desired operat-
+      ing value, called the setpoint. If there is any diﬀerence between setpoint and actual conditions, it sends a
+      corrective signal out to a control valve or other similar device.
+      Controllers can be organized into several categories, depending on how they react to maintain a setpoint.
+      The first category includes on-oﬀ, two-position, and multi-position controllers. The second category, some-
+      times referred to as “modulating”, includes proportional, integral, and derivative controllers. While detailed
+      examination of these types is beyond the Fourth Class level a brief look at how each of these controllers
+      responds is included here.
+
+      On-Off, Two-Position, and Multi-Position Controllers
+      These controllers compare actual conditions to setpoint values, and respond by either starting or stopping
+      a final control element. Familiar examples are the common household thermostats on furnaces and refrig-
+      erators. The furnace, for example, remains oﬀ until a minimum temperature is reached. When the furnace
+      turns on, fuel is admitted to the main burner at a constant rate. The main fuel valve is wide open during this
+      period. This continues until the temperature reaches a higher cut-out point, when the main fuel valve closes
+      completely.
+      Two-position and multi-position controllers react the same way, except that their output signals may be high-
+      low, or high-medium-low, rather than on-oﬀ.
+
+      Proportional Controllers
+      A proportional controller also compares actual conditions to setpoint. However, unlike the on-oﬀ type, it
+      sends a variable signal to the control valve, causing it to be open, closed, or somewhere in between. The con-
+      trol valve position is modulated. The controller output signal will vary, depending on how much the actual
+      conditions diﬀer from setpoint. The controller output is thus proportional to the amount of error. The output
+      signal from a pneumatic controller to a control valve will be between 20–100 kPa. Both electronic analog and
+      computer type controllers send out 4–20 mA signals.
+
+      Proportional Plus Integral (Reset) Controllers
+      For reasons beyond the scope of this chapter, proportional controllers are not always capable of operating
+      the process exactly at setpoint, although they are generally close. To operate exactly at setpoint, a modifica-
+      tion called integral, or reset, action is required.
+
+      Proportional Plus Integral plus Derivative Controllers
+      Further modifications can be made to the proportional plus integral controller by adding derivative (also
+      called “rate”) action. This enables the controller to respond more quickly, almost like a temporary on-oﬀ
+      controller, if the process begins to deviate widely from the setpoint. Derivative action is usually restricted to
+      slow-responding processes such as heating systems.
+
+      Additional Controller Terms
+      The student should become familiar with the following controller terms:
+
+      Auto/Manual Control
+      Most (but not all) controllers have the option of selecting either automatic or manual control. Automatic,
+      as discussed above, means the controller responds to diﬀerences between setpoint and actual conditions.
+      Manual control means that the operator selects the controller output and the controller does not respond on
+      its own to the process. Manual control is necessary, for example, when the control loop transmitter is being
+      repaired or calibrated.
+
+
+
+                                                 Fourth Class • Part B1
+Unit 20 • Chapter 86 • Basic Control Loop Components                                                            343
+
+
+Feedback/Feedforward
+Most control loops respond to a specific process condition after the condition has changed. Since this infor-
+mation is fed back to the controller, it is called a feedback system. In some specialized control systems the
+controller is alerted ahead of time, from another control loop or indication, that a change in the process is
+about to occur. The controller responds before the change takes place. This is referred to as feedforward
+control.
+
+Cascade Control
+In some control systems the output signal from one controller becomes the setpoint signal for another
+controller. Figure 5 shows the relationship between single loop and cascade control.
+
+Figure 5          Cascade Control
+
+
+
+
+Cascade systems are sometimes used in level/flow combinations, such as in the water level control for
+large boilers, and in the speed control of turbines and engines. The exact reasons for this arrangement are
+somewhat complex and beyond the scope of this chapter.
+
+Split Range Control
+In this arrangement, a single controller controls two or more control valves, operating them in sequence, for
+example, operating one valve between 0 – 50% output and another valve between 50 – 100% output.
+
+High/Low Select Control
+This is a specialized control system in which two controllers are connected, through a select switch, to a
+single control valve. The select switch chooses which controller will send its signal to the control valve.
+These systems are commonly used in steam header pressure control, and in the pressure control of large gas
+compressors.
+
+
+
+
+                                          Fourth Class • Part B1
+                                                        Unit 20 • Chapter 86 • Basic Control Loop Components
+344
+
+
+      CONTROL VALVES
+      The output from a controller goes to a final control element, which could be a motor, a speed controller, a fan
+      damper or some other device. However, the majority of final control elements are control valves.
+
+      Principle of Operation
+      A control valve may be described as a variable resistance or restriction placed in a flow line to control the
+      flow of fluid or gas in a process. Although they are manufactured in diﬀerent styles or types to suit particular
+      applications, a common type is illustrated in Figure 6.
+      It consists of two main components, called an actuator and a valve body that are joined to move together in
+      the same plane. An actuator consists of a molded diaphragm installed in a diaphragm case, and a diaphragm
+      plate connected to an actuator stem. The valve body contains the inlet and outlet openings, seat ring, and
+      the valve plug connected to the valve plug stem. The yoke of the actuator is connected to the top of the valve
+      stem by means of a stem connector and locknut. In this type, an actuator spring opposes the downward
+      movement of the actuator diaphragm and valve plug.
+
+      Figure 6          Control Valve
+
+
+
+
+      An increase in controller output pressure will force the diaphragm downward against the opposing force of
+      the actuator spring, causing the valve stem and valve plug to move closer to the seat and restrict the flow.
+      With a decrease in controller output, the actuator spring will force the diaphragm upward to increase the
+      flow rate. A pressure drop or diﬀerential must always exist between the valve inlet and discharge to maintain
+      a flow through a valve; as the valve opens further, this pressure drop will decrease.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 20 • Chapter 86 • Basic Control Loop Components                                                               345
+
+
+Valve Bodies
+Valve bodies may have diﬀerent styles or configurations, depending on the service conditions and piping
+requirements.
+The most common control valve body style is in the form of a globe that can be either single or double-
+seated. Single-seated globe valves, illustrated in Figure 7, are usually used when tight shutoﬀ is required. In
+Figure 7(a), the force due to the flow tends to lift the valve from its seat. This type is often called a direct
+acting valve when the downward movement of the valve plug reduces the rate of flow. In Figure 7(b), the
+valve plug is inverted so downward movement of the valve plug will increase the flow. This type is often
+referred to as reverse-acting.
+
+Figure 7          Single-Ported Valves
+
+
+
+
+The double-seated valve, shown in Figure 8, is quite popular when throttling action is required, because less
+actuator force is required to move the valve plug. The fluid pressure acts on both faces of the plug and the
+opposing forces almost cancel each other. A disadvantage of this type of valve is that a certain amount of
+leakage can be expected when the valve is in the closed position, as it is almost impossible to fully close both
+ports at the same time.
+Figure 8          Double-Seated Valve
+
+
+
+
+                                           Fourth Class • Part B1
+                                                         Unit 20 • Chapter 86 • Basic Control Loop Components
+346
+
+
+      Valve Actuators
+      The actuator is the part of a control valve that is connected to the valve stem. It varies the valve opening
+      according to the magnitude of the applied signal from the controller. The actuator must generate suﬃcient
+      force to overcome the unbalanced forces acting on the valve plug. Actuators are classified according to
+      the input signal and output power used, and may be operated mechanically, pneumatically, electrically or
+      electro-hydraulically.
+      Pneumatic actuators may be a piston or diaphragm type (as in Figure 6), with the diaphragm type being the
+      most common as they are cheaper and require little maintenance.
+      Diaphragm actuators may also be direct or reverse-acting. The direct-acting type was described previously
+      in reference to Figure 6. In the reverse-acting type shown in Figure 9, the control signal is applied in the
+      chamber below the diaphragm, while the chamber above the diaphragm is vented. An increase in the control
+      signal will cause the diaphragm to move upward and compress the spring further.
+
+      Figure 9          Reverse-Acting Diaphragm Actuator
+
+
+
+
+      Direct or reverse action is chosen on the basis of what the valve is required to do if there is a failure in the
+      instrument air supply system. For example, it would not be desirable for the throttle valve on an engine to fly
+      wide open if its air supply line were to break! It would be better for the valve to fail closed, thus shutting the
+      engine down. Depending on its function, we want some valves to fail open and others to fail closed. By com-
+      bining these actuators with the proper valve body, as shown in Figures 10 and 11, one can get the desired
+      response in the event of pneumatic signal failure.
+      In Figure 10(a), the direct-acting actuator and direct-acting valve body will open on air failure.
+
+      Figure 10        Air to Close Valves
+
+
+
+
+      In Figure 10(b), the reverse-acting actuator and reverse-acting valve body will also open on air failure.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 20 • Chapter 86 • Basic Control Loop Components                                                               347
+
+
+In Figure 11(a), the reverse-acting actuator and direct-acting valve body will close on air failure.
+Figure 11        Air to Open Valves
+
+
+
+
+In Figure 11(b), the direct-acting actuator and reverse-acting valve body will also close on air failure.
+
+Solenoid Valves
+Solenoid operated valves are one of the simplest and most popular type of control valves for applications
+where the valve must be either in the fully open or closed position.
+Figure 12 is a sectional view of a solenoid valve in the de-energized or closed position. The valve disc is held
+firmly on its seat by the line pressure. When the solenoid is energized, the magnetic field within the coil will
+draw the plunger upwards into the coil, thus opening the valve. If the solenoid coil becomes de-energized,
+the closing action of the valve is achieved by the mass of the plunger, valve stem and disc. Once the disc is
+moving toward the seat, the pressure diﬀerential across the valve will snap the valve tightly shut.
+Solenoid valves are used extensively on gas and oil fired furnaces as the main fuel shutoﬀ valve, and also on
+pilot burner lines.
+Figure 12         Solenoid Valve
+
+
+
+
+                                           Fourth Class • Part B1
+

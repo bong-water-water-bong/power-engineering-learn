@@ -1,0 +1,657 @@
+                                                                          4th Class • Part B2
+
+                                                      CHAPTER 122
+
+                              Compression Refrigeration
+                                    System Operations
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the various operation and maintenance procedures used on compression
+    refrigeration systems.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the steps in the start-up and shutdown of a compression refrigeration system.
+
+    2. List the safety shutdown devices specific to centrifugal compressor water chillers.
+
+    3. Describe the routine operation and associated log sheets for compression refrigeration
+       systems.
+
+    4. List and describe the standard preventive maintenance procedures for compression
+       refrigeration systems.
+
+    5. Apply a compression refrigeration system trouble shooting guide.
+
+
+
+
+                                                                                                291
+                                      Unit 25 • Chapter 122 • Compression Refrigeration System Operations
+292
+
+
+      INTRODUCTION
+      This chapter will introduce the student to compression refrigeration system starting and stopping procedures
+      and the maintenance routines that should be followed to maintain the systems in good, eﬃcient running
+      order.
+
+
+
+
+                                               Fourth Class • Part B2
+Unit 25 • Chapter 122 • Compression Refrigeration System Operations                                             293
+
+
+
+  O BJECTIVE 1
+    Describe the steps in the startup and shutdown of a compression refrigeration system.
+
+
+
+
+RECIPROCATING OR ROTARY COMPRESSOR REFRIGERATING
+SYSTEM STARTUP
+The following general guidelines apply to systems equipped with reciprocating and rotary compressors. The
+operator should always consult the manufacturer’s operation manual for a particular system. These guide-
+lines apply to new systems and systems which have been out of operation for a prolonged period of time for
+maintenance or seasonal shutdowns.
+Before starting the compressor:
+    1. The operator should become familiar with the entire refrigeration system and all its accessories be-
+       fore operating the equipment.
+    2. Check that power is available to circuit breakers, compressors, water pumps and cooling tower.
+    3. Ensure the instrumentation technician has properly set up the high- and low-pressure shutdown
+       switches.
+    4. Ensure all other instrumentation work on the refrigeration system has been completed.
+    5. Ensure all mechanical work on the compressor and the rest of the system has been completed.
+    6. Check the operation of any interlocks in the system. For example, the compressor should not be able
+       to start if the fans in an air conditioning system are not operating, or the evaporative condenser is
+       not running properly.
+    7. Open block valves in the cooling water supply and return lines of water cooled condensers, or start
+       fan motors of air cooled or evaporative condensers if not tied in with the compressor starting sys-
+       tem. Open the water supply valve to the evaporative condenser sump and check the water level.
+    8. Check oil level in the compressor: it should be at or above the centre of the sight glass.
+    9. Ensure the lubricators are full of oil.
+    10. On smaller capacity compressors, open the suction and discharge valves. On larger compressors
+        open the suction and discharge valves, as well as the bypass valve between the suction and dis-
+        charge. The reason for opening the bypass valve is so the compressor can be started in an unloaded
+        state, which avoids an excessive starting torque resulting high power draw. Once the compressor is
+        up to speed, slowly close the bypass valve. If there is no bypass valve, close the suction valve and
+        open the discharge valve before starting. When the compressor is up to speed, slowly open the suc-
+        tion valve.
+    11. All block valves in the system should be open, except bypass valves used for other purposes.
+    12. Solenoid valves in the various liquid lines should be closed and on automatic control.
+    13. Suction, discharge and oil pressure gauges should be connected, and any valves in the connecting
+        lines should be open.
+    14. If the compressor is equipped with an oil sump heater, ensure it is energized and the oil temperature
+        is high enough to drive oﬀ any refrigerant.
+    15. Be sure all work permits have been completed, signed oﬀ and returned to the maintenance coordi-
+        nator or the control room.
+
+
+                                           Fourth Class • Part B2
+                                       Unit 25 • Chapter 122 • Compression Refrigeration System Operations
+294
+
+          16. Blow down the suction scrubber to avoid liquid carryover into the compressor. Be sure the heating
+              coil is in operation, so any liquid entering the suction scrubber will be vapourized.
+      When all the above conditions are satisfied, the compressor can be started using the following procedure:
+          1. Check the whole system over, observing temperature and pressure gauges. Any operating diﬃculties
+             should be immediately corrected before proceeding.
+          2. Check controls for proper operation and reset if necessary.
+          3. Check superheat setting of thermostatic expansion valve and adjust if required.
+          4. Check the operation of the water regulating valve in the water supply line to the condenser. If the
+             compressor discharge head pressure is too high, adjust for increased condenser water flow.
+          5. Check the liquid refrigerant sight glass for bubbles. If any appear, refrigerant may need to be added,
+             but not before other checks are made.
+          6. Check the oil level in the crankcase after the compressor has run for about 15 to 20 minutes. If the
+             compressor is pressure lubricated, check the oil pressure.
+          7. Check the entire system with a leak detector.
+
+      Reciprocating or Rotary Compressor Refrigerating System Shutdown
+      When a system has to be shut down for a prolonged period of time, it should be “pumped down” and all
+      refrigerant should be stored in the receiver or condenser-receiver. This practice will prevent unnecessary
+      strain on the low-pressure side of the equipment and loss of refrigerant while the system is shut down.
+      For a direct expansion evaporator, it is essential that the evaporator be pumped down every time the
+      compressor is shut down to make sure all refrigerant is removed from the evaporator, liquid slugging will not
+      occur and damage to the compressor on start-up is prevented.
+      The following procedure must be followed for a system that has a direct expansion evaporator:
+          1. Close the liquid line shutoﬀ or “king” valve on the receiver outlet to stop the flow of refrigerant to
+             the evaporator.
+          2. If a solenoid valve is used in the liquid line, it should be held open so that all liquid can be withdrawn
+             from the line.
+          3. With the entire system in operation, lower the pressure on the low side until compressor suction
+             gauge indicates 14 kPa. It may be required to manually hold the low pressure cut-oﬀ in the closed
+             position.
+          4. As soon as pressure reaches 14 kPa (2 psi), stop the compressor and close the compressor suction
+             and discharge service valves. Never pump down below 7 kPa – 14 kPa (1 - 2 psi), since a slight posi-
+             tive pressure is needed to prevent air from being drawn in through minor leaks or the compressor
+             shaft seal. Close all other valves in the system. The part of the system containing the refrigerant
+             charge should be thoroughly checked for leaks.
+          5. Close cooling water supply to the compressor and water-cooled condenser, if so equipped. If
+             equipment is subject to freezing temperatures, all water should be drained.
+          6. If the system is equipped with an evaporative condenser, close the makeup water supply, drain the
+             water, and flush the condenser.
+          7. Open the master power switch for the system and lock it in the open position. Ensure that proper
+             tags indicate the lockout and the reason for the shutdown.
+
+      Centrifugal Compressor Refrigerating System Startup
+      In older systems most of the auxiliary equipment, such as the chilled water circulating pump, condenser
+      cooling water pump and cooling tower fan, had to be started individually. In modern systems, however, all
+      equipment is electrically interlocked and started in the proper sequence simply by depressing the start but-
+      ton on the control panel.
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 122 • Compression Refrigeration System Operations                                                 295
+
+
+Prior to starting up the centrifugal compressor of a chilled water system after a prolonged shutdown, the
+following “general” procedure should be followed:
+    1. Check oil levels in the compressor, pumps, motors, and gear boxes. An abnormally high oil level in
+       the compressor oil sump indicates refrigerant absorption by the oil. The refrigerant can be driven
+       out of the oil by energizing a special oil sump heater installed for this purpose, or by raising the ther-
+       mostat setting if the heater is in operation already. Ensure that the heater is in operation.
+    2. Check the refrigerant level.
+    3. Open the stop valves in the chilled water system; check the expansion tank for proper level.
+    4. Check the water level in the cooling tower, open the makeup water valve and all the valves in the
+       cooling water system.
+    5. Close the main circuit breakers.
+    6. Energize the power to the electrical control system. If the system is equipped with pneumatic
+       controls, make sure the required air supply pressure is available.
+    7. Start the purging unit to remove any air that may have entered the system. The unit should operate
+       for at least 10 minutes before the compressor is started (time depends on the size of the system).
+    8. If the compressor is equipped with a separate oil pump, turn the pump on. Operate it for 10 minutes
+       before starting the compressor. The oil temperature should then be up to the required minimum.
+When the pre-startup procedure has been properly followed, the system is ready to be started up.
+    1. Start the compressor by initiating the start sequence through either the facility control system or a
+       local panel. This starts the chilled water circulating pump. The chilled water flow will be proven and
+       the return water temperature control will be enabled.
+    2. If the return chilled water temperature is at or above the cut-in setpoint, the control relay will start
+       the condenser cooling water pump.
+    3. The cooling tower fan may operate, depending on whether the condensing water temperature at
+       the time is above or below control point temperature.
+    4. At this point, if all protective controls have been energized and have been satisfied, the compressor
+       motor will start.
+During the starting sequence, the inlet damper or vanes are automatically held in the closed position by a
+vane switch, which takes over control of the damper or vane operator. This positioning allows the compres-
+sor to start in an unloaded state, thus reducing starting torque and starting current draw. After the com-
+pressor has reached normal speed, control of the damper or vane operator is taken over by the thermostat
+sensing the temperature of the water leaving the chiller.
+After the compressor comes up to normal speed and takes on load, check oil and refrigerant levels continu-
+ally for the next 30 minutes. Turn on the water supply to the oil cooler and adjust the supply to maintain
+bearing temperatures within the recommended range. Be alert for any unusual sounds. Check the operation
+of auxiliary equipment. Check operating temperatures and pressures.
+It is generally advised to start operating a system at a reduced capacity for several hours after a prolonged
+shutdown. This practice will prevent the compressor motor from cutting out on overload until the building
+temperature is within the range for the machine to handle the load automatically.
+
+Shutting Down a Centrifugal Compressor Water Chiller
+All that is required to stop an automatically controlled refrigerating system is to press the stop button on the
+control panel. However, if the auxiliary equipment is not electrically interlocked, each piece of equipment
+has to be stopped separately after the compressor has been shut down.
+If the system is to be shut down for an extended period of time, all valves should be closed, the main circuit
+breakers opened and the water drained from the cooling tower and lines if exposed to freezing tempera-
+tures. Any other precaution recommended in the manufacturer’s operating and maintenance manual should
+be taken.
+
+
+
+
+                                           Fourth Class • Part B2
+                                       Unit 25 • Chapter 122 • Compression Refrigeration System Operations
+296
+
+
+
+        O BJECTIVE 2
+          List and describe the safety shutdown devices that are specific to centrifugal
+          compressors.
+
+
+
+
+      CENTRIFUGAL COMPRESSOR SAFETY CONTROLS
+      The modern centrifugal compressor water chilling system is equipped with several safety devices which
+      protect the system against any abnormal conditions during startup and operation.
+
+      Chilled Water Low Temperature Cutout and Recycle Switch
+      This safety device consists of a thermostat to sense the chilled water temperature leaving the chiller. If the
+      temperature drops approximately 2.5–3°C below the set point of the control thermostat, it will shut down
+      the compressor. When the water temperature rises approximately 5–6°C again, the thermostat will restart
+      the compressor.
+
+      Chilled Water Flow Switch
+      This switch, installed in the chilled water outlet line, protects the chiller from freezing due to lack of water
+      flow. It opens the compressor motor circuit when water flow drops below the safe minimum flow. It also
+      prevents the compressor from starting if flow has not been established.
+
+      Vane Closed Switch
+      This switch in the starting circuit of the motor is closed when the vanes are in the closed position, thus
+      allowing the compressor to be started only under a no-load condition.
+
+      Low Oil Pressure Shutdown Switch
+      This safety shutdown device prevents compressor operation when oil pressure is below a safe minimum val-
+      ue.
+
+      Condenser High Pressure Shutdown
+      This is a high limit switch which shuts the compressor down when the condenser pressure reaches an
+      excessively high value. Whenever it is tripped, this switch must be manually reset before the compressor can
+      be re-started. Inadequate condenser cooling is generally the cause of a high condenser pressure trip.
+
+      Refrigerant Low Temperature Shutdown
+      This safety switch is a low limit thermostat to sense the temperature of the refrigerant in the chiller. If the
+      temperature drops below the setting which could cause freezing of the water, the switch opens to shut the
+      compressor down.
+
+      Motor Demand Limiter
+      Most refrigeration systems are controlled by a motor demand limiter, which limits the maximum current
+      flow to an electric motor. This control overrides the water temperature sensor if the motor load reaches the
+      maximum amperage setting.
+      One of the most common and useful purposes that this control serves is to limit the current flow when the
+      machine is first started. Usually, the chilled water temperature is considerably higher at the time of startup
+      than the set point of the vane operator controller sensor. If no restriction is placed on the current flow, the
+      motor will draw maximum current until the temperature of the water is brought down to the controller set
+      point. This lack of restriction results in a very high electrical demand, which can have a very costly eﬀect on
+      a building’s electric utility bill. The motor demand limiter can be adjusted to 40%, for example, and left there
+      until the chilled water has been brought down to the required temperature. Increasing the demand limiter
+      in gradual steps through 60%, 80% and 100% will help to reduce the maximum electrical demand and the
+      possibility of damage to the motor due to high current flow.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 122 • Compression Refrigeration System Operations                                                    297
+
+
+Compressor Vibration Shutdown
+There is often a vibration switch on each motor and compressor bearing. If the vibration on any of these
+bearings reaches a certain set point, an alarm will sound to warn the operator of a vibration problem. If the
+vibration on that bearing rises to a second set point (shutdown set point), the compressor will shut down.
+
+Suction Scrubber High Level Shutdown
+On chillers equipped with a suction scrubber, if the liquid level rises to a certain level, an alarm will sound
+to alert the operator of a high level in the scrubber and provide them the opportunity to drain the liquid
+refrigerant and correct the cause of the liquid carryover to it. If the level continues to rise, a float switch will
+shutdown the compressor to avoid liquid getting into the compressor.
+
+High Bearing Temperature Shutdown
+Each bearing is equipped with a temperature probe. If the temperature rises to a certain temperature
+(determined by the bearing manufacturer), the operator is alerted so action can be taken to get the bear-
+ing temperature down into the normal operating range. If the temperature continues to rise to a second set
+point (shutdown set point), the compressor will shut down.
+
+
+
+
+                                            Fourth Class • Part B2
+                                       Unit 25 • Chapter 122 • Compression Refrigeration System Operations
+298
+
+
+
+        O BJECTIVE 3
+          Describe the routine operation and associated log sheets for compression refrigeration
+          systems.
+
+
+
+
+      ROUTINE OPERATION                         LOG SHEETS
+      The instructions given by the manufacturer regarding the proper care of refrigerating equipment should be
+      followed closely. Always keep in mind that reliable operation of this equipment depends upon the care and
+      attention it receives.
+      Since most refrigeration systems are fully automatic and require only intermittent attention, they are often
+      checked haphazardly. This allows adverse conditions to develop unnoticed, and in time this neglect leads to
+      breakdowns and costly repairs.
+      It is strongly recommended that a regular operational routine be set up for each system and that all observa-
+      tions or readings of temperatures, pressures, etc, should be recorded at regular intervals during each day
+      of operation. Experience shows that these records are necessary to indicate and inform the operators of
+      changes in system operation. The daily logs should be backed up with a monthly preventive maintenance
+      program.
+      Log sheets may be obtained from inspection and insurance companies, refrigeration system manufacturers,
+      or can be developed for a particular facility by a building operator.
+
+
+      CODE REQUIREMENTS
+      National and local codes and regulations govern the installation and operation of refrigeration systems when
+      their size exceeds certain limits. These codes ensure safe installation and uniform performance by:
+           • Permitting only qualified personnel to install commercial equipment
+           • Having each installation inspected by proper authorities
+           • Requiring specific safety devices to be installed in the system
+           • Requiring proper design and use of proper materials
+           • Having all electrical and piping work conform to code requirements
+      The CSA, B52 and other Mechanical Refrigeration Codes contain clauses dealing with instructions regarding
+      signs on refrigerating systems, charging and discharging of refrigerants, and owner’s responsibilities. It also
+      contains the following clause regarding the posting of instructions:
+      “It shall be the duty of the person in charge of the premises on which a refrigerating system with prime
+      mover(s) having a capacity in excess of 125 kW is installed to place conspicuously and as near as practicable
+      to the refrigerant compressor a card giving directions for the operation of the system, including precautions
+      to be observed in case of breakdown or leak as follows:
+          a) Instructions for shutting down the system in case of emergency
+          b) The name, address, and day and night telephone numbers for obtaining service
+          c) The name, address, and telephone number of the regulatory authority, and instructions to notify
+             said authority immediately in case of emergency.”
+
+
+      Any building operator working with refrigerating equipment would be well advised to become thoroughly
+      familiar with the contents of the CSA, B52 Mechanical Refrigeration Code.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 122 • Compression Refrigeration System Operations                                                299
+
+
+
+  O BJECTIVE 4
+    List and describe the standard preventative maintenance procedures for compression
+    refrigeration systems.
+
+
+
+
+PREVENTIVE MAINTENANCE
+Preventive maintenance can be defined as a system of regularly scheduled inspections and lubrications,
+along with the adjustments, minor part replacement and minor repairs necessary to keep the refrigerating
+plant and equipment in good operating condition.
+The benefits of a good PM program are many:
+    1. More dependable service from the equipment.
+    2. Increased operating eﬃciency and a reduction in energy consumption.
+    3. Elimination or reduction of major breakdown repairs.
+    4. Reduction of overall maintenance costs.
+    5. Eﬃcient scheduling of maintenance operations.
+    6. Reduced spare parts inventory required.
+    7. Control of labour and material cost.
+    8. Better means of identifying causes of breakdowns.
+    9. Extended life expectancy of plant and equipment.
+    10. Accumulation of history records for each piece of equipment.
+The personnel in charge of a refrigerating system must have a preventive maintenance program in place to
+ensure reliability of system operation. The manufacturer’s operating instructions are the most important
+source of information for setting up such a program which should be conducted periodically as follows.
+
+Weekly Maintenance
+    1. Check operation of the compressor lubrication including pump, cooling coil and heater, where
+       applicable, as per the manufacturer’s instructions. The oil reservoir level should be observed at the
+       sight glass. Marking the level on the sight glass is beneficial. A record should be kept of the date and
+       amount of oil added.
+    2. Observe the lubricating oil pressure and note any variation from the previous week. The oil dis-
+       charge pressure should be 140 to 245 kPa above the suction pressure, depending upon the type of
+       lubrication system.
+    3. Check the vane seal oiler on centrifugal compressors. If there is a noticeable drop in oil level, replace
+       the leaking seal.
+    4. If the system has a positive displacement compressor, stop the compressor and check the shaft seals
+       for excessive oil leakage. Check the seal with a refrigerant leak detector if an open compressor is
+       used.
+    5. Check the frequency of purge pump operation on units with centrifugal compressors. A small leak
+       will cause the purge pump to operate several times per hour. This condition will be so indicated on
+       the chiller control panel.
+    6. Check the condition of the air filters, and clean or replace filters if necessary.
+
+                                           Fourth Class • Part B2
+                                     Unit 25 • Chapter 122 • Compression Refrigeration System Operations
+300
+
+        7. Clean the screen at the pump inlet and the spray nozzles on units with evaporative condensers.
+        8. Clean all screens and remove pipe blockages in the cooling tower.
+
+      Monthly Maintenance
+        1. Check the operation and condition of the float valve.
+        2. Lubricate all fan and motor bearings monthly or as directed by the manufacturer, using recom-
+           mended lubricants. Do not over grease bearings.
+        3. Check pump packing glands for proper adjustment.
+        4. Check V-belt tension and alignment.
+        5. Inspect condition of condensing equipment. Clean if necessary. Check cooling tower water and treat
+           water if algae or scaling is evident.
+        6. Clean tower sump strainer screen.
+
+      Semi-Annual Maintenance
+        1. Check the operation of pumps and the condition of the couplings.
+        2. Check condition of stands, supports, and vibration isolators on cooling towers.
+        3. Check the operation of safety controls, such as low oil-pressure cutout and condenser high-pressure
+           cutout.
+
+      Annual Maintenance
+        1. Service motors on compressor and pump.
+        2. Check condition of stands, supports, guards, insulation and vibration absorbers on compressor and
+           pump.
+        3. Check condition of unit exterior. Remove rust and repaint, as necessary.
+        4. Drain condensing system, clean scale or sludge formation, and check piping.
+        5. Flush pumps and sump tank on cooling tower or on evaporative condenser if used. Remove corro-
+           sion from metal and repaint.
+        6. Replace worn fan belts.
+        7. Check condition of the electrical starters and contactors.
+        8. Check condition of controls and recalibrate, if necessary.
+        9. Check and clean condenser heat transfer surfaces, if fouled.
+
+
+
+
+                                             Fourth Class • Part B2
+Unit 25 • Chapter 122 • Compression Refrigeration System Operations                                                  301
+
+
+
+  O BJECTIVE 5
+     Apply a compression refrigeration system troubleshooting guide.
+
+
+
+
+When trouble develops in a refrigerating system, the cause is not always easy to pinpoint since the system
+contains many components and controls. To aid the operator in analyzing the trouble, some manufacturers
+provide a troubleshooting guide for their equipment.
+The following guide may be used when no manufacturer’s guide is available. This general guide applies to
+systems with reciprocating compressors. However, many of the items also apply to systems with centrifugal
+compressors.
+
+Table 1                 Troubleshooting Guide
+
+         POSSIBLE CAUSE                           SYMPTOMS                       CORRECTIVE ACTION
+Trouble: Compressor fails to start
+ 1. No power                            Fuses or circuit breaker open         Check circuit for shorts or grounds.
+                                                                              Replace fuses or close circuit
+                                                                              breaker after fault is corrected.
+ 2. Thermal overloads of motor          No power on motor terminals           Check motor circuit and motor for
+                                                                              grounds. Correct fault. If overloads
+                                                                              tripped due to compressor over-
+                                                                              loading, find reason. Reset thermal
+                                                                              overloads.
+ 3. Low voltage                         Circuit tester glows but at           Check with voltmeter.
+                                        reduced brilliance                    Call power company
+ 4. Defective starter                   Test for burned-out holding coil or   Repair or replace
+                                        broken contacts
+ 5. Burnt out motor                     Full voltage at motor terminals but   Repair or replace
+                                        motor does not run
+ 6. Open control circuit                No power on terminals of starter      Locate open operating or safety
+                                        holding coil                          control and determine cause.
+                                                                              Correct and reset control.
+ 7. Broken or sheared coupling          Motor runs, compressor does not       Repair or replace. Check alignment
+ 8. Seized compressor                   Motor hums but does not start.        Repair compressor
+                                        Starter will trip on overload
+Trouble: Compressor “short-cycles”
+1. Intermittent contact in              Compressor operates normally          Repair or replace faulty control
+   electrical circuit                   but starts and stops frequently
+2. Low pressure controller              Compressor operates normally          Reset Differential
+   differential set too close           but starts and stops frequently
+3. Leaky liquid line                    Valve may hiss when closed.           Repair or replace
+   solenoid valve                       Also, temperature change in
+                                        refrigerant line through valve
+4. Dirty or iced evaporator             Reduced air flow due to:              Clean or defrost evaporator.
+                                         a) dirty air filters                 Check filters and fan drive
+                                         b) broken fan belt
+                                         c) improperly adjusted fan belt
+
+
+
+
+                                             Fourth Class • Part B2
+                                            Unit 25 • Chapter 122 • Compression Refrigeration System Operations
+302
+
+
+      Table 1                 Troubleshooting Guide
+
+              POSSIBLE CAUSE                              SYMPTOMS                   CORRECTIVE ACTION
+      Trouble: Compressor “short-cycles” (continued)
+      5. Insufficient condensing               Excessively high discharge         Check operation of condenser fan,
+                                               pressure. Compressor cuts off      water supply
+                                               on high pressure cut-out
+      6. Over charge of refrigerant            High discharge pressure            Recover excess refrigerant
+      7. Noncondensable gases                  High discharge pressure            Purge system
+      8. Lack of refrigerant                   Normal operation but frequent      Check for leaks, repair, and recharge
+                                               starting and stopping on low
+                                               pressure cutout
+      9. Water regulating valve                High discharge pressure            Clean or repair water valve
+          inoperative or restricted
+      10. Restricted liquid line strainer      Suction pressure too low,          Clean strainer or valve
+          or solenoid stop valve               frosting at strainer
+      11. Faulty motor                         Motor starts and stops rapidly     Repair or replace motor
+      Trouble: Compressor runs continuously
+      1. Excessive load                        High temperature of substance      Check for excessive warm air
+                                               to be cooled                       infiltration, or for inadequate
+                                                                                  insulation of space to be cooled
+      2. Thermostat set too                    Low temperature of substance       Reset or repair thermostat
+         low or defective                      to be cooled
+      3. Welded contacts or stuck electrical   Low temperature of substance to    Repair or replace faulty control
+         control in motor starting circuit     be cooled
+      4. Lack of refrigerant                   Bubbles in sight glass             Repair leak and charge system
+      5. Overcharge of refrigerant             High discharge pressure            Recover excess refrigerant
+      6. Leaky valves in compressor            Compressor noisy or operating at   Overhaul compressor
+                                               abnormally low discharge
+                                               pressure or abnormally high
+                                               suction pressure
+      7. Solenoid valve stuck open             Low temperature of substance       Repair valve
+                                               to be cooled
+      Trouble: Compressor or system noisy
+      1. Coupling loose or misaligned          Coupling bolts loose, vibration    Tighten coupling, check alignment
+      2. Lack of oil                           Compressor cuts out on             Add oil
+                                               oil failure control
+      3. Dry or scored seal                    Squeaky seal during operation      Check oil level, replace seal
+      4. Internal parts loose or broken        Compressor knocks                  Overhaul compressor
+      5. Liquid floods back to compressor      Compressor knocks, abnormal        Check rating and adjustment of
+                                               cold suction line                  expansion valve. Replace valve if
+                                                                                  defective.
+      6. Compressor or motor                   Compressor or motor jumps          Tighten hold-down bolts
+         loose on base                         on base
+      7. Improper piping support               Piping vibrates                    Relocate, add, or readjust hangers
+                                                                                  and supports
+      8. Water regulating valve is dirty,      Water valve chatters or hammers    Clean valve, reduce supply pressure
+         water pressure too high
+
+
+
+
+                                                     Fourth Class • Part B2
+Unit 25 • Chapter 122 • Compression Refrigeration System Operations                                                           303
+
+
+Table 1                  Troubleshooting Guide
+
+        POSSIBLE CAUSE                              SYMPTOMS                        CORRECTIVE ACTION
+Trouble: System short of capacity
+1. Flash gas in liquid line              Expansion valve hisses                  Determine cause of flashing: if due to
+                                                                                 high temperature and loss of
+                                                                                 sub-cooling - correct; if due to
+                                                                                 refrigerant shortage, locate and
+                                                                                 repair leak, recharge as required
+2. Clogged strainer or stop valve        Temperature difference in liquid line   Clean or replace
+                                         before and after strainer or valve
+3. Ice or dirt on evaporator             Reduced air flow                        Defrost coil or clean
+4. Expansion valve stuck                 Short-cycling or continuous             Repair or replace valve
+   or obstructed                         operation
+5. Excess pressure drop                  Superheat too high                      Reset thermostatic expansion valve
+   in evaporator
+6. Improper superheat adjustment         Short-cycling or continuous             Adjust thermostatic expansion valve
+                                         operation
+7. Expansion valve improperly sized      Short-cycling or continuous             Replace with correct valve
+                                         operation
+Trouble: Discharge pressure too high
+1. Insufficient supply to condenser      Water temperature at outlet too high    Increase water supply, adjust
+    or water too warm                                                            water regulating valve
+2. Fouled tubes in shell-and-tube        Water temperature at outlet too low     Clean tubes
+   condenser
+3. Air passages through air-cooled       Temperature difference between air in   Clean condenser
+   condenser dirty                       and out too large, low air volume
+4. Improper operation of evaporative     Low air or spray water volume. Scaled   Correct air or water flow
+    condenser                            coil surface                            Clean coil surface
+5. Noncondensables in system             Very hot condenser                      Operate purge system, if applicable,
+                                                                                 otherwise, remove refrigerant charge
+                                                                                 and replace with new refrigerant
+6. Overcharge of refrigerant             Very hot condenser                      Recover excess refrigerant
+Trouble: Discharge pressure too low
+1. Too much condenser water              Water temperature at outlet too low     Adjust water regulating valve
+2. Lack of refrigerant                   Bubbles in sight glass                  Check for leaks, locate, and repair
+                                                                                 Add refrigerant
+3. Broken or leaky compressor            Suction pressure rises faster than      Repair or replace valves
+   discharge valves                      35kPa per minute after compressor
+                                         shuts down
+4. Leaky relief bypass valve             Low discharge pressure and high suc-    Inspect valve, replace if necessary
+                                         tion pressure
+
+Trouble: Suction pressure too high
+1. Excessive evaporator load             Compressor runs continuously            Reduce load. Check for excessive
+                                                                                 fresh air or infiltration, poor insulation
+2. Expansion valve overfeeding           Suction line abnormally cold            Regulate superheat. Check remote
+                                         Liquid flooding to compressor           bulb attachment to suction line
+
+
+
+
+                                               Fourth Class • Part B2
+                                                 Unit 25 • Chapter 122 • Compression Refrigeration System Operations
+304
+
+
+      Table 1                  Troubleshooting Guide
+
+               POSSIBLE CAUSE                                   SYMPTOMS                          CORRECTIVE ACTION
+      Trouble: Suction pressure too high (continued)
+      3. Expansion valve stuck open                 Suction line abnormally cold               Repair or replace valve
+                                                    Liquid flooding to compressor
+      4. Expansion valve too large                  Abnormally cold suction line               Check valve rating, replace
+                                                    Liquid flooding to compressor              if necessary
+      5. Broken suction valves in                   Noisy compressor, reduced capacity         Repair or replace valves
+         compressor
+      Trouble: Suction pressure too low
+      1. Lack of refrigerant                        Bubbles in sight glass                     Check for leaks, locate and repair,
+                                                                                               then charge system as required
+      2. Evaporator dirty or iced up                Compressor short-cycles                    Clean or defrost
+      3. Clogged liquid line filter-drier           Temperature change in liquid line before   Replace cartridge or entire unit
+                                                    and after filter-drier
+      4. Expansion valve sensing element            No flow of refrigerant through valve       Replace sensing element/power
+         has lost charge                                                                       head if possible, if not replace valve
+      5. Obstructed expansion valve                 Loss of capacity                           Clean valve
+      6. Contacts on controller stuck in            Conditioned space too cold                 Repair or replace control. Adjust
+         closed position                                                                       control range to the correct value
+      7. Compressor capacity control                Compressor short-cycles                    Reset control range
+         range set too low
+      Trouble: Oil pressure too low
+      1. Insufficient oil charge                    Oil level too low                          Add oil
+      2. Excessive liquid refrigerant               High oil level, oil foaming                Energize crankcase heater. Adjust
+         in crankcase                                                                          expansion valve for higher superheat
+      3. Worn or defective oil pump                 Normal oil level, low pressure             Repair or replace pump
+      4. Poor suction due to leak in suction        Normal oil level, low pressure             Repair leak, clean strainer
+         line or plugged strainer
+      5. Oil pressure relief valve not              Normal oil level, low pressure             Repair or replace valve
+         closing properly
+      Trouble: Compressor loses oil
+      1. Oil does not return from oil               Oil level drops steadily                   Check operation of return valve
+         separator                                                                             in separator
+      2. Oil trapped in evaporator or lines         Oil level drops steadily                   Check pitch of lines and
+                                                                                               refrigerant velocities
+      3. Clogged return oil strainer or valves      Oil level drops steadily                   Clean, repair or replace
+      4. Liquid flooding back to compressor         Excessive cold suction, noisy              Readjust superheat setting, check
+                                                    compressor operation                       remote bulb contact
+      5. Leaking joints or fittings                 Oil around compressor                      Repair leaks
+         on crankcase
+
+
+
+
+                                                          Fourth Class • Part B2
+

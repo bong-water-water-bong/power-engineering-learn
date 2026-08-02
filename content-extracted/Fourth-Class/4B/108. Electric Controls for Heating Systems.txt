@@ -1,0 +1,421 @@
+                                                                             4th Class • Part B2
+
+                                                       CHAPTER 108
+
+                                               Electric Controls for
+                                                  Heating Systems
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe and explain the various components of an electric control circuit.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Discuss the various terms associated with electric control systems.
+
+    2. Describe the basic construction and operation of various electric control system
+       components for heating systems.
+
+    3. Describe the function and operation of the controlled devices in electric control
+       systems.
+
+    4. Explain the operating sequence of a basic electric control circuit.
+
+
+
+
+                                                                                                   59
+                                                Unit 23 • Chapter 108 • Electric Controls for Heating Systems
+60
+
+
+     INTRODUCTION
+     Electrical control systems provide control by starting and stopping a flow of electric current or by varying
+     the voltage and current between controller and controlled device. They either employ line voltage, normally
+     120 or 240 volts AC, or they use low voltage (12 or 24 volts) that is usually provided by a step down trans-
+     former.
+     Using electricity for control purposes has the following advantages:
+          • It is readily available.
+          • The wiring is usually simple and easy to install.
+          • The signals received from sensing elements can be used to produce more than one electro-
+            mechanical output.
+          • Single controller/actuator combinations are possible, without the need for a main air source as
+            required by pneumatic controls.
+
+
+
+
+                                               Fourth Class • Part B2
+Unit 23 • Chapter 108 • Electric Controls for Heating Systems                                                   61
+
+
+
+  O BJECTIVE 1
+    Discuss the various terms associated with electric control systems.
+
+
+
+
+GLOSSARY OF TERMS
+The following terms are used in relationship to electric controls. Students should have a good understanding
+of these terms to understand the principles involved in electric control circuits.
+Actuator: A device used to position dampers and control valves.
+Contact arrangement: The electric switch configuration of a relay, controller, contactor motor starter, limit
+switch, or other control device. Contacts which complete circuits when a relay is energized are referred to
+as normally open (NO) contacts. Contacts that complete electric circuits when a relay is de-energized are
+referred to as normally closed (NC) contacts.
+Control valve: A device used to control the flow of fluid or gas such as water, air, or steam.
+Controller: A device which reacts to pressure, temperature, or humidity to provide two position, floating, or
+proportioning control of an actuator or relay.
+Damper: A device used to control the flow of air in a duct or through a wall louvre.
+Line Voltage: A term that refers to the normal electric supply voltage.
+Linkage: A device that connects an actuator to a damper or control valve.
+Low voltage: A term that refers to wiring or other electrical devices using 30 volts or less.
+Relay: A device consisting of a solenoid coil, which operates load carrying contacts when the coil is ener-
+gized.
+Transformer: A device used to change AC voltage from one value to another.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                Unit 23 • Chapter 108 • Electric Controls for Heating Systems
+62
+
+
+
+       O BJECTIVE 2
+         Describe the basic construction and operation of various electric control system
+         components for heating systems.
+
+
+
+     ELECTRIC CONTROL SYSTEM COMPONENTS
+     Thermostats
+     The thermostat is one of the most important controls in a heating system since its function is to maintain the
+     temperature of a heated space or substance at the desired level. It accomplishes this goal by regulating the
+     heat supply.
+     Various designs of thermostats are available. They may be classified according to their application, the type
+     of temperature sensing element used, the type of control action provided, the type of switch used, the volt-
+     age applied or the temperature range. The following types of thermostats are used:
+         • Bimetal
+         • Remote bulb
+         • Immersion (aquastat)
+         • Duct
+         • Modulating
+         • Multi-position
+
+     Bimetal Thermostat
+     This thermostat, used in residences, commercial and institutional buildings, has a bimetal sensing element
+     that reacts to the changing room temperature and operates a two-position electric switch which opens and
+     closes the circuit to the controlled device that regulates the heat supply.
+     The bimetal sensing element consists of a strip made of two thin layers of dissimilar metals which expand
+     at diﬀerent rates when heated. These layers are bonded together, and one end of the strip is held in a fixed
+     position while the other is free to move. The movement of this free end is used to operate an electric switch.
+     The principle of operation of the bimetal thermostat is illustrated in Figure 1.
+     When the room temperature is below the setting of the thermostat, the strip is straight and the contacts of
+     the switch are closed (a), thus energizing the controlled device on the heat supply. When the room air warms
+     up, the metals of the bimetal strip expand at diﬀerent rates and, as a result, the strip starts to bend. When
+     the temperature of the room air reaches the setting of the thermostat, the strip will have bent so far that the
+     contacts of the switch open (b) and de-energize the controlled device so that the heat supply is stopped.
+     When the air temperature drops again, the bimetal strip cools down, straightens out and the contacts close
+     again.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 23 • Chapter 108 • Electric Controls for Heating Systems                                                    63
+
+
+Figure 1          Operating Principle of Bimetal Thermostats
+
+
+
+
+The range in temperature between opening and closing of the contacts should be quite small to avoid large
+diﬀerences in room temperature which would aﬀect the comfort of the occupants. By lengthening the
+bimetal strip, the free-end movement is increased and the contacts will open and close within a smaller
+temperature range. However, since the thermostat should be a compact instrument, a long strip can only
+be accommodated if it is shaped in the form of a U, a coil or a spiral. The fixed end of the bimetal strip can
+usually be moved by some means in order to adjust the control point (the temperature setting) of the ther-
+mostat. Figure 2 shows a basic diagram of a thermostat with a coiled bimetal sensing element.
+
+Figure 2          Thermostat With Coiled Elements
+
+
+
+
+This diagram also shows a heat anticipator, used on all heating thermostats. Heat anticipation gives the ther-
+mostat timed, two-position action which prevents the temperature of the room air from overshooting the
+set temperature of the thermostat.
+On-oﬀ control thermostats are equipped with an open-contact switch, a mercury bulb switch or a snap switch.
+Open-contact switches are only used in light-duty thermostats controlling low-voltage circuits. Heavy-duty
+thermostats, controlling high-voltage and/or heavy currents, require switches that open and close instantly
+to prevent burning of the contact points through electric arcing. Mercury and snap switches are more suit-
+able for these applications.
+Figure 3 shows an internal view of a thermostat equipped with a coil-shaped bimetal element operating a
+mercury bulb switch. This type of thermostat is quite sensitive, having a temperature diﬀerential of less than
+1°C. Its operating range is between 10° and 32°C. The required temperature is set by adjusting the lever on
+top of the thermostat. The heat anticipator mounted below the bimetal element is adjustable, providing a
+means of regulating the “on-oﬀ ” operation of the controlled device for greatest comfort.
+
+
+
+
+                                          Fourth Class • Part B2
+                                                    Unit 23 • Chapter 108 • Electric Controls for Heating Systems
+64
+
+
+      Figure 3          Internal View of Thermostat Showing Bimetal Element
+
+
+
+
+     Remote Bulb Thermostat
+     This thermostat, illustrated in Figure 4, is used to control the temperature of air in ducts, or of liquids in tanks
+     or boilers. It is designed for use with line voltage or low voltage.
+     The sensing bulb/capillary tube/bellows combination contains a volatile liquid. Part of the liquid in the sens-
+     ing bulb is turned into vapour when the temperature of the controlled medium rises. The resulting increase
+     in pressure expands the bellows which, in turn, operates the control switch via a lever system at a set tem-
+     perature. When the temperature of the medium falls, the opposite happens.
+
+      Figure 4          Remote Bulb Thermostat
+
+
+
+
+                          (Courtesy of Honeywell)
+
+     Immersion Thermostat (Aquastat)
+     This type of thermostat is used to sense and control the temperature of water or other liquid in boilers, pip-
+     ing or tanks. The sensing element of this thermostat is liquid filled; the switch is actuated by the expansion
+     and contraction of the liquid when there is a temperature change of the controlled medium.
+
+     Duct Thermostat
+     The duct thermostat is used to control the air temperatures in ducts and plenums. It contains a bimetal sens-
+     ing element protected by an open metal guard tube inserted through the wall of the duct or plenum.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 23 • Chapter 108 • Electric Controls for Heating Systems                                                        65
+
+
+Modulating Thermostat
+The operating principle of the electric modulating thermostat is similar to that of the thermostats already de-
+scribed. It employs a bimetal strip, bellows or remote bulb sensing unit, but it diﬀers in the way it controls the
+operation of the controlled device. Since a modulating thermostat adjusts the position of the controlled de-
+vice in direct proportion to the heat demand, a simple on-oﬀ switch cannot be used. Instead, this thermostat
+is equipped with a special regulating mechanism, commonly the variable potentiometer. A potentiometer
+introduces a variable and adjustable resistance into an electric circuit, for control of the circuit voltage.
+
+Multi-Position Thermostat
+The operation of a multi-position thermostat is similar to that of an on-oﬀ type. However, this thermostat is
+equipped with two or more switches operated in sequence, each switch controlling part of the heat supply.
+Figure 5 shows a diagram of the control circuit of a two-stage heating system.
+
+Figure 5          Two-Stage Control Circuit
+
+
+
+
+Note:   L – Low or 1st stage heat
+        C – Common or power
+        H – High or 2nd stage heat
+
+Location of Room Thermostats
+It is vitally important that the room thermostat be located where it can sense the average temperature of the
+area to be heated. It should always be mounted on an inside wall about 1.5 m above the floor, in the path
+of natural air circulation when the heating system is oﬀ, but also in the path of the circulating air when the
+heating system is in operation.
+Installation of the thermostat in the following locations should be avoided:
+     • Behind doors, furniture or drapes
+     • In cold drafts from doors and windows
+     • Next to concealed ducts or piping
+     • In direct rays of sun or fireplace
+     • Near warm air outlets, lamps, radios, TV sets or other sources of heat
+
+Humidity Controller
+A humidity controller, called a “humidistat”, measures the relative humidity of air in a room or an air duct. It
+responds to a change in humidity and, in doing so, controls the operation of a humidifier.
+The sensing device of a humidistat consists of a hygroscopic element. Controllers of the electric type usually
+employ multiple strands of moisture sensitive nylon for this purpose. The nylon increases in length when the
+humidity of the air increases and, conversely, decreases in length when the humidity drops. This change in
+length is used to activate the controller mechanism; for example, it controls the switch for on-oﬀ control or a
+potentiometer for modulating control which, in turn, controls the operation of the humidifier.
+When used with heating systems, the humidistat is designed to open the contacts of the switch, thus stop-
+ping the operation of the humidifier when the required relative humidity has been reached. This cutout point
+can be changed by adjusting the dial to the desired relative humidity setting. If the humidity drops below this
+setting, the element becomes shorter, closes the contacts and puts the humidifier back into operation.
+Humidistats should be kept dust free; covers must permit free air circulation over the element.
+
+
+
+                                            Fourth Class • Part B2
+                                                 Unit 23 • Chapter 108 • Electric Controls for Heating Systems
+66
+
+
+     Pressure Controllers
+     Pressure controllers can be divided into two classes according to the pressure range of the measured vari-
+     able. High pressure controllers measure and control high pressures or vacuums measured in kPa or in mm of
+     mercury (e.g. steam or water pressures in an air conditioning system). Low pressure controllers measure and
+     control low pressures and vacuums measured in mm of water (e.g. pressure in an air duct).
+     High and low pressure controllers have diﬀerent size diaphragms. In both types, one side of the diaphragm
+     is exposed to the pressure to be controlled, while the other is in contact with a reference pressure. Pressure
+     can be measured in respect to atmospheric pressure or another reference source. One available low pres-
+     sure controller is a bleed-type design illustrated in Figure 6. It is similar to the bleed type pneumatic control-
+     lers discussed in an earlier chapter.
+
+     Figure 6          Bleed-Type Static Pressure Controller
+
+
+
+
+                                   (Courtesy of Honeywell)
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 23 • Chapter 108 • Electric Controls for Heating Systems                                                      67
+
+
+
+  O BJECTIVE 3
+    Describe the function and operation of the controlled devices in electrical
+    control systems.
+
+
+
+CONTROLLED DEVICES
+Many diﬀerent types of controlled devices can be used to perform a certain function in response to the signal
+of the controller.
+For example, an electric thermostat may control:
+     • The fuel valve in the supply line to the burner of a furnace or boiler.
+     • An electric relay that switches the circulator in a hydronic system On or Oﬀ.
+     • An electric radiator valve in the supply line to one or more steam or hot water convectors.
+     • A three-way mixing valve controlling the temperature of the water supply to a heating system.
+     • A three-way diverter valve controlling the water flow to a heating system.
+     • A damper motor operating air louvres.
+A short description of various controlled devices follows.
+
+Electric Radiator Valve
+An electrically operated, single-seated valve is used for two position (on-oﬀ) control of steam or hot water to
+radiators, convectors, etc. Valve and actuator form one assembly. The actuator includes a small electric motor
+that opens the valve when the controller energizes the circuit and a spring that returns the valve to the closed
+position when the control circuit is de-energized. The actuator can be manually opened during power-oﬀ
+periods, but will automatically come under the control of the controller when power is restored.
+
+Motor-Operated Valve
+Motor-operated valves are used in heating systems for modulating or two-position control of steam or hot
+water supply lines where tight shutoﬀ is required. The motor operator consists of a reversible driving motor
+and reduction gears mounted in a sealed casing and completely submerged in oil. The operator places the
+valve in an open (or partially open) position by means of a linkage system that works against the force of a
+return spring. The valve is equipped with a position indicator.
+
+Three-Way Valve
+A three-way valve is a double-seated valve with three ports, as illustrated in Figure 7. The valve plug is shown
+seated against the upper seat, permitting flow between ports A and B, but not between A and C. In the
+other extreme position, the plug is seated against the lower seat, permitting flow between A and C, but not
+between A and B. In any intermediate position of the plug, the liquid will flow through all three ports. The
+valve is usually actuated by a modulating motor operator.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                 Unit 23 • Chapter 108 • Electric Controls for Heating Systems
+68
+
+
+     Figure 7          Three-Way Valve
+
+
+
+
+     Three-way valves are used in hydronic heating systems for either mixing service or diverting service. The
+     purpose of both services is to regulate the heat supply to all or part of the heating system.
+     An example of a three-way valve in mixing service is shown in Figure 8. Here, the valve is used to mix cooler
+     return water with the heated water coming from the boiler, resulting in a constant flow of supply water to
+     the heating system, but at varying temperatures to meet the heat demand.
+
+     Figure 8          Three-Way Valve Installed for Mixing Service
+
+
+
+
+     Figure 9 shows the valve used in diverting service. In this application, the flow of water, supplied at constant
+     temperature, can be diverted to bypass the heat exchanger, thus reducing the heat supply to match a re-
+     duced heat demand.
+
+     Figure 9          Three-Way Valve Installed for Diverting Service
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 23 • Chapter 108 • Electric Controls for Heating Systems                                                          69
+
+
+Control Motors
+Electric control motors are used for many purposes; in general, they can be divided into two classifications:
+     • Motors for valve operation
+     • Motors for damper operation
+There are several types of control motors. One of these, the capacitor-type, is illustrated in Figure 10. The in-
+ternal construction of this motor may be varied to provide two-position, floating or modulating control. This
+type of motor is usually built with the rotor and gear train sealed in a housing partly filled with oil, eliminating
+any need for further lubrication during service. An example of such a control motor is shown in Figure 11.
+
+ Figure 10         Capacitor-Type Control Motor
+
+
+
+
+          (Courtesy of Richards Industries)
+
+
+ Figure 11        Louvre-Type Damper With Motor Control
+
+
+
+
+                                              Fourth Class • Part B2
+                                                Unit 23 • Chapter 108 • Electric Controls for Heating Systems
+70
+
+
+
+       O BJECTIVE 4
+         Explain the operating sequence of a basic electrical control circuit.
+
+
+
+
+     BASIC ELECTRIC CONTROL SYSTEM
+     To illustrate a basic electric control system, a typical warm air heating example is used. This system consists
+     of a thermostat which controls the operation of the burner of a heating unit in the following sequence:
+         1. The thermostat, which is the controller, senses a drop in air temperature (the controlled variable)
+            below the set point temperature.
+         2. The thermostat switch, which is the controller mechanism, closes to send an electric signal.
+         3. The electric current is transmitted through an electric wire, the connecting link, to the burner, also
+            called the controlled device.
+         4. The burner starts up, raising the temperature of the heat transfer medium, which in this case is air,
+            and in turn transferring the heat to the air in the building.
+         5. The thermostat senses the increase in air temperature.
+         6. When the air temperature reaches the temperature setting of the thermostat, the switch opens and
+            the burner shuts down.
+     The student should be able to describe a similar sequence for other types of systems, including:
+          • Steam heating (single and multiple boilers)
+          • Hot water heating (single and multiple boilers)
+          • Forced air humidification
+
+
+
+
+                                                Fourth Class • Part B2
+

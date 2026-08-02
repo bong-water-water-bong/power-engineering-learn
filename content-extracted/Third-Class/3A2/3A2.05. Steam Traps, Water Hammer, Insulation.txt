@@ -1,0 +1,1360 @@
+Part A2                                 CHAPTER 5
+
+               Steam Traps, Water
+               Hammer, Insulation
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Explain the dynamics, design, and components of steam/condensate return systems for
+          steam lines and condensing vessels. Explain roles and locations of separators and
+          traps.
+
+       2. Describe the design, operation and application of ball float, inverted bucket,
+          thermostatic, bi-metallic, impulse, controlled disc, and liquid expansion steam traps.
+
+       3. Explain the selection, sizing and capacity of steam traps and explain the factors that
+          determine efficient trap operation.
+
+       4. Explain the procedures for commissioning, testing, and maintenance of steam traps.
+
+       5. Explain and compare condensate-induced and flow-induced water hammer in steam
+          and condensate lines. Explain the typical velocities, pressures and damage that can
+          be created in steam/condensate lines due to water hammer.
+
+       6. Describe specific trap and condensate return arrangements that are designed to
+          prevent water hammer in steam and condensate lines.
+
+       7. State precautions that must be observed to prevent water hammer and describe a
+          typical steam system start-up procedure that will prevent water hammer.
+
+       8. State the purposes of insulation for piping and process equipment and explain the
+          properties required for a good insulating material.
+
+       9. Identify the most common industrial insulating materials, describe the composition and
+          characteristics of each, and explain in what service each would be used.
+
+       10. Describe common methods for applying insulation to piping and equipment, including
+           wrap and clad, blanket, insulated covers and boxes. Explain the care of insulation and
+           cladding and the importance of maintaining good condition.
+
+
+                                                                                 151
+                                     Chapter 5 • Steam Traps, Water Hammer, Insulation   153
+
+
+
+
+ OBJECTIVE 1
+Explain the dynamics, design, and components of
+steam/condensate return systems for steam lines and condensing
+vessels. Explain roles and locations of separators and traps.
+
+
+
+
+STEAM/CONDENSATE RETURN SYSTEMS
+
+
+In the case of steam piping, it is necessary to constantly remove any condensate
+present from the lines. If this is not done, the condensate will be carried along
+with the steam and may produce water hammer and possible rupture of pipes or
+fittings. In addition, the admission of moisture carrying steam to turbines, or
+engines, is undesirable.
+
+In the case of steam heat exchangers, it is important that all condensate be
+completely removed from the exchanger shell. Failure to provide complete
+condensate removal will lead to possible water hammer and poor temperature
+control. The system must also remove air and carbon dioxide from the pipelines,
+and exchangers, otherwise pitting and corrosion will occur.
+
+Drain lines and traps must be provided at all points where condensate can
+accumulate, such as:
+
+       •   Upstream of the connection to a steam riser
+       •   At the ends of steam header mains
+       •   Ahead of expansion joints and bends
+       •   Inlets to steam valves and regulators
+
+The condensate return system must be capable of handling the condensate load
+under normal operating conditions, without causing excessive backpressure on
+the traps. Various devices are used to remove condensate and moisture from the
+lines.
+
+Fig. 1 shows a typical steam/condensate return system. In this system, the steam
+supply from the boiler enters the steam separator, where entrained moisture, is
+removed. The steam then continues on in the header and enters the expansion
+loop. Due to a change in the steam flow, traps are provided on the inlet and
+outlet of the expansion loop to remove any condensate. These condensates, as
+well as the returns from the utility system, all go into a condensate return tank.
+The condensate is then pumped back into the boiler feedwater system.
+      154      A2 •Third Class • SI Units
+
+
+
+FIGURE 1
+Steam/Condensate
+Return System
+
+
+
+
+                        Steam Separators
+
+                        Steam separators, sometimes called steam purifiers, are installed in the steam
+                        lines to remove moisture droplets and other suspended impurities from the
+                        steam. To accomplish this, the separator either causes the steam to suddenly
+                        change its direction of flow or it imparts a whirling motion to the steam. Both
+                        methods cause the moisture to be thrown out of the steam stream.
+
+                        The separators, as shown in Fig. 2, use baffles, which cause the steam flow to
+                        suddenly change direction. The moisture particles thus removed collect at the
+                        bottom and pass out through a drain opening to a trap that will discharge it to
+                        the condensate return system.
+
+FIGURE 2
+Baffle Type Steam
+Separators
+                                     Chapter 5 • Steam Traps, Water Hammer, Insulation         155
+
+
+The separator, shown in Fig. 3, uses centrifugal baffles to give the steam a
+whirling motion. The moisture particles are thrown out to the inside wall of the
+separator and pass to the drain. The purified steam passes through secondary
+baffles to the separator outlet. These secondary baffles are used to reduce the
+whirling motion of the leaving steam. The condensate, collected by the steam
+separators, is drained off by means of a trap.
+
+                                                                                    FIGURE 3
+                                                                                    Centrifugal Type Steam
+                                                                                    Separators
+
+
+
+
+Steam Traps
+
+A steam trap is a device, which is used to discharge the water of condensation
+from steam lines, separators, and other equipment without permitting steam to
+escape. The method by which the trap performs this function varies with the
+particular design of trap. However, no matter what principle of operation is
+involved, all traps should provide the following:
+
+       •   Long life and dependable service
+       •   Resistance of trap parts to corrosion
+       •   Efficient venting of air and carbon dioxide
+       •   Ability to operate against the back pressure which will be present in
+           the return line
+       •   Ability to operate satisfactorily in the presence of scale or sediment
+       156        A2 •Third Class • SI Units
+
+
+
+
+                           OBJECTIVE 2
+                           Describe the design, operation and application of ball float, inverted
+                           bucket, thermostatic, bi-metallic, impulse, controlled disc, and liquid
+                           expansion steam traps.
+
+
+
+                           BALL FLOAT STEAM TRAP
+
+
+                           Fig. 4 shows a sectional view of a ball float trap. As condensate flows into the
+                           trap, the stainless steel float will rise and eventually open the discharge valve,
+                           allowing a flow of condensate to the discharge outlet. Air and other gases, such
+                           as CO2, will escape to the discharge through the thermostatic vent. When steam
+                           reaches the trap, it will surround the thermostatic vent bellows causing the
+                           bellows to expand and close the vent, thus preventing the discharge of steam. In
+                           addition, when the condensate level in the trap drops to a certain point, the
+                           float-operated valve will close and prevent the escape of steam.
+
+                           The float trap will work equally well whether the condensate load is light or
+                           heavy, and its operation is not affected by steam pressure changes. It will not
+                           become air-locked on a start-up situation, as it readily discharges the air
+                           immediately.
+
+                           A ball float trap can be damaged due to water hammer and the bellows air vent is
+                           not suitable for use with superheated steam. This type of trap will freeze, and is
+                           not suitable for outdoor use.
+
+FIGURE 4
+Ball Float Trap
+                                        Chapter 5 • Steam Traps, Water Hammer, Insulation             157
+
+
+
+Inverted Bucket Trap
+
+An inverted bucket trap is shown in Fig. 5. Initially, the bucket hangs down
+holding the discharge valve open. Condensate enters the trap and flows under
+the bottom edge of the bucket to fill the trap body. The condensate will then
+flow out through the open discharge valve to the outlet. Any steam that enters
+the trap will collect at the top of the inverted bucket giving it buoyancy and
+causing it to rise, which will close the discharge valve. Air and CO2 gas collects
+at the top of the inverted bucket and will pass through the vent at the top of the
+bucket to the upper part of the trap body.
+
+Some steam will also pass through this vent but will condense in the cooler
+environment near the top of the trap. As more condensate enters the trap and as
+the steam, within the inverted bucket condenses, the bucket will sink and again
+open the discharge valve. The accumulated air and CO2 will discharge first and
+then the condensate will discharge until more steam enters the bucket to once
+again close the discharge valve.
+
+The inverted bucket trap is simple in construction and easy to dismantle for
+inspection and cleaning. It can be used for draining superheated steam lines and
+is better able to withstand water hammer than is the ball float trap. This type of
+trap will not rapidly discharge air and can become air-locked, which can be a
+serious problem in start-up situations. Like the ball float trap, it is liable to freeze
+if exposed to low ambient temperatures.
+
+                                                                                           FIGURE 5
+                                                                                           Inverted Bucket Trap
+      158     A2 •Third Class • SI Units
+
+
+
+                       Thermostatic Traps
+
+                       Thermostatic traps operate on the temperature difference between the live steam
+                       and condensate. Fig. 6 shows a cutaway view of a thermostatic trap. A
+                       corrugated bellows “A” is filled with a volatile liquid, such as alcohol. “B” is a
+                       metal shield surrounding the element, and “C” is the discharge valve. When
+                       steam enters the trap and surrounds the bellows, the alcohol will vaporize and
+                       expand the bellows by its vapor pressure. As the bellows expands, it closes the
+                       trap outlet valve. When the steam condenses and the condensate cools, the
+                       vapor, inside the bellows, condenses. The bellows contracts and then opens the
+                       discharge valve.
+
+                       This trap is small and can handle large amounts of condensate, and discharge
+                       large amounts of air, on start-up. Another advantage is that it is self-draining,
+                       and therefore will not freeze. A disadvantage of this trap is that the corrugated
+                       element is susceptible to damage from water hammer and corrosion. It also
+                       cannot be used with superheated steam, as the high temperature will create
+                       excessive pressure with the corrugated bellows.
+
+FIGURE 6
+Thermostatic Trap
+
+
+
+
+                       Bi-Metallic
+
+                       The bimetallic steam trap, as shown in Fig. 7, consists of bimetal strips of
+                       dissimilar metals welded together, which deflect, when heated. As the
+                       condensate passes through the trap, its temperature will increase deflecting the
+                       bimetal strip so that the valve can modulate the condensate flow through the
+                       trap. When the trap is filled with steam, the bimetal strip will deflect enough to
+                       fully close off the valve.
+
+                       The bi-metallic trap is only used in special applications as the movement of the
+                       metal strips is slight and the valve tends not to close tightly.
+                                      Chapter 5 • Steam Traps, Water Hammer, Insulation           159
+
+
+
+                                                                                       FIGURE 7
+                                                                                       Bi-Metallic Steam Trap
+                                                                                       (Courtesy of Spirax Sarco
+                                                                                       Limited)
+
+
+
+
+Impulse
+
+This type of trap employs the heat energy in the steam and condensate to control
+its operation. This design, as shown in Fig. 8, consists of a piston type valve
+working within a control cylinder. When cool condensate enters the trap, the
+pressure of the condensate acting upon the piston disc will lift the valve to the
+open position, thus allowing the condensate to escape through the outlet orifice.
+A portion of the condensate, however, instead of escaping through the outlet
+orifice, passes up past the piston disc into the upper part of the control cylinder
+and then down through a small hole drilled through the center of the piston
+valve to the outlet.
+
+If the condensate entering the trap is at steam temperature, then the part entering
+the upper section of the control cylinder will flash into steam as the section is at
+a lower pressure (outlet pressure). The large volume of steam resulting will plug
+or choke the small hole through the center of the valve and pressure will build up
+above the piston disc, thus forcing the valve into the shut position.
+
+                                                                                       FIGURE 8
+                                                                                       Impulse Trap
+      160        A2 •Third Class • SI Units
+
+
+
+                          Fig. 9 is a cutaway view of the impulse trap showing the control cylinder K and
+                          the valve L.
+
+FIGURE 9
+Impulse Trap –
+Cutaway View
+(Courtesy
+Yarway/Anderson
+Greenwood Division)
+
+
+
+
+                          Controlled Disc
+
+                          In a controlled disc trap, as illustrated in Fig.10, condensate and air entering the
+                          trap pass through the heating chamber, around the control chamber and through
+                          the inlet orifice. This flow lifts the disc off the inlet orifice and the condensate
+                          and air pass to the outlet passages. When steam enters the disc, its increased
+                          flow velocity across the face of the disc reduces the pressure in this area. The
+                          pressure in the control chamber, above the disc, forces the disc against the
+                          orifice thus shutting off the trap. The steam in the control chamber gradually
+                          bleeds off around the disc and the trap will open once again. It will then
+                          discharge any condensate and close once again in the presence of steam.
+
+FIGURE 10
+Controlled Disc Trap
+(Courtesy Armstrong
+Machine Works)
+                                       Chapter 5 • Steam Traps, Water Hammer, Insulation          161
+
+
+Fig. 11 shows the internal construction of a controlled disc trap. These traps
+have only one moving part, the disc. They are suited for superheated steam and
+water hammer and vibration does not affect the operation of the trap. The
+disadvantage of this type of trap is that it has a low condensing capacity and will
+not operate at low pressures or with high backpressures.
+                                                                                        FIGURE 11
+                                                                                        Controlled Disc Trap
+                                                                                        Construction
+                                                                                        (Courtesy Armstrong
+                                                                                        Machine Works)
+
+
+
+
+Note that the impulse trap and the controlled disc trap are two examples of
+“Thermodynamic” type steam traps, because they utilize the velocity of the
+steam in their operation.
+
+Liquid Expansion
+
+The liquid expansion steam trap uses a thermostatic element or tube, which is
+filled with a special oil, to control the opening or closing of the trap discharge
+valve.
+
+Referring to Fig. 12, the operation of the trap is as follows. At the start-up of the
+system, the trap discharge valve is wide open, allowing a flow of air and
+condensate from the system. When hotter condensate or steam enters the trap,
+the liquid within the tube will expand and push the plunger along, closing the
+valve by means of the plunger rod. When the condensate cools, the tube will
+contract, the plunger will move back and open the valve, allowing the condensate
+to escape.
+
+The sealing bellows acts as a packless gland to prevent leakage of liquid from the
+tube. The trap is protected from the effects of water hammer or over-expansion,
+by the relief spring. The adjustment screw allows the trap to be adjusted to
+discharge the condensate, at a desired temperature.
+
+The advantages of this type of trap are that it can be used outside, as it will not
+freeze and they can be used with superheated steam.
+      162      A2 •Third Class • SI Units
+
+
+
+                        The disadvantages are that the tube is liable to corrode if the condensate contains
+                        corrosive substances. In order to get enough movement of the valve, the rod has
+                        to be quite long (about one meter in length).
+
+FIGURE 12
+Liquid Expansion
+Steam Trap
+                                     Chapter 5 • Steam Traps, Water Hammer, Insulation   163
+
+
+
+
+OBJECTIVE 3
+Explain the selection, sizing and capacity of steam traps and explain
+the factors that determine efficient trap operation.
+
+
+
+
+TRAP SELECTION
+
+
+Selecting the correct trap for a specific application is critical to ensure all
+condensate will be removed from the steam lines and the condensing vessels.
+The selection of the correct trap is dependent on a number of variables. These
+variables are:
+
+       •   Condensate capacity, under start-up conditions
+       •   Condensate capacity, under normal operating conditions
+       •   Condensate temperature the trap will have to handle
+       •   Steam header temperature
+       •   Pressure differential across the trap, under normal operating
+           conditions
+       •   The location of the trap, whether inside or outside a building where it
+           could freeze
+
+Trap Sizing
+
+In order to determine the correct size of the trap for an application, it is
+necessary to calculate the condensate load to be removed by the trap, per hour.
+In the case of a trap used to drain a steam main, the greatest rate of steam
+condensation will occur during the warming up period when the pipeline is being
+brought up to its operating temperature. After this temperature has been
+reached, the only condensation being produced will be by normal radiation losses
+from the pipe.
+
+If the warm-up is done automatically, the trap must be sized to handle the large
+amount of condensate produced during this warm-up period. However, if the
+initial heavy condensate load is manually removed by using low point drains, the
+trap only needs to be sized to handle the condensate produced by radiation
+losses occurring after the warm-up period, when the drains are shut.
+164   A2 •Third Class • SI Units
+
+
+
+               When choosing a trap for a particular service, it is usual to increase the calculated
+               condensate load in order to provide a safety factor. This is to ensure that the
+               trap will have sufficient capacity in the event that a change in operating
+               conditions, such as a drop in line pressure, occurs.
+
+               Trap Flow Calculations
+
+               Automatic Warm-Up
+
+
+               The warming-up load is calculated by means of the following formula:
+
+                                   0.494 M ( t 2 - t 1 )
+                        C =
+                                          L
+
+               Where:
+
+                        C = amount of condensate in kg
+                   0.494 = specific heat of steel pipe
+                        M = total mass of pipe in kg
+                        t2 = final temperature of pipe °C
+                        t1 = initial temperature of pipe °C
+                        L = latent heat of steam at final temperature kJ/kg
+
+               The warming-up load “C” is divided by the number of minutes required for the
+               warm-up and then multiplied by 60, to give the load in kg/h.
+
+               Example 1:
+
+               Find the warm-up load in kg/h in warming up 30 m of 203.2 mm, Schedule 40
+               steel pipe to a working pressure of 1350 kPa in a warm-up time of 10 minutes.
+               Initial temperature of the pipe is l0°C. Table 1 lists the dimensions and the mass
+               per meter of different sizes of steel pipe with varying wall thickness.
+                                    Chapter 5 • Steam Traps, Water Hammer, Insulation       165
+
+
+
+                                                                                  TABLE 1
+                                                                                  Dimensions and
+                                                                                  Masses of Steel Pipe
+
+
+
+
+Referring to Table 1, the upper figures in each square denote wall thickness in
+mm and the lower figures denote mass per meter, in kilograms.
+166   A2 •Third Class • SI Units
+
+
+
+               Solution:
+
+                                   0.494 M ( t 2 - t 1 )
+                        C =
+                                          L
+
+               Where:
+
+                        M = 42.20 kg/m x 30 m (Table 1)
+                        t2 = 193°C (Steam Tables) approx.
+                        t1 = l0°C (Given)
+                        L = 1967 kJ/kg approx. (Steam Tables)
+                                   0.494 × 1266 (193 - 10)
+                     ∴C =                                  = 58.18 kg
+                                            1967
+
+               In order to accomplish this warm up in 10 minutes, the condensate rate /h
+               would be:
+
+                                   60
+                        58.18 ×       = 349 kg/h (Ans.)
+                                   10
+
+               When choosing a trap for a particular service it is usual to increase the calculated
+               condensate load in order to provide a safety factor. This is to ensure that the
+               trap will have ample capacity in the event of a change in operating conditions
+               such as a drop in pressure in the line. In Example 1, the safety factor is not
+               necessary if the capacity of the trap chosen is such that it can discharge 349 kg/h.
+               at a warm up gauge pressure of just above 0 kPa. As the pressure rises in the
+               pipeline, the trap capacity will automatically increase. The 349 kg/h is the warm
+               up load and it is much greater than the load the trap will have to handle after the
+               system is up to operating temperature.
+
+               Manual Warm Up
+
+               In this case, as mentioned previously, the trap has only to handle the condensate
+               produced by radiation loss during the normal operation as the large amount of
+               condensate produced during the warm up is discharged by means of manually
+               opening the low point drains.
+
+               The amount of condensate produced by radiation can be determined from Table
+               2, which lists amounts for various pipe sizes.
+                                      Chapter 5 • Steam Traps, Water Hammer, Insulation         167
+
+
+
+                                                                                      TABLE 2
+                                                                                      Condensate Load
+
+
+
+
+Table 2 can be used to find the condensate load due to radiation for the pipeline
+in Example 1, which is 203 mm diameter size and operates at 1344 kPa (abs) or
+1241 kPa (gauge). Table 2 shows that the kilograms of condensate per hour for
+203 mm pipe at 1241 kPa are 0.98 kg for each metre of pipe. As the pipe is 30 m
+long, then the condensate load is:
+
+                       0.98 × 30 = 29.4 kg/h, at 1241 kPa
+
+If the trap is installed between the boiler and the end of the steam main, a safety
+factor of 2 should be allowed and the selected trap capacity would be:
+
+                         29.4 × 2 = 58.8 kg/h, at 1241 kPa
+
+If the trap is installed at the end of the main header, a safety factor of 3 should
+be allowed and the selected trap capacity would be:
+
+                         29.4 × 3 = 88.2 kg/h, at 1241 kPa
+168   A2 •Third Class • SI Units
+
+
+
+               The condensate load for normal radiation losses can be calculated by the
+               following formula, if a table, such as Table 2, is not available.
+
+                                   A U (t1 - t 2 ) E
+                        C =
+                                        L
+
+               Where:
+
+                        C = Condensate, in kg/h
+                        A = External area of pipe, in m2
+                        U = Heat loss from uninsulated pipe, kJ/m2/°C temp. difference/h
+                        t1 = Steam temperature °C
+                        t2 = Air temperature °C
+                        L = Latent heat of steam at operating pressure
+                        E = 1 - efficiency of insulation
+
+               Example 2:
+
+               Find the condensate load due to radiation in 30 m of 203.2 mm steel pipe,
+               operating at 1344 kPa (abs) and covered with 75% efficient insulation.
+
+               Given that U = 63.34 kJ/m2/°C and the ambient temperature is 21°C.
+
+               Solution:
+                                   A U (t1 - t 2 ) E
+                        C =
+                                        L
+               Where:
+
+                        A = 0.69 x 30 m2 (Table 2)
+                        U = 63.34 (Given)
+                        t1 = 193°C approx. (Steam Tables)
+                        t2 = 21°C (Given)
+                        E = 1.0 - 0.75 = 0.25 (Given)
+                        L = 1967 kJ/kg (Steam Tables)
+                                   0.69 × 30 × 63.34 (193 - 21) 0.25
+                    ∴C     =
+                                                1967
+                           = 28.66 kg/h (Ans.)
+
+               This amount must be increased by the appropriate safety factor of 2 or 3
+               depending upon the trap location as explained previously.
+                                      Chapter 5 • Steam Traps, Water Hammer, Insulation   169
+
+
+
+Trap Capacity
+
+The pressure differential of a trap is the difference in pressure between the
+pressure at the trap inlet and the pressure at the trap outlet. For example, if the
+trap is removing condensate from a main steam header operating at a pressure of
+690 kPa and if the trap is discharging against atmospheric pressure, then the
+pressure differential is 690 kPa. If, however, the same trap is discharging against
+a backpressure of 70 kPa, then the pressure differential is 620 kPa.
+
+The smaller the pressure differential between the trap inlet and outlet, the smaller
+is the trap capacity. The greater the pressure differential, the greater will be the
+trap capacity.
+
+Trap capacity also depends upon the size of the discharge orifice of the trap and
+the temperature of the condensate. The larger the discharge orifice, the greater
+will be the trap capacity and vice versa. The higher the temperature of the
+condensate, the smaller the capacity of the trap because the high temperature
+condensate will generate flash steam, which will tend to partially choke the
+discharge orifice.
+
+Steam Trap Efficiency
+
+The proper installation of a steam trap is important in order for it to operate
+efficiently.
+
+Some of the important considerations regarding trap installations are listed
+below:
+
+       •   The trap must be of the correct capacity and pressure rating, for the
+           job
+
+       •   The trap should be installed in an accessible location close to and
+           below the drip point
+
+       •   Check directional markings on the trap to make sure it is not installed
+           backwards
+
+       •   Unions and shut-off valves should be installed on either side of the
+           trap and in addition a strainer, test valve, and a bypass valve are
+           recommended, as shown in Fig. 13
+
+       •   Do not use piping smaller then the size of the trap connections
+
+       •   Inlet lines to the trap should be pitched towards the trap
+       170      A2 •Third Class • SI Units
+
+
+
+                                 •   If a group of traps drain into a common return header, a check valve
+                                     should be installed between each trap and the return header
+
+                                 •   Use self-draining traps on installations subject to freezing
+                                     temperatures
+
+                                 •   Have a separate trap for each piece of equipment, as short-circuiting
+                                     will occur if a single trap drains more than one unit
+
+FIGURE 13
+Piping for Inverted
+Open Float Steam Trap
+(Courtesy Crane Canada
+ Inc. McAvity Division)
+                                      Chapter 5 • Steam Traps, Water Hammer, Insulation   171
+
+
+
+
+OBJECTIVE 4
+Explain the procedures for commissioning, testing, and maintenance
+of steam traps
+
+
+
+
+STEAM TRAP COMMISSIONING
+
+
+The piping arrangement for the installation of an inverted open float steam trap
+is shown in Fig. 13. When commissioning a new steam trap, the following steps
+should be followed:
+
+       •   Blow the main steam header, at full line pressure, through the use of
+           low point drains to remove any rust, scale, etc
+
+       •   Make sure the globe valve on the bypass line and the trap inlet gate
+           valve are both closed
+
+       •   Remove the steam trap and install a pipe cap on the line below the
+           sediment separator
+
+       •   Fully open the trap inlet gate valve
+
+       •   Partially open the sediment separator blowoff valve until a good
+           volume of steam issues from the valve
+
+       •   Close the trap inlet gate valve
+
+       •   Remove the cap and blowoff valve on the sediment separator and
+           clean the internal screen
+
+       •   Put the screen in the sediment separator cap and reinstall
+
+       •   Reinstall the steam trap
+
+       •   Make sure the gate valve on the outlet line, is closed
+
+       •   Crack open the trap inlet gate valve, and allow condensate to fill the
+           trap
+
+       •   Open the outlet gate valve
+172   A2 •Third Class • SI Units
+
+
+
+               Testing
+
+               In order to determine whether or not a trap is working properly, it must be
+               tested. The most positive method of testing is to observe the discharge from the
+               trap by means of a test valve, as shown in Fig. 13. By opening the test valve and
+               observing the discharge, it can be seen whether the trap closes off tightly, blows
+               live steam, discharges continuously or does not discharge at all.
+
+               Other methods of testing are by determining:
+
+                       •   The temperature, before and after the trap, by the use of
+                           thermometers or pyrometers. If the trap is operating properly, the
+                           temperature on the exit will be cooler due to the condensing of the
+                           steam into water
+
+                       •   The pressure, before and after the trap, by means of pressure gauges
+
+                       •   The operation of the trap through the use of a listening device, such
+                           as a stethoscope
+
+               Maintenance
+
+               In addition to regular testing, traps should be dismantled, for inspection, at least
+               once a year. During this inspection, the following tasks should be completed:
+
+                       •   The trap body and operating parts should be examined for corrosion,
+                           erosion, mechanical wear, etc
+
+                       •   All internal parts should be cleaned and worn valves, seats, levers
+                           etc., should be replaced, as should cracked buckets, floats or bellows
+
+                       •   All gasket seating surfaces should be thoroughly cleaned and new
+                           gaskets used on reassembly
+
+               In addition to the inspection of the traps, all strainers should be cleaned and
+               inspected regularly. A record log or card should be kept for each trap showing
+               dates and details of inspection, repair and replacement.
+                                     Chapter 5 • Steam Traps, Water Hammer, Insulation   173
+
+
+
+
+ OBJECTIVE 5
+Explain and compare condensate-induced and flow-induced water
+hammer in steam and condensate lines. Explain the typical
+velocities, pressures and damage that can be created in
+steam/condensate lines due to water hammer.
+
+
+
+INTRODUCTION
+
+
+Water hammer is the term used to describe the pressure surges or banging noises
+that are created inside pipes carrying water, steam, or other liquids or liquid
+vapour mixtures.
+
+Condensate Induced Water Hammer
+When steam is introduced into a cold pipe, when a steam pipe is cooled
+suddenly, or when flow in a steam pipe is very slow and normal cooling occurs,
+the steam reverting to water forms condensate. If the condensate can be
+removed from the pipe as fast as it is being formed, there will not be any
+problem with water hammer occurring. However, there are not always drains
+located at all the points where condensate may form.
+
+Tests have been conducted in transparent piping, and observations indicate that
+water hammer occurs when a bubble of steam has become enclosed by cooler
+condensate. Steam in the bubble transfers heat to the surrounding water and
+then reverts to condensate. This rapid condensation leaves a low pressure void
+and condensate rushes in to fill the void. In other words, the steam bubble
+implodes with the result that the inrushing water from one side of the bubble, is
+met by inrushing water from the opposite side of the bubble. This causes a
+bang, or shock wave, generated by a collision of the masses in motion. Fig. 14
+illustrates the progressive collapse of a steam bubble.
+      174     A2 •Third Class • SI Units
+
+
+
+FIGURE 14
+Collapsing Steam
+Bubble
+
+
+
+
+                        Some of the factors that determine the magnitude of the shock are:
+
+                               •   The temperature differential between the steam and the cooler
+                                   condensate
+                               •   The diameter of the pipe
+                               •   The amount of condensate in the pipe
+
+                        Very cold water can cool steam quickly and reference to a steam table will
+                        indicate that vapour pressures could be lowered to almost zero absolute pressure.
+
+                        Higher steam pressures applied to the system serve to increase the pressure
+                        differential driving the water into the collapsing void, with greater ferocity.
+                        Shattered pipe fittings, broken mains or damaged equipment are visible evidence
+                        of the violent results of uncontrolled water hammer.
+
+                        Fig. 15 shows how a steam trap failure, or trying to bring on a steam main faster
+                        than the trap can remove the condensate, could cause water hammer to occur.
+
+FIGURE 15
+Ripples on Condensate
+Form into Collapsing
+Bubbles
+
+
+
+                        As shown in Fig. 15, steam entering from the left overruns the cold condensate.
+                        The steam can displace any air existing above the condensate so that if a bubble
+                        is formed, there is no air in the collapsing bubble to cushion the impact. As the
+                        velocity of the steam increases, it causes ripples to form on top of the water.
+                        These ripples come in contact with the top of the pipe and steam chambers are
+                        formed. For this reason, multiple shock waves are produced. In small piping,
+                        such as in a steam heating radiator, repeated banging is common. When the
+                        thermostat calls for steam to be admitted to the radiator, intense banging may
+                        begin. As steam progresses through the radiator, residual condensate is warmed
+                        and the banging becomes less violent.
+                                      Chapter 5 • Steam Traps, Water Hammer, Insulation   175
+
+
+Water hammer will also be produced if steam is admitted to a pipe, which
+contains some water or condensate. The steam on passing above the surface of
+the water will raise up behind it a mass of water and thus a pocket of steam will
+be formed. This steam will rapidly condense due to contact with the water and a
+vacuum will be formed in the pocket. The water rushing into this vacuum will
+produce condensate-induced water hammer.
+
+In the situation illustrated in Fig. 16, steam is flowing through the main line but
+the branch line is shut off and has filled with condensate up to the shut-off valve.
+In Fig. 16 (1), the drain valve located just before the branch line shut-off has
+been opened and condensate is draining from the branch line. Fig. 16 (2) and 16
+(3) show the steam flowing into the branch line as the condensate drains away.
+Fig. 16 (4) shows the steam beginning to displace the condensate in the upper
+portion of the shut-off valve and, in Fig. 16 (5), a pocket of steam has become
+trapped in the upper portion of the valve. This steam rapidly condenses,
+forming a vacuum into which the remaining condensate is driven with great
+force by the steam pressure behind it, as shown in Fig. 16 (6).
+
+This situation can result in the disastrous rupture of valves and fittings, and loss
+of lives. It must be stressed, therefore, that before admitting steam to any piping
+system, all water or condensate must be positively removed from all parts of the
+system. Traps, which are fitted to main lines, branch lines and separators for
+drainage purposes must be installed with bypass lines around them, which may
+be opened to ensure positive drainage. The force of the condensate rushing into
+the void caused by the collapsing steam pocket can cause a pressure surge in
+excess of 300 000 kPa.
+     176       A2 •Third Class • SI Units
+
+
+
+FIGURE 16
+Water Hammer
+
+
+
+
+                        Flow Induced Water Hammer
+
+                        When a valve is closed too quickly in a pipeline through which water is flowing,
+                        the immediate result is a decrease in the water velocity and an increase in
+                        pressure, at the valve. This increase in pressure may be sufficient to rupture the
+                        valve. If not, then a wave of pressure will travel back through the pipe to the
+                        reservoir or main and then back again to the closed valve. This cycle will repeat
+                        itself at regular intervals, producing a series of shocks within the pipe. The
+                        pressure pulsations will gradually decrease in magnitude due to the friction in the
+                        pipe but, when they are at their greatest, they may be enough to rupture fittings
+                        or valves.
+
+                        Another situation that can produce flow induced water hammer is the sudden
+                        stopping of a motor driven centrifugal pump due to a power interruption or "trip
+                        out.” When this happens, the water in the pump discharge line will stop and
+                        then reverse direction. Subsequent rapid closing of the check valve at the pump
+                        will cause water hammer.
+                                       Chapter 5 • Steam Traps, Water Hammer, Insulation   177
+
+
+Steam flow induced water hammer occurs when condensate builds up in the
+steam line until the flow of steam is so restricted that the steam will pick up a
+slug of condensate and carries it down the line. This slug of condensate is now
+traveling at the speed of the steam, which can be as high as several hundred
+km/hr., until it reaches a bend in the pipe or a closed valve. At this point, it will
+hit the bend in the pipe or the closed valve and stops suddenly, with disastrous
+results. The resulting pressure surge from this type of water hammer can be as
+high as several thousand kPa. Pressure surges from steam flow induced water
+hammer are not as high as the pressure surges from condensate-induced water
+hammer. Condensate induced water hammer can produce pressure surges 10 to
+100 times greater then those caused by steam flow induced water hammer.
+178   A2 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 6
+                Describe specific trap and condensate return arrangements that are
+                designed to prevent water hammer in steam and condensate lines.
+
+
+
+
+               TRAP ARRANGEMENTS
+
+
+               Water hammer in steam lines is normally caused by the accumulation of
+               condensate. The proper installation of traps to prevent water hammer includes
+               the following:
+
+                       •   Steam lines must be properly pitched toward a drip trap station. Drip
+                           trap stations must be installed ahead of any risers, expansion joints,
+                           bends, at the end of steam mains and every 90 to 150 metres along
+                           the steam piping
+
+                       •   Drip traps must be installed ahead of all stem regulator valves to
+                           prevent the accumulation of condensate when the valve is in the
+                           closed position
+
+                       •   Each drainage point must be equipped with a drip pocket, free flow
+                           drain valve, and a trap
+
+                       •   Gate valves in the lines must not be installed with their stems below
+                           the horizontal because the valve bonnets would act as pockets for the
+                           condensate to gather in
+
+                       •   “Y” strainers installed in steam lines should have the screen and dirt
+                           pocket mounted horizontally to prevent condensate from collecting
+                           in the screen area and being carried along in slugs, into the steam
+                           flow
+
+                       •   All equipment using a modulating steam regulator on the steam
+                           supply must provide gravity condensate drainage from the steam
+                           traps
+
+               Condensate Return Arrangements
+               Steam pockets, forming and imploding, is the major cause of water hammer, in
+               condensate lines. Frequently, the cause is a rise, or lift, in the discharge line from
+               a trap or a high-pressure trap discharging into a low temperature wet return line.
+               This lift is shown in Fig. 17.
+                                      Chapter 5 • Steam Traps, Water Hammer, Insulation         179
+
+
+The proper design of the trap and condensate return system is critical in
+preventing water hammer in a condensate system. The best way to avoid water
+hammer in a condensate return line is to have the traps drain into a gravity return
+line. Properly sized return lines allow condensate to flow along the bottom and
+flash steam to flow in the top of the pipe. The top portion also allows efficient
+air venting during start up.
+
+If a lift is used, then the most common type of trap used is the Inverted Bucket
+Trap as the open bucket design can handle moderate water hammer. If at all
+possible, avoid lifts in the trap discharge lines.
+
+                                                                                      FIGURE 17
+                                                                                      Trap Line Lift
+
+
+
+
+In some systems where the temperature from one condensate stream is much
+cooler than another stream, a small steam heat exchanger is used to heat up the
+cooler condensate. Fig. 18 illustrates a gravity drain system. The condensate
+drains into a condensate collection tank, which is vented to atmosphere via a
+loop seal. The condensate in the tank is pumped out to the return system.
+     180     A2 •Third Class • SI Units
+
+
+
+FIGURE 18
+Condensate Steam
+Heater
+                                      Chapter 5 • Steam Traps, Water Hammer, Insulation   181
+
+
+
+
+ OBJECTIVE 7
+State precautions that must be observed to prevent water hammer
+and describe a typical steam system start-up procedure that will
+prevent water hammer.
+
+
+
+
+PRECAUTIONS
+
+
+Before warming up a steam line, there are several precautions you should take to
+ensure that the line is completely drained of condensate.
+       • Make sure that the line is completely blocked in at both ends
+       • Slowly open each low point drain on the steam line. Be sure the drain
+          lines are free and clear of any blockage
+       • Check that each trap is in service
+       • Ensure all condensate has been drained from the pressurized side of
+         the steam supply valve
+Steam System Startup
+The following describes a typical startup of a steam system.
+       •   All low point drain valves must be opened wide. These are usually
+           located upstream of all the trap stations and the supply to steam
+           turbines inlet valves
+       •   Crack open the bypass around the main header steam admission
+           valve, if so equipped. You should hear steam entering the header
+       •   If a bypass is not installed, crack open the main header steam
+           admission valve
+       •   Check each low point drain for the presence of condensate
+       •   If there is not any condensate coming from the drains, increase the
+           opening of the main header steam admission bypass valve
+       •   Listen for the sounds of any water hammer taking place. If there is
+           any, reduce the flow of steam into the header
+       •   Close the low point drain valves when there is dry steam issuing from
+           them
+182   A2 •Third Class • SI Units
+
+
+
+                       •   Continue opening the main header steam admission bypass valve to
+                           pressurize the header
+                       •   Once the bypass is wide open and there is not any rise in steam
+                           header pressure, crack open the main header steam admission valve.
+                           Close the bypass valve
+                       •   Continue opening the main header valve, as the steam pressure rises
+                       • Check that each trap is working properly, to prevent an unexpected
+                         build-up of condensate in the steam line.
+                                       Chapter 5 • Steam Traps, Water Hammer, Insulation   183
+
+
+
+
+OBJECTIVE 8
+State the purposes of insulation for piping and process equipment
+and explain the properties required for a good insulating material.
+
+
+
+
+PURPOSES OF INSULATION
+
+
+Most power plant piping systems are used to convey substances that are at
+temperatures much higher than that of the surrounding air. Examples would
+include the main steam piping and feedwater piping. In order to reduce the
+amount of heat lost to the surrounding air from the hot substance, the piping is
+covered with insulation. The insulation not only retains the heat in the hot lines,
+but also prevents the temperature inside the power plant building from
+becoming uncomfortably high. In addition, insulation of hot pipelines will
+prevent injury to personnel due to contact with the bare surfaces of the pipe.
+
+In the case of piping that carries substances at a lower temperature than that of
+the surrounding air, insulating the piping will prevent sweating of the pipe and
+consequent dripping and corrosion.
+
+Insulating Material Properties
+
+A material, suitable for use as insulation, should have the following properties:
+
+        •   High insulating value
+        •   Long life
+        •   Vermin proof
+        •   Non-corrosive
+        •   Ability to retain its shape and insulating value, when wet
+        •   Ease of application and installation
+
+An insulating material may be defined as one that transmits heat poorly. It has
+been found that substances having a large number of microscopic air pockets
+dispersed throughout the material make the most efficient insulators. This is due
+to the extremely small air spaces restricting the formation of convection currents
+and that air, itself, is a poor conductor of heat.
+184   A2 •Third Class • SI Units
+
+
+
+               Thermal Conductivity
+
+               The coefficient of thermal conductivity (λ) of a material is a measure of the amount of
+               heat that will be transmitted through this material. Therefore, the lower the
+               value of “λ” for a material, the better will be its insulating ability.
+
+               Heat energy always flows from a higher to a lower temperature level. The heat
+               energy is transmitted from the hot to the cold zone by impact between adjacent
+               molecules and convection currents, so that a continuous flow of energy occurs as
+               long as a temperature gradient exists.
+
+               It has been found by experiments that the quantity of heat transmitted, per unit
+               of time, by conduction is directly proportional to the cross-sectional area of a
+               body and the temperature gradient, and is inversely proportional to the length of
+               the path. Thus, heat transmission by conduction through a body, can be
+               expressed as a formula:
+
+                                   λ A t ΔT
+                       Q =
+                                       d
+
+               Where
+
+                       Q = heat transferred, in joules
+                       λ = thermal conductivity or coefficient of heat transfer in
+                                J× m           W
+                              2
+                                         or
+                            m × s × °C       m × °C
+                       A = cross sectional area of path, in m2
+                        t = time, in seconds
+                      ΔT = temperature difference between surfaces, in °C
+                        d = thickness of layer, in m
+
+               Q may be expressed as Q= W/m2° c/cm as this formula shows the area and the
+               distance of the heat path. Most insulation has “λ” values between 0.004 and
+               0.012 W/m°C. The “λ” value for any one material will vary according to the
+               temperature to which it is exposed. For example, a material having a “λ” value
+               of 0.004 at 150°C may have a “λ” value of 0.008 at 500°C.
+                                      Chapter 5 • Steam Traps, Water Hammer, Insulation   185
+
+
+
+
+ OBJECTIVE 9
+Identify the most common industrial insulating materials, describe
+the composition and characteristics of each, and explain in what
+service each would be used.
+
+
+
+
+PIPE INSULATION MATERIALS
+
+
+Calcium Silicate
+
+Calcium silicate is a granular insulation made of lime and silica, reinforced with
+organic and inorganic fibers and molded into rigid forms. Service temperature
+range covered is 38°C to 650°C. Its flexibility strength is good. Calcium silicate
+is water absorbent, but it can be dried out without deterioration. The material is
+noncombustible and is used primarily on hot piping and surfaces. Metal
+jacketing is field applied. Its “λ” value is 0.055, at 93.3°C.
+
+Glass Fiber
+
+This is glass that has been processed into fibers and then formed into pipe
+covering sections, which are suitable for temperatures up to 454°C. It is
+noncombustible and is water absorbent. Its “λ” value is 0.032, at 23.9°C.
+
+Mineral Fiber (Rock And Slag Wool)
+
+Rock and/or slag fibers are bonded together with a heat resistant binder to
+produce mineral fiber or wool available in loose blanket, board, pipe insulation,
+and molded shapes. Upper temperature limit can reach 1040°C. The material
+has a practically neutral pH, is noncombustible, and has good sound control
+qualities. Its “λ” value is 0.040, at 93.3°C.
+
+Expanded Silica, Or Perlite
+
+Perlite is made from an inert siliceous volcanic rock, combined with water.
+Heating, causing the water to vaporize and its volume to expand, expands the
+rock. This creates a cellular structure of minute air cells surrounded by vitrified
+product. Added binders resist moisture penetration and inorganic fibers
+reinforce the structure. The material has low shrinkage and high resistance to
+corrosion. Perlite is noncombustible and operates in the intermediate and high
+temperature ranges. The product is available in rigid pre-formed shapes and
+blocks. Its “λ” value is 0.069, at 93.3°C.
+186   A2 •Third Class • SI Units
+
+
+
+               Elastomeric
+
+               Foamed resins, combined with elastomers, produce a flexible cellular material. It
+               is available in pre-formed shapes and sheets. Elastomeric insulations possess
+               good cutting characteristics and low water and vapor permeability. The upper
+               temperature limit is 104ºC. Elastomeric insulation is cost efficient for low
+               temperature applications with no jacketing necessary. Resiliency is high.
+               Consideration should be made for fire retardancy of the material. Its “λ” value is
+               0.040, at 23.9°C.
+
+               Foamed Plastic
+
+               Insulation produced from foaming plastic resins creates predominately closed-
+               cellular rigid materials. "λ" values decline after initial use as the gas trapped
+               within the cellular structure is eventually replaced by air. Foamed plastics are
+               light weight with excellent moisture resistance and cutting characteristics. The
+               chemical content varies with each manufacturer. It is available in pre-formed
+               shapes and boards. Foamed plastics are generally used in the low and lower
+               intermediate service temperature range, -183°C to 150°C. Consideration should
+               be made for fire retardancy of the material. Its “λ” value is 0.037, at 10°C.
+
+               Refractory Fiber
+
+               Refractory fiber insulations are mineral or ceramic fibers, including alumina and
+               silica, bound with extremely high temperature binders. The material is
+               manufactured in blanket or rigid form. Thermal shock resistance is high.
+               Temperature limits reach 1650°C. The material is noncombustible. Its “λ” value
+               is 0.123, at 538°C.
+
+               Insulating Cement
+
+               Insulating and finishing cements are a mixture of various insulating fibers and
+               binders with water and cement, to form a soft plastic mass for application on
+               irregular surfaces. Insulation values are moderate. Cements may be applied to
+               high temperature surfaces. Temperature limits reach 1038°C. Finishing
+               cements, or one-coat cements, are used in the lower intermediate range and as a
+               finish to other insulation applications. Its “λ” value is 0.252, at 316°C.
+
+               Magnesia (85%)
+
+               This material is composed of magnesium carbonate with asbestos fiber. It is
+               available in molded form for pipe covering and is also supplied in powdered
+               form to be mixed with water to form an insulating cement, which is used to
+               cover pipe fittings. Magnesia pipe covering is suitable for service up to 320°C
+               with “λ” values from 0.35 to 0.42.
+                                       Chapter 5 • Steam Traps, Water Hammer, Insulation          187
+
+
+
+Reflective Metal Insulation
+
+This is a fairly new type of insulation constructed of metal reflective sheets of
+stainless steel, spaced and baffled to form isolated air chambers around the
+piping. The highly polished reflective sheets reflect the heat and prevent loss due
+to radiation, yet absorbs little heat by conduction. This is used for temperatures
+above 1040°C, with “λ” values from 0.53 to 0.66.
+
+Pipe Insulation Types
+
+Piping insulation is normally fabricated in half-cylindrical sections for fitting over
+the pipe. It is held together by metal wire or bands, and then covered with sheet
+metal, aluminum or galvanized steel.
+
+Some typical examples of pipe insulating sections are shown in Fig. 19. Fig.19
+(A) shows insulation for small diameter pipe. It is split along its length and
+opens up to fit over the pipe. Fig.19 (B) and (C) show the half-cylindrical
+sections of insulation for various larger size pipes.
+                                                                                         FIGURE 19
+                                                                                         Molded Pipe Insulation
+
+
+
+
+                A                            B                       C
+       188      A2 •Third Class • SI Units
+
+
+
+
+                          OBJECTIVE 10
+                          Describe common methods for applying insulation to piping and
+                          equipment, including wrap and clad, blanket, insulated covers and
+                          boxes. Explain the care of insulation and cladding and the
+                          importance of maintaining good condition.
+
+
+
+                         WRAP AND CLAD
+
+                         Sectional pipe covering is assembled over the pipe and bound with wire or light
+                         metal bands. A light canvas or linen covering may be pasted down, cut to the
+                         correct size and then painted. Paint provides a vapor barrier, protecting the pipe
+                         from corrosion and the insulation from getting wet, as wet insulation loses its
+                         insulation value. This insulation is covered with aluminum or stainless steel, the
+                         two types of metal cladding used in industry today. Cladding gives additional
+                         protection against mechanical damage and weather elements. This type of
+                         insulation is used on long lengths of pipe where there are no fittings or flanges.
+
+                         The environment determines whether to use aluminum or stainless steel
+                         cladding. If metal cladding is used in a chemical installation where there are
+                         caustic lines, the insulation is covered or wrapped with stainless steel. This is
+                         done to prevent damage to the covering in the event of a leak or spill.
+
+                         Molded Insulation
+
+                         Molded insulation is available for standard size fittings. Figs. 20 and 21 illustrate
+                         the molded form used for piping and piping fittings.
+
+FIGURE 20
+Installing Piping
+Insulation
+
+
+
+
+                         © Power. William O'Keefe. This material has been copied under license from
+                         CANCOPY. Resale or further copying of this material is strictly prohibited.
+                                     Chapter 5 • Steam Traps, Water Hammer, Insulation        189
+
+
+
+                                                                                     FIGURE 21
+                                                                                     Pipe Elbow Insulation
+
+
+
+
+© Power. William O'Keefe. This material has been copied under license from
+CANCOPY. Resale or further copying of this material is strictly prohibited.
+
+Insulated Blankets
+
+Insulating blankets are used in various applications. They are easy to install and
+remove for maintenance. They are very convenient for use with expansion
+joints, valves, steam traps and other odd shaped vessels, and they can be used in
+high temperature applications.
+
+Insulated Covers
+
+Insulated covers are used for odd size or shaped fittings, such as a valve, as
+shown in Fig. 22.
+
+                                                                                     FIGURE 22
+                                                                                     Insulated Cover
+
+
+
+
+© Power. William O'Keefe. This material has been copied under license from
+CANCOPY. Resale or further copying of this material is strictly prohibited.
+      190       A2 •Third Class • SI Units
+
+
+
+                         Insulated Boxes
+
+                         Insulated boxes are used to cover valves, flanges, steam traps and condensate
+                         return stations.
+
+                         Insulation Maintenance
+
+                         The following are key points that will help to maintain the integrity and
+                         maximize the life of insulation:
+
+                                 •   It must not get wet, as wet insulation loses its insulating ability
+
+                                 •   The insulation should not be cracked or broken, as this will greatly
+                                     reduce its effectiveness
+
+                                 •   The cladding must not be removed from the insulation, as the
+                                     cladding holds the insulation in place, thereby protecting it from
+                                     damage
+
+                                 •   Do not walk on the pipe and equipment, as this will damage the
+                                     insulation
+
+                                 •   Be sure that all insulated boxes, covers and blankets are in place
+
+                                 •   Be sure that any damaged insulation is replaced as soon as possible;
+                                     this prevents the loss of heat and allows moisture in to promote
+                                     corrosion to the piping
+
+                                 •   Replace any missing insulation as soon as possible as personnel
+                                     working in the area could be burned from the hot process fluids in
+                                     the piping
+
+FIGURE 23
+Insulated Piping
+Systems
+(Courtesy of Owens
+Corning)
+

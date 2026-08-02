@@ -1,0 +1,430 @@
+                                                                          4th Class • Part A2
+
+                                                          CHAPTER 47
+
+
+                     Welding Methods & Inspection
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe oxyacetylene welding and electric arc welding and the applications of each.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe metal arc and brazing welding processes.
+
+    2. Discuss commonly used methods of weld inspection and testing.
+
+
+
+
+                                                                                                93
+                                                        Unit 10 • Chapter 47 • Welding Methods & Inspection
+94
+
+
+     INTRODUCTION
+     Welding consists of joining two or more pieces of metal by the application of heat and sometimes pressure.
+     In arc welding, the heat comes from an electric arc and no pressure is employed to fuse the metal parts. Often
+     the heat from the arc is used to melt and fuse the parts together without adding extra metal. In most
+     applications of arc welding, however, molten metal is added to the joint and usually this joint is specially
+     prepared to receive such metal.
+     Since welding is a joining process, the student should first have knowledge of joints themselves - what they
+     look like, what they are called, how they are prepared and what their uses are - and be familiar with the
+     language used in the welding industry.
+
+
+
+
+                                               Fourth Class • Part A2
+Unit 10 • Chapter 47 • Welding Methods & Inspection                                                                  95
+
+
+
+  O BJECTIVE 1
+    Describe metal arc and brazing welding processes.
+
+
+
+
+METAL ARC WELDING PROCESS
+Arc welding is a fusion welding process wherein the pieces of metal are joined together by means of an
+electric arc. The heat is obtained from an electric arc formed between the base metal and an electrode. The
+temperature produced by the arc ranges from 3000°C to 8300°C, resulting in a molten pool forming on the
+work at the arc location. By manipulation of the electrode, the molten pool is made to travel along the joint
+as desired.
+
+Shielded Metal Arc Welding
+The covered metal electrode (filler rod) melts and carries metal across the arc from the electrode to the
+work. Very small globules are deposited in the molten pool on the work. The electrode is consumed and the
+metal is deposited at a rate dependent on the value of the current. In metal arc welding, the weld is shielded
+from the atmosphere during welding by the decomposition of the electrode covering. A shielded metal arc
+weld being produced is illustrated in Figure 1.
+
+Figure 1             Shielded Metal Arc Welding
+
+
+
+
+     (a) Basic Shield Metal Arc Welding Circuit            (b) Shielded Metal Arc Welding Process
+
+This method of welding has a wide application for high-speed welding on thin sections. It is used in the
+fabrication of steel barrels and tanks, and also for welding pipe and pressure vessels. The procedure is adaptable
+for welding of sections in flat, vertical, or overhead positions.
+
+Arc Welding Equipment
+Either alternating or direct current may be used for arc welding, depending on the type of electrodes. The
+most satisfactory source of direct power is a portable motor-generator set. The generator is of the variable
+voltage type, which adjusts its voltage to the arc demands.
+Alternating current is supplied from single-phase transformers, either with variable voltage taps or with a
+variable inductance in each arc circuit to obtain desired current values.
+Another source of power is the rectifier, which can convert AC into DC. Figure 2 shows a simplified diagram
+of an arc welding circuit. The electric current passes through the metal being welded and then returns to the
+welding power source through another cable, thus completing the circuit.
+
+
+
+
+                                            Fourth Class • Part A2
+                                                           Unit 10 • Chapter 47 • Welding Methods & Inspection
+96
+
+
+     Figure 2                Arc Welding Circuit
+
+
+
+
+     Electrodes
+     Carbon electrodes, bare wire, and covered electrodes with a covering principally of combustible materials,
+     generally require direct current. Covered electrodes with a covering principally of minerals are, in general,
+     satisfactory for direct or alternating current.
+     The combustible electrode type gives protection to the arc largely by producing a gaseous envelope around
+     the arc which excludes oxygen and nitrogen. The mineral-coated types give protection by forming a slag coat
+     on the individual globules of metal as they are transferred through the arc, thus providing a heavy slag layer
+     over the weld metal pool. In other words, the slag acts as insulation against the air while cooling takes place.
+     The coverings of electrodes also aid in stabilizing the arc, and to a very large degree, determine the welding
+     characteristics of the electrode.
+     The American Welding Society has developed specifications and identification numbers for shielded metal
+     arc hand held welding rods as shown in Figure 3.
+
+     Figure 3          Covered Electrode Identification
+
+
+
+
+     Examination of an electrode will reveal a four figure number preceded by the letter E, painted on the
+     covering. The E indicates that the rod is suitable for electric welding. The first two digits give the minimum
+     tensile strength of the weld bead if the weld is soundly performed. Multiply these two digits by 1000 to get
+     this figure in pounds per square inch. Note that 1 psi = 6.895 kPa. The third digit gives the weld position or
+     positions the rod may be used in.
+             1 = All positions
+             2 = Flat horizontal fillet
+             3 = Flat only
+             4 = Down hand only
+
+
+
+                                                   Fourth Class • Part A2
+Unit 10 • Chapter 47 • Welding Methods & Inspection                                                               97
+
+
+The fourth or last digit may be numbered from 0 to 8, and is a guide to the rod’s characteristics.
+        0 = Reverse polarity DC. Deep penetration possible.
+        1 = Reverse polarity DC or AC. Deep penetration.
+        2 = Any polarity DC or AC. Medium penetration possible.
+        3 = Straight polarity DC or AC. Shallow penetration.
+        4 = Any polarity DC or AC. Medium penetration.
+        5 = Reverse polarity DC. Medium penetration.
+        8 = Reverse polarity DC or AC. Shallow penetration.
+The above are the “last digits” in common use today.
+For example, consider an electrode having the identifying number E-7014. This is a general purpose rod
+that is suitable for thin metal welding. It must NEVER be used for dynamically loaded structures or pressure
+vessel construction. This is the rod most handymen or learners find easy to handle and is often nicknamed a
+“High Heat—Low Talent” rod. This rod may be used with AC or any polarity of DC power.
+
+Electric Arc Welding Machines
+Most electric welding machines used for vessel or pipeline construction are direct current generators,
+powered by an AC electric motor or a gasoline engine. The current from a DC machine flows in one direction
+only and results in good control of the welding process. For this reason, DC machines are usually preferred
+to AC machines for quality work.
+Conventional current flow states that the current flows from positive to negative. Assuming this, if the
+electrode holder is connected to the negative lead, a situation described as straight polarity is created. This
+is shown in Figure 4.
+
+Figure 4          Straight Polarity
+
+
+
+
+If the electrode holder is connected to the positive lead and the ground lead is on the negative side of the
+machine, then reverse polarity is created. This is shown in Figure 5.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                        Unit 10 • Chapter 47 • Welding Methods & Inspection
+98
+
+
+     Figure 5          Reverse Polarity
+
+
+
+
+     Low voltage and high amperage are required for welding. Whether straight or reverse polarity is used, de-
+     pends upon the type of welding job being done and the electrode being used. With straight polarity, most
+     of the heat is concentrated in the work and it is hotter than the electrode. This is favored where large heavy
+     deposits are to be made. On the other hand, with reverse polarity, less heat is produced at the work and
+     more heat at the electrode. This would be preferred when doing overhead welding, where the filler metal
+     from the electrode must be quickly solidified to prevent it falling away from the work.
+
+     Submerged Arc Welding Process
+     This is a method of welding electrically beneath a protective layer of granular and molten mineral material.
+     Submerged arc welding produces seams which are neat and uniform in appearance otherwise impossible to
+     imitate by hand electric welding.
+     Submerged arc welding is a machine electric welding process, where the welding zone is shielded by a blan-
+     ket of granular, fusible material on the work. The fusible shielding material is known as the melt, flux, or
+     welding composition. The term flux is the most common one used, although the fusible material serves other
+     purposes.
+     During submerged arc welding, the arc is not visible to the welder, since it takes place below the flux. The
+     electrode is not in actual contact with the work piece, the current being carried across the gap through the
+     flux. Very little gas or fumes rise from the weld.
+     This type of welding can be performed manually, but the process is normally automatic. The finely crushed
+     mineral composition flux is the secret of good submerged arc welding. Starting the arc may be accomplished
+     in several ways. One way is to put a piece of steel wool between the electrode and the work-piece before
+     switching on the electrical power.
+     The submerged arc welding process is shown schematically in Figure 6. As seen in the sketch, granular flux is
+     deposited on the unwelded seam ahead of the consumable solid electrode. The arc is struck underneath the
+     flux which, although a nonconductor when cold, becomes highly conductive when molten at about 1310°C.
+     This forms a path for the current and the generated heat keeps the flux molten. The welding operation takes
+     place beneath the flux without sparks, spatter, smoke, or flash; thus protective shields or helmets are not
+     needed.
+
+
+
+
+                                               Fourth Class • Part A2
+Unit 10 • Chapter 47 • Welding Methods & Inspection                                                                 99
+
+
+Figure 6          Submerged Arc Welding Process (Granular Flux Shielding)
+
+
+
+
+GMAW Welding Process
+Gas metal arc welding (GMAW), sometimes referred to by its subtype, metal inert gas (MIG) welding, is a
+semi-automatic or automatic arc welding process in which a continuous and consumable wire electrode and
+a shielding gas are fed through a welding gun. A constant voltage, direct current power source is most com-
+monly used with GMAW, but constant current systems, as well as alternating current, can be used.
+There are four primary methods of metal transfer in GMAW, called globular, short-circuiting, spray, and
+pulsed-spray, each of which has distinct properties and corresponding advantages and limitations.
+Originally developed for welding aluminum and other non-ferrous materials in the 1940s, GMAW was soon
+applied to steels because it allowed for lower welding time compared to other welding processes. The cost
+of inert gas limited its use in steels until several years later, when the use of semi-inert gases such as carbon
+dioxide became common.
+GMAW is used in industries such as the automobile industry, where it is preferred for its versatility and
+speed. Unlike welding processes that do not employ a shielding gas, such as shielded metal arc welding, it is
+rarely used outdoors or in other areas of air volatility.
+
+GTAW Welding Process
+Gas tungsten arc welding (GTAW), also known as tungsten inert gas (TIG) welding, is an arc welding process
+that uses a non-consumable tungsten electrode to produce the weld. The weld area is protected from
+atmospheric contamination by a shielding gas, usually an inert gas such as argon. A filler metal is normally
+used, though some welds, known as autogenous welds, do not require it. A constant-current welding power
+supply produces energy which is conducted across the arc through a column of highly ionized gas and metal
+vapors known as plasma.
+GTAW is most often used to weld thin sections of stainless steel and light metals such as aluminum,
+magnesium, and copper alloys. This process grants the operator greater control over the weld than competing
+procedures such as shielded metal and gas metal arc welding, thus allowing for stronger and higher quality
+welds. However, GTAW is comparatively more complex and diﬃcult to master, and it is significantly slower
+than most other welding techniques. Gas tungsten arc welding is shown in Figure 8.
+The molten flux, which is lighter than the weld metal, rises to the surface of the weld and solidifies as a
+glass-like covering for the weld bead. It protects the weld from oxidation, slowing its rate of cooling, and
+producing a smooth, well shaped bead. The cold flux is readily removable, sometimes popping oﬀ the bead
+spontaneously. Excess unmelted flux can be salvaged and reused after proper processing.
+Both DC and AC are used and the machines may be of either the conventional drooping voltage character-
+istics or constant potential type. There are advantages to the use of each of these types of current supply,
+dependent upon the application.
+
+
+
+                                           Fourth Class • Part A2
+                                                          Unit 10 • Chapter 47 • Welding Methods & Inspection
+100
+
+      With constant potential, the arc length is self-adjusting. With a machine with drooping characteristics, a
+      voltage sensitive relay adjusts the wire feed to maintain the desired arc voltage. Two electrodes may be
+      used in series or parallel and two or more heads with separate power supplies for each. Currents as high as
+      4000 amperes may be used, although normally they will not exceed 2000 amperes.
+
+
+      BRAZE WELDING
+      In the previously described metal arc processes, the metal pieces to be welded (the base metal) were brought
+      to a molten state and fused together with metal from the filler rod or electrode. Both these methods are
+      forms of fusion welding.
+      With braze welding (Figure 9), which is not a form of fusion welding, the base metal is not fused but is heated,
+      by means of an oxyacetylene torch, to a tinning temperature (dull red color) above 450°C, and a bronze filler
+      rod is then applied. The bronze melts and flows smoothly and evenly over the entire weld area. At its liquid
+      temperature, the molten filler metal and flux interact with a thin layer of the base metal, cooling to form an
+      exceptionally strong, sealed joint due to grain structure interaction. The brazed joint becomes a sandwich
+      of diﬀerent layers, each metallurgically linked to the adjacent layers. Common brazements are about 1/3 as
+      strong as the materials they join because the metals partially dissolve each other at the interface and usually
+      the grain structure and joint alloy is uncontrolled. To create high-strength brazes, sometimes a brazement
+      can be annealed, or cooled at a controlled rate, so that the joint’s grain structure and alloying is controlled.
+      Braze welding is used extensively in the repair of cast iron and malleable iron parts.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 10 • Chapter 47 • Welding Methods & Inspection                                                               101
+
+
+
+  O BJECTIVE 2
+    Discuss commonly used methods of weld inspection and testing.
+
+
+
+
+WELD FAULTS
+Faults in welding may range from faulty metallurgical characteristics to such physical imperfections as:
+     • Cracks
+     • Porosity
+     • Slag inclusions
+     • Lack of fusion
+     • Undercutting
+     • Lack of penetration
+     • Dimensional defects
+The importance of weld defects, however, both as to type and quality, is relative to the type of weld and the
+service required. An imperfection, harmful in one joint, need not be so in a diﬀerent joint which may have
+diﬀerent loading or stress.
+The service conditions must be known before a suitable welding inspection method can be chosen. For
+example, in nuclear power plant pressure vessel construction, the maximum in weld quality is essential.
+The Power Engineer will meet welding inspectors on power plant or field construction sites. The welding
+inspector may be a representative of the manufacturer, purchaser, or a government agency such as the
+provincial Boilers Branch.
+
+
+NON-DESTRUCTIVE METHODS FOR TESTING WELDS
+Various methods of non-destructive testing for welds are employed. These types of inspection include the
+following:
+     • Visual
+     • Liquid dye penetrant
+     • Radiographic
+     • Ultrasonic
+
+Visual Inspection
+Visual inspection is of great importance because it constitutes the principal basis of acceptance for many
+types of weldments. It is the most extensively used method of inspection because it is easy to apply, is quick,
+is relatively inexpensive, and gives very important information with regard to the welds and general confor-
+mity of the weldment to specification requirements.
+This type of inspection usually begins prior to fabrication and includes drawings, specifications, welding
+procedures, and materials. Such defects as laminations, scabs, seams, scale, or other harmful surface
+conditions may be detected prior to use. After the parts are assembled for welding, the inspector can note
+incorrect root openings, improper edge preparation and alignment, and other features of joint preparation
+that may aﬀect the quality of the finished welded joint.
+Visual inspection is also used to check details of the work while welding is in progress, and also items in-
+volved in the welding procedure. To complete the visual inspection cycle, inspection before and during weld-
+ing must be followed by inspection after welding. It can be readily applied at all stages of production and has
+no equal in avoiding errors and detecting faults while they are still easily rectified.
+
+
+                                           Fourth Class • Part A2
+                                                           Unit 10 • Chapter 47 • Welding Methods & Inspection
+102
+
+
+      Liquid Dye Penetrant Inspection
+      Liquid dye penetrant inspection consists of the following methods:
+           • Fluorescent
+           • Dye
+      Fluorescent Penetrant
+      The fluorescent penetrant principle of determining weld defects that extend to the surface is often used to
+      examine nonmagnetic and magnetic materials. The process employs a penetrating fluid which is fluorescent
+      under “black” or near ultraviolet light. This fluid is applied to the surface being checked and, after allowing a
+      short time for absorption into the flaw, the surplus fluid is wiped or washed oﬀ. “Black” light is then beamed
+      on the treated area, which reveals the defect by means of the fluorescent material absorbed in the flaw.
+      Detection of leaks by fluorescent penetrant through welded joints in tanks and containers is very eﬀective
+      and widely used. The operator applies the penetrant on one side of the weld and, after a suitable time, the
+      penetrant travels through any leak passages which are revealed by scanning the opposite side under black
+      light.
+      In addition to the normal detection of cracks and leaks, this method is particularly suited to revealing micro
+      cracks in welds and has also been used in lieu of linear tightness tests and in the inspection of welds made in
+      attaching corrosion resistant linings to vessel walls.
+
+      Dye Penetrant
+      Dye penetrant inspection is a simplified version of the fluorescent penetrant method. It too is a mechanical
+      detection method for locating defects that extend to the surface. It indicates surface discontinuities or
+      openings on metal parts as bright red lines or dots on a white background.
+      It requires an absolute minimum of equipment:
+           • Three bottles or cans of non-corrosive liquids (the dye penetrant, the solvent and the
+             developer compound)
+           • Three brushes
+      Briefly, the process consists of the following:
+          1. The surface to be inspected is thoroughly cleaned.
+          2. A low viscosity fluid containing a red dye is applied to the surface by brushing, spraying, or dipping.
+             An interval of five to fifteen minutes permits the penetrant to soak into surface imperfections. The
+             penetrant travels easily by capillary action.
+          3. At the end of the penetration time, the excess penetrant is removed from the surface by washing
+             with the solvent, followed immediately by a thorough water rinse.
+          4. The surface is then dried and a developer compound is applied in an even, fine spray with a paint
+             spray gun.
+          5. The developer will then draw, by capillary attraction, the red penetrant from any hidden flaws, re-
+             vealing such flaws by the “bleedout” of the red dye against the white background of the developer.
+      In some welded tanks, large pipelines, and other similar objects, Dye Penetrant Testing can be used for
+      locating porosity or other defects and leaks by applying the penetrant on one side and the developer on the
+      other (similar to fluorescent penetrant leak detection). If porosity or cracks extend through the weld, the
+      developer will pull the penetrant through such defects to reveal the flaw. In other words, the red penetrant
+      will show up on the side opposite to that on which it was originally applied.
+
+      Radiographic Inspection
+      Radiography is a nondestructive test method that shows defects in the interiors of welds that would not be
+      visible to the eye.
+      This inspection method makes use of the ability of short wavelength radiations, such as x-rays or gamma
+      rays, to penetrate the weld. The rays penetrate objects opaque to ordinary light, and like ordinary light,
+      can aﬀect sensitized photographic paper. Therefore, if a source of such radiation is placed on one side of
+      the welded joint, and a sensitized photographic paper is placed on the other side, it will be aﬀected by the
+      radiation coming through the plate and the weld. A certain amount of the radiation is absorbed by the metal
+
+
+                                                  Fourth Class • Part A2
+Unit 10 • Chapter 47 • Welding Methods & Inspection                                                                 103
+
+
+and this amount depends on the thickness and the type of metal. If there are any cracks, porosity, or light slag
+inclusion in the weld, more light will come through at that point and the film will be darker as a result of this
+extra light. Thus, an image or shadow of the defect is revealed on the film.
+When using gamma rays for radiography, a radioactive material such as radium or cobalt is used. The gamma
+rays emitted by this material pass through the weld metal and register on a film located on the opposite side
+of the weld and any defects in the weld will be evident.
+To control the quality and reliability of the test, strips of metal called penetrameters are used during the
+radiographic inspection of a weld. These are made of the same materials as the welded parts. Usually, sev-
+eral small holes are drilled in the penetrameter and it is placed adjacent to the weld. When the radiographic
+“picture” of the weld is taken, the outline of the penetrameter will be visible on the film and this will give an
+indication of the sensitivity and clarity of the radiograph.
+
+Ultrasonic Inspection
+Ultrasonic inspection is a nondestructive method of detecting defects in welds. High frequency vibrations
+are more sensitive to fine cracks and defects than the other common inspection methods such as x-rays. The
+frequencies cannot be heard by the human ear, hence the word, ultrasonic. The sound waves or vibrations
+are directed into the metal to be tested, and are reflected back and measured. The wave signal is visible on
+a small screen to the operator guiding the hand held instrument over the weld. Ultrasonic inspection may
+be used to detect flaws in all types of welded joints such as nozzles, manholes, and tubeplates to shell. Ul-
+trasonic inspections may be carried out on boilers, pressure vessels, and piping systems which are in service
+during the inspection.
+Rules for the uses of radiographic and ultrasonic inspections are covered in the ASME Code, Section 1, Power
+Boilers.
+Figure 7 illustrates weld defects detected by the various non-destructive inspection methods.
+
+Figure 7          Weld Faults
+
+
+
+
+                                           Fourth Class • Part A2
+

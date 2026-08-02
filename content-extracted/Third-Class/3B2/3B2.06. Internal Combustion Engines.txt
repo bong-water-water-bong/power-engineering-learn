@@ -1,0 +1,1461 @@
+Part B2                               CHAPTER 6
+
+           Internal Combustion
+                       Engines
+
+
+    Here is what you will be able to do when you complete each objective:
+
+       1. Explain the principles of spark ignition and compression ignition; describe the
+          operating cycles for two-stroke and four-stroke designs.
+
+       2. Identify and state the purpose of the major mechanical components of an
+          internal combustion engine.
+
+       3. Describe carburetor, fuel injection, battery ignition, and magneto ignition
+          systems for a spark ignition engine.
+
+       4. Describe individual pump, distributor, and common rail fuel injection systems
+          for a diesel engine.
+
+       5. Explain the purpose and describe the operation of superchargers and
+          turbochargers.
+
+       6. Describe and explain the operation of a typical cooling system for an industrial
+          ICE.
+
+       7. Describe and explain the operation of a typical lubrication system for an
+          industrial ICE.
+
+       8. Describe engine-starting devices/systems for diesel and gas engines.
+
+       9. Explain the monitoring, protection and control devices on a large industrial
+          diesel or gas engine, including shutdowns and governing.
+
+       10. Explain a typical start-up procedure for a large industrial diesel engine, plus
+           the routine monitoring requirements of a running engine.
+                                                                            191
+                                                  Chapter 6 • Internal Combustion Engines   193
+
+
+
+ OBJECTIVE 1
+Explain the principles of spark ignition and compression ignition;
+describe the operating cycles for two-stroke and four-stroke designs.
+
+
+
+
+CLASSIFICATION OF INTERNAL COMBUSTION ENGINES
+
+
+Internal combustion engines may be divided into general groups according to:
+the type of fuel used, the method of ignition, and the number of strokes that
+constitute a working cycle. The three major types of fuels used are gasoline,
+gaseous fuels, and fuel oils.
+
+The fuel, gasoline, is in liquid form and is vaporized by being drawn through fine
+jets by the powerful suction of the engine during the intake stroke. At the same
+time, air is drawn in to mix with the vaporized fuel.
+
+Gaseous fuels include natural gas, blast furnace gas, sewage gas, and producer
+gas. Natural gas is the most commonly used of these and engines burning natural
+gas are used in locations where this fuel is plentiful and particularly as the drive
+units for gas compression machinery. Similarly, engines burning the other types
+of gaseous fuels have become common in sewage treatment plants and steel
+plants where gaseous fuels are readily available.
+
+Fuel oils include light oils such as kerosene and heavier oils such as diesel fuel.
+The heavy oil engine, commonly called the diesel engine, has many applications
+such as a prime mover for electrical generation in capacities up to 15 000 kW.
+
+
+SPARK IGNITION
+
+Internal combustion engines, which have spark ignition, may be either two cycle
+or four-cycle engines. The compressed gas is ignited by a spark near the end of
+the power stroke in both two stroke and four stroke designs. A high voltage
+current jumping across the gap of a spark plug creates the spark. Most gasoline
+and gaseous fuel engines are of the spark ignition type. The two types of spark
+ignition internal combustion engines are: the four-stroke and the two-stroke.
+      194      B2 •Third Class • SI Units
+
+
+
+                        Four-Stroke Cycle Spark Ignition Engine
+
+                        The diagrams in Fig. 1 show the operating principle of the four-stroke cycle
+                        gasoline engine. It will be seen that the four-cycle engine requires four strokes or
+                        two complete crankshaft revolutions to produce one power stroke. Taking each
+                        diagram in turn, A to D, they can be designated as:
+
+                        Intake or Suction Stroke (A): The inlet valve is open while the piston moves
+                        down, drawing in a mixture of gasoline and air from the carburetor into the
+                        cylinder.
+
+FIGURE 1
+Four-Stroke Cycle
+Gasoline
+
+
+
+
+                        Compression Stroke (B): The inlet valve is closed and the piston moves upward
+                        compressing the mixture in the combustion chamber. Near the upper end of this
+                        stroke the spark plug is timed to ignite the mixture.
+
+                        Power Stroke (C): The mixture burns, generating a high pressure, which forces
+                        the piston downward and produces useful power. Near the end of this stroke the
+                        exhaust valve opens to begin the removal of burned gases from the cylinder.
+
+                        Exhaust Stroke (D): The exhaust valve remains open while the piston moves
+                        upward and pushes out most of the remaining burned gases in preparation for
+                        the next intake stroke.
+
+                        The four-cycle engine is usually lubricated by a definite quantity of oil in its
+                        crankcase, which is either pumped under pressure to the bearing surfaces or is
+                        splashed onto them by rotation of the crank webs. The piston rings limit the
+                        amount of oil entering the combustion chamber and keep the carbon deposits to
+                        a minimum.
+                                               Chapter 6 • Internal Combustion Engines      195
+
+
+
+Two-Stroke Spark Ignition Cycle
+
+As can be seen in Fig. 2, A and B, this engine functions by utilizing three
+openings or “ports” in its cylinder wall which are covered or uncovered by the
+piston. Thus there are no valves of the ordinary type, no camshaft and no
+gearing.
+
+Since the intake and exhaust functions are performed simultaneously during only
+a part of one stroke, the two-cycle engine has a power stroke every crankshaft
+revolution.
+
+                                                                                  FIGURE 2 (a), (b)
+                                                                                  Two-Stroke Cycle
+
+
+
+
+Referring to Fig. 2A: The upward stroke of piston F compresses a mixture of
+gasoline vapor and air in the combustion chamber D. The same piston stroke
+also creates a partial vacuum in crankcase B that draws in the next mixture
+charge through the carburetor and port A. Near the upper end of the stroke,
+spark plug G is timed to ignite the compressed mixture.
+
+Referring to Fig. 2B: The pressure in the cylinder resulting from fuel
+combustion, forces piston F downward on its power stroke, closes intake port A,
+and compresses the new mixture charge in the crankcase B. Near the lower end
+of this stroke the piston uncovers exhaust port E which releases cylinder
+pressure and discharges most of the burned gases.
+
+Further piston movement then uncovers the transfer port C that allows the
+compressed new mixture in the crankcase to flow upward into the combustion
+chamber where it assists in pushing the exhaust gases through the exhaust port
+E. The head of the piston is usually shaped to direct the flow of new mixture
+upward so as to get maximum displacement of exhaust gas with minimum loss of
+new mixture out of the exhaust port.
+196   B2 •Third Class • SI Units
+
+
+
+               The two-cycle engine is lubricated by thoroughly mixing a measured quantity of
+               special lubricating oil with the gasoline in the tank. When this gasoline-oil
+               mixture passes through the carburetor the gasoline is vaporized, the oil is carried
+               through as an oil fog and lubricates all parts of the engine in its passage through.
+
+
+               COMPRESSION IGNITION
+
+               In the compression ignition system, only air is drawn into the cylinder during the
+               suction or intake stroke of the engine. This air charge is then compressed by the
+               engine piston and near the end of the compression stroke liquid fuel in an
+               atomized form, or in some cases a gaseous fuel, is injected. The fuel ignites due
+               to the high temperature developed by the compression of the air. Compression
+               ignition is the method of ignition used in the diesel engine.
+
+               The diagrams in Fig. 1 and Fig. 2 illustrated the operation of gasoline engines
+               working on the two-stroke and four-stroke cycle. Almost identical diagrams
+               could be drawn to illustrate the operation of diesel engines; both two-stroke and
+               four-stroke cycles can be used.
+
+               The major differences of the diesel engine compared to the gasoline engine are:
+
+                       1. The charge drawn into the cylinder is air only.
+
+                       2. The fuel is injected at high pressure at the end of the compression
+                          stroke directly into the engine cylinder in liquid form, though finely
+                          atomized.
+
+                       3. Ignition is due to the high temperature resulting from the
+                          compression of the air and takes place without the aid of a spark.
+                          Thus diesel engines are known as compression ignition engines.
+
+
+               FOUR-STROKE COMPRESSION IGNITION CYCLE
+
+               Referring to Fig. 3, the four strokes in sequence are Suction, Compression,
+               Power and Exhaust.
+
+               Suction Stroke: the inlet valve is opened just before the piston reaches the top
+               dead-center position, and the exhaust valve closes just after the piston reaches
+               top dead center. This allows a charge of air to be drawn into the cylinder through
+               the inlet valve as the piston descends.
+                                                 Chapter 6 • Internal Combustion Engines         197
+
+
+
+                                                                                      FIGURE 3
+                                                                                      Four-Stroke Cycle
+                                                                                      Diesel Engine
+
+
+
+
+Compression Stroke: after the piston has passed the bottom dead-center position
+the air inlet valve is closed and compression is begun as the piston rises. Shortly
+before top dead-center, fuel injection begins. Meanwhile compression of the air
+will have raised its temperature to the range of 540°C to 650°C, and its pressure
+in the range of 2750 kPa to 4100 kPa. Under these temperature and pressure
+conditions the fuel will ignite almost as soon as it enters the cylinder and mixes
+with the hot air. There will be a momentary increase of temperature and pressure
+as the fuel burns and the power stroke commences.
+
+Power Stroke: the hot gases of combustion expand and force the piston
+downwards. Before it reaches bottom dead-center, the burning gases have
+expended their energy and the exhaust valve is opened to allow them to escape
+from the cylinder.
+
+Exhaust Stroke: as the piston again ascends in the cylinder; the remaining
+exhaust gases are forced out through the open exhaust valve. Just before the
+piston reaches the top dead-center position, the inlet valve is opened and the
+whole cycle of events is repeated.
+      198     B2 •Third Class • SI Units
+
+
+
+
+                       TWO-STROKE CYCLE COMPRESSION IGNITION ENGINE
+
+
+                       Figs. 4A and 4B show two types of two-stroke cycle diesel engines. One
+                       difficulty experienced in the two-stroke engines is in achieving a complete
+                       clearing of the exhaust gases from the cylinder after the completion of one
+                       working stroke and the beginning of the next.
+                       This operation of removal of exhaust gases is called “scavenging.” In order to get
+                       a more complete clearance of the cylinder, it is common in larger engine sizes, to
+                       provide inlet air at a slightly increased pressure. This becomes known as
+                       “scavenging air” and is supplied by a scavenge pump.
+                       Fig. 4A shows cylinder scavenging being carried out across the cylinder much as
+                       was done in Fig. 2, the two-stroke gasoline engine.
+                       Fig. 4B shows an alternative method with the air inlet in the same position but
+                       the exhaust being carried through exhaust valves in the cylinder head, giving a
+                       “Uniflow” type of action.
+                       Note that with this latter arrangement we have a two-stroke engine with valves.
+
+
+FIGURE 4
+Two-Stroke Cycle
+Diesel
+
+
+
+FIGURE 4B
+Two-Stroke Cycle
+Diesel
+                                                Chapter 6 • Internal Combustion Engines        199
+
+
+
+
+OBJECTIVE 2
+Identify and state the purpose of the major mechanical components
+of an internal combustion engine.
+
+
+
+
+INTERNAL COMBUSTION ENGINE COMPONENTS
+
+
+
+There are many internal combustion engine types. This learning objective
+discusses a typical engine with construction features that are common to all
+internal combustion engines. It is a size common for stationary service, used to
+drive pumps or generators.
+
+Fig. 5 shows a diesel engine made by the W. H. Allen Co. It is a twelve-cylinder,
+vee-form four-stroke cycle and is used to drive a 600 kW generator.
+
+                                                                                    FIGURE 5
+                                                                                    Twelve-Cylinder, Vee-
+                                                                                    Form Diesel
+
+
+
+
+Fig. 6 shows a more detailed view of this engine and its components.
+      200         B2 •Third Class • SI Units
+
+
+
+FIGURE 6
+Typical Twelve-
+Cylinder Engine
+                                                Chapter 6 • Internal Combustion Engines         201
+
+
+
+Bedplate
+
+The engine frame is mounted on a deep-section bedplate as shown in Fig. 7. It is
+made of high-grade cast iron. The main bearings are steel-backed with white
+metal linings. It is provided with numerous internal joint bolts and studs to
+secure a rigid union of frame and bedplate. The last two flywheel end main
+bearings have white metal thrust faces for the axial location of the crankshaft.
+The bedplate forms a wet sump and contains all the engine lubrication oil.
+Provision for a dry sump system of lubrication is possible.
+
+
+                                                                                     FIGURE 7
+                                                                                     Bedplate
+
+
+
+
+Crankshaft
+
+The pistons of the engine are connected to the crankshaft by connecting rods.
+The crankshaft converts the linear, or back and forth movement, of the pistons
+to rotary movement. All the power of the engine is transferred through the
+crankshaft. The crankshaft is forged from steel, with balance weights as required.
+Oil feeds to the connecting rod bearings are taken through passages in the
+crankshaft from the adjacent main bearings.
+
+                                                                                     FIGURE 8
+                                                                                     Crankshaft
+        202     B2 •Third Class • SI Units
+
+
+
+                         Frame and Crankcase
+
+                         The frame is fitted over the bedplate and crankshaft. The frame has numerous,
+                         thick internal ribs to form a rigid framework for the cylinder bank. All working
+                         parts inside the crankcase are easily accessible through doors provided on both
+                         sides of the engine.
+
+FIGURE 9
+Frame
+
+
+
+
+                         Cylinders
+
+                         Separate cast-iron cylinder banks, each housing a chain driven camshaft, are
+                         mounted on either side of the engine frame. The cylinder liners fit in the
+                         cylinder, and provide a machined surface for the pistons and piston rings to fit
+                         into. Cylinder liners are of the “wet” type. “Wet” type liners refers to the fact
+                         that cooling water circulates next to the liner. “Dry” type liners fit inside the
+                         cylinder bank or cylinder head. There is no direct contact of liner and cooling
+                         water. The water cools the head, which in turn cools the liner.
+FIGURE 10
+Cylinder Bank
+                                                  Chapter 6 • Internal Combustion Engines        203
+
+
+
+Cylinder Liners
+
+Cylinder liner or sleeve is a replaceable insert that protects the block from wear.
+The piston rings wear the liner instead of the block. The wet liners are made of
+special close-grained cast iron. Each liner is inspected and hydraulically tested for
+safety reasons.
+
+                                                                                        FIGURE 11
+                                                                                        Wet-Type Cylinder
+                                                                                        Liner
+
+
+
+
+Connecting Rods
+
+The connecting rods connect the pistons to the crankshaft. Each cylinder has
+one piston and one connecting rod. The wrist pins connect the piston to the rod.
+The connecting rods are of fully machined forged steel, and are hollow bored to
+convey lubricating oil to the bushings and gudgeon pins (wrist pins) of the small
+end. The large end bearing connects the rod to the crankshaft. It has a
+detachable bottom half with the top half forming a part of the forged connecting
+rod.
+                                                                                        FIGURE 12
+                                                                                        Connecting Rod
+         204   B2 •Third Class • SI Units
+
+
+
+FIGURE 13
+Rings, Gudgeon Pin,
+Circlips
+
+
+
+
+                        The piston rings fit in the grooves in the piston. The four rings at the top of Fig.
+                        13 fit into the four top grooves in the piston in Fig. 14. These are the
+                        compression rings. They seal the space between the piston and the cylinder. They
+                        also conduct heat away from the piston to the cylinder wall. The bottom ring in
+                        Fig. 13 and Fig. 14 is an oil control ring. Its purpose is to distribute oil in a
+                        uniform film over the cylinder wall. It also prevents oil from leaking into the
+                        combustion chamber. Oil is scraped form the cylinder wall on the piston down
+                        stroke. It drains through the holes in the piston ring groove. These holes are
+                        visible in the bottom piston groove in Fig. 14.
+
+                        Pistons
+
+                        The piston is designed with large bearing areas, and is fitted with four pressure
+                        rings and a scraper ring below the gudgeon pin. The case-hardened steel gudgeon
+                        pin is fully floating and retained by circlips. The piston is of cast iron or
+                        aluminum alloy, depending on the rated speed chosen for a particular
+                        application. The piston in Fig. 14 is the type fitted to engines running at speeds,
+                        of approximately 750 r/min.
+
+FIGURE 14
+Piston
+                                                Chapter 6 • Internal Combustion Engines      205
+
+
+
+Cylinder Heads and Valves
+
+The cylinder heads are individually detachable, and made of a special heat-
+resisting cast iron. Ample waterways are provided with the water coming from
+the cylinder jackets through external connections. This cylinder head has an open
+type combustion chamber. The piston crowns are concave and the fuel is
+injected into the center of the combustion space.
+                                                                                    FIGURE 15
+                                                                                    Cylinder Head
+
+
+
+
+The interchangeable inlet and exhaust valves are actuated by push rods and
+rocking levers. Each valve has two concentric springs and a renewable seat of
+heat-treated nickel-iron alloy. Each head has a relief valve and provision for
+taking pressure measurements. The heads and valve gear have removable covers.
+
+Camshaft
+
+The camshaft is the link between the crankshaft and the valve train. It is driven
+through gears or a chain by the crankshaft. The lobes on the camshaft move the
+pushrods up and down. The pushrods through a rocker arm assembly move the
+intake and exhaust valves up and down.
+
+There are two camshafts, one on the outward side of each of the two cylinder
+banks. Each is in a separate compartment with its own oil bath. Some engines
+have overhead camshafts, which are mounted above the valves, on top of the
+heads. They move the valves directly, with no pushrods or rocker arms.
+Overhead camshafts are usually belt or chain driven from the crankshaft.
+     206      B2 •Third Class • SI Units
+
+
+
+FIGURE 16
+Camshaft
+
+
+
+
+                       This arrangement allows easy access and short push rods. An oil-way, bored the
+                       full length of each shaft, delivers lubricating oil to the bearings. The camshaft is
+                       driven from the crankshaft by a triplex roller chain at the driving end of the
+                       engine. A geared extension from the camshaft operates the governor and
+                       tachometer through a flexible coupling. A set of cam blocks (for fuel pump, inlet
+                       valve, exhaust valve, and starting air valve) is provided for each cylinder. The
+                       cam followers are of the guided roller type. Each push rod has an individual
+                       return spring.
+
+                       Flywheel
+
+                       The flywheel is cast iron with timing marks on the periphery. The main coupling
+                       bolts pass through both the flywheel and crankshaft half-coupling flange. Two
+                       additional bolts retain the flywheel on the crankshaft when the driven machine is
+                       disconnected.
+
+                       Governor
+
+                       A hydraulic governor controls the fuel pump rack rods through a short
+                       interconnecting linkage to each bank. The governor has centrifugal speed-sensing
+                       devices, such as weights or fly balls.
+
+                       The governor must be sensitive enough to hold the engine speed inside the safe
+                       operating limits. The governor can be adjusted with a hand-wheel, which changes
+                       the spring tension.
+
+FIGURE 17
+Simple Governor
+                                                  Chapter 6 • Internal Combustion Engines        207
+
+
+The governor for the diesel engine in Fig. 17 is a hydraulic governor and has a
+set of weights operating a very small pilot valve. The governor is driven from the
+camshaft at camshaft speed or at a lower speed through a reduction gear. The
+pilot valve controls hydraulic pressure to the fuel pump to control the speed of
+the engine.
+
+Fuel Pumps and Injectors
+
+Individual fuel pumps are mounted on the top face of the frame at each cylinder
+and are directly actuated by the camshafts. This allows individual adjustment of
+each pump to equalize the load over all the cylinders. The proximity of each
+pump to its corresponding fuel injector and the use of short connecting pipes
+ensure that equal distribution of the load is maintained under all conditions.
+
+The individual fuel pumps are of the reciprocating plunger type. Each has a
+rotating outer sleeve, which controls the fuel delivered per stroke. An anti-
+dribble, spring loaded, non-return delivery valve is part of the fuel pump
+discharge. The pump is designed to allow easy adjustment of both timing and
+quantity of fuel injected. A large diameter skirt over the cam follower prevents
+fuel from leaking into the lubrication system.
+
+Injectors are of the multi-hole nozzle type, centrally located in the cylinder heads,
+and connected to the fuel pumps by short, rigid lengths of fuel delivery pipe.
+Atomization of the fuel at the nozzle is a result of passing through a spring-
+loaded needle valve.
+
+                                                                                        FIGURE 18
+                                                                                        Fuel Injection System
+                                                                                        Components
+
+
+
+
+The quantity of fuel injected into the cylinders is controlled by the governor
+acting on each pump through a control rod running the length of each bank.
+Fuel passes through a readily accessible filter as it enters the system. Edge-type
+filters may be fitted in the inlet to each fuel injector.
+      208      B2 •Third Class • SI Units
+
+
+
+
+                         OBJECTIVE 3
+                         Describe carburetor, fuel injection, battery ignition, and magneto
+                         ignition systems for a spark ignition engine.
+
+
+
+
+                        THE CARBURETOR
+
+
+                        In the carbureted gasoline engine the fuel and air are mixed together before
+                        entering the cylinder. This mixing is carried out in a special device known as a
+                        carburetor, which not only causes the fuel and air to mix but also causes the fuel
+                        to be atomized before mixing. The diagram in Fig. 19 illustrates the basic
+                        operating principle of a carburetor. Most gasoline engines had carburetors before
+                        fuel injection became popular.
+
+FIGURE 19
+Carburetor Principle
+
+
+
+
+                        During the intake stroke of a four-stroke cycle engine, a vacuum is produced
+                        within the engine cylinder. This causes a flow of air through the carburetor. The
+                        air flows through a constricted passage called a venturi and creates a vacuum at
+                        the narrowest part or throat (F in Fig. 19) and this causes fuel to be drawn up
+                        from the reservoir A through the connecting tube D. The fuel is carried along in
+                        atomized form by the air stream. The fuel level in the reservoir is maintained by
+                        the float-operated needle valve C.
+                                                  Chapter 6 • Internal Combustion Engines        209
+
+
+An actual carburetor requires many other features in order to secure efficient and
+economical operation of the engine. Fig. 20 illustrates a down draft, triple venturi
+carburetor.
+                                                                                       FIGURE 20
+                                                                                       Triple Venturi
+                                                                                       Carburetor
+                                                                                       (Courtesy of General
+                                                                                       Motors)
+
+
+
+
+In this type, gasoline is pumped into a chamber, which is part of the carburetor.
+The level in the chamber is controlled by a float-actuated needle valve. The fuel
+is drawn from this chamber through the main metering orifice and to the main
+jet by the vacuum produced by the airflow through the triple venturi (marked A,
+B, and C in Fig. 20). The flow area of the main metering orifice can be changed
+for different engine loads by the economizer needle, which is moved by a linkage
+from the throttle. The accelerating pump comes into action when the throttle is
+opened suddenly. When this happens the piston of this pump will force extra
+fuel into the air stream through the accelerating jet.
+
+When the engine is running at slow speed (idling), the flow of air through the
+venturis is too low to cause a flow of fuel from the main jet. Therefore a special
+idling jet is used with its discharge just below the throttle valve where the
+vacuum is greatest when the throttle valve is closed or almost closed. This
+vacuum draws fuel into the engine through the idling jet and also draws in some
+air through the air bleed, marked D in Fig. 20.
+
+A very rich air-fuel mixture is required to start the engine under cold conditions
+so a choke valve is used to reduce the air intake. The choke is a butterfly valve
+similar to the throttle valve and is operated manually by a lever or automatically
+by a thermostat. The throttle valve is operated manually or by a governor and
+controls the amount of the air-fuel mixture passing to the engine.
+       210       B2 •Third Class • SI Units
+
+
+
+
+                          FUEL INJECTION
+
+
+                          Fuel injection in spark ignition engines provides excellent atomization of the fuel
+                          and a homogeneous mixture for efficient combustion. This accomplished by
+                          pumping fuel through a nozzle producing fuel droplets that are as fine as
+                          possible. Atomization of fuel exiting a fuel injector nozzle is illustrated in Fig.
+                          21.
+
+FIGURE 21
+Fuel Injector
+Atomization
+(Courtesy of Robert
+Bosch GMBH)
+
+
+
+
+                          The fuel injection systems are classified as single point, multi-point or direct fuel
+                          injection. In single point (also called throttle body), the fuel is injected through a
+                          single injector situated above the throttle valve. This setup looks similar to a
+                          carburetor, and sits atop the intake manifold. With multipoint fuel injection, each
+                          cylinder has its own injector, which is situated in the intake manifold, upstream
+                          of the intake valve. Fuel is supplied to the injectors through a manifold. This
+                          type of fuel injection system is illustrated in Fig. 22.
+                                                 Chapter 6 • Internal Combustion Engines        211
+
+
+
+                                                                                      FIGURE 22
+                                                                                      Multi-Point Fuel
+                                                                                      Injection
+                                                                                      (Courtesy of Robert
+                                                                                      Bosch GMBH)
+
+
+
+
+Direct fuel injection systems have injection valves, which spray fuel directly into
+the combustion chamber. Atomization of the fuel takes place in the cylinder.
+Each cylinder has its own injector as shown in Fig. 23. With a direct injection
+system, the engine draws in only air. This does away with any possible
+condensation of fuel in the intake manifold runners. Direct injection also makes
+it possible to burn a very lean mixture for idling and part-throttle operation.
+
+                                                                                      FIGURE 23
+                                                                                      Direct Fuel Injection
+                                                                                      (Courtesy of Robert
+                                                                                      Bosch GMBH)
+       212       B2 •Third Class • SI Units
+
+
+
+                          Fig. 24 shows a typical fuel supply system. It has an electric fuel pump, which
+                          pumps fuel through a filter to a manifold or rail supply system. The manifold
+                          supplies fuel under pressure to each fuel injector in the multi-point system. The
+                          fuel pressure regulator returns excess fuel to the fuel tank. The fuel pump is
+                          often situated in the bottom of the fuel tank. There is usually a screen on the
+                          suction of the pump.
+
+FIGURE 24
+Fuel Supply System
+(Courtesy of Robert
+Bosch GMBH)
+
+
+
+
+                          THE BATTERY IGNITION SYSTEM
+
+
+                          The spark required for igniting the fuel in a gasoline or other spark ignition
+                          engine may be provided by a battery or by a magneto. The diagram in Fig. 25
+                          shows the circuit and components of a battery-operated system.
+
+                          In this system, the breaker points are opened and closed by a camshaft. When
+                          the points close, current from the battery flows through the primary winding of
+                          the induction coil establishing a magnetic field. When the points open, the
+                          magnetic field suddenly collapses inducing a high voltage in the secondary
+                          winding of the coil. This high voltage is applied to the desired spark plug in the
+                          correct sequence by the rotating distributor arm. Engines with electronic
+                          ignition systems have magnetic pickups in place of breaker points.
+                                                  Chapter 6 • Internal Combustion Engines       213
+
+
+
+                                                                                       FIGURE 25
+                                                                                       Battery Ignition System
+
+
+
+
+The purpose of the condenser in the circuit is to interrupt the primary current
+quickly. When the breaker points open, there is a tendency for the battery
+current to keep flowing causing an arc across the points. The condenser receives
+and stores electrical energy thus breaking the arc quickly.
+
+The resistor in the circuit is used to obtain the correct primary current. When
+starting the engine, this resistor may be bypassed in order to give a higher current
+through the induction coil for the start-up period.
+
+
+MAGNETO IGNITION SYSTEM
+
+
+In this system, a magneto is used to generate the current necessary to produce
+the ignition spark. The magneto is a simple generator, which uses permanent
+magnets to produce its magnetic field rather than the electromagnets used in
+other types of generators. The diagram in Fig. 26 shows the circuit for a magneto
+operated ignition system.
+
+Referring to Fig. 26, the magneto is driven by the engine and when the points are
+closed a current flows in the primary winding of the induction coil. When the
+points open to break this current, a very high voltage is induced in the secondary
+winding of the coil and is directed to the appropriate spark plug by the rotating
+distributor arm.
+      214         B2 •Third Class • SI Units
+
+
+
+FIGURE 26
+Magneto Circuit
+
+
+
+
+                           The magneto ignition system is lighter in weight than the battery ignition system
+                           and has the further advantage that, as the engine drives the magneto, it will
+                           produce a hotter spark at higher speeds when this is needed. It will produce a
+                           spark without the use of a battery. It finds use in aircraft engines, industrial
+                           engines and in high performance racing engines.
+                                                  Chapter 6 • Internal Combustion Engines        215
+
+
+
+
+OBJECTIVE 4
+Describe individual pump, distributor, and common rail fuel injection
+systems for a diesel engine.
+
+
+
+
+THE FUEL INJECTOR
+
+
+The diesel engine, unlike some gasoline engines, does not use a carburetor to mix
+the fuel and air nor does it use a spark to ignite the fuel-air mixture. Instead, the
+diesel uses an injection system to spray the fuel into the engine cylinder. The fuel
+must enter against the pressure of the air that has been compressed in the
+cylinder by the engine piston.
+The air may be at a pressure of 3100 kPa and at a temperature of 540°C.
+Therefore, when the fuel is injected into this high temperature air, it will ignite
+and burn. This type of fuel injection is called a solid injection system, as the
+fuel is pumped directly into each cylinder. The solid injection method has three
+different designs or variations. They are:
+        (1) The individual pump system
+        (2) The distributor system
+        (3) The common rail system
+
+The Individual Pump System
+The basic components of this system are shown in Fig. 27.
+                                                                                        FIGURE 27
+                                                                                        Individual Pump
+                                                                                        System
+      216      B2 •Third Class • SI Units
+
+
+
+                        This system has an individual high-pressure pump for each cylinder fuel nozzle.
+                        The fuel is supplied to the high-pressure pumps from a storage tank by a low-
+                        pressure transfer pump not shown in the diagram. The high-pressure pumps are
+                        operated by the engine through a camshaft arrangement and are of the plunger
+                        type. The camshaft controls the timing of each plunger so that injection takes
+                        place at the proper time. The control rod controls the amount of fuel injected by
+                        each plunger.
+
+                        The Distributor System
+
+                        In the distributor system shown in Fig. 28, the fuel is pumped from the storage
+                        tank to a single high-pressure pump by a low-pressure transfer pump. The high-
+                        pressure pump then injects the fuel to each cylinder nozzle in the proper firing
+                        order by means of a distributor. The distributor contains a rotating channel,
+                        which lines up the pump discharge with the fuel line to the desired fuel nozzle or
+                        injector.
+FIGURE 28
+Distributor System
+
+
+
+
+                        The Common Rail System
+
+                        The common rail system is illustrated in Fig. 29. A low-pressure pump pumps
+                        the fuel from the tank to the injectors. A separate injector is located at each
+                        engine cylinder. Most of the fuel returns from the injector to the tank via the
+                        drain orifice B in the injector and via the drain manifold. Some fuel, however,
+                        passes through the metering orifice C into the cavity D under the injector
+                        plunger. When the proper firing point occurs in each cylinder, the injector lever,
+                        driven by the camshaft, pushes the injector plunger down and forces the fuel
+                        under high pressure into the cylinder.
+Chapter 6 • Internal Combustion Engines      217
+
+
+
+                                   FIGURE 29
+                                   Common Rail System
+                                   (Courtesy of Cummins)
+     218       B2 •Third Class • SI Units
+
+
+
+
+                         OBJECTIVE 5
+                         Explain the purpose and describe the operation of superchargers
+                         and turbochargers.
+
+
+
+
+                        SUPERCHARGING
+
+
+                        Supercharging involves the use of a blower to force more air into the cylinder of
+                        a diesel engine or more air-fuel mixture into the cylinder of a gasoline engine. In
+                        both cases the result is an increase in the power output, because the amount of
+                        fuel burned is increased.
+
+                        The blowers used are usually the rotary lobe type or the centrifugal type.
+                        Gearing or a belt connects the lobe type blower to the engine shaft. The
+                        centrifugal type blower may be similarly driven or it may be driven by an exhaust
+                        gas turbine in which case it is called a turbocharger.
+
+FIGURE 30
+Rotary Lobe
+Supercharger
+
+
+
+
+                        The arrangement in Fig. 30 involves a rotary lobe blower used to supercharge a
+                        gasoline engine. The air-fuel mixture is compressed to from 35 to 140 kPa by the
+                        blower, which is driven from the engine shaft. The lobes in the compressor do
+                        not touch each other. They are constructed to fine tolerances so leakage is
+                        minimal. Similarly, there is no contact between the lobes in the blower and the
+                        blower casing. The lobe type blower requires little maintenance. Fig. 31 shows a
+                        similar type of lobe blower with 3 lobes per rotor.
+                                                Chapter 6 • Internal Combustion Engines         219
+
+
+The roots or lobe type of blowers are positive displacement air pumps. The
+airflow is proportional to engine speed. This is an advantage at low engine
+speeds, but may be a disadvantage if the engine starts to overload and slow
+down. The blower also slows down, further reducing power output.
+
+                                                                                     FIGURE 31
+                                                                                     Rotary Lobe
+                                                                                     Supercharger
+                                                                                     (Courtesy of Prentice
+                                                                                     Hall)
+
+
+
+
+Supercharging should not be confused with scavenging. Scavenging refers to the
+removal of the exhaust gases from the cylinder by blowing air through, as in Fig.
+4A. The air left in the cylinder when the compression stroke commences,
+however, is not already compressed to any extent as it is with the supercharger.
+Roots blowers are used on some two-stroke diesels for scavenging.
+
+
+TURBOCHARGERS
+
+In the turbocharger, Fig. 32, exhaust gases from the engine drive the gas turbine,
+which drives the centrifugal blower as they are connected to the same shaft. This
+arrangement forces more air into the engine. As the engine load and speed
+increases the speed of the turbocharger increases. Turbochargers on medium size
+diesel engines turn at speeds of 70 000 r/min. At peak load the turbocharger
+speed can go as high as 130 000 r/min.
+
+As the turbocharger rotor speed increases the compressor forces more air into
+the engine. As more air is forced into the engine more fuel can be burned. The
+maximum power of an engine may be increased by up by 50%-70% using a
+turbocharger. The heat of compression is removed from the air in the
+intercooler and this reduces the specific volume of the air and allows a greater
+weight to be forced into the cylinder. The engine depicted is a four-stroke cycle
+diesel.
+     220       B2 •Third Class • SI Units
+
+
+
+FIGURE 32
+Turbocharger
+
+
+
+
+                        By using a turbocharger the exhaust temperature can be reduced by 200°C (for
+                        large diesels up to 300°C). The combination diesel engine plus exhaust gas
+                        turbine is an efficient heat engine. Its efficiency is over 40%. Fig. 33 shows the
+                        internal details of a turbocharger for a diesel engine.
+
+                        The materials used in turbocharger construction must be able to withstand high
+                        temperatures (up to 600°C) and centrifugal forces. The compressor components
+                        are often constructed of aluminum alloys. The turbines are constructed of nickel
+                        or cobalt steel or ceramics. Most turbochargers use floating friction bearings.
+                        They are designed to rotate in operation at about one third of the shaft speed.
+                        They have a film of oil on both sides of the bearing. A thrust bearing limits the
+                        axial movement of the turbine rotor.
+Chapter 6 • Internal Combustion Engines     221
+
+
+
+                                   FIGURE 33
+                                   Exhaust Driven
+                                   Turbocharger
+      222      B2 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 6
+                        Describe and explain the operation of a typical cooling system for an
+                        industrial ICE.
+
+
+
+
+                        ENGINE COOLING
+
+                        Small internal combustion engines are often air-cooled. Each cylinder or motor
+                        block is equipped with many thin fins creating an extensive cooling surface. This
+                        has the advantages of being simple and cheap, but the disadvantage of lack of
+                        control of the engine temperature because the cooling efficiency depends on the
+                        weather conditions.
+                        For high compression diesel engines, the combustion temperature can exceed
+                        2000°C, and only 30 - 35% of the heat is converted to mechanical work, leaving
+                        65 - 70%, which must be removed. A small part of the heat is removed by
+                        radiation but the bulk of it is removed by cooling water circulating through the
+                        water jackets of the cylinders and the valves in the cylinder heads. Fig. 34
+                        illustrates the location of the cooling water jackets to the cylinders for heat
+                        removal.
+
+FIGURE 34
+Water Jackets in
+Cylinder Heads
+                                                  Chapter 6 • Internal Combustion Engines         223
+
+
+
+Radiator Cooling Water System
+
+Most engines are water-cooled and use a radiator to cool the water (coolant). The
+radiator is an air-cooled heat exchanger, which cools the coolant (a water/glycol
+mixture) before it is pumped back through the engine. Fig. 35 shows this type of
+system. The system is run at a positive pressure of around 100 kPa. This
+increases the boiling point of the coolant, and reduces the likelihood of the
+coolant boiling. The radiator cap or pressure cap maintains the pressure on the
+system. It will open under high pressure and allow air in the system if a vacuum
+is present. The engine normally drives the water pump and the fan for the
+radiator airflow.
+
+The water temperature is controlled by a thermostat, which is located in the
+cylinder head, between the head and the radiator. It opens up and allows more
+water to flow as the water temperature increases. When the engine is cold the
+thermostat is nearly closed.
+
+                                                                                       FIGURE 35
+                                                                                       Radiator Cooling
+                                                                                       System
+                                                                                       (Courtesy of Prentice
+                                                                                       Hall)
+
+
+
+
+The cooling water system for a diesel engine, like the one illustrated in Fig. 1, is
+shown in Fig. 36. It consists of a closed engine water system with circulating
+pump, expansion surge tank, and shell-and-tube heat exchanger. Engine coolant
+flows through the shell side of the exchanger, while cooling tower water flows
+through the exchanger tubes. With this closed system, the coolant can be treated
+and topped-up with ethylene glycol for corrosion and frost protection.
+
+To obtain the most even engine cooling, the coolant circulation through the
+engine is kept at its maximum flow rate. The coolant temperature is controlled
+(usually between 60 and 75°C) by regulating the flow of water from the cooling
+tower.
+     224         B2 •Third Class • SI Units
+
+
+
+                          An expansion tank, with a makeup valve, allows the engine cooling water to
+                          expand safely. (Note - to simplify the sketch, the suction and discharge valves for
+                          the pumps have been omitted.)
+
+                          The engine may drive the engine water pump or it may be electrically driven. The
+                          advantages of a separately driven, electric pump are that it can be kept running
+                          after the engine is shut down to prevent high temperatures, and by delaying the
+                          start of the pump, the oil temperature can be rapidly increased to operating
+                          temperature at start-up.
+
+FIGURE 36
+Cooling System
+
+
+
+
+                          The pistons of large diesel engines cannot dissipate heat rapidly enough without
+                          piston cooling. The piston is oil-cooled, using oil from the lubricating system.
+                          The oil is delivered to the piston through telescopic pipes or swinging elbow
+                          pipes, and returned the same way.
+
+                          A weak point of large slow speed engines is the telescopic and elbow pipes. A
+                          solution to that problem is the crosshead engine. Here the piston cooling oil is
+                          circulated from the crank to the crosshead through a channel in the piston rod to
+                          the piston, then back through a second channel in the piston rod to drain out at
+                          the crosshead.
+                                                Chapter 6 • Internal Combustion Engines         225
+
+
+
+ OBJECTIVE 7
+Describe and explain the operation of a typical lubrication system for
+an industrial ICE.
+
+
+
+
+LUBRICATING OIL SYSTEMS
+
+
+The importance of proper lubrication is obvious, as the majority of operating
+problems and damage to internal combustion engines are caused by improper
+lubrication control. The lube oil forms a film around the shafts, separating the
+shafts and bearings to prevent metal-to-metal contact, thus reducing friction and
+preventing wear of the bearing metal. The heat due to friction in large bearings
+can be considerable, and large quantities of oil have to be circulated through the
+bearings for temperature control.
+                                                                                     FIGURE 37
+                                                                                     Lubrication System
+                                                                                     (Courtesy of Prentice
+                                                                                     Hall)
+       226       B2 •Third Class • SI Units
+
+
+
+                          A typical lubrication system for a medium sized diesel engine is shown in Fig. 37.
+                          It is a forced-feed system of lubrication and uses the oil contained in the bedplate
+                          as a reservoir. A gear type oil pump is driven from the crankshaft. Fig. 38 shows
+                          a gear type of oil pump. The oil enters the pump and is carried around the pump
+                          casing by the gear teeth. It is then discharged. The oil is prevented from
+                          returning to the inlet by the meshing of the gear teeth.
+
+                          Oil is pumped from the bedplate through an oil filter and cooler into the
+                          lubricating oil manifold. A separate pipe supplies oil to the turbocharger. A
+                          supply of cooled oil is critical for the turbocharger to lubricate the high-speed
+                          bearings and to carry heat away from the rotor.
+
+                          Connections from the pressure manifold go to each of the main, camshaft, and
+                          governor bearings and to the camshaft driving chain. Oil is also sent to the gear
+                          housing, the injection pump, and the gear housing. Oil is also led via the
+                          connecting rods to the small-end bearings. The pistons also receive some oil for
+                          cooling in this design.
+FIGURE 38
+Gear Type Oil Pump
+(Courtesy of Prentice
+Hall)
+
+
+
+
+                          The temperature of the oil leaving the cooler is used to control the engine oil
+                          temperature. Fig. 37 also shows a separately driven oil pump. A system with two
+                          separately driven pumps is often used on large engines to give full oil pressure
+                          during starting and stopping. This simplifies the engine because the oil pump and
+                          gears are omitted.
+
+                          The cylinder, or internal, lubrication of medium and large size diesels is applied
+                          at two, three, or four points on each cylinder. Each location is supplied by a
+                          small plunger pump with adjustable stroke, located in a central lubricator, with
+                          one to twelve such pumps operated by cams on a common camshaft.
+                                                  Chapter 6 • Internal Combustion Engines        227
+
+
+The cylinder lubrication of smaller engines is generally “splash lubrication”
+(Fig.39). The crankshaft rotates partly immersed in oil. Oil is thrown from the
+crank into the skirt of the piston, and flows down inside the piston and through
+holes drilled in the piston into the groove for the lower piston ring (Fig. 14) and
+seeps in over the top of the piston ring to the cylinder walls. On the down
+stroke, the lower piston ring scrapes the cylinder walls. Excess oil drains through
+holes just below the ring back to the inside of the piston.
+
+                                                                                        FIGURE 39
+                                                                                        Splash Lubrication
+
+
+
+
+With splash lubrication the same oil is used for bearing and cylinder lubrication
+and it is very important that only the oil recommended by the manufacturer be
+used.
+
+For large engines with separate cylinder lubrication, oils designed for very high
+temperatures and designed to withstand combustion products are used and give
+better lubrication. The bearing lubrication can also be improved, as oils designed
+for this use only can be used. With the splash system, the oil used is a
+compromise between bearing and cylinder lubricants.
+
+Fig. 40 shows the lubrication system for a six-cylinder diesel engine. It has a dual
+type oil filter, and a shell and tube type of oil cooler. The oil cooler uses cooling
+water to cool the oil. The oil supply piping to the camshaft and crankshaft can be
+seen in the figure.
+      228     B2 •Third Class • SI Units
+
+
+
+FIGURE 40
+Lubrication System
+                                                  Chapter 6 • Internal Combustion Engines         229
+
+
+
+
+OBJECTIVE 8
+Describe engine-starting devices/systems for diesel and gas
+engines.
+
+
+
+
+STARTING METHODS
+
+
+In order to start an internal combustion engine it is necessary to rotate the engine
+by some means. This rotation will allow a charge of air (diesel engine) or air-fuel
+mixture (gasoline engine) to be drawn into the cylinders and compressed prior to
+firing. The rotation will also cause certain auxiliaries to operate such as the fuel
+injection system in the diesel or the carburetor and ignition system in the
+gasoline engine.
+
+Several different methods of rotating the engine may be employed. In the case of
+a very small engine, a hand turned crank may be used. With larger engines, the
+method usually used is an electric motor driven by a storage battery. Large diesel
+engines most commonly use compressed air, which is admitted into one or more
+cylinders to drive the engine pistons.
+
+Electric Starters
+
+An electric starter motor powered by a storage battery may start small engines
+and even engines up to 1000 kW. The motor cranks the engine until ignition
+takes place. The engine speed increases and disengages the starter motor gearing.
+The operator shuts off power to the starting motor, when the engines fires up.
+An electric starter motor is shown in Fig. 41. The pinion drive gear connects it
+mechanically to the engine flywheel. The electric motor is a dc type, enclosed to
+make it weatherproof.
+                                                                                       FIGURE 41
+                                                                                       Electric Starter Motor
+                                                                                       (Courtesy of Prentice
+                                                                                       Hall)
+      230       B2 •Third Class • SI Units
+
+
+
+                         Air Starting Systems
+
+                         Some medium sized and most large diesel engines are started with compressed
+                         air. Starting by compressed air takes one of two forms: the air might be directed
+                         to an air motor to carry out cranking, or it might be led through a distributing
+                         device to the main power cylinders of the diesel engine. This system requires a
+                         two or three-stage compressor to fill the starting air receiver with air at a pressure
+                         of 2000 - 2500 kPa. The air receiver capacity should be sufficient for twelve
+                         starts without recharging from the compressor.
+
+                         When air is to be fed to the main power cylinders, the air-distributing device is
+                         operated by the camshaft and serves to direct the high-pressure air to each
+                         cylinder on its power stroke. The air, usually at about 2100 kPa, is fed through
+                         air-starting valves fitted in the cylinder heads. The air admitted drives the engine
+                         in a manner similar to that of steam driving a steam engine.
+
+                         The expansion of the starting air cools the cylinders and makes ignition difficult.
+                         Therefore, only a few of the cylinders are used for starting. The engine is turned
+                         to a specified starting position indicated on the flywheel. The engine must have
+                         timing valves to supply starting air through starting valves (see Fig. 42) to the
+                         cylinders on their power strokes.
+FIGURE 42
+Air Starting Valve
+
+
+
+
+                         The engine should fire after the first full compression stroke and no more
+                         starting air is supplied.
+
+                         A starting system using an air motor is shown in Fig. 43. The air starting system
+                         has its own tank, compressor and drying system. A push button valve activates
+                         flow of air to the starting motor via a relay valve. The air, which turns the
+                         starting, motor and is vented to atmosphere. As the air is dry and has no
+                         lubrication qualities, lubricating oil is added to the air motor. The air motor will
+                                                  Chapter 6 • Internal Combustion Engines          231
+
+
+turn over the diesel engine until it starts or until the air supply runs out. The air
+motor system will turn the engine faster than an electric starter. This is an
+advantage in building up the temperature for the diesel to start.
+                                                                                        FIGURE 43
+                                                                                        Air Starting System
+                                                                                        (Courtesy of Prentice
+                                                                                        Hall)
+
+
+
+
+Hydraulic Starting Systems
+
+The hydraulic starting system uses a hydraulic motor to turn over the diesel for
+starting. This type of system is shown in Fig. 44. The accumulator holds a
+quantity of oil under high pressure, 10 000 to 20 000 kPa. To start the motor the
+oil flows from the accumulator to the hydraulic motor, causing rotation. The
+low-pressure oil flows back to a reservoir.
+
+The starter motor has a pinion, which turns the diesel engine flywheel. When the
+diesel starts, the flow of oil is shut off and the pinion drive disengages. The
+engine driven hydraulic pump restores the pressure in the accumulator. A hand
+pump is also supplied as a back up should the engine driven hydraulic pump fail.
+       232       B2 •Third Class • SI Units
+
+
+
+FIGURE 44
+Hydraulic Starting
+System
+(Courtesy of Prentice
+Hall)
+                                                Chapter 6 • Internal Combustion Engines        233
+
+
+
+OBJECTIVE 9
+Explain the monitoring, protection and control devices on a large
+industrial diesel or gas engine, including shutdowns and governing.
+
+
+
+
+ENGINE MONITORING AND PROTECTION
+
+
+The systems necessary to keep a large engine running must be continuously
+monitored. The main systems, which must be monitored, are:
+
+      •   The lubrication system including oil level, temperature, and pressure
+      •   The cooling system temperatures and pressures
+      •   The fuel system including fuel tank level, fuel filters and fuel injector
+          pressure
+      •   The air intake system including air filter differential pressure
+      •   The exhaust system including temperature and pressure
+      •   The electrical system including voltage, amperage, and charging
+          conditions
+      •   Engine speed
+      •   Turbo or supercharger boost pressure
+                                                                                      FIGURE 45
+                                                                                      Diesel Engine
+                                                                                      Generator with Analog
+                                                                                      Control Panel
+                                                                                      (Waukesha)
+     234     B2 •Third Class • SI Units
+
+
+
+                      The monitoring system may consist of a field panel with analog gauges. This type
+                      of panel is usually mounted close to the engine. From this panel the operator can
+                      start the engine and monitor the gauges on the panel. This panel usually has a
+                      throttle and start and shutdown switches. The gauges on the panel incorporate
+                      shutdown switches. For example, the temperature gauge has a built-in switch,
+                      which will trip the engine if the temperature goes above a certain limit. The oil
+                      pressure gauge will also have a trip, which shuts down the engine on low oil
+                      pressure. An example of this type of panel is shown in Fig. 45.
+                      The digital type of monitoring and control system has become very popular.
+                      Digital systems, as shown in Fig. 46, monitor and control most engine functions.
+                      It has a microprocessor based control module (ECM), which takes inputs from
+                      engine sensors. It controls all engine functions such as engine speed, timing,
+                      boost pressure and exhaust gas recirculation. The digital system may be
+                      connected to a field mounted operator interface panel as shown in Fig. 47, or a
+                      remote panel in a control room. The operator is able to input some control
+                      variables such as engine speed and load. Most functions are controlled by the
+                      microprocessor.
+FIGURE 46
+Engine Management
+System)
+                                                    Chapter 6 • Internal Combustion Engines          235
+
+
+Shutdowns of the engine are also built into digital based systems. They are
+programmed to shut the engine down if limits are exceeded. The shutdowns are
+connected to an alarm panel, which makes the operator aware of the alarm
+condition that exists. The alarm must be cleared before the engine will restart.
+The engine may also shutdown if the microprocessor fails. Microprocessor
+problems can be difficult to troubleshoot, and repair involves replacing
+electronic components.
+
+                                                                                           FIGURE 47
+                                                                                           Control Panel for a
+                                                                                           Digitally Controlled
+                                                                                           Engine
+                                                                                           (Reprinted Courtesy of
+                                                                                           Caterpillar Inc.)
+
+
+
+
+ENGINE GOVERNING
+
+
+It is usually necessary to regulate the speed of an internal combustion engine,
+other than the automotive type, by an automatic device known as a governor.
+In the case of a spark ignition engine, such as the gasoline engine, varying the
+amount of the air-fuel mixture entering the engine cylinder controls the speed. A
+throttle valve is linked to a governor. The governor consists basically of spring-
+loaded flyweights driven by gearing from the engine crankshaft. The weights
+produce a centrifugal force, which is balanced by the spring. Upon a change in
+engine speed, the weights will move the throttle valve by means of the linkage.
+With this method the quantity of the mixture entering the engine cylinder during
+the intake stroke is varied but the quality of the mixture, that is the ratio of fuel to
+air, remains practically the same at all loads.
+In the compression ignition engine such as the diesel, varying the amount of fuel
+entering the cylinder controls the speed. The amount of air entering on each
+intake stroke remains the same. Thus the quality or ratio of fuel to air will vary
+but the quantity of the mixture entering the cylinder during each intake stroke will
+remain the same.
+      236     B2 •Third Class • SI Units
+
+
+
+                        The governor regulates the fuel entering the engine cylinder. The governor is
+                        usually of the flyweight type. By means of a linkage, any movement of the
+                        weights is transmitted to the fuel injector or pump mechanism and the fuel flow
+                        is thus varied. A diagrammatic representation of a simple governor fly-ball
+                        governor was shown in Fig. 17.
+
+                        The governor shown in Fig. 48 has the fly ball connected to a hydraulic system.
+                        The fly ball output is connected to a pilot valve. The pilot valve sends oil under
+                        pressure to the top or bottom of the power piston. The power piston moves the
+                        fuel control valve.
+
+FIGURE 48
+Hydraulic Engine
+Governing System
+(Courtesy of Woodward
+Governor Company)
+
+
+
+
+                        The speed control of a microprocessor-controlled engine has speed sensor
+                        pickups connected to the microprocessor. The microprocessor controls the fuel
+                        to the fuel injection system. The speed sensor, as shown in Fig. 49 is mounted to
+                        a main engine shaft, such as the crankshaft. Pulses are created in the magnetic
+                        pickup when the teeth on the pickup rotor move past the pickup. The sensor
+                        sends out pulses to the electronic control module (ECM). Often an engine has
+                        more than one sensor, in case of sensor failure. If all sensors fail, the engine will
+                        shut down.
+Chapter 6 • Internal Combustion Engines     237
+
+
+
+                                   FIGURE 49
+                                   Magnetic Pickup Speed
+                                   Sensor
+238   B2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 10
+               Explain a typical start-up procedure for a large industrial diesel
+               engine, plus the routine monitoring requirements of a running
+               engine.
+
+
+
+
+               STARTING A DIESEL ENGINE
+
+
+               Before starting a diesel engine, special care should be taken to see that the fuel-
+               injection pump is primed and that it will deliver fuel oil to the cylinders with the
+               first revolution of the engine. Precautions should also be taken to ensure that all
+               valves work freely in their guides. If the valve stems should appear sticky a little
+               clean kerosene applied with a brush will usually free them.
+
+               All lubricators, mechanical and otherwise should be filled, the feed opened and
+               the pumps primed to ensure prompt delivery of the lubricating oil to all relative
+               moving parts. In circulation systems the level of oil in the main reservoir should
+               be checked and where independently driven circulating pumps are employed,
+               they must be put into operation before starting the engine. In some designs
+               manually operated semi-rotary pumps are fitted to the engine circulation system
+               in order that oil can be manually fed to the bearings, etc. before the engine
+               actually starts up.
+
+               The engine manufacturers instructions with regard to the cooling system
+               arrangements should also receive detailed attention and any recommendations
+               strictly observed. If air-cooling is used, the coolant level in the radiator should be
+               checked. When water-cooling is used, cooling water flow to the cooler should be
+               turned on.
+
+               A bypass switch or bypass button is usually provided to disable or override trips
+               during the start-up mode. For example, the oil pressure may not go above the
+               low oil pressure trip setting until the engine has started up. While starting the
+               engine the bypass switch is turned to the startup position or the bypass button is
+               pushed in to bypass the trips. Once oil pressure is above the trip setting, the
+               bypass button may be released or the switch returned to the run position.
+
+               If possible the diesel engine should be run with little or no load until normal
+               operating temperature has been reached. A cold diesel engine sounds rough or
+               harsh and smoothes out as the engine temperature increases. When the engine
+               operating temperature has been reached, the load can be applied slowly.
+                                                Chapter 6 • Internal Combustion Engines   239
+
+
+Once the engine is under load, it should be monitored until the operating
+variables have stabilized. It should be monitored both physically, at the location
+of the engine, and remotely by control room operators. Notes should be made of
+any problems and logged for communication to operators on other shifts and for
+follow up action if maintenance is needed.
+
+
+ROUTINE MONITORING
+
+Routine monitoring of a running engine involves monitoring the exterior of the
+engine for signs of problems such as oil leaks and smoke. It also involves
+monitoring the gauges on the control panel of the engine. Common operational
+variables to monitor include:
+
+       •   Oil pressure
+       •   Coolant temperature
+       •   Exhaust temperature
+       •   Air filter differential pressure
+       •   Oil temperature
+       •   Fuel supply pressure
+       •   Fuel tank level
+
+A log can be kept of values of required readings. If the engine is monitored
+remotely, the control operator can monitor these variables remotely. He may be
+able to graph up variables he chooses, to view trends. Alarms are usually set to
+alert the control operator of any variables out of normal operating ranges.
+

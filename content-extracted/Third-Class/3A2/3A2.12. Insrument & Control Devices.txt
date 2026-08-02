@@ -1,0 +1,1243 @@
+Part A2                              CHAPTER 12
+
+          Instrument & Control
+                      Devices
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+
+       1. Describe the design, operation and applications for the following temperature
+          devices: bimetallic thermometer, filled thermal element, thermocouple, RTD,
+          thermistor, radiation and optical pyrometers.
+
+       2. Describe the design, operation and applications for the following pressure
+          devices: bourdon tubes, bellows, capsules, diaphragms, and absolute
+          pressure gauge.
+
+       3. Describe the design, operation and applications for the following flow devices:
+          orifice plate, venturi tube, flow nozzle, square root extractor, pitot tube, elbow
+          taps, target meter, variable area, nutating disc, rotary meter and magnetic
+          flowmeter.
+
+       4. Describe the design, operation and applications for the following level devices:
+          atmospheric and pressure bubblers, diaphragm box, differential pressure
+          transmitter, capacitance probe, conductance probes, radiation and ultrasonic
+          detectors and load cells.
+
+
+
+
+                                                                            479
+                                                Chapter 12 • Instrument & Control Devices         481
+
+
+
+
+ OBJECTIVE 1
+Describe the design, operation and applications for the following
+temperature devices: bimetallic thermometer, filled thermal element,
+thermocouple, RTD, thermistor, radiation and optical pyrometers.
+
+
+
+
+BIMETALLIC THERMOMETER
+
+
+The operation of this thermometer depends on the principle that dissimilar
+metals expand at different rates when heated. It consists of two thin metal strips
+of different materials welded together face to face. When heated, they expand at
+different rates causing the assembly to bend, as shown in Fig. 1.
+
+                                                                                       FIGURE 1
+                                                                                       Bimetal Strip
+
+
+
+
+To obtain considerable rotation of a pointer on a scale and spread the scale for
+maximum accuracy in reading temperatures, the bimetal strip is wound in the
+form of a helix, as indicated in Fig 2. This application is used extensively in dial
+thermometers.
+                                                                                       FIGURE 2
+                                                                                       Helix Strip
+      482         A2 •Third Class • SI Units
+
+
+
+                           Table 1 lists the coefficient of thermal expansion of six commonly used metals.
+                           Only metals having a wide difference in coefficients, such as brass and invar, are
+                           used together.
+
+TABLE 1                                            Material              Coefficient/°C
+Coefficients of                                    Aluminum                0.0000238
+Expansion                                           Brass                  0.0000184
+                                                    Copper                 0.0000165
+                                                     Invar                 0.0000009
+                                                      Iron                 0.0000120
+                                                     Steel                 0.0000120
+
+
+
+                           FILLED THERMAL ELEMENT
+
+
+                           A filled thermal element system consists of the following:
+
+                                   •   A bulb immersed in the measuring fluid
+                                   •   A long capillary or fine bore tube
+                                   •   A measuring unit that may be a bourdon tube or bellows
+                                   •   A filling fluid that may be a liquid or gas
+
+                           The whole system, shown in Fig. 3, is gas tight and filled completely with an
+                           appropriate liquid or gas. The bulb is inserted in a vessel or pipe where a
+                           temperature measurement is required. Thermowells are used to protect the bulb
+                           from erosion and corrosion.
+
+                           As the temperature at the point of measurement increases, the liquid or gas will
+                           expand. Since the volume is fixed, the pressure in the whole system must
+                           increase. A Bourdon tube or bellows will respond to the change in pressure by
+                           moving a pointer or recording pen.
+                                               Chapter 12 • Instrument & Control Devices         483
+
+
+
+                                                                                      FIGURE 3
+                                                                                      Filled Thermal
+                                                                                      Elements
+
+
+
+
+THERMOCOUPLE
+
+
+One of the most widely used temperature sensing devices is a thermocouple. It
+consists of two wires, each made from a different metal. One end of each wire is
+joined together and the other end is connected to a meter or electrical circuit, as
+shown in Fig. 4. If the joined end, often called the measuring junction, is heated,
+a measurable voltage is generated across the meter. The free end, referred to as
+the reference junction, may be connected to a millivoltmeter, which is calibrated
+to read in degrees of temperature. The voltage generated by a thermocouple is
+proportional to the temperature differential across the measuring and reference
+junctions.
+
+The measuring junction of a thermocouple is placed at the point of temperature
+measurement while the millivoltmeter, with the reference junction, may be some
+distance away. The measuring junction can be placed in the path of the flue
+gases in a boiler while the meter may be placed on a control panel.
+      484     A2 •Third Class • SI Units
+
+
+
+FIGURE 4
+Thermocouple Circuit
+
+
+
+
+                       Various combinations of metals may be used depending on the temperature
+                       range to be measured. Some types of thermocouples and their temperature
+                       ranges are shown in Table 2.
+TABLE 2
+Thermocouple Ranges
+                                Type of Thermocouple                 Temperature Range ° C
+                       Iron - Constantan                           - 18°      to       760°C
+                       Chromel - Alumel                            260°       to       1260°C
+                       Platinum/Rhodium - Platinum                 538°       to       1480°C
+                       Copper - Constantan                         180°       to       370°C
+
+
+                       When a thermocouple is used to measure temperature in a pipe or a heat
+                       exchanger, a thermowell is used. This arrangement is shown in Fig. 5.
+
+
+
+FIGURE 5
+Thermocouple and
+Protecting Well
+                                               Chapter 12 • Instrument & Control Devices   485
+
+
+
+RTD
+
+
+A RTD (resistance temperature detector) operates on the principle that the
+resistance of a metal, such as silver, copper, nickel, or platinum, increases in
+direct proportion to the rise in temperature. This is referred to as a positive
+temperature co-efficient. An RTD consists of a wire wound resistance forming part
+of a Wheatstone bridge. A change in temperature will cause the bridge to
+become unbalanced. The voltage imbalance across the bridge can be used for
+indicating, recording, and controlling. Resistance thermometers are more
+sensitive than thermocouples over small temperature ranges.
+
+
+
+THERMISTOR
+
+
+The term "thermistor" evolved from the phrase "thermally sensitive resistor.”
+Thermistors are temperature sensitive materials that decrease in resistance with
+an increase in temperature. This is known as a negative temperature co-efficient.
+Thermistors exhibit a large change in resistance over a relatively small range of
+temperature. There are two main types of thermistors, positive temperature
+coefficient (PTC) and negative temperature coefficient (NTC). NTC thermistors
+are commonly used for temperature measurement.
+
+A thermistor is made by compressing oxides of cobalt, iron, manganese, or nickel
+into desired shapes, and connecting them in a bridge circuit for temperature
+measurement.
+
+One disadvantage of the thermistor is its greater nonlinearity with temperature,
+as compared to resistance thermometers.
+
+
+
+RADIATION PYROMETER
+
+
+This instrument operates on the principle that the intensity of heat radiation
+from the surface of a body increases proportionately to the fourth power of the
+absolute temperature of a body. Energy from a hot object is focused on a
+thermopile (a number of thermocouples connected in series) by a pyrometer
+lens. The voltage generated by the thermopile can operate a voltmeter with a
+scale calibrated in °C, or it may be used to record and control temperatures in the
+same way as thermocouples. Fig. 6 shows a simplified sketch of the radiation
+principle.
+      486      A2 •Third Class • SI Units
+
+
+
+FIGURE 6
+Radiation Pyrometer
+
+
+
+
+                        Radiation pyrometers are used in the following applications:
+
+                                •   The measured temperature is above the range of thermocouples
+                                •   The furnace atmosphere is detrimental to thermocouples
+                                •   It is impossible to contact the material where temperature is
+                                    measured
+
+
+                        OPTICAL PYROMETER
+
+
+                        The optical pyrometer, shown in Fig. 7, operates on the principle that the color
+                        of a hot object is a measure of its temperature. In the pyrometer, the light from
+                        a hot body is compared to the light emitted by a heated filament. By reducing
+                        the resistance in the electrical circuit, more current is allowed to pass through the
+                        filament and to be brighter in color. When the brightness of the filament is equal
+                        to brightness of light from the hot body, the amount of current passing through
+                        the filament will be proportional to the temperature of the object. The scale on
+                        the ammeter will be calibrated in °C.
+FIGURE 7
+Optical Pyrometer
+                                              Chapter 12 • Instrument & Control Devices        487
+
+
+
+
+OBJECTIVE 2
+Describe the design, operation and applications for the following
+pressure devices: bourdon tubes, bellows, capsules, diaphragms,
+and absolute pressure gauge.
+
+
+
+
+BOURDON TUBE
+
+
+A Bourdon tube gauge has an oval cross section, which is often shaped in the
+form of a C, having an arc span of about 270°. The free end of the tube is
+sealed, while the other end that contains the pressure inlet is connected to a
+socket. When pressure is applied to the inside of the tube, it causes the tube to
+assume a more circular cross section, as shown by the dotted lines in Section “A-
+A” of Fig.8. As the tube becomes more circular in cross section, it straightens
+out to some extent and causes the free end to move. This linear motion of the
+free end is transmitted through a link to a geared sector and pinion that causes
+rotation of the pointer. If the pressure in the boiler or pressure vessel should
+decrease, the tube will act like a spring and will tend to return to its original
+shape.
+
+                                                                                    FIGURE 8
+                                                                                    Bourdon Tube Gauge
+       488       A2 •Third Class • SI Units
+
+
+
+                          Fig. 9 shows the components of a Bourdon tube gauge, which operates in a
+                          similar manner to Fig. 8. The purpose of the hairspring is to take up any backlash
+                          or play between the gear teeth of the pinion and those of the sector.
+
+
+FIGURE 9
+Pressure Gauge
+Components
+(Courtesy of Ametek/US
+Gauge)
+
+
+
+
+                          Fig.10 illustrates a double Bourdon tube steam gauge that is used on portable
+                          units or where external vibrations will cause fluctuations in the gauge indication.
+                          When an increased pressure is applied to the gauge, both tubes will deflect
+                          outward and cause the rack or arm to move to the right and produce rotation of
+                          the gear and pointer.
+
+
+FIGURE 10
+Double Bourdon Tube
+Steam Gauge
+                                              Chapter 12 • Instrument & Control Devices      489
+
+
+A Bourdon tube can also be shaped into a spiral or a helix, as shown in Fig. 11
+and 12. The spiral or helix type is often used to develop sufficient power and
+rotation to position a pen directly on a chart without the use of gears. With
+more windings, a greater degree of rotation is obtained. Like the “C” type, they
+are used only through that portion of the range where rotation is linear with the
+applied pressure to the tube.
+
+                                                                                    FIGURE 11
+                                                                                    Spiral Bourdon Spring
+
+
+
+
+                                                                                    FIGURE 12
+                                                                                    Helix Bourdon Tube
+
+
+
+
+A great range of pressure gauges with Bourdon tubes is available, as shown in
+Fig. 13. In vacuum measurement, air is withdrawn from the gauge, and the tube
+moves inwards.
+
+                                                                                    FIGURE 13
+                                                                                    Some Pressure Gauge
+                                                                                    Ranges
+      490     A2 •Third Class • SI Units
+
+
+
+
+                       BELLOWS
+
+
+                       The bellows or capsule element, as a pressure-deflecting element, is useful and
+                       accurate in the range between 250 mm water and about 350 kPa. It consists of a
+                       metal tube that may expand in the direction of its length. When made in large
+                       diameters, they develop considerable force and are better able than the Bourdon
+                       tube. The bellows or capsule elements are made in one of several ways:
+
+                               •   Stamped out mechanically from cylindrical stock tubing
+                               •   Consists of several annular rings welded together
+                               •   Turned from solid cylindrical stock
+                               •   Consists of a series of capsules, as shown in Fig. 14, with each
+                                   capsule designed to expand lengthwise
+
+                       An increase in the number of corrugations in the bellows causes further travel of
+                       the tube. By using bellows or capsules with large diameter and many
+                       corrugations, it is possible to derive considerable movement from very low
+                       pressures.
+
+                       In the range of 0 to 210 kPa, it is customary to use separate calibrating springs
+                       rather than depend on the spring rate of the bellows itself. It is in this range that
+                       the great majority of bellows units are used, particularly in transmitters,
+                       recorders, and controllers. It is standard practice to use springs to assure
+                       constant rate of deflection, for a given pressure, in any of these units. The
+                       springs may be mounted in the bellows or externally.
+
+FIGURE 14
+Bellows Made Of
+Capsules
+
+
+
+
+                       Fig. 15 illustrates a simple type of bellows having the pressure applied against the
+                       outside surface. In other designs the pressure may be applied to the inside of the
+                       bellows.
+                                                Chapter 12 • Instrument & Control Devices       491
+
+
+
+                                                                                       FIGURE 15
+                                                                                       Pressure-Actuated
+                                                                                       Bellows Loaded With
+                                                                                       Tension Calibrating
+                                                                                       Spring
+
+
+
+
+With this type, in Fig.15, the pressure acting on the outside of the bellows will
+cause it to contract thus moving the linkage. This movement may be used for an
+indicating pointer, a recording pen, or a transmitting mechanism. When the
+maximum design pressure is reached, the overload stop stops further movement
+of the bellows to prevent damage to the linkage, indicator, and the bellows.
+
+Bellows or capsules are made of material suitable for the application and is
+available in all of the materials from which Bourdon tubes are made. Brass or
+phosphor bronze is often prescribed for average, non-corrosive process
+measurements. Both springs and bellows are so carefully made and heat-treated
+that they have an extremely long cyclic life before exhibiting fatigue.
+
+
+CAPSULES
+
+Fig. 16 illustrates a pressure indicator using a multiple capsule arrangement as the
+pressure-sensing element. The pressure to be measured is applied inside the
+capsules and the force developed is balanced by the spring action of the multiple
+capsule arrangements. In this type, the outside surface of the assembly is
+exposed to atmospheric pressure so the indication is gauge pressure.
+      492      A2 •Third Class • SI Units
+
+
+
+FIGURE 16
+Multiple Capsule
+Pressure Indicator
+
+
+
+
+                        DIAPHRAGMS
+
+
+                        For very low pressures up to ± 250 mm of water a non-metallic diaphragm,
+                        called a limp diaphragm, is made to distort and either stretch, compress, or
+                        deflect a spring. The material in the diaphragm must be completely free of any
+                        spring characteristics and may include a plastic, cotton-lined rubber, leather, or
+                        impregnated silk.
+
+                        Fig. 17 shows a sectional view of a diaphragm. A thin metal disc is attached to
+                        the diaphragm at the center to give it added strength. Fig. 18 details
+                        schematically the principals involved. The diaphragm is connected by a pushrod
+                        to a pointer through a series of linkages.
+FIGURE 17
+Diaphragm Sectional
+View
+
+
+
+
+                        Pressure or vacuum to be applied to the gauge is connected to the housing that
+                        encloses the diaphragm. With an increase in pressure, the diaphragm and the
+                        pushrod rise to lift the pointer. But, if a vacuum is measured the pressure in the
+                        casing would be below that of the atmosphere. The diaphragm and the pointer
+                        would then be forced downward to indicate a negative pressure or vacuum on
+                        the scale. The zero pressure indication may be in the middle of the scale so
+                        positive or negative (vacuum) pressures can be indicated in mm of water. Such
+                        gauges are used to measure draft in a boiler furnace.
+                                             Chapter 12 • Instrument & Control Devices    493
+
+
+
+                                                                                  FIGURE 18
+                                                                                  Diaphragm Pressure
+                                                                                  Indication
+
+
+
+
+ABSOLUTE PRESSURE GAUGE
+
+
+Fig. 19 shows a pressure gauge that can be used to measure absolute pressure. A
+vacuum is created between the two concentric bellows. When the pressure
+under measurement is applied inside the casing, the evacuated bellows will be
+compressed until the force applied to the bellows is equal to the force of the
+spring. As atmospheric pressure acts on both sides of the bellows plate, its
+effects are neutralized.
+      494     A2 •Third Class • SI Units
+
+
+
+FIGURE 19
+Bellows Absolute
+Pressure Gauge
+                                                  Chapter 12 • Instrument & Control Devices         495
+
+
+
+
+ OBJECTIVE 3
+ Describe the design, operation and applications for the following
+ flow devices: orifice plate, venturi tube, flow nozzle, square root
+ extractor, pitot tube, elbow taps, target meter, variable area, nutating
+ disc, rotary meter and magnetic flowmeter.
+
+
+
+ORIFICE PLATE
+
+An orifice plate is the most common form of restriction that is used in flow
+measurement. Fig. 20 illustrates how the pressure of a fluid changes as it passes
+through the orifice plate. The lowest pressure occurs at the point where the fluid
+has the smallest cross sectional area and this point is called the vena contracta. It is
+located a short distance downstream from the orifice plate. From this point after
+the orifice plate, the pressure begins to increase again. But, the entire pressure
+drop is not recovered as some permanent loss of energy occurs due to friction
+and turbulence.
+
+                                                                                           FIGURE 20
+                                                                                           Pressure Variations
+                                                                                           Through Orifice Plate
+
+
+
+
+The pressure differential across the orifice plate is measured by a high-pressure
+connection before the plate and a low-pressure connection after it, as shown in
+Fig. 21. This differential pressure is directly related to the flow rate through the
+piping and the orifice plate. A manometer or a diaphragm element is used to
+measure the differential pressure, which is then used to produce the flow rate
+indication.
+       496       A2 •Third Class • SI Units
+
+
+
+FIGURE 21
+Orifice Plate with
+Pressure Taps
+
+
+
+
+                          Fig. 22 shows various designs of orifice plates. It consists of a disc of metal
+                          about 1.6 mm to 6 mm thick, with an opening of a fixed area. A concentric type
+                          is the most common but the eccentric and segmental orifice plates are also used.
+                          The outside diameter of the plate is such that it will fit inside the bolt circle on
+                          standard pipe flanges. Special flanges with high and low-pressure connections
+                          drilled in them are used for differential pressure measurement. This is known as
+                          a flange tap connection.
+                          When orifice plates are made thicker to prevent the plate from bulging due to
+                          excessive differential pressures, one edge of the plate may be beveled. In this
+                          case, the sharp edge must always face the upstream side of the flow.
+
+FIGURE 22
+Orifice Plates
+
+
+
+
+                          The orifice plate has the advantage over other types of metering restrictions
+                          because it is easy to install and replace. It is low in cost, and different sizes may
+                          be easily substituted to give different flow ranges. A most undesirable feature is
+                          the high permanent pressure loss that is created due to the turbulence in the flow
+                          across the orifice plate.
+
+                          VENTURI TUBE
+
+
+                          Another type of restriction used for measuring flow is the venturi tube,
+                          illustrated in Fig. 23. This is a fitting, installed between flanges, which converts
+                          to a minimum cross section, called the throat and then diverges to the original
+                          pipe size. High and low pressure taps are installed at specified locations as
+                          indicated.
+                                               Chapter 12 • Instrument & Control Devices       497
+
+
+
+                                                                                      FIGURE 23
+                                                                                      Venturi Tube
+
+
+
+
+A venturi tube produces less permanent pressure drop than an orifice plate. It
+will handle about 60% more flow than an orifice plate with the same pipe size
+and the same pressure differential. On the other hand, the venturi tube has the
+disadvantages of bulkiness and high cost.
+
+
+FLOW NOZZLE
+
+The flange type flow nozzle, shown in Fig. 24, is an adaptation of the venturi
+tube. It is essentially a venturi tube without a diverging section.
+
+                                                                                      FIGURE 24
+                                                                                      Flow Nozzle
+
+
+
+
+Pressure recovery is not as efficient as with a venturi tube, since the fluid
+expands in a turbulent manner after it passes the throat section. Its principle use
+is for the measurement of high velocity flow streams.
+
+A flow nozzle will accommodate a greater rate of flow (about 60%) than an
+orifice plate for a given differential pressure and throat diameter. The high-
+pressure connection is usually located one pipe diameter from the nozzle inlet
+face. The outlet of the nozzle should cover the low-pressure tap, which is
+located 0.5 times the pipe diameter from the inlet face.
+498   A2 •Third Class • SI Units
+
+
+
+               Compared to the orifice plate, the flow nozzle will require fewer sections of
+               straight pipe at the fluid approach and discharge sides. Nozzles are more
+               difficult to install than orifice plates. The pipe must be sprung sideways before
+               the nozzle can be inserted in the pipeline.
+
+               Flow nozzles tend to sweep particles through the throat, but some fouling may
+               occur. For this reason, nozzles are not recommended for measurement of fluids
+               with high solids concentrations unless the nozzle can be mounted in vertical
+               pipes with the flow downwards. In order to achieve fine accuracy when
+               measuring liquids with entrained gases, nozzles should point upward.
+
+               Another disadvantage is that the nozzle is two or three times more expensive
+               than the orifice plate, or even more, if it is mounted at the factory in a spool
+               piece of pipe.
+
+
+               SQUARE ROOT EXTRACTOR
+
+
+               When a float type manometer is connected to an orifice plate or venturi tube, the
+               movement of the float and the output spindle is proportional to the differential
+               pressure. However, in many plant operations it is necessary to have an output
+               from an instrument that is proportional to flow. Since the flow is proportional
+               to the square root of the pressure differential, a square root extractor is required
+
+               Therefore, the purpose of a Square Root Extractor is to linearize the flow signal.
+               The output signal from most differential pressure devices is the Square Root of
+               the differential pressure.
+
+
+               PITOT TUBE
+
+
+               If a tube is placed with its open end facing into a stream of fluid, the fluid
+               impinging on the open end will be brought to rest, and its kinetic energy
+               converted into pressure energy. The pressure built up in the tube will be greater
+               than that in the free stream by an amount equal to the impact pressure or the
+               pressure produced by the loss of kinetic energy.
+
+               This increase in pressure will vary as the square of the velocity of the fluid
+               stream. The difference between the pressure in the tube and the static pressure
+               of the stream is a measure of the impact pressure, and indicates the velocity of
+               the fluid stream. The static pressure is measured by tapping into the pitot tube.
+               One of the traditional pitot tube designs is shown in Fig. 25.
+                                              Chapter 12 • Instrument & Control Devices      499
+
+
+
+                                                                                    FIGURE 25
+                                                                                    Pitot Tube
+
+
+
+
+The pitot tube used in a single location is particularly sensitive to upstream
+disturbances. For this reason, an upstream piping run of 50 times the pipe
+diameter is recommended.
+
+For more accurate measurement, static pressure should be measured at more
+than one point. The impact and static pressures should be at right angles to each
+other, as shown in Fig. 26.
+
+                                                                                    FIGURE 26
+                                                                                    Pitot Tube
+      500      A2 •Third Class • SI Units
+
+
+
+                        Pitot tubes are used where the permanent pressure loss through other devices
+                        cannot be tolerated, and where the accuracy is not of prime concern. Pitot tubes
+                        have disadvantages that limit their use in industrial applications:
+
+                                •   Low accuracy, at low velocities
+                                •   Tendency to plug in fluids containing suspended solid particles unless
+                                    provision is made for purging or flushing
+                                •   Sensitivity to local disturbances in flow
+
+                        The device is affected little by corrosion and erosion because the opening of the
+                        impact nozzle measures total head pressure, and is reasonably independent of the
+                        size and the shape of the nozzle. The pitot tube is a useful device for making
+                        temporary measurements of flow, and is used extensively in measuring the
+                        velocity of aircraft relative to the air. It causes practically no pressure loss in the
+                        flowing stream and is readily installed through a nipple in the side of the pipe.
+                        Another advantage is low cost.
+
+                        The averaging pitot tube, shown in Fig. 27, is a modified version of the standard
+                        pitot tube which circumvents many of the problems associated with flow profiles
+                        across pipes and ducts.
+
+                        Averaging pitot tube senses impact pressure caused by the fluid velocity by
+                        means of four ports of equal cross-sectional area distributed along the pipe
+                        diameter to provide a single indication of the average flow through the pipe.
+                        Static pressure is measured by a tube terminating in a port, which faces
+                        downstream at the centerline of the fluid connector.
+FIGURE 27
+Averaging Pitot Tube
+                                              Chapter 12 • Instrument & Control Devices     501
+
+
+Averaging pitot tubes are suitable for measuring the rate of flow of high
+temperature, high pressure, and corrosive fluids. Some models are designed to
+allow installation, removal, or reinsertion without shutting down the system.
+
+
+ELBOW TAPS
+
+
+Elbow taps are an economical method of measuring flow rate. The device is
+made by drilling two taps in an existing elbow and connecting the taps to a
+transmitter. Since the elbow is already in the piping system, no further pressure
+loss is experienced. The taps are located midway around the elbow and on the
+inside and outside of the elbow. A long length of straight pipe before the elbow,
+and high velocity fluid flow, is required. Elbow taps measure the differential
+pressure due to the change in centrifugal force as the fluid direction is changed
+through the elbow. Fig.28 shows a typical elbow tap.
+
+                                                                                    FIGURE 28
+                                                                                    Elbow Tap
+
+
+
+
+From Instrumentation For Process Measurement and Control by Norman A.
+Anderson, Copyright 1980 Reprinted with the permission of the publisher, Chilton
+Book Company, Radnor, PA.
+      502      A2 •Third Class • SI Units
+
+
+
+
+                        TARGET FLOWMETER
+
+
+                        Fig. 29 shows a schematic of a target flowmeter with a pneumatic flow
+                        transmitter, and an output that is proportional to the applied force.
+
+                        The target flowmeter operates by measuring the impact force provided by a
+                        flowing fluid. The fluid impinging on the target will be brought to rest, so the
+                        pressure increases by V 2/2g in terms of head, where V is the velocity in m/s,
+                        and g is the acceleration due to gravity. The force developed on the target is
+                        balanced through the force bar by air pressure in the bellows so that a 20-100
+                        kPa signal is obtained that is proportional to the square root of the flow.
+
+                        The target flowmeter requires the same length of straight pipe upstream and
+                        downstream as an orifice. The accuracy may be in the range of ±0.5%. The
+                        meter can be used in such difficult flow measuring applications as hot, tarry,
+                        sediment-bearing fluids, or corrosive and abrasive slurries. Targets with
+                        diameters of 0.6, 0.7, and 0.8 times tube diameter are available. Pressures as high
+                        as 10 000 kPa, at temperatures up to 400°C, can be handled when the transmitter
+                        is welded into the line.
+
+FIGURE 29
+Target Flow Meter
+                                                 Chapter 12 • Instrument & Control Devices       503
+
+
+
+VARIABLE AREA METER
+
+
+The variable area meter or rotameter, shown in Fig. 30, is mainly used as an
+indicating device. The variable area meter consists of a tapered tube in which a
+float or rotor can move freely up or down. The fluid being measured flows
+through the tube from the bottom to the top, and this causes the float to take
+position part way up the tube. As the flow increases, the float assumes a higher
+position and the flow rate can be read from a graduated scale located adjacent to
+the tube or etched directly on it.
+
+The float of the meter adjusts the area surrounding the float by rising or falling
+with a change in flow so the differential pressure across the float is kept constant.
+
+Advantages of this meter include low cost, simple construction, low-pressure
+drop through the meter and good accuracy.
+                                                                                        FIGURE 30
+                                                                                        The Glass Tube
+                                                                                        Rotameter
+      504      A2 •Third Class • SI Units
+
+
+
+
+                        NUTATING DISC METER
+
+
+                        A nutating disc meter consists of a flat circular disc that has a ball-like structure
+                        at the center. The bottom part of the ball rests in a socket while the top of the
+                        ball has a small shaft protruding from the center, which turns a propeller-like
+                        gear connected to the integrator. The upper part of the plate is unrestrained and
+                        the shaft assumes a position about 15° from vertical.
+
+                        The flat disc has a slot in which a fixed vertical partition is rigidly placed so that
+                        the motion of the disc is restricted to a definite pattern. One end of the disc
+                        diameter will rise as the disc rotates on the ball and the other end will drop. The
+                        division plate also serves to partition the inlet flow to the meter from the
+                        discharge. As the water enters the meter, it causes the disc to wobble. While
+                        water is being admitted under the disc, the water above the disc is discharged
+                        with each revolution trapping a given volume of liquid. The free end of the disc,
+                        containing the shaft, moves in a circular path as the disc nutates. This circular
+                        motion rotates the gear train and drives the counter. The pressure of the water
+                        provides energy to rotate the meter. Fig. 31 helps to illustrate the principle of
+                        operation.
+
+                        The nutating disc type is the most common meter in use, especially in domestic
+                        and industrial water supplies.
+
+FIGURE 31
+Nutating Disc Meter
+                                                Chapter 12 • Instrument & Control Devices       505
+
+
+
+ROTARY METER
+
+
+A rotary meter, shown in Fig. 32, is suitable for gas measurement only. It
+consists of lobed impellers operating in the directions shown by the arrows.
+Exterior timing gears keep the teeth mesh in the correct phase and an exterior
+counter registers the accumulated revolutions.
+
+In operation, inlet gas fills the space shown shaded in position 1. The differential
+pressure between inlet and outlet causes the impellers to rotate. A specific
+volume “A" of gas is trapped in position 2, while “B” is filling with gas that will
+be similarly trapped as shown in position 3. For gas to escape “A”, it imparts a
+further rotation to the left-hand impeller. Once established, rotation is
+continuous while a pressure differential remains.
+
+                                                                                       FIGURE 32
+                                                                                       Principle of Gas Flow
+                                                                                       Through a Rotary
+                                                                                       Meter
+
+
+
+
+MAGNETIC FLOWMETERS
+
+
+Magnetic flowmeters are based on Faraday’s Law of electromagnetic induction
+that states that when a conductor moves through a constant magnetic field, a
+voltage is produced which is proportional to the relative velocity at 90° to the
+field. For best results the conductor should pass through the field at right angles.
+Referring to Fig. 33, the magnetic flow meter consists of the following:
+
+       •   Two magnetic coils saddled on either of the pipe
+       •   Two electrodes opposite each other
+       •   An insulated liner
+       •   A signal conditioner
+      506          A2 •Third Class • SI Units
+
+
+
+FIGURE 33
+Magnetic Flowmeter
+
+
+
+
+                            The two coils, shown in Fig. 34, are positioned on opposite sides of the pipe and
+                            the field between them is perpendicular to the pipe.
+
+FIGURE 34
+Coils and Fields
+
+
+
+
+                            The liquid, which must be conductive, flows through a pipe that is lined with an
+                            insulating material such as fiberglass, neoprene, Teflon, or other suitable material.
+                            The liquid serves as the conductor between the electrodes. This type of meter
+                            can accurately measure flows from 10-3 to 105 m3/h and the only limitations on
+                            pressure and temperature are what the pipeline and the insulated liner can safely
+                            handle. Viscosity and density changes have no effect on the accuracy. This is a
+                            bi-directional meter, as upstream or downstream piping does not affect the
+                            magnetic flowmeter. Because of the clear flow-through construction there is no
+                            pressure loss across this meter.
+                                             Chapter 12 • Instrument & Control Devices   507
+
+
+The advantages of this meter are:
+
+       •   Unobstructed flow, which gives no pressure loss
+       •   Suitable for slurries and acids
+       •   Bi-directional
+       •   Linear
+       •   Large range ability and large volumes
+
+The disadvantages are:
+
+       •   Fluid has to be conductive, will not work in hydrocarbons
+       •   Larger sizes are big, heavy, and expensive
+       •   A buildup of material on the inside of the pipe wall could become a
+           factor if the buildup is not of the same conductivity as the liquid
+       •   Pipe must always be full of liquid to obtain maximum performance
+      508     A2 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 4
+                        Describe the design, operation and applications for the following
+                        level devices: atmospheric and pressure bubblers, diaphragm box,
+                        differential pressure transmitters, capacitance probe, conductance
+                        probes, radiation and ultrasonic detectors, and load cells.
+
+
+
+                       ATMOSPHERIC BUBBLER
+
+                       In the bubble pipe level measurement system, the pressure of air or other gas
+                       that is required to overcome the opposition of liquid head is proportional to the
+                       level.
+
+                       Fig. 35(a) shows a simple bubbler system. A needle valve or pressure regulator
+                       provides a source of gas or air pressure to a bubble pipe immersed at a fixed
+                       depth in the liquid. The bottom of the bubbler standpipe is located at the zero
+                       or datum line in the tank. Sufficient air pressure is supplied by the needle valve,
+                       or regulator, to give a slow but steady stream of bubbles when the tank level is at
+                       maximum. A rotameter may be used to determine the flow rate.
+
+                       Changes in measured level cause the pressure in the bubble pipe to vary by
+                       allowing more air to escape when the level drops and vice versa. A pressure-
+                       sensing instrument will convert this pressure into terms of liquid level on an
+                       indicator, level recorder, or manometer.
+FIGURE 35
+Atmospheric Bubbler
+System
+                                                Chapter 12 • Instrument & Control Devices       509
+
+
+Large variations in level will cause large fluctuations in the airflow, resulting in
+greater inaccuracy of measurements. A differential pressure regulator can be
+installed, as shown in Fig. 35(b), to maintain a constant pressure drop across the
+rotameter and give a more uniform flow out of the bubbler tube.
+
+The accuracy of level measurement is affected by changes in liquid density. With
+constant density, the accuracy can be ±1 to 2%. It is recommended that the
+distance between the bottom of the tank and the bubble pipe be not less than 75
+mm to avoid blockage of the pipe due to a sediment buildup.
+
+A V-notch should be cut in the bottom of the pipe so the air can come out in a
+steady stream of small bubbles rather than in intermittent, large bubbles.
+
+
+PRESSURIZED BUBBLER
+
+More complex bubble pipe systems are used for measuring levels in sealed or
+pressurized tanks. Liquid vaporization will increase the pressure above the
+liquid. If this pressure is sensed by the measuring system, the total measured
+pressure would be equal to the vapor pressure plus the pressure due to the liquid
+head. The system shown in Fig. 36 is used to overcome this problem.
+
+                                                                                       FIGURE 36
+                                                                                       Bubble Pipe System for
+                                                                                       Sealed Tanks
+      510     A2 •Third Class • SI Units
+
+
+
+                       This consists of a dual bubble pipe system. The HP (high pressure) side
+                       measures both the liquid head and vapor pressure while the LP (low pressure)
+                       side measures the vapor pressure only. Since the measurement of differential
+                       pressure is involved, any differential pressure instrument, including a transmitter,
+                       may be used. The output of this device would be proportional to the liquid level
+                       in the tank.
+
+                       The different designs of bubbler pipe systems described require no moving parts
+                       in contact with the liquid. This makes this system suitable for level measurement
+                       of high temperature and corrosive liquids or slurries. As only the piping or
+                       tubing is exposed to corrosion, maintenance involves items that are low in cost.
+
+                       A disadvantage of this system is that the liquid must be able to mix with the gas
+                       or air used. There must also be an access to the top or side of the tank so the
+                       piping can be installed properly.
+
+
+                       DIAPHRAGM BOX
+
+
+                       A diaphragm may be used as a level-sensing element for both open and closed
+                       tanks or vessels. One method of measuring the level in an open tank with a
+                       diaphragm box is illustrated in Fig. 37.
+
+                       It contains a diaphragm box consisting of two sections, with a flexible diaphragm
+                       between each section. The liquid level that is measured comes in contact with
+                       one side of the diaphragm, while the other side is contacted to a level instrument
+                       through a capillary tube. The diaphragm box is installed at a fixed point, usually
+                       the minimum level, of an open or thoroughly vented tank. The diaphragm box
+                       may be supported from the top of the tank by piping or rigid tubing while the
+                       diaphragm box is submerged in the liquid. The internal diameter of the capillary
+                       tubing, furnished with the box, is no larger than 2 mm.
+FIGURE 37
+Diaphragm Box Level
+Sensor
+                                                 Chapter 12 • Instrument & Control Devices      511
+
+
+When the level in the tank increases, the diaphragm is distorted farther as a
+greater pressure is exerted on the liquid side of the diaphragm. Greater
+deflection of the diaphragm causes the liquid in the capillary tubing to be
+compressed until its pressure is the same as the liquid head in the tank. This
+pressure is applied to a sensing element, which transmits a proportional motion
+to a pen, indicating pointer, or a flapper-nozzle assembly in a transmitter.
+
+The liquid in the diaphragm box and tubing should be at operating temperature
+when the pressure connections are made to the level instrument. The diaphragm
+box should not be under liquid pressure when this is done. Rubber diaphragms
+should not be subjected to temperatures above 65°C.
+This type of level sensor has a low initial cost and is relatively maintenance free.
+It is also satisfactory for liquids containing suspended solids and for slurries with
+finely divided particles.
+
+
+DIFFERENTIAL PRESSURE TRANSMITTER
+
+
+A diaphragm actuated differential pressure transmitter, shown in Fig. 38, is
+connected to a pressure vessel to measure level when there is a vapour above the
+liquid. A simplified cross sectional view of the diaphragm and transmitter
+assembly is illustrated in Fig. 39. In this example, the high-pressure side of the
+diaphragm is connected directly to the tank while the low-pressure side is filled
+with sealing fluid, usually water for water level measurement.
+
+                                                                                        FIGURE 38
+                                                                                        Level Measurement
+      512       A2 •Third Class • SI Units
+
+
+
+FIGURE 39
+Differential Pressure
+Transmitter
+
+
+
+
+                         In the transmitter, one end of the force bar is connected to the diaphragm while
+                         the other end acts as a flapper that restricts the amount of air bleeding through
+                         an air nozzle. A continuous air supply is provided to the transmitter so that the
+                         height of liquid in the tank can be converted into a constant proportional air or
+                         pneumatic output signal.
+
+                         When the level is at minimum, the transmitter is calibrated so that the output
+                         signal is at a minimum value, usually 21 kPa. As the level rises, the increasing
+                         head or column of liquid causes the pressure on the right hand side of the
+                         diaphragm, in Fig. 39, to be greater than the pressure on the left. This pressure
+                         differential causes the top of the force bar to rotate slightly clockwise about the
+                         fulcrum. This action results in a reduction in the clearance between the nozzle
+                         and the bar or flapper. Output from the pneumatic relay increases in direct
+                         proportion until the force in the feedback bellows balances the force on the
+                         diaphragm caused by the differential pressure. When the level rises to maximum,
+                         the output pressure increases to a maximum value of 100 kPa.
+
+
+                         CAPACITANCE PROBE
+
+
+                         A capacitor is simply two plates, separated by a distance, with an insulating
+                         substance between them having a known dielectric constant. Most gases have a
+                         dielectric constant of 1, while solids and liquids have a higher dielectric constant.
+                         The capacitor will store electrical energy and release it at a later time. The phase
+                         shift, if using AC power, or the amount of electrical potential stored, can be
+                         measured. Either of these two measurements will be an indication of the
+                         dielectric constant of the material between the conducting plates. This principle
+                         is used in continuous level measurement by measuring the stored potential (or
+                         the phase shift) as the level in a vessel rises between two capacitor plates.
+                                               Chapter 12 • Instrument & Control Devices       513
+
+
+The measurement device may consist of a probe placed in the vessel with the
+probe acting as one plate of the capacitor and the vessel wall acting as the other
+plate, as shown in Fig 40. In other applications, there may be two separate
+probes, or one probe within a second probe.
+
+                                                                                     FIGURE 40
+
+                                                                                     Capacitance Probe
+                                                                                     (Courtesy Petroleum
+                                                                                     Extension Service,
+                                                                                     University of Texas)
+
+
+
+
+                                                                                     FIGURE 41
+                                                                                     Capacitance Level
+                                                                                     Measurement
+
+
+
+
+From Instrumentation for Process Measurement and Control by Norman A.
+Anderson, Copyright 1980. Reprinted with the permission of the publisher, Chilton
+Book Company, Radnor, PA
+
+The probe, shown in Fig. 41, may be bare or coated with Teflon™. The bare
+probe is more likely to be used when measuring the level of solids within a
+vessel. The Teflon™ coated (insulated) probe will be used when measuring fluid
+levels.
+
+Advantages of the capacitance level instrument are:
+
+       •   No moving parts
+       •   Easy transmission of the signal from remote locations
+       •   Probes that can be designed for use in high temperature, high
+           pressure, and corrosive conditions
+     514      A2 •Third Class • SI Units
+
+
+
+                       The disadvantages of the capacitive level instrument are that it will have large
+                       errors due to changes in the:
+
+                               •   Dielectric constant of the material
+                               •   Composition of the material
+                               •   Temperature of the material
+
+                       To avoid these problems, the liquid being measured should have a uniform
+                       composition.
+                       These instruments have an accuracy of 1% to 2% of full scale.
+
+
+                       CONDUCTANCE PROBES
+
+                       Conductance probes are point level measurement devices used to open or close a
+                       circuit, which would alert the operator to a low or high-level condition. Two
+                       electrodes are immersed in the vessel. When a conducting fluid covers both
+                       electrodes, the circuit is closed. When the level falls below one of the electrodes,
+                       the circuit is opened. The fluid being measured must be capable of conducting
+                       an electric current of several mA. The closed circuit between the two electrodes
+                       can be amplified to start or stop a pump or send an alarm signal to a control
+                       panel. The conductive electrodes can be coated with Teflon™ or plastic, for use
+                       in high temperature or corrosive service. Fig. 42 shows a simple conductance
+                       level measurement system.
+
+FIGURE 42
+Conductance Level
+Measurement
+
+
+
+
+                       From Instrumentation for Process Measurement and Control by Norman A.
+                       Anderson, Copyright 1980. Reprinted with the permission of the publisher, Chilton
+                       Book Company, Radnor, PA
+                                                 Chapter 12 • Instrument & Control Devices         515
+
+
+
+RADIATION DETECTOR
+
+
+Radiation level measurement devices use a source of gamma radiation installed
+either inside the vessel or attached to the outside of the vessel. A detector is
+placed opposite the radiation source, and the amount of radiation received from
+the source is an indication of the level in the vessel. The radiation source may be
+located at the bottom of the vessel with the detector at the top, as shown in Fig.
+43. The source may be a strip of radiation material located vertically along the
+side of the vessel with the detector located on the opposite side. In either case,
+the higher the level in the vessel, the lower the reading will be on the detector, as
+more of the gamma radiation is absorbed by the contents of the vessel. A
+gamma ray is a very short wavelength electromagnetic radiation and, although
+highly penetrating in nature, they do not alter the contents of the vessel.
+
+                                                                                         FIGURE 43
+                                                                                         Radiation Level
+                                                                                         Measurement
+                                                                                         (Courtesy Petroleum
+                                                                                         Extension Service,
+                                                                                         University of Texas)
+
+
+
+
+Special precautions must be taken when dealing with these devices, since
+exposure of living tissue to gamma radiation has long-term health risks. The
+radiation source is usually a ceramic pellet contained in a lead-lined stainless steel
+container, with a narrow gap for the release of gamma particles. The container
+has a cover which can be moved over the gap when the vessel requires
+maintenance or when shipping the container.
+
+Radiation level measurement devices solve some unique problems of
+measurement by not being in contact with the contents of the vessel. However,
+these devices are high in cost and have special handling requirements.
+      516          A2 •Third Class • SI Units
+
+
+
+
+                            ULTRASONIC DETECTOR
+
+
+                            Ultrasonic level measurement devices rely on the change in the speed of sound
+                            through different substances. An ultrasonic pulse generator, operating in the 30
+                            to 40 kHz range, provides the source signal. For level measurement of solids,
+                            the generator and receiver must be located at the top of the vessel. For liquid
+                            level measurement, the transmitter and receiver may either be located at the top
+                            or at the bottom of a vessel. The receiver will record the time it takes for the
+                            sound to travel from the generator to the surface of the liquid (or solid) level
+                            being measured and back to the receiver. Once the speed of sound of the signal
+                            through the material is known, the level can be determined. These measurement
+                            devices must compensate for temperature changes, as the speed of sound in all
+                            substances changes with an increase or decrease in temperature.
+
+                            Fig. 44 shows a simple arrangement of an ultrasonic level measurement device.
+                            With accuracies of less than 2% of full scale, these devices are used in the
+                            measurement of level in large storage vessels and for determining the level of
+                            liquid at the bottom of deep wells.
+
+FIGURE 44
+Ultrasonic Level
+Measurement
+
+
+
+
+                            From Instrumentation for Process Measurement and Control by Norman A.
+                            Anderson, Copyright 1980. Reprinted with the permission of the publisher, Chilton
+                            Book Company, Radnor, PA
+
+
+
+                            LOAD CELLS
+
+                            The use of load cells for measuring the weight of the contents of tanks is gaining
+                            popularity. When the tank contains solids or highly corrosive liquids, other
+                            common methods of level measurement may not be practical. It may be difficult
+                                                Chapter 12 • Instrument & Control Devices       517
+
+
+to provide and maintain special pipe connections, pressure taps, purges, floats, or
+other specialized equipment required with conventional instruments. If the tank
+contains solids or slurries, the conventional methods may not respond accurately
+to changes in storage tank contents.
+
+A load cell can be conveniently installed to measure the total weight, or a fraction
+of the weight, of material in the tank. Since the load cell is mounted externally
+from the tank, the measuring problem is simplified considerably.
+
+The measuring range of the load cell is selected for the nearest net weight of a
+full tank. This range is suppressed by an amount equal to the weight of the
+empty tank. When making an installation of this type, it is important that pipe
+connections to and from the tank be flexible, so that expansion and contraction
+of the piping cannot exert a force on the load element.
+
+Fig. 45 shows a hydraulic load cell measuring the total weight of a tank.
+
+                                                                                       FIGURE 45
+                                                                                       Hydraulic Load Cell
+
+
+
+
+Although load cells are expensive, they have the advantage of having no direct
+contact with the contents of the vessel. A major disadvantage is that the
+instrumentation may not give accurate readings if there is a change in density of
+the material in the vessel.
+

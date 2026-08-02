@@ -1,0 +1,402 @@
+                                                                      4th Class • Part B1
+
+                                                        CHAPTER 73
+
+
+                                                        Types of Pumps
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the design and operating principles of various types of pumps used in
+    buildings and industrial plants.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. List the common applications of pumps in the power industry.
+
+    2. Define the terms associated with pump performance.
+
+    3. Describe the common types of pumps used in industry.
+
+
+
+
+                                                                                            97
+                                                                        Unit 17 • Chapter 73 • Types of Pumps
+98
+
+
+     INTRODUCTION
+     A pump is a mechanism used to move liquids by adding energy to the liquid being moved. One of the first
+     pieces of powered machinery to be invented at the dawn of the industrial age was a crude form of pump. It
+     has since evolved into an endless variety of types, sizes and applications. This chapter will give an overview
+     of the general types of pumps in common use in commercial buildings and industrial plants.
+     Operators should become familiar with the diversity of pumps in existence as they may be required to safely
+     operate pumps in the normal course of their daily routines. A functional understanding of pumps, their use
+     and application is essential to understanding how most processes are handled in plants today.
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 17 • Chapter 73 • Types of Pumps                                                                             99
+
+
+
+  O BJECTIVE 1
+    List the common applications of pumps in the power industry.
+
+
+
+
+APPLICATIONS
+Pumps are used in numerous locations for many purposes. An automobile, for example, may contain sev-
+eral diﬀerent types of pumps: one pumping fuel, a second pumping lubricating oil, a third pumping engine
+coolant, possibly another pumping high pressure hydraulic fluid for power steering and a hydraulic pump
+attached to a foot-pedal which activates the brakes.
+Pumps are employed to move materials ranging from molten metals at very high temperatures to cryogenic
+materials at extremely low temperatures. They are used to generate pressures so small as to be barely de-
+tectable, or so high that liquid being pumped is capable of cutting through material as though it were a saw.
+Also, pumps are designed to supply quantities from as small as one drop per day to four billion litres per day.
+They have power requirements from a fraction of one kW to nearly 75 000 kW.
+The following are some of the more common types of pumps required in industrial plants:
+     • Boiler feedwater pumps supply the boiler with feedwater as required. They must be capable of
+       forcing this water over the pressure existing in the boiler.
+     • Fuel oil pumps are used with oil-fired boilers to pump fuel oil to the burners.
+     • Lubricating oil pumps are used to circulate oil to the bearings of a machine such as: a turbine,
+       engine, pump or compressor.
+     • Circulating water pumps, also called cooling water pumps, are used to pump water through a heat
+       exchanger such as: a condenser or an oil cooler.
+     • Chemical feed pumps are small capacity units used to pump chemicals into boilers; larger units are
+       used as process pumps.
+     • Fire pumps are used to supply water to plant fire systems.
+     • Domestic water pumps are used to supply potable water to plant washrooms.
+
+Pump Location
+Pumps may be small enough to be suspended by the pipework that they are servicing, but are usually
+anchored to a firm location. Reinforced concrete foundations for stability and vibration control support large
+pumps. Pumps are generally located where they can be easily accessed for monitoring and maintenance.
+However, some pumps may be on the bottom of a lake, down a well or on the inside of a pipeline or vessel.
+
+Pump Drives
+The source of power for a pump could vary from an electric motor; a gas or diesel internal combustion en-
+gine, a gas, water or steam turbine, to a steam engine. Small pumps may be operated by hand or foot, air
+pressure or another fluid pressure or an electromagnet.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                         Unit 17 • Chapter 73 • Types of Pumps
+100
+
+
+
+        O BJECTIVE 2
+          Define the terms associated with pump performance.
+
+
+
+
+      THEORY OF PUMPING
+      Static Suction Lift
+      Let us assume that a pump is used to move a certain amount of water, and that this pump is located above its
+      source of supply which may be a pond, tank or other source (Figure 1 (a) (b)). The pump has to lift the water
+      through the suction line. The distance, measured vertically, that the intake of the pump is placed above the
+      surface of the water is called the static suction lift.
+
+      Figure 1          Static Suction Lift
+
+
+
+
+      The pump is able to lift water because of the downward pressure of the air or atmosphere, on the surface of
+      the water in the supply tank or pond.
+      When a reciprocating pump is started, the plungers, or pistons, moving back and forth, exhaust the air from
+      and create a partial vacuum in the pump cylinders and suction pipe at which point the atmospheric pressure
+      on the surface of the water in the supply tank, being now unbalanced, forces water up the suction pipe and
+      into the pump.
+      The revolving impellers in a centrifugal pump also exhaust the air from the pump body and suction pipe to
+      some extent, but, as they are not an airtight fit, the vacuum obtained is not very high which is the reason for
+      placing centrifugal pumps either close to or below the surface level of the water supply.
+      Rotary pumps, due to the close clearances between the casing and the lobes, or vanes, are quite eﬃcient
+      with regard to lifting water.
+      We have learned that the atmospheric pressure varies with the altitude or height above sea level. At sea
+      level, the pressure is approximately 101.3 kPa or 760 millimeters of mercury, equivalent to the pressure ex-
+      erted by a column of water 10.34 metres high. At an altitude of 1100 meters, the atmospheric pressure is only
+      approximately 89 kPa or 670 mm Hg, equivalent to approximately 9.1 m of water.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 17 • Chapter 73 • Types of Pumps                                                                                     101
+
+
+Theoretically, the maximum lift of a pump figures out to 10.34m at sea level and 9.1m at 1100 m altitude, but,
+in reality, this lift cannot be attained because of friction in the pump and piping, and leakage past the piston,
+or plunger, and valves. At this high altitude, a reciprocating pump would be doing very well to lift water 6m,
+but no pump should be set very high above the water supply if it is at all possible to set it lower. Centrifugal
+pumps, particularly, have a much poorer suction than piston, or plunger pumps, and should always be placed
+close to, or preferably below, the water supply.
+
+Static Discharge Head
+Refer again to Figure 1. The vertical distance, in feet, from the center line of the pump to the free surface of
+the water in the discharge tank is called the static discharge head. Note the diﬀerent height between figure
+1(a) and figure 1(b). When the water is discharged above the level of the water in the tank, the discharge
+head is measured from the center line of the pump to the point of free discharge.
+
+Total Static Head
+The vertical distance from the surface of the source of supply to the surface of the water in the discharge
+tank is called the total static head. It is the sum of static suction lift plus static discharge head; therefore, it is
+the total height that the water is raised by the pump.
+
+Static Suction Head
+In many pump systems the source of supply is located above the pump and the water flows toward the pump
+by gravity (Figure 1 (c)). The distance from the free surface of the supply tank to the center line of the pump
+is called the static suction head; the total static head is then the diﬀerence between static discharge head
+and static suction head.
+
+Friction Head
+When the pump puts the water in motion, this water will meet resistance in the pipes, valves and fittings. To
+overcome this resistance a certain amount of pressure, called the friction head and expressed in metres of
+water, is required.
+
+Velocity Head
+Velocity head is the force required to move the water at a specific velocity.
+
+Pressure or Equivalent Head
+When the pump discharges the water into a vessel under pressure, such as a boiler, it must impart additional
+pressure, called the pressure or equivalent head, to the water in order to overcome the vessel pressure.
+
+Dynamic Head
+Friction, velocity and pressure head are required to move the water from the source of supply into the
+discharge vessel. For this reason, we call the sum of these heads the dynamic (force in motion) head.
+
+Total Head
+The total head required to move the water from the source of supply to the point of discharge is the sum of
+static and dynamic head.
+The power required to drive a pump is determined by the amount of liquid pumped and the total head
+against which the pump operates.
+
+
+
+
+                                              Fourth Class • Part B1
+                                                                            Unit 17 • Chapter 73 • Types of Pumps
+102
+
+
+
+        O BJECTIVE 3
+          Describe the common types of pumps used in industry.
+
+
+
+
+      TYPES OF PUMPS
+      Pumps can be broadly classified into three groups: reciprocating, rotary and centrifugal.
+
+      Reciprocating Pumps
+      In reciprocating pumps the pumping action is produced by the back and forth (reciprocating) movement of a
+      piston, or plunger, within a cylinder. The liquid being pumped is drawn into the cylinder through one or more
+      suction valves and then forced out through one or more discharge valves by direct contact with the piston
+      or plunger.
+      Figure 2 illustrates a plunger type reciprocating pump while Figure 3 shows the piston type.
+      Referring to Figure 2, when the plunger moves from right to left the liquid is drawn into the cylinder through
+      the suction ball check. When the plunger reverses and moves from left to right, the liquid is forced out
+      through the discharge ball check which is forced open by the pressure of the liquid; at the same time, the
+      suction ball check is forced closed.
+      The movement of the plunger in the cylinder in one direction is called the stroke of the plunger. The distance
+      the plunger moves in and out of the cylinder is called the length of the stroke.
+
+       Figure 2          Single-Acting Pump
+
+
+
+
+      As can be seen in the sketch, only one side of the plunger takes part in the pumping action and water is
+      discharged only during one out of every two strokes. For these reasons the pump is called single-acting.
+      Figure 3 shows a basic diagram of a double-acting, piston type reciprocating pump. The pump has two
+      discharge valves D.A. and D.B. and two suction valves S.A. and S.B. When the piston moves from left to right
+      as shown in Figure 3(a), the liquid will be drawn in through the suction valve S.A., while at the same time
+      liquid is being forced out through the discharge valve D.B. Then when the piston reverses and moves from
+      right to left as in Figure 3(b), liquid is drawn in through the suction valve S.B. and, at the same time, liquid is
+      being forced out through the discharge valve D.A.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 17 • Chapter 73 • Types of Pumps                                                                           103
+
+
+Figure 3          Double-Acting Pump
+
+
+
+
+With this arrangement, both sides of the piston take part in the pumping action; liquid is discharged when
+the piston moves in either direction. For this reason, it is called double-acting.
+
+Centrifugal Pumps
+A centrifugal pump uses centrifugal force to develop velocity in the liquid being handled. The velocity is
+then converted to pressure when the liquid velocity decreases. As kinetic energy is decreased, pressure is
+increased. Centrifugal pumps can be subdivided into the following types: volute, diﬀuser, axial flow, mixed
+flow and regenerative. Although the regenerative pump is not truly a centrifugal pump, it will be considered
+so in this classification.
+The general construction of the volute centrifugal pump is shown in Figure 4. The liquid being pumped is
+drawn into the center, or eye, of the impeller and discharged from the impeller periphery into the volute
+casing. The volute casing has an increasing cross-sectional area as it approaches the pump discharge. In this
+area, the velocity of the liquid discharged from the impeller is lowered and converted to pressure.
+
+Figure 4          Volute Centrifugal Pump
+
+
+
+
+                                          Fourth Class • Part B1
+                                                                          Unit 17 • Chapter 73 • Types of Pumps
+104
+
+      To make the conversion from velocity to pressure more eﬀective, stationary diﬀuser vanes can be installed
+      around the rim of the impeller. This construction gives rise to the term, diﬀuser centrifugal pump, as shown
+      in Figure 5.
+      Figure 5          Diffuser Centrifugal Pump
+
+
+
+
+      The combination of centrifugal force and pressure created by velocity decrease accounts for the total pres-
+      sure developed by the volute or diﬀuser pumps.
+      A very popular pump used to provide forced circulation in hot water heating and chilled water cooling sys-
+      tems of small and medium capacity is illustrated in Figure 6. It is known in the trade as a circulator. The pump
+      is driven by an electric motor attached by means of a flexible coupling to the pump frame. The pump is di-
+      rectly installed in the piping; therefore, it is also known as an in-line pump. A circulator must be capable of
+      operating quietly and reliably for long periods of time without shut down.
+      Figure 6          Centrifugal Circulator
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 17 • Chapter 73 • Types of Pumps                                                                              105
+
+
+Centrifugal Pump Characteristics
+Reciprocating and rotary pumps (described later in this chapter) are classified as positive displacement
+pumps which means that at a constant speed they move a specific amount of liquid regardless of pump
+head. The capacity of a centrifugal pump, however, changes with a change in head. Therefore, this pump is
+not a positive displacement pump.
+When the head is increased, the capacity of the centrifugal pump decreases; when the head is lowered, the
+capacity increases. When the head is increased so much that it exceeds the design head for the pump, the
+output drops to zero.
+It is, therefore, vitally important that the designer of a pumping system carefully calculates the total head of
+the system and selects a centrifugal pump that can deliver the required amount of liquid against this head.
+Adjusting the discharge valve can regulate the flow of a centrifugal pump. Throttling the discharge valve
+increases the flow resistance which enlarges the friction head causing the flow to be reduced. The discharge
+pressure gauge on the pump will show an increase in pressure; however, this increase is moderate and there
+will be no danger to the pump as there is with positive displacement pumps. Even with the discharge valve
+completely closed, the pressure build-up will be well within safe limits.
+When the flow is throttled the power requirement of the pump is also reduced, in spite of the resulting
+pressure increase. We take advantage of this fact by starting large centrifugal pumps with a closed discharge
+valve. Since the no-flow power requirement is relatively small, excessive power surging during start-up of the
+pump can be avoided. Avoiding power surging is very important in buildings with a large electric light load,
+such as large oﬃce buildings, where severe dimming of lights due to a power surge can be disturbing.
+Caution:
+     • Never run a centrifugal pump continuously with the discharge valve completely closed. The mechan-
+       ical power applied to the impeller is dispelled as friction to the water trapped and churned about in
+       the casing. This friction causes overheating of the water to the point where it turns into steam that
+       may result in damage to the pump.
+     • Always operate a centrifugal pump with its suction valve wide open. Never use it for flow con-
+       trol. Throttling or closing of this valve starves the impeller of its water supply causing the casing to
+       become partially empty, resulting in excessive vibration that may ruin the bearings. The lack of
+       liquid also aﬀects stuﬃng boxes and seals that require a certain amount of liquid for lubrication and
+       cooling.
+
+Cavitation
+When the pressure at any point inside a pump drops below the vapour pressure corresponding to the
+temperature of the liquid, the liquid will vapourize and form vapour bubbles. These bubbles are carried along
+with the flow until they reach a region of higher pressure where they collapse, producing a shock wave. This
+phenomenon is called cavitation. When the bubbles are carried onto the surface of the impeller and collapse
+there, the impact will damage the metal surface. When this action is repeated in rapid succession, the metal
+is worn away and other mechanical eﬀects, such as noisy operation and vibration, will also be produced.
+This wearing and vibration possibly will result in the mechanical destruction of the pump if left unchecked.
+Cavitation occurs mainly on the suction side of the pump or in the inlet portion of the impeller.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                            Unit 17 • Chapter 73 • Types of Pumps
+106
+
+
+      Turbine (Regenerative) Pump
+      Figure 7 shows a regenerative pump, or turbine pump. The liquid being pumped enters at the pump suc-
+      tion and is circulated almost 360 degrees by the impeller to the pump discharge. The impeller vanes travel
+      through a channel in the pump casing. The liquid being pumped receives continuous impulses from the fast
+      moving vanes and the pressure increases substantially as the liquid approaches the pump discharge. The re-
+      generative pump can develop pressures several times that of a centrifugal pump of similar size and speed.
+
+       Figure 7          Turbine Pump Casing and Impeller
+
+
+
+
+      Note:    In this introductory chapter, the discharge from pumps has been referred to as pressure. In future
+               chapters the term head will be more accurately applied, meaning the diﬀerential pressure
+               between the pump intake and the pump discharge.
+      To produce high discharge head, it is usually necessary to direct the discharge from one impeller into the intake of
+      another impeller. This is called staging. A pump with three impellers is referred to as a three stage pump.
+      Staging is used for increased diﬀerential pressure; the more stages, the greater the pressure.
+
+      Rotary Pumps
+      Unlike the centrifugal pumps discussed previously, rotary pumps are positive displacement pumps. Instead
+      of propelling the liquid, most rotary pumps transfer pockets of liquid from the low pressure side of the pump
+      to the high pressure side where the pockets are forced to empty themselves and return to the low pressure
+      side for refilling. The capacity of rotary pumps is much less than that of centrifugal pumps. Some common
+      rotary pumps are gear, lobe, and sliding vane.
+      Figure 8 shows a gear pump, also called a spur gear pump or an external gear pump. It consists of a housing,
+      a driving gear and an idler gear. Arrows indicate the direction of rotation of the gears. As the gears rotate,
+      they convey pockets of liquid to the discharge side of the pump. The liquid is expelled from the pockets as
+      the teeth of the gears mesh because the liquid and the tooth cannot be in the pocket at the same time.
+      Further rotation of the gears causes the teeth to unmesh on the suction side of the pump. Liquid flows in
+      to fill the void created as the gear teeth come out of the pockets. Gear pumps are used for pressures up to
+      10 000 kPa.
+
+       Figure 8          Gear Pump                           Figure 9           Lobe Pump
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 17 • Chapter 73 • Types of Pumps                                                                              107
+
+
+Lobe pumps (shown in Figure 9) are similar to gear pumps in theory, as liquid is transferred around the out-
+side of rotating lobes and expelled by the meshing of them. One diﬀerence is that the lobes are both driven
+by external gears which keep the lobes synchronized.
+Figure 10 shows a sliding vane pump. It consists of a rotor, sliding vanes held in the rotor and an eccentric
+casing. As they are caused to rotate by the rotor, the vanes slide in and out to conform to the changing
+proximity of the pump casing. Pockets of liquid are transferred as indicated by the arrows. As the vanes are
+forced to retract by the diminishing clearance with the pump casing, the size of the pockets is decreased and
+the liquid is forced out. As the vanes rotate past the minimum clearance with the pump casing, the size of
+the pockets begins to increase again and the liquid on the intake side of the pump flows in to fill the increas-
+ing void.
+
+Figure 10         Sliding Vane Pump
+
+
+
+
+Rotary pumps deliver high pressure liquid without the pulsations that occur in reciprocating pumps. Where
+positive displacement pumps are installed, a means of pressure relief should be installed in the discharge line
+before the discharge valve. If the discharge valve is inadvertently closed, excessively high pressures which
+could cause damage to the pump or piping could be produced.
+
+
+
+
+                                           Fourth Class • Part B1
+

@@ -1,0 +1,541 @@
+                                                                           4th Class • Part B2
+
+                                                       C H A P T E R 11 9
+
+                                                          Refrigeration
+                                                       Metering Devices
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the operating principles of refrigeration metering devices and capacity controls.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the construction and operation of compression refrigeration cycle
+       expansion valves.
+
+    2. Describe the different methods used to control the capacity of evaporators.
+
+    3. Describe the different methods used to control the capacity of refrigeration
+       compressors.
+
+
+
+
+                                                                                                 239
+                                                       Unit 25 • Chapter 119 • Refrigeration Metering Devices
+240
+
+
+      INTRODUCTION
+      The flow of liquid refrigerant from the high-pressure side of the system to the low-pressure side must be
+      controlled in order to maintain the desired temperature in the refrigerated space. To obtain this control, a
+      metering device is required to measure and adjust the flow of liquid refrigerant to the evaporator. With-
+      out such a device, the evaporator may receive either an insuﬃcient amount of refrigerant, resulting in an
+      insuﬃcient cooling eﬀect, or too much liquid so not all of the liquid will evaporate. The unvapourized liquid
+      may be drawn with the vapour into the compressor and cause serious damage.
+      In some older refrigerating systems the flow of liquid refrigerant to the evaporator is manually controlled.
+      In modern systems, the metering or flow control devices are operated automatically, with the possible
+      exception of very large systems where qualified operators are in attendance at all times.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 25 • Chapter 119 • Refrigeration Metering Devices                                                             241
+
+
+
+  O BJECTIVE 1
+    Describe the construction and operation of compression refrigeration cycle
+    expansion valves.
+
+
+
+COMPRESSION REFRIGERATION CYCLE EXPANSION VALVES
+There are six basic types of metering or flow control devices, only one of which is manually operated. These
+devices are:
+     • Hand-operated expansion valve
+     • Automatic expansion valve (constant pressure)
+     • Thermostatic expansion valve
+     • Low-pressure float valve
+     • High-pressure float valve
+     • Capillary tube
+
+Hand-Operated Expansion Valve
+A manual expansion valve used in small capacity refrigerating systems is shown in Figure 1 (a). It is made of
+brass and connected to the system by flared compression fittings.
+In order to stand up to the severe requirements of throttling service, this type of valve is equipped with a
+valve stem tapered at the end and a matching tapered valve seat. The spindle has a fine thread which makes
+precise adjustment possible. The valve is adjusted by removing the cap and turning the spindle by means of
+a wrench or key.
+Figure 1 (b) is another type of hand operated expansion valve suitable for larger flows. It has an index pointer
+for greater precision in adjustment.
+These manual expansion valves are seldom used in modern refrigeration systems. However, they are occa-
+sionally used in bypass lines around the automatic control valve.
+
+Figure 1          Hand Operated Expansion Valves
+
+
+
+
+        (a)                                    (b)
+
+
+
+
+                                           Fourth Class • Part B2
+                                                         Unit 25 • Chapter 119 • Refrigeration Metering Devices
+242
+
+
+      Automatic Expansion Valve (Constant Pressure)
+      The automatic expansion (or constant pressure) valve is actually a pressure controlled valve which maintains
+      a constant pressure in the evaporator during the time the compressor is operating, regardless of load. In ad-
+      dition, the valve automatically shuts oﬀ the liquid flow when the compressor stops. A sketch of an automatic
+      expansion valve is shown in Figure 2.
+
+      Figure 2          Schematic Diagram of Automatic Expansion Valve
+
+
+
+
+      The valve stem is attached to a bellows or diaphragm in the under part of the valve housing. A spring exerting
+      a downward force on the diaphragm tends to open the valve. This force is counteracted by the evaporator
+      pressure acting upward against the diaphragm, which tends to close the valve. The spring tension is adjusted
+      so that during operation the two forces balance each other and valve is opened suﬃciently to allow enough
+      liquid to flow into the evaporator to maintain the desired pressure and, therefore, the desired tempera-
+      ture.
+      When the temperature of the refrigerated space or substance drops below the desired level, the compressor
+      is stopped by a thermostatic switch. The expansion valve, however, is still open and the liquid entering the
+      evaporator continues to vapourize which causes the pressure to rise since the vapour is no longer removed
+      by the compressor. This increased evaporator pressure, acting upon the underside of the diaphragm of the
+      valve, overcomes the downward force of the spring and causes the valve to close, stopping the flow of liquid
+      refrigerant into the evaporator.
+      When the temperature of the refrigerated space or substance rises above the thermostat setting, the
+      thermostat starts the compressor up again. The increased movement of vapour out of the evaporator causes
+      the pressure to drop to the point where the evaporator pressure on the diaphragm becomes less than the
+      downward spring force. The valve opens to allow liquid refrigerant to flow to the evaporator.
+      Automatic expansion valves were extensively used on small refrigerating units, such as refrigerators and
+      freezers, but due to inherent disadvantages their use has been discontinued in favour of more eﬃcient types
+      of controllers.
+      An automatic expansion valve is suitable when compressors are controlled by thermostats that are activated
+      by room temperature. It cannot be used when more than one cooling coil is connected to the same compres-
+      sor.
+      If two constant pressure valves admitted refrigerant to two interconnected cooling coils, unequal cooling
+      loads could cause the thermostat to call for the compressor to continually operate, thus lowering the
+      pressure in the coils and causing both valves to stay open. The valve supplying the coil with the higher
+      cooling load near the thermostat would admit refrigerant that vapourized completely in the coil, thus
+      causing no problem. However, the valve supplying the coil farthest from the thermostat, with a possibly
+      much reduced cooling load, could admit refrigerant that did not vapourize completely in the coil. This un-
+      vapourized refrigerant would carry over as a liquid slug into the compressor, causing damage. The thermo-
+      static expansion valve was designed to overcome this problem.
+
+      Thermostatic Expansion Valve
+      The thermostatic expansion valve is the most widely used refrigerant control. It is similar in construction
+      to the automatic expansion valve, but features a thermal power element which consists of a bellows or a
+      diaphragm chamber connected to a temperature-sensing bulb by means of a small internal diameter tube
+      (capillary tube). The bulb is usually charged with the same refrigerant used in the system. The refrigerant in
+      the thermal bulb is in liquid form and the rest of the element is filled with refrigerant vapour. Figure 3 shows
+      a cross sectional view of a diaphragm type thermostatic expansion valve.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 119 • Refrigeration Metering Devices                                                           243
+
+
+Figure 3          Thermostatic Expansion Valve
+
+
+
+
+A simplified diagram of a thermostatic expansion valve installed on the inlet of an evaporator is shown
+in Figure 4. The thermal bulb, also called a feeler, sensing or remote bulb, is strapped to the piping at the
+evaporator outlet. The bulb is sensitive to temperature changes of the evaporator. A change in temperature
+will change the pressure of the refrigerant in the thermal power element.
+The thermostatic expansion valve adjusts the amount of liquid admitted to the evaporator so that, under all
+load conditions, nearly the entire surface is utilized for heat absorption by evaporating liquid. At the same
+time, however, it ensures that no liquid leaves the evaporator with the vapour, which requires the vapour to
+leave the evaporator slightly superheated, usually 5°C to 6°C, as shown in Figure 4. At point B all liquid has
+been evaporated, but the vapour temperature is still at the saturation temperature corresponding to the
+evaporator pressure. Between B and C, however, the heat absorbed by the vapour causes its temperature to
+rise above the saturation temperature, thus becoming superheated.
+
+Figure 4          Basic Diagram of Thermostatic Expansion Valve and Evaporator
+
+
+
+
+Since the bulb has a fixed inside volume, the pressure inside the bulb increases as its temperature increases.
+Thus, as the bulb heats up, its inside pressure becomes greater than the pressure in the evaporator (satura-
+tion pressure corresponding to the temperature of the liquid refrigerant).
+The operation of the expansion valve is controlled by the interaction of three forces: the force exerted by
+the thermal element, which tends to open the valve and the forces exerted by the evaporator pressure and
+spring, which both tend to close the valve.
+
+
+
+                                          Fourth Class • Part B2
+                                                       Unit 25 • Chapter 119 • Refrigeration Metering Devices
+244
+
+      When an insuﬃcient amount of liquid refrigerant is admitted to the evaporator, the temperature of the
+      vapour leaving the evaporator rises (superheated vapour) which causes the pressure in the thermal element
+      to rise and thus the force on the diaphragm to increase. This action opens the valve further allowing more
+      liquid refrigerant to enter the evaporator.
+      If too much liquid enters the evaporator (which happens when the load is decreased), the superheat is
+      reduced or eliminated and the pressure in the thermal element drops. This pressure drop reduces the force
+      on the diaphragm so that the valve closes partially and reduces the flow of liquid refrigerant.
+      The thermal expansion valve, illustrated in Figure 4, works quite satisfactorily provided the pressure drop
+      across the evaporator is small. In many coil type evaporators, however, pressure drop can be quite large,
+      causing a reduction in temperature and pressure near the evaporator outlet. This reduction in temperature,
+      in turn, causes a pressure reduction in the thermal element, resulting in a reduced valve opening. To obtain
+      a suﬃcient valve opening to supply enough liquid refrigerant to match the refrigerating load, increased su-
+      perheat of the vapour leaving the evaporator is required which means that more evaporator surface will
+      be needed to provide this superheat and fewer surfaces will be available to provide cooling by evaporating
+      liquid refrigerant. The net result will be reduced evaporator eﬃciency.
+      To compensate for a large pressure drop in an evaporator, the thermal expansion valve is equipped with an
+      equalizing line which connects the underside of the diaphragm or bellows with the outlet of the evaporator
+      instead of the inlet. The reduction in the downward force of the thermal element is now compensated for
+      by a reduction in upward force exerted by evaporator pressure. The valve will now admit enough liquid to
+      maintain the superheat at the outlet at 5°C to 6°C and provide for maximum evaporator eﬃciency. A diagram
+      of an evaporator equipped with a thermal expansion valve with an equalizing line is shown in Figure 5.
+
+      Figure 5         Thermostatic Expansion Valve with Equalizing Line
+
+
+
+
+                                               Fourth Class • Part B2
+Unit 25 • Chapter 119 • Refrigeration Metering Devices                                                               245
+
+
+Low-Pressure Float Valve
+In a flooded evaporator, the low-pressure float valve is used to maintain a constant level of liquid refrigerant.
+It derives its name from the fact that the float ball is located in the low-pressure side of the system.
+The float responds only to the level of the liquid in the evaporator; it controls a valve which will open or close
+to maintain the desired level under all load conditions. The float may be installed directly in the evaporator
+or in an accumulator, as shown in Figure 6 (a) It may also be installed in a separate float chamber attached to
+the liquid/vapour space of the evaporator, as shown in Figure 6 (b). External float valves are commonly used
+on large water chillers.
+A bypass line with a hand-operated expansion valve is usually installed around the external float chamber
+on large capacity systems to provide cooling if the float valve should fail (Figure 6 (b)). Hand-operated stop
+valves are also installed on the liquid and vapour connections to the accumulator, so the float chamber can
+be isolated for repairs without evacuating the refrigerant from the evaporator. In this system, a liquid pump
+provides forced circulation of refrigerant through the evaporator. If the pump should fail, cooling can be
+maintained by the expansion valve that bypasses the pump.
+
+Figure 6          Flooded Coil-Type Evaporator with Low-Pressure Float Valve
+
+
+
+
+                         (a)                                                 (b)
+Another method of refrigerant level control in large flooded evaporators uses a low-pressure float switch
+in combination with a solenoid valve. The float switch is mounted in a float housing connected to the
+evaporator; it controls the operation of a solenoid valve in the liquid refrigerant supply line between receiver
+and evaporator. This system is illustrated in Figure 7.
+
+Figure 7          Water Chiller with Electric Level Control
+
+
+
+
+                                            Fourth Class • Part B2
+                                                         Unit 25 • Chapter 119 • Refrigeration Metering Devices
+246
+
+
+      High-Pressure Float Valve
+      Like the low-pressure float valve, the high-pressure float valve is also a liquid level operated control valve.
+      However, the float is located on the high-pressure side of the system and operated by the liquid refrigerant
+      level on that side. Figure 8 shows a cross-sectional view of this valve.
+
+      Figure 8          High-Pressure Float Valve
+
+
+
+
+      The float maintains a constant level in the float chamber. If the rate of vapourization in the evaporator
+      increases, more vapour will be forced by the compressor to the condenser, and more liquid refrigerant will
+      flow to the float chamber. The level in the chamber will rise and the float valve will open to allow more liquid
+      to flow to the evaporator.
+      Since the liquid refrigerant flows directly from the condenser into the valve housing, there is no provision
+      made in the system for storage of the refrigerant other than in the evaporator. For this reason, the amount of
+      refrigerant charge in a system with a high-pressure float valve is critical. Too much refrigerant in the evapora-
+      tor may cause liquid to be carried over to the compressor with the vapour; insuﬃcient liquid will starve the
+      evaporator and reduce the capacity of the system.
+      An application of the high-pressure float valve is shown in the system in Figure 9. An intermediate pressure-
+      reducing valve is usually placed before the evaporator to reduce frosting of the line immediately after the
+      float valve.
+
+      Figure 9          High-Pressure Float Valve Application
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 119 • Refrigeration Metering Devices                                                                247
+
+
+Capillary Tube
+The capillary tube, the simplest of all refrigerant flow controls, consists of a fixed length of tubing with a very
+small inside diameter. Because of the high resistance resulting from its length and small bore, it creates a
+considerable pressure drop along its length. Therefore, it is used to restrict the flow of liquid from the con-
+denser to the evaporator and maintain the pressure diﬀerence between these units. Figure 10 shows the
+position of a capillary tube in a low capacity system.
+
+ Figure 10         Refrigeration System with Capillary Tube
+
+
+
+
+                                            Courtesy of Borg-Warner
+
+The solder connection in Figure 10 acts as a heat exchanger between the hot vapour and condensed liquid,
+improving system eﬃciency.
+Since the capillary tube is not as sensitive to load changes as other control devices, it is used only on small
+refrigerating equipment with fairly constant loads, such as domestic refrigerators and freezers and room air
+conditioners.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                         Unit 25 • Chapter 119 • Refrigeration Metering Devices
+248
+
+
+
+        O BJECTIVE 2
+          Describe the different methods used to control the capacity of evaporators.
+
+
+
+
+      CAPACITY CONTROL
+      It is extremely important to design a building refrigerating system so its maximum capacity is slightly greater
+      than the average maximum sustained load. The system must still be capable of maintaining the desired
+      temperature and humidity during periods of peak loading which can be performed most eﬃciently by con-
+      trolling both the evaporator and compressor capacity directly.
+
+      Evaporator Capacity Control
+      The capacity of an evaporator may be controlled by using either sectional evaporators or evaporator damp-
+      ers.
+
+      Sectional Evaporators
+      A sectional evaporator is divided into two or more sections, as shown in Figure 11, each with a refrigerant
+      flow control valve. Sections of the evaporator can be shut oﬀ as the cooling load decreases.
+      The evaporator in Figure 11 has two sections, A and B. When the load decreases, a solenoid valve installed
+      in the liquid refrigerant line closes to make section A inoperative. The area of each section is proportional to
+      the reduction in cooling load.
+
+      Figure 11         Two-Section Evaporator
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 119 • Refrigeration Metering Devices                                                      249
+
+
+Evaporator Dampers
+An evaporator may be equipped with a face damper to vary the quantity of air being cooled by passing over
+the evaporator coils (Figure 12).
+
+Figure 12        Face Damper Control
+
+
+
+
+Figure 13 shows another type with both face and bypass dampers, which are connected to the same damper
+drive such that the bypass damper opens as the face damper closes. The capacity of cooling is controlled
+by varying the amount of air passing through the evaporator coils. Regardless of the damper position, the
+quantity of air passing through the duct remains constant.
+
+Figure 13        Bypass Damper Control
+
+
+
+
+Multispeed blowers and dampers are often used in combination to provide a better balance between the air
+flow supplied by a fan and the amount of air required for cooling.
+Use of evaporator capacity control requires simultaneous control of the compressor capacity.
+
+
+
+
+                                         Fourth Class • Part B2
+                                                        Unit 25 • Chapter 119 • Refrigeration Metering Devices
+250
+
+
+
+        O BJECTIVE 3
+          Describe the different methods used to control the capacity of refrigeration compressors.
+
+
+
+
+      COMPRESSOR CAPACITY CONTROL
+      Except in industrial applications, refrigerating compressors are usually driven by constant speed electric
+      motors. Since the capacity of the compressor often exceeds the applied refrigerating load, regulation of the
+      compressor output is necessary.
+      Various methods used to control the compressor output are:
+           • Intermittent operation
+           • Compressor unloader
+           • Cylinder bypass
+           • Hot gas bypass
+           • Compressor speed control
+           • Suction throttling
+           • Variable inlet guide vanes
+
+      Intermittent Operation
+          1. Intermittent Operation - The compressor is stopped when the desired low temperature of the
+             substance to be cooled is reached, and it is started up again when the temperature rises to a certain
+             level.
+
+          2. Continuous operation with reduced output - the capacity of a reciprocating compressor is reduced
+             by
+               a) unloading one or more cylinders.
+               b) cylinder bypass.
+               c) hot gas bypass
+
+      Compressor Unloader
+      Intermittent operation is normally used in low capacity refrigeration systems with moderately constant loads.
+      In larger systems, especially when operated on light loads, frequent starting and stopping (cycling) would put
+      undesirable stresses on the motor and switchgear and could cause severe power fluctuations. In such sys-
+      tems the compressor is kept in operation continuously, but its output is reduced by a cylinder unloader.
+      Cylinder unloaders work by keeping the intake valves of one or more cylinders in the open position, prevent-
+      ing the compression of the vapour drawn in during the suction stroke. Figure 14 shows a cylinder unloader
+      and the controlling solenoid valve.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 25 • Chapter 119 • Refrigeration Metering Devices                                                            251
+
+
+Figure 14         Cylinder Unloader and Solenoid Valve
+
+
+
+
+As the compressor suction pressure falls to a preset value, a pressure switch, sensing low pressure on the
+suction side, energizes a solenoid valve to open and admit condenser pressure to the unloader piston. This
+pressure moves the unloader piston downward to depress the suction valves and holds them in the open
+position. Refrigerant vapour is drawn into the cylinder during the suction stroke and is discharged back to
+the suction line during compression. When the suction pressure rises to a certain value, the pressure switch
+de-energizes the solenoid valve, causing the unloader piston to return to its normal position and allowing the
+suction valves to become operational again.
+A similar unloader is required on an intermittently driven (on-oﬀ) compressor, so the compressor can start
+in an unloaded condition until it reaches operating speed. This condition reduces the starting current of the
+electric motor. Capacity control of multicylinder continuous operating compressors may be accomplished by
+unloading one or more cylinders. When more than one cylinder is unloaded, the others would be unloaded
+in stages as the load decreases.
+Figure 15 shows a detailed sketch of a solenoid valve. A solenoid consists of a coil of insulated wire and an
+iron core to which the valve plug is connected. If the coil is energized by an electrical current, the magnetic
+lines of force draw the iron core upward into the centre of the magnetic field, opening the valve. When the
+coil is de-energized, the iron core, or armature, drops down and closes the valve port.
+
+
+
+
+                                          Fourth Class • Part B2
+                                                       Unit 25 • Chapter 119 • Refrigeration Metering Devices
+252
+
+
+      Figure 15        Direct-Acting Solenoid Valve
+
+
+
+
+      Cylinder Bypass
+      Another method of controlling the capacity of reciprocating compressors is by bypassing the discharge from
+      one or more cylinders back to the suction side of the compressor. Figure 16 illustrates a two cylinder com-
+      pressor with the capability of bypassing one cylinder.
+      When the suction pressure at the compressor drops to a preset value, a pressure switch energizes the coil
+      of the solenoid valve and opens the bypass line to allow the discharge from cylinder B to flow back into the
+      compressor suction line. The discharge from cylinder A is allowed to pass to the condenser. A check valve in
+      the line connecting the two cylinder discharge lines prevents the discharge from cylinder A being bypassed.
+      When the suction pressure increases to the preset cutout pressure, the pressure switch de-energizes the
+      solenoid to close the bypass line, returning the compressor to full capacity operation.
+
+      Figure 16        Cylinder Bypass
+
+
+
+
+                                               Fourth Class • Part B2
+Unit 25 • Chapter 119 • Refrigeration Metering Devices                                                             253
+
+
+Hot Gas Bypass
+Figure 17 shows a simple hot gas bypass capacity control. When a reduction of compressor capacity is re-
+quired, a solenoid valve located in the bypass line is energized by the pressure or temperature at the com-
+pressor inlet, allowing some hot gas to go directly into the suction line.
+
+Figure 17         Hot Gas Bypass
+
+
+
+
+This type of capacity control has several disadvantages. There is little or no reduction in power consumption
+when the bypass line is open and excessive compressor overheating can occur.
+The hot gas bypass is used alone only on small compressors. It is often used in conjunction with other types
+of capacity control when it is necessary to provide capacity control down to 0% loading or to unload a com-
+pressor before starting. It may also be used with centrifugal compressors.
+
+Speed Control of Centrifugal Compressors
+There are several ways of controlling the speed of a compressor, especially the centrifugal type.
+     • In the case of steam driven compressors, a temperature sensing device, located in the chilled wa-
+       ter outlet, controls the speed of the compressor by regulating the steam flow to the steam turbine
+       driving the compressor.
+     • A variable speed electric motor with speed controlled according to cooling load.
+     • A hydraulic coupling installed between a constant speed driver and the compressor varies the speed
+       according to load demand.
+
+Suction Throttling
+Suction throttling is accomplished by a butterfly damper installed at the inlet to a centrifugal compressor.
+Although the damper can be easily adapted to automatic control with the use of a piston type positioner, its
+application is not economical because the input power to the compressor does not decrease by the same
+amount as the capacity. In general, suction throttling is being replaced by variable inlet guide vanes.
+
+Variable Inlet Guide Vanes
+Pneumatic vane operators are used on centrifugal compressors (see Figure 18). The vanes are linked together
+by a cable and pulley system and are positioned by a rack and gear arrangement attached to a piston. An
+increase in air or oil pressure on the left side of the piston moves the piston and rack to the right, compress-
+ing the spring and opening the vanes. When there is a decrease in air or oil pressure to the piston, the spring
+will return the vanes towards the closed position. A vane position indicator shows the position of the blades.
+A vane switch acts as a safety device to prevent the compressor from being started unless the vanes are
+closed.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                       Unit 25 • Chapter 119 • Refrigeration Metering Devices
+254
+
+      As the vanes move towards the closed position in response to a requirement for reduced compressor
+      capacity, they swirl or spin the refrigerant vapour the same direction as the compressor impeller, resulting
+      in a reduction in power required by the compressor. Thus, as compressor capacity is reduced, compressor
+      power requirements are correspondingly reduced.
+
+      Figure 18        Centrifugal Compressor with Diffuser Vanes
+
+
+
+
+                              Courtesy of Worthington Corporation
+
+
+
+
+                                               Fourth Class • Part B2
+

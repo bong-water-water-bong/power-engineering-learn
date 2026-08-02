@@ -1,0 +1,483 @@
+                                                                        4th Class • Part A1
+
+                                                          CHAPTER 19
+
+
+                              Thermodynamics of Steam
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the principles of the thermodynamics of steam and the associated terms.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Define the various terms related to steam.
+
+    2. Explain the various columns of the steam tables.
+
+    3. Explain the principles of the thermodynamics of steam using the steam tables.
+
+
+
+
+                                                                                              259
+                  Unit 3 • Chapter 19 • Thermodynamics of Steam
+260
+
+
+
+
+      Fourth Class • Part A1
+Unit 3 • Chapter 19 • Thermodynamics of Steam                                                                    261
+
+
+
+  O BJECTIVE 1
+    Define the various terms related to steam.
+
+
+
+
+CHANGE OF STATE
+When heat is applied to a body or substance, their internal energies will increase and an increase in tempera-
+ture or a change of state will occur.
+
+Sensible Heat
+When heat is supplied or taken away and causes an immediate change in temperature without changing the
+state, the heat is known as sensible heat.
+
+Latent Heat
+When heat is supplied or taken away and causes a change in state without a change in temperature, then the
+heat is known as latent heat.
+
+Latent Heat of Fusion
+The latent heat of fusion is the heat required to change a unit mass of solid to a unit mass of liquid at the
+same temperature. For example, at atmospheric conditions, the latent heat of fusion of ice is 335 kJ/kg. That
+is, it requires 335 kJ of heat to change every kg of ice at 0°C into water at 0°C.
+
+Latent Heat of Evaporation
+The latent heat of evaporation is the heat required to change a unit mass of liquid to a unit mass of vapour
+or gas at the same temperature and pressure. For example, at atmospheric conditions, the latent heat of
+evaporation of water is 2257 kJ/kg. That is, it requires 2257 kJ of heat to change every kg of water at 100°C
+into steam at 100°C.
+Note:Latent heat of fusion and evaporation are found by experiment. The latent heat of evaporation varies
+with pressure; it decreases in value as the pressure rises.
+
+Example 1:
+How much heat is required to convert 10 kg of ice at 0°C to steam at 100°C?
+
+Solution:
+Heat required to melt ice:
+        Heat required = Mass x Latent heat of fusion
+                       = 10 kg x 335 kJ/kg
+                       = 3350 kJ (Ans.)
+
+
+
+
+                                          Fourth Class • Part A1
+                                                                Unit 3 • Chapter 19 • Thermodynamics of Steam
+262
+
+      Heat required to raise temperature of water from 0°C to boiling point:
+              Heat required = Mass x Specific heat x Temperature diﬀerence
+                              = 10 kg x 4.2 kJ/kg°C x (100°C - 0°C)
+                              = 42 kJ/°C x 100°C
+                              = 4200 kJ
+      Heat required to convert water at 100°C into steam at 100°C:
+              Heat required = Mass x Latent heat of evaporation
+                              = 10 kg x 2257 kJ/kg
+                              = 22 570 kJ
+      Total heat required to convert the 10 kg of ice to steam at 100°C:
+              Total heat required = 3350 kJ + 4200 kJ + 22 570 kJ
+                                   = 30 120 kJ (Ans.)
+      Thus, to convert the ice to water at its boiling point, it took 3350 + 4200 = 7550 kJ or 25% of the total 30 120
+      kJ of heat supplied. To convert the boiling water to steam, it took 22 570 kJ or 75% of the total 30 120 kJ of
+      heat supplied.
+      In other words, it takes much less heat to change the ice to water and to raise water to its boiling point than
+      it does to boil all the hot water into steam. Steam contains much more heat per kg than hot boiling water.
+
+      Saturation Temperature
+      The temperature at which the change from water to steam takes place is called the boiling point or saturation
+      temperature; this temperature will depend on the pressure on the surface of the water.
+
+      Table 1           Saturation Temperatures
+
+      Absolute          Boiling Point or
+      Pressure          Saturation Temperature
+      101.3 kPa              1000C
+      200 kPa                120.230C
+      300 kPa                133.550C
+      400 kPa                143.630C
+
+
+      Calculations concerning steam are complex due to variations in temperature and pressure. The relationships
+      are seen in Table 1. All values of the properties of steam have been determined accurately and are listed in
+      available and easy to use steam tables.
+      Similar tables are also available for most liquids and gases, such as: refrigerants and industrial gases.
+
+      Saturated Steam
+      As mentioned before, the change of state from water to steam takes place at the saturation temperature (or
+      boiling point) corresponding to the pressure acting on the water surface. Water at the saturation tempera-
+      ture corresponding to a particular pressure is called saturated water because it is saturated with sensible
+      heat. The steam produced is called saturated steam. If this steam does not contain any particles of water
+      in suspension, it is called dry saturated steam. It is called wet steam if the steam has particles of water sus-
+      pended in it.
+      Thus, saturated steam is just at the temperature of the change of state from liquid to vapour and if any heat
+      is removed from it, it will immediately begin to condense.
+
+
+
+
+                                                   Fourth Class • Part A1
+Unit 3 • Chapter 19 • Thermodynamics of Steam                                                                   263
+
+
+Superheated Steam
+Saturated steam may be perfectly dry; that it may contain no water particles in suspension as it leaves the
+boiler. But as it begins to lose heat and fall in temperature, there will be a certain amount of condensation
+loss in the steam line. To avoid or minimize these losses, the saturated steam can be heated to a higher tem-
+perature than that corresponding to its pressure by passing it through rows of tubes placed in the combus-
+tion chamber of the boiler before entering the main steam header. These tubes are known as a superheater.
+This heating of the steam to a higher temperature than its saturation temperature is called superheating; the
+steam produced is called superheated steam.
+This steam will not condense until the temperature has dropped to the saturation temperature meaning that
+the superheated steam can be transmitted long distances to turbines or other equipment without encoun-
+tering excessive condensation losses.
+Buildings using steam for heating, almost always use saturated steam. Superheated steam is used mainly for
+steam turbines or very high temperature processes.
+
+
+
+
+                                          Fourth Class • Part A1
+                                                                Unit 3 • Chapter 19 • Thermodynamics of Steam
+264
+
+
+
+        O BJECTIVE 2
+          Explain the various columns of the steam tables.
+
+
+
+
+      CHANGE OF STATE
+      Certain properties of steam the volume per kilogram, the sensible and latent heat per kg and the saturation
+      temperature corresponding to certain absolute pressures, are known as the thermodynamic properties of
+      steam. These values and many others must be known to solve problems involving the use of steam. All these
+      properties of steam have been obtained by careful experiments and the values are tabulated in the steam
+      tables.
+      Referring to the Handbook of Formulae and Physical Constants, Table I of the SI Steam Tables for Reference
+      in Power Engineering lists the Properties of Saturated Steam Pressure Table for various saturation pres-
+      sures. The columns are numbered from left to right.
+
+      Columns 1, 2, 3 and 4
+      These columns list various pressures and their corresponding temperatures, plus the specific volumes of
+      saturated liquids and vapours.
+      Column 1 lists the absolute pressure (p) in kPa .
+      It should be remembered that the absolute pressure is obtained using the following formula:
+              Absolute pressure = Gauge pressure + 101.3 kPa
+      Column 2 lists the corresponding saturation temperature (t) in °C for each absolute pressure.
+      By examining the values in columns 1 and 2, the student will see that the temperature of saturated steam
+      increases as the pressure increases. That is, as Table 2 illustrates, the boiling point of water increases as the
+      pressure increases.
+
+                        Boiling Point, Pressure &
+      Table 2
+                        Temperature Relationships
+              p                        t
+
+          100 kPa                   99.630C
+          500 kPa                   151.860C
+          1500 kPa                  198.320C
+
+
+      Column 3 lists the specific volume (vf) of the saturated liquid in cm3/gram at each saturation temperature
+      and pressure (that is, the volume occupied by 1 gram of water at that pressure and temperature). Referring
+      to Table 3, note that the specific volume of saturated water (water at its boiling point) increases with the
+      pressure and temperature.
+
+                        Pressure, Temperature &
+      Table 3
+                        Specific Volume of Saturated Liquid
+
+              p                 t                   Vf
+
+          100 kPa           99.630C            1.0432 cm3
+          500 kPa           151.860C           1.0926 cm3
+          1500 kPa          198.320C           1.1539 cm3
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 3 • Chapter 19 • Thermodynamics of Steam                                                                     265
+
+
+Column 4 lists the specific volume (vg) of the saturated vapour in cm3/gram saturated steam for each pressure
+(that is, the volume occupied by 1 gram of steam at that pressure and temperature). As illustrated by Table 4,
+note that the specific volume of the saturated steam decreases with increasing pressure. For example:
+                   Pressure, Temperature & Specific
+Table 4
+                   Volume of Saturated Vapour
+
+        p                  t                 Vg
+
+    100 kPa             99.630C         1694.0 cm3
+    500 kPa             151.860C         374.9 cm3
+    1500 kPa            198.320C        131.77 cm3
+
+
+It is interesting that one gram of saturated water at 100 kPa has a volume of 1.0432 cm3 and that if this water
+is converted into saturated steam at the same pressure, the volume becomes 1694 cm3. That is, the volume
+increases more than 1600 times when the change of state from water to steam occurs.
+
+Columns 5, 6 and 7
+These columns are concerned with internal energy, the sum of all of the energy in the atoms and molecules
+in a substance due to the fact that they are in constant motion. These three columns are not a direct concern
+to the student at this point.
+
+Columns 8, 9 and 10
+These columns of the steam tables indicate specific enthalpy. Enthalpy is a measure of heat added to a unit
+mass of a substance.
+Column 8 lists the enthalpy (hf) in kilojoules/kilogram of the saturated water for each pressure. The term
+enthalpy refers to the amount of heat added to the water to raise its temperature from 0°C to the saturation
+temperature. This is sensible heat since it raises the temperature without changing the state.
+Column 9 lists the enthalpy (hfg) of evaporation in kilojoules/kilogram for each pressure. In this case, the
+enthalpy is the heat added to the water at saturation temperature to convert it to saturated steam at the
+same temperature. In other words, it is the latent heat of evaporation.
+Column 10 lists the total enthalpy (hg) in kilojoules/kilogram of the saturated steam for each pressure. Note
+saturated steam is steam that is fully saturated with latent heat and has no water particles present.
+It should be noted that:
+        hg = hf + hfg
+hg is the total heat necessary to produce saturated steam from water at 0°C and consists of the sensible heat
+plus the latent heat.
+
+Columns 11, 12 and 13
+These columns list values of entropy which are beyond the scope of this course.
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                Unit 3 • Chapter 19 • Thermodynamics of Steam
+266
+
+
+
+        O BJECTIVE 3
+          Explain the principles of the thermodynamics of steam using the steam tables.
+
+
+
+      Note:    All pressures given in this module are absolute unless stated otherwise.
+
+      USING THE STEAM TABLES
+      Example 2:
+      From the steam tables find the following:
+          a) The sensible heat of one kilogram of saturated water at 200 kPa
+          b) The latent heat of one kilogram of saturated steam at 200 kPa
+          c) The total enthalpy of one kilogram of saturated steam at 200 kPa
+
+      Solution:
+      Using columns 8, 9 and 10:
+
+          a) hf = 504.7 kJ (Ans.)
+          b) hfg = 2201.9 kJ (Ans.)
+          c)      hg = 2706.7 kJ (Ans.)
+
+      Example 3:
+
+          a) Find the sensible heat required to raise 5 kg of feedwater from 0°C to the boiling point at 300 kPa.
+          b) What is the boiling point at this pressure?
+
+      Solution:
+
+          a)      hf at 300 kPa = 561.47 kJ/kg
+                       hf at 0°C = Zero
+               Sensible heat = 561.47 kJ/kg
+      Therefore, the sensible heat required to raise 5 kg of water to its boiling point at 300 kPa is:
+                                = 561.47 kJ/kg x 5 kg
+               Sensible Heat = 2807.35 kJ (Ans.)
+          b) From the steam tables, the boiling point or saturation temperature (t) at 300 kPa is:
+                                = 133.55°C (Ans.)
+
+
+
+
+                                                    Fourth Class • Part A1
+Unit 3 • Chapter 19 • Thermodynamics of Steam                                                                   267
+
+
+The student should realize that values of sensible heat given in the steam tables are measured from 0°C. That
+is, at 0°C, the value of the enthalpy of water is zero.
+Since feedwater is not usually supplied at this low temperature, it is necessary to determine the enthalpy of
+feedwater at the supply temperatures.
+In the Academic Supplement Book, Table II of the SI Steam Tables for Reference in Power Engineering lists
+the Properties of Saturated Steam Temperature Table for various saturation temperatures. Again, the col-
+umns are numbered from left to right. The first column gives the temperature and the enthalpy can be found
+in Columns 8, 9 and 10 as in the pressure table previously discussed.
+
+Example 4:
+How much heat will be required to convert 10 kg of water at 60°C into saturated steam at 200 kPa?
+
+Solution:
+Enthalpy of saturated steam at 200 kPa is found in Table 1 (pressure table):
+        hg = 2706.7 kJ/kg
+Enthalpy of water at 60°C is found in Table 2 (temperature table):
+        hf = 251.13 kJ/kg
+Therefore, heat required for 1 kg:
+        Heat required = hg - hf
+                       = 2706.7 kJ/kg - 251.13 kJ/kg
+                       = 2455.57 kJ/kg
+Heat required to convert the 10 kg of water at 60°C to saturated steam at 200 kPa is:
+        Heat required = 2455.57 kJ/kg x 10 kg
+                       = 24 555.7 kJ (Ans.)
+
+Temperature Enthalpy Chart
+The process of changing water into wet, saturated steam can be shown by a temperature enthalpy chart, as
+in the following example:
+
+Example 5:
+Using information from the steam tables, plot the values of heat required to produce dry saturated steam
+from feedwater at 0°C at a pressure of 100 kPa.
+At 100 kPa:
+        Saturation temperature = 99.63°C
+                                  hf = 417.46 kJ/kg
+                              hfg = 2258 kJ/kg
+                                  hg = 2675.5 kJ/kg
+
+
+
+
+                                             Fourth Class • Part A1
+                                                               Unit 3 • Chapter 19 • Thermodynamics of Steam
+268
+
+      Plotting these values gives a graph similar to the one shown in Figure 1.
+
+      Figure 1          Temperature/Enthalpy Values
+
+
+
+
+      If all the various pressures were plotted in the same manner and the points joined, a temperature-enthalpy
+      chart would be produced as in Figure 2. Temperature-enthalpy charts have the advantage that the properties
+      of steam at any pressure can be determined, whereas the steam tables are limited to the pressures listed.
+      Figure 2          Temperature/Enthalpy Chart
+
+
+
+
+      Wet Steam
+      The values given for saturated steam in the steam tables are not always obtained in an actual steam boiler.
+      The steam produced may contain particles of saturated water (that is, water at the same temperature as the
+      steam) due to the vigorous boiling action at the water surface. Obviously if steam has 10% wetness, then the
+      dryness portion must be 90%. Thus, 90% of a gram (or kilogram) of water has been converted into saturated
+      steam, but the remaining 10% of the gram (or kilogram) remains as saturated water entrained as droplets in
+      the steam. That is, a gram or kilogram of saturated water has only received 90% of its latent heat, since only
+      that percentage has been converted to saturated steam.
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 3 • Chapter 19 • Thermodynamics of Steam                                                                    269
+
+Example 6:
+If steam having a dryness fraction of 90% is produced from saturated water at 200 kPa, what amount of heat
+must be supplied per kilogram?
+
+Solution:
+Dryness fraction of 90% (or 0.9) means that only that portion has been converted to saturated steam. The
+remaining 10% is called the wetness fraction.
+                         Let x = Dryness fraction of the steam
+        Latent heat required = x x hfg
+                              = 0.9 x 2201.9 kJ/kg
+                              = 1981.71 kJ/kg (Ans.)
+Thus, 1981.7 kJ/kg of heat is required to convert saturated water at 200 kPa into wet steam with a dryness
+fraction of 90%.
+
+Example 7:
+How much heat must be supplied to water at 0°C to make wet steam at 200 kPa, having a dryness fraction
+of 90%?
+
+Solution:
+Since the water is raised from 0°C to saturation temperature, one kilogram of water receives its full sensible
+heat (h). But, as only 90% of the saturated water is converted to saturated steam, the latent heat received is
+only 90% of hfg.
+        Heat required = hf + (90% x hfg)
+                       = 504.70 kJ/kg + (90% + 2201.9 kJ/kg)
+                       = 504.70 kJ/kg + 1981.7 kJ/kg
+                       = 2486.41 kJ/kg (Ans.)
+Therefore, 2486.41 kJ/kg of heat is required to convert water at 0°C into wet steam at 200 kPa, having a dry-
+ness fraction of 90%.
+
+Boiler Efficiency
+The eﬃciency of a steam boiler is the ratio of the heat energy required to make steam to the heat energy
+supplied by the combustion of the fuel.
+                                   Heat given to the steam
+                 Boiler eﬃciency = _____________________
+                                   Heating value of the fuel
+
+Or, expressed as a percentage:
+                                          ms(h1 - h2)
+                                   _____________________
+                 Boiler eﬃciency =                           x 100%ms(h1 - h2)
+                                   Heating value of the fuel
+
+                        Where ms = kg of steam produced per kg of fuel
+                                 h1 = Enthalpy of the steam (kJ/kg)
+                                 h2 = Enthalpy of the feedwater (kJ/kg)
+        Heating value of the fuel = kJ/kg of fuel
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                Unit 3 • Chapter 19 • Thermodynamics of Steam
+270
+
+      Example 8:
+      A boiler generates 7 kg of dry saturated steam per kg of fuel oil burned; the heating value of the oil is 30 000
+      kJ/kg. The feedwater is supplied at 60°C and the boiler pressure is 200 kPa. Calculate the boiler eﬃciency.
+
+      Solution:
+                             h2 = Enthalpy of the feedwater (hf)
+                                = 251.12 kJ/kg
+
+
+                              h1 = Enthalpy of dry saturated steam at 200 kPa(hg)
+                                = 2706.7 kJ/kg
+
+                                       ms(h1 - h2)
+                                _____________________
+              Boiler eﬃciency =                           x 100%
+                                Heating value of the fuel
+                                  7 kg/kg(2706.7 kJ/kg - 251.13 kJ/kg
+                                = _____________________________ x 100%
+                                             30 000 kJ/
+                                 7(2455.57 kJ/kg)
+                               = ______________ x 100%
+                                   30 000 kJ/
+                                 7 188.99 kJ/kg
+                               = ___________ kJ
+                                              ___
+                                                kg x 100%
+                                       0
+                               = 57.3% (Ans.)
+      This means that 57.3% of the heat available in the fuel was eﬀectively used in the production of steam. The
+      remaining 42.7% of the heat is referred to as the boiler losses. These losses include such items as:
+           • sensible heat in dry gaseous products of combustion
+           • incomplete combustion
+           • moisture in fuel
+      The attainment of maximum eﬃciency in daily operation of boiler equipment is dependent upon keeping
+      boiler losses to a minimum.
+
+
+
+
+                                                 Fourth Class • Part A1
+

@@ -1,0 +1,954 @@
+Part B1                              CHAPTER 15
+
+
+                      Pressure Vessels
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+
+       1. Define “pressure vessel” and explain, in general terms, how pressure vessels
+          are regulated in design, construction and repair (including purpose of Section
+          VIII, ASME)
+
+       2. Explain the stamping/nameplate requirements for pressure vessels and
+          identify terms and specifications on a typical nameplate.
+
+       3. Describe the weld locations on a typical pressure vessel and identify head
+          designs, including ellipsoidal, torispherical, hemispherical, conical, and
+          toriconical.
+
+       4. Describe acceptable nozzle attachment methods, including reinforcements;
+          describe manway cover designs.
+
+       5. Explain the loads that contribute to stresses in pressure vessels, including
+          pressure, thermal, attachments, static, wind, seismic, and cyclic loads.
+
+       6. Explain the components and fittings of a typical pressure vessel.
+
+       7. Explain operating and maintenance considerations for the safe operation of
+          pressure vessels, including the appropriate use of hydrostatic and pneumatic
+          testing.
+
+
+
+
+                                                                          529
+                                                               Chapter 15 • Pressure Vessels   531
+
+
+
+
+ OBJECTIVE 1
+Define “pressure vessel” and explain, in general terms, how
+pressure vessels are regulated in design, construction and repair
+(including purpose of Section VIII, ASME)
+
+
+
+
+PRESSURE VESSELS - DEFINED
+
+
+The definition of a pressure vessel is derived from the ASME Code Section VIII,
+Division 1.
+Pressure vessels are leak proof containers that have an internal or external
+operating pressure. An unfired pressure vessel is a container having a design
+pressure between 103 kPa and 20 685 kPa and does not contain an integral
+source of heat, for example, a burner. Pressure vessels are usually spherical or
+cylindrical in shape and may be oriented vertically or horizontally.
+Vessels of the vertical design are fractionating towers, treating towers and vertical
+separators. Horizontal vessels may be separators, accumulators and pressure
+vessels generating steam.
+
+
+DESIGN
+
+The manufacturer is responsible for performing the design calculations and
+making them available to the inspectors for the jurisdiction and owner.
+In Canada, CSA B51 mandates design review by the jurisdiction prior to the start
+of construction. This review is usually carried out by a design group, rather than
+by the jurisdiction inspector who visits the manufacturing facility. However, to
+meet AMSE Code requirements, the jurisdiction inspector who does the
+inspection must review the design calculations. Due to the competence of the
+design group, this review usually takes more of an audit role in Canada.
+In accordance with provincial regulations, the owner is generally responsible for
+ensuring that equipment has been inspected by a jurisdiction inspector before it
+is placed into service, and regularly inspected thereafter by the jurisdiction or the
+owner/user inspector. Although there is no specific requirement for the owner
+to perform design calculations for pressure vessels, ASME Section VIII, Division
+1, Paragraph U-2 states that “the user or his designated agent shall establish the
+design requirements for pressure vessels, taking into consideration such factors
+associated with normal operation and other such conditions as startup and
+shutdown.”
+532   B1 •Third Class • SI Units
+
+
+
+
+               CONSTRUCTION
+
+
+               The construction of pressure equipment is inspected or monitored by at least
+               two, and possibly three, parties with different interests and responsibilities.
+
+               The representative of the jurisdiction inspects the pressure vessel to ensure that
+               code requirements are met. The client may have an inspector present to ensure
+               that the requirements of the contract are fulfilled. The manufacturer’s quality
+               control group has specific responsibilities to ensure that the equipment meets the
+               requirements of the applicable code or standard as well as the customer’s
+               specifications.
+
+               The duties of the jurisdiction and the manufacturer are mandated by code. The
+               role of the owner’s inspector is to represent the interests of the end user of the
+               equipment. Reputable manufacturing facilities do not deliberately intend to
+               ignore customer’s specifications, however, mistakes can occur. While these may
+               not be code violations, they can cost the client time and money while the
+               problem is resolved. For this reason, some clients are prepared to invest in the
+               services of an independent inspector to avoid costly delays
+
+               At various stages during construction, the inspectors check fit up; weld sizes,
+               shell out-of-roundness, nozzle sizes, and fitting ratings. The QC (Quality
+               Control) inspector is responsible for verifying all details of construction.
+
+               The jurisdiction inspector verifies code compliance. In the case of nozzles, the
+               size and rating are important. Location is only critical if the nozzles are placed
+               close together and ligament efficiency is a factor. Jurisdiction inspectors
+               generally do not concern themselves with the precise location of the nozzle on
+               the vessel and the orientation of the flanges. These items are important to the
+               owner, especially if the vessel is to be installed in an existing location. Therefore,
+               it is important for the owner’s inspector to verify these items.
+
+               Generally, a hold point is placed for internal inspection. This means that the
+               final head on the vessel cannot be installed until all inspectors have completed a
+               visual inspection of the interior of the vessel. This inspection will include a
+               check for fit up, out-of-roundness, weld sizes, physical damage, and installation
+               of internal non-pressure parts. If the vessel has a manway, the internal
+               inspection may be done after all the welding is complete.
+
+
+               REPAIRS
+
+
+               An external inspection may be done as the construction progresses. However, a
+               final inspection must be completed. If the inspection locates an incomplete weld
+               or external undercut, repairs can easily be made before the hydrostatic test or
+                                                            Chapter 15 • Pressure Vessels   533
+
+
+heat treatment. Repairs afterward, may require repeating the hydrostatic test or
+heat treatment, thereby, increasing the manufacturing cost and delaying delivery
+of the equipment.
+
+
+APPLICABLE CODES AND STANDARDS
+
+The jurisdiction mandates by law the codes and standards that must be complied
+with during the construction of the equipment. In Canada, most of the United
+States, and some other countries, the ASME Boiler and Pressure Vessel Code is
+the required construction standard.
+
+In Canada, compliance with the CSA B-51 Boiler, Pressure Vessel, and Pressure
+Piping Code is also required. This code addresses requirements that are unique
+to Canada, such as the design registration system, and imposes more stringent
+requirements in a few specific cases. The CSA B-51 standard takes precedence
+over the ASME Code, if a conflict exists.
+
+A pressure vessel manufacturer may have a quality control program audited and
+approved by ASME. The manufacturer is then permitted to apply the ASME
+Code symbol stamp to the vessel nameplate, signifying that the vessel has been
+designed and constructed, according to the ASME Codes.
+
+Some Canadian jurisdictions permit manufacturers to construct pressure vessels
+without applying the ASME Code symbol stamp. In these cases, the
+manufacturer must have quality control program audited and approved by the
+jurisdiction. The code of jurisdiction inspector is still required. Many
+manufacturers start out in business being approved by the jurisdiction only. If
+they wish to serve only a local market, they may remain under this system.
+However, as most businesses grow, ASME certification becomes a necessity to
+compete in the national and international market.
+
+
+ASME Code Section VIII Division I
+
+ASME Section VIII, Division I set forth minimum requirements for ensuring
+safe design and construction. Section VIII, Division 1 does not focus on system
+functions, degrading conditions or perceived integrity of a pressure vessel.
+
+Section VIII, Division I applies to a broad spectrum of industries and provides
+uniform rules developed through consensus. Section VIII, Division 1 typically
+covers requirements for general application and design for structural integrity.
+This approach has reduced industrial accidents related to overpressure, faulty
+design, and construction.
+      534         B1 •Third Class • SI Units
+
+
+
+
+                           OBJECTIVE 2
+                           Explain the stamping/nameplate requirements for pressure vessels
+                           and identify terms and specifications on a typical nameplate.
+
+
+
+
+                           STAMPING OF VESSEL
+
+
+                           Once the construction of the pressure vessel has been completed, the
+                           manufacturer attaches a nameplate to the vessel and completes and certifies the
+                           vessel data report. The jurisdiction inspector then signs the report. There is no
+                           provision for the owner’s inspector to sign the data report. In some Canadian
+                           provinces, the jurisdiction inspector will also stamp the vessel or vessel
+                           nameplate with a number to serve as the provincial identification number.
+
+                           The manufacturer, who completes the fabrication of the vessel, can only use the
+                           Code symbol, providing that:
+
+                                   •   A valid Certificate of Authorization has been issued by ASME
+                                   •   The inspector has accepted the vessel
+
+                           The official Code “U” symbol, as shown in Fig. 1, can only be applied to vessels
+                           that have been inspected. The “UM” symbol, as shown in Fig. 2, is applied to
+                           vessels constructed to denote the American Society of Mechanical Engineers
+                           Standard.
+FIGURE 1
+ASME Code Section
+VIII, Division I
+(Inspection)
+
+
+                           (Reprinted from ASME 2001 BPVC, Section VIII. Div. 1 by permission of The
+                           American Society of Mechanical Engineers. All rights reserved)
+
+FIGURE 2
+ASME Standard
+(Constructions)
+
+
+                           (Reprinted from ASME 2001 BPVC, Section VIII. Div. 1 by permission of The
+                           American Society of Mechanical Engineers. All rights reserved)
+                                                              Chapter 15 • Pressure Vessels       535
+
+
+The Code symbol, and the manufacturer’s serial number, shall be stamped on the
+nameplate, but the other required data may be stamped, etched, cast, or
+impressed. The nameplate is illustrated in Fig. 3.
+
+                                                                                       FIGURE 3
+                                                                                       ASME Code Section
+                                                                                       VIII, Division 1
+                                                                                       Nameplate
+
+
+
+
+(Reprinted from ASME 2001 BPVC, Section VIII. Div. 1 by permission of The
+American Society of Mechanical Engineers. All rights reserved)
+
+
+
+NAMEPLATE
+
+
+ASME Code Section VIII, Division I UG-116 states the following information
+shall be marked on the nameplate.
+       1. The official Code symbol, as shown in Fig. UG-116 (a, b).
+       2. The name of the Manufacturer of the pressure vessel, preceded by
+          “certificate”.
+       3. The maximum allowable working pressure (MAWP) or Design
+           Pressure,
+          ______ psi, at _______ °F.
+       4. The year the vessel was built.
+       5. The type of construction, radiographic and postweld heat treatment
+          of the main longitudinal and circumferential joints. These shall be
+          identified on the nameplate by the appropriate letter(s).
+The nameplate must be permanently applied to the vessel. It is usually attached
+by either welding, brazing, soldering, or by mechanical fasteners of suitable metal
+construction. As stated in ASME Code Section VIII, Division I UG-119, the
+nameplate should be located on the vessels in a conspicuous place, preferably
+near a manhole or handhole opening.
+      536     B1 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 3
+                        Describe the weld locations on a typical pressure vessel and identify
+                        head designs, including ellipsoidal, torispherical, hemispherical,
+                        conical, and toriconical.
+
+
+
+
+                        WELDED JOINTS
+
+
+                        The design, fabrication and assembly of all pressure vessels follow procedures
+                        identified in ASME Code Section VIII, Division I and ASME Code Section IX.
+                        Pressure welders, following a qualified welding procedure that has been accepted
+                        by the jurisdiction, must do the welding.
+
+                        ASME Code Section VIII, Division I describe the type of welded joints involved
+                        in pressure vessel construction. These joints must meet the requirements of
+                        Code Part UW. Fig. 4 defines the locations of welded joints.
+
+FIGURE 4
+Pressure Vessel Guide
+To Welded Joints
+
+
+
+
+                        (Reprinted from ASME 2001 BPVC, Section VIII. Div. 1 by permission of The
+                        American Society of Mechanical Engineers. All rights reserved)
+
+
+                               A. Longitudinal joints within the main shell, nozzles, flat head.
+                                  Circumferential joints connecting hemispherical heads to the main
+                                  shell.
+                                  Any welded joint in a sphere.
+
+                               B. Circumferential welded joints within the main shell, nozzles,
+                                  torispherical, ellipsoidal heads and angle joints not greater than 30°.
+                                                               Chapter 15 • Pressure Vessels       537
+
+
+
+        C. Welded flanged joints; Van Stone laps, tube sheets, flat heads to main
+           shell.
+        D. Welded nozzle joints to main shell; spheres, flat-sided vessels.
+
+
+TYPES OF HEADS DESIGNS
+
+
+Fig. 5 shows five common types of formed heads.
+                                                                                        FIGURE 5
+                                                                                        Principal Dimensions
+                                                                                        Of Typical Heads
+
+
+
+
+(a) Ellipsoidal                  Long axis is twice the length of the minor axis.
+
+(b) Torispherical                Often referred to as flanged and dished heads.
+                                 The most commonly used and commercially
+                                 available is with the minimum knuckle radius (r)
+                                 equal to 6% of the inside crown radius (L).
+
+(c) Hemispherical                Are half of a sphere and calculated with the same
+                                 equation used for spherical pressure vessels.
+
+(d) Conical                      Are used when the apex angle does not exceed
+                                 60°.
+
+(e) Toriconical                  Are conical heads with transition knuckles, with
+                                 radius “r”, and is used when the apex angle “a”
+                                 exceeds 60°.
+      538     B1 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 4
+                        Describe acceptable nozzle attachment methods, including
+                        reinforcements; describe manway cover designs.
+
+
+
+
+                       NOZZLE ATTACHMENT METHODS
+
+
+                       ASME Section VIII, Division I, UW-15 “Welded Connections” and UW-16
+                       “Minimum Requirements for Attachment Welds at Opening”, provide rules for
+                       the fabrication of reinforced openings by welding. Fig. 6 provides details of
+                       some acceptable types of welded nozzles and other connections to shells, drums
+                       and headers.
+
+FIGURE 6
+Types of Welded
+Nozzles
+
+
+
+
+                       Attached Piping and Equipment Loads
+
+                       Loads caused by piping and equipment attached to the pressure vessel is
+                       transferred to the vessel by nozzles. These loadings are in addition to the
+                       stresses caused by the internal operating pressure of the pressure vessel. As a
+                       result, such attachments, due to the combined loads, can cause a failure if not
+                       accounted for in the design process.
+
+                       In order for the nozzle to support the applied loads, reinforcement may be
+                       required. This reinforcement can be provided by:
+
+                               •   Using reinforcing pads
+                               •   Excess thickness of material in the shell or nozzle
+                               •   An increased in the weld metal
+                               •   A heavier shell plate for the section with the opening
+                                                               Chapter 15 • Pressure Vessels       539
+
+
+Reinforcing is in addition to any shell thickness required for pressure, wind,
+earthquake or weight loads. Material used for reinforcement must have an
+allowable stress value equal to or greater than that of the material in the vessel
+wall. Lower strength material can be used, provided the area of reinforcement is
+increased proportionally. If reinforcement is made from material having a higher
+allowable stress value than the pressure vessel material, the reinforcement
+material strength will be considered equal to that of the pressure vessel material
+strength.
+
+
+THEORY OF REINFORCEMENT
+
+
+The ASME Code uses area replacement as the basis for reinforcement
+calculations. In any plane normal to the surface of the pressure vessel, an
+opening in the vessel surface will remove an area of material, as shown in Fig. 7.
+Area replacement means that, to adequately reinforce the vessel to compensate
+for the area of material removed, an equal amount of material must be attached
+to the vessel near the opening. For circular openings in cylindrical shells, the
+greatest loading occurs in a plane containing the axis of the shell. Therefore, this
+plane is generally used for calculation purposes.
+                                                                                        FIGURE 7
+                                                                                        Area of Opening
+
+
+
+
+It is standard practice to reinforce an opening with the same cross-sectional area
+that was removed. Fig. 8 shows typical areas of material that can be considered
+as reinforcement.
+      540      B1 •Third Class • SI Units
+
+
+
+FIGURE 8
+Cross-Sectional Areas
+Used to Calculate Shell
+Reinforcement
+
+
+
+
+                                 A = Total cross-sectional area removed (reinforcement required)
+
+                                 A1 = Excess area in shell (above that required for pressure, wind,
+                                      earthquake or weight loads and corrosion allowance)
+
+                                 A2 = Excess area of nozzle projecting outward
+
+                                 A3 = Excess area of nozzle projecting inward
+
+                                 A4 = Area of outward nozzle weld
+
+                                 A5 = Area of inward nozzle weld
+
+                                 A6 = Area of reinforcement plate
+
+                                 A ≤ A1 + A2 + A3 + A4 + A5 + A6
+
+                          The area requirement, for reinforcement, must be satisfied for all planes through
+                          the center of the opening and normal to the vessel surface. The circumferential
+                          stress in a cylinder is twice the longitudinal stress. At the nozzle opening, the
+                          plane containing the axis of the shell is the plane of the greatest loading due to
+                          pressure.
+                                                               Chapter 15 • Pressure Vessels   541
+
+
+When considering the need for reinforcement, more is not always better. Adding
+more material than required creates a hard spot on the vessel. This can result in
+large local stresses due to shell restraint. Reinforcing material should be located
+immediately adjacent to the opening. Care must be taken to minimize stress
+concentrations at the nozzle/shell/reinforcement joints. Thus, all connections
+between nozzle, reinforcement and the shell should be rounded to prevent high
+local stresses. Nozzles will be a significant factor in establishing the fatigue life
+of a vessel under cyclic loading conditions.
+At a circular opening in a vessel, local stresses are highest at the edge of the
+circular hole and decrease rapidly with distance from the edge of the hole. For
+greatest reinforcing effect, it is recommended that 66% of the reinforcing
+material be located surrounding the opening, within a distance of half the radius
+of the hole.
+Inspection Openings
+ASME Section VIII, Division I, UG-3G “Openings in Pressure Vessels” to UG-
+46 “ Inspection Openings” discuss the general requirement for openings and
+reinforcement. The rules discussed in these sections are based on the stress
+intensification created by the existence of a hole in an otherwise symmetrical
+section.
+Access and Inspection Openings
+ASME Section VIII, Division I discusses the general requirements for openings
+and reinforcements. Access must be provided to all parts of a pressure vessel in
+order to carry out inspection, cleaning and repair operation. Manholes are
+provided to allow entry into vessels, and access to smaller parts such as headers,
+is gained by the use of handholes.
+Manholes can either be elliptical or circular, in shape. The ASME Code specifies
+that the size of an elliptical manhole must not be less than 300 mm x 400 mm.
+Circular manholes must not be less than 380 mm, inside diameter. When a
+manhole opening is made in a vessel or shell; the shell becomes weaker due to
+the amount of metal removed. Therefore; reinforcement is provided either by
+forming a flange around the opening or by welding a frame to the shell around
+the opening.
+Handholes must not be less than 70 mm x 89 mm and the Code recommends
+using larger sizes of handholes, wherever possible.
+Manhole and handhole cover plates are usually made of steel. The parts of the
+manhole and handhole covers, which come in contact with the opening flange or
+frame, are machined to provide a smooth surface. A suitable gasket can be used
+between the cover and the flange or frame. The covers, which fit on the inside
+of the vessel, are held in place by means of bolts and yoke pieces.
+Other vessel enclosures can employ blind flanges as closures. Due to the weight
+of the blind flange, a davit or hinge is used to hold up the flange, while the
+manway is open.
+542   B1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 5
+                Explain the loads that contribute to stresses in pressure vessels,
+                including pressure, thermal, attachments, static, wind, seismic, and
+                cyclic loads.
+
+
+
+
+               PRESSURE VESSELS DESIGN CRITERIA
+
+
+               Pressure vessels can be subjected to various loads as a result of their operating
+               conditions and surroundings. These loads or forces are the causes of internal
+               stresses to the material making up the pressure vessel. The principal types of
+               loads are:
+
+                       •   Internal pressure
+                       •   Thermal
+                       •   Attached piping and/or equipment
+                       •   Static
+                       •   Wind
+                       •   Seismic
+                       •   Cyclic
+               Internal Pressure Loads
+               “Operating pressure” is the normal operating pressure required by the process
+               for which the vessel is being designed. Pressure vessels are designed to
+               withstand the most severe combination of pressures and temperatures, under
+               normal operating conditions.
+               “Design Pressure” is a higher pressure than the operating pressure and is used to
+               determine the minimum required thickness for the pressure vessel. “Design
+               Thickness” is the minimum required thickness plus the corrosion allowance.
+               “Normal Thickness” is the design thickness that is commercially available in the
+               material chosen to build the vessel.
+               “Maximum allowable working pressure” (MAWP) is determined by the weakest
+               element in the pressure vessel and its corresponding loading. To establish this
+               maximum allowable working pressure,, the vessel is assumed to be:
+
+                       •   Corroded
+                       •   Under adverse temperature conditions
+                       •   In operating position
+                       •   Under wind loading (if applicable)
+                       •   Under normal operating conditions for determining static head
+                                                               Chapter 15 • Pressure Vessels   543
+
+
+The term, maximum allowable working pressure, new and cold, may be used.
+“New” is when there is not any corrosion and “cold”, means operating at room
+temperature.  Therefore, corrosion and operating temperatures are not
+considered.
+
+Thermal Loads
+
+The design temperature for a vessel is the expected normal operating
+temperature, with some factor of safety included. Design temperatures apply to
+both a maximum and minimum expected temperature. ASME Section VIII,
+Division 1 UG-20 “Design Temperature” defines design temperature as not less
+than the mean metal temperature expected under normal operating conditions.
+This design temperature is calculated by standard heat transfer formulas or by
+actual temperature measurement of equipment in service, under equivalent
+operating conditions.
+
+Thermal stresses are defined as stresses resulting from restraints that prevent the
+natural expansion or contraction of the pressure vessel with changes in
+temperature. Thermal stresses do not generally cause a failure by rupture in
+ductile metals upon the initial applications of the stress. Rather, thermal stresses
+cause fatigue failures by repetitive cycling.
+
+Carbon steel decreases in strength with rising temperatures and become more
+brittle, at low temperatures. At elevated temperatures, carbon steel will deform
+without any increase in stress. This phenomenon is known as “creep”. Carbon
+steel has a temperature range below which it becomes susceptible to brittle
+fracture with little absorption of energy. This very small, low temperature range
+is often referred to as transition temperature, referring to the abrupt transition
+from ductile to brittle behaviour.
+
+Attachment Loads
+
+Loads, caused by piping and equipment attached to the pressure vessel are
+transferred to the vessel, by nozzles. These loadings are in addition to the
+stresses caused by the internal operating pressure of the pressure vessel. As a
+result, such attachments, due to the combined loads, can cause a failure if not
+accounted for in the design process.
+
+Static/Dead Loads
+
+A pressure vessel may be subjected to three different states of dead load during
+its service life and all these conditions must be considered.
+
+       1. Erection dead load is the weight of the stripped vessel as hoisted, at
+          the plant site. This may or may not include internals of the vessel.
+544   B1 •Third Class • SI Units
+
+
+
+                       2. Operating dead load is the weight of the vessel, in operation. This
+                          includes all structures, equipment and piping supported by the vessel,
+                          internals, external cladding (insulation, fire proofing, etc.) and all the
+                          process fluids.
+
+                       3. Hydrostatic testing dead load is the weight of the vessel (may or may
+                          not include internals) and the hydrostatic test fluid’s weight.
+
+               The dead load of a vessel results in compressive stress when the resultant force
+               coincides with the axis of the vessel. Therefore, the above three conditions have
+               the most effect on the design of tall towers.
+
+               Wind Loads
+
+               Pressure vessels located outdoors have additional stresses imposed by wind.
+               ASME Section VIII, Division I, UG-22 “Loadings” states wind loading must be
+               considered when designing a pressure vessel that will be used outdoors. When
+               designing for wind loads, the designer must consider the following:
+
+                       •   Geographical location
+                       •   Maximum regionally measured wind velocity
+                       •   Vessel shape factors
+                       •   Wind gust factors
+                       •   Height of the vessel and the possibility of varying wind velocities, at
+                           various heights
+                       •   Additional items attached to the vessel contributing to the total area
+                           the wind can act on, such as insulation, ladders, platforms, piping,
+                           lifting devices and other attached equipment
+
+               Vessels, with wind loading, can be treated as a cantilever beam to determine
+               bending stresses. Vessels, that are tall and narrow, pose a special problem as
+               these vessels can experience wind-induced vibrations, which result in severe
+               oscillations and excessive deflections.
+
+               Seismic Loads
+
+               ASME Section VIII, Division I, UG-22 “Loadings” states that where required,
+               loads created as a result of seismic reactions, will be considered when designing a
+               pressure vessel. Seismic loads are transient and, when they occur, can result in
+               the production of vibratory forces. A designer will consider the following points,
+               when designing a pressure vessel for seismic loading.
+
+                       •   The probability of an earthquake
+                       •   The earthquake acceleration. This is assuming the earthquake
+                           accelerates in the horizontal direction only and the forces are
+                           transmitted directly to the vessel.
+                                                               Chapter 15 • Pressure Vessels   545
+
+
+
+        •   The intensity and duration of the seismic action
+        •   The minimum horizontal shear force, applied to the base of the
+            vessel
+        •   The vessel will be rigid or flexible, in response to lateral loads
+        •   The shape, size and height of the pressure vessel
+
+Maps, with the given probability of an earthquake occurring, are researched.
+Vessels, located in seismic risk zones, will have to withstand a minimum
+horizontal shear force applied at the base of the vessel, in any direction. Tall
+vessels will be subjected to bending, as the loading condition is very similar to a
+cantilever beam when the loading is increased uniformly, to the free end. For
+shorter vessels, the main concern is base shear. Seismic forces act at the center
+of gravity of the pressure vessel structure.
+
+The method, used to support the pressure vessel, is important to seismic design
+considerations. Vessels can either be supported by legs (braced or unbraced),
+rings, lugs, skirts or saddles. Leg supports are not advised where high vibration,
+shock or cyclic conditions, are present. Vessels, supported by lugs and rings, are
+attached to super structures. The effects of seismic forces will be handled by
+these super structures. Skirts are the most frequently used method of support
+for vertical vessels and they must be anchored to withstand the overturning
+moment caused by seismic loading. Saddle supports are used for horizontal
+vessels.
+
+Cyclic Loads
+ASME Section VIII, Division 1 UG-22, states that cyclic loadings caused by
+thermal or pressure variations, mechanical loadings or equipment mounted to the
+vessel must be considered in the design of pressure vessels. A pressure vessel
+may be in a service such that the process results in cycles of temperature,
+pressure or both on a routine basis. Other situations may see mechanical
+vibrations transmitted to the vessels by attachments.
+
+Fatigue is the tendency for a metal to break under conditions of repeated cycles
+of stress at values below the ultimate tensile strength. Cyclic loads can cause
+repetitive stressing and unloading or repetitive stress reversal, which can result in
+fatigue and subsequent failure of pressure vessel components. Fatigue of
+pressure vessel components is a common cause of failure. Fatigue failure is a
+function of:
+
+        1. The endurance limit or fatigue limit of the material. Below the
+           fatigue limit, failure does not occur, irrespective of the number of
+           cycles.
+        2. The environment or service the pressure vessel is in. Corrosion can
+           establish sites for notches or reduce material thickness thus
+           increasing the magnitude of the stress. Corrosion can assist in fatigue
+           failures by promoting crack growth.
+546   B1 •Third Class • SI Units
+
+
+
+                       3. The total number of cycles combined with the level of stress, not
+                          time under load. In other words, fatigue damage can occur in a very
+                          short time or it may take years to accumulate enough loading cycles
+                          to fail the material, by fatigue.
+
+                       4. Material surface conditions. Discontinuities, grooves or notches
+                          produce stress concentrations. These points of stress concentration
+                          act as sites for crack initiation. Fatigue cracks usually originate at
+                          some surface discontinuity.
+
+                       5. Local stress concentrations, occurring in pressure vessels, make it
+                          difficult to design against fatigue. Stress concentrations can be the
+                          result of nozzle attachments, structural attachments, welds, and so
+                          on.
+
+               Cyclic loadings accumulate to result in fatigue failure. Each event occurs over a
+               number of cycles, often with random, fluctuating loads that vary widely in
+               amplitude. When a cyclic loading is damaging a pressure vessel, the pressure
+               vessel material will experience a gradual deterioration until a complete failure
+               occurs.
+                                                           Chapter 15 • Pressure Vessels       547
+
+
+
+
+OBJECTIVE 6
+Explain the components and fittings of a typical pressure vessel.
+
+
+
+
+PRESSURE VESSEL
+
+
+Pressure vessel components and fittings are illustrated on mechanical drawings,
+which are part of the process for construction of vessels established under
+ASME Code Section VIII, Division I.
+                                                                                    FIGURE 9
+                                                                                    Horizontal Separator
+
+
+
+
+   1.   Inlet flow control valve                5.   Temperature indicator
+   2.   Pressure relief valves                  6.   Level transmitter
+   3.   Pressure gauge                          7.   Level gauge glass
+   4.   Outlet block valve                      8.   Level control valve
+548   B1 •Third Class • SI Units
+
+
+
+               Fig. 9 illustrates a horizontal separator with all its components and fittings. This
+               vessel operates at a high pressure and consists of two horizontal vessels, the
+               upper one being a cyclone separator and the bottom, an accumulator. The flow
+               of gas, to the separator, is controlled though the use of an inlet flow control
+               valve. Once the gas enters the vessel, internal baffle arrangements cause the gas
+               to spin in a circular motion. This action causes the heavier entrained liquids,
+               such as water, to be thrown to the outside and so be removed from the gas
+               stream. The water then drains to the accumulator.
+
+               The level transmitter senses the water level, in the accumulator. This level
+               indication is transmitted to the level controller, which operates the level control
+               valve to drain the excess water to sewer. The vessel is also equipped with a level
+               gauge glass, pressure gauge and temperature indicator.
+
+               To prevent the possibility of the vessel being over pressured, two pressure relief
+               valves are installed, which are set to relieve to the high pressure (HP) flare.
+                                                                Chapter 15 • Pressure Vessels   549
+
+
+
+
+ OBJECTIVE 7
+ Explain operating and maintenance considerations for the safe
+ operation of pressure vessels, including the appropriate use of
+ hydrostatic and pneumatic testing.
+
+
+
+
+INTRODUCTION
+
+
+Principal causes of incidents, relating to the operation of pressure vessels, are:
+
+        •   Poor equipment and/or system design
+        •   Poor maintenance of the equipment
+        •   An unsafe system of work
+        •   Operator error
+        •   Poor training/supervision
+        •   Poor installation
+        •   Inadequate repairs or modifications
+
+
+OPERATIONS CONSIDERATIONS
+
+The efficient operation of pressure vessels is critical to maintaining system
+efficiency, reliability and availability. Every operator must be trained to
+understand and fulfill the responsibility for the successful performance of the
+equipment and for the safety of all personnel involved. To be prepared for all
+situations that may arise, an operator must have a complete knowledge of all
+components, their design, purpose, limitations and relationship to the other
+components.
+
+The operating personnel should know the operating conditions:
+
+        •   Know what liquid or gas is being contained in the pressure vessel.
+
+        •   Know the process conditions, such as the pressure and temperatures.
+
+        •   Know the safe operating limits of the pressure vessels and any
+            equipment directly linked to, or affected, by them.
+
+        •   Ensure there is a set of operating instructions for all the vessels and
+            that these instructions contain what to do, in an emergency situation.
+550   B1 •Third Class • SI Units
+
+
+
+
+               MAINTENANCE CONSIDERATIONS
+
+
+               Routine maintenance is the key to maximizing the production and life of
+               pressure vessel(s). A comprehensive program should be in place to complete
+               routine and shutdown maintenance. This program should take into account the
+               system and equipment age, its uses and the environment.
+
+               A Quality Control (QC) program should also be in place to complete routine
+               monitoring of the condition of the pressure vessels and their associated piping
+               systems. This would include:
+
+                       •   Vessel and pipe metal thickness
+                       •   Signs of wear and corrosion
+                       •   Condition of insulation and protective covers, if installed
+                       •   Tell tale signs of system problems, for example, a passing safety
+                           valve. This could be a indication that either the system is over
+                           pressuring or the safety valve is not functioning properly.
+
+               Each pressure vessel will have been installed with suitable protective devices,
+               which would cause a shutdown when the pressure, temperature or liquid level
+               exceeds permissive limits. These protective devices must be removed and
+               inspected, on an annual basis, to make sure that:
+
+                       •   They are in a good operating condition
+                       •   They will function, as designed, at the correct preset operating
+                           condition
+
+               When combined with ongoing unit operations and a program of inspection and
+               upgrades, routine maintenance maximizes safety, reliability, availability, efficiency
+               and environmental protection.
+
+
+               PRESSURE TESTING
+
+
+               Regulations require that pressure vessels, built to the American Society of
+               Mechanical Engineers (ASME) Code, be pressure tested when they are
+               completed. This test serves two purposes:
+
+                       •   It verifies that the vessel can withstand the pressure for which it was
+                           designed
+                       •   There are not any leaks present
+                                                              Chapter 15 • Pressure Vessels   551
+
+
+Pressure testing is also used on vessels that have been in service, particularly
+when they could be subjected to corrosion, or cracking. The test verifies that:
+
+       •   The vessel can still safely withstand the operating pressure with a
+           proven margin of safety
+       •   There are not any cracks which penetrate the vessel wall
+       •   Holes have not developed
+
+Pressure testing is especially useful if, due to the design of the equipment, the
+inspector does not have adequate access to conduct a visual inspection. Many
+jurisdiction inspectors, as well as owners, require the organization performing the
+pressure test to provide a written test procedures. Reviewing and approving
+these procedures, prior to the test, may avert any potential problems. The
+following methods are used to test the integrity of pressure vessels:
+
+       •   Hydrostatic testing
+       •   Pneumatic testing
+
+Hydrostatic Testing
+
+In a new vessel, all connections such as flanges and couplings must be closed off
+with blind flanges and plugs. A drain valve should be located at the low point of
+the vessel to allow the water to be removed after the test. The filling connection
+must have an isolating valve, and a vent valve is required at the top to allow all
+air to be expelled.
+
+For testing of in-service vessels, more preparation is required. If the fluid
+normally handled by the vessel is toxic or flammable, the vessel must be cleaned
+and purged. The vessel must then be isolated from the rest of the system.
+Existing valves may be used if they are in good condition; otherwise, piping
+connections at the vessel should be opened and blind flanges installed. Control
+line connections to the vessel should be removed and closed off. The
+procedures listed for the preparation of new vessels should also be performed.
+
+If a vessel is filled with water during normal operation, the hydrostatic test
+should not pose a problem. However, large vessels that normally contain a gas
+may not be designed to hold water. In such cases, additional supports may be
+required for the vessel and the foundation should be inspected to ensure that it
+will be able to carry the additional weight.
+
+Safety Concerns
+
+Liquids are used for testing because they do not expand significantly when the
+pressure drops. The theory is that, should a failure occur, only a small harmless
+flow of water will be released. In practice, because all the air cannot be vented
+from vessels, some gases are trapped and compressed. Therefore, in the event of
+a failure, there is still danger to personnel in the vicinity. Blind flanges, whose
+552   B1 •Third Class • SI Units
+
+
+
+               bolts failed during a hydrostatic test, have been known to travel up to 20 metres,
+               and plugs have left couplings with enough force to kill a person. For these
+               reasons, all nonessential personnel should leave the area when pressure tests are
+               being conducted.
+
+               Advantages
+
+               Pressure testing, especially using water, is inexpensive, easy to conduct because
+               minimal preparation is required, and does not require highly skilled operators. It
+               will identify leaks through cracks and pinholes in the pressure envelope. By
+               demonstrating that the vessel is capable of withstanding 1.5 times the operating
+               pressure, a certain degree of confidence in the integrity of the vessel is assured.
+
+               Pneumatic Testing
+
+               Pneumatic testing involves the pressurization of a vessel with a compressible gas,
+               such as air or nitrogen, to determine if any leaks are present. This type of testing
+               is normally used if:
+
+                       •   The interior of the vessel could be damaged by water, as in the case
+                           of refractory linings or catalyst beds.
+
+                       •   The vessel design, and support system, does not allow for the
+                           additional weight, when it is completely filled with the test water.
+
+                       •   Testing of the vessel, when using water, in freezing temperatures.
+
+               Safety Concerns
+
+               The primary hazard in pneumatic testing is the amount of energy stored in the
+               compressed fluid during the test. The results would be catastrophic, if a failure
+               should occur. Pneumatic testing should be done with all nonessential personnel
+               removed from the danger zone.
+

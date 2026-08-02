@@ -1,0 +1,480 @@
+                                                                          4th Class •Part B2
+
+                                                     CHAPTER 120
+
+
+                                Refrigeration Accessories
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the various accessories used in refrigeration systems.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. List and describe the operation of the gauges, separators, strainers and
+       indicators used as accessories in refrigeration systems.
+
+
+
+
+                                                                                               257
+                                                            Unit 25 • Chapter 120 • Refrigeration Accessories
+258
+
+
+      INTRODUCTION
+      Accessories are devices used in order to allow the system to be run safely and eﬃciently. This chapter will
+      cover some of the most commonly used accessories found on refrigeration systems.
+
+
+
+
+                                               Fourth Class • Part B2
+Unit 25 • Chapter 120 • Refrigeration Accessories                                                                  259
+
+
+
+  OBJECTIVE 1
+
+    List and describe the operation of the gauges, separators, strainers and indicators used
+    as accessories in refrigeration systems.
+
+
+
+PRESSURE GAUGES
+Pressure gauges give an indication of the conditions inside a refrigeration system. They not only show the
+pressures in the evaporator and condenser, but, under normal conditions, the pressures shown indicate the
+corresponding evaporator and condenser temperatures (saturation temperature) as well.
+At least two pressure gauges are normally used on a refrigeration system: one connected to the high pressure
+side of the system, the other to the low-pressure side. These gauges are usually connected to the discharge
+and suction of the compressor and are mounted on or near the compressor. They should be equipped with
+pulsation dampeners to prevent flickering of the pointers due to pulsations in pressure.
+The dials of a refrigeration pressure gauge often indicate the corresponding saturation temperature of the
+refrigerant used in the system.
+The CSA Standard B52, Mechanical Refrigeration Code, requires that when a pressure gauge is permanently
+installed on the high side of a system, the dial of the gauge must be graduated up to double the operating
+pressure, but in no case less than 1.2 times the design working pressure.
+Pressure gauges are usually not installed on refrigerating systems used in appliances, such as refrigerators,
+freezers, window air conditioners or low capacity commercial systems. However, provision is made for at-
+taching gauges, usually by means of double-seated service valves on the compressor, to aid service person-
+nel in checking and adjusting the system.
+A typical gauge connection is illustrated in Figure 1. Three gauges, indicating the compressor suction,
+discharge and oil pump discharge pressure, are mounted on a separate gauge board. This type of connection
+eliminates the eﬀects of compressor vibration.
+
+Figure 1          Gauge Connections
+
+
+
+
+The oil pressure gauge is connected to the oil pump discharge. Oil pressure diﬀerential, which is the useful oil
+pressure, can be found by subtracting the compressor suction pressure from the oil pressure on the gauge.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                             Unit 25 • Chapter 120 • Refrigeration Accessories
+260
+
+
+      ACCUMULATORS
+      On some refrigeration systems, the metering or control action is too slow to keep pace with load changes.
+      Also, capillary tubes cannot shut oﬀ the refrigerant flow when evaporator load is light.
+      In both cases, liquid may occasionally leave the evaporator and cause damage to the compressor if not
+      removed. An accumulator is a simple trap located in the suction line before the compressor. It collects the
+      liquid, from where it will be evaporated and returned as a gas into the compressor, as shown in Figure 2.
+
+      Figure 2          Accumulator Installation
+
+
+
+
+      OIL SEPARATOR
+      It is very important the oil level in the compressor is kept above its minimum level. Since a certain amount
+      of oil will leave the compressor with the high-pressure vapour, it is necessary to separate the oil from the
+      vapour and return it to the compressor crankcase.
+      It is very important to avoid an accumulation of oil in the condenser, as the oil will coat the tube surfaces
+      and prevent eﬃcient heat transfer. This condition will result in high compressor discharge pressure and in-
+      creased power consumption by the compressor motor.
+
+      Figure 3          “Sterne” Oil Separator
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 120 • Refrigeration Accessories                                                                   261
+
+
+In order to avoid this problem, an oil separator should be installed in the discharge line between the com-
+pressor and the condenser. One design of oil separator is shown in Figure 3.
+On entering the separator casing, the refrigerant vapour is given an abrupt change in flow direction. As a
+result, the entrained oil droplets are thrown out of the vapour stream, collected at the bottom of the separator
+and recovered and returned to the compressor crankcase.
+The sludge drain is intended for blowing oﬀ sludge or scale, which may collect in the bottom of the vessel. At
+regular intervals, the oil drain valve should be cracked open to allow any oil in the bottom of the separator
+to be blown back to the crankcase. Provision of a sight glass allows the operator to determine the oil level in
+the accumulator.
+Refrigerating systems using oil-miscible refrigerants, such as Freons, also employ oil-separating devices in the
+compressor discharge line. One such type of unit is illustrated diagrammatically in Figure 4. It is only possible
+to extract oil from these refrigerants while they are in the vapourized state.
+Oil in a Freon system is usually not objectionable, thus oil traps are not often used.
+Where excessive amounts of oil leave the compressor, an automatic float trap, such as the one illustrated in
+Figure 4, may be installed. When suﬃcient oil has collected, the float opens the drain valve permitting the oil
+to return to the compressor crankcase.
+To prevent Freon from condensing and draining to the crankcase with the oil, the trap must be kept hotter
+than the condensing temperature by placing it close to the compressor and protecting it against cold air
+drafts.
+
+Figure 4          Oil Trap for Freon System
+
+
+
+
+                                           Fourth Class • Part B2
+                                                              Unit 25 • Chapter 120 • Refrigeration Accessories
+262
+
+
+      SUCTION STRAINER
+      Particles of foreign matter carried by the refrigerant vapour into the compressor may prevent proper seating
+      of compressor valves or cause damage to compressor parts. A strainer is installed in the suction line of the
+      compressor to remove these particles from the vapour before it enters the compressor.
+      Figure 5 shows a cross-sectional view of a typical strainer. It consists of a fine mesh screen basket placed in
+      the strainer housing. It can be removed for cleaning without disconnecting any piping.
+      Many smaller compressors, especially those of the hermetic type, are equipped with a built-in suction strainer.
+
+
+      Figure 5          Suction Strainer
+
+
+
+
+      FILTER-DRIER
+      The main function of the filter-drier is the removal of any moisture present in the liquid refrigerant which
+      may cause ice buildup in the expansion valve when the liquid’s pressure and temperature is reduced as it en-
+      ters the evaporator side of the expansion valve. The ice causes improper operation of the valve. Moisture in
+      the system also causes acid formation, resulting in corrosion, sludge formation in the compressor crankcase
+      and deterioration of the motor insulation in hermetic compressors.
+      Figure 6 shows a cross-sectional view of a drier used in a small refrigerating system. It consists of a sealed
+      shell containing a drying agent (a desiccant), which removes moisture either by absorption (silica-gel or ac-
+      tivated alumina) or by chemical change (calcium sulphate). It is placed in the liquid refrigerant line ahead of
+      the expansion valve. This filter-drier has to be replaced as a unit when the desiccant has reached its moisture
+      holding capacity. Driers in larger systems can be opened up to replace the desiccant, which is supplied as a
+      cartridge.
+      The filter-drier also functions as a filter to prevent particles of foreign matter from obstructing the proper
+      operation of the expansion valve or solenoid stop valve. These particles are filtered out either by the desic-
+      cant core or by filter elements placed in both ends of the drier.
+
+      Figure 6          Refrigerant Drier
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 120 • Refrigeration Accessories                                                                   263
+
+
+SIGHT GLASS                 MOISTURE INDICATORS
+It is common practice to install a sight glass, a small housing equipped with one or two lenses, in the liquid
+refrigerant line of a commercial refrigerating system to observe the liquid flow.
+When the system contains insuﬃcient refrigerant, the level in the receiver is low and some vapour may enter
+the liquid line supplying the evaporator. This vapour shows up in the form of bubbles as it passes through the
+sight glass. Vapour bubbles also show if the flow in the liquid line is restricted, causing a pressure drop and
+resulting in part of the liquid flashing into vapour prematurely.
+Moisture in liquid refrigerants is detected by the use of special chemicals which change colour in the pres-
+ence of moisture. The moisture indicator is usually combined with the sight glass; it consists simply of a
+chemical dot placed under the glass lens, so it is exposed to the liquid. Any change in colour due to the pres-
+ence of moisture is easily observed. The usual colors used are blue or green for dry refrigerant and pink when
+moisture is present.
+The location of the sight glass depends on the purpose for which it is used. If it is used to indicate whether
+the system is fully charged, the sight glass will be installed at the receiver or condenser-receiver outlet. When
+it is used to indicate if the refrigerant contains any flash vapour, the glass is installed before the expansion
+valve. If the glass is combined with a moisture indicator, and the liquid line from the receiver has a drier, the
+glass should be installed between the drier and the expansion valve.
+
+
+HEAT EXCHANGER
+A heat exchanger is used in a refrigerating system to transfer heat from the relatively warm liquid flowing to
+the evaporator to the vapour being drawn from the evaporator.
+Using a heat exchanger has two advantages:
+    1. By reducing the temperature of the liquid refrigerant, flashing of the liquid due to a pressure drop in
+       the liquid line is prevented. Furthermore, the amount of vapour formed by flashing when the liquid
+       passes through the expansion valve into the low-pressure evaporator is reduced. This reduction in-
+       creases the refrigeration eﬀect per kilogram of refrigerant circulated and raises the eﬃciency of the
+       system.
+    2. Although the flow of liquid into the evaporator is automatically controlled to match the load, some
+       liquid may be carried from the evaporator into the suction line when rapid load fluctuations occur.
+       By increasing the temperature of the vapour as it passes through the heat exchanger, any liquid
+       carried into the suction will evaporate before it reaches the compressor which helps prevent liquid
+       slugging of the compressor.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                               Unit 25 • Chapter 120 • Refrigeration Accessories
+264
+
+      Figure 7(a) shows a refrigerant heat exchanger used in small and medium capacity refrigeration systems,
+      while Figure 7(b) shows the location of the heat exchanger.
+
+      Figure 7          Fin-Type Heat Exchange
+
+
+
+
+      To eliminate the use of a separate heat exchanger in low capacity systems equipped with a capillary tube for
+      liquid refrigerant control, it is common practice to solder the capillary tube to the suction line so heat trans-
+      fer can take place as illustrated in Figure 8.
+
+      Figure 8          Soldered Liquid and Suction Lines
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 120 • Refrigeration Accessories                                                                265
+
+
+DISTRIBUTOR
+When a direct-expansion type evaporator has more than one refrigerant circuit in it, the liquid refrigerant
+entering the evaporator should be evenly distributed to all circuits. This distribution is the function of the
+distributor, which is placed in the liquid line directly downstream from the expansion valve.
+A cutaway view of a pressure drop type distributor is shown in Figure 9 while Figure 10 shows both horizontal
+and vertical views of a manifold type distributor connected to the evaporator.
+
+Figure 9          Liquid Refrigerant Distributor
+
+
+
+
+Figure 10         Distributing Manifold
+
+
+
+
+VIBRATION ABSORBER
+Vibration or noise caused by the main components in a refrigeration system (compressor, forced convection
+evaporator or condenser) is often transmitted through rigidly connected piping, where it is sometimes
+amplified to objectionable levels. By connecting the piping to the main components of the refrigeration
+system via vibration absorbers or eliminators containing a flexible element, transmission of vibration and
+noise is prevented. A typical vibration absorber is illustrated in Figure 11, while Figure 12 shows its most
+common location. The vibration absorbers should be located as close as possible to the compressor for
+maximum eﬀect.
+Figure 11         Use of Vibration Absorbers
+
+
+
+
+                                          Fourth Class • Part B2
+                                                             Unit 25 • Chapter 120 • Refrigeration Accessories
+266
+
+
+      Figure 12         Vibration Absorber Location
+
+
+
+
+      REFRIGERANT PIPING                        TUBING
+      In general, the type of piping and tubing material used in a refrigeration system depends upon the size of the
+      piping and tubing required, the refrigerant used and the application.
+      The CSA Standard B52, Mechanical Refrigeration Code, requires that piping, tubing, valves, fittings and relat-
+      ed parts conform to the minimum requirements set forth in the ANSI Standard B31.5, Refrigeration Piping.
+      Several precautions pertaining to piping should be taken, including:
+           • Use proper material for piping. For all refrigerants except ammonia, refrigerant lines up to 100 mm
+             in outside diameter may be either copper or steel. Steel should be used for all larger piping, but
+             wrought iron pipe is sometimes used due to its greater resistance to corrosion. The piping should be
+             lap welded or seamless. Schedule 80 pipe should be used when the diameter of steel piping is 25 mm
+             or less, while Schedule 40 may be used above this size; liquid lines over 40 mm should be Schedule
+             80. Only type K or L copper tubing is suitable for refrigerant lines.
+           • Use a minimum number of fittings to avoid excessive pressure drop and to reduce the possibility of
+             leaks.
+           • Special precautions should be taken when making soldered connections to ensure that the proper
+             solder and the correct soldering technique are used.
+           • Keep all piping clean to minimize corrosion.
+           • Horizontal lines should slope downward in the direction of refrigerant flow. The minimum recom-
+             mended slope should be 4.2 mm per metre.
+
+      Pipe Joints
+      Depending on the type and size of the piping, joints for refrigerant piping may be:
+           • screwed          • welded
+           • flanged          • brazed
+           • flared           • soldered
+      Screwed joints may be used on piping sizes up to 76.2 mm provided the refrigerant pressures do not exceed
+      1750 kPa. For higher pressures, screwed joints are limited to pipe 31.75 mm and smaller. For larger sizes,
+      flanged joints of the tongue and groove type should be used.
+      Welding is the most commonly used method of joining iron and steel piping.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 25 • Chapter 120 • Refrigeration Accessories                                                                  267
+
+
+Flared compression fittings may be used for joining soft-temper copper tubing up to 19.0 mm outside di-
+ameter (O.D). Above this size, and for hard temper copper tubing, joints should be made with silver brazed
+fittings. Soft solder fittings may only be used for tubing 12.7 mm O.D. and smaller. Soft soldering is not
+permitted for refrigerant tubing where Group 2 and 3 refrigerants are used. Thin-wall steel tubing may be
+joined by the use of either flared compression fittings or silver-brazed fittings.
+It should be remembered that since ammonia attacks copper and copper alloys such as brass, these materi-
+als should never be used for tubing, fittings, valves, or any other parts of an ammonia refrigerating system.
+
+Stop Valves
+Manual stop valves are used in a refrigeration system in order to isolate parts of the system. These valves
+are specially designed for refrigeration service, so they are easy to operate, but prevent any escape of the
+refrigerant to the atmosphere.
+The diaphragm type valve (Figure 13) will prevent any escape of refrigerant along the valve stem while the
+valve is being opened or closed. This valve has a back seat to prevent the escape of refrigerant along the
+valve stem when the valve is fully open.
+Valves with valve stem packing (Figure 14) are constructed with a back seat, so, in the full open position, pas-
+sage of refrigerant along the stem is prevented.
+Some newer valves also have an ice scraper to prevent dirt and ice from damaging the packing gland.
+
+Figure 13         Diaphragm Type Refrigeration Valve
+
+
+
+
+As an added precaution against leakage along the valve stem, many packed valves are also equipped with
+a valve cap that covers and seals the valve stem. It must be removed before the valve can be operated. The
+valve illustrated in Figure 14 is equipped with a combination valve cap and valve stem wrench.
+
+Figure 14         Refrigeration Valve With Stem Packing
+
+
+
+
+                                           Fourth Class • Part B2
+                                                                Unit 25 • Chapter 120 • Refrigeration Accessories
+268
+
+
+      Receiver Gauge Glass
+      The receiver should be fitted with a gauge glass so the level of liquid can be readily seen. This is important
+      since the amount of liquid present in the receiver is indicative of the eﬃciency of the system. In other sys-
+      tems, it simply provides an indication as to the amount of refrigerant located in the receiver. The gauge fit-
+      tings should be the safety type: in the event of the glass breaking, the connection should be self-sealing in
+      order to prevent loss of refrigerant, as shown in Figure 15.
+
+       Figure 15         Safety-Type Gauge Glass Fitting
+
+
+
+
+      By using gauge glass fittings of this nature, safety is ensured in the event of glass breakage. In the case of the
+      bottom fitting, the heavy nipple is attached to the receiver shell, below the level of the liquid. A similar fitting
+      holds the gauge glass at its other end above the liquid level. In the event of a glass breakage, the pressure of
+      both the liquid and vapour will move the steel balls up their inclined planes so that they rest against the ball
+      seats and prevent all chance of leakage. The master gauge valves can then be closed and the glass replaced.
+      After this the balls can be removed from their seats by the unseating spindle, to allow the liquid to again find
+      its level in the gauge glass.
+      Because most refrigerants are clear in color, reflex glass (Figure 16) is used to indicate level. Reflex glass uses
+      a prismatic action to display liquids that are clear with a dark or black color. This feature makes it easy to see
+      the actual level.
+
+       Figure 16         Reflex Glass Level Indicator
+
+
+
+
+      Another common method of indicating receiver level is to use multiple sight glasses in the receiver vessel
+      (Figure 17). The glass is either a reflex design or uses small brightly coloured flotation balls to indicate the
+      refrigerant level.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 25 • Chapter 120 • Refrigeration Accessories                                                                     269
+
+
+In cases where one glass has a ball at the top of the glass and the glass above has a ball at the bottom, the
+level is between the two glasses.
+
+ Figure 17         Receiver Sight Glasses
+
+
+
+
+The CSA Standard B52, Mechanical Refrigeration Code specifies that when a system contains more than
+22.7 kg of Group 1 refrigerant or 2.72 kg of Group 2 or 3 refrigerant, it shall have stop valves on the suction and
+discharge of each compressor, compressor unit, condensing unit and on the outlet of each liquid receiver.
+Only systems with a non-positive displacement compressor, such as a centrifugal compressor, are exempted.
+The Code also requires a stop valve on the inlet of each liquid receiver of systems containing 45.4 kg or
+more of a refrigerant, except when the receiver is part of a condensing unit or forms an integral part of a
+condenser.
+
+Purge/Charging Valve
+The purge valve and charging valve are usually packed or diaphragm type angle valves. The purge valve is
+used to vent noncondensable gases from the system to atmosphere. The charging valve is used to charge the
+system with refrigerant. The open ends of these valves are usually capped to prevent escape of refrigerant
+from the system when the valves are not in use.
+
+Pressure Relief Devices
+Since a refrigeration system, regardless of its size, is a closed pressure system, the possibility always exists
+that the pressure in the system or in its components may build up excessively due to either extreme tem-
+perature conditions, malfunctioning controls or inadvertently closed stop valves. Pressure buildup above the
+design pressure could result in rupture of some part of the system.
+To prevent extreme pressure, the CSA Standard B52, Mechanical Refrigeration Code requires every refrig-
+erating system to be protected by one or more pressure relief devices. These devices must be connected
+as nearly as practical to the part or parts of the system to be protected, and no stop valve shall be located
+between the relief device and these parts.
+Two of the most common pressure relief devices used in a refrigeration system are the fusible plug and the
+spring-loaded relief valve.
+The fusible plug type relief device consists of a connection filled with a metal alloy designed to melt at a
+specific temperature. Because temperature of a refrigerant is related to pressure, refrigerant can be released
+by sensing the temperature before a dangerous pressure is reached. The plug melts when the rated tempera-
+ture of the relief device is reached, allowing the entire refrigerant charge to escape. A new plug and a new
+refrigerant charge will be required before the system can be put back into operation.
+The code requires that the fusible plug be located above the liquid refrigerant level.
+Fusible plugs are commonly used in smaller systems. Since the loss of refrigerant in large systems is quite
+costly, the use of spring-loaded relief valves is more economical and more practical.
+The Code requires that positive displacement compressors, operating above 103 kPa and having a displace-
+ment exceeding 819.5 cm3 per revolution, shall be equipped by the manufacturer with a pressure relief de-
+vice of adequate size and pressure setting to prevent rupture of the compressor. This device shall be located
+between the compressor and the stop valve on the discharge side. The discharge from this relief device may
+be vented to atmosphere or into the lower pressure side of the system.
+Also, each pressure vessel which contains liquid refrigerant and has an internal gross volume exceeding
+0.085 m3, and which may be shut oﬀ by valves from all other parts of a refrigerating system, shall be pro-
+tected by a pressure relief device having suﬃcient capacity to prevent the pressure in the vessel from rising
+more than 10% above the setting of the pressure relief device.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                              Unit 25 • Chapter 120 • Refrigeration Accessories
+270
+
+      In general, the discharge of pressure relief devices shall be to the outside of the building. Under certain
+      circumstances and usually only for smaller systems, the Code allows discharge inside the building.
+      Pressure relief devices mounted on the high side of the system may discharge into the low side of the system,
+      provided the pressure relief devices are of a type not appreciably aﬀected by back pressures and provided
+      the low side of the system is equipped with adequate pressure relief devices.
+
+      Emergency Discharge
+      Systems containing 90.8 kg or more of Group 1 refrigerant or 45.4 kg or more of Group 2 refrigerant and
+      having an operating pressure of over 103 kPa, shall be constructed so the refrigerant can be discharged into
+      the atmosphere by means of a manually operated valve to be used in case of emergency.
+      The emergency discharge line shall be connected directly to the top of the receiver or other vessel used for
+      storing the refrigerant, as shown in Figure 18. There shall be no other valve between the emergency valve
+      and the vessel.
+      The emergency valve shall be installed on a horizontal pipe, in a glass fronted box painted bright red, outside
+      of the building and so placed that it cannot be tampered with by anyone other than the person called upon
+      to open the valve in an emergency.
+      The emergency line shall be provided with a diﬀuser at its upper end, which shall be placed above the roof
+      and set back from the roof edge and also placed not less than a radius of 8.7 metres from any windows or
+      other openings.
+
+      Figure 18         Emergency Discharge Line
+
+
+
+
+                                                 Fourth Class • Part B2
+

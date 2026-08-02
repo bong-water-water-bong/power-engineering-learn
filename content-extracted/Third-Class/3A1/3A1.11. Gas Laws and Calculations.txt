@@ -1,0 +1,1516 @@
+Part A1                            CHAPTER 11
+
+                               Gas Laws and
+                                Calculations
+
+
+   Here is what you will be able to do when you complete each objective:
+
+      1. Explain Boyle’s Law, Charles’ Law, and the General Gas Law and use these
+         to calculate pressure, temperature and/or volume changes for perfect gases.
+
+      2. Explain the Characteristic Gas Constant and use the Characteristic Gas
+         Equation to determine the mass, the conditions, and the constant for a gas.
+
+      3. Explain isothermal, adiabatic, and polytropic processes (expansion and
+         compression) for a gas, state the formula for each process, and compare the
+         processes on a pressure/volume diagram.
+
+      4. Calculate unknown pressures, volumes and temperatures for gases during
+         isothermal adiabatic, and polytropic processes.
+
+      5. Explain and calculate the work done in a cylinder under constant pressure.
+
+      6. Explain and calculate the work done in a cylinder during an isothermal
+         expansion or compression.
+
+      7. Explain and calculate the work done in a cylinder during an adiabatic
+         expansion or compression.
+
+      8. Explain and calculate the work done in a cylinder during a polytropic
+         expansion or compression.
+
+
+
+
+                                                                        423
+                                               Chapter 11 • Gas Laws and Calculations   425
+
+
+
+
+OBJECTIVE 1
+Explain Boyle’s Law, Charles’ Law, and the General Gas Law and
+use these to calculate pressure, temperature and/or volume
+changes for perfect gases.
+
+
+
+
+LAWS OF PERFECT GASES
+
+
+A perfect gas may be defined as a gas that remains in its gaseous state during
+changes in condition. Another way to state this is that the gas will not condense
+(even partially) if any of its conditions (temperature, volume or pressure) are
+changed.
+
+Gases such as nitrogen, oxygen, and dry air can usually be treated as perfect
+gases. However, saturated steam is not considered a perfect gas, since it may
+condense under normal operating conditions. Although it is not technically a
+perfect gas, superheated steam, provided it never drops to the saturation
+temperature, does approximately act as a perfect gas.
+
+For a perfect gas in a closed environment, there are specific relationships that
+exist between the temperature, pressure and volume of the gas. Furthermore,
+when any of these three conditions changes, the relationships between them can
+be used to predict and calculate the changes in the other conditions. For
+example, if the pressure and temperature change, it is possible to calculate what
+the change in volume will be, and so on.
+
+The relationships between pressure, temperature and volume have been proven
+by experimentation and have been described in three basic laws, called Laws of
+Perfect Gases. These laws are Boyle’s Law, Charles’ Laws, and the General Gas
+Law.
+
+
+BOYLE’S LAW
+
+A physicist, Robert Boyle (1627-1691), investigated the behavior of a perfect gas
+at a constant temperature. By removing or adding heat during a controlled
+change in the volume and pressure of a confined gas, he was able to hold the
+temperature constant. He discovered that, under this condition, the absolute
+pressure of a gas varies inversely with the volume. That is, if the volume
+increases, then the pressure decreases and, conversely, if the volume decreases,
+then the pressure increases. This can be stated as:
+426   A1 •Third Class • SI Units
+
+
+
+                                                    1
+                        Pressure (P)    ∝
+                                                Volume (V )
+
+                Another way of stating this relationship is:
+                        P × V = C which means: Pressure × Volume = a Constant
+                Note: Pressure can be described in absolute units or in gauge units. In
+                      thermodynamics, we always assume that all given pressures are absolute,
+                      unless otherwise indicated.
+
+                Consider a cylinder containing a perfect gas, trapped by a piston that can move
+                back and forth in the cylinder. The gas occupies a certain volume of the cylinder
+                and is at a certain pressure. If the piston now moves to a new location, the
+                volume in front of the piston changes and, according to Boyle’s Law, if the
+                temperature is made to stay constant, the pressure also changes. Since
+                P1 V 1 = C and P 2 V 2 = C, then the relationship between the initial and the final
+                pressures and volumes is:
+                                     P1 V1 = P2 V2
+
+                            Where:      P1 = initial pressure (kPa absolute)
+                                        P2 = final pressure (kPa absolute)
+                                       V1 = initial volume (cubic metres, m3)
+                                       V2 = final volume (cubic metres, m3)
+
+                This relationship, Boyle’s Law, can be used to calculate any one of the unknown
+                conditions, if the other three are known.
+
+
+                    Special Note:
+                    Before beginning any calculations involving perfect gases, ensure all
+                    parameters are in the following units:
+                                 Pressure (P) = kPa absolute = gauge + atmospheric
+                                 Volume (V) = m3
+                              Temperature (T) = K = °C + 273
+
+
+                Example 1:
+
+                If 100 m3 of air at 101.3 kPa absolute is compressed, at constant temperature, to
+                a final pressure of 250 kPa absolute, what will be the final volume?
+                                                  Chapter 11 • Gas Laws and Calculations   427
+
+
+Solution:
+     Given:       P1 = 101.3 kPa            P2 = 250 kPa
+                  V1 = 100 m3               V2 = ?
+                P1 V1 = P2 V2
+                            P1 V1
+                  V2 =
+                             P2
+
+                            101.3 kPa × 100 m 3
+                       =
+                                  250 kPa
+                       = 40.52 m3 (Ans.)
+Example 2:
+A perfect gas is compressed to a volume of 45 m3, while the temperature remains
+constant. If the final pressure of the gas is 420 kPa gauge, and the initial volume
+was 190 m3, what was the initial absolute pressure? Atmospheric pressure is
+101.3 kPa.
+Solution:
+Note: The pressure is given in kPa gauge, so must be converted to kPa
+      absolute.
+     Given:       P2 = 420 kPa gauge = 420 + 101.3 kPa absolute
+                  V1 = 190 m3
+                  V2 = 45 m3
+
+                      P1 V1 = P2 V2
+                                    P2 V2
+                           P1 =
+                                     V1
+
+                               521.3 kPa × 45 m 3
+                             =
+                                     190 m 3
+                             = 123.46 kPa abs (Ans.)
+
+
+CHARLES’ LAWS
+
+While Boyle investigated the behaviour of gases at constant temperature, French
+physicist, Jacques Charles (1749-1823), investigated their behaviour at constant
+volume and at constant pressure. His experiments produced the following two
+relationships, known as Charles’ Laws.
+428   A1 •Third Class • SI Units
+
+
+
+                Constant Volume
+                If the volume of a given mass of a perfect gas is held constant and its
+                temperature is changed, then the pressure of the gas changes also. The pressure
+                change is directly proportional to the temperature change, which can be stated as:
+
+                              Pressure (P) ∝ Temperature (T)
+
+                Another way of stating this relationship is:
+                              P                                Pressure
+                                   =       C which means:                = a Constant
+                              T                              Temperature
+
+                If the volume of a gas remains constant while its pressure changes from P1 to P2
+                and its temperature changes from T1 to T2, the relationship between these
+                parameters is given by:
+                                           P1        P2
+                                                 =
+                                           T1        T2
+
+                Note: The student should note that the symbol, “C”, for “a Constant”, has
+                      different values for different gas conditions. The C’s in Charles’ Laws are
+                      different for all different initial and final conditions, and they are
+                      different from the C’s in Boyle’s Law.
+
+                Constant Pressure
+
+                If the pressure of a perfect gas is held constant and its temperature is changed,
+                then the volume of the gas changes also. Likewise, if the volume is changed, but
+                the pressure remains constant, the temperature will change. The volume change
+                and the temperature change are directly proportional, which can be stated as:
+
+                              Volume (V) ∝ Temperature (T)
+
+                Another way of stating this relationship is:
+                               V                                   Volume
+                                       =        C which means:               = a Constant
+                               T                                 Temperature
+
+                Therefore, if the pressure of a gas remains constant while its volume changes
+                from V1 to V2 and its temperature changes from T1 to T2, the relationship
+                between these parameters is given by:
+
+                                           V1  V
+                                              = 2
+                                           T1   T2
+                                               Chapter 11 • Gas Laws and Calculations   429
+
+
+Example 3:
+
+A tank contains 200 m3 of air at 500 kPa absolute and 20°C. If the temperature is
+increased to 50°C, determine the new pressure in the tank. Neglect any volume
+increase for the tank itself.
+
+Solution:
+
+Note: Since the volume of the gas remains constant, Charles’ Law for constant
+      volume can be used. Also, temperatures are given in °C, so must be
+      converted to K before calculating.
+
+     Given:        P1 = 500 kPa absolute
+                   T1 = 20°C = 293 K
+                   T2 = 50°C = 323 K
+
+                         P1   T
+                            = 1
+                         P2   T2
+
+                                  P1 T2
+                         P2 =
+                                   T1
+
+                                  500 kPa × 323 K
+                             =
+                                       293 K
+                             = 551.19 kPa absolute (Ans.)
+
+Example 4:
+
+A perfect gas occupies 50 m3 at 30°C. What volume will it occupy at −10°C, if
+the pressure remains constant?
+
+Solution:
+Note: Since the pressure remains constant, Charles’ Law for constant pressure
+      can be used. Also, temperatures are given in °C, so must be converted to
+      K before calculating.
+
+     Given:       V1 = 50 m3
+                  T1 = 30ºC = 303 K
+                  T2 = -10ºC = 263 K
+                       V1  V
+                          = 2
+                       T1   T2
+
+                                 V1 T2
+                        V2 =
+                                  T1
+430   A1 •Third Class • SI Units
+
+
+
+                                              50 m 3 × 263 K
+                                            =
+                                                  303 K
+                                            = 43.4 m3 (Ans.)
+
+
+                 THE GENERAL GAS LAW
+
+                Boyle’s and Charles’ Laws show the relationships between two conditions if the
+                third condition remains unchanged. However, if all three conditions (pressure,
+                volume, and temperature) change simultaneously, the two laws can be combined
+                into one law, the General Gas Law, which allows calculation of any unknown,
+                given the other conditions.
+
+                For a gas in a cylinder, the General Gas Law states that, at all positions of the
+                piston:
+
+                             PV                          Pressure × Volume
+                                   = C which means:                        = a Constant
+                              T                             Temperature
+
+                Therefore, for a gas that expands or compresses from an initial condition of P1,
+                T1, and V1, to a final condition of P2, T2, and V2, the General Gas Law can be
+                written as:
+
+                                    P1 V1   P V
+                                          = 2 2
+                                      T1     T2
+
+                Example 5:
+
+                A gas with a volume of 50 m3, a pressure of 550 kPa abs, and a temperature of
+                20°C is compressed to 20 m3 and the temperature is reduced to -20°C. What will
+                be the pressure of the gas under these conditions?
+
+                Solution:
+                Note: Since all three conditions change, use the General Gas Law. Ensure
+                      temperatures are converted to K before calculating.
+
+                          Given:      V1   =   50 m3
+                                      V2   =   20 m3
+                                      T1   =   20ºC = 293 K
+                                      T2   =   -20ºC = 253 K
+                                      P1   =   550 kPa absolute
+                                               Chapter 11 • Gas Laws and Calculations   431
+
+
+
+                   P1 V1   P V
+                         = 2 2
+                    T1      T2
+
+                              P1 V1 T2
+                      P2 =
+                               T1 V2
+
+                              550 kPa × 50 m 3 × 253 K
+                         =
+                                   293 K × 20 m 3
+
+                         = 1187.3 kPa (Ans.)
+
+Example 6:
+
+The temperature of a gas increases from 10°C to 120°C when its pressure
+increases from 60 kPa gauge to 110 kPa gauge and its volume changes to 6 m3.
+What was the initial volume of the gas? Assume atmospheric pressure is 100
+kPa.
+
+Solution:
+Note: Temperature, pressure, and volume all change, so use the General Gas
+      Law. Before calculating, ensure temperatures are converted to K, and
+      pressures are in absolute.
+
+     Given:      V2 = 6 m3
+                 T1 = 10°C = 283 K
+                 T2 = 120°C = 393 K
+                 P1 = 60 kPa gauge = 160 kPa absolute
+                 P2 = 110 kPa gauge = 210 kPa absolute
+                     P1 V1   P V
+                           = 2 2
+                      T1      T2
+
+                                 P2 V2 T1
+                       V1 =
+                                   P1 T2
+
+                                 210 kPa × 6 m 3 × 283 K
+                             =
+                                    160 kPa × 398 K
+
+                             = 5.6 m3 (Ans.)
+432   A1 •Third Class • SI Units
+
+
+
+
+                Self Test Problems
+                1.      100 m3 of a gas at a pressure of 800 kPa gauge and temperature of 15°C
+                        is compressed to a volume of 30 m3. If the temperature rises to 215°C,
+                        what is the final pressure?
+                                                    (Ans. 5090.7 kPa absolute or 4989.4 kPa gauge)
+
+                2.      Gas at 1200 kPa abs and 20°C is transferred from a cylindrical tank, 1 m
+                        diameter by 2 m long, into a second tank that is 2 m diameter and 4 m
+                        long. If the pressure in the large tank is 150 kPa abs, calculate the new
+                        temperature.
+                                                                                      (Ans. 20°C)
+
+                3.      A perfect gas is 60°C when its volume is 18 m3. If pressure doesn’t
+                        change, how much will the temperature change if the volume is reduced
+                        by 13.5 m3?
+
+                                                           (Ans. temperature will drop by 250°C)
+
+                4.      The conditions of a perfect gas change following Boyle’s Law. If the
+                        initial conditions are 110°C, 40m3, and 450 kPa gauge, and the final
+                        volume is 55 m3, what are the final gauge pressure and temperature? Use
+                        atmospheric pressure = 101.3 kPa absolute.
+                                                               (Ans. 110°C and 299.6 kPa gauge)
+                                                Chapter 11 • Gas Laws and Calculations   433
+
+
+
+
+OBJECTIVE 2
+Explain the Characteristic Gas Constant and use the Characteristic
+Gas Equation to determine the mass, the conditions, and the
+constant for a gas.
+
+
+
+THE CHARACTERISTIC CONSTANT OF A GAS
+
+
+The General Gas Law showed that the ratio, PV / T, is constant for a perfect
+gas; that is:
+
+                   PV
+                      = Constant
+                    T
+Each perfect gas is unique, and a value of PV/T can be determined for each gas,
+so that it has its own unique constant. If we consider a mass of 1 kilogram of a
+gas and the volume (V) occupied by that one kilogram, we can state that:
+                  P V
+                      = R
+                   T
+The value, R, is called the characteristic gas constant for the gas, which is
+unique to that particular gas.
+
+The units for ‘R’ are kJ/kgK, which is explained as follows:
+
+                  P V   kPa × m 3/kg   kN/m 2 × m 3/kg   kNm
+        R   =         =              =                 =     = kJ/kgK
+                   T         K               K           kgK
+
+
+THE CHARACTERISTIC EQUATION OF A PERFECT GAS
+
+
+The above equation applies to a single kilogram (that is, a unit mass) of a gas.
+However, if we have a mass, m, which is greater than 1 kilogram, the equation
+may be written as:
+
+                  P V
+                      = mR
+                   T
+     Or:
+                    PV = mRT
+434   A1 •Third Class • SI Units
+
+
+
+                This is called the characteristic equation of a perfect gas, where:
+                                      P = absolute pressure (kPa)
+                                      V = volume (m3)
+                                      m = mass (kg)
+                                      T = temperature (K)
+                                      R = characteristic gas constant (kJ/kgK)
+
+                Example 7:
+
+                The volume of 1.0 kg of air at 101.3 kPa absolute and 0°C is 0.773 m3. Calculate
+                the characteristic gas constant for air.
+
+                Solution:
+                Note: Ensure temperature is in K.
+
+                        Given:      P = 101.3 kPa
+                                    V = 0.773 m3
+                                    m = 1 kg
+                                    T = 0°C = 273 K
+
+                                      PV = mRT
+                                               PV
+                                        R =
+                                               mT
+
+                                               101.3k Pa × 0.773 m 3
+                                           =
+                                                   1 kg × 273 K
+
+                                           = 0.287 kJ/kgK (Ans.)
+
+                Note: This value of ‘R’ for air can now be used in subsequent calculations
+
+                Example 8:
+
+                A steel tank containing carbon dioxide at a pressure of 6000 kPa absolute has a
+                volume of 2 m3. If the gas constant for CO2 is 0.189 kJ/kgK and the temperature
+                of the gas is 20°C, how many kilograms of CO2 are in the tank?
+
+                Solution:
+                        Given:     P = 6000 kPa
+                                   V = 2 m3
+                                   R = 0.189 kJ/kg K
+                                   T = 20°C + 273 = 293 K
+                                               Chapter 11 • Gas Laws and Calculations   435
+
+
+
+                      PV = mRT
+
+                               PV
+                        m =
+                               RT
+
+                                  6000 kPa × 2 m 3
+                           =
+                               0.189 kJ/kgK × 293 K
+
+                           = 216.7 kg (Ans.)
+
+Example 9:
+
+45 kg of a gas occupy a storage cylinder at 3000 kPa pressure. The characteristic
+constant of the gas is 0.167 kJ/kgK and the temperature is 30°C. What is the
+volume of the cylinder?
+
+Solution:
+Note: The pressure is not specified as gauge or absolute. Unless specifically
+      stated as gauge pressure, assume it is absolute.
+       Given:     P = 3000 kPa
+                  m = 45 kg
+                  R = 0.167 kJ/kgK
+                  T = 30°C + 273 = 303 K
+
+                      PV = mRT
+
+                               mRT
+                       V =
+                                P
+                               45 kg × 0.167 kJ/kgK × 303 K
+                           =
+                                          3000 kPa
+                           = 0.76 m3 (Ans.)
+
+
+
+
+Characteristic Constants for Some Common Gases
+
+    Carbon Dioxide:     0.189 kJ/kgK            Ammonia:      0.488 kJ/kgK
+           Helium:      2.077 kJ/kgK            Hydrogen:     4.124 kJ/kgK
+          Nitrogen:     0.296 kJ/kgK             Propane:     0.188 kJ/kgK
+436   A1 •Third Class • SI Units
+
+
+
+
+                Self Test Problems
+                5.      Find the characteristic gas constant for a gas if 85 kg of the gas has a
+                        volume of 4.3 m3 when the pressure is 1500 kPa and the temperature is
+                        23°C.
+                                                                             (Ans. 0.256 kJ/kgK)
+
+                6.      A perfect gas, with R = 0.245 kJ/kgK, is held under pressure in a tank
+                        with a volume of 24 m3. If the tank contains 40 kg of the gas, what will
+                        be the pressure gauge reading on the tank when the gas temperature is
+                        65°C? Atmospheric pressure is 100 kPa absolute
+                                                                                (Ans. 38.0 kPa)
+
+                7.      What mass of air can be held in a storage cylinder at 110°C and 1200 kPa
+                        absolute if the tank volume is 12 m3?
+                                                                                    (Ans. 131 kg)
+                                                Chapter 11 • Gas Laws and Calculations   437
+
+
+
+
+OBJECTIVE 3
+Explain isothermal, adiabatic, and polytropic processes (expansion
+and compression) for a gas, state the formula for each process, and
+compare the processes on a pressure/volume diagram.
+
+
+
+
+COMPRESSION AND EXPANSION OF GASES
+
+
+Perfect gases may be compressed and expanded. To compress a gas, external
+work is applied to the gas to reduce the volume and increase the pressure of the
+gas. One familiar example is a reciprocating air compressor, in which air is
+trapped inside a closed cylinder and a moving piston, driven by an external
+motor or engine, compresses the air within the cylinder before it is released from
+the cylinder at higher pressure. This compression requires that work be
+performed on the air, causing the air temperature to increase as it is compressed.
+Unless heat is somehow removed, through cooling, the temperature of a gas will
+increase when it is compressed.
+
+To expand a gas, the gas is allowed to increase in volume and reduce in
+pressure. In this case, the gas itself is capable of performing work as it expands.
+For example, in an internal combustion engine, fuel is burned with air in a
+cylinder, producing high pressure and temperature. This pressure exerts force
+upon a piston, causing the piston to move within the cylinder. As the piston
+moves, the volume of the gas increases and the pressure drops, until the gas is
+exhausted from the cylinder. During expansion, unless heat is added to the gas
+from an external source, the work performed by the gas results in a reduction in
+temperature.
+
+In practice there are three processes by which a gas may be compressed or
+expanded and a specific relationship between pressure and volume exists for
+each of them. These processes are called isothermal, adiabatic, and polytropic.
+
+Isothermal Compression and Expansion in a Closed System
+
+If compression or expansion occurs with no change in the temperature of the
+gas, then the process is called an isothermal process and Boyle's Law, as
+described in Objective 1, applies to the process. That is, the relationship between
+any two points in the process can be stated as:
+
+                           P V = Constant
+           or:
+                          P1 V1 = P2 V2
+438   A1 •Third Class • SI Units
+
+
+
+                An isothermal process requires the addition or removal of heat, in order to
+                maintain a constant temperature. For example, the cylinder of a gas compressor
+                would have to be very efficiently cooled by a water jacket or cooling fins, capable
+                of removing all the heat created during compression, in order for the gas
+                temperature to not rise.
+                Adiabatic Compression and Expansion in a Closed System
+                If compression or expansion of a gas occurs with no external transfer of heat to
+                or from the gas, then the process is said to be adiabatic. Since no heat transfer
+                can occur, the cylinder must be perfectly insulated.
+                During an adiabatic expansion, the temperature of the expanding gas decreases.
+                During an adiabatic compression, the temperature of the gas rises.
+                For an adiabatic process, the relationship between pressure and volume is stated
+                as:
+                                                     γ
+                                           P V = C (a constant)
+                           or:
+                                                     γ          γ
+                                          P1 V1 = P2 V2
+
+                In this relationship, ‘γ’ (Greek letter gamma) is called the “index of compression
+                or expansion”. It is calculated as the ratio of the specific heat of the gas at
+                constant pressure (CP) to the specific heat of the gas at constant volume (CV).
+
+                                                           CP
+                                                 γ =
+                                                           CV
+
+                Note: Values of ‘γ’ are unique for each gas. The value for air is γ = 1.4
+
+                Polytropic Compression and Expansion in a Closed System
+                The isothermal and adiabatic processes are both theoretical processes, which can
+                only be approached, but never perfectly achieved. There can never be perfect
+                cooling, nor perfect insulating of a cylinder. Consequently, there is always some
+                heat loss, some heat gain, and/or some temperature change. This more practical
+                process, in which there is a partial transfer of heat to/from the gas, is called
+                polytropic and the relationship between pressure and volume is stated as:
+                                               n
+                                          PV             = Constant
+                             or:
+                                                 n                  n
+                                         P1 V1           = P2 V2
+                In this case, ‘n’ is the index of expansion or compression. The value of ‘n’
+                depends on the beginning and ending pressures, volumes, and temperatures.
+                Typically, the value of ‘n’ is between 1 and γ (as defined above).
+                                                Chapter 11 • Gas Laws and Calculations          439
+
+
+
+Graphical Representation
+
+The following graphs represent the relationships between pressure and volume
+during expansion and compression for each of the three processes.
+
+Fig. 1 shows that, starting from an initial pressure and volume, then expanding to
+a final volume, there is least pressure reduction during an isothermal expansion
+(since heat is added to the gas to maintain the temperature as work is done by the
+gas) and greatest pressure drop during an adiabatic expansion (since no heat is
+added and therefore energy is lost due to the work done). The polytropic process
+falls between the other two.
+
+                                                                                     FIGURE 1
+                                                                                     Pressure-Volume
+                                                                                     Graphs for Expansion
+                                                                                     Processes
+
+
+
+
+Fig. 2 shows that, during compression, from initial pressure and volume, the
+greatest pressure increase occurs in the adiabatic process (since work is done on
+the gas, but no heat is removed) and the least pressure increase occurs in the
+isothermal process (since heat is removed as work is done on the gas). Again, the
+polytropic process falls between the other two.
+
+
+                                                                                     FIGURE 2
+                                                                                     Pressure-Volume
+                                                                                     Graphs for
+                                                                                     Compression
+                                                                                     Processes
+440   A1 •Third Class • SI Units
+
+
+
+
+                 OBJECTIVE 4
+                 Calculate unknown pressures, volumes and temperatures for gases
+                 during isothermal adiabatic, and polytropic processes
+
+
+
+
+                Example 10:
+                0.15 m3 of gas, at 4000 kPa, is expanded until the pressure is 600 kPa. If the
+                expansion is polytropic, with n = 1.36, what is the final volume of the gas?
+                Solution:
+                               Given:      P1   =        4000 kPa
+                                           V1   =        0.15 m3
+                                           P2   =        600 kPa
+                                            n   =        1.36
+                                                    n               n
+                                            P1 V1        = P2 V2
+                                                  1.36                      1.36
+                            4000 kPa × (0.15 m3)         = 600 kPa × V2
+                                                                            1.36
+                             4000 kPa × 0.07577 m3 = 600 kPa × V2
+
+                                                  1.36     4000 kPa × 0.07577 m 3
+                                             V2          =
+                                                                  600 kPa
+                                                  1.36
+                                             V2          = 0.505 m3
+                                                             1.36
+                                                V2 =                0.505
+                                                         = 0.605 m3 (Ans.)
+                Example 11:
+                1.0 m3 of air at a pressure of 1200 kPa expands isothermally to 3.0 m3. Calculate
+                the final pressure.
+                Solution:
+                              Given:    P1 =        1200 kPa
+                                        V1 =        1.0 m3
+                                        V2 =        3.0 m3
+                                   P1 V1 = P2 V2 (for an isothermal process)
+                                           PV
+                                      P2 = 1 1
+                                            V2
+                                                              Chapter 11 • Gas Laws and Calculations   441
+
+
+
+                                         1200 kPa × 1.0 m 3
+                                 =
+                                              3.0 m 3
+                                 = 400 kPa (Ans.)
+
+Example 12:
+
+Air, at 1000 kPa and 300°C, is expanded adiabatically to 200 kPa. If the index of
+expansion is 1.4, and the final volume is 30 m3, calculate the initial volume and
+the final temperature.
+
+Solution:
+            Given:    P1         =       1000 kPa
+                      V2         =       30 m3
+                      P2         =       200 kPa
+                       γ         =       1.4
+                      T1         =       300°C + 273 = 573 K
+
+                             γ                  γ
+                     P1V1            = P2V2 (for adiabatic)
+                           1.4
+                  ⎛ V1 ⎞                   P2
+                  ⎜    ⎟             =
+                  ⎝ V2 ⎠                   P1
+
+                       V1                 1.4   P2
+                                     =
+                       V2                       P1
+
+                                                1.4     P2
+                        V1 = V2 ×
+                                                        P1
+
+                                                      1.4     200
+                                     = 30 m3 ×
+                                                             1000
+                                     = 30 m3 × .3167
+                        V1 = 9.50 m3 (Ans.)
+                     P1 V1                 P2 V2
+                                     =
+                      T1                    T2
+
+                                           P2 V2 T1
+                           T2 =
+                                             P1 V1
+                                           200 kPa × 30 m 3 × 573 K
+                                     =
+                                              1000 kPa × 9.5 m 3
+                                     = 361.9 K = 88.9 ºC (Ans.)
+442   A1 •Third Class • SI Units
+
+
+
+                Example 13:
+                0.63 m3 of air at 100 kPa and 10°C is compressed to a pressure of 800 kPa while
+                following the law PV 1.35 = C. If the value of R for air is 0.287 kJ/kg K, what will
+                be the final volume of the air and the mass of air compressed?
+                Solution:
+                                   Given:   P1     =     100 kPa
+                                            P2     =     800 kPa
+                                            V1     =     0.63 m3
+                                            T1     =     10°C + 273 = 283 K
+                                             n     =     1.35
+                                                    n               n
+                                            P1V1         = P2V2
+                                                  1.35                      1.35
+                         100 kPa × (0.63 m3)             = 800 kPa × V2
+                                                  1.35       100 kPa × 0.536 m 3
+                                             V2          =
+                                                                  800 kPa
+                                                             1.35
+                                                 V2 =               0.067
+
+                                                         = 0.135 m3 (Ans.)
+                                             P1 V1 = m R T1
+                                                             P1 V1
+                                                   m =
+                                                             R T1
+
+                                                             100 kPa × 0.63 m 3
+                                                         =
+                                                           0.287 kJ/kgK × 283 K
+                                                         = 0.776 kg (Ans.)
+
+                Self Test Problems
+                8.      A gas is compressed polytropically from 3.5 m3 to 0.65 m3. The final
+                        pressure is 1100 kPa absolute. If n = 1.43, what was the initial pressure
+                        of the gas?
+                                                                                (Ans. 99.0 kPa)
+                9.      For a certain perfect gas the ratio CP/CV = 1.32. If 7.0 m3 of this gas
+                        undergoes an adiabatic change from 1700 kPa gauge and 200°C to 450
+                        kPa gauge, what is the final volume?
+                                                                                 (Ans. 17.1 m3)
+                10.     A gas, with R = 0.260 kJ/kgK, expands isothermally from 900 kPa and
+                        300ºC to 6.5 m3 and 150 kPa. What is the mass of the gas and its initial
+                        volume?
+                                                                         (Ans. 6.54 kg; 1.08 m3)
+                                                 Chapter 11 • Gas Laws and Calculations   443
+
+
+
+
+OBJECTIVE 5
+Explain and calculate the work done in a cylinder under constant
+pressure.
+
+
+
+
+WORK DONE IN A CYLINDER
+
+
+When an engine or compressor cylinder contains gas, under pressure, and a
+movable piston upon which the gas pressure can act, the gas will create a force
+upon the piston. The magnitude of that force is the product of the pressure and
+the area of the piston.
+
+                          Force = Pressure × Area
+
+                          F (N) = P (Pa) × A (m2)
+
+Work is done by the gas when the force of the gas actually causes the piston to
+move. The amount of work done is the product of the force and the distance
+that the piston moves.
+
+                          Work = Force × Distance
+
+                          W (J) = F (N) x D (m)
+
+Note: It is important to understand the difference between work done by
+      a gas and work done on a gas in a cylinder. In an engine, where
+      the purpose of the gas is to exert force, move the piston, and
+      transfer that movement outside the cylinder to produce useful
+      external work, we say that work was done by the gas. However,
+      in a compressor, where an external driver does work to move the
+      piston and create force upon the gas in the cylinder, we say that
+      work is done on the gas.
+
+Piston In A Cylinder
+
+Fig. 3 is a simple representation of a piston within a cylinder. The “stroke” is the
+total distance that the piston travels within the cylinder. The “clearance” is the
+space at the end of the cylinder that exists when the piston reaches the end of its
+stroke. This clearance is necessary to prevent the piston from contacting the end
+of the cylinder. In internal combustion engines, for example, this clearance is the
+space where ignition occurs.
+      444      A1 •Third Class • SI Units
+
+
+
+                         The volume of gas held in the clearance space is called the “clearance volume”.
+                         During the piston travel, this is the minimum volume of gas that will ever exist in
+                         the cylinder. The volume of gas displaced by the stroke of the piston is called the
+                         “swept volume”. The maximum volume of gas that will exist in the cylinder is
+                         the swept volume plus the clearance volume.
+
+FIGURE 3
+Piston in a Cylinder
+
+
+
+
+                         Work Done In A Cylinder Under Constant Pressure
+
+                         If a gas is allowed to enter a cylinder during the full stroke of the piston, so that
+                         the pressure in the cylinder remains steady for the full stroke, then work is being
+                         done at constant pressure. The force exerted by the gas on the piston is constant
+                         over the whole stroke.
+
+                         If the pressure is known, plus the volume swept by the piston, it is possible to
+                         calculate the work performed by the gas in the cylinder.
+
+                         Fig. 4 shows the constant pressure process, represented by a Pressure-Volume
+                         diagram.
+
+                         ‘V1’ is the clearance volume in the cylinder and ‘V2’ is the maximum volume
+                         when the piston is at the end of its stroke. The difference between V2 and V1 is,
+                         therefore, the swept volume of the piston. ‘P’ represents the constant pressure in
+                         the cylinder.
+                                               Chapter 11 • Gas Laws and Calculations         445
+
+
+
+                                                                                   FIGURE 4
+                                                                                   Constant Pressure
+                                                                                   Process
+
+
+
+
+The area under the graph is equal to the pressure times the change in volume. It
+can be shown that this area represents the work done by the gas, during one
+stroke, which can be stated as:
+
+                  Work Done (at constant pressure) = P (V2 - V1)
+
+This relationship can be further verified by considering the cylinder itself, as
+follows:
+
+       Let:             area of the piston = A (m2)
+                      length of the stroke = L (m)
+                   pressure in the cylinder = P (kPa)
+
+       Then:          Force on the piston = Pressure × Area
+
+                                          = P×A
+
+       And:                  Work Done = Force x distance moved
+
+                                          = P×A×L
+
+       However:                   A × L = stroke volume
+
+       So:                   Work Done = P x stroke volume
+
+       Now, if:                      V 1 = clearance volume, and
+                                     V2 = cylinder volume
+446   A1 •Third Class • SI Units
+
+
+
+                        Then:               stroke volume = V2 - V1
+
+                        Therefore:            Work Done = P (V2 - V1)
+
+                        Since V2 – V1 = Vswept, we can also write: Work Done = P Vswept.
+
+                Note: If pressure is in kPa and volume is in m3, then work done will be in kJ.
+
+                Example 14:
+
+                A gas at 600 kPa is admitted to an engine cylinder throughout the duration of the
+                stroke so that the pressure remains constant. At the beginning of the stroke the
+                clearance volume, which is filled with the gas, is 0.007 m3. At the end of the
+                stroke the volume filled with the gas is 0.15 m3. Find the work done during one
+                stroke.
+
+                Solution:
+                          Given:           P = 600 kPa
+                                          V1 = 0.007 m3
+                                          V2 = 0.15 m3
+
+                                    Work done = P (V2 - V1)
+                                               = 600 kPa (0.15 m3 - 0.007 m3)
+                                               = 85.8 kJ (Ans.)
+
+                Example 15:
+
+                An engine cylinder is 90 mm diameter and the piston stroke is 400 mm long. If
+                the clearance volume is 0.006 m3 and the pressure is constant at 800 kPa, how
+                much work is done in the cylinder during one stroke?
+
+                Solution:
+                Note: Here we only need to use the swept volume, which can be determined
+                      from the dimensions given. Also, all dimensions must be converted to
+                      metres.
+                                   Given:         P = 800 kPa
+                                       diameter, D = 90 mm = 0.09 m
+                                          stroke, L = 400 mm = 0.4 m
+
+                                    Swept volume = A x L
+
+                                                  = .7854 × (0.09)2 × 0.4 m3
+                                                  = .00254 m3
+                                            Chapter 11 • Gas Laws and Calculations   447
+
+
+                  Work done = P (V2 - V1)
+
+                              = 800 kPa × 0.00254 m3
+
+                              = 2.03 kJ (Ans.)
+
+
+Self Test Problems
+11.   How much work is done during 100 strokes of a piston if the cylinder
+      operates under the following conditions: constant pressure of 1500 kPa
+      gauge, swept volume of 0.004 m3; clearance volume of 0.0008 m3?
+                                                             (Ans. 640.5 kJ)
+
+12.   An engine cylinder, 120 mm diameter, is supplied with a constant
+      working pressure of 1000 kPa absolute. How much work is done during
+      one stroke if the clearance space is 20 mm and the stroke is 0.65 m?
+                                                               (Ans. 7.35 kJ)
+      448    A1 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 6
+                        Explain and calculate the work done in a cylinder during an
+                        isothermal expansion or compression.
+
+
+
+
+                        WORK DONE IN A CYLINDER DURING AN
+                        ISOTHERMAL PROCESS
+
+
+                       As explained in Objective 3, isothermal expansion and compression are
+                       processes that occur at constant temperature. The pressure and
+                       volume change, but the temperature does not.
+
+                       If the various values of pressure and volume are plotted on a PV graph, during
+                       one piston stroke, the result is an isothermal curve, as shown in Fig. 5.
+
+                       Fig 5(a) shows the expansion process, where the gas begins at a higher pressure
+                       (P1) and lower volume (V1) and expands to a lower pressure (P2) and a higher
+                       volume (V2).
+
+                       Fig 5(b) shows the compression process, where the gas begins at a lower
+                       pressure (P1) and higher volume (V1) and compresses to a higher pressure (P2)
+                       and a lower volume (V2).
+FIGURE 5
+Work Diagrams for
+Isothermal Processes
+                                                Chapter 11 • Gas Laws and Calculations   449
+
+
+The work done during an isothermal process is equal to the area under the
+isothermal curve, shown shaded in Fig. 5. Mathematically, this area (that is, work
+done) can be stated as:
+
+                        Work done = P V ln r
+
+In this formula, ‘r’, represents the expansion or compression ratio of the
+process. The expansion ratio for an isothermal expansion is the ratio of final
+volume (V2) to initial volume (V1). The compression ratio for an isothermal
+compression is the ratio of the initial volume (V1) to the final volume (i2). In
+each case the ratio is the higher volume over the lower volume. They can each be
+stated as:
+
+                                          final volume (V2 )
+                Expansion ratio (r) =
+                                         initial volume (V1 )
+
+                                         initial volume (V1 )
+             Compression ratio (r) =
+                                          final volume (V2 )
+
+Therefore, the respective formulae for work during expansion and compression
+may be stated as:
+
+                                                   ⎛V ⎞
+               Work done during expansion = P V ln ⎜ 2 ⎟
+                                                   ⎝ V1 ⎠
+
+                                                  ⎛V ⎞
+            Work done during compression = P V ln ⎜ 1 ⎟
+                                                  ⎝ V2 ⎠
+
+       Special Notes:
+
+       •   Having realized this distinction between expansion and compression,
+           it is, however, possible to rely on the expansion equation alone, Work
+           done = PV ln (V2/V1), for both expansion and compression. When
+           used for a compression calculation, the answer will be a negative
+           value, which will indicate only that work was done on the gas.
+
+       •   When using the equation, the values of ‘P’ and ‘V’ must both be the
+           initial values or they must both be the final values. That is, WD =
+           P1V1 ln r, or WD = P2V2 ln r.
+450   A1 •Third Class • SI Units
+
+
+
+                Example 16:
+
+                If 1.0 m3 of air at a pressure of 1200 kPa expands isothermally to a pressure of
+                400 kPa and a final volume of 3.0 m3, calculate the isothermal work done by the
+                gas during expansion.
+
+                Solution:
+                            Given:         V1    =   1.0 m3
+                                           V2    =   3.0 m3
+                                           P1    =   1200 kPa
+                                           P2    =   400 kPa
+
+                                                          V2   3.0 m 3
+                                   Expansion ratio, r =      =         = 3
+                                                          V1   1.0 m 3
+                                                Work = P1V1 ln r
+
+                                                      = 1200 kPa × 1.0 m3 × ln 3
+
+                                                      = 1200 × 1.0986 kJ
+                                                      = 1318.32 kJ (Ans.)
+
+                Example 17:
+
+                7.5 m3 of air are compressed, at constant temperature, to 4.0 m3 and 600 kPa
+                gauge . How much work is done on the gas during the compression? Use
+                atmospheric pressure as 101.3 kPa.
+
+                Solution:
+                            Given:         V1 = 7.5 m3
+                                           P2 = 600 kPa gauge = 701.3 kPa absolute
+                                           V2 = 4.0 m3
+
+                                                          V1   7.5 m 3
+                             Compression ratio, r =          =         = 1.875
+                                                          V2   4.0 m 3
+
+                                                work = P2V2 ln r
+
+                                                      = 701.3 kPa × 4.0 m3 × ln 1.875
+                                                      = 1763.37 kJ (Ans.)
+                                                 Chapter 11 • Gas Laws and Calculations   451
+
+
+Alternative Equation for Isothermal Work Done
+
+For any method of expansion or compression of a perfect gas, the “characteristic
+gas equation” may be applied. That is:
+                        PV = mRT
+
+Since this is true, the product, P x V, may be replaced in the isothermal work
+equation, to produce an alternative work equation, which takes into account the
+mass, temperature, and characteristic gas constant for the gas. The equation
+becomes:
+                       Work = m R T ln r
+
+Example 18:
+
+How much work is required to compress 80 kg of air isothermally, at 250°C, if
+the compression ratio is 8 to 1? For air, R = 0.287 kJ/kgK.
+
+Solution:
+            Given:      m = 80 kg
+                        T = 250°C = 523 K
+                         r = 8
+
+                     Work = m R T ln r
+
+                          = 80 kg × 0.287 kJ/kgK × 523 K × ln 8.0
+                          = 24 970.1 kJ (Ans.)
+
+
+Self Test Problems
+13.    In an isothermal compression of a gas the compression ratio is 9.5 to 1.
+       How much work is done on the gas if it is compressed to a final
+       condition of 1600 kPa gauge and 0.75 m3?
+                                                             (Ans. 2872.6 kJ)
+
+14.    Air is compressed, at constant temperature, from initial conditions of 6.2
+       m3 and 900 kPa absolute, to 0.70 m3. How much work is done on the air
+       during the compression?
+                                                               (Ans. 12 171.1 kJ)
+
+15.    How much work is done in a cylinder when 110 kg of a perfect gas
+       expand isothermally, at 200°C, from 0.035 m3 to 0.36 m3? R for the gas
+       = 0.187 kJ/kgK.
+                                                              (Ans. 22 677 kJ)
+      452    A1 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 7
+                        Explain and calculate the work done in a cylinder during an
+                        adiabatic expansion or compression
+
+
+
+
+                        WORK DONE IN A CYLINDER DURING AN
+                        ADIABATIC PROCESS
+
+
+                       As explained in Objective 3, adiabatic expansion and compression are processes
+                       in which no heat is supplied or rejected during the process. Therefore, the
+                       temperature of the gas changes during the process, increasing during
+                       compression and decreasing during expansion.
+                                                                              γ          γ
+                       The relationship between pressure and volume is P1 V1 = P2 V2 and a plot of
+                       pressure vs. volume produces the adiabatic curve shown in Fig.6 and defined by
+                                          γ
+                       the equation, P V = C.
+
+                       Fig 6(a) shows the expansion process, while Fig 6(b) shows the compression
+                       process.
+FIGURE 6
+Work Diagrams for
+Adiabatic Processes
+
+
+
+
+                       The work done during an adiabatic process is equal to the area under the
+                       adiabatic curve, shown shaded in Fig. 6. Mathematically, this area (that is, work
+                       done) can be stated for both expansion and compression as:
+                                                Chapter 11 • Gas Laws and Calculations   453
+
+
+
+                                                       PV
+                                                        1 1 - P2V2
+     For expansion:             Work Done =
+                                                          γ -1
+
+                                                       P2V2 - 1
+                                                             PV1
+   For compression:             Work Done =
+                                                          γ -1
+
+Example 19:
+How much work is done if 3.0 m3 of air at 600 kPa expands adiabatically to
+8.075 m3 and 150 kPa, with γ = 1.4?
+Solution:
+
+              Given:       P1 = 600 kPa
+                           P2 = 150 kPa
+                           V1 = 3 m3
+                           V2 = 8.075 m3
+                            γ = 1.4
+                            PV
+                             1 1 - P2V2
+            Work Done =
+                               γ -1
+
+                         600 kPa × 3.0 m 3 - 150 kPa × 8.075 m 3
+                       =
+                                         1.4 - 1
+                            1800 kJ - 1211 kJ
+                       =
+                                  0.4
+                       = 1471.875 kJ (Ans.)
+Example 20:
+A gas is compressed adiabatically from 200 kPa to 700 kPa. The index of
+compression for the gas is 1.37 and the volume decreases from 3.5 m3 to
+1.403 m3. How much work is done in compressing the gas?
+Solution:
+
+              Given:       P1 = 200 kPa
+                           P2 = 700 kPa
+                           V1 = 3.5 m3
+                           V2 = 1.403 m3
+                            γ = 1.37
+                            P2V2 - PV
+                                    1 1
+                Work =
+                               γ -1
+
+                            700 kPa × 1.403 m 3 - 200 kPa × 3.5 m 3
+                       =
+                                           1.37 - 1
+454   A1 •Third Class • SI Units
+
+
+
+                                                  982.1 kJ - 700 kJ
+                                              =
+                                                        0.37
+                                              = 762.4 kJ (Ans.)
+
+
+
+                Alternative Equation for Adiabatic Work
+                The “characteristic gas equation”, P V = m R T, may be applied to an adiabatic
+                process. From this equation we can say that:
+                                            P1 V1 = m R T1 and
+                                            P2 V2 = m R T2
+                Now, we can substitute these values into the adiabatic work equations, as
+                follows:
+                                                            PV1 - P2V2
+                                                             1
+                            Work during expansion =
+                                                              γ -1
+
+                                                            m R T1 - m R T2
+                                                        =
+                                                                 γ -1
+
+                                                            m R ( T1 - T2 )
+                                                        =
+                                                                γ -1
+
+                Likewise:
+                                                            m R ( T2 - T1 )
+                        Work during compression =
+                                                                γ -1
+
+                Example 21:
+                How much work is done when 50 kg of air expands adiabatically, if the
+                temperature changes from 350°C to 120°C. For air, R = 0.287 kJ/kgK and the
+                index of compression is 1.41.
+                Solution:
+
+                                   Given:     m = 50 kg
+                                              T1 = 350°C = 623 K
+                                              T2 = 120°C = 393 K
+                                               γ = 1.41
+                                              Chapter 11 • Gas Laws and Calculations   455
+
+
+
+                           m R ( T1 - T2 )
+                Work =
+                               γ -1
+
+                           50 kg × 0.287 kJ/kgK ( 623 - 393 K )
+                       =
+                                          1.41 - 1
+                           3300.5 kJ
+                       =
+                             0.41
+                       = 8050 kJ (Ans.)
+
+
+Self Test Problems
+16.   A gas expands adiabatically from 850 kPa to 170 kPa, with an expansion
+      index of 1.45 and a volume increase from 1.3 m3 to 3.93 m3. How much
+      work is this expansion capable of performing?
+                                                               (Ans. 970.9 kJ)
+
+17.   How much work is required to compress 80 kg of gas adiabatically, if the
+      index of compression is 1.39 and the temperature increases by 300°C
+      during the compression? For the gas, R = 0.280 kJ/kgK.
+                                                          (Ans. 17 230.8 kJ)
+
+                                                        γ
+18.   If a gas is compressed according to the law PV = C, where γ = 1.41,
+      how much work is required to compress the gas from 100 kPa gauge and
+      13 m3 to 1300 kPa gauge?
+                                                             (Ans. 4838 kJ)
+      456    A1 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 8
+                        Explain and calculate the work done in a cylinder during a polytropic
+                        expansion or compression.
+
+
+
+
+                        WORK DONE IN A CYLINDER DURING A
+                        POLYTROPIC PROCESS
+
+
+                       As explained in Objective 3, polytropic expansion and compression are processes
+                       in which some heat is supplied or rejected during the process. Therefore, the
+                       temperature of the gas changes during the process, increasing during
+                       compression and decreasing during expansion.
+                                                                                n            n
+                       The relationship between pressure and volume is P1 V1 = P2 V2 and a plot of
+                       pressure vs. volume produces the polytropic curve shown in Fig.7, as defined by
+                                          n
+                       the equation, P V = C.
+
+                       Fig 7(a) shows the expansion process, while Fig 7(b) shows the compression
+                       process.
+FIGURE 7
+Work Diagrams for
+Polytropic Processes
+
+
+
+
+                       The work done during a polytropic process is equal to the area under the
+                       polytropic curve. Mathematically, this area (that is, work) can be stated for both
+                       expansion and compression as:
+                                                                                PV
+                                                                                 1 1 - P2V2
+                             For expansion:              Work Done =
+                                                                                    n -1
+                                                                               P2V2 - PV
+                                                                                       1 1
+                           For compression:               Work Done =
+                                                                                  n -1
+                                                         Chapter 11 • Gas Laws and Calculations   457
+
+
+
+
+Example 22:
+
+A volume of 0.02 m3 of a gas at 1500 kPa expands according to the polytropic
+       1.36
+law PV      = C., with the pressure decreasing to 150 kPa. Calculate the final
+volume and find the work done during the expansion.
+
+Solution:      Given:          P1 = 1500 kPa
+                               P2 = 150 kPa
+                               V1 = 0.02 m3
+                                n = 1.36
+                               n               n
+                        P1V1 = P2V2
+
+                              P1 V1n
+                               n
+                         V2 =
+                                P2
+
+                             1.36       1500 kPa × (0.02 m 3 )1.36
+                        V2          =
+                                               150 kPa
+                                        1.36
+                          V2 =                 0.0489
+                                    = 0.1087 m3 (Ans.)
+
+                                        PV1 - P2V2
+                                          1
+                Work done =
+                                          n -1
+
+                                        1500 kPa × 0.02 m 3 - 150 kPa × 0.1087 m 3
+                                    =
+                                                         1.36 - 1
+
+                                    = 38.04 kJ (Ans.)
+
+Alternative Equation for Polytropic Work
+
+Just as with adiabatic work, the “characteristic gas equation”, P V = m R T, may
+be applied to a polytropic process. This yields the alternative polytropic work
+equations:
+
+                                                    m R ( T1 − T2 )
+            Work during expansion =
+                                                       n − 1
+
+                                                    m R ( T2 − T1 )
+         Work during compression =
+                                                       n − 1
+458   A1 •Third Class • SI Units
+
+
+
+                Example 23:
+
+                A perfect gas, in a closed system, has a characteristic constant of 0.313 kJ/kgK.
+                If a 7 kg mass of the gas is heated from 18°C to 168°C and the process follows
+                            n
+                the law, PV = 1.42, how much work is done on the gas?
+
+                Solution:          Given:     m = 7 kg
+                                              T1 = 18°C = 291 K
+                                              T2 = 168°C = 441 K
+                                              R = 0.313 kJ/kgK
+                                               n = 1.42
+
+                                                     m R ( T2 - T1 )
+                                            Work =
+                                                         n -1
+                                                     7 kg × 0.313 kJ/kgK (441 - 291 K)
+                                                =
+                                                                   1.42 - 1
+                                                     328.65 kJ
+                                                =
+                                                       0.42
+                                                = 782.5 kJ (Ans.)
+
+
+                Self Test Problems
+                19.     For a certain polytropic compression, the value of ‘n’ is given as 1.35.
+                        How much work is required to perform this compression if the pressure
+                        increases from 175 kPa to 1400 kPa and the volume is reduced to 0.8 m3?
+                                                                                     (Ans. 1335 kJ)
+
+                20.     The temperature of 35 kg of gas drops from 260°C to 65°C during a
+                                                                                       1.26
+                        polytropic expansion in a cylinder. If the expansion follows PV = C,
+                        and R = 0.212 kJ/kgK, how much work does the gas perform during
+                        expansion?
+                                                                                     (Ans. 5 565 kJ)
+

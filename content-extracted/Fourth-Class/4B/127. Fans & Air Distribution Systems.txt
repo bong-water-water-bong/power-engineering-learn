@@ -1,0 +1,468 @@
+                                                                          4th Class • Part B2
+
+                                                      CHAPTER 127
+
+
+              Fans for Air Distribution Systems
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the air flow behaviour and movement of air through distribution systems.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Discuss the theory of air flow and pressure conversions.
+
+    2. Describe the major types of air handling fans, their construction and operation.
+
+    3. Interpret fan performance curves.
+
+    4. Describe fan motors, drives and belt guards.
+
+    5. Describe fan volume controls.
+
+
+
+
+                                                                                                381
+                                                      Unit 27 • Chapter 127 • Fans for Air Distribution Systems
+382
+
+
+      INTRODUCTION
+      An air conditioning system consists of a group of components which operate together in a controlled manner
+      to produce specific conditions of the air within a space or a building.
+      This chapter will cover the principles of the following basic components used in air conditioning systems:
+           • Fans: devices used to produce a flow of air
+           • Ducts, grilles, diﬀusers, dampers and louvres: devices used to distribute the air of an air conditioning
+             system
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 27 • Chapter 127 • Fans for Air Distribution Systems                                                             383
+
+
+
+  O BJECTIVE 1
+    Discuss the theory of air flow and pressure conversions.
+
+
+
+
+AIR FLOW
+Before taking a look at the various types of fans used in air moving systems, first consider what is involved
+in air movement.
+The energy imparted to the air by a fan is in the form of pressure energy. This pressure is normally quite
+small; manometers can be used to measure it. There are three diﬀerent kinds of pressures developed by a
+fan: static, velocity and total pressure. Each can be read separately, depending upon the way the manometer
+is connected to the outlet duct.
+Static pressure is that exerted by the air on duct walls; it is similar to the pressure exerted by steam or water
+on the interior walls of piping. This pressure can be read by connecting the manometer at right angles to the
+duct as shown in Figure 1 (a). It is the static pressure of the air that overcomes the resistance of ducts and
+filters.
+ Figure 1          Measuring Air Pressure in a Duct
+
+
+
+
+Velocity pressure is pressure in addition to static pressure. It is caused by the impact of the air flowing
+through a duct; it is felt only by the surfaces the air actually strikes. Assume that the duct in Figure 1 is under
+pressure but the end is closed oﬀ by a damper, so there is no air flow. If a vane is hung in this duct, the static
+pressure on either side will be equal, thus the vane will remain in the vertical position. When the damper is
+opened again, the vane will tip backwards due to the impact of the moving air striking it. This added pressure
+is velocity pressure.
+By connecting one end of the manometer at right angles to the duct wall and the other end with the opening
+facing the air flow, as in Figure 1 (b), the velocity pressure can be measured.
+The total pressure, the sum of static and velocity pressure, can be measured by connecting the manometer,
+as shown in Figure 1 (c).
+
+
+
+
+                                            Fourth Class • Part B2
+                                                      Unit 27 • Chapter 127 • Fans for Air Distribution Systems
+384
+
+
+      PRESSURE CONVERSIONS
+      Under certain conditions it may be necessary to convert static pressure in duct systems to velocity pressure
+      and vice versa. Conversion of static to velocity pressure is done by gradually decreasing the cross-sectional
+      area of a duct (converging), and from velocity to static pressure by increasing the cross-sectional area (di-
+      verging). This principle is illustrated in Figure 2.
+
+      Figure 2          Pressure Conversions Without Losses
+
+
+
+
+      In section A of the duct, the static pressure is considerably higher than the velocity pressure. By passing the
+      air through the converging section between A and B, the velocity of the air, and thus the velocity pressure,
+      will increase. But to supply the energy for the increase in velocity pressure, there is an equal loss in static
+      pressure. However, the total pressure remains the same.
+      If the air is now passed through the diverging section between B and C, the velocity pressure will drop to its
+      original value and the loss in velocity energy is converted back into static pressure.
+      In this example, a small drop in pressure due to friction was ignored. This drop will be minimal as long as the
+      transition in size is gradual enough to prevent the formation of eddy currents. Abrupt changes in duct size,
+      however, will cause considerable pressure drops as illustrated in Figure 3.
+
+      Figure 3          Pressure Conversions with Losses
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 127 • Fans for Air Distribution Systems                                                             385
+
+
+
+  O BJECTIVE 2
+    Describe the major types of air handling fans, their construction and operation.
+
+
+
+
+TYPES OF FANS
+Fans are identified by two general groups:
+     • Centrifugal fans: the air flows radially through the impeller. Centrifugal fans are classified according
+       to the shape and design of the fan blades: backward inclined (BI), forward curved (FC), backward
+       inclined with airfoil blades and radial blades (straight).
+     • Axial flow fans: the air flows axially through the impeller. Axial flow fans are not classified by blade
+       shapes, but rather according to the principles on which they are designed. There are three general
+       types: propeller, tube axial and vane axial.
+
+Centrifugal Fans
+Centrifugal fans consist of a rotor or wheel having several radial blades, mounted on a shaft within the fan
+housing.
+Air enters near the axis of the wheel, flows to the circumference under the influence of the centrifugal force
+produced by the rotation and is discharged through the outlet, located tangentially with respect to the fan
+wheel. The flow of air through the fan is caused by
+     • the centrifugal force imparted to the air enclosed between the blades.
+     • the tangential velocity imparted to the air as it leaves the tips of the blades.
+In order to convert this velocity pressure energy into useful static pressure, the fan housing is given a scroll or
+volute shape, with a gradually increasing cross-sectional area in the direction of the air flow.
+In basic design and operation, the centrifugal fan is somewhat similar to the centrifugal pump. The pressure
+developed by a fan, however, is much lower than that developed by a pump.
+
+Fan Designation (Classes of Construction)
+Operating limits have been standardized for centrifugal fans commonly used for heating, ventilating and air
+conditioning. These standards establish classes of construction outlined in Table 1.
+
+Table 1             Classes of Construction for Centrifugal Fans
+      Class I                               _3
+                    up to 94 kPa (9.5 cm / 3 4 in. W.G.) maximum total pressure
+      Class II                                   _3
+                    up to 1.7 kPa (17.1 cm / 6 4 in. W.G.) maximum total pressure
+     Class III                                        _3
+                    up to 3.2 kPa (32.4 cm / 12 4 in W.G.) maximum total pressure
+     Class IV       more than 3.2 kPa
+
+The above classes are based on standard air; that is, air at 21°C (70°F), 101.3 kPa (76 cm Hg) barometric pres-
+sure, and a density of 1.2 kg/m3.
+Any fan duty involving air or gases at other temperatures or altitudes above sea level must be corrected to
+standard conditions before determining the class of fan required.
+Fan manufacturers must adhere to well-defined standards of construction for each of the above classes of
+duty in order to obtain certification for their equipment.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                       Unit 27 • Chapter 127 • Fans for Air Distribution Systems
+386
+
+
+      Types of Centrifugal Fans
+      There are four types of centrifugal fans used in air conditioning systems. The main features which distinguish
+      one type of fan from another are the shape of the blades and the way they are inclined.
+      In Figure 4, the basic blade diagram and an actual view of each type of fan wheel is shown. Figure 4 (a) shows
+      a fan wheel with backward inclined (BI) blades; that is, the blades are sloped backward relative to the direc-
+      tion of rotation. Figure 4 (b) shows a fan wheel with forward curved (FC) blades. Figure 4 (c) shows a wheel
+      with backward inclined airfoil blades. Fan wheels with straight radial blades are not shown here.
+      Figure 4          Fan Wheels
+
+
+
+
+      Characteristics
+      The vector diagrams shown for each fan wheel in Figure 4 indicate that the blades give the air a forward
+      motion in the direction of rotation (horizontal vector V2) a motion along the surface of the blades (caused by
+      the centrifugal force), the direction of which is determined by the inclination of the blades (vector V1). The
+      resultant forward velocity is shown by the heavy centre resultant vector V.
+      If it is assumed that the wheels in Figure 4 rotate at the same speed, the horizontal vectors V2 would be of
+      equal lengths, meaning the wheels produce equal forward motion. Since the wheels are rotating at the same
+      speed, the vectors V1 would also have equal length (because centrifugal forces are equal), but in a direction
+      according to the inclination of the blades. The resulting velocity vector V of the air leaving the forward curved
+      (FC) blades is considerably higher than that of the air leaving the backward inclined (BI) blades.
+      Because the pressure produced by a fan is proportional to the resulting velocity vector V, it is evident an FC
+      fan can operate at a much slower speed to produce a pressure equivalent to that of the BI fan. The following
+      comparison illustrates this point.
+
+      Example 1:
+      This is a comparison of centrifugal fan performance delivering 8.166 m3/s (17 303 cfm) against 0.625 kPa
+      (2.5 in.) static pressure:
+              900 mm (36 in.) diameter backward inclined fan: 810 r/min; 6.7 kW (9 bhp)
+              900 mm (36 in.) diameter forward curved fan: 450 r/min; 8.12 kW (10.9 bhp)
+              900 mm (36 in.) diameter backward inclined airfoil: 815 r/min; 6.6 kW (8.8 bhp)
+      This example illustrates the diﬀerence in speed required for each type of fan. It also shows both fans with the
+      backward inclined blades require less power to deliver the specified air volume; they are consequently more
+      eﬃcient than forward curved fans. Higher eﬃciencies result in the backward inclined fans being quieter in
+      operation. This conclusion holds true for medium to large sized fans. In sizes smaller than 600 mm (24 in.)
+      diameter, the high speed of both types of backward inclined fans may require high belt speeds, causing more
+      noise. Conversely, the lower speed (for the same air volume) of the forward curved design makes them more
+      desirable for small fans.
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 127 • Fans for Air Distribution Systems                                                             387
+
+
+The above example also illustrates the backward inclined airfoil fan is more eﬃcient than the backward
+inclined fan because the aerodynamic shape of the airfoil blades permits smoother airflow through the
+wheel. But the magnitude of this diﬀerence in eﬃciency can rarely justify the higher initial cost of the airfoil
+fan when the system involved operates in the low pressure range; i.e. lower than 0.75 kPa (3 in.) static pres-
+sure. This is the reason why the backward inclined airfoil fan is mostly used for high capacity, high-pressure
+applications, where power savings may outweigh its higher initial cost.
+The low rotation speed characteristic of the forward curved fan is sometimes highly desirable. For instance,
+this feature is particularly adaptable to factory assembled air handling units having two or more fans on a
+common shaft. The higher speed of the backward inclined fan may require a shaft of prohibitive size.
+
+Axial Flow Fans
+While air flows radially away from the shaft in the centrifugal fan, the flow in axial fans is parallel to the
+shaft.
+Axial fans can be divided into three general types, as listed below:
+
+Propeller Fan
+Figure 5 shows a shaft-mounted propeller fan driven by a motor, either directly or by a V-belt. The fan is often
+placed in a mounting ring. The propeller fan has a high air-moving capacity, but is unable to produce high
+pressures, so it is normally selected for pressures in the range of 0.03 to 0.06 kPa (1/8 in. to 1/4 in. of water).
+For this reason, it cannot be used in ducted air distribution systems, but it does find widespread application
+in air-cooled condensers, unit heaters and as an exhaust fan for ventilation purposes.
+
+ Figure 5          Propeller Fan
+
+
+
+
+The power required by a propeller fan is lowest at maximum air delivery, in contrast with centrifugal fans,
+which require maximum power at maximum air delivery. Consequently, the propeller fan is the most eco-
+nomical type to produce large air movements at low pressures.
+
+Tube Axial Fan
+The tube axial fan, as shown in Figure 6, is a heavy-duty propeller fan suitable for duct mounting. It will
+produce pressures up to 0.6 or 0.75 kPa (2 1/2 in. or 3 in. of water). It discharges the air in a spiral motion,
+therefore friction losses in the ducts and the system are considerably higher than with the straight air flow
+produced by the centrifugal fan. The fan is also quite noisy in operation; it is seldom used in commercial air
+conditioning, but does find application for industrial air conditioning where noise is not objectionable. For
+this reason, this type is often the logical choice for transportation and marine applications.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                      Unit 27 • Chapter 127 • Fans for Air Distribution Systems
+388
+
+
+      Figure 6          Tube Axial Fan
+
+
+
+
+      Vane Axial Fan
+      The vane axial fan, shown in Figure 7, is a tube axial fan equipped with guide vanes located behind the fan
+      wheel to straighten out the spiral flow of air. This positioning will result in reduced turbulence and friction
+      and improved eﬃciency. It is still a relatively noisy fan, so when used in commercial air conditioning, it is
+      necessary to use sound attenuators at strategic locations in the ductwork.
+      Figure 7          Vane Axial Fan
+
+
+
+
+      Vane axial fans and tube axial fans are often used when space considerations are important. The fans are
+      usually mounted oﬀ the floor which can present maintenance problems because the fan bearings (and the
+      motor in the case of direct driven fans) are mounted inside the casing, so they can be rather diﬃcult to ser-
+      vice or change without the use of ladders or scaﬀolding.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 127 • Fans for Air Distribution Systems                                                          389
+
+
+
+  O BJECTIVE 3
+    Interpret fan performance curves.
+
+
+
+
+FAN PERFORMANCE CURVES
+Fan performance curves are obtained from a series of laboratory tests conducted on a fan with various re-
+strictions at the end of the test duct. The results are illustrated graphically by plotting static pressure, fan
+power and static eﬃciency against the air volume delivery, ranging from shutoﬀ (closed outlet condition) to
+free delivery (fully open outlet condition).
+A good understanding of the performance curve characteristics becomes important when assessing the
+compatibility of the various types of fans with diﬀerent types of applications.
+
+Backward Inclined Fan Curve
+The curve shown in Figure 8 is for a specific model of BI fan (model #365) operating at a stated speed
+(850 r/min) and handling air of a stated density (standard air). The pressure-volume curve increases from
+shutoﬀ, rising to a maximum, after which it decreases sharply to free delivery. Note that power is measured
+in horsepower rather than in SI units (kW).
+Figure 8          Backward Inclined Fan Curves
+
+
+
+
+The static eﬃciency curve rises from zero at shutoﬀ to a peak, then decreases to zero again at free delivery. As
+indicated, the normal application range for the fan is to the right of the peak of the static eﬃciency curve.
+The power characteristic curve rises from shutoﬀ to a maximum and then falls oﬀ when approaching free
+delivery which is the reason why the BI fan is referred to as a non-overloading fan.
+The following example illustrates this point:
+
+
+
+
+                                           Fourth Class • Part B2
+                                                       Unit 27 • Chapter 127 • Fans for Air Distribution Systems
+390
+
+      Example 2:
+      Assume that the model 365BI fan was selected to deliver 6.0 m3/s (12 713 cfm) of air against 0.75 kPa (3
+      in.) static pressure (point A on the curve in Figure 8). The corresponding fan power requirement is 6.7 kW
+      (9 bhp). After the installation was completed, the actual measured static pressure was only 0.5 kPa (2 in.),
+      meaning that the fan was delivering 7.5 m3/s (15 885 cfm) (point B) instead of 6.0 m3/s and the fan power
+      was approximately 6.5 kW (8.8 bhp): a 3% decrease in power. As will be seen in the following discussion, the
+      results are drastically diﬀerent when a similar situation occurs with an FC fan.
+
+      Forward Curved Fan Curve
+      The curve shown in Figure 9 for an FC fan shows that the static pressure curve falls oﬀ slightly as the air
+      volume increases from shutoﬀ, then rises to a maximum, after which it decreases to free delivery.
+      The power requirements rise from a minimum at shutoﬀ to a maximum at free delivery.
+      Again, the normal application range for the fan is to the right of the peak of the static eﬃciency curve be-
+      cause the fan operation can be unstable when operating on the left portion of the curve.
+      Figure 9          Forward Curved Fan Curves
+
+
+
+
+      It is interesting to note the diﬀerence in the results when an FC fan is subjected to a situation similar to that
+      described in Example 2.
+
+      Example 3:
+      A fan is selected to deliver 17.3 m3/s (36 640 cfm) against 0.5 kPa (2 in.) static pressure (point A). The cor-
+      responding fan power is 26 kW (35 bhp).
+      After installation, the measured system static pressure is 0.25 kPa (1 in.) and the air volume delivered is
+      20 m3/s (42 360 cfm) (point B). The corresponding fan power is 31.3 kW (42 bhp): a 20% increase in power. This
+      example clearly shows the importance of estimating the system pressure accurately.
+      In order to correct the situation described in these two examples, the fan should be slowed down by adjust-
+      ing or changing the drive.
+
+      Axial Flow Fan Curves
+      Figure 10 shows curves for typical propeller fans and vane axial fans. The obvious diﬀerence of these curves,
+      when compared to the BI and FC curves, is the slope of the fan power and static pressure curves which
+      increase steeply as the static pressure increases. Conversely, the propeller and vane axial fans have minimum
+      power requirements at free delivery.
+      These curve characteristics explain the reason why both of these fans are a logical choice when large vol-
+      umes of air must be moved at low pressures.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 127 • Fans for Air Distribution Systems        391
+
+
+Figure 10       Axial Flow Fan Curves
+
+
+
+
+                                        Fourth Class • Part B2
+                                                      Unit 27 • Chapter 127 • Fans for Air Distribution Systems
+392
+
+
+
+        O BJECTIVE 4
+          Describe fan motors, drives and belt guards.
+
+
+
+
+      FAN MOTORS, DRIVES                         BELT GUARDS
+      Normal torque motors are used for fan duty. The fan motor size must be large enough to handle the maxi-
+      mum brake power of the fan and operate within its rated power. The normal allowable 15% overload factor
+      is reserved for drive losses and reduction in line voltages.
+      Unless variable speed control (described in the following section) is necessary, the fan drives available are
+      direct drives or V-belt drives.
+
+      Direct Drives
+      These are normally used on smaller sized air moving equipment that is suitable for such applications as:
+           • Systems where the resistance can be determined accurately; for example, small fan coil units used to
+             heat or cool the perimeter areas of a building.
+           • Systems where exact air quantities are not required; for example, in an installation using unit heat-
+             ers, if there is a shortage of air quantity, it can be counteracted by increasing the amount and pres-
+             sure of steam or the amount and temperature of the hot water supply.
+
+      V-Belt Drives
+      These are used on most air conditioning, heating and ventilation applications. In order to minimize vibration
+      problems and premature wearing of the belts, it is important to use a matched set of belts and good quality
+      balanced sheaves. It is customary for the manufacturer to supply an adjustable motor sheave and a fixed
+      pitch fan sheave when the motor size is 5.6 kW (7 1/2 hp) or smaller. This feature is particularly useful on
+      applications where adjustments may be required to obtain more exact air quantities. The adjustable pitch
+      motor sheave is available as an optional feature on drives using motor sizes 7.5 kW (10 hp) or larger.
+
+      Belt Guards
+      Guards are required for safety on all V-belt drives. These are fabricated of sheet metal with suitable brackets
+      to allow for easy installation. The better quality belt guards have a facing of expanded wire mesh to allow
+      inspection of the belts while they are in motion; they also have two tachometer holes which permit measure-
+      ment of the fan and motor speed without removal of the belt guard. Coupling guards are required for direct
+      drive equipment.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 127 • Fans for Air Distribution Systems                                                        393
+
+
+
+  O BJECTIVE 5
+    Describe fan volume controls.
+
+
+
+
+VOLUME CONTROLS
+Considerable economy in power consumption can be obtained on large air conditioning and ventilation
+systems or on large industrial processes (e.g. laboratory exhausts) by reducing the air volume delivered by
+the fan during periods of partial loads, such as evenings or weekends. This goal may be accomplished by
+several methods.
+
+Variable Speed Motor Control
+This is the most eﬃcient method and the best from the standpoint of sound level. However, it is the most
+expensive, so a careful analysis must be made to ascertain the payback justifies its cost.
+
+Fluid Drive
+Used mainly on industrial installations (e.g. mechanical draft fans for automatic combustion control), the
+power savings are comparable to variable speed motor control, but the cost is equally high. Additional ad-
+vantages of the fluid drive are the simplified starting equipment and the de-clutching feature, which relieves
+the driven fan of shock loading during start-up.
+
+Outlet Damper Control
+This is used on fans with constant speed motors; it is the least expensive and least eﬃcient control method.
+
+Variable Inlet Vane Control
+Radial vanes are installed in the fan inlet, with the vane shafts interconnected so all vanes rotate in unison
+and in the same direction. This method reduces energy consumption by controlling the amount of air spin at
+the fan inlet, thus controlling the static pressure and power requirement at a given speed.
+
+
+
+
+                                          Fourth Class • Part B2
+

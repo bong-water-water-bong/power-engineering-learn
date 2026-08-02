@@ -1,0 +1,1503 @@
+Part B1                              CHAPTER 10
+
+               Internal Water
+         Treatment for Boilers
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Explain the causes and effects of boiler scale; explain the most common
+          internal methods of scale control, including phosphate treatment, chelate
+          treatment, sludge conditioning and dispersion.
+
+       2. Explain the causes and effects of boiler and condensate return line corrosion;
+          explain treatment methods for acidic, caustic, oxygen, and carbon dioxide
+          corrosion, including sulphite, hydrazine, and amine treatment.
+
+       3. Explain the mechanical and chemical causes, effects and types of carryover;
+          explain methods of carryover control, including the use of antifoam and
+          blowdown.
+
+       4. Describe the design and explain the operation of simple blowdown, heat
+          recovery, and automatic blowdown systems.
+
+       5. Explain, in general terms, the sampling and testing strategies for boiler
+          internal conditions; describe typical sampling and automatic monitoring
+          equipment.
+
+       6. Describe typical chemical feed systems, including pot feeders, continuous
+          feed with day tanks, and continuous feed with pump tanks.
+
+
+
+
+                                                                          345
+                                               Chapter 10 • Internal Water Treatment for Boilers   347
+
+
+
+
+ OBJECTIVE 1
+ Explain the causes and effects of boiler scale; explain the most
+ common internal methods of scale control, including phosphate
+ treatment, chelate treatment, sludge conditioning and dispersion.
+
+
+
+
+CAUSES OF BOILER SCALE
+
+
+Boiler scale is a relatively hard layer of mineral deposit that forms on the water
+side of boiler metal. Scale formation usually occurs in the hotter areas of the
+boiler, particularly in the steam generating sections, but is not restricted to these
+areas. Most susceptible are the generating tubes, including those in the
+generating banks of risers and in the waterwall sections of watertube boilers.
+
+Firetube boilers are not exempt, since scale can form on the water side of the
+firetubes and of the internal combustion chamber.
+
+The primary cause of boiler scale is the presence of undesirable minerals in the
+boiler water. The chief culprits are calcium and magnesium, since they generally
+exist in relatively large quantities, compared to other impurities, and they deposit
+quite readily from the water. Other deposits of concern include iron, copper,
+aluminum and silica.
+
+
+EFFECTS OF BOILER SCALE
+
+A porous scale forms on the waterside of heating surfaces when the water boils,
+leaving mineral deposits behind. The chief effects of this scale deposition are as
+follows:
+
+(a)     Scale restricts heat transfer and causes metal to overheat:
+
+        On the water side of a heating surface the scale acts as an insulator that
+        restricts the transfer of heat from the furnace or combustion gases to the
+        water. This results in a reduction in the cooling effect that the water has
+        on the metal, causing the temperature of the metal to increase.
+
+        If the scale is allowed to progressively thicken, the metal temperature
+        may become high enough to reduce the strength of metal. This can
+        weaken the metal to the point that it can no longer withstand the internal
+        pressure of the boiler. At this point, rupture of the metal will likely occur.
+348   B1 •Third Class • SI Units
+
+
+
+               (b)     Scale traps water beneath it and encourages corrosion:
+
+                       When scale forms, there may be voids or pockets created between the
+                       scale and the tube surface. Water can be trapped in these pockets and
+                       when this trapped water boils, steam escapes and the remaining water
+                       becomes highly concentrated and often has a high pH. This can lead to a
+                       condition called caustic gouging or underdeposit corrosion, which is
+                       possible in all boilers, but more frequently in high-pressure boilers.
+
+                       Scale-induced corrosion is visually undetectable and can cause sufficient
+                       loss of metal to eventually result in tube failure.
+
+               (c)     Scale sloughs off and causes flow restrictions:
+
+                       When a boiler is shut down and restarted, the extreme temperature
+                       changes in the metal can cause some of the scale to fall, or slough, off
+                       and drop to the bottom of the tubes or headers. After several such
+                       occurrences, significant piles of scale can accumulate in low spots, such
+                       as horizontal waterwall headers, and restrict the flow of water through
+                       some of the tubes.
+
+                       Restricted water flow reduces the cooling in a tube and, if restriction is
+                       sufficient or if it persists for a long time, the tube may become
+                       overheated and weakened to the point of rupture.
+
+
+               INTERNAL METHODS FOR CONTROLLING BOILER SCALE
+
+
+               The first line of attack in preventing boiler scale is to remove the scale-forming
+               minerals before they enter the boiler, through various pre-treatment systems.
+               However, such systems are not 100% efficient, so the remainder of treatment
+               must occur internally (that is, within the boiler itself).
+
+               There are two main methods, or strategies, used to control scale formation
+               through internal treatment of boiler water.
+
+               The first method involves precipitating the scale-forming solids from the water,
+               by chemical means, and then discharging them from the boiler. This program
+               uses phosphate as the primary treatment chemical and is useful in all boilers,
+               regardless of operating pressure. The basic steps in this method include:
+
+               (a)     Through chemical reaction the scale-forming minerals remain in solution,
+                       but as less harmful solids. These solids are kept suspended in the boiler
+                       water and do not deposit on the metal surfaces. In this form the
+                       impurities are commonly referred to as suspended solids.
+                                             Chapter 10 • Internal Water Treatment for Boilers   349
+
+
+
+(b)    The suspended solids will not stick to the boiler metal, leaving them free
+       to fall to the bottom of the boiler water space, usually into the mud
+       drum, or to remain dispersed throughout the water.
+
+(c)    Finally, remove these excess suspended solids from the boiler by
+       blowdown.
+
+       The second common method involves the use of a special chemical,
+       called a chelate, which reacts with the scale-forming minerals and
+       actually prevents them from coming out of solution with the boiler water.
+       This method is used only on boilers that operate below 4000 kPa.
+
+Phosphate Treatment
+When sodium phosphate compounds are injected into boiler water, they react
+chemically with the calcium and magnesium compounds that are already in the
+water. These reactions cause the calcium and magnesium carbonates to combine
+with the phosphate and to precipitate out (that is, fall out) of solution.
+
+Calcium and magnesium phosphates are produced by the reactions and these
+compounds are virtually insoluble in water, so they come out of solution.
+Sodium carbonate is also produced, but it does not form a hard scale and can be
+removed by blowdown.
+
+The most common chemicals used are orthophosphates, including
+monosodium, disodium, and trisodium phosphates (so named because of the
+number of Na ions in the chemical) and more complex polyphosphates. In all
+cases, upon entering the boiler water, the chemical converts to trisodium
+phosphate (Na3PO4) and then enters into a reaction with calcium and
+magnesium. Simple examples of such reactions are as follows:
+
+Reaction 1:
+
+           3CaCO3      +     2Na3PO4       →       Ca3(PO4)2       +     3Na2CO3
+           calcium          trisodium              tricalcium             sodium
+          carbonate         phosphate              phosphate             carbonate
+
+Reaction 2:
+
+           3MgCO3      +     2Na3PO4       →       Mg3(PO4)2       +     3Na2CO3
+         magnesium          trisodium            trimagnesium             sodium
+         carbonate          phosphate              phosphate             carbonate
+
+Note: Reaction 2 is actually an undesirable reaction, since magnesium
+      phosphate is a very sticky, adherent precipitate. However, if silica is also
+      present in the water, the magnesium usually precipitates as magnesium
+      silicate, which is much less sticky.
+350   B1 •Third Class • SI Units
+
+
+
+               The success of a phosphate program depends on the alkalinity of the boiler
+               water being sufficiently high. Best results are obtained when the pH is between
+               11.0 and 12.0. Below a pH of 9.5 the calcium will not precipitate efficiently.
+               Sufficient alkalinity can be obtained by having feedwater that contains alkalinity
+               and/or by adding caustic soda (sodium hydroxide) to the boiler water, if
+               necessary. The reaction that occurs with sodium hydroxide is as follows:
+
+               Reaction 3:
+
+                           MgCO3       +     2NaOH         →        Mg(OH)2       +    Na2CO3
+
+                         magnesium           sodium                magnesium           sodium
+                         carbonate          hydroxide              hydroxide          carbonate
+
+               The presence of sodium hydroxide in the water is preferred because the
+               magnesium hydroxide precipitate is much less sticky than the magnesium
+               phosphate precipitate. Also, if hydroxide is present, the precipitate formed in
+               Reaction 1 above will actually become a mixed phosphate/hydroxide compound,
+               Ca10(OH)2(PO4)6, which is also much less sticky than the tricalcium phosphate
+               shown.
+
+               Phosphate is controlled in a boiler by injecting sufficient chemical to maintain a
+               slight residual of excess phosphate. As long as the excess exists there is virtually
+               no chance of scale formation since the excess suggests that all calcium and
+               magnesium have been reacted with. The excess must be kept to a minimum,
+               however, since large excesses will, over time, create a phosphate sludge or soft
+               scale in the boiler.
+
+               If a loss of a phosphate residual occurs in the boiler, there will be an opportunity
+               for scale to begin forming. The loss of residual may occur due to underfeeding
+               phosphate chemical, a sudden breakthrough of excess hardness from the
+               pretreatment system, or contamination in the condensate return system.
+
+               Chelate Treatment
+
+               Chelate treatment uses chemicals, called chelants (or chelating agents), to hold
+               scale-forming impurities in solution, not allowing them to precipitate out of the
+               boiler water. It could be considered the opposite of phosphate treatment, which
+               relies on precipitation.
+
+               The principle by which chelants act is often called solubilization. Calcium and
+               magnesium hardness, plus iron, are kept soluble in the water and thus prevented
+               from forming scale and sludge.
+                                             Chapter 10 • Internal Water Treatment for Boilers   351
+
+
+Chelants are weak, organic acids, which have been neutralized into sodium-based
+salts (compounds which contain sodium). The two most common chelating
+agents are:
+EDTA is a tetrasodium salt of ethylenediaminetetraacetic acid. NTA is a
+trisodium salt of nitrilotriacetic acid.
+
+When chelants enter the boiler water, they hydrolyze into strong organic ions.
+These ions then attract the ions of calcium, magnesium and iron that already
+exist in the water. In this way, the chelant absorbs these ions into itself. Once
+absorbed, the calcium, magnesium and iron will no longer form a deposit and
+can be removed from the boiler by blowdown.
+
+Advantages and Disadvantages of Chelate Treatment
+
+One advantage of chelants is that they can be used to remove existing scale from
+a boiler without removing the boiler from service, although this practice is
+discouraged for heavily scaled boilers. If a carefully controlled amount of excess
+chelant is injected, the chemical will absorb calcium, magnesium and iron, not
+only from the water, but also from the existing scale. Great care must be taken
+to not remove scale too quickly as it can lead to sloughing and collecting of the
+sludge into locations that can restrict water circulation.
+
+Extreme overfeeding of chelant can result in the loss of protective magnetite
+layers on the boiler metal and, in even more extreme cases, can result in
+corrosion of boiler metal. If the free chelate in the water is in excess of about
+100 ppm, metal attack can occur.
+
+By comparison to conventional phosphate treatment, chelants require closer
+control, due to the potential corrosion hazard. Complete oxygen removal is
+mandatory, since oxygen seriously hampers the effectiveness of chelation.
+
+Chelant feed systems must also be designed with non-corrosive materials, usually
+stainless steel, for tanks, injection pumps, lines, and nozzles.
+
+Chelates are more expensive and may be uneconomical if the feedwater hardness
+exceeds 2 ppm. However, chelants do remove metal ions and have the ability to
+remove existing scale. The latter may save the considerable cost of boiler
+downtime and off-line cleaning.
+
+Chelates are also more forgiving with changing feedwater conditions and can
+handle sudden hardness breakthroughs either directly or by subsequent
+absorption of resulting scale.
+352   B1 •Third Class • SI Units
+
+
+
+               Sludge Conditioning and Dispersion
+
+               The sludge (or precipitate) that is produced in the precipitation reactions must be
+               conditioned so it will stay well dispersed and will not adhere to the boiler
+               surfaces. This is accomplished by using special chemicals, called sludge
+               conditioners or dispersants. These chemicals are injected into the boiler water,
+               either separately or in mixture with the other treatment chemicals.
+
+               Modern sludge conditioners consist of synthetic polymers, the most common
+               being sulphonated and carboxylated polymers. A polymer is a substance that
+               contains large molecules, formed by the joining of several smaller molecules into
+               chain-like structures. The polymer contains an ionic, negative charge, which has
+               the ability to attract positively charged ions from the water.
+
+               When a polymeric dispersant is added to boiler water, it attracts the particles of
+               suspended sludge, due to a weak positive charge that exists on the surface of the
+               sludge. In this way the sludge particles are prevented from attracting to each
+               other to form larger particles and from attracting to the metal surfaces of the
+               boiler. This causes them to remain dispersed in the water and to then be
+               discharged through boiler blowdown.
+
+               Polymers also have the ability to condition the sludge by changing its structure in
+               such a way that is becomes more crystalline. This results in the sludge being
+               much less sticky and having much less ability to adhere to boiler surfaces.
+
+               A good chelate program uses a dispersant that is designed specifically for iron.
+               Also, since precipitation of scale-forming ions does not occur in a chelate
+               program, the suspended solids in the boiler are reduced. Therefore, the
+               polymers will be more effective in keeping iron and copper in suspension
+               because there is very little, if any, calcium and magnesium sludge being generated
+               and the polymer can concentrate more on other suspended solids, like the iron
+               and copper.
+                                              Chapter 10 • Internal Water Treatment for Boilers   353
+
+
+
+
+OBJECTIVE 2
+Explain the causes and effects of boiler and condensate return line
+corrosion; explain treatment methods for acidic, caustic, oxygen,
+and carbon dioxide corrosion, including sulphite, hydrazine and
+amine treatment.
+
+
+
+CAUSES AND EFFECTS OF BOILER SYSTEM CORROSION
+
+
+Corrosion is the loss of metal due to chemical interaction between the metal, the
+water and certain impurities in the water. More specifically, it is the loss of iron
+from the metal, which produces two undesirable effects.
+
+       •   It thins and weakens the boiler metal, often to the point where
+           internal pressure cannot be contained and rupture occurs.
+
+       •   It results in the re-deposition of the iron onto metal surfaces in
+           hotter areas of the boiler, which can result in restriction of heat
+           transfer and overheating of the boiler metal.
+
+Two Areas of Concern
+
+When speaking of corrosion in a boiler system it is necessary to consider two
+main areas:
+
+       •   The primary area of concern is inside the boiler itself where both of
+           the above effects can occur with disastrous consequences.
+
+       •   The second area of concern is the condensate system, which returns
+           condensate to the boiler as feedwater. Corrosion here not only
+           weakens the condensate piping, but also results in iron being
+           transported into the boiler where it can then be deposited as harmful
+           scale.
+
+There is one desirable corrosion activity in a boiler, which is the formation of a
+protective magnetite layer on the boiler surfaces.
+
+Boiler Magnetite Layer Formation
+
+There is a natural corrosion reaction that occurs between water and mild steel,
+even without the presence of other corrosion factors. On new, freshly cleaned or
+exposed boiler metal, this reaction takes iron from the metal and creates a very
+354   B1 •Third Class • SI Units
+
+
+
+               thin layer of magnetite, which becomes a protective layer against other
+               corrosion. The nature of the forming reaction allows this layer to reach a
+               maximum thickness of about 2.7 mm (.007 in.), at which point the water can no
+               longer react with the boiler metal. Since the magnetite layer is composed of iron,
+               however, it is itself susceptible to corrosion from other sources. The magnetite
+               layer is formed by the following reaction.
+
+                                   3Fe    +   4H20   →     Fe3O4     +      4H2
+
+                                   Iron       Water → Magnetite           Hydrogen
+
+               Four Proponents of Corrosion
+
+               There are four main proponents of corrosion in a boiler system. These include:
+
+                       1. Low boiler water pH (acid corrosion)
+
+                       2. High boiler water pH (caustic corrosion)
+
+                       3. Oxygen corrosion
+
+                       4. Carbon Dioxide corrosion
+
+               1. Low Boiler Water pH (Acidic Corrosion)
+
+               Boiler water is generally corrosive to metal when the pH is outside the range of
+               8.5 – 12.7. When the pH is less than 8.5 acidic corrosion can occur and this
+               corrosion is accelerated as the pH gets lower.
+
+               Low pH is commonly referred to as acidity. Acids are known to be very
+               corrosive to most materials, including metals. In a boiler, continuous operation at
+               low pH can result first in loss of the magnetite layer and then in a general
+               thinning of the metal and/or localized thinning in areas of high stress.
+
+               During normal operation, low pH may occur when the feedwater (particularly
+               the returning condensate) becomes contaminated with process substances of low
+               pH. Another cause may be improper operation of pretreatment demineralizers,
+               which use acid as a regenerant, allowing low pH water into the boiler.
+
+               Prevention of low pH is best achieved by carefully monitoring the pH of make-
+               up water and condensate returns to detect and correct any contamination. The
+               boiler water itself must also be monitored for pH. If other means of correction
+               are not effective and the pH level is persistently low or experiences a temporary
+               low excursion, a caustic solution may be injected to raise the pH. In some cases,
+               lower pressure boilers may require a continuous, controlled feed of caustic.
+                                                Chapter 10 • Internal Water Treatment for Boilers   355
+
+
+2. High Boiler Water pH (Caustic Corrosion)
+
+The opposite of acidity is alkalinity. A high boiler water alkalinity, above a pH of
+12.7, can be very corrosive to boiler metal. Since alkalinity is generally a result of
+caustic substances (that is, sodium hydroxide, NaOH) in the water, this type of
+corrosion is also called caustic corrosion. It takes the form of deep, irregular,
+localized gouges in the metal surface.
+
+In high-pressure boilers, caustic corrosion can occur in two main ways:
+
+        •   General (that is, wide-spread) corrosion may occur throughout the
+            boiler due to caustic entering with the treated water from a
+            demineralization system. A common contaminant from the
+            demineralizer process is sodium hydroxide (caustic).
+
+        •   A more frequent cause is the accumulation of caustic between scale
+            or iron deposits and the boiler surface. When boiler water, containing
+            caustic, flows into voids beneath the scale, it encounters high heat
+            and vaporizes into steam. The steam leaves the void and is replaced
+            by water and this continuous process results in a high concentration
+            of caustic beneath the scale. The caustic dissolves the magnetite layer.
+            With the protective layer gone, the boiler water reacts with the boiler
+            metal to restore the layer, taking iron from the metal to do so.
+
+(a)     Preventing Caustic Corrosion
+
+        In lower pressure boilers caustic corrosion is rare and can best be
+        prevented by a good scale prevention program, such as phosphate or
+        chelate, which eliminates the ability of the caustic to concentrate.
+
+        In more critical, high-pressure boilers, the most common internal
+        treatment, in addition to scale prevention, involves the use of a
+        phosphate program. There are three such programs, called coordinated
+        phosphate, congruent phosphate and equilibrium phosphate.
+
+        (i) Coordinated Phosphate Program
+
+            This program involves the injection of disodium phosphate, which
+            reacts with the caustic (NaOH) in the water to produce trisodium
+            phosphate and to simultaneously control the pH. The simple form of
+            this reaction is as follows.
+
+               Na2HPO4       +     NaOH       →     Na3PO4        +    H2O
+
+              disodium            sodium            trisodium         water
+              phosphate           hydroxide         phosphate
+356   B1 •Third Class • SI Units
+
+
+
+                           The key to this program is to keep the ratio of sodium to phosphate
+                           (that is, Na/PO4) in the boiler water at 3.0. This prevents the
+                           formation of free sodium hydroxide (NaOH) in the water.
+
+                       (ii) Congruent Phosphate Program
+
+                           This is an improvement over the coordinated phosphate program
+                           because it further reduces the risk of free caustic (NaOH) in the
+                           boiler water. In this program the Na/PO3 ratio is kept lower, at less
+                           than 2.6. The ratio is usually increased by adding caustic soda
+                           (sodium hydroxide, NaOH) or trisodium phosphate (Na3PO4) and
+                           the ratio is decreased by adding disodium phosphate.
+
+                           A serious problem that can occur with this program is the hideout of
+                           phosphate. In larger boilers with tube areas subjected to high heat,
+                           and perhaps reduced circulation, some of the phosphate may actually
+                           precipitate out of the boiler water and “hide out” on the tube
+                           surfaces. During load changes this precipitate may then go back into
+                           solution, causing confusion in the control of the phosphate program
+                           and causing spikes in NaOH. In effect the phosphate program has
+                           caused an opportunity for corrosion in some boilers.
+
+                           In both the coordinated and the congruent phosphate programs
+                           there is a tendency to inject more phosphate chemical into the boiler
+                           than is necessary, thus maintaining a residual amount that can be
+                           determined by testing. It is difficult to maintain steady conditions
+                           when boiler load changes.
+
+                       (iii) Equilibrium Phosphate Program:
+
+                           This program operates with a phosphate concentration at which the
+                           phosphate, the pH and the Na/PO4 ratio will remain stable even
+                           when the load on the boiler changes. It requires determination, by
+                           testing, of the “perfect” amount of phosphate to be injected to a
+                           particular boiler under operating conditions (no two boilers may be
+                           exactly alike). From this the optimum residuals of phosphate can be
+                           determined, at which the problems of phosphate hideout and excess
+                           NaOH will not occur, regardless of boiler load.
+
+               Note: The use of phosphate to control pH is not to be confused with the use of
+                     phosphate to control scale formation. In low pressure boilers the primary
+                     purpose of injecting phosphate is for scale control; in high pressure
+                     boilers that use demineralized water the primary purpose is pH control.
+                     They are two separate programs.
+                                              Chapter 10 • Internal Water Treatment for Boilers   357
+
+
+(b)    Caustic Embrittlement
+       Caustic embrittlement is a form of caustic corrosion. This form of
+       corrosion has become less common, with improvements in the control
+       of free caustic in boiler water. It occurs when the caustic in the water
+       accumulates at a boiler leak, in an area of high metal stress. The leak
+       creates a build-up of caustic, which reacts with the highly stressed metal,
+       changing the crystalline structure of the metal and making it brittle. In
+       this state the metal is severely weakened and unable to withstand the
+       pressure, often leading to sudden rupture or cracking.
+
+In order for embrittlement to occur, three conditions must exist:
+
+       •   a mechanism to concentrate the boiler water (such as a leak) must be
+           present
+       •   the boiler metal must be under high stress
+       •   the boiler water must have an embrittling characteristic (that is, a high
+           concentration of free sodium hydroxide)
+
+Embrittlement locations included rivets, tube sheets, any boiler part subject to
+stress and leakage, even external leaks such as gauge glasses and columns. The
+treatment to prevent embrittlement is to maintain water that is relatively free of
+caustic (NaOH), such as in a phosphate program. In low-pressure boilers,
+sodium nitrate may be injected to combat embrittlement.
+
+3.     Oxygen Corrosion
+When oxygen is present in hot water, even in very small concentrations, it is
+extremely corrosive to any surrounding metal. The maximum acceptable
+concentration of oxygen in boiler water is in the range of 5 to 7 ppb (parts per
+billion).
+In a boiler system, oxygen may be introduced through make-up water, through
+leakage into condensate return pumps, and leaking cooling or sealing water on
+transfer pumps. If the oxygen is allowed to get past the pretreatment deaeration
+equipment and reach the boiler, much of it will be released with the steam, but
+some of it will directly attack the boiler metal.
+
+The most vulnerable spots are the feedwater injection pipe, the steam drum
+(particularly at the water level), and the downcomers. If the boiler has an
+economizer, the majority of corrosion will usually occur in the economizer tubes,
+since this is the first area of exposure to increased temperature. Oxygen that gets
+through the boiler and exits with the steam then becomes very corrosive to the
+condensate system or anywhere that the steam condenses.
+
+Oxygen corrosion takes the form of small, but potentially deep pits in the metal.
+The pattern of pitting may be quite random, and can cover a very localized area
+or a wide area. In either case, oxygen pitting can progress very rapidly and result
+in rapid failure of the metal.
+358   B1 •Third Class • SI Units
+
+
+
+               The corrosion reactions are complex and electrochemical in nature. The reaction
+               involves the combination of oxygen with iron to produce iron oxides. This
+               chemical removal of iron from the boiler surface is oxygen corrosion.
+
+                                   Fe    +    ½ O2      +     H2O     →      Fe(OH)2
+
+                               Iron           oxygen          water        iron hydroxide
+
+               Preventing Oxygen Corrosion
+
+               Internal treatment for oxygen involves the addition of a chemical to the boiler
+               water, which reacts with the free oxygen and eliminates it from the water. The
+               chemical is added upstream of the boiler, usually in the storage area of the
+               deaerator or at the suction of the feedwater pumps. This allows protection of the
+               feedwater piping and the economizer.
+
+               The chemical most commonly used is sodium sulphite. It reacts with oxygen to
+               produce sodium sulphate, which can then be removed from the boiler by
+               blowdown. The basic chemical reaction is as follows:
+
+                                   2Na2SO3     +       O2      →      2Na2SO4
+
+                                   sodium            oxygen            sodium
+                                   sulphite                            sulphate
+
+               The sulphite is fed continuously to the feedwater in quantities sufficient to
+               maintain a specified residual of sulphite in the boiler water. Usually a sulphite
+               residual of 10-15 ppm is sufficient to handle any swings in the amount of oxygen
+               entering the boiler.
+
+               There are two disadvantages of the sodium suphite program:
+
+                       •   First is the formation of the sulphate, which increases the dissolved
+                           solids in the water. This necessitates additional boiler blowdown.
+
+                       •   Second, in boilers (over 6000 kPa) with a sulphite residual greater
+                           than 15 ppm, the sulphate can further break down into sulphur
+                           dioxide and hydrogen sulphide. These will carry over with the steam
+                           and contribute to condensate return line corrosion.
+
+               An alternate method of oxygen removal is the injection of chemicals, other
+               than sulphite, commonly referred to as oxygen scavengers. These are volatile
+               chemicals, which means they partially vaporize due to the heat. One advantage,
+               in addition to the chemical reaction in the boiler, the vaporized chemical carries
+               over with the steam and provides some corrosion protection for condensate
+               return lines. Another advantage is the oxygen scavenger does not add to the
+               dissolved solids in the boiler. One such chemical, although it is no longer
+                                                Chapter 10 • Internal Water Treatment for Boilers   359
+
+
+popular due to its toxic properties, is hydrazine. The following reaction occurs
+for hydrazine.
+
+                 N2H4         +      O2       →        H2O        +       N2
+
+               hydrazine           oxygen              water           nitrogen
+
+Hydrazine has largely been replaced with other organic scavengers, which work
+in similar ways and similar advantages.
+
+4.      Carbon Dioxide Corrosion
+
+Carbon dioxide is created inside a boiler when the carbonate and bicarbonate
+impurities in the water decompose and carry out with the steam as carbon
+dioxide. Inside the boiler itself the carbon dioxide is not a problem, but when the
+steam condenses in the external condensate system the CO2 combines with
+condensate to produce carbonic acid. The acid attacks metal in a generalized
+corrosion pattern, identified by grooves in the metal.
+
+Preventing Carbon Dioxide Corrosion
+
+There are two effective methods for preventing CO2 corrosion. Both involve the
+injection of volatile chemicals into the boiler water. The chemicals vaporize,
+carry out with the steam and then condense wherever the steam condenses. One
+group of chemicals acts to chemically neutralize the acidity of carbonic acid,
+while the other group creates a protective film on the surface of the metal.
+
+Neutralizing Amines are amine-based chemicals that have the ability to react
+with and neutralize acidity. The most common amines are morpholine,
+cyclohexylamine, diethylaminoethanol (DEAE) and dimethylpropanolamine
+(DMPA). The amount of chemical injected into the boiler water is usually
+adjusted to raise and maintain the pH of the returning condensate above 8.0
+(usually in a range of 8.0 - 9.0). This is an indication that sufficient neutralization
+is occurring.
+
+Neutralizing amines are not effective against oxygen corrosion (pitting) in return
+lines. Also, if boiler make-up water has a high ‘M’ alkalinity (carbonates and
+bicarbonates) the corresponding quantity of neutralizing amine that is required
+may be very expensive.
+
+Note: Ammonia is an alternative chemical for CO2 neutralization. However, its
+      use is restricted since it is corrosive to copper and zinc in condensate
+      systems.
+360   B1 •Third Class • SI Units
+
+
+
+               Filming Amines provide corrosion protection by establishing a continuous,
+               physical barrier between the metal and the corrosive condensate. This barrier
+               consists of a thin chemical film that bonds to the metal surface. Some common
+               filming amines include octadecylamine, hexadecylamine and dioctadecylamine.
+
+               Filming amines protect against oxygen corrosion as well as CO2 corrosion. They
+               can be injected at a fixed feed rate, independent of the amount of ‘M’ alkalinity in
+               the feedwater. Fixed feed rate makes a filming program generally less expensive
+               than a neutralizing program.
+
+               In practice, it is quite common to inject a combination of both neutralizing and
+               filming amines, thus affording dual protection against corrosion. This may be
+               two separate chemicals or a blend of amines into one chemical that has both
+               filming and neutralizing capabilities.
+                                               Chapter 10 • Internal Water Treatment for Boilers   361
+
+
+
+
+ OBJECTIVE 3
+Explain the mechanical and chemical causes, effects and types of
+carryover; explain methods of carryover control, including the use of
+antifoam and blowdown.
+
+
+
+
+WHAT IS CARRYOVER?
+
+
+Carryover can be defined as any solid, liquid or vaporous contaminants that leave
+the boiler with the steam. The steam carries these contaminants out of the boiler
+steam drum(s).
+
+The term steam purity is often used in reference to carryover, such that steam
+with high purity contains very little carryover. It is virtually impossible to obtain
+zero carryover (that is, 100% pure steam), but it must be minimized due to its
+harmful effects on boiler and external equipment.
+
+
+EFFECTS OF CARRYOVER
+
+When boiler water carries over with the steam it takes with it any dissolved or
+suspended solids, which are contained in it. When the water contacts heating
+surfaces or other surfaces in piping and equipment external to the boiler the
+solids will tend to deposit out of the water. This creates problems in several key
+areas, as follows:
+
+        • If the boiler has a superheater, the entrained water will be heated and
+          some of it will boil while passing through the superheater. Solids will
+          deposit from the water onto the superheater tubes and a scale will
+          form that restricts heat transfer. The tubes may overheat, be
+          weakened and may eventually rupture. Corrosion activity may also
+          develop under the scale, causing metal loss and eventual tube failure.
+
+        •   Steam turbine blades will become fouled as solids in the water
+            deposit on them. Silica is particularly harmful as it forms a very hard
+            deposit on turbine blades. Water may cause erosion of turbine blades.
+            This will result in turbine imbalance and loss of efficiency and
+            capacity. Deposits may also affect the operation of governor and stop
+            valves.
+
+        •   Large slugs of water may cause thermal shock on piping and
+            equipment, with subsequent damage.
+362   B1 •Third Class • SI Units
+
+
+
+                       •   Loss of production may occur due to downtime for carryover repairs.
+
+
+               CAUSES OF CARRYOVER
+
+               The causes of carryover can be divided into two broad categories, namely
+               mechanical and chemical.
+
+                   Mechanical Causes include the following:
+
+                           •   Poorly designed steam drum internals, with inefficient
+                               steam/water separation components and/or insufficient steam
+                               space to allow for adequate separation time.
+
+                           •   Operating with an excessively high water level, so that steam
+                               space and separation time are reduced.
+
+                           •   Operating at higher than design steam rates so that steam
+                               production and velocities are increased.
+
+                           •   Priming, is a sudden slug of water entrained with the steam, due
+                               to a sudden, drastic increase in the firing rate of a boiler. The
+                               increase causes the boiler water level to swell and the steam flow
+                               to increase. The combined effect “lifts” slugs of water out with
+                               the steam. Drum separators are not designed for such slugs.
+
+                           •   Misting, is a fog-like mist caused by tiny water particles being
+                               thrown off by the water as steam bubbles burst on the surface.
+
+               Chemical Cause is primarily due to one thing:
+
+                       •   Foaming, which is a condition characterized by the formation of
+                           bubbles (ie. foam or froth) on the surface of the boiler water. The
+                           foam is lighter than water and is easily carried by the steam, through
+                           the separators and scrubbers, out of the boiler.
+
+                           Boiler water conditions that contribute to foaming include the
+                           presence of highly organic substances and the presence of a high
+                           concentration of dissolved and suspended solids. The organic
+                           substances, such as oil, combine with the alkalinity in the boiler water
+                           to produce a soap-like substance. The solids strengthen the steam
+                           bubbles at the surface of the water, preventing them from bursting,
+                           and causing them to accumulate as foam. Besides contributing to
+                           carryover, this foam can cause inaccurate indication of boiler water
+                           level.
+                                              Chapter 10 • Internal Water Treatment for Boilers   363
+
+
+
+PREVENTION OF CARRYOVER
+
+
+Mechanical carryover can be prevented by careful boiler design and by
+operating the boiler within the design parameters for water level and firing rates.
+Large and sudden swings in boiler load should be avoided. Careful inspection
+and maintenance of steam separation equipment must be undertaken during
+boiler overhauls.
+
+Chemical carryover can be prevented, or minimized, in three main ways:
+
+       •   Eliminate all sources of oil and other high organics that might
+           contaminate the feedwater. Oil is almost impossible to correct once it
+           enters the boiler, so the best control is in the pretreatment system.
+
+       •   Inject antifoam agent into the boiler water. These chemicals do not
+           eliminate the cause of the foam, but they act upon the foam itself to
+           weaken the bubble film and cause the bubbles to burst more easily.
+           Some antifoam agents cause fewer, but larger, steam bubbles to form
+           and these larger bubbles collapse readily on the surface of the water.
+           Antifoam agents are not generally used unless foaming is a chronic,
+           repeating problem. Also, some phosphate programs tend to stabilize
+           foam, thus requiring an antifoam agent to counteract this
+           stabilization.
+
+       •   Use blowdown to control the concentration of solids in the boiler
+           water. This involves removing concentrated boiler water so that the
+           accumulation of solids cannot reach a level that contributes to
+           carryover. Solids include those that are brought into the boiler by the
+           feedwater and those that are produced as a result of scale-preventing
+           and corrosion-preventing chemical reactions (ie. phosphate, chelate
+           and sulphite reactions).
+
+       •   Continuous blowdown removes a continuous flow of highly
+           concentrated (with dissolved solids) water from the steam drum,
+           while intermittent blowdown removes suspended solids by regular,
+           manual blowdown of water from the mud drum and/or lower water
+           headers.
+
+       •   The amount of blowdown is usually determined by taking regular
+           tests of the solids concentration and then adjusting blowdown to
+           keep the concentration within a specified range, or below a specified
+           maximum. Although each location will have its own specific
+           guidelines, an example of standard guidelines for the maximum solids
+           in a boiler, to help prevent carryover, are given in Table 1. Note that,
+           as operating pressure increases, the tendency to carryover increases
+           so the dissolved solids will be less.
+      364      B1 •Third Class • SI Units
+
+
+
+TABLE 1                                 Operating Pressure (kPa)     Max. Boiler Water
+                                                                   Conductance (μmhos)
+Sample Maximum
+Solids Guidelines                                  0-2000                 3500
+                                                2000-3000                 3000
+                                                3000-4000                 2500
+                                                4000-5000                 2000
+                                                5000-6000                 1500
+                                                6000-7000                 1000
+                                               7000-10000                  150
+                                            10000-14000 +                  100
+                                                Chapter 10 • Internal Water Treatment for Boilers   365
+
+
+
+
+ OBJECTIVE 4
+Describe the design and explain the operation of simple, heat
+recovery, and automatic blowdown systems.
+
+
+
+
+IMPORTANCE OF EFFICIENT BLOWDOWN
+
+
+Efficient control of boiler blowdown is an important objective in the operation
+of most boilers. Since very hot water is discharged from the boiler and this water
+contains significant quantities of heat, a failure to reduce the heat loss results in a
+reduction in operating efficiency.
+
+This is particularly true for continuous blowdown, where water and heat are
+being removed continuously, 24 hours per day. Although the instantaneous flow
+may be relatively small in comparison to intermittent (manual) blowdown, the
+total loss over a 24 hour period will be significantly higher. Efficiency can be
+maximized if the amount of blowdown can be reduced and if heat can be
+recovered from the blowdown water.
+
+
+SIMPLE BLOWDOWN SYSTEM
+
+A simple blowdown system involves control that is totally reliant on the
+operator. Both the continuous and manual blowdowns are set by the operator
+and all heat in the blowdown water is lost from the system.
+
+Fig. 1 shows a simple system. In this system, the manual and continuous
+blowdown lines discharge into a common blowdown tank. The pressure of the
+water drops to almost atmospheric in the tank and part of the water flashes into
+steam. The steam vents to atmosphere, while the water drains to sewer, thus
+releasing all the heat into the environment.
+Control of the continuous blowdown flow, is manually adjusted by the operator.
+Once or twice a day, depending on the results of conductivity tests, the operator
+will adjust the opening of a valve on the continuous blowdown line. If
+conductivity (that is, dissolved solids) are high, the operator opens the valve
+further to increase blowdown. If conductivity is low, the valve is closed more to
+reduce blowdown. The problem with this system is the ease by which the
+conductivity limits can be overshot, particularly if feedwater conditions change
+and boiler solids fluctuate. It is very easy to have excessive blowdown, which is
+very inefficient.
+     366     B1 •Third Class • SI Units
+
+
+
+FIGURE 1
+Simple Blowdown
+System
+
+
+
+
+                      Another problem with wide fluctuations in blowdown rates and conductivity
+                      levels is the effect on internal treatment chemical programs. Erratic solids levels
+                      in the boiler result in erratic residuals of phosphate, sulphite, and so on, which
+                      leads to confusion over the amounts of chemicals that should be added on a
+                      daily basis.
+
+
+                      HEAT RECOVERY BLOWDOWN SYSTEM
+
+
+                      A significant improvement in efficiency can be accomplished by recovering heat
+                      from the blowdown water and from its flash steam. Fig. 2 shows such an
+                      arrangement.
+
+                      In this system the continuous blowdown line, still with an operator-adjusted flow
+                      valve, is directed into a flash tank. The flashed steam is removed from the top
+                      and sent back to the deaerator, thus reducing the amount of make-up steam that
+                      is required from the steam system into the deaerator. The blowdown water from
+                      the flash tank is drained, via a level control, through a heat exchanger and then to
+                      sewer. Condensate, returning to the deaerator, passes through the heat
+                      exchanger where it absorbs heat from the blowdown water, thus cooling the
+                      blowdown considerably.
+
+                      In some cases, the manual blowdown may also be directed through the flash
+                      tank. However, because manual blowdown is short-duration and high-flow, it is
+                      usually directed through a normal blowdown tank.
+                                             Chapter 10 • Internal Water Treatment for Boilers      367
+
+
+
+                                                                                         FIGURE 2
+                                                                                         Heat Recovery
+                                                                                         Blowdown System
+
+
+
+
+AUTOMATIC BLOWDOWN SYSTEM
+
+
+The adjustment of continuous blowdown can be taken out of the operators’
+hands and controlled automatically. This provides for a very steady concentration
+of dissolved solids, even if feedwater quality changes during the day. It makes
+internal treatment programs much easier to control and, when combined with
+heat recovery, is far the most efficient blowdown system.
+
+Fig. 3 shows the main components of an automatic blowdown system.
+     368     B1 •Third Class • SI Units
+
+
+
+FIGURE 3
+Automatic Blowdown
+System
+
+
+
+
+                      The continuous blowdown line is fitted with a modulating control valve. A
+                      sample of boiler water is continuously drawn off, upstream of the control valve,
+                      and is sent through a sample cooler. It then enters a measuring cell where the
+                      conductivity of the water is continuously detected and the result transmitted to a
+                      conductivity controller.
+
+                      The controller may be mounted locally or in the control room. In either case, an
+                      operator enters the desired conductivity as the setpoint for the controller. The
+                      controller continuously compares the cell reading to the setpoint and makes an
+                      adjustment to the position of the automatic blowdown valve, if required. For
+                      example, if the setpoint is 3000 μmhos and the cell indicates 2800 μmhos, the
+                      controller will close the valve further, reducing blowdown flow.
+
+                      This system, if well maintained, results in a very steady conductivity reading.
+                                                Chapter 10 • Internal Water Treatment for Boilers   369
+
+
+
+
+ OBJECTIVE 5
+Explain, in general terms, the sampling and testing strategies for
+boiler internal conditions; describe typical sampling and automatic
+monitoring equipment.
+
+
+
+INTRODUCTION
+
+
+This objective is not intended to create water chemists out of power engineers. It
+does not attempt to cover every testing and monitoring strategy in existence,
+since the huge variety of boilers and treatment programs available would make
+that task immense.
+
+Also, to a non-chemist, the complexity of many of the chemical concepts and
+reactions can be overwhelming, and in most cases is beyond the knowledge level
+required to perform daily operational duties. The objective does attempt to give
+an overview of the more common approaches to sampling and testing, so that
+the operator charged with performing some of these duties will have a basic
+understanding of their purpose and function.
+
+        An operator must become totally familiar, through in-company training, with the
+        specific testing programs and procedures at his/her place of employment.
+
+Units of Measure for Water Testing and Analysis
+
+The measurement of a water sample and the results of the test are generally
+indicated in metric units. For example, a test may require that a very specific
+amount (for example, 100 millilitres, mL) of the boiler water that is being tested
+be added to a dish (crucible). If the correct amount is not tested, then the results
+will be inaccurate. The test may also require that a titration take place, in which a
+certain titration chemical is added to the measured sample. The amount of
+chemical used from the burette to reach the final endpoint of the test is read
+from the burette scale, which is also indicated in millilitres.
+
+Parts per Million (ppm)
+
+One common expression of the amount of a certain, tested substance within a
+sample of water is parts per million, or ppm. When a test is conducted,
+multiplication factors are generally applied to the result and the result can be
+expressed as ppm.
+370   B1 •Third Class • SI Units
+
+
+
+               For example, the sulphite content in a boiler sample might be found, by testing,
+               to be 5.0 ppm. This simply means that in every one million parts of water, there
+               are five parts of sulphite. That is, in every 1 000 000 kilograms of water there are
+               5 kilograms of sulphite.
+
+               Note: To avoid extremely small numbers when reporting results for some
+                     substances, it is often more convenient to use smaller units. For example,
+                     oxygen in water is usually expressed in parts per billion, or ppb. 1.0 ppb =
+                     0.001 ppm.
+
+               Milligrams per Litre (mg/L)
+
+               This unit, mg/L, is even more common than ppm, having largely replaced ppm
+               as the recognized reporting unit for water analysis. In fact, there is a direct
+               relationship between ppm and mg/L. That is:
+
+                                      ppm × solution density = mg/L
+
+               Since the solution we are dealing with is water, and since the density of water is
+               generally taken as 1.0, it can be realized that, for water only, test results may be
+               interchangeably expressed, as:
+                                                 ppm = mg/L
+
+               Note: parts per billion, ppb = micrograms/L = μg/L
+
+
+               GUIDELINES FOR MONITORING AND TESTING OF
+               BOILER WATER
+
+               The nature of the raw water, the type of pretreatment, the operating pressures
+               and designs of the boilers, and the condition of the returning condensate are
+               typical factors that will determine the type of internal treatment that is required.
+               However, regardless of the specific programs in place, there are general
+               guidelines that should be applied for effective monitoring, testing and control of
+               any treatment program. These include, but may not be limited to:
+
+                       •   identified, critical points in the boiler and system from which samples
+                           must be taken and tested
+                       •   a time schedule for each of the required samples and tests
+                       •   a clear, detailed procedure and interpretation for each test
+                       •   established acceptable limits, or targets, for each tested parameter
+                       •   comparison of test results against the acceptable limits or targets
+                       •   guidelines/instructions to maintain each tested parameter within its
+                           acceptable range or target, including actions to be taken if a
+                           parameter is outside of its range or target
+                                              Chapter 10 • Internal Water Treatment for Boilers   371
+
+
+
+       •   schedules and procedures for injection of control chemicals
+       •   acceptable training for those charged with daily monitoring and
+           control of the treatment
+       •   a regular reporting procedure of results
+       •   forecasting steam production and corresponding make-up
+           requirements
+       •   emergency troubleshooting procedures for severe excursions (for
+           example, pH very low)
+
+
+TYPICALLY MONITORED PARAMETERS
+
+
+The following descriptions are given for the more common internal treatment
+parameters which are tested, either on a daily basis or on a more-frequent
+schedule. The exact details of each test are avoided, but a general overview of the
+test, its purpose, interpretation and control are given.
+
+Phosphate
+Phosphate, in its various forms, can be a complex chemical component in boiler
+water and can be measured in a number of ways. The most common method,
+used on a daily or shift basis by a power plant operator is a method that
+determines the ortho-phosphate residual in the water, as explained in Objective
+1. A slight residual of phosphate is maintained in the boiler water to ensure that
+any calcium and/or magnesium hardness can be reacted with.
+
+Regardless of the type of phosphate program being used (ie. coordinated,
+congruent, or equilibrium) the general approach is to maintain a residual that is
+appropriate to the particular program, by testing for the residual on a regular
+basis and adjusting the feed of phosphate chemical to remain within the
+phosphate range.
+
+Phosphate test results are expressed in mg/L or in ppm. The acceptable residual
+may vary from as low as 2.0 mg/L (for the more complex equilibrium program)
+to 20 or 30 mg/L (for the coordinated program). In any case, the operator will
+have specific guidelines to follow and will be expected to keep the phosphate
+reading within a desired range (for example, between 20 and 30 ppm).
+
+The ortho-phosphate test, performed by the operator, involves mixing a
+measured amount of filtered boiler water, in a tube, with specific amounts of
+reagents (one being molybdate). The water will turn a blue color, with the depth
+of color corresponding to the amount of phosphate in the water. The tube color
+is then compared against standard colored tubes, which are each marked to
+represent a specific mg/L or ppm of phosphate.
+
+More sophisticated and complete determination of all phosphate components
+can be made, in lab conditions, using a spectrophotometer.
+372   B1 •Third Class • SI Units
+
+
+
+               Sulphite
+
+               When sodium sulphite is used to remove dissolved oxygen from boiler water, it
+               is fed to the water on a continuous basis and a residual of sulphite is maintained
+               in the boiler water. The feed point for sulphite is usually into the deaerator or
+               between the deaerator and the boiler (quite often at the suction of the feedwater
+               pumps), since this allows protection of the feedwater lines and the economizer.
+               The sulphite test result is given in mg/L, and a typical sulphite residual will be in
+               the 10-20 mg/L range.
+
+               The sulphite test requires a fresh sample of boiler water, which has had as little
+               contact with air as possible and is cooled to room temperature. Phenolphthalein
+               indicator is added to the water, turning it red. Then sulphite indicator is added
+               until the water becomes clear, indicating an acceptable pH. Finally the sample is
+               titrated with potassium iodide-iodate solution until a faint permanent blue color
+               appears. The millilitres of titrant used are multiplied by a factor to give a sulphite
+               residual in mg/L.
+
+               Alkalinity
+
+               As discussed in Objective 2, alkalinity in boiler water is due to the presence of
+               carbonate, bicarbonate and hydroxide ions. Excessively high boiler water
+               alkalinity can lead to the release of corrosive carbon dioxide into the steam and
+               condensate, cause steam contamination, caustic corrosion, and embrittlement. At
+               the same time, excessively low alkalinity will not protect against acid corrosion
+               (low pH) and will not assist in the precipitation of scale-forming salts from the
+               water, as intended.
+
+               Complete alkalinity chemistry is somewhat complicated, but the operator should
+               at least be aware of three alkalinity tests and their significance. The results of all
+               alkalinity tests are given in mg/L as CaCO3.
+
+                   P Alkalinity:     The “P” stands for Phenolphthalein, which is a titrating
+                                     indicator that changes color at a pH of 8.3 and is used to
+                                     indicate ½ of the carbonates plus all hydroxides in the
+                                     water.
+
+                   M Alkalinity:     The “M” stands for Methyl, which is a titration indicator
+                                     that changes color at a pH of 4.3 and is used to indicate the
+                                     TOTAL amount of alkalinity (ie. carbonates + hydroxides
+                                     + bicarbonates) in the water.
+
+                   OH Alkalinity: The “OH” stands for Hydroxide and is a calculated
+                                  alkalinity, based on the P and M tests. It is found from the
+                                  calculation “2P – M = OH”, giving only the amount of
+                                  hydroxide alkalinity in the water. This is often referred to as
+                                  the caustic alkalinity.
+                                               Chapter 10 • Internal Water Treatment for Boilers   373
+
+
+Generally, the total (M) alkalinity is the reading used for control. The operator
+will have a range, within which the M Alkalinity must be kept. Since a phosphate
+program also affects the alkalinity, it may be necessary to adjust the feed of
+phosphate, or caustic soda may be added, or in extreme cases, boiler blowdown
+may be used to reduce the alkalinity. The acceptable limits of total alkalinity in
+boilers, is a function of operating pressure, with the limit decreasing as pressure
+increases. For example, limits range from <350 mg/L for boilers operating at 0-2
+MPa (0-300 psi) to <100 mg/L for boilers operating at 7-10 MPa (900-1000 psi).
+
+The alkalinity test requires adding phenolphthalein indicator to a boiler sample,
+which turns the sample red, and titrating with sulphuric acid until the sample
+becomes clear. This is the endpoint for P alkalinity. Then add methyl orange to
+the same sample, which turns the sample yellow, and continue titrating with
+sulphuric acid until the sample turns red. This is the end point for M alkalinity.
+
+Total Dissolved Solids, Specific Conductance, Conductivity
+
+The dissolved solids in boiler water must be kept below certain limits, as
+explained in Objective 3, primarily to prevent carryover from the boiler. The
+concentration of dissolved solids increases when the water boils and leaves the
+solids behind.
+
+Water that contains dissolved solids will conduct electricity. The amount of
+electricity that can be conducted will be directly related to the amount of solids.
+The ability of water to conduct an electric current is called its conductivity.
+When the exact amount can be measured for a particular sample, it is referred to
+as the specific conductance, and these two terms are often used
+interchangeably. If the opportunity is presented for a small electric current to
+pass through a water sample, then the amount of current that actually passes
+through will be a measure of the specific conductance, and therefore an
+indication of the total dissolved solids in the water.
+
+The units of specific conductance are micro-mhos per cm (μ mhos / cm). The
+equivalent SI unit is micro-siemens (μ S/cm). An approximate relationship
+between the specific conductance and the actual total dissolved solids (TDS) in
+the water is:
+
+        1.0 μmho/cm of conductivity = 0.9 mg/L of dissolved solids
+
+In practice, the specific conductance (or total dissolved solids) of the boiler water
+is monitored on a regular basis and the results are used to adjust the continuous
+blowdown. The conductivity must be maintained within a specified range for
+each boiler (see Objective 3).
+
+To perform the conductivity test, a measured amount of filtered boiler water is
+placed in a flask and then a probe from a conductivity meter is placed into the
+water. The meter passes a current between electrodes in the probe and then
+374   B1 •Third Class • SI Units
+
+
+
+               measures and indicates the current on a display that is calibrated to read in
+               μmhos. Alternatively, some meters have a dish built into the meter, into which
+               the sample is poured, thus eliminating the probe. Also, some meters may be
+               calibrated to indicate the total dissolved solids directly as mg/L.
+
+               pH Measurement
+
+               pH is a measure of the relative acidity or alkalinity of boiler water. It’s value as a
+               monitoring parameter is largely as a back-up when alkalinity is used for control.
+               Normally, with a phosphate program in place, the alkalinity and pH fall into line.
+               However, since control of corrosion, plus the effectiveness of scale-reducing
+               reactions are so pH dependent, regular pH tests are often prescribed. The
+               acceptable pH ranges for boilers up to 6 MPa (900 psi) is 7.5 – 10.0, and for
+               higher pressure the range is 9.0 – 9.6. While alkalinity testing is prominent on
+               boiler water, pH testing is very important in feedwater and condensate return
+               lines.
+
+               A pH test uses a special pH meter, with a probe and electronic circuitry that
+               displays a direct pH readout. Calibration of the meter is first required, using a
+               neutral buffer liquid. Remember: the pH reading has no units. A pH of 7.0 is
+               neutral, a pH of less than 7.0 is acidic, and a ph of greater than 7.0 is alkaline
+               (caustic).
+
+               Chloride
+
+               Calcium chloride, magnesium chloride, sodium chloride, and iron chloride often
+               exist in boiler water. However, these compounds do not precipitate out of the
+               water. That is, they remain in solution and are, in effect, harmless except that
+               they increase the dissolved solids. This means that there is a relationship between
+               the chlorides in the boiler feedwater and the chlorides in the internal boiler water
+               that can always be measured. In cases where the chloride concentration is high
+               enough, this relationship can be used to determine and control the amount of
+               blowdown required from the boiler, as follows:
+
+                        chloride in feedwater
+                                                = % blowdown
+                       chloride in boiler water
+
+               The chloride test involves titration. A sample of boiler water is added to a flask
+               and phenolphthalein indicator is added, turning the sample red. Sulphuric acid is
+               added until the sample turns clear, indicating a pH of 8.3. Then potassium
+               chromate is added to the sample, followed by titration with silver nitrate until the
+               sample turns a rusty color. This is the end point, from which the chloride is
+               calculated, in mg/L.
+                                                Chapter 10 • Internal Water Treatment for Boilers   375
+
+
+
+Iron
+
+Occasional testing for iron in the boiler water is an important monitoring
+parameter. By taking iron tests at different locations in the system it is possible to
+determine the source of the iron, whether it is due to the water supply or to
+corrosion within the system. That corrosion may be occurring inside the boiler
+itself, or in the feedwater or condensate systems that supply the boiler. Iron that
+is present in the feedwater or condensate may end up precipitating on the boiler
+surfaces as hard iron scale. So, the monitoring of iron is important in the control
+of scale and corrosion.
+
+The iron test is performed by a lab tech., since it requires special equipment. A
+sample of boiler water has an iron reagent added to it, developing an orange
+color if iron is present. The sample is placed in a spectrophotometer where the
+absorbancy of the sample is measured. The reading is transferred to a calculation,
+which gives the iron content in μg/L or ppb.
+
+Dissolved Oxygen
+
+This test is done occasionally, usually as a check on the efficiency of deaeration
+equipment, to determine the amount of dissolved oxygen that may be getting
+into the boiler. Methods range from titration, for concentrations in mg/L
+amounts, to very specialize instruments, such as on-line analyzers for amounts
+measured in micrograms/litre. These tests are generally done by lab techs or by
+consultants.
+
+Steam Purity
+
+Steam purity refers to the amount of solids that are carried over with the steam,
+from the boiler into the external steam header and ultimately into steam users,
+such as steam turbines. Determination and minimization of impurities in steam is
+important to the integrity of superheaters and downstream equipment. Deposits
+left on superheaters cause them to overheat and possibly rupture. Deposits left
+on turbine blades cause loss of efficiency and even severe damage due to
+unbalancing of blades.
+
+Tests may be done occasionally to determine the effectiveness of carryover
+prevention efforts. The general procedure is to collect and condense a sample of
+steam taken from the outlet of the boiler, upstream of the superheater. The
+sample is subjected to various testing techniques to determine the solids content,
+often down to parts per billion. The procedures range from a relatively simple
+conductivity (specific conductance) test, to sodium tracer (in which the sodium
+in the steam is compared to the sodium in the boiler water) and anion analyzer
+tests (using chromatography). Such procedures are beyond the scope of the
+operator, due to the equipment and accuracy involved, and are performed by a
+lab tech or a consultant.
+376   B1 •Third Class • SI Units
+
+
+
+               Sampling
+
+               Obtaining a boiler water sample requires care to ensure accurate results. In most
+               cases the sample is run through a cooler to reduce it to ambient temperature.
+               Most tests require the lower temperature for accuracy. Sample bottles must be
+               well rinsed and flushed with the new sample to avoid interference from previous
+               samples. A sample line must be run for several minutes before a sample is taken,
+               to avoid contamination from sitting idle.
+
+               In many plants, the sample lines from each location are run into a testing lab, or
+               close proximity to, and the samples are kept flowing slowly at all times. This
+               ensures the sample is current. Sample coolers are placed in the lines between the
+               source and the lab.
+
+               AUTOMATIC MONITORING
+
+
+               In more sophisticated installations, particularly with higher pressure, higher
+               capacity boilers where the internal treatment is so critical, there may be automatic
+               analyzers for some of the crucial parameters. These provide continuous readings
+               to a central location, including computer control systems, and relieve the testing
+               responsibility from the operator, although occasional manual checks may be
+               required. Some of these analyzers may even be tied into control loops, such as an
+               automatic blowdown system. Examples of automatic monitors include:
+
+                       •   specific conductance meters            •   pH meters
+                       •   corrosion rate analyzers               •   dissolved oxygen analyzers
+                       •   hardness analyzers                     •   turbidity analyzers
+                       •   fouling and corrosion monitors
+                                             Chapter 10 • Internal Water Treatment for Boilers      377
+
+
+
+
+OBJECTIVE 6
+Describe typical chemical feed systems, including pot feeders,
+continuous feed with day tanks, and continuous feed with pump
+tanks.
+
+
+
+
+SHOT AND POT FEEDERS
+
+
+This method of chemical feed is described briefly, only because it may still be
+used in a few older and smaller systems. Even most older installations have
+upgraded from this method, due to the difficulty in maintaining steady,
+consistent chemical residuals and to the discontinuation of older forms of
+chemical.
+
+Shot feeding involves the injection of chemicals over a relatively short period of
+time. Using a shot feeder assembly, usually in the form of a closed pot attached
+to the feedwater line, the chemical is transported into the boiler by exposure to
+the feedwater. The rate at which the chemical enters is somewhat controllable.
+Two common arrangements are illustrated in Fig. 4.
+                                                                                         FIGURE 4
+                                                                                         Typical Chemical Pot
+                                                                                         Feeders
+378   B1 •Third Class • SI Units
+
+
+
+               In the closed bypass feeder, the chemicals, in solid briquette form, are placed
+               inside the pot and then feedwater flow is directed through the pot, dissolving the
+               chemical and carrying it to the boiler. The rate of injection can be crudely
+               controlled using the regulating valve on the feedwater line. This restricts flow,
+               forcing more flow through the pot as desired.
+
+               The closed gravity feeder would be used more for liquid chemicals. The
+               chemicals are poured into the pot and then the regulating outlet valve will
+               determine how fast the chemicals feed, by gravity, into the feedwater line.
+
+
+               CONTINUOUS FEED SYSTEM (USING DAY TANKS)
+
+
+               Probably 95% of boilers in operation today are supplied with chemicals by a
+               continuous feed system. This involves feeding the chemicals to the boiler system
+               at the most efficient injection points and at a steady and continuous rate.
+               Advantages of continuous feed include:
+
+                       •   greater flexibility in controlling residuals and less chance of losing
+                           positive residuals, thus less chance of scale and corrosion
+
+                       •   a reduction in large swings in residuals and boiler solids, making
+                           blowdown control much easier and improving overall efficiencies
+
+                       •   safer handling of chemicals
+
+               Fig. 5 shows an example of a typical continuous feed system, using day tanks
+               for each chemical. The tanks are usually stainless steel, rubber lined or made of
+               special plastic or fiberglass materials.
+
+               The chemicals, in either powder or liquid form, are added to their respective day
+               tanks by the operator. The remainder of the tank is then filled with water. A
+               mixer on each tank is used to ensure a complete and consistent mixture is
+               achieved. Each tank has one or two dedicated pumps, complete with pressure
+               gauges, isolating valves and check valves.
+                                                Chapter 10 • Internal Water Treatment for Boilers      379
+
+
+
+                                                                                            FIGURE 5
+                                                                                            Continuous Feed
+                                                                                            System with Day Tanks
+
+
+
+
+With this system, it is normal practice, with each tank, to mix one batch of
+chemical per day (hence the term “day tank”), attempting to maintain a constant
+concentration of chemical in the tank. The pump can then be adjusted to deliver
+the correct flow required to keep the corresponding boiler residual within its
+control range.
+
+One disadvantage of this system is the difficulty in maintaining a consistent
+concentration in each tank. For example, if a residual is high and the operator
+adjusts the pump flow downwards, the tank will not draw down as much during
+that day. Then, if the same amount of chemical is added to the tank, the
+concentration will become stronger. If pump flow is not reduced, the pump will
+deliver more chemical to the boiler and residual may rise too high. This type of
+residual-cycling scenario is common and creates confusion between chemical
+addition and pump flow, particularly when several different operators are
+involved.
+
+One method of reducing this confusion is to prepare chemical batches using a
+table of tank level vs. chemical addition. In effect, the higher the level in the tank,
+the less chemical would be added to it. In this way the chemical concentration
+remains more consistent and the pump flow has more direct effect on the boiler
+residual.
+      380     B1 •Third Class • SI Units
+
+
+
+
+                       CONTINUOUS FEED SYSTEM (USING PUMP TANKS)
+
+
+                       An improvement on the day tank system is shown in Fig. 6. In this arrangement,
+                       each chemical is pumped to its required location in pure form, not diluted with
+                       water.
+FIGURE 6
+Continuous Feed with
+Pump Tanks
+
+
+
+
+                       Each chemical is kept in a stainless steel pump tank from which the pump takes
+                       direct suction. A gauge glass on the pump tank allows the operator to ensure
+                       there is always a level in the tank and to initiate refilling the tank, when necessary,
+                       from a supply tank.
+
+                       Depending on the complexity of the steam system being served, each tank has at
+                       least two pumps. Residual control is much improved, since the operator need
+                       only adjust the pump flow, without also being concerned about chemical
+                       concentration.
+
+                       Chemical Pumps
+
+                       The two most common designs of chemical feed pumps are the reciprocating,
+                       plunger-type and the electronic impulse-type. They both allow for fine control
+                       of chemical flow.
+                                              Chapter 10 • Internal Water Treatment for Boilers   381
+
+
+Plunger pumps consist of one or more reciprocating plungers, driven by an
+electric motor through an adjustable control box, with the ability to change the
+length of the pump stroke. An adjustment knob on the pump control box has a
+graduated scale that allows the operator to set the stroke up or down to vary the
+amount of chemical delivered. Increasing the stroke increases the flow.
+
+Because plunger pumps are positive displacement, they are useful at all pressures,
+but especially when injecting chemical directly into a boiler (such as phosphate,
+sludge dispersant and chelate pumps). The operator will normally have a table of
+“flow vs. stroke settings” for reference when making adjustments.
+
+Electronic impulse pumps use a moving diaphragm to push the chemical into
+the feed line. They are limited to low discharge pressures, so are useful only
+when chemicals are pumped into the deaerator or into low-pressure steam and
+condensate piping.
+
+Impulse pumps can be adjusted for both speed and length of stroke. While their
+capacities are lower, their flow regulation is finer. A table of “flow vs stroke vs
+speed” can be used when making adjustments.
+

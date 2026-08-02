@@ -1,0 +1,261 @@
+                                                                 4th Class • Book/Part B1
+
+                                                        CHAPTER 68
+
+                     Heat Engines, Prime Movers &
+                                the Simple Engine
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Discuss the terms used in describing the conversion of heat into mechanical energy and
+    to describe one such device for accomplishing this, the simple steam engine.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+    1. Define and distinguish between the terms “heat engine” and “prime mover”.
+
+    2. Describe the construction and operation of a simple steam engine.
+
+
+
+
+                                                                                             3
+                            Unit 16 • Chapter 68 • Heat Engines, Prime Movers & the Simple Steam Engine
+4
+
+
+    INTRODUCTION
+    A Power Engineer works with many types of energy transfer systems. These systems are designed to take a
+    natural, and available, source of energy at one location and deliver it to another location as useful energy. If
+    the distance is large, the energy may have to be transformed into intermediate forms along the way.
+    The following example will illustrate this process. Suppose we have a supply of natural gas as our energy
+    source and some distance away we wish to drive a large pump. There are a number of ways this can be done.
+    Figure 1 shows a few of the more likely possibilities.
+    Figure 1          Energy Transfer
+
+
+
+
+    In (a), the gas energy is converted to thermal (steam) energy in the boiler and transferred to the turbine,
+    which converts the thermal energy into mechanical energy at the pump. In (b) the turbine drives an alterna-
+    tor, changing the thermal energy first to mechanical and then electrical energy. The motor finally converts
+    the electrical energy into mechanical energy for the pump. In (c) the gas is burned directly in an engine,
+    changing into thermal (hot gas) energy in the cylinder and then into mechanical energy at the pump shaft.
+    Process (d) is similar to (b) in that an intermediate conversion to electrical energy is made.
+    There are many variations for the above process. Each system may have its advantages in certain applica-
+    tions. Deciding which system is best depends on many factors such as environmental concerns, type and
+    cost of fuel, transmission distance, equipment cost, manpower and repair costs. All of these relate to system
+    eﬃciency.
+    In order to compare such systems we need some terms of reference. This chapter will introduce some of
+    these terms, provide an introductory survey of the major types of systems and devices used, and take a brief
+    look at one type of device used to provide mechanical power from steam, the steam engine.
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 16 • Chapter 68 • Heat Engines, Prime Movers & the Simple Steam Engine                                       5
+
+
+
+  O BJECTIVE 1
+    Define and distinguish between the terms “heat engine” and “prime mover”.
+
+
+
+The term “heat engine” sounds as if it refers to a single device. Actually, a heat engine can be a single de-
+vice, a system, or a cycle of operations. The operating cycle uses a working fluid to convert thermal energy
+to mechanical energy by heating the fluid and then allowing it to expand under controlled conditions. For
+example, a gasoline engine is a heat engine. The actual device is the engine itself; the cycle of operations
+is called the Otto cycle (named after its inventor);; and the working fluid is a mixture of air and combustion
+gases. By comparison, an entire steam plant is also a single heat engine. In this case there are a number of
+devices: the boiler, turbine, condenser, feedwater pump, and deaerator. The working fluid is water/steam,
+and the process is called the Rankine cycle. All of this equipment, together with the fluid and cycle, forms
+one big heat engine.
+The term “prime mover” has a slightly diﬀerent meaning. A prime mover is a single device which, either by
+itself or as part of an overall heat engine, converts a natural source of energy into mechanical motion. In the
+above two examples, the gas engine is both a heat engine and a prime mover, whereas a steam turbine in
+the steam plant is a prime mover, but not (by itself) a heat engine.
+Examples of heat engines are: spark ignition engines, compression ignition (Diesel) engines, gas turbines, jet
+engines, and steam plants producing power. Examples of prime movers include the spark and compression
+ignition engines, gas turbines, jet engines, and in addition, steam turbines, steam engines, hydraulic (water)
+turbines, and wind turbines (windmills). Note that electric motors are not generally considered to be prime
+movers, since they are neither part of a heat engine nor do they convert a natural source of energy.
+
+Energy Sources
+Although there are a number of potential energy sources, we currently use only a few for the large-scale pro-
+duction of power. These are: solid, liquid and gaseous carbon-based fuels, waterpower and nuclear energy.
+These sources suit diﬀerent types of heat engines and prime movers. One reason that steam plants are so
+widely used, despite their size and complexity, is because they are able to burn solid fuels such as coal and
+wood. In addition, their cycle of operations has the highest overall eﬃciency. Internal combustion engines,
+on the other hand, are generally restricted to using liquid or gaseous fuels.
+The specific advantages and disadvantages of these devices will be covered in more detail in their respective
+chapters.
+
+
+STEAM ENGINES
+Historically, steam engines were the most important and widely used prime movers. Throughout the
+20th century, however, they have steadily lost ground to steam turbines, combustion engines, and electric
+motors. Today we rarely see a steam engine in service. Nevertheless, they still find use in a few specialized
+applications, as follows:
+     • When slow rotational speed, without the use of reduction gearing, is required. Motors, turbines and
+       combustion engines are essentially high-speed devices.
+     • When reversal of rotational direction, without the use of gearing, is required.
+     • For driving reciprocating pumps. The piston and cylinder design of steam engines has been well
+       suited to the simple and rugged construction of these pumps.
+     • Perhaps most importantly, restored steam engines are in wide use in vintage locomotives,
+       steamships, tractors and even powerplant museums. Surprisingly, there are over 1000 vintage steam
+       engines still in use in Canada today.
+
+
+
+
+                                           Fourth Class • Part B1
+                           Unit 16 • Chapter 68 • Heat Engines, Prime Movers & the Simple Steam Engine
+6
+
+
+
+      O BJECTIVE 2
+        Describe the construction and operation of a simple steam engine.
+
+
+
+
+    CONSTRUCTION
+    Figure 2 shows sectional elevations of a simple steam engine. It is a single cylinder, double-acting, vertical
+    engine with a D-slide valve and a throttling governor.
+    Figure 2          Sectional Elevation of a Vertical Engine
+
+
+
+
+    Steam from the main steam pipe is admitted by the throttle valve (not shown) to the steam-chest. The slide
+    valve (labelled “Valve” in the figure) controls the steam admission and exhaust to and from the engine cyl-
+    inder.
+    The slide valve has a reciprocating motion timed to match the motion of the piston and imparted by the valve
+    gear. The valve gear consists of the eccentric, the eccentric rod, and the valve rod.
+    Steam is admitted above the piston to give a downward thrust and then below the piston to give an upward
+    thrust. In each case the steam supply is cut oﬀ when the piston has made only part of its stroke. This may be
+    1/4 to 1/3, depending upon the engine load. The steam then in the cylinder maintains a thrust on the piston
+    by expanding throughout the remainder of the stroke. Finally, the slide valve opens a passage to the exhaust
+    and allows the steam on this side of the piston to escape in preparation for the return stroke under the action
+    of live steam on the other side of the piston.
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 16 • Chapter 68 • Heat Engines, Prime Movers & the Simple Steam Engine                                        7
+
+
+The principle of cutting oﬀ the steam supply and allowing that in the cylinder to expand is termed “expan-
+sive” use of the steam and results in economical operation. Very few steam engines continue steam admis-
+sion throughout the whole stroke. This will only be the case where reliability of operation is most important
+and economy is not a consideration.
+Figure 3(a) shows an engine cylinder in section with piston and steam valve shown. Figure 3(b) illustrates an
+eccentric sheave; reference to Figure 2 will show its position on the engine.
+Figure 3             Engine Cylinder
+
+
+
+
+      (a) Piston & Slide Valve                      (b) Eccentric
+
+
+The eccentric is a disc fixed on the crankshaft in such a way that the center of the disc is “eccentric” or “out
+of center” with the center of the shaft. The disc is termed the sheave of the eccentric, and is made in halves,
+the halves being secured by bolts and split cotter pins as shown. The band surrounding the sheave is called
+the strap. The sheave rotates inside the strap in the same way as the crank-pin rotates in the connecting rod
+head. The eccentric rod is attached to the strap, and the slide valve receives a reciprocating motion from it,
+similar to that received by the piston from the crank pin, but on a reduced scale.
+As the valve moves endwise on the valve seat steam is allowed to flow through passages called steam ports
+into or out of the cylinder. When the piston has steam at boiler pressure on one side it is open to a lower
+pressure on the other side and the diﬀerence between these pressures causes it to move along the cylinder,
+transmitting its force through the piston rod, the connecting rod and the crank pin to the crankshaft.
+The reciprocating motion of the piston is changed to a rotary motion at the crankshaft by a crank pin shrunk
+into a crank disc into which the end of the crankshaft is also shrunk.
+The crosshead takes the angular push or pull of the connecting rod against the piston rod during the greater
+part of the revolution when these rods are not “in line”; the valve rod guide fulfills the same function in the
+case of the valve spindle and eccentric rod.
+Whenever motion causes surfaces to slide or rub against each other there is friction and wear. Lubricators
+are provided at all such places to feed oil between the sliding surfaces and reduce the friction and wear to
+the lowest possible amount.
+Steam must not be allowed to leak past the piston rod and valve rod where they pass out of the cylinder
+and valve box. A packing box filled with flexible packing is provided at each of these places. The packing is
+squeezed tightly into the box around the rod by a gland that is held in place by a covering nut, or studs and
+nuts in the cylinder body.
+Drain cocks (valves) are fitted into the lowest part of the cylinder and valve box for the removal of any water
+caused by condensation of steam.
+In most engines the admission of steam is stopped before the end of the stroke and allowed to do work by
+expanding during the latter part. Thus there is a greater force on the piston at the beginning of the stroke
+than at the end of the stroke, which causes the piston to move faster at the beginning than at the end of the
+stroke.
+While a governor is provided to take care of changes of speed due to changes of load over several revolu-
+tions, a flywheel can be fitted to dampen or even-out these changes of speed caused by varying steam
+pressure and also to carry the engine over the dead center when no work is being done by the piston. The
+flywheel does this because considerable force is necessary to start it in motion or to stop it, also to increase
+or decrease its speed if it is already in motion.
+The frame of the engines serves to hold the parts together in their relative positions and also provides a
+means of securing the engine solidly on its foundation.
+
+                                           Fourth Class • Part B1
+                           Unit 16 • Chapter 68 • Heat Engines, Prime Movers & the Simple Steam Engine
+8
+
+    Figure 4 shows a sectional view of a small vertical single cylinder, double-acting steam engine, with a piston
+    type steam valve and an inertia governor in the flywheel.
+
+    Figure 4          Automatic Inertia Governor on Flywheel
+
+
+
+
+                                              Fourth Class • Part B1
+Unit 16 • Chapter 68 • Heat Engines, Prime Movers & the Simple Steam Engine   9
+
+
+Figure 5 shows a duplex reciprocating pump, driven by a steam engine.
+Figure 5         Horizontal Duplex Pump Cross-Section
+
+
+
+
+                            (Courtesy of Worthington Corporation)
+
+
+
+
+                                         Fourth Class • Part B1
+                            Unit 16 • Chapter 68 • Heat Engines, Prime Movers & the Simple Steam Engine
+10
+
+
+     STEAM ENGINES OPERATION
+     Starting a Steam Engine
+         1. Ensure that no tools have been left around the engine where they may cause damage, and that
+            flywheels, pulleys, armatures and other moving parts are clear and free of debris.
+         2. Check the steam chest and cylinder drains to be sure they are open to clear all water from the steam
+            chest and cylinder.
+         3. Open the separator drain on the steam line to empty it of water, or, if the steam separator drain is
+            fitted with a trap, see that the trap is operating properly.
+          4. When water ceases to flow through the drain valves, open the stop valve slightly (cracking the valve)
+             until steam blows freely through the drains. Some steam will be condensed in the steam line and
+             cylinder at first and more water will flow through the drains, after the valve is cracked.
+         5. Never open a steam valve suddenly or any water present in the steam line will be driven violently
+            along the pipes, causing water hammer which may result in the fracture of pipes or fittings.
+
+     Inspection While Engine is Running
+     At regular intervals make a tour of inspection of all engines, pumps and machines. Examine all lubricators to
+     see that they are filled and feeding properly and feel around all bearings to see if any are heating above the
+     ordinary running temperature. This inspection should be made, every half hour, or more often if an engine is
+     heavily loaded, or is known to have certain bearings that have a tendency to “heat up” rapidly.
+     Know the sound of your engine or engines so that any change in the noise made by the engine running will
+     give warning that something is wrong. The ability to detect any change of sound, however slight, will often
+     lead to the detection and remedy of minor troubles that might assume serious proportions if allowed to
+     continue without being adjusted or repaired.
+
+
+
+
+                                               Fourth Class • Part B1
+

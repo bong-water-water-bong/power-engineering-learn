@@ -1,0 +1,1112 @@
+Part B2                           CHAPTER 5
+
+    Gas Turbine Auxiliaries
+            and Operation
+
+
+    Here is what you will be able to do when you complete each objective:
+
+       1. Describe the types of bearings used in a gas turbine and explain the
+          components, operation, protective devices and routine maintenance of
+          a typical lube oil system.
+
+       2. Describe and explain the operation and routine maintenance of a typical
+          fuel gas supply system for a gas turbine.
+
+       3. Describe and explain the operation and routine maintenance of a typical
+          fuel oil supply system for a gas turbine.
+
+       4. Explain the control of NOX from a gas turbine and describe the purpose
+          and operation of water/steam injection and dry low NOX systems.
+
+       5. Explain the purpose, location and operation of the gas turbine starting
+          motor and turning gear.
+
+       6. Describe the compressor intake and the turbine exhaust components.
+
+       7. Describe the preparation and complete start-up sequence for a gas
+          turbine.
+
+       8. Describe the shutdown sequence and procedure for a gas turbine.
+
+       9. Explain the purpose and describe typical on-line and off-line waterwash
+          procedures for gas turbine blades.
+
+                                                                    153
+                                         Chapter 5 • Gas Turbine Auxiliaries and Operation   155
+
+
+
+ OBJECTIVE 1
+Describe the types of bearings used in a gas turbine and explain the
+components, operation, protective devices and routine maintenance
+of a typical lube oil system.
+
+
+
+LUBE OIL SYSTEMS
+
+
+Almost all gas turbines have a lube oil system that lubricates the bearings that
+support the rotor or rotors. Aero-derivative gas turbines normally use antifriction
+bearings which require only a small lube oil system. Heavy-duty gas turbines use
+radial bearings that necessitate a larger lube oil system. Microturbines are an
+exception and, because of their small size, are able to operate with air bearings
+that do not require a lube oil system.
+
+Gas turbine installations may have more than one lube oil system. These are the
+major configurations:
+
+       •   Some heavy-duty gas turbines, such as those manufactured by Solar
+           Turbines, have a single integrated lube oil system that serves the gas
+           turbine, power turbine, gearbox and driven equipment (compressor
+           or generator)
+
+       •   Other heavy-duty gas turbines have a lube oil system for the gas
+           turbine and power turbine but incorporate a separate lube oil system
+           for the load device
+
+       •   Most aero-derivatives require separate lube oil systems for the engine
+           and for the power turbine and load
+
+All lube oil systems provide two basic functions:
+
+       •   Lubricate sliding surfaces in the bearings
+
+       •   Cool the bearings; especially those located close to the combustion
+           and turbine sections of the gas turbine
+
+All oil systems consist of these basic components:
+
+       •   An oil reservoir to ensure an adequate supply of oil
+
+       •   Filters to ensure the oil is clean
+      156       B2 •Third Class • SI Units
+
+
+
+                                   •   Pumps to provide pressure
+
+                                   •   Coolers to ensure oil temperatures are kept within operating limits
+
+                                   •   Protective, monitoring and control devices
+
+
+
+                           BEARINGS
+
+
+                           Gas turbines use two different types of bearings:
+
+                                   •   Antifriction (roller and/or ball) bearings which are common in aero-
+                                       derivative gas turbines because rotors are light enough
+
+                                   •   Radial (journal or tilt-pad) bearings for heavy-duty gas turbines that
+                                       have heavier rotors
+
+                           Fig. 1 illustrates an antifriction (roller) bearing. It features a special squeeze film
+                           to dampen the bearing and increase its life. This engine also uses ball bearings for
+                           thrust.
+
+FIGURE 1
+Rolls Royce
+Antifriction Bearing
+(Courtesy of Rolls-Royce
+plc)
+
+
+
+
+                           The antifriction bearing has two shafts (rotors) and uses a total of five bearings –
+                           two thrust (ball) bearings and three radial loads (roller) bearings.
+
+                           Heavy-duty gas turbines require bearings, which can take higher loads. Although
+                           standard journal bearings have been used in the past, the most common type of
+                           radial bearing used today is the tilt-pad bearing. Fig. 2 shows a bearing which has
+                           five tilting pads on individual pivot pins. A tilt-pad thrust bearing can be seen in
+                                        Chapter 5 • Gas Turbine Auxiliaries and Operation        157
+
+
+Fig. 3. On a typical dual-shaft heavy-duty gas turbine, bearings will be located on
+the front end of the compressor, at the end of the compressor, before the
+turbine and after the power turbine. Thrust bearings will be positioned at the
+front end of the compressor and next to the power turbine bearings (one for
+each shaft).
+                                                                                      FIGURE 2
+                                                                                      Typical Radial Tilt-Pad
+                                                                                      Bearing
+                                                                                      (Solar Turbines)
+
+
+
+
+                                                                                      FIGURE 3
+                                                                                      Typical Tilt-Pad Thrust
+                                                                                      Bearing
+                                                                                      (Solar Turbines)
+       158           B2 •Third Class • SI Units
+
+
+
+                              Aero-Derivative Gas Turbine Lube Oil System
+                              Fig. 4 shows a typical lube oil system for an aero-derivative gas turbine used for
+                              power generation. It lubricates the bearings of both turbine sections – the
+                              compressor turbine and the power turbine. The lubrication of the load (driven)
+                              equipment is handled by a separate system.
+                              This oil system is divided into two sections: a supply system and a scavenge
+                              system. The scavenge system returns the oil from the bearings to the supply and
+                              treating equipment. All piping, fittings and reservoir are Type 304 Stainless Steel
+                              to prevent corrosion. The system uses synthetic oil suitable for high
+                              temperatures.
+                              The oil reservoir contains approximately 500 litres in a 568 litre tank. Protection
+                              devices are fitted against low oil level and low oil temperature. A thermostatically
+                              controlled heater is included and ensures a minimum temperature is maintained
+                              while the unit is not operating, to facilitate easy starting.
+                              A positive displacement pump driven by an auxiliary gearbox on the engine
+                              provides the required pressure to the bearings. After the pump, the oil is filtered
+                              by a duplex, full flow filter that allows filter changeout while running. The oil
+                              supply is protected by high oil temperature, low oil pressure and high filter
+                              differential pressure switches.
+
+FIGURE 4
+Typical Lube Oil
+System
+(General Electric)
+                                       Chapter 5 • Gas Turbine Auxiliaries and Operation       159
+
+
+The oil flows through the bearings and accumulates in the bearing sumps. The
+oil temperature is measured at each scavenge line in case of bearing problems.
+
+Chip detectors are often located in the sumps to detect metal particles from the
+bearings. If a bearing becomes damaged, metal particles will become entrained in
+the oil. The chip detector is basically a magnet that attracts these metallic
+particles and detects when they accumulate on the magnet. Upon alarm, the
+detector is removed and inspected to diagnose the type and extent of bearing
+damage.
+
+Scavenge pumps, also driven by the auxiliary gearbox of the turbine, provide the
+pressure for the oil to flow through another set of filters and then through
+duplex, water-cooled coolers that are thermostatically controlled. The oil then
+flows back to the reservoir.
+
+Heavy-Duty Gas Turbine Lube Oil System
+
+The lube oil system shown in Fig. 5 is typical for a heavy-duty gas turbine with
+one integrated oil system for the gas turbine, gearbox and driven equipment.
+                                                                                    FIGURE 5
+                                                                                    Lube Oil System for a
+                                                                                    Typical Gas Turbine
+160   B2 •Third Class • SI Units
+
+
+
+               The oil reservoir is much larger than for aero-derivative gas turbines. It normally
+               contains mineral oil, which does not have as high a temperature capability as
+               synthetic oil, but is more economic. Generally, oil temperatures are not as high in
+               heavy-duty gas turbines since the oil flow is greater. Oil heating may be supplied
+               if required.
+
+               Oil pressure is supplied during normal operation by a main lube oil pump driven
+               from the accessory drive mounted on the front of the compressor shaft. Prior to
+               startup and on shutdown, oil pressure is supplied by a motor driven pre/post
+               lube oil pump. This pump runs for a period of time after shutdown to cool and
+               lubricate the bearings and prevent damage. A third pump using another source of
+               energy (for example a direct current motor supplied by batteries) is available as
+               backup in case of power loss or pre/post lube oil pump failure.
+
+               The oil is cleaned with duplex filters that allow filter replacement during
+               operation. There is a differential pressure alarm and pressure gauge. The oil is
+               then cooled prior to entering the bearings by either an air or water cooler. At the
+               lube oil header, there is protection against high oil temperature and low oil
+               pressure.
+
+               The oil drains back into the oil reservoir using gravity. The oil temperature is also
+               normally measured in the drains to monitor bearing health.
+
+               Hydraulic System
+
+               A hydraulic pump is sometimes provided after the main lube oil pump to supply
+               high pressure oil for the actuation of the main turbine instrumentation for
+               controlling speed and load. The location of the connection for this point is
+               shown in Fig. 5 by an asterisk (*), located just after a filter branching off of the
+               main lube oil line, immediately downstream of the main lube pump. The
+               hydraulic system is typically the medium through which the turbine speed sensor
+               sends its signal to the speed control valve that modulates the fuel flow to the
+               turbine, as well as to the variable inlet and stator vanes, and bleed valves.
+
+               Oil System Maintenance
+
+               Oil systems are relatively maintenance free and automatic protection is usually
+               provided against common problems. Maintenance consists of:
+
+                       •   Checking for oil leaks (usually daily)
+
+                       •   Monitoring oil pressures and temperatures (usually daily)
+
+                       •   Checking chip detectors when they alarm
+                                       Chapter 5 • Gas Turbine Auxiliaries and Operation   161
+
+
+
+       •   Topping up the oil reservoir or secondary lube oil tank. Often the
+           reservoir is kept filled by a second supply tank with an automatic
+           slow fill valve and level control.
+
+       •   Changing oil filters when the differential pressure alarms
+
+       •   Cleaning the cooler externally
+
+       •   Taking oil samples regularly for analysis and replacing oil when
+           required
+
+       •   Calibrating instrumentation and testing protective devices
+
+System temperatures and pressures, and the status of pumps, filters and coolers,
+are usually monitored and displayed on computer screens. This type of interface
+may also be used to start or stop the lubrication and hydraulic system pumps.
+       162           B2 •Third Class • SI Units
+
+
+
+
+                              OBJECTIVE 2
+                              Describe and explain the operation and routine maintenance of a
+                              typical fuel gas supply system for a gas turbine.
+
+
+
+
+                              NATURAL GAS FUEL
+
+
+                              Natural gas is the best fuel for gas turbines since it promotes the most efficient
+                              combustion and produces the lowest environmental emissions. Engine life is also
+                              the longest with clean natural gas. It has to be within a specified range of heating
+                              values and be free of liquid contaminants. Natural gas is often heated to ensure
+                              no liquids are present. If fuel with a low energy value is used, special fuel nozzles
+                              and combustors have to be installed and the fuel gas system has to be adapted
+                              because of the corresponding requirement for higher flow rates.
+
+
+                              FUEL GAS SYSTEM
+
+
+                              The fuel gas system shown in Fig. 6 is typical for most gas turbines.
+
+FIGURE 6
+Typical Fuel Gas
+System
+(General Electric)
+                                        Chapter 5 • Gas Turbine Auxiliaries and Operation         163
+
+
+A fuel gas compressor is shown in case extra compression is required to boost a
+low pressure fuel source. The pressure of the fuel gas has to be higher than the
+compressed air delivered to the combustion section. A pressure regulator and
+relief valve are also installed to ensure steady fuel pressures at the combustor.
+Low and high pressure switches protect against over or under pressure
+conditions.
+
+A fuel filter is then installed to ensure contaminants do not enter the fuel system.
+Some systems also have a heat exchanger to remove liquids and increase fuel
+temperature to required levels.
+
+A fuel gas flow meter is installed to enable the determination of fuel
+consumption but is otherwise not needed for fuel control.
+
+The fuel flow rate is measured and controlled by the fuel metering valve which is
+the most important component of the fuel gas system. It ensures that the right
+amount of fuel is provided for the operating conditions. It is precisely controlled
+to ensure that the maximum turbine temperature is not exceeded. It is an
+essential component of the startup and shutdown sequence. The rate at which
+the fuel valve is opened or closed is also limited to prevent temperature increases
+that might damage the turbine. Additional shutoff valves are provided for
+emergency purposes.
+
+Fig 7 shows a typical fuel valve. They are normally electrically controlled with
+hydraulic actuation but electrically actuated valves are starting to become
+common.
+
+                                                                                       FIGURE 7
+                                                                                       Typical Fuel Gas
+                                                                                       Metering Valve
+                                                                                       (General Electric)
+
+
+
+
+ROUTINE MAINTENANCE
+
+
+Fuel gas systems are relatively maintenance free and automatic protection is
+usually provided against common problems. Maintenance consists of:
+
+       •   Checking for fuel gas leaks (usually daily)
+      164       B2 •Third Class • SI Units
+
+
+
+                                  •   Monitoring pressures and temperatures (usually daily)
+
+                                  •   Changing fuel filters at the required differential pressure
+
+                                  •   Calibrating instrumentation and testing protective devices
+
+                           Fig. 8 shows a typical computer control system display used for monitoring a fuel
+                           system. Since the unit is stopped, the valves are in the closed position except for
+                           the vent valves. The 310 valve is a pressure regulator, the 20F12 valve is the main
+                           shutoff valve and the 65BA valve is the fuel metering valve.
+FIGURE 8
+Monitoring Screen for
+the Fuel Gas Control
+System
+(Courtesy of Rolls-Royce
+plc)
+                                        Chapter 5 • Gas Turbine Auxiliaries and Operation   165
+
+
+
+ OBJECTIVE 3
+Describe and explain the operation and routine maintenance of a
+typical fuel oil supply system for a gas turbine.
+
+
+
+
+LIQUID FUELS
+
+
+The gas turbine can operate on a wide range of liquid fuels including:
+
+       •   Distillates, such as kerosene, for which no fuel treatment is required
+
+       •   Blended heavy distillates and low ash crudes, which require some
+           treatment
+
+       •   Residuals and heavy ash crudes that require considerable cleaning and
+           treatment
+
+The life of the gas turbine (in terms of time between maintenance actions and
+overhauls) is reduced as the quality of the fuel decreases. Maintenance costs
+increase as well.
+
+
+FUEL OIL SYSTEM
+
+
+A typical fuel oil system is shown in Fig. 9. The system starts with a fuel storage
+tank and fuel treatment.
+       166           B2 •Third Class • SI Units
+
+
+
+FIGURE 9
+Typical Liquid Fuel
+System
+(General Electric)
+
+
+
+
+                              Treatment varies with the type of fuel and may include centrifuges, filters, de-
+                              watering and chemical treatment. Chemicals that are especially harmful to the
+                              turbine section are sodium, potassium and vanadium since they cause rapid
+                              corrosion.
+
+                              The cleaned and treated oil is then filtered and pumped to the gas turbine where
+                              it is filtered once more. There is a main metering valve with a primary and
+                              secondary shutoff valve. At the fuel metering valve, there is an overflow for
+                              unused fuel back to the fuel tank. Drains are provided on the fuel manifolds.
+
+                              Protective instrumentation is installed for filter differential pressure and low
+                              pressure.
+
+                              Dual Fuel Systems
+
+                              Some gas turbine installations feature dual fuel capability so that the operator can
+                              switch to a less expensive fuel or as a backup. An example of a dual fuel system
+                              is shown in Fig. 10. Liquid fuel is shown entering at the top left of the system,
+                              and fuel gas at the lower right. The electronic control unit in the centre of the
+                              system selects which metering and control system (liquid or gas) will be in
+                              operation, and therefore which fuel will be sent to the burners. A special fuel
+                              nozzle is required and the control system is more complex to manage the two
+                              types of fuels and to accommodate the switchover between them. With some
+                              systems, a mixture of gaseous and liquid fuels can be burned simultaneously.
+                                        Chapter 5 • Gas Turbine Auxiliaries and Operation      167
+
+
+
+                                                                                     FIGURE 10
+                                                                                     Typical Dual Fuel
+                                                                                     System
+                                                                                     (Courtesy of Rolls-Royce
+                                                                                     plc)
+
+
+
+
+ROUTINE MAINTENANCE
+
+
+Fuel oil systems are relatively maintenance free and automatic protection is
+usually provided against common problems. If specialized fuel treatment is
+required (for example when waste products are being used as fuel sources) more
+maintenance is generally required.
+
+Maintenance consists of:
+
+       •   Checking for fuel oil leaks (usually daily)
+
+       •   Monitoring pressures and temperatures (usually daily)
+
+       •   Cleaning centrifuges and other treatment components and
+           replenishing chemicals
+
+       •   Changing fuel filters at the required differential pressure
+
+       •   Calibrating instrumentation and testing protective devices.
+     168      B2 •Third Class • SI Units
+
+
+
+
+                       OBJECTIVE 4
+                       Explain the control of NOX from a gas turbine and describe the
+                       purpose and operation of water/steam injection and dry low NOX
+                       systems.
+
+
+
+
+                       NOX EMISSIONS
+
+
+                       NOX refers to a family of compounds – NO and NO2. They are formed during
+                       combustion from the reaction of the oxygen and nitrogen naturally occurring in
+                       the air, and are partially responsible for creating acid rain. As can be seen in Fig.
+                       11, the rate of NOX formation decreases exponentially as the temperature
+                       decreases. The main way to decrease NOX is to decrease the fuel to air ratio and
+                       operate with a lean fuel mixture. However, a decrease in combustion temperature
+                       also increases the undesirable formation of CO (carbon monoxide) so a balance
+                       has to be achieved.
+
+FIGURE 11
+Dependence of NOX on
+Combustion
+Temperature
+
+
+
+
+                       WATER OR STEAM INJECTION SYSTEMS
+
+
+                       Water or steam injection reduces NOX by dropping the combustion temperature,
+                       which drastically reduces the formation of NOX. Either steam or water can be
+                       used depending on what is most easily available. Cleanliness and purity of the
+                       water or steam is of paramount importance to prevent corrosion of hot section
+                       components.
+                                       Chapter 5 • Gas Turbine Auxiliaries and Operation   169
+
+
+The water or steam can be injected into the combustion section through the fuel
+nozzles or can be premixed with liquid fuels in a separate manifold.
+
+Aside from increased corrosion, the main disadvantage of water or steam
+injection is that, as more water or steam is injected to further reduce NOX, the
+thermal efficiency is reduced because of the energy transferred to the water or
+steam. There is also an increase in combustion activity and pulsation, which
+reduces the life of hot section components. There is, however, an increase in
+power output that is important to some users.
+
+The practical limit for NOX emissions achievable with water or steam injection is
+25 ppm for natural gas and 42 ppm for liquid fuels.
+
+
+DRY LOW NOX COMBUSTION SYSTEMS
+
+The standard scrubbing method for limiting NOX is now mostly being replaced
+by dry low NOX (DLN for dry low NOX or DLE for dry low NOX emission)
+technology, which is able to achieve the lower levels now required. The standard
+maximum level for NOX in many locations is now 25 ppm and some gas turbines
+are now able to reach levels of 9 ppm.
+
+Dry low NOX combustion systems operate on the principle of lean premixed
+combustion. Air and fuel are premixed to the proper lean proportion and then
+combusted at lower temperatures. This requires an increase in combustion area.
+Fig. 12 shows a DLE configuration. Instead of single fuel nozzles, a triple
+annulus arrangement is used. They are staged over the operation of the gas
+turbine so that only one is used at low speeds; another one is activated at
+medium load and the third one is added at maximum speeds. The extensive
+solenoid arrangement required to make this work can be seen in Fig. 12.
+
+Other manufacturers use variations on this approach but the basic principles are
+the same. In all cases, fuel control becomes more complicated to enable low
+NOX to be achieved over the entire operating envelope. Some vendors are also
+supplying retrofit options for existing equipment.
+
+Catalytic systems, either during combustion or after a combined cycle exhaust
+heat exchanger, offer future possibilities for very low levels of emissions.
+However, they are still in the research and development stages and will not be
+commercially viable for some time to come.
+       170           B2 •Third Class • SI Units
+
+
+
+FIGURE 12
+Fuel Manifold and
+Solenoids for Low NOX
+Combustors
+(General Electric)
+                                       Chapter 5 • Gas Turbine Auxiliaries and Operation   171
+
+
+
+ OBJECTIVE 5
+Explain the purpose, location and operation of the gas turbine
+starting motor and turning gear.
+
+
+
+
+STARTING SYSTEMS
+
+
+Gas turbines must have a source of power (other than the compressor or load
+turbines) to provide the initial compression needed for ignition. This power
+source is used to rotate the large mass of the compressor, and bring it up to the
+speed necessary to supply combustion air to the combustor. The starting system
+engages the compressor shaft at the beginning of the start-up. Once ignition has
+been obtained, this system is disengaged from the compressor shaft. A variety of
+devices can be used to provide the initial rotation of the main compressor,
+including:
+
+       •   pneumatic starters using compressed air or gas
+       •   electric motors
+       •   small diesel engines
+       •   steam turbine expanders
+Of these, pneumatic starters and electric motors are the most common.
+
+Pneumatic Starters
+High pressure air or gas can be expanded in a small turbine (called a starter
+motor) to drive the main gas turbine compressor up to ignition conditions. This
+is a particularly convenient system in remote gas pipeline applications (where the
+gas turbine itself is used to drive large transmission compressors). The high
+pressure pipeline gas is used as the starting gas supply.
+Fig. 13 and 14 illustrate a pneumatic starter system. In this case a dual starter
+configuration is used. The user has the option of using air or gas depending on
+the most convenient source. The exhaust of the starter motor is normally vented
+to the atmosphere. The starter transmits power to the front end of the gas
+turbine rotor by means of an overrunning clutch. The shutoff valve is also
+pneumatically operated.
+      172      B2 •Third Class • SI Units
+
+
+
+FIGURE 13
+Pneumatic Starter
+System Diagram
+
+
+
+
+FIGURE 14
+Pneumatic Starter
+Installation
+                                        Chapter 5 • Gas Turbine Auxiliaries and Operation       173
+
+
+
+Electric Starters
+
+Electric starters consist of an ac motor and a variable frequency drive as shown
+in Fig. 15 and 16, but otherwise operate in the same fashion as a pneumatic
+starter. The variable frequency drive enables the motor speed to be controlled
+while still maintaining motor efficiency.
+                                                                                      FIGURE 15
+                                                                                      Electric Starter
+                                                                                      Diagram
+
+
+
+
+                                                                                      FIGURE 16
+                                                                                      Electric Starter
+                                                                                      Installation
+
+
+
+
+TURNING GEAR
+
+
+On larger gas turbines, especially of the heavy-duty type, the rotors are quite
+heavy and they develop a sag or bow when they cool down after shutdown. If a
+rotor becomes bowed, the rotor may lock and prevent startup or it may result in
+high vibration until the bow slowly disappears.
+
+To prevent this, a special turning motor is provided to slowly turn the shaft for a
+number of hours after shutdown. This is sometimes a hydraulic ratchet or a slow
+turning electric motor. The motor and the turbine shaft have corresponding
+gears. The turning motor gear can be engaged or disengaged (normal turbine
+operation) with the shaft. A similar type of device is used on large steam
+turbines for their warm-up and cool-down periods.
+174   B2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 6
+               Describe the compressor intake and the turbine exhaust
+               components.
+
+
+
+
+               AIR INTAKE SYSTEM
+
+
+               The air intake system ensures that clean air is provided to the gas turbine. To
+               achieve this, air filters are installed in the intake to filter the air. The type of air
+               intake system is dependent on the environmental conditions encountered at the
+               gas turbine location. Special challenges are posed when a gas turbine is installed
+               on an offshore platform, close to the ocean, in a desert or dusty location, or in an
+               arctic environment. The intake system becomes more complicated if intake
+               cooling (to increase power at high ambient temperatures) is required, or if icing
+               conditions may occur.
+
+               A typical intake system is shown in Fig. 17. Note that in this design, the air intake
+               is positioned above the enclosure both to save space and to place the intake in a
+               higher position where the air may be cleaner. The intake is designed to allow the
+               installation of intake cooling and/or anti-icing. The first stage of filtration is a
+               stainless steel screen to prevent entry of major debris. The main filtration is
+               achieved by a series of cylindrical filters mounted inside the air intake.
+                                       Chapter 5 • Gas Turbine Auxiliaries and Operation       175
+
+
+
+                                                                                    FIGURE 17
+                                                                                    Typical Air Intake
+                                                                                    System
+                                                                                    (General Electric)
+
+
+
+
+In the past, many filter systems were based on inertial filtering which consisted
+of a series of vanes that deflected the air to separate the contaminants, using
+centrifugal force. The current approach is to use many small cylindrical filters
+such as the ones shown in Fig. 18. In this system, compressed air is used to
+backflow individual filters and dislodge the dust that has collected on them.
+These “pulse cleaning systems” are commonly called “huff and puff”, and
+operate automatically, based on pressure differential. They work well in both
+dusty and cold weather conditions.
+
+                                                                                    FIGURE 18
+                                                                                    Pulse Cleaning Filter
+                                                                                    (Donaldson Company)
+      176        B2 •Third Class • SI Units
+
+
+
+                          Inlet Cooling
+
+                          Inlet cooling systems that decrease the temperature of the inlet air and thereby
+                          increase power output have been available for a long time but are now seeing
+                          renewed interest. They are based on the principle of evaporative cooling. When
+                          water evaporates, it requires a large amount of latent heat, which is provided by
+                          the warmer air. The result is a drop in air temperature.
+
+                          Various methods are used today:
+
+                                  •   Spray cooling where air is sprayed into the intake in fine droplets
+                                  •   Fog cooling where a very fine fog is produced using a high pressure
+                                      spray
+                                  •   Special evaporative pads
+
+                          Anti-Icing Systems
+
+                          The formation of ice in the air intake or on the first few stages of the compressor
+                          can occur if a combination of temperature and humidity takes place (see Fig. 19).
+                          If chunks of ice are ingested into the compressor, major damage can result
+                          including catastrophic destruction of the compressor section blading.
+
+FIGURE 19
+Range of Icing
+Conditions
+                                         Chapter 5 • Gas Turbine Auxiliaries and Operation      177
+
+
+Anti-icing systems may operate by:
+
+       •   Bleeding air from the compressor and injecting it into the front of
+           the compressor through the nose cone and the first few stator vanes
+           (see Fig 20)
+
+       •   Installing heating coils in the air intake
+
+       •   Feeding heated air from some other source (such as the exhaust) into
+           the air intake
+
+Introducing warm air into the gas turbine intake will reduce the capacity of the
+unit, because warm air is less dense than cold air. The increase in air temperature
+means less mass will flow through the turbine. Because of this, anti-icing
+systems are activated only when icing conditions are present.
+                                                                                      FIGURE 20
+                                                                                      Anti-Icing System
+                                                                                      (Courtesy of Rolls-Royce
+                                                                                      plc)
+
+
+
+
+EXHAUST SYSTEM
+
+
+The exhaust system directs the hot turbine exhaust, at the lowest possible
+pressure, to a location that is safe for employees and other equipment. It must be
+designed for the high temperature of the exhaust and be structurally sound.
+Noise attenuation and silencers may be required to meet local requirements. Care
+must be taken that the exhaust air does not re-circulate into the air intake since
+this will result in a loss of maximum power.
+     178     B2 •Third Class • SI Units
+
+
+
+                      The exhaust may incorporate a heat exchange for regeneration or combined cycle
+                      installations. An example is shown in Fig. 21. Two gas turbines (GTA and GTB)
+                      exhaust into a common duct going to the water wall section of a boiler. The
+                      Heat Recovery Steam Generator (boiler) tubes are not shown, but they are
+                      connected to two steam drums. After leaving the boiler section, the exhaust gas
+                      provides heat to an economizer section, which preheats the boiler feedwater, and
+                      then travels to the stack and the atmosphere.
+
+                      Immediately downstream of each of the turbine outlets, there is a diverter
+                      damper that permits the air to be exhausted directly to the atmosphere if the
+                      steam system is not operative. Prior to the heat recovery system, there is also a
+                      supplemental burner system to increase the exhaust temperature and thereby the
+                      recovery capacity of the boiler.
+FIGURE 21
+Combined Cycle
+Exhaust System
+                                          Chapter 5 • Gas Turbine Auxiliaries and Operation     179
+
+
+
+ OBJECTIVE 7
+ Describe the preparation and complete start-up sequence for a gas
+ turbine.
+
+
+
+
+GAS TURBINE START-UP PROCEDURE
+
+
+The basic steps in starting a gas turbine are:
+
+        •   Preparation for startup
+        •   Start initiation
+        •   Crank and lightoff
+        •   Warmup
+        •   Loading.
+These steps must occur in a specific sequence and at certain time intervals. They
+are usually managed by the control system and the operator often has no role
+except to watch the process. If certain conditions occur or specific requirements
+are not met at some point in the startup sequence, the startup will be aborted and
+the unit stopped. The progress of the startup is displayed on a control panel such
+as the one shown in Fig. 22.
+                                                                                       FIGURE 22
+                                                                                       Typical Control Panel
+                                                                                       Used to Monitor
+                                                                                       Startup, Shutdown and
+                                                                                       Operation
+180   B2 •Third Class • SI Units
+
+
+
+
+               PREPARATION FOR STARTUP
+
+
+               When a start is initiated, it is assumed that all electrical, pneumatic, air,
+               instrumentation and control systems are activated and energized. These systems
+               will usually be active and will only need to be turned on if the equipment has
+               been shut down for maintenance or an extended period of no demand. In
+               remote applications, startup normally occurs automatically without human
+               participation and intervention unless an abnormal situation requires response.
+
+               The operator may need to reset the system if a previous malfunction or abnormal
+               condition has occurred. This is done by pressing a reset switch on the panel, or
+               on a computer screen.
+
+               There are also a number of ‘permissives’ that need to be satisfied before the start
+               sequence will be allowed by the control system. Some of these will pertain to the
+               gas turbine, such as a minimum oil reservoir temperature, and others are related
+               to the requirements of the particular load being driven by the turbine (typically
+               an electrical generator or process/transmission gas compressor). Fig 23 shows an
+               example of a startup screen for a gas turbine driving a gas compressor.
+                                       Chapter 5 • Gas Turbine Auxiliaries and Operation      181
+
+
+
+                                                                                    FIGURE 23
+                                                                                    Startup Screen with
+                                                                                    Permissives
+                                                                                    (Courtesy of Rolls-Royce
+                                                                                    plc)
+
+
+
+
+Start Initiation
+
+A gas turbine is normally in one of two modes of operation: remote or local. The
+mode of operation is set either by a switch on the control panel or a selection
+box on a computer screen. When in remote, a higher level process control
+system has the ability to initiate a start. When in local, the start can only be
+initiated from the control panel.
+
+During the startup sequence, a number of operating conditions must be met as
+determined by various pressure, temperature and status switches. Timers are used
+to ensure these conditions occur in the expected time period, or else the startup
+will be aborted. An example of a startup sequence screen is given in Fig. 24.
+Notice the sequence of steps and the descriptions on the left of the screen.
+       182       B2 •Third Class • SI Units
+
+
+
+FIGURE 24
+Startup Screen with
+Sequencing Status
+(Courtesy of Rolls-Royce
+plc)
+
+
+
+
+                           When the start button is pressed (locally or remotely), the following occurs:
+
+                                  •   The ventilation fans starts – which vents the building or enclosure.
+
+                                  •   Pre-lubrication occurs. Depending on the design of the lube oil
+                                      system, the backup pump will start, and if adequate pressure is
+                                      achieved within a certain time period, the pre-lube pump will start
+                                      and the pre-lube timer resets to ensure adequate pressure.
+
+                                  •   There may be a check of the fuel gas system to ensure that the fuel
+                                      valves are operating properly and adequate fuel pressure is available.
+                                         Chapter 5 • Gas Turbine Auxiliaries and Operation        183
+
+
+
+Crank and Lightoff
+
+Once these steps have been completed, the starter begins to rotate the gas
+turbine rotor (see Fig. 25). The first portion of this process purges the gas
+turbine for several minutes in case explosive vapors are still present. The rotor
+then coasts down to a speed appropriate for lightoff.
+                                                                                        FIGURE 25
+                                                                                        Startup of a Typical
+                                                                                        Gas Turbine
+
+
+
+
+Fuel is then admitted to the combustion chambers, the igniters are energized and
+lightoff occurs. This results in a rapid increase in speed. The overrunning clutch
+disengages the starter, which then shuts down, and the igniters are de-energized.
+
+Warmup
+
+Once idle speed is reached, the engine is allowed to warm up. For backup power
+generation, especially for small gas turbines, this may be very short. When time is
+not as critical, it is best to permit the engine to warm up slowly. Heavy-duty gas
+turbines take longer to start and warm up than aero-derivatives.
+
+On start initiation, the bleed valve(s) will be open and the inlet and variable guide
+vanes will be in their closed position. The bleed valves will close either at a
+certain speed or over a specified range of speeds. The guide vanes will open to
+their optimum position over a range of speeds as designated by a specified
+schedule (based on a control program that relates guide vane position to turbine
+speed).
+184   B2 •Third Class • SI Units
+
+
+
+               Loading
+
+               After the warm-up is finished, the fuel flow is increased and the load is applied.
+               For a generator, this will require synchronizing the speed, phase and voltage, and
+               then closing the breaker.
+
+               If the gas turbine drives a compressor, the compressor will have been
+               pressurized prior to the purge crank, and the suction and discharge valves will
+               have been opened. The compressor is started in the unloaded position, with the
+               recycle valve open. Loading is accomplished by slowly closing in on the recycle
+               valve. The actual operating point will be determined by the control system.
+
+               The acceleration and deceleration of the gas turbine is limited to a certain rate.
+               Sudden increases in speed will cause rapid increases in turbine temperature that
+               could easily be above the limit. A rapid decrease in speed could cause
+               combustion to be interrupted and any re-lighting, without going through the
+               required start-up procedure, would be catastrophic.
+                                           Chapter 5 • Gas Turbine Auxiliaries and Operation   185
+
+
+
+
+OBJECTIVE 8
+Describe the shutdown sequence and procedure for a gas turbine.
+
+
+
+
+NORMAL SHUTDOWN
+
+
+Shutdown of a gas turbine is most often initiated by an operator although some
+systems do have an automatic shutdown when the gas turbine is no longer
+required. To a large extent, a shutdown is the reverse procedure of a startup.
+
+The first step in a normal shutdown is to reduce speed to idle so the gas turbine
+can cool down. In this step the power turbine is unloaded, for example, by
+opening the breaker that connects the generator to the power system or opening
+the recycle valve of the compressor. The gas turbine cools down as much as
+possible to minimize the negative thermal effects. During this time, the engine
+can easily be restarted, according to the specified procedure.
+
+When the cooldown timer times out, the fuel valve is closed which extinguishes
+combustion. The rotor speed decreases until the rotor stops.
+
+As the speed drops, the main lube oil pump (if driven off the rotor) will lose
+pressure. At a specified point, usually based on oil pressure, the postlube pump
+starts up and continues to lubricate and cool the bearings for a specified time
+period.
+
+The enclosure or building fans shut off.
+
+On some gas turbines, the turning gear activates once the rotor stops.
+
+
+FAST SHUTDOWN
+
+In certain situations a fast shutdown will be initiated. This occurs when a
+protective device detects an abnormal condition such as high vibration, or when
+an operator initiates an emergency stop. In this case, the cooldown period is
+eliminated and the fuel valve is closed immediately. The rest of the shutdown
+sequence is the same as for a normal shutdown.
+
+This type of shutdown increases the wear on the gas turbine because of the rapid
+cooldown it entails and is reserved for emergency conditions only.
+186   B2 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 9
+                Explain the purpose and describe typical on-line and off-line
+                waterwash procedures for gas turbine blades.
+
+
+
+
+               INTRODUCTION
+
+
+               The major cause of deterioration in gas turbine performance is fouling of the
+               compressor blading. Fouling results in a decrease in compressor efficiency which
+               reduces overall thermal efficiency and maximum power. It will also result in
+               compressor surging and acceleration problems.
+
+               The source of contamination is usually dust, salt and other airborne particles that
+               are not trapped by the intake filters. Contamination can also come from other
+               machinery close to the gas turbine or even the gas turbine exhaust being re-
+               ingested under certain wind conditions. Sometimes, a compressor front bearing
+               oil leak will make the problem worse.
+
+               Compressor cleaning can be accomplished by using either a liquid or an abrasive
+               material. In the past, it was quite common for walnut shells or even rice (or other
+               abrasive materials sometimes called carbo-blast) to be injected into the intake to
+               abrasively clean the compressor blading. This is done while the unit is running
+               and the materials are burnt up in the combustion section and then pass through
+               the engine. Since it is not as effective as the waterwash method, it is not utilized
+               as often any more. It also has the disadvantage of plugging up cooling passages
+               in the compressor and cooling holes in the turbine blades.
+
+               The most effective method of compressor cleaning is the off-line waterwash.
+               This method consists of stopping the unit, injecting waterwash fluids into the
+               intake of the compressor while running on the starter and then restarting. It is
+               also referred to as the crank-soak method.
+
+               On-line waterwashing is not as effective as off-line although it is still a viable
+               alternative if downtime is not acceptable.
+
+
+               WATERWASH FLUIDS
+
+               The water that is used must be very clean and must conform to quality standards
+               specified by the gas turbine vendor. Using hard water or water contaminated
+               with sodium, potassium, vanadium or other chemicals can cause further fouling
+               and increased corrosion.
+                                       Chapter 5 • Gas Turbine Auxiliaries and Operation        187
+
+
+To remove oily substances, additional cleaning agents and solvents need to be
+used. These are mixed with water and acceptable cleaners are often specified by
+gas turbine vendors. However, the most effective cleaning agents are also the
+most toxic and require special handling.
+
+If the temperature is less than 4°C, a 1:1 mixture of water and ethylene glycol is
+recommended to prevent icing. Again the gas turbine vendor has to be consulted
+since commercial and automotive anti-freeze products are usually not acceptable.
+
+Off-Line Waterwash
+
+To perform an off-line waterwash, the engine is stopped and allowed to cool
+first. Some vendors specify that various instrumentation, bleed and drain lines be
+disconnected prior to water washing. The engine is then run at maximum crank
+speed with the fuel valve and igniters deactivated.
+
+The waterwash fluid can be injected either through a pre-installed waterwash ring
+or provided manually by means of a hand-held sprayer. The waterwash ring can
+be installed on the intake bellmouth as shown in Fig. 26 or on the intake volute.
+As can be seen from Fig. 26, due to the difference in airflow, there are two ring
+assemblies depending whether an on-line or off-line wash is performed.
+                                                                                     FIGURE 1
+                                                                                     Waterwash
+                                                                                     Connections
+                                                                                     (Courtesy of Rolls-Royce
+                                                                                     plc)
+     188         B2 •Third Class • SI Units
+
+
+
+                          In some cases, operators will actually go into the intake to manually scrub and
+                          wash the first few stages with a brush if deposits are especially stubborn.
+
+                          The waterwash fluids are contained in a special tank and the spray pressure is
+                          provided by compressed air applied to the tank. This tank may be permanently
+                          installed or located on a special cart such as the one shown in Fig. 27.
+
+                          Once all of the fluids have been sprayed into the intake, all disconnected lines are
+                          reconnected and the unit restarted.
+
+FIGURE 27
+Waterwash Cart
+
+
+
+
+                          If the waterwash has been successful, the operator should be able to see an
+                          increase in compressor discharge pressure and a decrease in turbine inlet
+                          temperature.
+
+                          On-Line Waterwash
+
+                          To perform an on-line wash, the gas turbine is brought to idle and allowed to
+                          cool. The waterwash fluid or abrasive material is then injected after which the
+                          engine is returned to the required operating condition. This method is sometimes
+                          used to reduce the time between off-line washes.
+

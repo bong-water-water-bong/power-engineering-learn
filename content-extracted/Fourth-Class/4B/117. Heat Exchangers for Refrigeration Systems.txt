@@ -1,0 +1,411 @@
+                                                                           4th Class • Part B2
+
+                                                      C H A P T E R 11 7
+
+                                           Heat Exchangers for
+                                          Refrigeration Systems
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the different types of heat exchangers used in refrigeration systems.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the designs and construction of refrigeration system evaporators.
+
+    2. Describe the designs and construction of refrigeration system condensers.
+
+    3. Discuss refrigeration condenser operation and maintenance.
+
+
+
+
+                                                                                                 209
+                                         Unit 25 • Chapter 117 • Heat Exchangers for Refrigeration Systems
+210
+
+
+      INTRODUCTION
+      Heat exchangers are equipment in which heat is transferred from one fluid to another without mixing the
+      fluids. Heat exchange does not only refer to the gain of heat. In many situations, the main purpose of heat
+      exchange is to remove heat from a process.
+      In a refrigeration system, two main heat exchangers are used. One is an evaporator and the second is a
+      condenser.
+      This chapter will explain the principle of operation of evaporators and condensers as well as the diﬀerent
+      types used.
+
+
+
+
+                                               Fourth Class • Part B2
+Unit 25 • Chapter 117 • Heat Exchangers for Refrigeration Systems                                                  211
+
+
+
+  O BJECTIVE 1
+    Describe the designs and construction of refrigeration system evaporators.
+
+
+
+
+EVAPORATORS
+An evaporator is that part of the refrigerating system in which the liquid refrigerant is vapourized by the
+absorption of heat from the medium to be cooled.
+
+Operating Classification
+Evaporators can be divided into these two basic types based on how they operate:
+     • Dry or direct expansion evaporator
+     • Flooded evaporator
+The two types diﬀer in the method of refrigerant circulation.
+
+Dry Evaporator
+The amount of liquid refrigerant admitted to a dry, or direct expansion, type of evaporator by the control, or
+expansion, valve is only that amount needed to maintain the required temperature. As the liquid enters and
+flows through the evaporator, it absorbs heat, evaporates and leaves again as a vapour which means that the
+amount of liquid refrigerant entering the evaporator balances the amount of refrigerant leaving the evapo-
+rator as a vapour, with no recirculation of liquid or gas taking place. The evaporator contains only a small
+amount of liquid refrigerant at any time; the quantity varies with the load demand.
+
+Flooded Evaporator
+The flooded evaporator is kept almost completely filled (or flooded) with liquid refrigerant regardless of load
+demand. The vapour formed by the boiling of the liquid is drawn oﬀ by the compressor and fresh liquid is
+automatically supplied to maintain the level. Since the heat exchange surface of the flooded evaporator is
+always completely wetted with liquid, it has a higher heat transfer rate than the dry evaporator. The disad-
+vantages of the flooded evaporator, however, are that it requires a relatively large refrigerant charge and is
+often quite bulky.
+
+Construction Classification
+According to their construction, evaporators may be divided into the following classes:
+    • Bare tube
+     • Plate surface
+     • Finned tube
+     • Shell and tube
+Bare Tube Evaporator
+This type of evaporator consists of either a single coil bent in various shapes such as the flat serpentine coil
+illustrated in Figure 1, or a number of coils placed in parallel and connected to common headers. They are
+constructed of either steel pipe or copper tubing. The bare tube evaporator can be used as a direct expan-
+sion evaporator (Figure 1), or as a flooded evaporator, shown in Figure 2, in which case the coil is attached
+to an accumulator.
+
+
+
+
+                                           Fourth Class • Part B2
+                                          Unit 25 • Chapter 117 • Heat Exchangers for Refrigeration Systems
+212
+
+
+      Figure 1          Direct Expansion Bare Tube Evaporator
+
+
+
+
+      Bare tube evaporators are applied where the space temperature is maintained below 1°C and frost accumu-
+      lation cannot be readily prevented, as in coolers and freezers. They are also submerged in liquids that are to
+      be cooled.
+
+      Figure 2          Flooded Bare Tube Evaporator
+
+
+
+
+      Plate Surface Evaporator
+      Several methods are used to manufacture this evaporator. One method employs two flat steel plates em-
+      bossed so that a serpentine coil for the refrigerant is formed when the plates are fused together (Fig. 3).
+      Another method uses a regular coil, which is attached between two plates.
+
+      Figure 3          Plate Surface Evaporator
+
+
+
+
+      The plate surface evaporator can be formed into various shapes and is used individually or in banks. It is
+      widely used in refrigerators, freezers, display cases and locker plants because it can be easily cleaned and
+      defrosted by manual scraping without interrupting the cooling process. It is usually applied as a direct-ex-
+      pansion evaporator.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 25 • Chapter 117 • Heat Exchangers for Refrigeration Systems                                                   213
+
+
+Finned Tube Evaporator
+The finned tube evaporator is basically a bare tube evaporator coil with fins attached to it by crimping or
+bonding to form an increased heat exchange surface area. The most common method of attaching fins to
+tubing is done by placing the fins over the tubing and running a mandrel or expander down the tube, causing
+it to expand. The connection between the tubing and fin is referred to as pressed (Figure 4).
+
+Figure 4           Finned Tube Evaporator
+
+
+
+
+It is applied as a direct-expansion evaporator and is used in many applications including walk-in coolers and
+display cases, where space temperatures are held well above freezing since the formation of frost could clog
+air passages and reduce the refrigerating capacity.
+The finned tube evaporator with forced air circulation is the most widely used in air conditioning applica-
+tions. The air to be cooled is forced between the fins and gives up its heat to the vapourizing refrigerant in
+the coils. Because of the forced air circulation, this type of evaporator is often called a “blast coil.”
+In applications where low air velocities and minimum dehydration are required, the air flows over the evapo-
+rator by natural convection. In other applications, however, the evaporator is equipped with one or more
+fans to increase the air flow and cooling capacity.
+Figure 5 illustrates a finned tube evaporator used in a large central air conditioning system. It consists of a
+large number of finned serpentine coils mounted in a frame. Each coil is connected at one end to a liquid
+refrigerant distributor and at the other to a common compressor suction header.
+
+Figure 5          Finned Evaporator Spacing
+
+
+
+
+Shell and Tube Evaporator
+This evaporator, also known as a chiller, is used for almost any type of liquid chilling application. It consists
+basically of a cylindrical steel shell in which a number of straight bare tubes are arranged in parallel and held
+in place at the ends by tube sheets, which close the shell. Outside of the tube sheets on either end are hol-
+low covers fitted with baﬄes.
+Chillers are direct-expansion or flooded. In the direct-expansion evaporator, the liquid refrigerant enters the
+lower tubes and, while traveling back and forth through a number of passes, evaporates by absorption of
+heat from the liquid surrounding the tubes.
+
+
+
+
+                                           Fourth Class • Part B2
+                                            Unit 25 • Chapter 117 • Heat Exchangers for Refrigeration Systems
+214
+
+      The vapour is drawn from the evaporator by the compressor through the suction connection after it leaves
+      the final, upper pass. The liquid to be chilled is admitted to one end of the shell. It is then forced by baﬄes to
+      follow a tortuous pass across the tubes to the outlet at the other end of the shell where it leaves at a reduced
+      temperature. A direct-expansion shell and tube evaporator, used as a water chiller, is illustrated in Figure 6.
+
+      Figure 6           Direct-Expansion Shell and Tube Chiller
+
+
+
+
+      In the flooded type evaporator, the liquid to be chilled passes through the tubes arranged in single or multi-
+      pass configuration. The shell is filled with liquid refrigerant which surrounds the tubes. The level of the liquid
+      in the shell is maintained by a float-controlled valve so that at least seventy-five percent of the tubes are
+      submerged at all times. The vapour, boiled oﬀ by the heat of the liquid circulating through the tubes, is then
+      drawn oﬀ through nozzles in the upper part of the shell.
+      At high loads, the refrigerant in a flooded chiller may boil quite violently and cause some liquid refrigerant to
+      be carried over with the vapour leaving the evaporator. Two methods are used to separate this liquid from
+      the vapour before it enters the suction line to the compressor.
+      In the first method, a surge drum is mounted on top of the evaporator. Drum and evaporator are connected
+      to each other by two or more large diameter pipes. The diameter of the evaporator is kept relatively small
+      and the tubes fill nearly all of the shell, thus the liquid level has to be kept quite high. Any liquid refrigerant
+      carried over with the vapour into the surge drum will drop out of the gas flow before it reaches the suction
+      line on top of the drum due to the change of direction and the length of the gas travel. This liquid will run
+      back into the evaporator.
+      In the second method, the liquid is separated from the vapour before it leaves the evaporator. The same
+      number of tubes are used for a given heat exchange capacity as are used in an evaporator with a surge drum.
+      However, a large diameter shell is used and all the tubes are mounted in the lower half of the shell.
+      The tubes are submerged in the liquid refrigerant. The space above the tubes (the upper half of the shell)
+      is then used for separating the liquid from the vapour. To aid in this process, most evaporators are also
+      equipped with a bank of chevron shaped mist eliminator plates as illustrated in Figure 7.
+
+      Figure 7           Flooded Chiller With Eliminators
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 25 • Chapter 117 • Heat Exchangers for Refrigeration Systems                                                  215
+
+
+
+  O BJECTIVE 2
+    Describe the designs and construction of refrigeration system condensers.
+
+
+
+
+CONDENSERS
+The function of the refrigeration condenser is to cool the hot compressed refrigerant vapour until it con-
+denses to a liquid. To do this, the condenser must remove both the heat absorbed in the evaporator by the
+vapour and the heat of compression added to it in the compressor.
+
+Condenser Types
+There are three general types of condensers:
+     • Air-cooled
+     • Water-cooled
+     • Evaporative
+Air-Cooled Condensers
+The air-cooled condenser uses air to remove heat from the refrigerant vapour. The refrigerant vapour flows
+through finned tubes while the cooling air is circulated by fans or blowers around the outside of the tubes.
+Units with larger capacities are usually equipped with a remotely mounted condenser installed either in-
+doors or outdoors.
+When the remote air-cooled condenser is mounted indoors in a relatively warm location, provisions must
+be made for an adequate supply of outdoor air to the condenser. For small units, the opening of a window
+may suﬃce, but for larger units, ducts must be used to carry outdoor air to the condenser and back to the
+outside.
+Because large condensers mounted indoors would require extensive space consuming ductwork, they are
+commonly mounted outdoors with a roof location being the most popular.
+Figure 8 illustrates a horizontal air-cooled condenser for outdoor use. The air is drawn through the condenser
+by a belt-driven propeller fan. Condensers of this type are also manufactured as vertical units. In either case,
+fans are used to force or draw air through the condenser.
+
+Figure 8          Outdoor Air-Cooled Condenser
+
+
+
+
+                                           Fourth Class • Part B2
+                                             Unit 25 • Chapter 117 • Heat Exchangers for Refrigeration Systems
+216
+
+
+      Water-Cooled Condensers
+      This type of condenser uses cooling water to remove heat from the refrigerant vapour. Three basic designs
+      of water-cooled condensers are commonly used:
+           • Double tube
+           • Shell and coil
+           • Shell and tube
+      Double Tube Condenser
+      A double tube condenser consists of a small tube contained concentrically within a larger tube, as shown in
+      Figure 9. Cooling water flows through the inner tube of the double tube condenser while refrigerant flows
+      in the opposite direction in the annular space between the inner and outer tubes. This type has the lowest
+      eﬃciency of the three designs, resulting in the need of large condenser for a given capacity. It is sometimes
+      used as a booster condenser with air-cooled condensers during periods of peak loading.
+
+       Figure 9          Double Tube Condenser
+
+
+
+
+      Shell and Coil Condenser
+      The shell and coil condenser consists of a horizontal or vertical steel shell which contains a coiled tube, either
+      bare or finned, through which the cooling water circulates. The hot refrigerant vapour enters near the top
+      of the shell, gives up its heat to the cool surface of the coil and collects in the bottom of the shell as a liquid.
+      The bottom portion of the shell often serves as a receiver. A cross-sectional view of a horizontal shell and coil
+      condenser is illustrated in Figure 10.
+      This condenser is very eﬃcient and compact, making it easily adaptable to packaged refrigeration units. Its
+      main disadvantages are that it is diﬃcult to clean and, when leaks develop, the repair costs may exceed the
+      cost of a new condenser. Tubes can be cleaned with an acid solution and then neutralized.
+
+       Figure 10         Shell and Coil Condenser
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 25 • Chapter 117 • Heat Exchangers for Refrigeration Systems                                                  217
+
+
+Shell and Tube Condenser
+The shell and tube condenser consists of a welded steel shell containing a number of straight tubes fastened
+in the tube sheets which close the shell. The condenser is fitted with water boxes to which the cooling water
+supply and return pipes are connected, and which direct the water through the tubes in two or more passes.
+The hot refrigerant vapour enters at the top of the shell and condenses by coming in contact with the cool
+outer surface of the tubes. As the vapour condenses, the refrigerant drains down and collects in the bottom
+of the shell as a liquid. Figure 11 shows a cross-sectional view of a shell and tube condenser with two-pass
+cooling water flow.
+This type of condenser is used extensively in ammonia installations of all sizes, as well as in medium and large
+sized air conditioning installations using other types of refrigerants. The horizontal shell and tube condenser
+provides high cooling eﬃciency at reasonable cost. It can be cleaned easily so routine maintenance costs are
+low as well.
+
+Figure 11         Shell and Tube Condenser
+
+
+
+
+Evaporative Condensers
+Evaporative condensers use both air and water to provide cooling in order to condense the refrigerant va-
+pour. A cross-sectional view of a typical evaporative condenser is shown in Figure 12, while Figure 13 shows
+a basic diagram of a similar unit.
+The evaporative condenser contains condensing coils mounted in a cabinet, as illustrated in Figure 12. The
+hot refrigerant vapour from the compressor enters at the top of the condenser, while the refrigerant liquid
+leaves at the bottom, flows to a receiver and then to the evaporator cooling coils.
+
+Figure 12         Evaporative Condenser
+
+
+
+
+                                           Fourth Class • Part B2
+                                           Unit 25 • Chapter 117 • Heat Exchangers for Refrigeration Systems
+218
+
+      The refrigerant vapour flows through a set of coils over which water is sprayed from nozzles. A current of air
+      is drawn in by a fan counterflow to the water flow which causes evaporation of a portion of the water, pro-
+      ducing a cooling eﬀect on the remaining water. The water is continuously circulated by a sump pump, located
+      at the bottom of the condensers, back to the spray nozzles (Figure 13). The fan may be the induced or forced
+      draft type which forces the air through the condenser. As the air exits the condenser, it flows through drift
+      eliminators where entrained water droplets are trapped and returned back over the cooling coil.
+
+      Figure 13         Basic Diagram of an Evaporative Condenser
+
+
+
+
+      Since the amount of heat absorbed by the evaporating water is so large (approximately 2256 kJ/kg of wa-
+      ter evaporated), the amount of water used in an evaporative condenser is only a small percentage of that
+      required in a water-cooled condenser of the same capacity. The amount of air circulated through this
+      condenser is also only a small percentage of that required in an air-cooled condenser of the same capacity.
+      Evaporative condensers are favoured in locations where it is necessary to conserve water. A saving of 80 to
+      90 percent in water consumption may be achieved over water consumption in a conventional water-cooled
+      condenser which discharges the water to waste.
+      Since part of the spray water evaporates and is carried oﬀ by the air leaving at the top, it is necessary to sup-
+      ply makeup water to the condenser sump. A float valve is used to maintain the water at a constant level.
+      Evaporative condensers may be located either indoors or outdoors. When the condenser is placed indoors,
+      the air inlet and discharge are connected to the outside of the building by ducts which are closed by louvres
+      when the condenser is not in operation. When the condenser is placed outdoors, care should be taken to
+      prevent freezing of the water during cold weather. This prevention is usually done by placing a heating coil in
+      the sump of the condenser; the coil keeps the temperature of the water well above the freezing point when
+      the condenser is not in operation. Alternatively, the condenser sump drains to an indoor tank. The spray
+      water pump (also placed indoors) takes its suction from this tank.
+      As can be seen in Figure 12, the liquid refrigerant receiver is sometimes placed in the sump of the evapora-
+      tive condenser which provides subcooling of the liquid refrigerant before it is supplied to the evaporator with
+      a resulting increase in refrigerating eﬀect. The exterior of the tank, however, should be protected against the
+      corrosive action of the spray water and the air.
+      The air intake should be provided with a filter to prevent dust or sludge formation in the sump or water
+      tank.
+      Due to the continual evaporation of water and its replenishment from the makeup supply, the concentration
+      of dissolved solids steadily increases in the water which, if uncontrolled, would eventually precipitate out as
+      scale. Sumps are usually provided with a bleed valve that will continuously bleed oﬀ some of the water, thus
+      causing replenishment with makeup water having a lower concentration of dissolved solids.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 117 • Heat Exchangers for Refrigeration Systems                                                219
+
+
+
+  O BJECTIVE 3
+    Discuss refrigeration condenser operation and maintenance.
+
+
+
+
+CONDENSER OPERATION                            MAINTENANCE
+Defective condenser operation may result from dirty cooling water on the waterside surface of the coils or
+from a coating of oil or oil-derived material on the refrigerant side surface. The use of proper compressor
+lubricating oil will help considerably in keeping the refrigerant side surface of the coils or tubes clean.
+Trouble also results from the presence of noncondensable gases in the condenser, which needs to be purged
+periodically. The presence of these gases reduces the capacity of the condenser causing high compressor
+discharge pressures and temperatures.
+If the cooling water contains scale-forming chemicals, they may be deposited on the waterside surfaces of
+the condenser in shell and tube, double tube and evaporative condensers. The scale accumulation decreases
+the rate of heat transfer through the tube or coil walls and will seriously reduce the eﬃciency of the con-
+denser, not to mention the whole refrigeration system. Likewise, a similar eﬀect will occur if lubricating oil
+deposits are permitted to accumulate on the refrigerant side surfaces of the tubes or coils.
+The internal and external surfaces of condenser tubes or coils should be inspected at frequent intervals and
+cleaned whenever deposits become discernible. Installation of a water softening system will often prove to
+be economical, especially in locations where water is exceptionally hard.
+The interior surfaces of shell and coil and double tube condensers can be cleaned by taking the unit out of
+service and circulating an acid or other chemical solution through it. Such an operation will require advice
+from a qualified chemist or the manufacturer of the unit. Shell and tube condensers with straight tubes can
+also be cleaned mechanically by passing mechanical cleaners through the tubes.
+
+
+
+
+                                          Fourth Class • Part B2
+

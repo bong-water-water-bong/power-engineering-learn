@@ -1,0 +1,914 @@
+Part B1                             CHAPTER 2
+
+      Special Boiler Designs
+
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       Describe typical designs, components and operating strategies for
+
+       1. Once-through, steam flood boilers
+       2. Fluidized Bed boilers
+       3. Heat Recovery Steam Generators
+       4. Black Liquor Recovery boilers used in pulp mills
+       5. Refuse boilers used in waste disposal
+       6. Waste heat, bio-mass boilers
+
+
+
+
+                                                                           29
+                                                         Chapter 2 • Special Boiler Designs   31
+
+
+
+
+ OBJECTIVE 1
+Describe typical designs, components and operating strategies for
+once through, steam flood boilers.
+
+
+
+
+STEAM FLOODING
+
+
+A particular application of the once-through boiler design is the steam-flooding
+boiler. This is a boiler used for flooding oil wells with steam in order to increase
+the oil recovery. Oil can be recovered by other means such as water-flooding.
+Steam injection is more expensive than water-flooding but has proved to be
+much more effective.
+
+Steam injection is a procedure for increasing the recovery of oil from wells,
+which have been partially depleted. The operation is particularly suited to the
+recovery of high viscosity (heavy) crude oils. The reason for the use of steam is
+to allow the maximum quantity of heat to be put into the well with the minimum
+quantity of injected fluid. This also keeps the amount of fluid, which must be
+pumped out later, to a minimum. Quantity means not only mass of steam (water,
+after condensation) but also the volume of injected steam. The recovery of oil is
+proportional to the temperature reached at the bottom of the well. The optimum
+temperature is 178°C (which is saturation temperature for 950 kPa steam) and
+this temperature will be more easily reached with a supply of high-temperature
+steam.
+
+Steam Flooding Boilers
+
+These boilers are often described as oilfield heaters; they are specifically designed
+for use in steam and/or hot water secondary oil recovery operations. They are
+forced circulation steam generators with a single pass or once-through coil. They
+are designed to produce steam of 75 to 80% quality depending upon the solids
+concentration in the feed water.
+
+
+In order to keep the salts in the boiler water dissolved, and to avoid deposits on
+the tubes, the steam produced contains 20% moisture. The salts stay dissolved in
+the water portion of the steam and water mixture. The effluent steam, consisting
+of a steam water mixture is injected into the well without any prior phase
+separation. The boiler has no steam drum, which simplifies controls.
+      32      B1 •Third Class • SI Units
+
+
+
+                       Outputs from these boilers range from 5 million kJ/h to 50 million kJ/h in
+                       standard sizes and up to 125 million kJ/h in special cases, with working pressures
+                       up to 20 000 kPa. In smaller sizes, the boilers are skid or truck mounted for
+                       mobility. The larger units are usually built on a chassis or frame, which makes
+                       the boiler easier to move.
+
+                       Fig. 1 shows a external view of a packaged boiler.
+FIGURE 1
+Packaged Boiler
+External View
+
+
+
+
+FIGURE 2
+Trailer-Mounted
+Packaged Boiler
+
+
+
+
+                       Fig. 2 shows a similar boiler complete with water-treating equipment, which is
+                       trailer-mounted. The boiler units incorporate feed water treatment since water
+                       must be treated for hardness and the oxygen removed to ensure trouble free
+                       operation. Feed water with a relatively high percentage of solids can be handled
+                       provided that the solids have been converted to soluble form.
+                                                       Chapter 2 • Special Boiler Designs        33
+
+
+Fig.3 shows a schematic of the flows through a once-through boiler used for
+steam flooding. Pretreated water is sent to the dearator for oxygen and carbon
+dioxide gas removal. The feed water pump takes water from the dearator and
+supplies the boiler.
+
+The water enters the economizer, which is located at the bottom of the stack
+section. The water is then piped to the evaporator section of the boiler. In the
+evaporator section, the majority of the water is evaporated. This is the section of
+the furnace, which surrounds the combustion chamber. The steam/water
+mixture exits the evaporator section and flows to a cyclone separator. Here any
+large particles (or slugs) of water can be separated from the steam.
+
+The start up or vent line is used to vent steam until the required steam
+temperature is reached. The vent can also be used to keep the boiler operating, if
+the flow to the wells is shut off. The boiler must have a flow of water and steam
+through it at all times to prevent overheating of the tubes.
+
+                                                                                      FIGURE 3
+                                                                                      Steam Flood Boiler
+                                                                                      Flows
+
+
+
+
+The internal construction of the unit is shown in Fig. 4. The combustion
+chamber enclosure is manufactured from tubes as a membrane wall. The
+membrane wall makes the combustion chamber gas tight and self-supporting.
+No refractory is required with this type of construction. Each section of the
+boiler is constructed so that the boiler is completely drainable.
+      34       B1 •Third Class • SI Units
+
+
+
+                        The burner opening is located in the front wall of the combustion chamber.
+                        These boilers usually have forced draft fans, and can burn any liquid or gaseous
+                        fuel such as fuel oil or natural gas.
+FIGURE 4
+Steam Flood Boiler
+Tubing Layout
+                                                       Chapter 2 • Special Boiler Designs        35
+
+
+
+
+OBJECTIVE 2
+Describe typical designs, components and operating strategies for
+Fluidized Bed boilers.
+
+
+
+
+FLUIDIZED BED COMBUSTION
+
+
+One method of burning coal is called fluidized bed combustion. In this type the
+boiler there is a series of modules, each containing a bed of inert granular
+material, such as ashes or crushed rocks. Crushed coal from 1.6 mm to 6 mm is
+injected into the bed by means of an air-stream.
+
+Combustion air is introduced underneath the bed and is blown through the
+entire bed. The combustion air lifts the bed as well as the crushed coal, off the
+supporting grid and the bed becomes fluidized. An external burner provides
+initial ignition of the bed. Fig. 5 shows a schematic sketch of the arrangement.
+
+
+                                                                                      FIGURE 5
+                                                                                      Fluidized Bed Boiler
+                                                                                      Module
+
+
+
+
+The turbulent fluidized bed is in contact with a large part of the module’s heating
+surface giving direct heat transfer. The heating surfaces above the bed receive
+heat by radiation from the bed and by convection from the hot combustion
+gases.
+       36       B1 •Third Class • SI Units
+
+
+
+                         The advantages of this method of combustion are: less costly boilers because of
+                         efficient heat transfer and elimination of pulverizing equipment, and a reduction
+                         in SO2 emissions. If crushed limestone is used in the bed it will combine with the
+                         sulphur in the fuel and reduce the SO2 in the flue gases.
+
+FIGURE 6
+Fluidized Bed
+Combustion
+
+
+
+
+                         Fluidized bed boilers have the ability to burn low-grade fuels in an
+                         environmentally acceptable manner. This ability is the result of turbulent mixing
+                         that is found in the fuel beds. This results in good heat transfer.
+
+                         Fig. 6 (a) shows combustion in a shallow bed. Volatile matter (VM) rises above
+                         the bed and mixes with the air during combustion. A limited amount of air is
+                         supplied to the shallow bed design to limit combustion and bed temperature.
+
+                         The deep bed design in Fig. 6 (b) has in-bed combustion as well as volatiles
+                         combusting above the bed. More air is fed to the deep bed design. The
+                         evaporator tubes within the bed control bed temperature.
+
+                         Combustion can take place at temperatures ranging from 800°C to 900°C instead
+                         of normal combustion temperatures of 1600°C to 1900°C for pulverized coal
+                         and oil firing. The ability to burn material at the lower temperatures is very
+                         important. It makes it possible to burn low quality fuels. The lower combustion
+                         temperatures also result in lower emissions of NOx, nitrogen oxides.
+
+                         Because of the low operating temperatures, an inexpensive material such as
+                         CaCO3 (lime) can be added to the bed. It acts as a sorbent to remove SO2
+                         (sulphur dioxide) from the flue gases. SO2 emissions can be reduced by up to
+                         80% using this process.
+                                                          Chapter 2 • Special Boiler Designs         37
+
+
+
+Bubbling Fluid Bed Boilers (BFB)
+
+There are two types of fluidized bed boilers. They are the:
+
+        •   Bubbling fluid bed (BFB)
+        •   Circulating fluid bed CFB)
+
+The bubbling fluid bed boiler is shown in Fig. 7. The particles in the bed are kept
+in suspension by an upward flow of air and combustion gases. The bed is in a
+fluid like state and is at a distinct level that can be easily seen. This mixing of air
+and fuel leads to complete combustion of the fuel. The bed temperature is
+between 815°C and 875°C. Depending which type of fuel is being used, extra
+heat transfer surface area may be added which will keep the bed temperature
+lower. The heat transfer surface is installed as in-bed tube bundles, which have
+water flowing thru them. A drawback to having these tube bundles, it they can be
+subject to high erosion rates.
+
+For coal fired BFB boilers, the solids in the flue gas are separated out and routed
+back to the fluidized bed. The separation takes place down stream of the
+economizer, using cyclones separators. Material can be removed from the bed to
+decrease the bed level. The BFB design is simpler and has a lower cost than the
+circulating fluid bed design.
+
+                                                                                          FIGURE 7
+                                                                                          Fluidized Bed Boiler-
+                                                                                          BFB
+
+
+
+
+Reproduced with permission of ALSTOM Power Inc., Windsor, CT, from Combustion:
+Fossil Power Systems (copyright 1981)
+       38       B1 •Third Class • SI Units
+
+
+
+FIGURE 8
+Fluidized Bed Boiler
+Gas Flows - BFB
+(Courtesy of Babcock
+Borsig Power, Inc.)
+
+
+
+
+                         Fig. 8 illustrates the circulation flows through a BFB boiler. It has a hot recycle
+                         flow from the cyclone and a cold recycle flow from the external heat exchanger.
+                         Both flows return to the main dense bed. The dense bed has a drain to control
+                         the bed level.
+                                                       Chapter 2 • Special Boiler Designs       39
+
+
+A smaller industrial bubbling bed boiler design is shown in Fig. 9. This design
+has no in-bed tube bundle. A large quantity of the solids from the bed is
+recycled internally around the furnace. Collection devices, such as cyclones
+collect particles in the flue gases. The solids collected are recycled back to the
+bed.
+
+                                                                                     FIGURE 9
+                                                                                     Industrial Bubbling
+                                                                                     Bed Boiler
+                                                                                     (Courtesy of Foster
+                                                                                     Wheeler Energia Oy)
+
+
+
+
+Circulating Fluid Bed Boilers (CFB)
+
+More fluidizing air to the bed is used in a CFB boiler than in a BFB boiler, and a
+distinct bed level may not be observed. Fluidizing air causes the fuel and bed
+material to rise and circulate through the combustion area. From here it goes to
+the hot cyclone collector. The solids collected in the collector are sent back to
+the bed.
+       40       B1 •Third Class • SI Units
+
+
+
+                         The continuous circulation of solids in the boiler provides longer fuel residence
+                         time. This results in very efficient fuel combustion. Ashes are removed from
+                         the bottom of the combustion area. As there is no distinct bed area in a CFB
+                         boiler, the ash removal controls the bed quality or density, not the depth as in the
+                         BFB boiler.
+
+                         Figure 10 shows the flows of a CFB boiler. Coal and limestone are added to the
+                         main fluid bed furnace. The flue gases leave the main furnace and pass through
+                         a cyclone, where most of the heavier particles are removed. The gases then pass
+                         through superheater and economizer sections before entering the mechanical
+                         dust collectors. A secondary or smaller fluid bed supplies heat to an evaporator
+                         coil in this design. Boiler feed from the main economizer passes through the
+                         evaporator coils before entering the steam drum. This secondary fluid bed burns
+                         unburned fuel drained from the primary cyclone and main economizer sections
+                         of the furnace. Two secondary air blowers supply the required air.
+
+FIGURE 10
+Circulating Fluidized
+Bed Boiler (CFB)
+
+
+
+
+                         Reproduced with permission of ALSTOM Power Inc., Windsor, CT, from Combustion:
+                         Fossil Power Systems (copyright 1981)
+                                                       Chapter 2 • Special Boiler Designs      41
+
+
+A 314 MW CFB boiler is shown in Fig. 11. It is a similar layout to Fig. 10, but it
+has no secondary fluid bed.
+                                                                                     FIGURE 11
+                                                                                     Circulating Fluidized
+                                                                                     Bed Boiler, 314 MW
+                                                                                     Size
+                                                                                     (Courtesy of Foster
+                                                                                     Wheeler Energia Oy)
+       42       B1 •Third Class • SI Units
+
+
+
+
+                            OBJECTIVE 3
+                           Describe typical designs, components and operating strategies for
+                           Heat Recovery Steam Generators.
+
+
+
+
+                           HEAT RECOVERY STEAM GENERATORS
+
+
+                           The concept of using waste energy to generate steam has been gaining in
+                           popularity. This is mainly because of higher fuel costs, the need to scavenge heat
+                           from industrial processes, and for environmental concerns. In power generation,
+                           the waste heat from a gas turbine can supply steam to power a steam turbine.
+                           Such combined cycles push overall power cycle efficiency to nearly 50%.
+
+                           Combined Cycle Power Generation
+
+                           A simple combined cycle power generation system can consist of a single gas
+                           turbine generator, an HRSG (heat recovery steam generator), and a single steam
+                           turbine-generator with condenser and auxiliary systems. This type of cycle is
+                           shown in Fig. 12, and Fig. 13. Many more complex configurations are possible.
+                           For example, the HRSG can be designed to supply low pressure steam for
+                           deaeration and feedwater heating. This steam replaces extraction steam used for
+                           feedwater heating in conventional steam plant cycles.
+FIGURE 12
+Combined Cycle Power
+Generation
+(Courtesy of Babcock and
+Wilcox)
+                                                        Chapter 2 • Special Boiler Designs       43
+
+
+
+                                                                                       FIGURE 13
+                                                                                       Combined Cycle
+                                                                                       Generation Equipment
+                                                                                       Layout
+                                                                                       (Courtesy of Babcock and
+                                                                                       Wilcox)
+
+
+
+
+Figure 14 shows a horizontal HRSG as used in the combined cycle of Figure 12.
+The HRSG has supplemental firing in the form of duct burners. These are
+natural gas fired and are used to add additional heat to the boiler coils. The extra
+heat is needed if the gas turbine is not operating and steam is still required. The
+burners can also be used to produce extra steam in times of heavy loads.
+
+                                                                                       FIGURE 14
+                                                                                       Horizontal HRSG for
+                                                                                       Combined Cycle
+                                                                                       (Courtesy of Babcock and
+                                                                                       Wilcox)
+       44       B1 •Third Class • SI Units
+
+
+
+                         Cogeneration
+
+                         Cogeneration cycles are similar to the combined cycles. In cogeneration the heat
+                         recovery system is used to produce steam for process needs or for space heating.
+                         Any extra steam can be used to generate electricity. The cogeneration cycle is
+                         illustrated in Fig. 15. The total energy utilization of such systems can approach
+                         80%.
+
+FIGURE 15
+Cogeneration Cycle
+(Westinghouse Electric
+Company)
+
+
+
+
+                         Heat Recovery Steam Generator
+
+                         The heat recovery steam generator (HRSG) is sometimes referred to as a waste
+                         heat recovery boiler (WHRB), or turbine exhaust gas boiler (TEG). The main
+                         application for these boilers is steam generation using gas turbine exhaust gas as
+                         a heat source.
+
+                         HRSG designs vary depending upon the application. The gas flow can be either
+                         horizontal or vertical, depending upon the floor space available. The horizontal
+                         type is the most common. Circulation of HRSG may be forced circulation or
+                         natural circulation. Most horizontal gas flow HRSG boilers use natural
+                         circulation. Some HRSG boilers are of the once-through forced circulation
+                         design. Some have high alloy tubes, and can operate without water-flow through
+                         the tubes.
+                                                     Chapter 2 • Special Boiler Designs      45
+
+
+
+                                                                                   FIGURE 16
+                                                                                   HRSG with Auxiliary
+                                                                                   Firing
+
+
+
+
+HRSG’s may be unfired (waste heat only) or have auxiliary or duct burners to
+raise the gas temperature inlet of the HRSG coils. The duct burners can be used
+for: increased steam production, controlling superheater temperatures, or for
+meeting process steam temperature requirements. The HRSG in Fig.16 has a
+duct burner. Heating surfaces include: superheater, boiler/evaporator tubes, and
+an economizer. It is a natural circulation boiler with a steam drum.
+
+                                                                                   FIGURE 17
+                                                                                   Vertical HRS
+
+
+
+
+Reproduced with permission of ALSTOM Power Inc., Windsor, CT, from Combustion:
+Fossil Power Systems (copyright 1981)
+       46       B1 •Third Class • SI Units
+
+
+
+                           The vertical HRSG in Fig. 17 has two ducts for gas turbine exhaust. It is drum
+                           type with natural circulation. The horizontal HRSG as shown in Fig. 18 is used in
+                           a cogeneration cycle. It produces high-pressure steam at 7000 kPa, which is fed
+                           to a turbine generator. It has an intermediate (2400 kPa) and a low-pressure (350
+                           kPa) steam drum. The steam from these drums is used for process heating. The
+                           cogeneration cycle is illustrated in Fig. 15. An external view of a HRSG is shown
+                           in Fig. 19.
+FIGURE 18
+Horizontal HRSG Boiler
+for Cogeneration Plant
+
+
+
+
+FIGURE 1
+External view of
+Horizontal HRSG
+(Courtesy of Babcock and
+Wilcox)
+                                                       Chapter 2 • Special Boiler Designs   47
+
+
+
+
+OBJECTIVE 4
+Describe typical designs, components and operating strategies for
+Black Liquor Recovery boilers used in pulp mills.
+
+
+
+
+PULP AND PAPER INDUSTRY
+
+
+In North America, the pulp and paper industry is the fourth largest industrial
+consumer of energy and the third largest in energy purchases. It is also a leading
+co-generator of electric power. About one half of the steam and power
+consumed by this industry is generated from fuels produced in the pulp and
+paper process. The main source of fuel is spent pulping liquor, as well as wood
+and bark. The heating value of the spent liquor is a reliable fuel source for steam
+and power production.
+
+The Kraft Process
+
+Over 80% of the paper produced in North America is done using the Kraft
+Process. This process uses sodium sulfate (NaSO4) as a makeup chemical. The
+process starts with wood chips being fed into the digester. This is also known as
+pulping as in Fig. 20. Here the chips are cooked under pressure in a steam
+heated aqueous solution of sodium hydroxide (NaOH) and sodium sulfide
+(Na2S). The solution is known as white liquor or cooking liquor. After cooking,
+the pulp is separated or washed from the liquor. The liquor at this stage is called
+weak black liquor. It contains a 13% to 17% concentration of solids. The weak
+black liquor is concentrated in evaporators to produce the strong black liquor,
+which is used for fuel. Flue gases from the boiler are normally used as the heat
+source for the evaporators.
+      48       B1 •Third Class • SI Units
+
+
+
+FIGURE 20
+Liquor Cycle
+
+
+
+
+                        Reproduced with permission of ALSTOM Power Inc., Windsor, CT, from Combustion:
+                        Fossil Power Systems (copyright 1981)
+
+
+                        The recovery boiler was designed for burning the black liquor organic material.
+                        It also reduces the inorganic material in a pile or bed, on the furnace floor. This
+                        material, called smelt, is discharged for reclamation of chemicals. It is dissolved
+                        in a weak chemical wash to form green liquor. The green liquor has caustic
+                        chemicals such as lime added to form white liquor. The white liquor is fed into
+                        the digester again. The cycle is now complete. The chemicals are recovered and
+                        reused. The wood products, which are in solution, are burned off to provide heat
+                        and power for the process.
+
+                        Black Liquor Combustion
+
+                        Combustion air is usually supplied at several levels in a recovery boiler furnace.
+                        Usually it is fed at three elevations of the furnace: primary, secondary, and
+                        tertiary. This allows for optimization of the furnace zones: the lower furnace
+                        reducing zone, the middle furnace drying zone, and the upper furnace
+                        combustion completion zone.
+
+                        Black liquor is sprayed into the furnace as coarse droplets, which fall to the floor
+                        in a dry partially combusted state. This forms a char bed. The bed consists of
+                        carbon and inorganic sodium chemicals and is usually one to two meters in
+                        depth.
+
+                        The liquor droplets must be large enough to minimize entrainment in the
+                        combustion gases. They must be small enough to fall to the bed nearly dry.
+                        Therefore the recovery furnace must promote combustion of the black liquor, in
+                        parallel with the reduction of sodium compounds.
+                                                       Chapter 2 • Special Boiler Designs      49
+
+
+
+                                                                                     FIGURE 21
+                                                                                     Black Liquor Burner
+
+
+
+
+Reproduced with permission of ALSTOM Power Inc., Windsor, CT, from Combustion:
+Fossil Power Systems (copyright 1981)
+
+
+The primary function of the recovery boiler is to process black liquor. The boiler
+can fire auxiliary fuel, which can be natural gas or fuel oil. The auxiliary fuel
+burners are located at the same level as the secondary air or above. These
+burners are used to:
+
+       •   Raise steam during startup
+       •   Sustain a stable ignition while establishing a char bed
+       •   Stabilize conditions during upsets in the black liquor feed
+       •   Produce extra steam as required by the process of for power
+           production
+       •   Burn out the char bed when shutting down
+
+Upper level burners make burning black liquor and auxiliary fuel firing possible
+without affecting lower furnace conditions.
+
+Fig. 22 shows the location of the black liquor nozzles to the smelt bed. The
+secondary air is fed in above the lower combustion area of the furnace.
+Completion of burning takes place above the secondary air introduction.
+       50      B1 •Third Class • SI Units
+
+
+
+FIGURE 22
+Black Liquor Recovery
+Boiler
+
+
+
+
+                        Reproduced with permission of ALSTOM Power Inc., Windsor, CT, from Combustion:
+                        Fossil Power Systems (copyright 1981)
+
+
+FIGURE 23
+Black Liquor Boiler
+Flows
+
+
+
+
+                        Reproduced with permission of ALSTOM Power Inc., Windsor, CT, from Combustion:
+                        Fossil Power Systems (copyright 1981)
+                                                         Chapter 2 • Special Boiler Designs   51
+
+
+The flows of materials into and out of a black liquor boiler are shown in Fig. 23.
+A black liquor recovery boiler is shown in Fig. 24. Note the location of the black
+liquor nozzles, as well as the location of the primary air and secondary air. The
+unit has black liquor heaters and a salt cake mixing tank located at the burner
+level.
+
+Safety Hazards Burning Black Liquor
+
+If water contacts molten smelt, a violent explosion will result. It is not a chemical
+reaction but a physical reaction. It is a result of gases expanding very quickly and
+violently. They produce a shock wave type of reaction. Tube leaks onto the smelt
+bed will cause a dangerous explosion. If a furnace tube leak is detected, many
+boilers have an emergency drain system to drain the boiler to just above the
+furnace floor.
+
+If the black liquor is too weak, it too can result in an explosion. Concentrations
+above 58% are considered safe to fire in the furnace. The black liquor furnace is
+designed with added structural strength in case of explosion.
+      52      B1 •Third Class • SI Units
+
+
+
+FIGURE 24
+Black Liquor Recovery
+Boiler
+
+
+
+
+                        Reproduced with permission of ALSTOM Power Inc., Windsor, CT, from Combustion:
+                        Fossil Power Systems (copyright 1981)
+                                                      Chapter 2 • Special Boiler Designs      53
+
+
+
+
+ OBJECTIVE 5
+Describe typical designs, components and operating strategies for
+Refuse boilers used in waste disposal
+
+
+
+
+REFUSE TO ENERGY
+
+
+Disposal of garbage and waste materials is a problem for any society. The most
+common methods of disposal are landfill and incineration or burning. Landfill
+sites are becoming less available and desirable. Therefore, burning of refuse is
+gaining in acceptance. Heat recovery started to be added to the refuse
+incinerators, as did strict air pollution guidelines. The basic incinerators with
+waste heat recovery have evolved into water-wall boilers with integral stokers.
+The boilers have become large enough to provide steam for turbine generator
+sets and commercial power production.
+
+                                                                                    FIGURE 25
+                                                                                    Refuse Handling
+                                                                                    System
+                                                                                    (Courtesy of Babcock and
+                                                                                    Wilcox)
+
+
+
+
+Refuse Burning Techniques
+There are two main techniques of burning refuse. They differ in the amount of
+preparation the fuel goes through. The first technique is called mass burning,
+and uses the fuel as received with little preparation. Only large non-combustible
+items or bulky items are removed. Trucks dump the refuse directly into pits, as
+shown in Fig. 25. Overhead cranes move the refuse to the stoker grates. The
+combustion takes place on the grates as they move, along the bottom of the
+furnace. Non-combustible material and ash drop into the ash pit at the end of
+the grate.
+       54       B1 •Third Class • SI Units
+
+
+
+                           The second way of burning refuse involves more preparation of the refuse
+                           before combustion. The refuse is separated, classified, and sorted in various
+                           ways, to separate out recyclable products. In the fuel preparation schematic Fig.
+                           26, the refuse is screened and shredded. A magnetic separator removes any
+                           metallic objects. The prepared fuel is then fed to the boiler, which uses a
+                           traveling grate system.
+
+FIGURE 26
+Refuse Preparation
+System
+(Courtesy of Babcock and
+Wilcox)
+
+
+
+
+                           Boiler Tube Corrosion
+
+                           The combustion products from burning municipal waste are very corrosive. The
+                           products of combustion that cause corrosion in oil or coal fired boilers are all
+                           present when burning refuse. There is also corrosion caused by chlorides in
+                           refuse-fired boilers. The chlorides deposit on furnace, superheater, and boiler
+                           tubes. The chloride deposits cause corrosion and loss of tube metal. The higher
+                           the tube metal temperature, the greater the degree of tube metal loss.
+                                                       Chapter 2 • Special Boiler Designs      55
+
+
+
+                                                                                     FIGURE 27
+                                                                                     Tubes with Pin Studs
+                                                                                     (Courtesy of Babcock and
+                                                                                     Wilcox)
+
+
+
+
+Corrosion of the lower furnace area of the boiler can be severe during refuse
+firing. All mass-fired refuse boilers have refractory lined lower furnace walls to
+protect them from corrosion. Fig. 27 shows such an arrangement. The tubes
+have pin studs welded to them to anchor silicon carbide refractory.
+
+The refractory still allows for heat transfer from the furnace to the tubes. The
+use of bimetal tubes is also being used to prevent corrosion. The carbon steel
+tubes have an Inconel™ outer layer. Inconel™ is an alloy composed mostly of
+nickel and chromium. The Inconel™ tubes experience little corrosion when
+exposed to refuse firing conditions.
+
+Refuse Firing Installations
+
+Fig. 28 shows a mass burning refuse to energy plant layout. Refuse trucks dump
+into a storage pit. Overhead cranes keep the refuse feed hoppers full. Feeders
+move the refuse to the traveling grate stokers for combustion. The flue gases
+pass from the boiler to dry scrubbers and a bag-house to remove particulates
+from the gases, before going to the stack.
+       56       B1 •Third Class • SI Units
+
+
+
+FIGURE 28
+Refuse Plant Layout
+(Courtesy of Babcock and
+Wilcox)
+
+
+
+
+                           A typical fuel feeding system showing combustion airflow locations is illustrated
+                           in Fig. 29. Air is fed up under the traveling grate stoker and also above the
+                           stoker in over-fire air ducts. Fig. 30 shows a typical mass-burning boiler. It has a
+                           traveling grate stoker and plunger ash extraction. There are auxiliary burners
+                           above the stoker area to aid in complete combustion.
+
+
+FIGURE 29
+Refuse Fuel Handling
+System
+(Courtesy of Babcock and
+Wilcox)
+Chapter 2 • Special Boiler Designs      57
+
+
+
+                              FIGURE 30
+                              Mass Firing Boiler
+                              (Courtesy of Babcock and
+                              Wilcox)
+58   B1 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 6
+               Describe typical designs, components and operating strategies for
+               Waste heat, biomass boilers.
+
+
+
+
+              BIOMASS
+
+
+              Biomass is anything that is or recently was alive, such as leaves, grasses, bamboo,
+              vine clippings, sugar cane, coffee grounds, and rice hulls. Biomass boilers are
+              usually designed to use wood as well. Wood comes in many forms such as: bark,
+              wood sticks, sawdust, over and under sized wood chips, and even used wood
+              pallets.
+
+              Biomass fuels are most often used in industrial processes, where a large supply of
+              energy for heating and drying is required. The production of pulp and paper for
+              example requires large quantities of mechanical energy for grinding, chipping,
+              and then cooking. In order to produce a final product, the pulp must be dried,
+              usually using steam. These energy requirements, along with the availability of
+              waste wood products, make firing boilers with wood and biomass products a
+              good choice.
+
+              The food processing industry has energy needs that are supplied by steam.
+              Cooking, drying, and canning all require a source of energy. These processes
+              often leave behind waste products, which are easily used as fuel. Some examples
+              are: coffee grounds, sugar cane fiber, coconut hulls, rice hulls, and shells from
+              nuts. Often food producers install boilers, which burn such biomass material.
+              The boilers produce steam, which can then be used as an energy source for the
+              plant. The equipment is similar to that used in the pulp and paper industry for
+              burning wood byproducts.
+
+              Some utility plants have been built and are fired by biomass fuels. These
+              installations have been made economical by either the high cost of fossil fuels in
+              an area, or by a low cost supply of biomass fuel. Sometimes the plant is built as a
+              standalone unit with a condensing steam turbine, and other times it is
+              constructed next to a plant, which can use exhaust steam.
+
+              Biomass is often burned in combination with a fossil fuel such as coal, natural
+              gas or oil. Often these installations use a traveling grate, with the biomass being
+              added to the coal. When biomass is burned with oil or gas, a traveling grate is
+              used for the biomass, and the gas or oil burners are located above the biomass
+              fire.
+                                                       Chapter 2 • Special Boiler Designs      59
+
+
+
+Biomass Burning Systems
+
+Systems to burn wood and biomass usually involve a separate furnace, called a
+dutch oven, or a traveling grate or vibrating grate arrangement.
+
+The dutch oven (Fig. 31) is a refractory walled cell, which is connected to a
+conventional furnace. Wood or biomass is fed into the top of the dutch oven. It
+burns in a pile on the oven floor. Air is fed around the sides of the oven through
+rows of nozzles in the refractory walls. The walls are often water cooled to
+prolong the refractory life. The dutch oven can burn high moisture fuels. Its
+main disadvantage is the need to reduce firing to clean out the ashes. This is
+done manually by raking out the ashes. The furnace burners are used to supply
+heat when the dutch ovens are down for cleaning.
+
+                                                                                     FIGURE 31
+                                                                                     Dutch-Oven Fired
+                                                                                     Boiler
+                                                                                     (Courtesy of Babcock and
+                                                                                     Wilcox)
+       60       B1 •Third Class • SI Units
+
+
+
+                           The pinhole grate (Fig. 32) is water-cooled grate that is clamped to the floor
+                           tubes of the furnace. The grates have venture-type air holes to admit air to the
+                           burning material on the grate. This produces a semi-suspension mode of
+                           burning. The finer particles burn in suspension, and the heavier fractions
+                           accumulate on the floor as ashes. The ashes are removed by raking: either by
+                           manual or mechanical means. The advantage of the system is that little
+                           refractory is used and maintenance is low. The main disadvantage involves
+                           shutting down or reducing firing to remove the ashes.
+
+FIGURE 32
+Pinhole Grate Stoker
+(Courtesy of Babcock and
+Wilcox)
+
+
+
+
+                           The traveling grate was developed as an improvement on the pinhole grate. It is
+                           a moving grate that allows for continuous ash removal. It consists of cast iron
+                           grate bars attached to chains. The chains are driven by a slow moving sprocket
+                           drive system. There are openings in the grate to feed under-grate air to cool the
+                           bars and castings. Usually 60 to 85% of the combustion air is fed from below the
+                           grates. The traveling grate system is similar to the traveling grate systems used for
+                           firing coal. Problems associated with these types of systems involve high
+                           maintenance of the grates and drive system components.
+
+                           The vibrating grate systems, as shown in Fig.33, have grate bars attached to a
+                           frame that vibrates to remove the ash. The vibration is intermittent and is
+                           controlled by a timer. The vibrating grates may be air-cooled or water-cooled.
+                           The water-cooled grates allow for high under-fed air temperatures. The vibrating
+                           grate system has lower maintenance costs than the traveling grate system. The
+                           vibration also serves to aid combustion by leveling out the bed of burning
+                           biomass.
+                                                       Chapter 2 • Special Boiler Designs       61
+
+
+
+                                                                                      FIGURE 33
+                                                                                      Vibrating Grate Stoker
+                                                                                      (Courtesy of Babcock and
+                                                                                      Wilcox)
+
+
+
+
+The water-cooled grate, as seen in Fig. 34, is suitable for burning cellulose fuels
+including wood. The stationary grate segments are fabricated from heat resistant
+castings. The furnace floor tubes support the segments. The contact with the
+floor tubes provides cooling to prevent overheating. Maintenance is low since
+there are no moving parts. The boiler in Fig. 35 uses this water-cooled grate
+arrangement.
+
+                                                                                      FIGURE 34
+                                                                                      Water Cooled Grate
+       62       B1 •Third Class • SI Units
+
+
+
+FIGURE 35
+Wood Fired Stirling
+Boiler
+(Courtesy of Babcock and
+Wilcox)
+

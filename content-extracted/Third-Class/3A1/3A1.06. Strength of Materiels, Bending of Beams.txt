@@ -1,0 +1,1554 @@
+Part A1                              CHAPTER 6
+
+        Strength of Materials;
+           Bending of Beams
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1.   Define and explain, using appropriate formula where applicable, the
+            following terms as they apply to materials under load: stress, tensile,
+            compressive, shear, strain, elastic limit, ultimate load, ultimate strength,
+            allowable working stress, factor of safety, Hooke’s Law, Young’s Modulus of
+            Elasticity.
+
+       2.   Calculate stress, strain, ultimate strength, factor of safety, and/or modulus of
+            elasticity for materials under various load situations.
+
+       3.   Explain the types of beams, beam supports, and beam loads and state the
+            requirements for beam equilibrium.
+
+       4.   Calculate the reaction forces for simple and cantilever beams, with point and
+            distributed loads.
+
+       5.   Explain the shear forces and bending moments in a beam and the
+            compression/tension profile of a loaded beam.
+
+       6.   Calculate the shear force at any given point in a simple or cantilever beam.
+
+       7.   Calculate the bending moment at any given point in a simple or cantilever
+            beam.
+
+
+
+
+                                                                           213
+                                      Chapter 6 • Strength of Materials; Bending of Beams   215
+
+
+
+
+ OBJECTIVE 1
+
+ Define and explain, using appropriate formula where applicable, the
+ following terms as they apply to materials under load: stress (tensile,
+ compressive, shear), strain, elastic limit, ultimate load, ultimate
+ strength, allowable working stress, factor of safety, Hooke’s Law,
+ Young’s Modulus of Elasticity.
+
+
+
+
+STRESS
+
+
+When an external load (or force) is applied to a solid, supporting structure, the
+support material must be sufficiently strong to withstand the load. Otherwise the
+support will fail in some fashion. An internal resistance is set up within the
+material itself. This internal resistance to the external force is called stress.
+
+The amount of stress that exists in a material is determined by the amount of
+load (or force) that is applied and on the cross-sectional area that is supporting
+(or resisting) the load. Therefore, when a particular load is applied externally to a
+material, the amount of stress can be calculated as follows.
+
+                         Load (in newtons)
+        Stress   =                             where N/m2 = Pascals
+                       Area (in square metres)
+
+Note: Since Pascals are very small units it is quite common to use the larger
+units of:
+
+       kilopascal (kPa)      =    1 000 Pa (103 Pa)
+      megapascal (MPa)       =    1 000 000 Pa (106 Pa)
+       gigapascal (GPa)      =    1000 000 000 Pa (109 Pa)
+
+There are various types of stresses set up in materials, each depending upon how
+the load is applied. The most common types are tensile, compressive, and shear
+stresses.
+
+Tensile Stress
+
+When the external forces tend to stretch the material, then the material is said to
+be in tension and the stress is called tensile stress. In this case, the load or force
+is referred to as the tensile load or the tensile force. Fig. 1 shows a bar with a
+tensile load.
+      216      A1 •Third Class • SI Units
+
+
+
+FIGURE 1
+Material with Tensile
+Load
+
+
+
+
+                         Simple examples of supports with tensile stress would be the hangers of a top-
+                         supported steam drum or the lifting cables of a crane.
+
+                         Compressive Stress
+
+                         When the external forces tend to compress the material, then the material is said
+                         to be in compression, and the stress is called compressive stress. The load or
+                         force is referred to as the compressive load or the compressive force. Fig. 2
+                         shows a bar with a compressive load.
+
+FIGURE 2
+Material with
+Compressive Load
+
+
+
+                         Simple examples of supports with compressive stress are the vertical “legs” of
+                         the steelwork supporting a boiler, the vertical columns supporting a large
+                         building, or the steel base that supports a large turbine.
+
+                         Shear Stress
+
+                         When fastening components, such as bolts, rivets, and pins are required to hold
+                         large structural pieces together, there are stresses established which tend to shear
+                         the component apart, through it’s cross-section. The load or forces are acting
+                         across the component, rather than longitudinally. The force is perpendicular to
+                         the component that is under stress.
+
+                         Fig. 3 shows an example of a rivet, which is holding two plates together.
+                         Horizontal forces applied to the plates are attempting to pull them apart, but the
+                         cross-section of the rivet is opposing this attempt. If the rivet were to fail it
+                         would shear off (that is, the top and bottom halves of the rivet would separate by
+                         sliding away from each other) in line with the external forces. So the area that is
+                         resisting shear is the cross sectional area of the rivet, indicated as the “sheer
+                         surface” in Fig. 3. Since there is only one surface (or cross-section) opposing the
+                         forces, the rivet is in single shear.
+                                     Chapter 6 • Strength of Materials; Bending of Beams          217
+
+
+
+                                                                                       FIGURE 3
+                                                                                       Rivet in Single Shear
+
+
+
+
+Fig. 4 shows an example of double shear. In this case, the bolt has two cross-
+sections, A and B, across which the bolt would have to shear. Therefore, there is
+twice the area of material supporting the load, so the area resisting shear is twice
+the cross sectional area of the bolt.
+                                                                                       FIGURE 4
+                                                                                       Bolt in Double Shear
+
+
+
+
+STRAIN
+
+When a material is subjected to sufficient external force it will become deformed
+in some way. In some cases (for example, a bungie cord) the deformation is very
+visible, while in others the deformation will be so slight that it is visually
+undetectable.
+
+The simplest forms of strain, called linear strain, occur when tensile or
+compressive forces cause a deformation. A tensile force will tend to increase the
+length of a material, while a compressive force will tend to decrease the length.
+Whenever a load or force actually results in deformation, the material is said to
+experience strain, and the strain can be defined as “the ratio of the change in
+length to the original length”. This can be written as follows:
+
+                                    increase or decrease in length (Δl)
+       Linear Strain (ε)     =
+                                            original length (l)
+
+Note: Strain itself has no units. However, when calculating strain it is important
+      to ensure that the change in length and the original length are expressed
+      in exactly the same units, whether they be mm, cm, or m.
+218   A1 •Third Class • SI Units
+
+
+
+
+                 ELASTIC LIMIT
+
+
+                Elasticity is the ability of a material to return to its original dimensions when a
+                deforming load is removed from it. If a material has this ability it is said to be an
+                elastic material. However, if excessive load is applied to a material, with
+                correspondingly excessive stress in the material, there will be a point at which the
+                material will not return to its original dimensions when the load is removed. The
+                maximum stress that a material can withstand and still return to its original
+                dimensions when the load is removed is called the elastic limit for the material.
+                The elastic limit is expressed in stress units, which are N/m2.
+
+
+                 ULTIMATE (OR MAXIMUM) LOAD
+
+                When a material is designed for a specific purpose it is designed to carry a certain
+                maximum load. This is the absolute maximum, or ultimate load (in Newtons)
+                that can be applied to the material before breakage can be expected.
+
+
+                 ULTIMATE STRENGTH (OR ULTIMATE STRESS)
+
+                The maximum stress that a material can withstand before breakage occurs is
+                called the ultimate strength or, alternatively, the ultimate stress of the material. It
+                occurs at the ultimate load and is related to it as follows:
+
+                                                            ultimate or maximum load (newtons)
+                        Ultimate Strength (N/m2)       =
+                                                              original cross - sectional area (m 2 )
+
+
+                 ALLOWABLE WORKING STRESS
+
+                When a material under stress is at its normal load conditions (that is, the
+                conditions under which it normally “works”) it is said to be at its working
+                stress. Often codes of construction will dictate what the maximum stress on a
+                material may be, considering the material design. This maximum stress is called
+                the allowable working stress or, alternatively, the allowable stress or the
+                maximum allowable working stress.
+                                      Chapter 6 • Strength of Materials; Bending of Beams   219
+
+
+
+FACTOR OF SAFETY
+
+
+Materials are designed with a certain ultimate stress. Their allowable working
+stresses, however, are far below the ultimate. This margin is maintained to ensure
+a level of safety. The ratio of the ultimate stress to the allowable working stress is
+referred to as the factor of safety. This can be expressed as follows:
+
+                                          ultimate stress (N/m 2 )
+        Factor of Safety     =
+                                     allowable working stress (N/m 2 )
+
+
+HOOKE’S LAW AND THE MODULUS OF ELASTICITY
+
+
+In general and up to a point, when a material is being stressed within its elastic
+limit there is a direct relationship between the stress in the material and the strain
+that is produced. As the stress increases, the strain increases proportionately. The
+relationship, known as Hooke’s Law, can be stated in the following equation:
+
+        Stress (σ)    =     E × Strain (ε)
+
+The “E” in this equation refers to Young’s Modulus of Elasticity (also known
+as, elastic modulus), which is a constant value for any given material. So, the
+equation simply states that, for any give material, the stress is equal to the strain
+times the modulus of elasticity. The equation may be rearranged to indicate the
+Modulus of Elasticity (E), as follows:
+
+                               Stress (N/m 2 )
+        E (N/m2)       =
+                                    Strain
+
+The units for the modulus of elasticity are N/m2, which is equivalent to pascals.
+In fact, the actual modulus for the more common materials is quoted in
+gigapascals (GPa). Some typical values of E are:
+
+        Steel:  200 GPa          =    200 × 109 Pa
+        Copper: 110 GPa          =    110 × 109 Pa
+        Aluminum: 70 GPa         =    70 × 109 Pa
+220   A1 •Third Class • SI Units
+
+
+
+
+                 OBJECTIVE 2
+                 Calculate stress, strain, ultimate strength, factor of safety, and/or
+                 modulus of elasticity for materials under various load situations.
+
+
+
+
+                 INTRODUCTION
+
+
+                The example problems presented in this objective make use of the principles and
+                equations explained in Objective 1. The student should study these problems and
+                then use the same approaches to solve the Self-Test Problems at the end of the
+                Objective.
+
+                Example 1:
+
+                A framework tie bar is 5 cm diameter and is subjected to a tensile load of 100
+                kN. What is the stress in the tie?
+
+                Solution:
+                                      Area of tie = 0.7854 d2 m2
+                                                  = 0.7854 × (0.05 m)2
+                                                  = 0.001 963 5 m2
+                                                        load
+                                            Stress =
+                                                        area
+                                                           100 kN
+                                                   =
+                                                        0.001 963 5 m 2
+                                                   = 50 929 kPa (Ans.)
+
+                Example 2:
+
+                A column of solid rectangular cross-section supports a load of 107 kN. If the
+                dimensions of the column are 5 m high by 5 cm x 7.5 cm., what compressive
+                stress is produced in the column?
+                                      Chapter 6 • Strength of Materials; Bending of Beams   221
+
+
+Solution:
+                   Area of column = 0.05 m × 0.075 m
+                                       = 0.003 75 m2
+
+                                            load
+                               Stress =
+                                            area
+
+                                              107 kN
+                                       =
+                                            0.003 75 m 2
+                                       = 28 533 kPa (Ans.)
+Example 3:
+
+A round pin, 5 cm diameter, is held in a concrete wall as shown and a load of 10
+kN is applied downwards on the pin. What will be the shear stress in the pin?
+
+
+
+
+Solution:
+
+In this case the pin will tend to shear at the wall and the area resisting shear is the
+cross- sectional area of the pin.
+                         Area of pin = 0.7854 d2
+                                     = 0.7854 × (0.05m)2
+                                     = 0.001 963 5 m2
+                                            load
+                        Shear Stress =
+                                            area
+                                                10 kN
+                                       =
+                                            0.001 963 5 m 2
+                                       = 5 093 kPa (Ans.)
+
+Example 4:
+
+A 2.5 cm diameter bolt is in a connection as shown. If the load carried is 30 kN,
+calculate the shear stress in the bolt.
+222   A1 •Third Class • SI Units
+
+
+
+
+                Solution:
+
+                    In this case, the bolt is in double shear.
+
+                              Area resisting shear = 2 × 0.7854 d2
+
+                                                       = 2 × 0.7854 × (0.025 m)2
+
+                                                       = 0.000 981 75 m2
+
+                                                            load
+                                               Stress =
+                                                            area
+
+                                                                 30 kN
+                                                       =
+                                                            0.000 981 75 m 2
+
+                                                       = 30 559 kPa (Ans.)
+
+                Example 5:
+
+                A steel bar is 2 m long. The bar shortens by 4 mm when a compressive load is
+                applied. What will be the strain?
+
+                Solution:
+                                                            decrease in length
+                                               Strain =
+                                                             original length
+
+                                                             4 mm
+                                                       =
+                                                            2000 mm
+                                                       = 0.002 (Ans.)
+                                     Chapter 6 • Strength of Materials; Bending of Beams   223
+
+
+Example 6:
+
+A steam line, 25 m long, expands 2 cm when brought to operating temperature.
+What is the strain?
+
+Solution:
+                                          increase in length
+                             Strain =
+                                            original length
+
+                                           2 cm
+                                     =
+                                          2500 cm
+
+                                     = 0.000 8 (Ans.)
+
+Example 7:
+
+A steel specimen, 1.25 cm in diameter, is tested in a tensile testing machine until
+it breaks. The maximum load applied is 55 000 N. Calculate the ultimate tensile
+strength of the material.
+
+Solution:
+
+                                                maximum load
+                 Ultimate strength =
+                                          original cross sectional area
+
+                              Area = 0.7854 × (0.0125 m)2
+
+                                     = 0.000 122 7 m2
+
+                                             55 000 N
+                 Ultimate strength =
+                                          0.000 122 7 m 2
+
+                                     = 448 247 760 Pa
+
+                                     = 448 248 kPa (Ans.)
+
+Example 8:
+
+A piston rod is 10 cm in diameter and carries a working load of 800 kN. If the
+material has an ultimate strength of 800 000 kPa, what is the Factor of Safety?
+224   A1 •Third Class • SI Units
+
+
+
+                Solution:
+
+                                             Area = 0.7854 × (0.1 m)2
+                                                  = 0.007 854 m2
+
+                                                             load
+                                   Working Stress =
+                                                             area
+
+                                                               800 kN
+                                                   =
+                                                            0.007 854 m 2
+
+                                                   = 101 859 kPa
+
+                                                            Ultimate Stress
+                                   Factor of Safety =
+                                                            Working Stress
+
+                                                            800 000 kPa
+                                                   =
+                                                            101 859 kPa
+
+                                                   = 7.85 (Ans.)
+
+                Example 9:
+
+                A steel bar is 5 m long and has a cross sectional area of 20 cm2. It supports a
+                tensile load of 150 kN. If the bar’s ultimate strength is 600 MPa and E for steel
+                is 200 GPa, calculate:
+
+                        (a) the stress in the bar
+                        (b) the strain produced
+                        (c) the amount the bar is stretched
+                        (d) the factor of safety
+
+                Solution:
+
+                                                             load
+                        (a)                   Stress =
+                                                             area
+
+                                                              150 kN
+                                                        =
+                                                             0.002 m 2
+
+                                                        = 75 000 kPa or 75 MPa (Ans.)
+                                   Chapter 6 • Strength of Materials; Bending of Beams   225
+
+
+
+                                        stress
+       (b)                  Strain =
+                                          E
+
+                                        75×106
+                                    =
+                                        200×109
+
+                                    = 0.000 375 (Ans.)
+
+                                        increase in length
+       (c)                  Strain =
+                                          original length
+
+                 Increase in length = strain × original length
+
+                                    = 0.000 375 × 5000 mm
+
+                                    = 1.875 mm (Ans.)
+
+                                        ultimate stress
+       (d)        Factor of safety =
+                                        working stress
+
+                                        600 MPa
+                                    =
+                                         75 MPa
+
+                                    = 8 (Ans.)
+
+Example 10:
+
+A material having an ultimate strength of 350 MPa is used in a heat exchanger at
+various conditions of temperature. Find the factor of safety if:
+
+       (a) at a working temperature of 600 K the allowable stress is 86 MPa.
+
+       (b) at a working temperature of 680 K the allowable stress is 65 MPa.
+
+Solution:
+
+                                        ultimate stress
+       (a)        Factor of safety =
+                                        working stress
+
+                                        350
+                                    =
+                                        86
+
+                                    = 4.1 (Ans.)
+226   A1 •Third Class • SI Units
+
+
+
+                                                          350
+                        (b)        Factor of safety =
+                                                           65
+
+                                                      = 5.4 (Ans.)
+
+                Example 11:
+
+                A cylinder casing bolt with an effective length of 300 mm and diameter of 75
+                mm (minimum) is heated to 200°C on fitting. While hot, the nut is tightened so
+                that no stress is produced in the bolt. If the bolt shortens by 0.7 mm when it
+                cools, calculate the stress, strain and force in the bolt. The modulus of elasticity
+                for the bolt material is 200 GPa.
+
+                Solution:
+
+                                                  decrease in length
+                                     Strain =
+                                                   original length
+
+                                                  0.7 mm
+                                              =
+                                                  300 mm
+                                              = 0.002 33 (Ans.)
+                                     Stress = E × strain
+
+                                              = 200 × 109 × 0.002 33
+
+                                              = 0.466 × 109 Pa
+
+                                              = 466 MPa (Ans.)
+
+                                      Load = stress × area
+
+                                              = 466 × 0.7854 × 0.0752
+
+                                              = 2.06 MN (Ans.)
+                                    Chapter 6 • Strength of Materials; Bending of Beams   227
+
+
+
+
+Self Test Problems
+1.     Three bolts are required to support a total load of 6.75 tonnes. The
+       allowable stress in the bolts is 55 900 kPa. What is the minimum diameter
+       required for each bolt?
+                                                                  (Ans. 22.44 mm)
+
+2. A cold-rolled steel bar is 76 mm diameter and 1829 mm long. When heated
+      through 56°C, the bar expands by 1.05 mm. If the allowable stress in the
+      bar is 115 939 kPa and the ultimate tensile stress is 579 180 kPa, calculate
+      a) the strain, b) the modulus of elasticity for the material, and c) the
+      allowable load.
+
+                                (Ans. a) 0.000574, b) 20.12 × 107 kPa, c) 526 kN)
+
+3.     A steel tube is 7 m long and is 6 cm OD, with a wall thickness of 4 mm.
+       It hangs vertically with a load of 400 kg at its lower end. If the modulus
+       of elasticity is 210 × 106 kPa, find a) the stress induced, b) the extension
+       of the tube, and c) the strain.
+                                  (Ans. a) 5 576 kPa, b) 0.0186 cm, c) 0.000 026 6)
+
+4.     A knuckle joint consists of a forked end with a 2 cm diameter pin
+       through it. The pin carries a load of 20 kN. Calculate the shear stress in
+       the pin.
+
+                                                                (Ans. 31 831 kPa)
+
+5.     The material used for a piston rod has an ultimate strength of 414 MPa.
+       The maximum load on the piston is to be 70 kN and the factor of safety
+       must be 12. Calculate a) the working (or allowable) stress of the piston
+       rod and b) the diameter of the piston rod.
+                                                   (Ans. a) 34.5 MPa b) 5.0 cm)
+
+6.     A brass rod, 500 mm long, has a diameter of 18 mm. An unknown force
+       is applied to the rod, causing it to elongate by 0.7 mm. How much was
+       the force? Young’s Modulus for brass is 91 × 106 kPa.
+                                                               (Ans. 32.360 kN)
+      228     A1 •Third Class • SI Units
+
+
+
+
+                         OBJECTIVE 3
+                         Explain the types of beams, beam supports, and beam loads and
+                         state the requirements for beam equilibrium.
+
+
+
+
+                         TYPES OF BEAMS
+
+
+                        A beam is a structural member that is subjected to loads applied perpendicular or
+                        transverse to its longitudinal axis. Steel structuresl that support piping, boilers,
+                        catwalks, cranes, etc. are examples of beams. When designing a beam, the nature
+                        of the loads carried and the methods of supporting the beam must be known.
+
+                        Beams may be classified as simple, cantilever, overhanging, fixed and continuous
+                        or any combination of these types. (The loads, P, in the following illustrations
+                        are arbitrarily shown and are not a characteristic of the beam).
+
+                        A simple beam is one that is simply supported at both ends as shown in Fig. 5.
+
+
+FIGURE 5
+Simple Beam
+
+
+
+
+                        A cantilever beam has one end fixed and the other end free to move as shown
+                        in Fig. 6.
+
+FIGURE 6
+Cantilever Beam
+                                    Chapter 6 • Strength of Materials; Bending of Beams         229
+
+
+An overhanging beam has two supports, with at least one support not located
+at the end of the beam. A portion of the beam extends beyond the support, as
+shown in Fig.7.
+
+                                                                                     FIGURE 7
+                                                                                     Overhanging Beam
+
+
+
+
+A fixed beam has both ends fixed as shown in Fig. 8.
+
+                                                                                     FIGURE 8
+                                                                                     Fixed Beam
+
+
+
+
+A continuous beam has more than two supports, as shown in Fig. 9.
+
+                                                                                     FIGURE 9
+                                                                                     Continuous Beam
+
+
+
+
+TYPES OF SUPPORTS
+
+
+The three basic support types for beams are called roller, pinned and fixed-end
+supports. The symbols for each are shown in Fig. 10. They are defined as
+follows:
+
+(a)    Roller support – a support that exerts a reactive force with a known line
+       of action. It is usually represented by a single, unknown force directed
+       upwards.
+
+(b)    Pinned support – a support that allows the beam freedom to rotate, but
+       prevents it from having any linear movement. The line of action of the
+       reactive force at a pinned support is unknown; it is usual to represent the
+       reactive force by two perpendicular components.
+     230    A1 •Third Class • SI Units
+
+
+
+                      (c)     Fixed support – a support that prevents the beam from translating or
+                              rotating at the point of support. The magnitude, direction and line of
+                              action of the reaction at a fixed support are all unknown; it is usual to
+                              represent the reaction by two perpendicular forces and a bending
+                              moment.
+
+FIGURE 10
+Symbols for Beam
+Supports
+
+
+
+
+                       TYPES OF LOADS
+
+
+                      The loads applied to beams are generally classified as either point loads (also
+                      called concentrated loads) or distributed loads (also known as continuous
+                      loads).
+
+                      A point load is a load that is concentrated at one particular point on the beam.
+                      The total effect of the load acts at that point only. A distributed load is spread
+                      along a length of the beam and the term “uniformly distributed” implies that the
+                      load is evenly distributed along that length.
+
+                      A beam may carry both point loads and distributed loads at the same time. The
+                      possible combinations of load, beam, and support types is almost endless.
+                                     Chapter 6 • Strength of Materials; Bending of Beams      231
+
+
+Fig 11 shows graphical representations of some examples of point and
+distributed loads. In (a) there are two point loads applied to a simply supported
+beam; (b) shows a distributed load over the entire length of a beam; (c) shows a
+point load, plus a distributed load over part of the beam only; (d) shows a point
+load, plus a distributed load over part of an overhanging beam.
+
+                                                                                     FIGURE 11
+                                                                                     Examples of Point and
+                                                                                     Distributed Loads
+
+
+
+
+Note: The mass of the beam itself, unless otherwise stated, is considered to be a
+      uniformly distributed load. However, when performing load calculations
+      on beams, if the mass of the beam is not given it can be ignored in the
+      calculation.
+
+Beam Equilibrium
+
+A beam is considered to be in equilibrium if it does not move under the
+application of the loads (apart from slight bending and end movement when
+loads are applied.). That is, once the loads have been applied and the beam has
+settled there is no further movement; the beam itself will remain stationary.
+
+For a beam to be in equilibrium, all three of the following conditions must exist:
+
+       1. Downward forces must equal upward forces
+
+       2. Forces to right must equal forces to left
+
+       3. Clockwise moments must equal anticlockwise moments
+
+Stated another way, “the algebraic sum of the forces equals zero and the
+algebraic sum of the moments equals zero”.
+
+These equilibrium principles are the basis for beam calculations, so must be
+clearly understood. Lets look at each one in some detail.
+      232    A1 •Third Class • SI Units
+
+
+
+                       Downward Forces = Upward Forces
+
+                       When carried loads are applied to a beam, whether they be point loads or
+                       distributed loads, they produce a downward force on the beam. Unless this
+                       downward force is counteracted by an equal amount of upward force, the beam
+                       would move downwards and, therefore, not be in equilibrium.
+                       We know that the downward force (or load) is supported by the beam supports.
+                       It follows, then, that the beam supports must apply an upward force on the
+                       beam, which balances the downward force of the load. The upward force that is
+                       applied by a given support is called the reaction force at that support. From this,
+                       we can say that the total of the upward reaction forces must equal the total of the
+                       downward load forces, in order for the beam to be in equilibrium.
+
+                       Fig. 12 shows examples of simple beams with force diagrams, which replace the
+                       supports with their respective reaction forces.
+
+                              For the beam in (a) to be in equilibrium, P1 + P2 must equal R1 + R2
+                              For the beam in (b) to be in equilibrium, P1 + P2 must equal R1 + R2 + R3
+
+FIGURE 12
+Load, Support,
+Reaction Diagrams
+
+
+
+
+                       Forces to the Right = Forces to the Left
+
+                       To ensure a beam remains in lateral (side-to-side) equilibrium, any sideways
+                       forces must be counteracted by equal, but opposite, sideways forces. In true
+                       space, these forces could exist in any direction on the horizontal plane. For our
+                       purposes we will assume the forces are acting to the right and/or to the left.
+
+                       Figure 13 shows an example of a beam with a lateral load, FR pushing to the
+                       right, and the opposing force, FL pushing to the left. For the beam to be in
+                       equilibrium, FL must equal FR. Unless lateral forces are specifically mentioned in
+                       a problem, they should not be considered in the calculation.
+                                    Chapter 6 • Strength of Materials; Bending of Beams       233
+
+
+
+                                                                                     FIGURE 13
+                                                                                     Lateral Loads
+
+
+
+
+Clockwise Moments = Anticlockwise Moments
+
+A moment is the product of a perpendicular force times the distance of the
+force from a given point, which will cause rotation about that point. In a beam,
+where several forces and reactions are occurring simultaneously, it is possible to
+consider ANY point on the beam and the moments that exist around that point.
+Some forces will tend to rotate the beam in a clockwise direction around the
+point, creating a clockwise moment, while others will tend to rotate the beam in
+an anticlockwise (also called counterclockwise) direction around the point,
+creating an anticlockwise moment.
+
+For a beam to be in equilibrium, the sum of the clockwise moments must equal
+the sum of the anticlockwise moments at ANY given point on the beam. The
+total moments will then balance each other and no rotation can occur.
+
+For example, consider Fig. 14. This is a beam, in equilibrium, with two supports
+and two point loads.
+
+                                                                                     FIGURE 14
+                                                                                     Clockwise and
+                                                                                     Anticlockwise
+                                                                                     Moments
+
+
+
+
+In (a), consider the beam as if it would be free to pivot about the left support.
+The right support is exerting an upward reaction force, R2, on the beam. By
+examination we can see that if P1 and P2 were removed, then R2 would tend to
+make the beam rotate in an anticlockwise direction around the pivot. Similarly, if
+234   A1 •Third Class • SI Units
+
+
+
+                R2 were removed, then both P1 and P2 would tend to make the beam rotate in a
+                clockwise direction around the pivot.
+
+                Since moment is equal to force (in newtons) times distance (in metres) from the
+                pivot, the anticlockwise moment will be R1 × 8 Nm. The total clockwise moment
+                will be P1 × 4 + P2 × 11 Nm. For equilibrium to occur, then, R1 x 8 must equal
+                P1 × 4 + P2 × 11 Nm.
+
+                 A similar exercise can be performed in (b), but with the pivot point now at the
+                 right hand support. In this case, however, notice that R1 and P2 cause a
+                 clockwise moment, while P1 causes an anticlockwise moment about the pivot.
+
+                 The key to remember is that no matter which point on the beam is chosen (and
+                 it doesn’t have to be at a support) the total clockwise moments must equal the
+                 total anticlockwise moments for the beam to be in equilibrium.
+                                    Chapter 6 • Strength of Materials; Bending of Beams   235
+
+
+
+
+OBJECTIVE 4
+Calculate the reaction forces for simple and cantilever beams, with
+point and distributed loads.
+
+
+
+
+REACTION FORCES
+
+
+When considering loads and stresses on a beam, it is often useful to determine
+the reaction forces, which occur at the beam supports, as a result of the various
+loads on the beam. The conditions of equilibrium are used to calculate these
+reactions, remembering that reaction forces are the upward forces applied to the
+beam by the supports, to counteract the downward forces of the loads.
+
+Example 12:
+
+A simply supported beam is loaded as shown in the sketch below. Calculate the
+reactions, R1 and R2 , neglecting the mass of the beam.
+
+
+
+
+Solution:
+
+Find moments about R1 (that is, consider R1 as the pivot point and take
+moments about it):
+
+                                   Clockwise moments = Anticlockwise moments
+
+   (500 N × 8 m) + (5000 N × 15 m) + (4000 N × 20 m) = R2 × 30 m
+
+                 4000 Nm + 75 000 Nm + 80 000 Nm = R2 ×30 m
+
+                                                              159 000 Nm
+                                                     R2 =
+                                                                 30 m
+
+                                                         = 5300 N (Ans.)
+236   A1 •Third Class • SI Units
+
+
+
+                                   now using: Upward forces = Downward forces
+                                                     R1 + R2 = 500 N + 5000 N + 4000 N
+                                                               = 9500 N
+                                                          R1 = 9500 N – R2
+
+                                                               = 9500 N − 5300 N
+                                                               = 4200 N (Ans.)
+                We could have taken moments about R2 and come up with the same answers, as
+                follows:
+                Clockwise moments =         anticlockwise moments
+                          R1 × 30 m     =   (4000 N × 10 m) + (5000 N × 15 m) + (500 N × 22 m)
+                          R1 × 30 m     =   40 000 Nm + 75 000 Nm + 11 000 Nm
+                                            126 000 Nm
+                                   R1   =
+                                               30 m
+                                        =   4200 N (Ans.)
+                Example 13:
+                A simply supported beam is 20 m long and carries a uniformly distributed load of
+                100 N/m. Determine the reactions R1 and R2 by observation and by calculation.
+                Solution:
+
+
+
+
+                By observation, it is clear that, due to symmetry, the reactions R1 and R2 are
+                equal. That is, they will carry equal amounts.
+
+                      Total load carried on the beam = 100 N/m × 20 m
+                                                        = 2000 N
+
+                    Since this load is shared equally by R1 and R2
+                                                   R1 = 1000 N (Ans.)
+                                               and R2 = 1000 N (Ans.)
+                                    Chapter 6 • Strength of Materials; Bending of Beams   237
+
+
+By calculation:
+
+When considering uniformly distributed (U.D.) loads, we must replace the
+uniformly distributed load, in the calculation, by an equivalent point load. This
+load will act at the mid point of the distributed load. In this problem the total
+U.D. load is equal to 2000 N and is considered to be at the center of the beam. A
+force diagram can be drawn as shown.
+
+
+
+
+Now, consider the moments about R1:
+
+                    Clockwise moments = Anticlockwise moments
+                         2000 N × 10 m = R2 × 20 m
+                                              20 000 Nm
+                                      R2 =
+                                                 20 m
+                                          = 1000 N (Ans.)
+
+                         Upward forces = downward forces
+                                R1 + R2 = 2000 N
+                                      R1 = 2000 N – R2
+                                          = 2000 N – 1000 N
+                                          = 1000 N (Ans.)
+
+Example 14:
+
+A simply supported beam is loaded as shown. Calculate the reactions R1 and R2.
+238   A1 •Third Class • SI Units
+
+
+
+                Solution:
+                A distributed load of 200 N/m is shown over a length of 15 m. This results in a
+                total load of 200 x 15 N = 3000 N. This can be replaced by a 3000 N point load
+                located at the mid-point of the U.D. load (that is, at 7.5 m from R1). Thus, the
+                moment of the U.D. load about R1 becomes 3000 N x 7.5 m.
+                Taking moments about R1:
+                                     Clockwise moments = Anticlockwise moments
+
+                      (1000 N × 5 m) + (2000 N × 20 m) = R2 × 30 m + (3000 N × 7.5 m)
+
+                                   5000 Nm + 40 000 Nm = R2 × 30 m + 22 500 Nm
+                                                                67 500 Nm
+                                                       R2 =
+                                                                   30 m
+                                                           = 2250 N (Ans.)
+                                          Upward forces = Downward forces
+                                                 R1 + R2 = 1000 N + 2000 N + 3000 N
+                                                           = 6000 N
+                                                       R1 = 6000 N – R2
+
+                                                           = 6000 N − 2250 N
+                                                           = 3750 N (Ans.)
+                Example 15:
+
+                A cantilever beam carries loads as shown. Calculate the reaction (R1) at the wall.
+                                     Chapter 6 • Strength of Materials; Bending of Beams   239
+
+
+Solution:
+
+In the case of a cantilever, there will be only one reaction, since the only support
+is at the wall. There will be a moment in the wall to balance the moments
+produced by the forces. However, since only the reaction, R1 is to be found, we
+only need to equate upward and downward forces.
+
+                          Upward forces = Downward forces
+                                       R1 = 1000 N + 500 N + 1500 N
+                                            = 3000 N (Ans.)
+Example 16:
+A 10 m long cantilever beam carries a downward point load of 2000 N and a
+U.D. load of 100 N/m. What will be the reaction at the wall?
+Solution:
+
+                          Upward forces = Downward forces
+
+                         Reaction at wall = 2000 N + (100 N/m × 10m)
+                                            = 2000 N + 1000 N
+                                            = 3000 N (Ans.)
+Example 17:
+A beam is 40 metres long and has two supports. One support is located at the
+extreme right end and the other is at 10 m from the left end. A 600 kN point
+load is at 5 m from the right end. A uniformly distributed load of 150 kN/m is
+carried between the extreme left end of the beam and the center of the beam.
+Find the reaction forces at each support.
+Solution:
+First, draw a force diagram to represent the problem, as follows:
+240   A1 •Third Class • SI Units
+
+
+
+                The simplest would be to take moments about R2.
+                The distributed load can be replaced by a point load equal to 150 kN/m x 20 m
+                = 3000 kN. The point of action of this load is at it’s mid-point, which is 30 m
+                from R2.
+                Taking moments about R2:
+                                    Clockwise moments = Anticlockwise moments
+
+                                                 R1 x 30 = (3000 kN × 30 m) + (600 kN × 5.0 m)
+                                                 R1 x 30 = 90000 kNm + 3000 kNm
+                                                              93 000 kNm
+                                                      R1 =
+                                                                 30 m
+                                                          = 3100 kN (Ans.)
+
+                                     and: Upward forces = Downward forces
+                                                 R1 + R2 = 3000 kN + 600 kN
+                                                          = 3600 kN
+                                                      R2 = 3600 kN – R1
+
+                                                          = 3600 kN − 3100 kN
+                                                          = 500 kN (Ans.)
+
+
+                Self Test Problems
+                7.      A 33m beam has two supports. It overhangs both supports by 5 m. The
+                        beam carries a point load of 600 kN at the extreme right end and another
+                        point load of 900 kN at 8 m from the left end. It also has a distributed
+                        load of 159 kN/m over its entire length. Calculate the support reactions.
+
+                                         (Ans. left support = 3297 kN; right support = 3453 kN)
+                                     Chapter 6 • Strength of Materials; Bending of Beams       241
+
+
+
+
+ OBJECTIVE 5
+Explain the effects of shear forces and bending moments in a beam
+and the compression/tension profile of a loaded beam.
+
+
+
+
+SHEAR FORCES AND BENDING MOMENTS IN BEAMS
+
+
+When a beam carries loads, stresses are set up that must be safely carried by the
+beam material. Perpendicular loads, or forces, apply both shear and bending
+stresses to a beam. The beam design must account for both stress types so that
+the correct material and beam configuration can be determined.
+
+In the case of shear, a beam will tend to fail under the action of perpendicular
+loads as shown in Fig. 15. The beam will tend to separate, by simply “sliding”
+apart at a cross-section of the beam.
+
+                                                                                      FIGURE 15
+                                                                                      Shear Forces
+
+
+
+
+The force that acts parallel to the shear surface to cause shear stress is known as
+the shear force at that cross-section. The shear force at any given cross-section
+is equal to the algebraic sum of the external forces, acting normal to the beam,
+on one side of the section. That is, the shear force at any point along a beam is
+equal to the sum of the perpendicular forces on either the left side or the right
+side of that point. This will be made clearer in the next Objective.
+
+In the case of bending, the beam could fail, by excessive bending in either
+direction as shown in Fig. 16.
+       242     A1 •Third Class • SI Units
+
+
+
+FIGURE 16
+Bending
+
+
+
+
+                           Fig. 16(a) shows “hogging”, in which the center of the beam bends upwards. Fig.
+                           16(b) shows “sagging” in which the center of the beam bends downwards.
+
+                           When beams bend, the outside fibers are in either tension or compression and it
+                           is here that failure occurs, due to tearing or crushing of the fibers. In Fig. 16(a)
+                           for example, the top fibers are being stretched (due to tension) and the bottom
+                           fibers are being shortened (due to compression).
+
+                           As the direction of the stress reverses from top to bottom, there is a point in the
+                           beam where there is no stress. This point is called the neutral axis.
+
+                           Fig. 17 represents a cross-section through the beam in Fig. 16(b), and indicates
+                           the simple bending stress distribution for the sagging beam. The neutral axis
+                           passes through the point at which there is no stress. The maximum compression
+                           and maximum tension will occur where the beam is bending the most, which is
+                           at the extreme outside surfaces.
+
+FIGURE 17
+Stress Distribution in a
+Beam
+                                    Chapter 6 • Strength of Materials; Bending of Beams      243
+
+
+Because beams must resist both bending and shear stresses, beam configuration
+is important if minimum material use (and cost) is desired.
+
+The most common beam is the steel I-beam, as shown in Fig. 18. In the I-beam,
+the two “broad flanges” are designed to resist bending moments, by being
+located at the extreme outside surfaces where compression and tension due to
+bending are at a maximum. The central “narrow web” resists the shear force.
+Of all common beams, this design has the greatest strength per unit mass.
+
+Certain properties of the cross-sectional areas of I beams and other structural
+shapes are readily available from tables. The beams are usually designated with a
+number, such as 12I31.8, where 12 denotes the nominal depth of the beam and
+31.8 denotes the weight of the beam per linear length. The actual depth and
+other pertinent properties of the section, such as flange and web dimensions, can
+be obtained from tables.
+
+                                                                                    FIGURE 18
+                                                                                    Cross-Section of an I
+                                                                                    Beam
+     244     A1 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 6
+                        Calculate the shear force at any given point in a simple or cantilever
+                        beam.
+
+
+
+
+                        SHEAR FORCE AT A POINT (OR CROSS-SECTION)
+
+
+                       Note: Since shear occurs in a cross-section of the beam, the term “section” is
+                       often used interchangeably with “point.” In the following discussions, then,
+                       “section” refers to a “point” on the beam.
+
+                       When a beam shears, the fibres of the beam will move parallel to the resultant of
+                       the vertical forces, Fig. 19.
+FIGURE 19
+Beam Shear
+
+
+
+
+                       The shear force at any section in a beam is defined as “the algebraic sum of the
+                       vertical forces to the right or left of the section being considered”. For any
+                       loaded beam, then, it is possible to determine what the shear force is at any point
+                       on the beam by simply finding the forces on one side of the point and then
+                       determining their algebraic sum. Algebraic sum means that we will be adding
+                       positive and negative forces together. For a horizontal beam, forces that act
+                       downwards will be considered as positive (+) and forces that act upwards will be
+                       considered as negative (−).
+
+                       Example 18:
+
+                       A simply supported beam is loaded as shown. Calculate the shear force at a
+                       section (point) in the beam, located 3 m from R1.
+                                     Chapter 6 • Strength of Materials; Bending of Beams   245
+
+
+
+
+Solution:
+
+First we need to determine all the forces, including the reactions at the supports,
+R1 and R2:
+
+Take moments about R1:
+
+              Anticlockwise moments = Clockwise moments
+
+                             R2 × 10 m = (4000 N × 1 m) + (2000 N × 5 m)
+
+                             R2 × 10 m = 4000 Nm + 10 000 Nm
+                                             14 000 Nm
+                                     R2 =
+                                                10 m
+                                         = 1400 N
+
+                        Upward forces = Downward forces
+                               R1 + R2 = 4000 N + 2000 N
+                                         = 6000 N
+
+                                     R1 = 6000 N − 1400 N
+                                         = 4600 N
+
+Now calculate the shear force at a section 3 m from R1 (see ‘AA’ in the sketch).
+246   A1 •Third Class • SI Units
+
+
+
+                Shear force is equal to the algebraic sum of the forces to the right or left of the
+                section. We will consider the forces to right (with downward forces being
+                positive and upward forces being negative)
+
+                                           Shear force = 2000 N + (−1400 N)
+                                                         = 600 N (Ans.)
+
+                We can check this by considering forces to left of ‘AA’, since the result should be
+                the same.
+
+                                           Shear force = 4000 N + (− 4600 N)
+
+                                                         = − 600 N (Ans.)
+
+                The difference in sign between the two answers simply indicates that if this beam
+                were to fail by shearing at ‘AA’, the right side of the section would move
+                downwards relative to the left side.
+
+
+
+
+                Example 19:
+
+                A simply supported beam is loaded as shown. Find the shear force at a section
+                10 m from R1.
+                                     Chapter 6 • Strength of Materials; Bending of Beams   247
+
+
+Solution:
+
+In this case the beam is symmetrically loaded; therefore R1 and R2 are equal.
+
+                      Total upward force = Total downward force
+
+                                  R1 + R2 = 1000 N + 1000 N + (20 m × 100 N/m)
+                                            = 4000 N
+                     Therefore:
+                                       R1 = 2000 N
+                            and        R2 = 2000 N
+
+Now consider the portion of the beam to the right of ‘AA’:
+
+
+
+
+            U.D. load to the right of AA = 100 N/m × 10 m
+                                            = 1000 N
+
+  Total downward forces to right of AA = 1000 N + 1000 N
+                                            = 2000 N
+     Total upward forces to right of AA = 2000 N
+
+            Therefore shear force at AA = 2000 − 2000
+                                            = 0 (Ans.)
+
+Since the beam is symmetrically loaded, at the center of the beam the shear force
+changes from a positive value to a negative value; thus the resultant shear force is
+zero. Positions of zero shear force are important because they indicate the
+positions of maximum bending. This beam could not fail by shearing at its
+center of span.
+
+Example 20:
+
+A cantilever beam 10 m long, supported at its left hand end, carries a U.D. load
+of 200 N/m along its length and a point load of 1000 N at its extreme right hand
+end. Sketch the beam loading diagram and calculate the shear force at the wall.
+248   A1 •Third Class • SI Units
+
+
+
+                Solution:
+
+
+
+
+                                         Total U.D. load = 200 N/m × 10 m
+
+                                                            = 2000 N
+
+                Consider forces to the right of the wall:
+
+                                   Total downward forces = 2000 N + 1000 N
+
+                                                            = 3000 N
+
+                                     Total upward forces = 0
+
+                     therefore:
+                                       Shear force at wall = 3000 N (Ans.)
+
+                The direction of this force is downwards and if this beam were to fail in shear, it
+                would fail at the wall and the beam would move downwards.
+
+
+                Self Test Problems
+                8.      A cantilever carries a point load of 200 kN at the free end, another point
+                        load of 130 kN at its centre, and a distributed load of 50 kN/m over it’s
+                        entire length. If the cantilever is 12 m long, what is the shear force at a
+                        point 4 metres from the wall?
+                                                                                     (Ans. 730 kN)
+
+                9.      A beam is 14 m long and has a UD load of 60 kN/m in the middle 10m
+                        of the beam. A point load of 200 kN rests on the left end of the beam
+                        and a point load of 300 kN is located at 4m from the right end. If the
+                        supports are located at 2 m from each end of the beam, find the shear
+                        force at the center of the beam.
+                                                                                (Ans. 100 kN)
+                                    Chapter 6 • Strength of Materials; Bending of Beams   249
+
+
+
+
+ OBJECTIVE 7
+Calculate the bending moment at any given point in a simple or
+cantilever beam.
+
+
+
+
+BENDING MOMENT AT A POINT (OR SECTION)
+
+
+The bending moment at any point on a beam is the algebraic sum of the
+moments to the left or the right of the point. The important thing to remember
+when performing calculations for bending moments is that the distances used are
+always from the point being looked at. For example, if the bending moment at
+the center of the beam is required, the bending moment for each force on one
+side of the center will be the force times its distance from the center. Then the
+total bending moment will be the algebraic sum of all those moments.
+
+Example 21:
+
+A simply supported beam 20 m long carries two point loads of 1000 kN each, 5
+m from either end. Sketch the beam showing the loads and calculate the bending
+moment at each load.
+
+Solution:
+
+
+
+
+By observation, R1 and R2 are equal, due to symmetry.
+
+                                 R1 = R2 = 1000 kN
+
+To find the bending moment at the left hand load, take moments to the left of
+the load:
+250   A1 •Third Class • SI Units
+
+
+
+
+                                             B.M. = 1000 kN × 5 m
+                                                    = 5000 kNm (Ans.)
+
+                To find the bending moment at the right hand load, take moments to the right of
+                the load:
+
+
+
+
+                                             B.M. = 1000 kN × 5 m
+                                                    = 5000 kNm (Ans.)
+
+                Note: The direction of the moment of R1 is clockwise and the direction of the
+                      moment of R2 is anticlockwise.
+
+                It is only a matter of convenience whether moments are taken to the right or left
+                of the section. Signs can be allocated to indicate the direction of the moments;
+                for example, clockwise moments can be called positive and anticlockwise
+                moments negative.
+
+                Example 22:
+
+                A simply supported beam 20 m long carries a U.D. load of 10 kN/m over its full
+                length. Determine the bending moment at the center of the span.
+                                    Chapter 6 • Strength of Materials; Bending of Beams   251
+
+
+Solution:
+
+
+
+
+                  Total load = 10 kN/m × 20 m
+                               = 200 kN
+
+By symmetry, R1 and R2 are both equal to 100 kN
+
+Consider the beam to the right of the centre line, with the UD load replaced by a
+point load on half section of the beam as shown.
+
+
+
+
+Take moments to the right of the centre line.
+
+                        B.M. = 100 kN × 5 m - 100 kN × 10 m
+
+                               = − 500 kNm (Ans.)
+
+The negative sign indicates that the bending moment at the center is
+anticlockwise.
+
+Example 23:
+
+A cantilever 15 m long carries a U.D. load of 500 N/m over its entire length.
+Calculate the bending moment at the wall.
+252   A1 •Third Class • SI Units
+
+
+
+                Solution:
+
+
+
+
+                              Total U.D. load = 500 N/m × 15 m
+                                               = 7500 N
+
+                Take moments to the right of the wall:
+
+                                        B.M. = 7500 N × 7.5 m
+                                               = 56 250 Nm
+                                               = 56.25 kNm (Ans.)
+
+                Note: When calculating bending moments in cantilevers, it should be noted that
+                      there are moments on the section of the beam inside the wall, which stop
+                      the beam from rotating. To avoid considering these moments, the
+                      calculations can be done going away from the wall (i.e. if the wall is on
+                      the left, take moments to the right of any section; if the wall is on the
+                      right, take moments to the left of any section).
+
+                Example 24:
+
+                A simply supported beam, 16 m long carries a U.D. load of 5 kN/m over its
+                length and point loads of 30 kN at 2 m from the left hand end, and 50 kN at 10
+                m from the left hand end. Calculate the bending moments at:
+
+                    (a) a section AA, 12 m from the left end
+                    (b) a section BB, at the center of the beam.
+                                     Chapter 6 • Strength of Materials; Bending of Beams   253
+
+
+
+
+Solution:
+
+             Total U.D. load = 5 kN/m × 16 m
+                               = 80 kN
+To calculate R1 and R2, this U.D. load is replaced by a point load at the center of
+the beam.
+Take moments about R1.
+     Anticlockwise moments = Clockwise moments
+
+                   R2 x 16 m = (30 kN × 2 m) + (80 kN × 8 m) + (50 kN × 10 m)
+                   R2 x 16 m = 60 kNm + 640 kNm + 500 kNm
+                                    1200 kNm
+                           R2 =
+                                      16 m
+                               = 75 kN
+              Upward forces = Downward forces
+                     R1 + R2 = 30 kN + 50 kN + 80 kN
+                               = 160 kN
+                           R1 = 160 kN – R2
+                               = 85 kN
+To find bending moment at section AA, take moments to the right of AA:
+
+                        B.M. = (20 kN × 2 m) − (75 kN × 4 m)
+
+                               = 40 kNm − 300 kNm
+
+                               = − 260 kNm (Ans.)
+254   A1 •Third Class • SI Units
+
+
+
+                The negative sign indicates that the B.M. is anticlockwise. Note that (20 kN × 2
+                m) is the B.M. due to the U.D. load of that part of the beam to the right of AA.
+
+                To find bending moment at section BB, take moments to the right of BB:
+
+                               B.M. =    (50 kN × 2 m) + (5 kN/m × 8 m × 4 m) − (75 kN × 8 m)
+
+                                    =    100 kNm + 160 kNm − 600 kNm
+
+                                    =    −340 kNm (Ans.)
+
+                The same answers can be obtained by taking moments to the left of sections AA
+                and BB.
+
+
+                Self Test Problems
+                10.     A simply supported beam overhangs at each end and carries a distributed
+                        load of 150 kN/m over its full length. A point load of 800 kN is located
+                        at the center of the beam and another point load of 600 kN is located at
+                        4 m from the left end. If the beam is 16 m long and the supports are at 3
+                        m from the left end and 5 m from the right end, find the bending
+                        moment at 6 m from the left end.
+
+                                                                             (Ans. − 1275 kNm)
+
+                11.     An I-beam has point loads of 50 kN, 90 kN and 200 kN, located at 3 m,
+                        7 m and 9 m, respectively, from the left end. The beam is 15 m long and
+                        is simply supported at each end. By how much does the bending moment
+                        change at the center of the beam if a 4th load of 100 kN is added at the
+                        center of the beam?
+                                                                     (Ans. increases by 375 kNm)
+

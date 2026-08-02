@@ -1,0 +1,626 @@
+                                                                           4th Class • Part B1
+
+                                                          CHAPTER 87
+
+                                             Boiler Water Level &
+                                            Combustion Controls
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe specific types of instrumentation and controls used on boilers.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the construction and operation of boiler low water level fuel cutoff equipment.
+
+    2. List the ASME and CSA code regulations regarding low water fuel cutoffs.
+
+    3. Describe the testing and maintenance of boiler low water level fuel cutoffs.
+
+    4. Describe the components and component functions of boiler water level control
+       systems.
+
+    5. Describe basic boiler combustion control systems.
+
+
+
+
+                                                                                                  351
+                                             Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls
+352
+
+
+      INTRODUCTION
+      The main cause of heating boiler failure is overheating of the heating surfaces due to low water conditions.
+      Normally, the water covering these surfaces will keep the temperature of the metal at a safe value. A low
+      water level, however, allows the boiler metal temperature to increase to a point where it weakens and is not
+      able to withstand the internal boiler pressure. This may result in the boiler metal rupturing and a massive
+      release of pressurized steam and hot water.
+      The ASME Boiler and Pressure Vessel Code, Section IV requires that every automatically fired heating boiler
+      that is not under continuous attendance by a certified operator shall be equipped with an automatic low-
+      water fuel cutoﬀ device, which automatically shuts oﬀ the fuel supply when the water level drops to the low-
+      est visible part of the gauge glass. By code the lowest visible part of a gauge glass for a heating boiler must
+      be at least 25 mm above the lowest permissible water level as specified by the manufacturer. The installation
+      shall be such that the device cannot be rendered inoperative and can be tested under operating conditions.
+      Under certain circumstances, which will be discussed later, boilers may be required to be equipped with two
+      low-water fuel cutoﬀ devices.
+      There are many diﬀerent types of low-water fuel cutoﬀ devices used on boilers, but in this chapter only the
+      most common types will be described.
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls                                                   353
+
+
+
+  O BJECTIVE 1
+    Describe the construction and operation of boiler low water level fuel cutoff equipment.
+
+
+
+
+FLOAT OPERATED LOW-WATER FUEL CUTOFF
+The low-water fuel cutoﬀ device illustrated in Figure 1 is often used on low capacity cast-iron sectional heat-
+ing boilers. This device consists of a float chamber connected to the same boiler openings as the directly
+connected water gauge glass. Therefore, the water level in the float chamber is the same as that in the boiler
+and in the gauge glass. The float inside the chamber, which follows the changes in water level in the boiler,
+is directly connected to an electric switch attached to the float chamber. The switch is separated from the
+water chamber by a flexible diaphragm, which acts as a seal.
+When the water in the boiler is above the lowest permissible level and still visible in the gauge glass, the
+float keeps the electrical switch in the closed position, allowing power to pass through to an electrically op-
+erated solenoid type fuel valve. Should the boiler water drop below the minimum safe level, the float opens
+the switch to the solenoid of the fuel valve, causing the valve to close, thus stopping the fuel supply to the
+burner.
+Figure 1          Float Operated Low-Water Fuel Cutoff
+
+
+
+
+               (Courtesy of McDonnell & Miller)
+
+Although diﬀerent in design, the low-water fuel cutoﬀ shown schematically in Figure 2 is similar in operation
+to the one described previously.
+Figure 2          Basic Float Principles
+
+
+
+
+                                           Fourth Class • Part B1
+                                               Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls
+354
+
+      The float chamber is connected directly to the steam and water space independent of the gauge glass. The
+      water level in this chamber will follow the level in the boiler very closely. A float which follows the fluctua-
+      tions in water level is connected to a rod that pivots in the upper part of the chamber. Movement of the short
+      end of the rod is transmitted through the bellows assembly to a lever system that tilts the mercury switch.
+      The bellows assembly forms a flexible steam and water tight seal between the float housing and the electri-
+      cal junction box.
+      The mercury switch, used in the low-water fuel cutoﬀ and many other controls, consists of a small glass
+      bulb similar to those pictured in Figure 3. Electrical contacts that form part of an external wiring circuit are
+      mounted inside the bulb at either one end or both. The bulb also contains a small quantity of mercury, which
+      is used to open or close the electrical contacts inside the bulb. By tilting the bulb to one side or the other, the
+      mercury, being an electrical conductor, will open or close the circuit.
+      Figure 3(a) shows a single pole mercury switch in the closed position, which is the position when the water
+      in the boiler is above the lowest permissible level.
+      As the water level drops in the boiler, the float follows the corresponding change in level in the float housing
+      and tilts the mercury switch to the opposite side by means of the rod and lever system. At a predetermined
+      level, the bulb will be tilted suﬃciently to shift the mercury to the opposite end of the bulb and the circuit
+      will be opened as shown in Figure 3(b). The interior of the bulb is under a high vacuum to prevent oxidation
+      of the mercury and corrosion of the electrical contacts.
+      Figure 3(c) shows a three-wire mercury switch instead of a two-wire switch as described previously. When
+      this bulb is tilted by a float mechanism due to a drop in water level, the mercury will move to the left end of
+      the bulb. This will open the electrical circuit to a solenoid valve in the fuel line and close electrical contacts at
+      the opposite or left end of the bulb. This energizes an electrical alarm circuit to warn the operator when the
+      burner shuts down due to a low water condition.
+
+       Figure 3          Operation of Mercury Switch
+
+
+
+
+                            (a)                                                     (b)
+
+
+
+
+                                                     (c)
+
+      Figure 4 illustrates a float arrangement that combines a feedwater pump control switch with a low-water
+      fuel cutoﬀ and alarm. In this design, one bulb contains a two-wire switch that controls the feedwater pump
+      circuit while the bulb with the three-wire switch controls a low-water fuel cutoﬀ and an alarm. As the boiler
+      water level drops, the float will close the two-wire switch to start the feedwater pump when the water is
+      still above the lowest permissible level. If the pump fails to start, or some other problem causes the drum
+      level to continue dropping when the feedwater pump is running, the bulb containing the three-wire switch
+      will act as a boiler emergency shutdown. The electrical circuit to the solenoid valve in the fuel line will be
+      opened to shut oﬀ the burner when the water in the boiler reaches the lowest permissible level. An alarm
+      is also energized.
+
+
+
+
+                                                   Fourth Class • Part B1
+Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls                                                  355
+
+
+Figure 4          Pump Control/Low-Water Cutoff
+
+
+
+
+Figure 5 illustrates a float controlled feedwater valve arrangement with a low-water fuel cutoﬀ. If the boiler
+drum level drops, the float in the chamber moves to a lower position to open the feedwater valve further
+and admit more water into the boiler. As the water level rises, the float will move up to decrease the valve
+opening.
+Figure 5          Float Control Low-Water Cutoff
+
+
+
+
+If the water level continues to drop when the float moves downward to open the feedwater valve, the switch
+will open the burner electrical circuit to shut down the burner as explained previously.
+
+
+
+
+                                          Fourth Class • Part B1
+                                             Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls
+356
+
+      Some boilers have the float chamber of the low-water fuel cutoﬀ combined with the water column as shown
+      in Figure 6(a). Its operation is similar to those shown in Figures 2 and 4.
+      Figure 6(b) is an exterior view of the water column and float chamber shown in Figure 6(a) that combines a
+      pump control and a low-water cutoﬀ control. When the water level reaches point A, the float tilts the bulb
+      for the pump circuit so that the mercury flows to the opposite end of the bulb and stops the power supply to
+      the pump. When the level drops to B, the switch closes and the pump starts again.
+
+      Figure 6          Column with Low-Water Fuel Cutoff
+
+
+
+
+                                 (a)                                             (b)
+
+
+      If the pump fails to start, or the water level drops to point C for some other reason, the bulb with the three-
+      wire switch will tilt over and cut oﬀ the power supply to the burner, causing the flame to shutdown. An alarm
+      switch will also be closed. The boiler cannot be started unless the water level is raised above point C, the
+      operating level for the cutoﬀ switch. In some cases the switch may also have to be manually reset.
+
+      Magnetic Low-Water Fuel Cutoff
+      The diagram in Figure 7 illustrates the operating principle of a low-water fuel cutoﬀ actuated by a float and
+      magnet. At normal water levels, the permanent magnet attached to the pivoted mercury switch is drawn
+      toward the magnetic plunger. The mercury switch is tilted so the contacts are closed to maintain the burner
+      in operation.
+      As the water level drops, the float is lowered together with the plunger, until at the cutoﬀ point, the plunger
+      drops entirely outside of the field of the permanent magnet (Figure 7(b)). At this point, the tension spring
+      pulls the permanent magnet away and the three-wire mercury switch is tilted to the opposite position. The
+      contacts are closed to open the burner circuit to shut oﬀ the fuel supply, and the alarm circuit is energized.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls                                                    357
+
+
+Figure 7             Magnetic Low-Water Fuel Cutoff
+
+
+
+
+                    (a)                                              (b)
+
+
+Electric Probe Type Low-Water Fuel Cutoff
+This cutoﬀ usually consists of two electric probes or electrodes immersed in the water. These probes may be
+mounted directly on the boiler shell, on the water column, or in a special probe housing. The schematic of
+one design is shown in Figure 8.
+Figure 8          Electric Probe Type Low-Water Fuel Cutoff
+
+
+
+
+As long as water covers both probes, a small current will flow through the water between the probes. This
+closes the electric circuit that energizes an electro-magnetic coil or solenoid switch in the power circuit to
+the fuel valve, keeping the switch in the closed position. This allows the fuel valve to be in an open position.
+When the water level drops below the upper probe, the current flow to the solenoid will cease so the switch
+opens, and the power supply to the fuel valve is interrupted, shutting oﬀ the fuel.
+Another design of the probe type low-water fuel cutoﬀ has a single probe and the boiler shell or probe hous-
+ing acts as a second probe. These are used mainly on hot water boilers.
+The advantage of the electric probe type cutoﬀ is its simplicity. It contains no moving parts so the possibility
+of mechanical failure is eliminated.
+It is necessary to check and clean the probes at regular intervals. Scale or sediment on the probes can reduce
+or completely stop the current flow, resulting in a boiler shutdown.
+
+
+
+                                           Fourth Class • Part B1
+      Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls
+358
+
+
+
+
+        Fourth Class • Part B1
+Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls                                                    359
+
+
+Low-Water Fuel Cutoff for Hot Water Heating Boilers
+Hot water boilers are completely filled with water, and are usually equipped with an automatic fill valve con-
+nected to the water supply, which keeps the system filled at all times.
+It would be a misconception to believe that a low water condition could not develop as easily as in a steam
+boiler. Unfortunately, due to human error or mechanical failure, low water conditions can develop in hot
+water heating boilers. The construction of hot water boilers does not diﬀer greatly from steam boilers, so the
+eﬀects of a low water condition can be just as disastrous.
+The same type of cutoﬀ device that is used on steam heating boilers can be applied to hot water heating
+boilers, provided the pressure rating of the device is high enough. Hot water boilers may operate at a higher
+pressure than steam heating boilers. Figure 9 shows a float operated low-water fuel cutoﬀ device installed
+on a hot water heating boiler.
+Figure 9                Low-Water Fuel Cutoff on a Hot Water Boiler
+
+
+
+
+There is considerable freedom in the arrangement of the low water fuel cutoﬀ on hot water heating boilers.
+Since no normal water level has to be maintained, the control may be installed at any point above the lowest
+permissible water level specified by the manufacturer.
+Even though the low-water fuel cutoﬀ opens the circuit to the fuel valve when the level drops below the
+safe minimum level, there is always a possibility that the fuel valve will stick in the open position and firing
+will continue. The boiler temperature and pressure will continue to rise until the relief valve opens, allowing
+water and flashing steam to escape. The water level could drop to the point where overheating of the heat
+transfer surfaces could occur. To safeguard against this overheating due to an over firing condition, a combi-
+nation low water cutoﬀ and feeder valve oﬀers the best protection.
+
+
+POSSIBLE CAUSES OF LOW WATER LEVEL
+Some reasons for low water in a hot water or steam boiler are:
+     • leaks in piping or boiler caused by breakage or corrosion
+     • excessive blowoﬀ
+     • Relief valve discharge caused by over firing on hot water boilers, even though the automatic fill valve
+       is operational
+     • Boiler feedpump failure or feedwater control valve problems
+
+
+                                           Fourth Class • Part B1
+                                          Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls
+360
+
+
+
+       O BJECTIVE 2
+       List the ASME and CSA code regulations regarding low water fuel cutoffs.
+
+
+
+
+      ASME CODES                CSA REGULATIONS
+        1. CSA-B51 states that every steam boiler not under continuous attendance by a certified operator
+           shall be equipped with a low-water fuel cutoﬀ that serves no other purpose. Its installation shall be
+           such that it can be tested when the boiler is in operation. Every automatically fired hot water boiler,
+           with forced circulation and not under continuous attendance by a certified operator, shall also be
+           equipped with a low-water fuel cutoﬀ device.
+        2. CSA-B51, also states that a low-water fuel cutoﬀ must serve no other purpose. If a boiler is equipped
+           with a combination pump control/low water cutoﬀ (Figure 4), or a combination feeder valve/low
+           water cutoﬀ (Figure 5), it should also be equipped with a separate low water cutoﬀ that serves no
+           purpose except for cutting oﬀ the fuel.
+           A malfunction of such a combination device, consisting of a low-water fuel cutoﬀ and feedwater
+           supply control switch, may stop the feedwater supply to the boiler and so create a low water condi-
+           tion. It may also prevent the fuel cutoﬀ switch from shutting down the burner once the minimum
+           safe level is reached. Overheating of the heating surfaces will result.
+        3. The cutoﬀ devices described previously are connected to the boiler by pipework. It could be di-
+           sastrous if a valve were installed in this pipework and closed when the boiler is operating. For this
+           reason the ASME Code, Section IV, states that no shutoﬀ valves of any type can be placed in this
+           pipework.
+        4. The minimum size of piping connecting a water column to a steam boiler shall not be less than 25.4
+           mm (1 inch). The column drain pipe and valve shall not be less than 19 mm (3/4 inch).
+
+
+
+
+                                              Fourth Class • Part B1
+Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls                                                  361
+
+
+
+  O BJECTIVE 3
+    Describe the testing and maintenance of boiler low water level fuel cutoffs.
+
+
+
+
+TESTING            MAINTENANCE OF LOW-WATER CUTOFF DEVICES
+Low-water fuel cutoﬀ devices are automatic devices. Some operators have a mistaken idea that these devic-
+es do not require any attention. This idea could not be further from the truth. These devices require regular
+attention to keep them in proper operating condition.
+Note:   Larger plants with steam boilers may have more specific testing procedures that should be
+        followed. These are generalized procedures that may be adopted if appropriate:
+
+Testing of Low-Water Fuel Cutoff on Steam Boilers
+Daily
+Make routine checks for leaks and abnormal conditions. Repair any defects immediately.
+
+Weekly
+To check the low-water fuel cutoﬀ mechanism, open the drain on the float chamber while the burner is in
+operation. The water level should drop enough for the float to open the mercury switch and shut down the
+burner. Carefully observe the water level at which the fuel cutoﬀ switch shuts down the burner. If this cutoﬀ
+level is not at least 2.5 cm above the lowest permissible level specified by the manufacturer, the low-water
+fuel cutoﬀ should be serviced immediately or replaced if necessary.
+After completion of the test, the boiler should be started again, and the automatic startup controls should
+be checked for proper operation.
+Opening the column drain will also clear any sediment in the float chamber. When the column drain valve is
+closed, the water level in the column chamber and gauge glass should quickly return to normal. If not, all the
+passages must be checked and any obstructions removed.
+Steam heating boilers may use a combination boiler feedwater control and low-water fuel cutoﬀ. The feed-
+water control may activate a valve or control a feed pump.
+By closing the feedwater valve to the boiler and opening the blowdown valve, the water level in the boiler
+and column can be rapidly lowered.
+Operation of the pump control can be checked by observing the levels at which the pump starts and stops.
+It is advisable to mark these levels on the gauge glass and record them in a log book for future reference. A
+change in levels during later checks could indicate possible control problems.
+By lowering the water level further, the low-water fuel cutoﬀ will be activated. This level should also be re-
+corded.
+Some steam heating boilers are equipped with direct makeup valves in case the feedwater pump fails.
+The operation of the makeup valve, which is connected directly to a float, can be checked by shutting down
+the feed pump. The makeup valve should open somewhat below the cut-in level of the pump and should be
+able to maintain proper level when the boiler is at full load.
+The valve should be checked for tight closure. With the boiler shut down, an increase in water level with the
+makeup closed may indicate a leaking valve.
+
+
+
+
+                                          Fourth Class • Part B1
+                                              Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls
+362
+
+
+      Monthly
+      Simulate a low water condition in the boiler by shutting down the feed pump and feedwater supply valve. On
+      steam heating boilers, the feedwater valve supplying the boiler should be closed so the boiler will not receive
+      any replacement water. Allow the boiler water level to drop and note the level at which the cutoﬀ switch
+      shuts down the burner. The blowoﬀ valve can be opened to hasten the operation. In most installations, the
+      burner should be shut down when the level is approximately 2.5 cm above the bottom of the gauge glass.
+      Restore the water level to normal and resume boiler operation if everything is satisfactory.
+      If the cutoﬀ does not function properly during the test, the problem must be corrected immediately.
+
+      Annually
+      The low water cutoﬀ on high- and low-pressure steam boilers and water feeders on heating boilers should
+      be dismantled annually by qualified personnel. They should be checked for any obstructions, and proper
+      operation of all the parts must be verified. Any leaks in the connecting lines to the boiler should be repaired.
+      Connecting lines must be inspected for sediment and scale, and cleaned if necessary.
+      The insulation on all visible wiring must be checked for any deterioration, and the wiring replaced if neces-
+      sary. All electrical contacts must be examined for cleanliness and tested for proper operation by moving the
+      float up and down manually. If a mercury bulb is used as a switching device, the bulb must be checked for
+      any cracks, and the mercury for any separation or discoloration. All soldered connections on the bellows
+      and float must be checked. The float should also be checked for leaks and any signs of collapsing. Complete
+      maintenance instructions are generally provided by the manufacturer.
+
+      Testing of Low-Water Fuel Cutoff on Hot Water Boilers
+      A hot water boiler and its heating system are completely filled with water and the float chamber of the cutoﬀ
+      is directly connected to the boiler, with no intervening valves. Hence, opening the drain valve on the float
+      chamber will not empty it. Therefore, it is not possible to test the low-water fuel cutoﬀ during normal boiler
+      operation. Testing of this fuel cutoﬀ would require complete isolation of the boiler from the heating system.
+      This can only be done by closing the valves in the supply and return lines before the water level in the boiler
+      can be lowered to the cutoﬀ level.
+
+      Daily
+      As with steam boilers, make routine checks for leaks and abnormal conditions. Repair any defects immedi-
+      ately.
+
+      Weekly
+      The amount of makeup water added in a closed hot water heating system is usually negligible. The amount
+      of sediment formed will also be very small so the possibility of fouling the cutoﬀ devices will be much smaller
+      than on steam boilers. It is recommended, however, that the drain on the float chamber be opened once a
+      week to flush any sediment that may collect.
+
+      Monthly
+      The monthly tests, as applied to the low-water fuel cutoﬀ on steam boilers, should not be done on hot water
+      boilers.
+
+      Annually
+      Preferably before the start of the heating season, isolate the boiler and lower the water level to that of the
+      cutoﬀ device. Note the level at which the fuel cutoﬀ operates. Correct if necessary. Its care and maintenance
+      will be similar to that of a cutoﬀ on a steam boiler. The manufacturer’s instructions should be followed closely.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls                                                       363
+
+
+
+  O BJECTIVE 4
+    Describe the components and component functions of boiler water level control systems.
+
+
+
+
+BOILER WATER LEVEL CONTROL SYSTEMS
+Electrical On-Off Control
+The operation of the on-oﬀ electrical control was described when Figures 5 and 6 were considered. Note that
+in this type of control, water is supplied intermittently to the boiler, either by fully opening or fully closing a
+valve in the feedwater line or by starting and stopping the feedwater pump.
+
+Modulating Single Element Control
+In contrast to on-oﬀ control, modulating control uses control elements (level sensors and transmitters) that
+position a control valve somewhere between fully open and closed. The feedwater flow rate to the boiler
+depends on the actual level, the level setpoint and the control valve position. Some important types of
+modulating systems are as follows:
+
+Single Element Thermohydraulic Regulator
+As shown in Figure 10, the generator consists of two tubes, one within the other, with the outer tube con-
+nected to the bellows of a regulating valve. The ends of the inner tube are connected to the steam and water
+spaces of the drum so the level in this inner tube will be the same as in the drum.
+
+ Figure 10         “BAILEY” Thermohydraulic Feedwater Regulator
+
+
+
+
+                                            Fourth Class • Part B1
+                                              Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls
+364
+
+      To put the regulator into service the outer tube and the bellows are filled with water and sealed. During boil-
+      er operation the heat from the steam in the upper portion of the inner tube causes the surrounding water
+      in the outer tube to flash into steam. This forces water down into the bellows until the level in the inner and
+      outer tubes are equal. The force on the water causes the bellows to expand and open the feedwater valve in
+      direct proportion to the level in the generator and boiler.
+      If the water level in the boiler and inner tube rises, some of the steam in the outer tube will condense. This
+      will cause a decrease in pressure in the bellows so the valve will close under spring tension to reduce the
+      water flow. A decrease in level will result in the opposite action.
+
+      Single Element Thermoexpansion Regulator
+      This regulator consists of a tube “A” mounted on a rigid beam as shown in Figure 8(a). The tube and its
+      connecting link are illustrated in Figure 8(b). As the two ends of the tube are connected to the steam and
+      water spaces in the boiler, the water level in the tube will vary with the level in the boiler drum.
+
+      Figure 11             Thermoexpansion Regulator
+
+
+
+
+      When boiler water level drops, the water level will also drop in tube “A” and expose more of its length to
+      steam. This causes the tube to expand and move arm “C” so the linkage moves downward to open the
+      regulating valve “B”. If the water level increases, the tube will contract due to the eﬀect of the comparatively
+      cool water so the opposite action will occur.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls                                                     365
+
+
+Single Element Feedwater Control
+Over the years the single element feedwater control in Figure 12 has replaced the regulator-type shown in
+Figures 10 and 11.
+
+Figure 12             Single Element Feedwater Control
+
+
+
+
+In this level control system, the drum level is measured by a diﬀerential pressure type of level transmitter
+whose output is proportional to the level in the drum. Its output is compared with the set point in the
+proportional controller. If the level is dropping, the controller will respond by changing its output to open the
+feedwater control further.
+The single element feedwater control system is suitable for small capacity boilers with small, slow fluctua-
+tions in load.
+
+Two Element Feedwater Control
+Since the single element feedwater control system responds only to changes in drum level, it is not suitable
+for plants where there may be rapid large fluctuations in steam flow. When steam demand (or load) changes
+quickly, the water level in the steam drum is “distorted” by two eﬀects, called swell and shrinkage. For ex-
+ample, when the boiler steam flow increases suddenly, there is a momentary drop in steam pressure that
+results in a slightly lower boiling point. This causes more of the water to be converted to steam. A drop in
+pressure will also cause the volume of steam bubbles in the water-walls to increase, resulting in an increase
+in level or “swell” for a short period of time. A single element feedwater control will sense this “artificial”
+level increase and reduce the feedwater flow to the boiler when it should be increased.
+Similarly, a decrease in boiler load will cause an increase in pressure and decrease of steam volume in the
+water. As a result, the drum level will seem to drop, and this “shrinkage” will make the single element control
+open the feedwater valve further on a decrease in load, when it should actually be closing it.
+Two-element feedwater control will defeat the eﬀect of swell or shrinkage in the boiler drum. One element
+will respond to the drum level feedback signal and the other element to the steam flow feedforward signal.
+In a sense the level and steam flow “check up” on each other to determine what is really happening. This
+control is eﬀective when the feedwater pressure is fairly constant and the drum capacity is small.
+
+
+
+
+                                           Fourth Class • Part B1
+                                              Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls
+366
+
+      Figure 13 is one example of a two element feedwater control system. A diﬀerential pressure transmitter
+      may be used to measure the drum level. A restriction, such as an orifice plate, is used to measure the steam
+      flow by means of another diﬀerential pressure transmitter. With an increase in steam flow, the steam flow
+      transmitter output to the controller will increase. The controller will respond and open the feedwater valve
+      further in anticipation of a drop in drum level. At the same time, the drum level transmitter will sense an
+      increase in level due to swell and its signal will attempt to change the controller output to close the valve and
+      reduce the feedwater flow. The steam flow transmitter output will momentarily override that of the level
+      transmitter until the eﬀects of swell are overcome.
+      Figure 13              Two Element Feedwater Control
+
+
+
+
+      With a drop in steam flow, the drum level transmitter will attempt to increase the feedwater flow due to
+      shrinkage but the steam flow transmitter will again overcome the drum level signal and cause the controller
+      to close the feedwater valve further and reduce the feedwater flow. After the eﬀects of swell and shrinkage,
+      the drum level transmitter signal causes the controller to adjust the control valve opening to compensate for
+      any changes in feedwater pressure and boiler blowdown losses.
+      A manual-automatic transfer station is usually installed at the controller. As the boiler is being put into ser-
+      vice, the operator can control the drum level manually until there is suﬃcient load on the boiler to produce
+      stable control. In automatic operation, the controller will regulate the flow of water to the boiler.
+      The controller may also have a drum level recorder to record the level continuously.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls                                                    367
+
+
+
+  O BJECTIVE 5
+    Describe basic boiler combustion control systems.
+
+
+
+
+BOILER COMBUSTION CONTROL
+The flow of fuel to the furnace can be regulated by shutting down and starting up the burner as the boiler
+pressure rises and falls. This is called on-oﬀ control and is used frequently with small packaged boilers. These
+boilers usually have a programmed sequence for boiler start up and shut down.
+Another method of regulating fuel flow is to leave the burner or burners on continuously, but vary the
+amount of fuel flowing through the burners. If the boiler pressure increases, the combustion control system
+will reduce the fuel flow and the air flow but still provide suﬃcient excess air to maintain safe and eﬃcient
+combustion. The opposite will occur when the load decreases.
+
+On-Off Control
+Referring to Figure 14, the pressure control device consists essentially of a glass tube mercury switch, which
+is tilted by the action of the bellows. Increasing boiler pressure will cause the bellows to expand and tilt the
+glass tube against the opposing force of the pressure adjustment spring.
+When the desired cutoﬀ pressure is reached, the glass tube is tilted suﬃciently to cause all the mercury to
+flow to the opposite end of the tube. The electrical circuit for the combustion system is opened and the
+solenoid operated fuel shutoﬀ valve is closed. The boiler pressure will then begin to drop and the bellows
+will contract, allowing the glass tube to tilt towards its original position. When the pressure has dropped to
+a preset value or cut-in point, the glass will tilt enough for the mercury to flow back and close the circuit to
+start the light up sequence for the boiler.
+Figure 14         On-Off Control
+
+
+
+
+Note that this on-oﬀ pressure control has two springs. One spring is used to adjust the cut-in pressure of the
+boiler and the second spring adjusts the diﬀerential between the cut-in and cutout points.
+With on-oﬀ control, the fuel valve is either fully opened or closed. The burner air dampers are permanently
+adjusted so the proper fuel-air ratio is maintained during combustion.
+
+
+
+
+                                           Fourth Class • Part B1
+                                              Unit 20 • Chapter 87 • Boiler Water Level & Combustion Controls
+368
+
+
+      Modulating Combustion Control
+      With this type of combustion control, the burner remains in operation continuously but the amount of fuel
+      and air flowing to the burner are varied as the boiler steam pressure changes.
+      The simplest form of modulating control is illustrated in Figure 15. If the steam pressure drops, the steam
+      pressure controller will respond by increasing the fuel and air flow to the boiler to bring the pressure back to
+      the desired value. Likewise, if the steam pressure increases, the controller output will change to reduce the
+      fuel and air flow a proportional amount.
+
+      Figure 15         Modulating Combustion Control
+
+
+
+
+                                                 Fourth Class • Part B1
+

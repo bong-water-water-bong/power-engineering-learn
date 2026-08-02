@@ -1,0 +1,730 @@
+                                                                            4th Class • Part B2
+
+                                                       CHAPTER 134
+
+
+Air Conditioning Heat Recovery Systems
+   L EARNING O UTCOME
+ When you complete this chapter you should be able to:
+     Explain the purpose, design and operation of heat recovery in air conditioning systems.
+
+
+   L EARNING O BJECTIVES
+ Here is what you should be able to do when you complete each objective:
+
+     1. Describe the general principles of air conditioning heat recovery and the operation of
+        “run-around” systems.
+
+     2. Describe the thermal wheel air conditioning heat recovery system.
+
+     3. Describe the heat pipe air conditioning heat recovery system.
+
+     4. Describe the heat pump system.
+
+
+
+
+                                                                                                  489
+                                           Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems
+490
+
+
+      INTRODUCTION
+      After completion of this chapter, the student will have a good understanding of the most commonly used
+      heat recovery systems, as well as the various types of heat pumps, cogeneration systems, solar heating,
+      thermal storage and solar collectors.
+
+
+
+
+                                                4th Class • Part B2
+Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems                                                     491
+
+
+
+  O BJECTIVE 1
+    Describe the general principles of air conditioning heat recovery and the operation of the
+    “run-around” systems.
+
+
+
+AIR CONDITIONING HEAT RECOVERY
+Recirculation of the air cannot be allowed in certain air conditioned buildings or areas of buildings, in order
+to prevent the spread of odours or bacteria.
+Hospitals are a typical example where, in areas such as operating rooms, emergency rooms and isolation
+wards, recirculation within each individual room, or cross flow between rooms, could spread infection.
+Such areas are served by separate air conditioning systems which draw in 100% outdoor air. The conditioned
+air passes through these areas, maintaining specific conditions; it is then discharged outside the building.
+At no time is the air recirculated, either in the rooms or in the system. This type of system is often called a
+“once-through” system.
+It can be easily understood that exhausting warm humidified air in winter or cool dry air in summer is ther-
+modynamically wasteful and results in higher than average fuel and power costs. To make matters worse, the
+ventilation rate of many of these areas is usually considerably higher than that required in ordinary comfort
+systems. However, by use of a heat recovery system, a considerable amount of heat can be recovered and
+operational cost may be reduced.
+Various practical methods of heat recovery from air conditioning systems are in use including:
+     • Runaround system
+     • Thermal wheel
+     • Heat pipe
+     • Heat pump
+
+
+RUNAROUND SYSTEM
+Principle of Operation
+The system, as shown in Figure 1, consists of two fin-tube heat exchangers: coils coupled together by a circu-
+lation system through which a liquid is pumped, thereby moving heat from one coil to the other.
+One coil, called the recovery coil, is installed in the ductwork handling the exhaust air. The other, called the
+pre-conditioning coil, is installed in the ductwork that introduces ventilation (makeup air) into a building or
+into a process.
+
+
+
+
+                                             4th Class • Part B2
+                                              Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems
+492
+
+
+      Figure 1          Runaround Coil Heat Recovery System
+
+
+
+
+      The recovery coil extracts heat from the “warm” exhaust air before it is discharged to the outdoors. The heat
+      is absorbed by the circulating liquid and carried to the preconditioning coil, where it is transferred to the
+      “cold” ventilation air.
+      The liquid selected depends on the operating temperature range of the system. When freezing is possible,
+      ethylene glycol is used.
+
+      Application
+      In normal HVAC systems, the exhaust temperature is usually 24°C to 27°C (75°F to 80°F) and the incoming
+      ventilation air temperature can be as low as -34°C to -40°C (30°F to -40°F).
+      Consequently, one important factor limiting the recovery potential is the formation of frost and ice on the
+      fins of the recovery coil due to the high humidity content of the exhaust air. Or, putting it another way, when
+      the ventilation air is very cold, the temperature of the glycol leaving the preconditioning coil will drop below
+      0°C. As this low temperature glycol reaches the recovery coil, it will freeze the condensation that forms on
+      the fins of that coil. Even though such freeze-ups will not cause any damage, they will restrict air flow and
+      reduce eﬃciency. For these reasons, the coils in a runaround system handling subfreezing air are normally
+      limited to 6 to 8 rows; any additional rows would only add to the cost without adding appreciably to the
+      amount of energy that can be recovered.
+      One method used to prevent ice formation on the recovery coil is illustrated in Figure 1. A three-way mix-
+      ing valve controls the temperature of the glycol entering the recovery coil. As the temperature of the glycol
+      approaches -3°C, the valve will divert some of the warm liquid back to the recovery coil, thus decreasing the
+      amount of cold liquid returning from the preconditioning coil. The mixing of these two flows is modulated to
+      maintain the desired glycol temperature. The mixed glycol temperature will depend on the humidity level in
+      the exhaust air stream. A minimum glycol temperature setting of -3°C is suitable for most applications.
+      The following additional features are illustrated in Figure 1:
+           • The coils are piped for a counterflow arrangement to optimize the heat transfer eﬃciency
+           • The glycol supply to each coil is piped to the bottom connections to ensure better air venting
+           • The charging station is at a higher elevation than both coils, thus making it possible to charge the
+             system slowly by gravity while venting the system gradually. Where it is physically impossible to have
+             a high elevation charging station, the alternative is to charge the system with a hand pump
+           • The location of the expansion tank, as illustrated, ensures “the point of no pressure change” is at the
+             inlet of the pump, thus minimizing the problems of cavitation and air infiltration into the system due
+             to negative pressure
+
+
+
+
+                                                    4th Class • Part B2
+Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems                                                 493
+
+
+Advantages of the Runaround System
+The advantages of the runaround system include:
+     • The exhaust and ventilation streams can be remote; they need not be side by side
+     • Many exhausts can be grouped on the same system: the coils for toilet, boardrooms and oﬃce ex-
+       hausts can all be connected to the same glycol circuit
+     • No contamination occurs between exhaust and ventilation streams
+     • This system is readily adaptable to retrofit applications
+     • Not much space is needed compared to other recovery systems and the installation cost is compara-
+       tively low
+     • Maintenance is relatively simple except in cases where the exhaust is highly polluted, such as ex-
+       haust air expelled from a factory. In such instances, filtering of the exhaust air may be required
+     • The energy expended by the pump is added to the glycol and hence is recovered when preheating
+       the ventilation air
+
+Disadvantages
+The disadvantages of the runaround system include:
+     • The recovery range (45% to 55%) is relatively low for HVAC applications because frost formation is
+       the governing factor
+     • The temperature diﬀerence between the exhaust and ventilation must be high enough (25°C or 45°F)
+       for good eﬃciency; consequently, its eﬀectiveness is reduced during mild weather
+     • During the cold season, the full recovery rate cannot be used (when it is needed the most) because
+       frost may form on the recovery coil
+
+Industrial Applications
+The runaround system also has interesting applications in the industrial field, such as:
+     • Recovering the heat from boiler flue gas to preheat combustion air
+      • Recovering the heat from processes, such as porcelainizing of appliances, paint-drying ovens, heat-
+         treating furnaces, annealing ovens, welding booths and paint-baking ovens
+The heat recovered may be used to preheat makeup air or liquids, such as water and oil, which are used in
+some parts of the process. Such applications are referred to as process-to-process. For these applications,
+the liquid and the coil materials must be selected carefully. Manufacturers must be consulted to ensure com-
+patibility of the heat transfer surface with the fluids involved.
+
+
+
+
+                                             4th Class • Part B2
+                                              Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems
+494
+
+
+
+        O BJECTIVE 2
+          Describe the thermal wheel air conditioning heat recovery system.
+
+
+
+
+      THERMAL WHEEL
+      Description
+      The thermal wheel, shown in Figure 2, is known by several diﬀerent names including: rotary regenerative heat
+      exchanger, heat wheel, energy transfer wheel or Ljungstrom wheel (derived from the name of the Danish
+      inventor who patented it in 1907). Originally, it was used mainly to recover heat from boiler flue gas to preheat
+      combustion air. Since the early 1960s, the thermal wheel has been adapted for commercial and industrial
+      applications.
+      In contrast with the runaround system, the thermal wheel employs a single exchange unit in which the mass
+      of the material of the rotor serves as the heat carrier.
+      Its design consists of a casing split into two sections, and a rotating wheel approximately 300 mm (12 in.)
+      thick and 1 to 3.7 metres (3 to 12 feet) in diameter.
+      The wheel is divided into segments by spoke-like divider plates. These segments are filled with suitable
+      metallic heat transfer media, such as corrugated knitted aluminum, stainless steel or aluminized steel wires.
+      In some instances, the segments are filled with nonmetallic, desiccant-impregnated material which forms
+      narrow air passages. Such a wheel is called a hygroscopic recovery wheel; it is used where transfer of both
+      sensible and latent heat is desired.
+
+      Principle of Operation
+      As illustrated in Figure 3, the ductwork feeding the two streams of air must be adjacent and parallel in order
+      to permit the installation of the thermal wheel.
+      Often this requirement necessitates expensive ductwork modifications, which may constitute a major disad-
+      vantage.
+      Since the wheel rotates slowly, the medium is alternately exposed to the outdoor makeup air stream and
+      to the exhaust air stream. If the wheel in question is a hygroscopic recovery wheel, it will pick up heat and
+      moisture from one air flow and transfer it to the other. In order to optimize the heat transfer eﬃciency, the
+      two air streams must flow in opposite directions (a counterflow arrangement).
+
+      Figure 2          Rotary Regenerative Heat Exchanger (Thermal Wheel)
+
+
+
+
+                                                    4th Class • Part B2
+Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems                                                       495
+
+
+As indicated in Figure 3, the direction of the exchange depends on the season. During a heating cycle, as in
+Figure 3(a), the incoming low temperature makeup air is heated and humidified by heat transferred from the
+warm, moist exhaust air. During summer months, shown in Figure 3(b), cooling and dehumidifying of the hot,
+humid outdoor air is accomplished in a similar manner by giving up heat to the cooler exhaust air stream.
+
+Figure 3          Operation of Rotary Regenerative Heat Exchanger (Thermal Wheel)
+
+
+
+
+Cross-Contamination
+Considering that some cross flow does occur through the wheel between the exhaust air flow and the venti-
+lation supply air flow, it is understandable that this system is rarely used for hospitals, laboratories and clean
+rooms because of the possibility of transferring bacteria or pollutants to the fresh air flow. Cross-contamina-
+tion between the two air flows is caused by leakage and carryover.
+
+Leakage
+Leakage occurs because of the diﬃculty in sealing the rotating wheel between the two ducts and at the rim.
+The amount of leakage depends on the type of wheel used and the fan arrangement.
+The amount of leakage can be reduced in the following ways:
+     • Operating the exhaust duct at a pressure slightly lower than the ventilation air duct, so any leakage
+       will be from the ventilation duct toward the exhaust duct
+     • Using radial seals; however, such seals are never perfect enough to eliminate leakage completely
+Carryover
+Carryover is the result of a certain amount of air in each air stream being entrained within the volume of the
+rotating medium and carried into the other air stream.
+
+
+
+
+                                              4th Class • Part B2
+                                               Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems
+496
+
+      Carryover can be minimized by installing a purge section, as illustrated in Figure 4.
+
+       Figure 4          Regenerative Heat Exchanger Equipped with Purge Section
+
+
+
+
+      When a purge section is used, some of the fresh air is diverted through the wheel and into the exhaust
+      stream, thus purging the exhaust gases from the wheel. The eﬃciency is reduced as a result. Fan position and
+      diﬀerential pressure are critical to good purging.
+
+      Filtration
+      Even though the fine, dry, airborne contaminants will pass through the wheel medium and create no prob-
+      lem, it is recommended that filters be used for both the supply and exhaust to reduce the frequency of
+      wheel cleaning and shutdowns. The use of exhaust filters is imperative when contaminants are sticky, greasy
+      or heavily loaded with solid particles like lint or fibres. Prefiltering the fresh air ventilation stream is equally
+      important to eliminate insects, leaves and other large particles. The fresh air intake must be designed to
+      prevent the ingress of wet snow, which could plug the filters.
+
+      Control
+      Rotation Speed
+      The recovery rate of the thermal wheel may be controlled by adjusting the speed of rotation. An increase in
+      speed results in a decrease in heat transfer because the wheel medium is not heated to as high a tempera-
+      ture by the exhaust air stream.
+
+      Dampers
+      Bypass dampers on the exhaust air stream may also be used for temperature control.
+
+      Preheat
+      A heating coil is used to preheat the ventilation air when there is a possibility of frost forming on the wheel
+      during cold periods.
+
+
+
+
+                                                     4th Class • Part B2
+Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems                                                  497
+
+
+Advantages and Disadvantages of the Thermal Wheel
+Advantages of the Thermal Wheel
+    • Piping, pump and circulating heat transfer liquid are not required
+    • Only a small motor is required to rotate the wheel via a speed reducer (Optimum eﬃciency is
+      achieved at 18 to 20 r/min)
+    • Both sensible and latent heat recovery are possible
+    • Recovery over a wide range of temperatures is possible due to the extensive variety of wheel me-
+      dia
+    • Good recovery: for sensible heat, thermal recovery of 60 to 70% is possible; for latent heat, the ther-
+      mal recovery can be 20 to 50%
+Disadvantages of the Thermal Wheel
+    • Side-by-side duct arrangement is required; this may be very costly, especially for retrofits
+    • A large space is required to accommodate the size of the wheel and to allow for the counterflow of
+      air streams
+    • Cross-contamination is possible, requiring regular monitoring
+    • When using a purge section, the exhaust fan must be oversized by about 10% of the rated air volume,
+      so a larger motor is required
+    • A perfect sealing arrangement is impossible
+    • Frost may form on the wheel during the cold season, but this problem is less severe than with the
+      runaround cycle
+
+
+
+
+                                            4th Class • Part B2
+                                               Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems
+498
+
+
+
+        O BJECTIVE 3
+          Describe the heat pipe air conditioning heat recovery system.
+
+
+
+
+      HEAT PIPE
+      Principle of Operation
+      As illustrated in Figure 5, a heat pipe is a tube with a capillary wick structure consisting of fine circumferential
+      striations machined on its internal surface. The tube is permanently sealed at each end, evacuated and then
+      partially filled with a volatile liquid, usually a refrigerant. Warm or hot air flows over one end of the heat pipe,
+      transferring heat and causing the refrigerant to vapourize. The refrigerant vapour then flows to the cold end
+      of the pipe where it condenses back into a liquid. The condensed liquid is entrained by the capillary or pump-
+      ing action of the wick and travels back to the hot end to be re-evaporated, thus completing the cycle.
+
+       Figure 5          Heat Pipe
+
+
+
+
+      A heat pipe recovery unit is a counterflow air-to-air heat exchanger, as shown in Figure 6. Even though the
+      appearance is quite similar to that of an ordinary fin and tube water coil, it is obviously quite diﬀerent, since
+      there are no return bends or headers to interconnect the tubes. Consequently, each individual tube is a heat
+      pipe which operates independently and spans the full length of the unit.
+       Figure 6          Heat Pipe Recovery Unit
+
+
+
+
+                      (Courtesy of Engineered Air)
+
+
+
+
+                                                     4th Class • Part B2
+Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems                                                    499
+
+
+Cross-Contamination
+A sealed partition, as shown in Figure 6, is a reliable means to prevent cross- contamination, provided the
+pressure diﬀerential between the two air streams does not exceed 12.5 kPa (50 in. water gauge). For special
+applications, where additional protection against cross-contamination is required, the unit is manufactured
+with two partitions with a small space between them. This arrangement will allow any leakage to escape
+to the atmosphere instead of entering the other air stream and virtually eliminates all possibility of cross-
+contamination.
+
+Applications
+The heat pipe recovery unit has been used successfully in industrial, commercial and institutional air move-
+ment systems.
+There are three main types of applications:
+
+Process-to-Process
+Heat is recovered from a process and fed back into the process. As indicated in Figure 7, the recovered
+energy is utilized whenever the process is in operation. Typical process-to-process applications are paint dry-
+ing ovens, spray dryers and brick kilns.
+Figure 7          Process-to-Process
+
+
+
+
+                (Courtesy of Engineered Air)
+
+
+
+
+                                               4th Class • Part B2
+                                             Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems
+500
+
+
+      Process-to-Comfort
+      Heat is recovered from a process and used to heat makeup or ventilation air.
+      Figure 8 shows a process-to-comfort application. The heat recovered from a drying oven is used during the
+      winter season to heat the makeup air necessary to meet the ventilation code requirements. As explained
+      in the next section dealing with control methods, some form of recovery modulation is usually desired to
+      prevent overheating the ventilation air as the outdoor air temperature increases. Examples of process-to-
+      comfort applications are heat treatment furnaces, waste steam reclaimers and laboratory or kitchen hood
+      exhausts.
+      Figure 8         Process-to-Comfort
+
+
+
+
+                     (Courtesy of Engineered Air)
+
+
+      Comfort-to-Comfort
+      As indicated in Figure 9, this process involves recovering the heat of the exhaust air stream to preheat
+      ventilation air during winter.
+      Because the heat pipe recovery unit can transfer heat in either direction, the process shown in Figure 9
+      can be reversed during the summer season, and the ventilation air is pre-cooled by transferring heat to the
+      exhaust air stream. This process can take place whenever the outdoor air temperature is higher than the
+      exhaust air.
+      Figure 9         Comfort-to-Comfort
+
+
+
+
+                    (Courtesy of Engineered Air)
+
+
+
+
+                                                    4th Class • Part B2
+Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems                                                     501
+
+
+System Control
+Three types of system requirements frequently encountered in the applications of the heat pipe recovery
+unit include:
+     • To provide maximum recovery performance during both summer and winter (i.e. summer/winter
+       cycles)
+     • To control the ventilation air temperature leaving the recovery unit to ensure a high temperature
+       limit is not exceeded. The necessity for such a requirement is explained in the next section
+     • To prevent frost formation on the exhaust side at low outside air temperature
+
+Control methods used to ensure the correct performance of the above systems are:
+     • Tilt-control
+     • Face and bypass dampers control
+     • Preheat coil in ventilation air stream
+Tilt-Control
+This method controls the capacity of the heat pipe recovery unit by installing it on a fulcrum bearing, as
+shown in Figure 10, which will allow adjustment of the slope of the unit.
+Figure 10         Tilt-Control
+
+
+
+
+Figure 10(a) shows the heat pipe recovery unit in a horizontal position; the performance of each heat pipe in
+that unit is as previously described for Figure 5.
+When the unit is tilted, as shown in Figure 10(b), with the evaporator (i.e. the hot end) below the horizontal,
+the capacity of the unit is increased to its maximum, as gravity assists the capillary action of the wick in re-
+turning the condensate from the condenser (i.e. the cold end) to the evaporator section.
+Conversely, when the evaporator is raised above the horizontal, as shown in Figure 10(c), the eﬀect of gravity
+opposes the capillary action of the wick and retards the return of the condensate, decreasing the capacity of
+the unit. In fact, with enough tilt, the capacity of the unit decreases to zero as the eﬀect of gravity becomes
+greater than the capillary action of the wick; the heat transfer stops because the condensate cannot be en-
+trained uphill.
+The tilt control method thus provides accurate means of regulating the capacity and eﬃciency of the recov-
+ery unit. It makes this method very suitable to satisfy the requirements of the three cases mentioned previ-
+ously.
+
+
+
+
+                                             4th Class • Part B2
+                                              Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems
+502
+
+      For summer/winter cycles and frost control:
+      Winter Cycle
+      The heat is recovered from the exhaust to preheat the cold ventilation air by tilting the exhaust air end of the
+      unit below the horizontal, which will then operate as the evaporator. When the outside air temperature is
+      in the range in which frost can occur, a temperature controller will proportionally modulate the tilt angle to
+      ensure the exiting exhaust temperature is kept slightly higher than the frost-forming temperature.
+      Summer Cycle
+      When the ventilation (outdoor) air is warmer than the exhaust air, the unit is tilted in the opposite direction.
+      Consequently, the ventilation air end of the unit is now below the horizontal and becomes the evaporator.
+      The ventilation air is then cooled by transferring heat to the exhaust air stream, thus reducing the load on
+      the cooling system.
+      Some process-to-comfort applications involve high temperature exhaust streams (e.g. drying oven exhaust),
+      which necessitate the use of the tilt control to limit the amount of heat transfer and prevent more recovery
+      than desired. In such instances, it is necessary to regulate the tilt of the evaporator (the exhaust end) upward
+      in order to limit the supply air temperature at a maximum set point.
+
+      Face and Bypass Dampers Control
+      Figure 11(a) shows the method used to control the ventilation air supply temperature when it is necessary
+      to limit the amount of recovery.
+      As the supply air temperature approaches the high temperature setting, the temperature-sensing element
+      causes the actuator to modulate the face dampers toward the closed position and gradually open the bypass
+      dampers.
+      The amount of heat recovery is reduced proportionally and maintains the supply air temperature at the
+      desired level.
+      Figure 11(b) shows the face and bypass dampers used for frost protection.
+      Figure 11         Face and Bypass Dampers Control
+
+
+
+
+                       (a)                                                              (b)
+          Supply Air Temperature Control                                         Frost Protection
+             (High Limit Temperature)
+
+
+
+      Note:   Modern dampers are now installed on the ventilation air intake side of the recovery unit.
+
+
+
+
+                                                    4th Class • Part B2
+Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems                                                   503
+
+
+When the outside air temperature reaches the point at which frost could begin to form on the exhaust sec-
+tion, the temperature-sensing element causes the face dampers to modulate toward the closed position and
+allow more of the cold air to bypass. This adjustment reduces the transfer of energy from the exhaust stream
+and maintains its temperature above the frost threshold.
+
+Heat Pipe with Preheat Coil
+This method uses a preheat coil in the ventilation air stream on the inlet side of the recovery unit. A tem-
+perature sensing element installed in the leaving air side of the exhaust stream modulates the capacity of the
+preheat coil. Heat energy is gradually added to the cold air stream to prevent frost formation on the exhaust
+section.
+
+Advantages and Disadvantages of Heat Pipe and Recovery Units
+The Advantages of Heat Pipe Recovery Units
+     • Piping and pumps are not required
+     • There are no continuously moving parts
+     • Recovery is practical for a wide range of temperatures from -50°C to approximately 700°C
+       (50°F to 1300°F)
+     • No cross-contamination
+     • No external power is required
+     • Can be treated to resist corrosion
+     • Wide variety of sizes makes them adaptable to available space
+     • Simple to maintain by brushing, air blowing or spray-washing (manual or automatic)
+       Good recovery: 60% to 70%
+     • Transfer of heat within the heat pipe is highly eﬃcient, almost instantaneous with uniform tem-
+       peratures over the length of the unit
+The Disadvantages of Heat Pipe Recovery Units
+     • A side-by-side duct arrangement is needed which is costly, requires a large space and is diﬃcult
+       to retrofit
+     • Recovery is limited when there is a possibility of frost forming on the exhaust section
+     • They are appreciably more expensive than the runaround system
+
+
+
+
+                                             4th Class • Part B2
+                                               Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems
+504
+
+
+
+        O BJECTIVE 4
+          Describe the heat pump system.
+
+
+
+
+      HEAT PUMP
+      The term “heat pump” as applied to a year-round air conditioning system, indicates a system in which re-
+      frigeration equipment is used not only to remove heat from a space and discharge it outdoors during warm
+      weather, but also to heat the same space during colder weather by picking up heat from the outdoors and
+      discharging it indoors.
+
+      Air-to-Air Heat Pump
+      In principle, the construction of the air-to-air heat pump is similar to that of a refrigeration system used for
+      air conditioning purposes; its operation during the cooling cycle is identical. However, by addition of certain
+      modifications, the functions of the indoor and outdoor heat exchangers can be reversed during cooler
+      weather.
+      The outdoor coil (the condenser during the cooling cycle) is then used as the evaporator to extract heat from
+      the outdoor air, even though the temperature may be quite low. The indoor coil (the evaporator during the
+      cooling cycle) becomes the condenser, thus discharging this heat to the indoor space.
+      These are the basic modifications required to change an air conditioning system with compressor type refrig-
+      eration into a heat pump:
+           • A reversing valve, which changes the flow direction of the gaseous and
+             liquid refrigerant
+           • A second liquid refrigerant expansion valve mounted near the outdoor coil
+           • Two check valves, each mounted in parallel to an expansion valve
+      A schematic diagram of the operation of a wall or window-mounted packaged heat pump is shown in Figure 12.
+      The operation of this unit is as follows:
+
+      Cooling Cycle
+      During the cooling cycle the unit operates similarly to an air conditioning unit. The liquid refrigerant is sup-
+      plied by expansion valve A to the indoor coil A. Check valve A is closed. In this coil, the refrigerant absorbs
+      heat from the warm space air circulated through the coil by the indoor fan, causing the refrigerant to evapo-
+      rate. This vapour is drawn via the reversing valve into the compressor. The compressor discharges the hot
+      compressed vapour via the reversing valve to the outdoor coil B where the vapour gives up its heat to the
+      circulating outdoor air and returns to its liquid state. This liquid then flows via check valve B and the reversing
+      valve to expansion valve A to complete the cycle.
+      When the indoor temperature drops to the point where heat is required, the reversing valve switches the
+      heat pump over to the heating cycle.
+
+
+
+
+                                                     4th Class • Part B2
+Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems                                                     505
+
+
+Figure 12         Operation of Packaged Heat Pump
+
+
+
+
+Heating Cycle
+Liquid refrigerant is supplied to outdoor coil B via expansion valve B. Check valve B is closed. The refrigerant
+evaporates by absorbing heat from the outdoor air and vapour is drawn into the compressor via the revers-
+ing valve. The compressor moves the hot compressed vapour to the indoor coil where the heat transfers to
+the circulating space air, causing the vapour to condense. Liquid refrigerant now flows via check valve A and
+the reversing valve back to expansion valve B to complete the cycle.
+Heat pump performance is rated in terms of the ratio of the total heat output to the total energy input. That
+ratio is called the coeﬃcient of performance (C.O.P.), have:
+                 Heating output of the unit
+        C.O.P. = ______________________
+                   Energy input to the unit
+
+For example, if at a given outdoor temperature a heat pump produces 9 kW of heating capacity and it takes
+3 kW of electrical power to operate the unit, that heat pump has a C.O.P. calculated as follows:
+                 Heat output
+        C.O.P. = ___________
+                  Energy input
+                  9 kW
+                = _____
+                  3 kW
+                =3
+By comparison, 3 kW of electrical power fed to an electric heater will produce 3kW of heating capacity
+(10 236 Btu/hr), meaning, in this case, the heat pump output is three times greater. The additional amount of
+heat delivered by the heat pump comes from that extracted from the outdoor air. Thus the heat pump makes
+it possible to save a considerable amount of energy and reduce the heating cost.
+A heat pump also has serious disadvantages. First of all, its initial cost is higher than that of a combined
+heating and cooling system. Its main disadvantage, however, is that the eﬃciency drops oﬀ rapidly when the
+temperature of the outside air becomes lower. The C.O.P. of a packaged heat pump operating at 10°C (50°F)
+outdoor temperature and 21°C (70°F) indoor temperature is 3.5. When the outdoor temperature drops to
+0°C (32°F), the C.O.P. is reduced to 2 and at -10°C (14°F) outdoor temperature the C.O.P. is only slightly above
+1. Thus during cold weather, when the need for heat is greatest, the heat pump produces heat at a reduced
+rate, making it necessary to supply additional heat from an alternate source. Therefore, the use of heat
+pumps, which extract heat from the outside air, is generally not economical in climates where outside air
+temperatures stay below -10°C (14°F) for long periods of time.
+
+
+
+
+                                              4th Class • Part B2
+                                              Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems
+506
+
+      The heat pump described above, employing fin-tube type heat exchangers, is classified as an air-to-air pump.
+      This type is most common for smaller capacities up to 23 tonnes (25 tons) as used for residences and small
+      commercial buildings, although it is available for larger capacities as well.
+      To overcome the disadvantage of the air-to-air heat pump (i.e. the drop in C.O.P. at lower outside air tem-
+      peratures) various other types of heat pumps have been developed.
+      These other type of pumps obtain their heat from a natural source other than air. Consequently, the first
+      problem in designing another type of heat pump installation is the choice of an economical, convenient and
+      satisfactory source of heat. Three universal media can be used: air, water and earth. A short description of
+      some of these methods follows.
+
+      Water-to-Air Heat Pump
+      When this type of heat pump is used for small capacity units, the outside coil is submerged and rests on the
+      bottom of a well, river or lake. Since the temperature of the water seldom drops below 4°C (39°F), even when
+      ice is formed on the surface, the water will serve as a reliable and steady source of heat during the heating
+      cycle.
+      The water-to-air method is also quite common for large capacity heat pumps.
+      However, instead of submerging the outside coil in a lake or river, the water is circulated around or through
+      the tubes of a shell-and-tube heat exchanger inside the building; heat is then extracted by the evaporating
+      refrigerant on the other side of the tubes during the heating cycle.
+      In order to understand the functioning of such a system, refer to Figure 12 and assume the outdoor fan is
+      deleted and finned tube coil B is replaced by a shell-and-tube heat exchanger. The refrigerant circulates in-
+      side the tubes; water circulates inside the shell. During the cooling cycle, the refrigerant flow is as indicated
+      in Figure 12(a), meaning the shell-and-tube exchanger operates as a water-cooling condenser. The water, be
+      it river or well water, carries the rejected heat back to its source.
+      During the heating season, the refrigerant flow is reversed, as indicated in Figure 12(b). The shell-and-tube
+      exchanger becomes a chiller and absorbs heat from the water. Finned tube coil A rejects that heat plus the
+      heat of compression, into the space that needs heating. The chilled water is discarded in the fashion men-
+      tioned above.
+      Such installations include all the basic components illustrated in Figure 12. Obviously these components are
+      not mounted within a casing, but are installed inside the building.
+
+      Water-to-Water Heat Pump
+      The operating principle of the water-to-water heat pump, shown in Figure 13, is the simplest, most practi-
+      cal and most desirable. The main feature of this system is the simple changeover from cooling to heating,
+      achieved by reversing the water flow instead of reversing the refrigerant flow.
+
+      Figure 13         Water-to-Water Heat Pump Using Well Water as Heat Source
+
+
+
+
+                                                    4th Class • Part B2
+Unit 28 • Chapter 134 • Air Conditioning Heat Recovery Systems                                                       507
+
+
+Figure 13(a) shows the water piping and principle components for the cooling cycle. The refrigerant piping
+is omitted since it involves a conventional refrigeration system and remains the same for both heating and
+cooling cycles.
+The water piping system illustrated includes 2 four-way valves, which direct the water flow through the con-
+denser and into the drain. The chilled water is pumped, by the circulating pump, through the conditioner coil
+and the chiller.
+Figure 13(b) shows the changeover to the heating cycle. The four-way valves have been triggered to redirect
+the water flows. The well water is now pumped through the chiller and down the drain. The heat rejected by
+the refrigeration system heats the water passing through the condenser; the circulating pump directs that
+water to the conditioner coil.
+As mentioned above, the refrigerant system is basically the same as that used in a conventional chilled water
+system. However, care must be taken to analyze the water for impurities, hardness and minerals.
+Adequate measures must be implemented for water treatment and to allow for proper maintenance.
+
+Earth-to-Air Heat Pump
+The earth is an adequate source of heat; the main problem is how to utilize it. The information available with
+regard to this type of heat source is limited and its utilization requires special engineering and installation
+techniques. As a result, it has not become very popular.
+In principle, this system involves installing a coil (made of bare pipes) in the ground below the frost level. The
+size of the coil depends on many variables, such as the type of soil, its density, porosity and moisture content
+- all of which aﬀect the heat transfer characteristics.
+On the heating cycle, liquid refrigerant is fed to the buried coil, meaning it operates as the evaporator, thus
+absorbing heat from the soil while vapourizing the refrigerant. The refrigerant vapour is then drawn into the
+compressor, compressed and fed into the indoor coil, which is then operating as the condenser.
+The condenser changes the refrigerant vapour to the liquid state by rejecting the heat to the air flowing over
+the external surface of the indoor coil, which, in turn, heats the required space.
+During the cooling cycle, the refrigerant flow is reversed; the buried coil becomes the condenser, while the
+indoor coil operates as the evaporator and delivers cooling to the conditioned space.
+Since the temperature of the ground at that depth remains well above freezing even during very cold
+weather, this type of heat pump has a C.O.P. that is relatively steady. Consequently, the performance of the
+earth-to-air heat pump on the heating mode is superior to that of the air-to-air heat pump, which does not
+perform eﬃciently when outdoor temperature is very low.
+
+
+
+
+                                              4th Class • Part B2
+

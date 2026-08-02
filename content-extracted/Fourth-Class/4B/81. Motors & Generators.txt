@@ -1,0 +1,929 @@
+                                                                        4th Class • Part B1
+
+                                                         CHAPTER 81
+
+
+                                            Motors & Generators
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the operating principles of the various types of AC and DC motors or
+    generators.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the construction and operation of DC generators and motors.
+
+    2. Describe the construction and operation of AC generators (alternators) and motors.
+
+    3. Interpret the information on a motor nameplate.
+
+    4. Discuss and perform basic calculations relating to power factor and power
+       factor correction.
+
+
+
+
+                                                                                              237
+                                                                   Unit 19 • Chapter 81 • Motors & Generators
+238
+
+
+      INTRODUCTION
+      Electrical machines and devices are used in every type of industry. Power Engineers must be familiar with the
+      basic principles involved in order to operate eﬃciently and safely. A basic knowledge of electrical equipment
+      aids in troubleshooting when problems do occur.
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 19 • Chapter 81 • Motors & Generators                                                                             239
+
+
+
+  O BJECTIVE 1
+    Describe the construction and operation of DC generators and motors.
+
+
+
+
+DC MACHINES
+The capacity of a single loop generator or motor is severely limited by the simplicity of its construction.
+Permanent magnets are used only on small DC motors and generators. A more practical arrangement of a DC
+machine is shown in Figure 1.
+ Figure 1          Basic Construction of a DC machine
+
+
+
+
+To produce the strength of magnetic field required in large DC machines, electromagnets called field poles
+are used. They are built up of layers of silicon steel plates called laminations. In Figure 2, the side of the lami-
+nations in each pole can be seen. Instead of a single loop, coils are laid in slots in the armature. The ends of
+the coils are brought to one end of the armature and connected to copper commutator bars or segments. An
+insulating material, usually mica, separates each segment of the commutator. The armature core is built up
+of laminations of silicon steel plates mounted on a shaft carried in bearings at each end of the machine.
+Brush gear is used to transfer power to or from the armature, depending on whether the machine is a gen-
+erator or a motor. Carbon brushes are mounted in insulated holders. The brushes are held in contact with
+the commutator by springs. Copper wire embedded in the brushes is used to connect them to the machine’s
+terminals. Carbon is used for brushes because it is softer than the copper commutator bars and wears to a
+smooth surface with a low coeﬃcient of friction. As the brushes wear out, they are replaced. If brushes and
+brush gear are properly maintained, the commutator will last several years before having to be resurfaced.
+The yoke that contains and supports the main components of the DC machine is frequently made of cast
+steel or iron. Ventilation openings are provided at each end of the machine so that heat buildup is removed
+by air flowing around the armature and field poles. A fan providing forced circulation is generally mounted
+on the rotor shaft.
+ Figure 2          Basic DC Machine
+
+
+
+
+                                            Fourth Class • Part B1
+                                                                      Unit 19 • Chapter 81 • Motors & Generators
+240
+
+      It is interesting to note that a DC generator will run as a DC motor when connected as a motor. A DC motor
+      will generate electricity when connected as a generator. In each case, however, the eﬃciency may be re-
+      duced because of specific design diﬀerences between generators and motors.
+      The practical DC generator can be divided into two sections. The stationary part called the stator and the
+      rotating part called the rotor.
+
+      Stator
+      In Figure 2, the yoke and it’s attached pole pieces make up the stator. The armature, which rotates inside the
+      yoke is called the rotor.
+      The stator of a practical DC machine consists of several parts. The basic structure of a machine is provided by
+      the frame or yoke. The yoke may be made of cast iron, cast steel, or from a steel slab rolled into the appropri-
+      ate diameter and longitudinally welded. The field poles are bolted to the yoke as are the end bells, bearings,
+      and brush rigging. The yoke also provides a path for the magnetic field to travel through. A mounting bracket
+      or feet which serve to support the machine is also part of the frame.
+      The field poles of the DC machine consist of magnetic steel laminations stacked and riveted together. The
+      laminations are approximately 1 mm thick and are stacked together to form a core approximately the length
+      of the armature core. The pole core is smaller where the field windings are wrapped and spread out at the
+      end close to the rotor. This spread-out part is called the pole shoe and is shaped to closely conform to the
+      shape of the rotor. A small air gap exists between the pole piece and the rotor. This air gap ensures that the
+      rotor and stator do not touch but the magnetic flux will be able to pass easily from the pole to the arma-
+      ture.
+      The pole pieces are wrapped with insulated copper conductor to complete the electromagnet.
+      These windings are applied in one of several diﬀerent ways:
+              shunt - which consists of many turns of fine wire.
+              series - which consists of relatively few turns of heavy wire.
+              compound - which is a combination of the former types.
+      The particular winding construction used will determine the type and characteristics of the generator. Once
+      the field coils have been wound on, the pole is dipped in varnish, which increases insulation value, and
+      baked. The number of poles may vary from 2 to 12 or more.
+      The brush rigging is attached to the generator frame and holds the brushes that bear on the commutator
+      segments. It is most common to have as many brush arms as there are poles in the generator. Each brush is
+      held in place by a brush holder and is pressed against the commutator by spring pressure in order to make
+      good electrical contact. In large machines, each brush arm may have several brush holders and brushes to
+      carry the current produced.
+
+      The Rotor
+      The rotor consists of a shaft which supports the armature core and its windings and the commutator seg-
+      ments. The armature core like the field core is made up of steel laminations, but it is circular in cross section.
+      The circumference of the core has slots cut into it to receive the copper armature windings. The laminations
+      may also have holes punched or drilled through them to permit air circulation for cooling. The core provides
+      support for the armature windings and a path for the magnetic field to easily pass through. The laminations
+      serve the purpose of reducing the production of eddy currents in the rotor.
+      The voltage is induced in the armature windings as they cut through the magnetic held cutting lines of flux.
+      The windings consist of coils of many turns of insulated copper, both sides of which are laid in the slots cut
+      into the circumference of the armature core. The coils are laid in the slots so that when one side of the loop is
+      passing under a magnetic pole (say the north pole) the other side is passing under the nearest opposite pole
+      (south). The ends of each armature coil are connected to commutator segments by soldering.
+      The commutator segments are positioned around the shaft and insulated from it and each other by a mate-
+      rial such as mica. Steel retaining rings, insulated from the segments by mica, hold the segments in place on
+      the shaft. Once the winding ends are welded on and the segments firmly held in place by retaining rings, the
+      commutator is machined on a lathe and undercut Undercutting means that the mica insulation between the
+      segments is grooved out by about 0.8 millimeter to ensure that it does not interfere with brush contact on
+      the commutator segments.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 19 • Chapter 81 • Motors & Generators                                                                          241
+
+
+Armature Reaction
+When the armature windings carry load current they produce their own magnetic fields. These magnetic
+fields interfere with the magnetic field produced by the main poles and the eﬀect produced is to distort
+or twist the main magnetic field. This distortion is seen as a shift in the neutral plane. The neutral plane is
+rotated slightly in the direction that the rotor is turning. The amount that it is rotated is proportional to the
+amount of current flowing through the armature rotors: the load on the machine.
+A satisfactory solution to this problem is with the use of interpoles. Interpoles are smaller, auxiliary magnetic
+poles that oﬀset the eﬀect of armature reaction They are placed exactly halfway between the main poles
+and wound so that their polarity is the same as that of the next main pole in the direction of rotation. The
+interpoles are excited with current taken from the armature so their eﬀect is proportional to the current
+produced by the machine. As the strength of the magnetic fields around the armature conductors changes,
+the strength of the interpole fields change to match
+
+
+DC GENERATORS
+DC generators were used almost exclusively during the first years of the electrical industry. They still have
+their place in industry in special applications. They are used where processes or equipment require DC pow-
+er, such as portable electric welding machines and elevators.
+
+Types of DC Generators
+There are four main types of DC generators. Three are the series, shunt and compound wound types, as
+shown schematically in figure 3. Each of these generators is self-excited, meaning they supply part of the
+current they generate as an exciting current to the field windings.
+
+Figure 3          Self-Excited DC Generators
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                      Unit 19 • Chapter 81 • Motors & Generators
+242
+
+      A fourth type is the separately excited generator, as shown in Figure 4.
+
+      Figure 4          Separately Excited DC Generator
+
+
+
+
+      The characteristics of the four types of DC generators at various (current) loads are as follows:
+      Shunt wound: nearly constant output voltage at all loads. The voltage decreases only slightly from no load
+      to full load conditions due to the fact that the shunt field winding is connected to the output terminals from
+      the armature, so the strength of the magnetic field produced is fairly constant.
+      Series wound: output voltage rises sharply from minimum load to full load conditions. The armature current,
+      generated to supply the load, flows through the series field. As load current increases, field strength and
+      output voltage increase.
+      Compound wound: depending upon the design, this generator may have
+           • rising output voltage vs load.
+           • constant output voltage.
+           • decreasing output voltage vs load.
+      These characteristics may be designed in by changing the relative percentage of series and shunt fields dur-
+      ing the construction of the generator.
+      Separately excited: has constant output voltage at all loads. The load current has no eﬀect on the field excita-
+      tion, since the field current is supplied by a separate source.
+      Shunt, compound and separately excited DC generators are the types most frequently used. Compound
+      generators are designed for constant output voltage, or for decreasing output voltage vs load. The latter
+      type is used in DC welding generators where a high voltage is required to strike an arc, but, once the arc is
+      established, low voltage and high current is desired.
+
+      DC Generator Control
+      As previously mentioned, the following three factors aﬀect the electromotive force developed by a genera-
+      tor:
+           • The speed with which conductors cut the magnetic lines of force
+           • The strength of the magnetic field
+           • The number of conductors cutting the magnetic lines of force
+      An increase in any one of these three factors causes an increase in the electromotive force generated. Most
+      generators are driven by a constant speed driver. The number of conductors on the armature is determined
+      prior to construction and is a fixed.
+      The only factor left that can easily be used to control the output voltage of a DC generator is a field regulator,
+      which varies the strength of the field by controlling the current to the electromagnets of the poles.
+      A rheostat (variable resistance) (Figure 5) is connected in series with the shunt field winding and is used to
+      control the current flow through the shunt field as shown in Figure 6. A current flow through the shunt field
+      produces a weak magnetic field, while a high field current produces a strong magnetic field. Through chang-
+      ing the field current (excitation current), the output voltage of the generator is controlled.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 19 • Chapter 81 • Motors & Generators                                                                         243
+
+
+Figure 5          Rheostat
+
+
+
+
+Figure 6          Shunt Generator with Field Regulator
+
+
+
+
+OPERATION                MAINTENANCE OF GENERATORS
+All electrical equipment requires that it be kept safe from moisture and dirt. Neither AC nor DC generators
+are an exception to this rule. Generators must he kept in a clean and dry condition. Moisture can lead to
+short circuits in the machine and its possible destruction. The engineer must ensure that the machine is kept
+safe from spray or drips. Some machines are designed to be moisture proof and if the environment that the
+generator is to operate in is wet or likely to get wet, purchase of such a design should be considered.
+Electrical generators should be kept clean. Dirt build-up reduces the ability of heat to escape from the wind-
+ings. Heat buildup can cause eventual failure of the insulation resulting in short circuiting and damage to the
+machine. Periodically, when the machine is shut down, it should be carefully blown out with compressed air
+out remove the dirt. Some machines have screens over ventilation air passages and these should be regularly
+checked and blown out to permit tree passage of cooling air into the machine.
+The frequency of cleaning required will depend on the environment that the machine is working in, In clean
+conditions, blowing out may be required on a yearly basis; in dirty conditions, however, it may be necessary
+every month.
+Large generators may be cooled with some other medium than air, such as water or hydrogen. In this case it
+is the engineers responsibility to ensure that the cooling medium is adequate and of proper purity.
+The engineer should pay close regular attention to lubrication of the bearings of the generator and its driver.
+Lubrication systems will vary with the design and size of the machine. Bearings may be oil lubricated under
+pressure or via slinger rings or, as in the case of smaller machines, may be greased or
+In every case the Manufacturer’s recommendations should be followed as to frequency, grade, and quantity
+of lubrication. Over lubrication can have detrimental eﬀects on the generator by spilling stray oil onto insula-
+tion, slip rings, commentators, etc.
+In some cases, the bearing oil is water cooled. The engineer should ensure that there is an adequate cooling
+water supply to the oil coolers.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                     Unit 19 • Chapter 81 • Motors & Generators
+244
+
+      If the driver or generator is removed from its pedestal and replaced, the alignment of the shafts should be
+      checked and corrected. Misalignment will cause excessive load on bearings and result in early failure.
+      The engineer should regular inspect the action at the brushes. He/she should look for excessive arcing, which
+      may be the result of misalignment or vibration which may be cause by weak springs and/or excessive play in
+      the brush holders. When the machine is shut down the engineer should check for play and spring strength
+      as well as the wear on the brush itself. Worn brushes should be replaced with the recommended size and
+      type for that machine.
+
+
+      DC MOTORS
+      DC motors are built in three main types similar to DC generators: shunt, series and compound. Shunt and
+      separately excited DC motors are the same for practical purposes.
+      DC Motor characteristics:
+              Shunt - constant speed.
+              Series - high speed at low load: low speed at high load. It has a high starting torque and is
+                       used as a traction motor for cranes, vehicles, etc.
+              Compound - may be designed to incorporate characteristics of both series and shunt motors,
+                         as desired for a particular application.
+      The compound motor is often used where fairly constant speed is required; as well, it has the ability to
+      handle sudden large loads.
+
+      Back Electromotive Force
+      When a DC motor is running, the armature conductors are cutting the magnetic lines of force between the
+      field poles. According to the Right Hand Rule for generators, an electromotive force will be induced in the
+      moving armature conductor. This force will act in the opposite direction to the applied electromotive force
+      in the armature conductor that is driving the motor. It is called a back electromotive force. Since it is in op-
+      position to the applied electromotive force, it reduces the current flow through the motor’s armature. When
+      the motor slows down due to an applied load, the back electromotive force decreases because the armature
+      conductors are not cutting the magnetic lines of force as quickly. Armature current increases, increasing the
+      power output of the motor.
+      If the field circuit of a shunt or compound wound motor is suddenly opened (current to the field coils is cut
+      oﬀ), the field strength will drop sharply. All that remains is the residual magnetism of the pole pieces. The
+      magnetic field is very weak.
+      With the loss of the field current, armature current increases sharply since there is very little back electromo-
+      tive force generated to oppose it. The motor begins to speed up quickly. Excessively high speed may cause
+      serious damage and possible destruction of the motor. Usually, protective devices, fuses or circuit breakers,
+      turn oﬀ a motor before it has a chance to run away.
+      Motor speed is inversely proportional to field strength. Increasing the field strength slows the motor; where-
+      as, decreasing the field strength speeds up the motor.
+
+      Applications of DC Motors
+      Shunt motors are used where approximately constant speed needs to be maintained between no-load and
+      full-load, as is the case with lathes, drills and other machine tools.
+      Series motors are preferred where a large starting torque is of prime importance, and where the motor is
+      firmly coupled to a load whose torque decreases with speed, i.e. hoists, cranes, fans and automobile start-
+      ers.
+      Compound motors are used where high starting torques are required as in stamping presses, pumps, eleva-
+      tors, conveyors and escalators.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 19 • Chapter 81 • Motors & Generators                                                                        245
+
+
+Maintenance of DC Machines
+All electrical equipment should be kept clean, dry and vibration free. In addition, rotating electrical machin-
+ery should be free running with minimal friction between moving parts. The DC machine, because of its
+commutator, brushes and brush rigging, is particularly vulnerable in dirt, grease, oil, moisture and corrosive
+atmospheres.
+When dust and dirt are allowed to cover electrical machinery, a thermal blanket forms, which can cause the
+machine to operate at a higher temperature than is necessary. High temperatures, even for short periods of
+time, can seriously aﬀect insulation materials and reduce the operating life of the equipment.
+Protective plates and covers should not be left oﬀ machines for periods longer than is strictly necessary to
+conduct visual inspections or repairs. Bearings should be replaced at the first sign of trouble. It should be
+remembered that over-lubrication is sometimes worse than lack of lubrication. Grease lubricated bearings
+should be filled to about 40% of the capacity of the bearing housing for shaft sizes up to about 75mm diam-
+eter and to about 60% capacity for larger sizes. Information concerning the correct grade of lubricating oil or
+grease can easily be obtained from the manufacturer of the equipment.
+The commutator should be checked periodically for signs of sparking or pitting and the brushes should be
+replaced when worn or chipped. They should move easily in their holders and should be vibration free. The
+tension in the brushes for industrial machines should be approximately 15 kPa.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                     Unit 19 • Chapter 81 • Motors & Generators
+246
+
+
+
+        O BJECTIVE 2
+          Describe the construction and operation of AC generators (alternators) and motors.
+
+
+
+
+      AC MACHINES
+      There are basic diﬀerences between AC machines and DC machines. For instance, AC generators use slip
+      rings instead of commutators. AC machines are used in all phases of industry today because it is not eco-
+      nomical to build DC machines in large sizes.
+
+      Alternators
+      Alternators are generators that produce alternating current. They may be built in the same way as the single
+      loop machine, having a stationary field and rotating conductors. However, it is more practical to build them
+      with a rotating field and stationary conductors (Figure 7). The rotating field is obtained by exciting windings
+      on the rotor with DC power supplied through a pair of slip rings. Small portable alternators use a permanent
+      magnet on the rotor. The stationary conductors are called the stator.
+      The advantages of alternators with a rotating field include:
+           • Brushes and slip rings carry only the excitation current which is a much lower voltage and amperage
+             than the current supplied by the stator to the output terminals.
+           • The size of the rotating mass is reduced.
+           • Only one pair of slip rings is required for a three-phase rotating field alternator versus a minimum of
+             three rings for a three-phase stationary field alternator.
+           • It is easier to insulate the output leads, which is especially important when operating at high
+             voltages.
+      Figure 7          Two Pole Alternator (Single Phase)
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 19 • Chapter 81 • Motors & Generators                                                                         247
+
+
+Alternator Construction
+The stator of an alternator is built of silicon steel laminations mounted in a frame. The stator windings are
+placed in slots in the stator. The rotor poles may be built of laminations of silicon steel mounted on a shaft.
+The rotor windings are placed around the poles. This type of salient pole construction (Figure 8) is used for
+low speed rotors (1800 rpm and less).
+The rotor of an alternator operating at 3600 rpm is constructed of a cylindrical casting. Slots are cut in the
+casting for the rotor windings (Figure 7). The windings are held in place with wedges.
+Both the preceding types of rotor construction use slip rings made of brass or steel. Brush gear with carbon
+brushes is used to connect the DC excitation source to the rotor windings through the slip rings.
+Figure 8          Four Pole Rotor Construction (1800 rpm)
+
+
+
+
+Alternator Frequency
+A two-pole alternator has two field poles on the rotor (rotating field construction), as shown in Figure 7. Each
+time the rotor makes one revolution, one complete cycle is produced at the alternator terminals. In order to
+produce 60 Hz power, the rotor must turn 60 r/s, or 3600 r/min.
+A four-pole alternator (Figure 8) has four field poles so, each time the rotor makes one revolution, two com-
+plete cycles are produced at the alternator terminals. Using the same logic as before, the rotor would have
+to turn at 1800 r/min to produce 60 Hz power.
+
+Alternator Voltage Control
+The electromotive force developed was stated previously as being proportional to speed, field strength and
+number of conductors. Since the speed must be constant to maintain a constant frequency and the number
+of conductors is fixed, only the field strength may be adjusted to control the output voltage. This adjustment
+is accomplished by varying the DC current supplied to the rotating field which may be done manually with a
+field rheostat, or automatically through electronic control.
+Figure 9          Schematic Representation of an Alternator
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                    Unit 19 • Chapter 81 • Motors & Generators
+248
+
+
+      Three-Phase Alternators
+      In the case of the three-phase alternator, the coil windings are connected in three diﬀerent groups, one for
+      each phase. In this manner, three diﬀerent voltages, identical in magnitude but displaced from each other
+      by 120°, are produced.
+      There are two distinct ways of connecting these coil groupings. Figure 10 uses a single coil symbol to repre-
+      sent each phase grouping, (a) illustrating the star or wye connection and (b) showing the delta connection.
+
+      Figure 10            Three-Phase Alternator Coil Windings
+
+
+
+
+                     (a)                                 (b)
+
+
+
+      This chapter will not be concerned with the comparative merits of these two connections. Each of them can
+      be used to supply three-phase loads.
+
+      Paralleling Alternators
+      The process of connecting an alternator in parallel with other alternators or a system already in operation is
+      sometimes referred to as synchronizing; it requires fulfillment of the following conditions by the alternator
+      to be synchronized at the moment of synchronization with the operating system.
+           • The alternator to be connected must be producing the same voltage as the system.
+           • Its phase sequence must be the same as the system.
+           • It must be in phase with the system.
+           • Alternator frequency and system frequency must be the same.
+      Synchronization of phase and frequency is usually done by means of a synchroscope, which will indicate if an
+      alternator should be sped up or slowed down to achieve synchronization. Its operation is relatively simple,
+      but Power Engineers should receive expert instruction from an electrical technician before attempting syn-
+      chronization. In buildings, synchronization will be done when a building is generating some of its own power
+      (such as emergency generators) and the power is being fed into non-isolated circuits connected to the regu-
+      lar power supply.
+
+      Disconnecting an Alternator
+      To take an alternator oﬀ line in a system involving two or more alternators, the driving torque of the prime
+      mover of the alternator to be removed should be reduced until it is supplying zero current to the system.
+      Note that load on other machines in the system may well need to be increased, depending on system re-
+      quirements, to make up for the loss of production of the alternator being taken oﬀ line. At this point, the
+      alternator’s main disconnect switch can be opened, disconnecting the machine from the system. The output
+      voltage is then reduced to a minimum by means of the field rheostat and the DC field excitation switch is
+      opened. The prime mover can now be stopped.
+
+
+
+
+                                                   Fourth Class • Part B1
+Unit 19 • Chapter 81 • Motors & Generators                                                                          249
+
+
+THREE-PHASE AC MOTORS
+Three-phase induction motors are superior to single-phase motors in a number of respects. They are self-
+starting, smaller in dimensions for a given power rating and have better power factors and higher eﬃcien-
+cies.
+
+Principle of Operation
+The stator of the induction motor is identical to that of the three-phase alternator. In the alternator, a mag-
+netic field produced by supplying the rotor with DC current is rotated and produces three-phase voltages in
+the stator winding.
+As in many electrical devices, this eﬀect is reversible. Supplying a three-phase stator from a three-phase sup-
+ply causes a rotating field of constant magnitude and speed to be produced inside the stator.
+The most common type of rotor used in induction motors is the squirrel cage. This rotor consists of heavy
+copper or aluminum bars fitted into slots in the rotor iron. All the bars are shorted together at each end of
+the rotor by shorting rings of the same material as the bars. All the iron of the magnetic circuit is laminated
+to minimize eddy currents.
+As the magnetic field rotates, it cuts the conductors of the squirrel cage rotor, inducing currents in the ro-
+tor bars. These currents in turn produce magnetic fields that distort the main field, which, in attempting
+to straighten out, pushes the bars away from the field in the same direction as the field is traveling. Thus,
+torque is produced, the rotor rotates and tries to attain the same speed as the magnetic field. It can never
+do this, however, because if it did rotate at the same speed, there would be no relative movement between
+the rotating field and the rotor bars. Hence, induction of voltage would cease, rotor current and torque
+would cease, the rotor would slow down and relative movement between field and rotor would again exist,
+producing torque.
+In practice, the rotor always rotates at a slower speed than the field; the diﬀerence in speed between the two
+is called the slip speed. The slip speed is always just enough to produce the necessary voltage and, therefore,
+current and torque to satisfy the load on the motor.
+
+The Wound-Rotor (Slip-Ring) Induction Motor
+The stator of a wound-rotor motor is identical to that of a normal induction motor. The rotor consists of coils
+of many turns instead of the heavy bars of the squirrel cage rotor. The ends of the wound-rotor winding are
+connected to slip-rings mounted on the rotor shaft. An external resistance may be connected to the slip rings
+to control the rotor current. Increased resistance in the rotor circuit during starting reduces the starting cur-
+rent the motor draws and allows control of starting torque. As the motor comes up to operating speed, the
+resistance is gradually shorted out.
+The resistance in the rotor circuit may be used to control the speed of the motor during operation, though
+the eﬃciency of the motor is reduced.
+In any induction motor, in order to develop high starting torque with low starting current, the rotor resis-
+tance needs to be high. As the machine speeds up, the resistance of the rotor needs to be reduced in order
+to maintain a high level of torque. The resistance of a squirrel cage rotor is fixed and a high resistance rotor
+giving high starting torque unfortunately also gives high slip when fully accelerated.
+The wound-rotor enables external resistance to be inserted into the rotor circuit during starting and gradu-
+ally taken out as the motor accelerates. The wound rotor motor thus enables a high torque to be maintained
+during the starting period.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                      Unit 19 • Chapter 81 • Motors & Generators
+250
+
+      Wound-rotor motors are also used for speed control. Higher rotor circuit resistance causes higher slip and,
+      therefore, lowers motor speed. It is, however, a very ineﬃcient method of speed control due to the heating
+      losses within the rotor circuit resistors, even if inexpensive in terms of capital cost of equipment. Figure 11
+      shows a schematic arrangement of the wound rotor motor.
+       Figure 11         Wound Rotor Induction Motor Schematic
+
+
+
+
+      Synchronous Motors
+      The synchronous motor is identical in construction to the alternator. Any synchronous machine can be run as
+      an alternator or a motor. Both require a DC supply to the rotor. The diﬀerence is that the alternator is driven
+      by a prime mover and generates an AC electromotive force in the stator windings. The synchronous motor
+      has an AC supply connected to the stator windings.
+      In the case of the three-phase synchronous motor, a rotating field of constant speed and magnitude is pro-
+      duced as in the three-phase induction motor. Unlike the induction motor rotor that depends on slip for its
+      torque, the DC rotor field “locks in” to the rotating field of the stator, causing the rotor to rotate at synchro-
+      nous speed from no-load to full-load.
+      If the synchronous motor is too heavily overloaded, it will not run at reduced speeds as will the induction
+      motor; it simply drops out of synchronism, producing heavy currents that will cause the circuit protective
+      devices to “trip” it out of the circuit.
+      Synchronous motors are not self-starting They require some means of bringing the motor up to about 90%
+      of synchronous speed before the rotor can be made to lock in to the rotating magnetic field. One method
+      of doing this is to use another motor (AC or DC) to start the rotor spinning. Then DC power is applied to the
+      rotor and it locks in to the rotating field.
+      A second method of starting the motor is to use an armortisseur or damper wingding. This winding is really a
+      squirrel cage embedded in the rotor that starts it turning and brings it up close enough to synchronous speed
+      that when the DC is applied, the rotor locks in.
+      Because of their ability to lock in with the very constant synchronous speed, synchronous motors maintain
+      their speed with very high accuracy. For this reason synchronous motors in smaller sizes find use in clocks
+      and other timing devices.
+      One of the main advantages of the synchronous motor is that it can be run at a leading power factor, unlike
+      other motors that run at a lagging power factor. If a facility has a poor power factor, often the case due to the
+      number of motor loads with lagging power factors, a penalty may be levied by the electrical supply company,
+      causing the electrical energy used to be more expensive. Increasing DC supply to the synchronous motors in
+      the facility, causing over excitation and a leading power factor for such motors, this will help to improve the
+      overall power factor, thus decreasing the cost of energy.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 19 • Chapter 81 • Motors & Generators                                                                          251
+
+
+SINGLE-PHASE AC MOTORS
+Single-phase motors are more commonly found in ratings not exceeding 500 watts output, although larger
+ratings do exist. Apart from the commutator type motors, such as: the universal series motor and the repul-
+sion motor, single-phase motors require special starting winding.
+A rotating magnetic field can be produced in single phase ac as well In order to accomplish this, single phase
+power must be made to appear to be two out-of-phase alternating currents. To do this two parallel paths are
+made and the current in one is made to lag behind the other. The two circuits are led to the stator and wound
+so their axes are 90 degrees apart.
+The Split Phase motor accomplishes this by winding one set of stator poles (the run winding) with a low resis-
+tance wire that has high inductive reactance and the other set of poles (the start winding) with wire of high
+resistance and low reactance. The start winding is made up of fewer turns of small diameter winding. The
+low resistance, high reactance run winding consists of many turns of large diameter wire and its eﬀect is to
+cause the current in it to lag behind the other current. The current in the run winding lags about 15 degrees
+behind the start winding.
+When the motor is started, current is supplied in parallel to both windings and a rotating magnetic field is
+produced. The rotor, of induction or squirrel cage design, follows the magnetic field and the motor turns.
+Once the motor is close to synchronous speed a centrifugal switch opens the start winding and from that
+point on the motor is able to run on the run winding
+Another means of creating a rotating magnetic field from single phase power is by the use of a capacitor. The
+Capacitor Motor employs a capacitor in the start winding. The alternating current is supplied to the stator in
+two parallel circuits in much the same manner as in the split phase motor The capacitor causes the current
+in the start winding to lead the current in the run winding. The two currents being at maximums at diﬀerent
+times create a rotating magnetic field. In some capacitor motors, the start circuit is cut out by a centrifugal
+switch when the motor reaches a certain speed and the motor operates on one winding, much the same as
+the split phase motor. However, some capacitor motors leave the capacitor in operation while the motor is
+running. Another type of capacitor motor uses a centrifugal switch to change from a start capacitor to a run
+capacitor.
+Capacitor motors have induction rotors; the capacitors produce high starting torque and these motors are
+used to drive grinders, drill presses, refrigerator compressors and other loads that require high start-up
+torque.
+
+AC Motor Speed Control
+Speed control of AC motors in the past was fairly limited. It was accomplished in wound-rotor motors at
+the cost of poor eﬃciency by introducing resistance into the rotor circuit, thus reducing the current in the
+rotor conductors and hence the strength of the rotor’s magnetic field, causing the motor to run slowly as if
+overloaded.
+Squirrel cage induction motors were designed with several fields and connections, so that the speed could
+be varied by changing from four-pole to two pole or other configurations.
+Modern electronics has reduced the cost of frequency-changing equipment to the point where it has be-
+come economical to supply a motor with a variable frequency power supply so that the motor speed can be
+smoothly increased or decreased. An important application of this equipment is the use of variable speed
+pumps and fans to control flows, rather than constant speed pumps and fans in combination with control
+valves and dampers. The motor drive is operated just fast enough to provide the required flows, rather than
+wasting power by throttling flow across valves or dampers.
+n general, the percentage drop in frequency is proportional to that in motor speed. For example, an induc-
+tion motor that rotates at 1725 r/min when supplied with AC power at 60 Hz, will operate at 1581 r/min (a
+reduction of 8.33%) when supplied with ac power at 55 Hz (a reduction of 8.33% in frequency).
+As long as the frequency change is not too great, standard induction motors may be used. Larger speed
+changes require some redesign of the motor
+One of the main advantages of the synchronous motor is that it can be run at a leading power factor, unlike
+other motors that run at a lagging power factor. If a facility has a poor power factor, often the case due to the
+number of motor loads with lagging power factors, a penalty may be levied by the electrical supply company,
+causing the electrical energy used to be more expensive. Increasing DC supply to the synchronous motors in
+the facility, causing over excitation and a leading power factor for such motors, this will help to improve the
+overall power factor, thus decreasing the cost of energy.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                          Unit 19 • Chapter 81 • Motors & Generators
+252
+
+
+
+        O BJECTIVE 3
+          Interpret the information on a motor nameplate.
+
+
+
+
+      MOTOR NAMEPLATE INFORMATION
+      Electric motors’ nameplates contain information relative to their construction, application and service, as
+      well as the manufacturer’s name. The following items are included.
+
+      Frame Number
+      Motor frames are assigned numbers which designate a specific set of external dimensions. Frame numbers
+      are not intended to indicate electrical characteristics, such as power rating. However, as the frame number
+      increases, so does the general size of the motor and the power rating. There are many motors with the same
+      power rating built in diﬀerent frames. The frame number is always indicated on the identification tag at-
+      tached to the motor.
+      Frame numbers are illustrated in Table 1 for three-phase motors up to 112 kW size.
+
+      Table 1             Frame Sizes Three-Phase Motors
+                            Frame Sizes for Polyphase, Squirrel-Cage, Motors, 60 Cycles,
+                  Class B Insulation System, Totally Enclosed Fan-Cooled Type, 1.00 Service Factor
+
+                                                                       Speed rpm
+            kW                 hp
+                                              3,600            1,800               1,200             900
+              0.4              1/2            --------         --------           --------       143T
+              0.5              3/4            --------         --------            143T          145T
+              0.75               1            --------         143T                145T          182T
+              1.1               1
+                                  _1          143T             145T                182T          184T
+                                  2
+
+              1.5                2            145T             145T                184T          213T
+              2.2                3            182T             182T                213T          215T
+              3.7                5            184T             184T                215T          254T
+              5.6               7
+                                 _1           213T             213T                254T          256T
+                                  2
+
+              7.5               10            215T             215T                256T          284T
+             11                 15            254T             254T                284T          286T
+             15                 20            256T             256T                286T          324T
+             19                 25            284T             284T                324T          326T
+             22                 30            286T             286T                326T          364T
+             30                 40            324T             324T                364T          365T
+             37                 50            326T             326T                365T          404T
+             45                 60            364T             364T                404T          405T
+             56                 75            365T             365T                405T          444T
+             75               100             405T             405T                444T          445T
+             93               125             444T             444T                445T
+            112               150             445T             445T
+
+
+
+
+                                                   Fourth Class • Part B1
+Unit 19 • Chapter 81 • Motors & Generators                                                                        253
+
+
+Type
+This is a manufacturer’s designation which indicates the enclosure type. Common enclosures are open, drip-
+proof, totally enclosed, fan-cooled or explosion proof. During operation, the internal temperature of a motor
+can rise considerably; to keep this temperature rise within reasonable limits, this heat must be removed.
+Most motors are therefore air-cooled.
+In open-type motors, the cooling air is drawn directly from the surrounding atmosphere by a fan and is
+forced through the motor. This fan forms either an integral part of the rotor, or it is separately mounted on
+the shaft. This arrangement requires that the motor be equipped with suﬃcient air openings, usually in the
+end bells, to allow the air to pass through it. Screens or guards are provided to prevent access to moving or
+live parts.
+The totally enclosed motor is not open to the atmosphere. Instead, the required cooling air is either supplied
+by an outside source, or re-circulated inside the motor and cooled by some form of heat exchange.
+Open type motors are commonly used for most non-industrial building services. Since the possibility exists
+that water may enter the motor, the size, location and shape of the air openings vary to prevent the entrance
+of water by any means other than flooding:
+Drip proof: an open enclosure where water or solid particles falling on the motor at any angle from vertical
+to 15° from vertical are prevented from entering the motor. Screens or guards may be included.
+Splash proof: built similar to the above except entry angle is restricted in the range of vertical to 100° from
+the vertical.
+Weather protected: construction is arranged to prevent or minimize entrance of rain, snow or other particles
+from contacting live or rotating parts.
+Waterproof: construction is totally enclosed, arranged to prevent ingress of water. It is tested by applying a
+stream of water from a hose. A check valve or tapped drain is provided to drain the enclosure. Waterproof
+enclosures are used in applications such as cooling tower fans.
+Other types of enclosures used for special applications include externally ventilated and explosion proof.
+
+Insulation
+Many diﬀerent materials are available for the electrical insulation of stator and rotor windings. Since one
+of the most important factors in the selection of insulation is the its ability to withstand high temperatures,
+these materials are divided into classes, A, B, F and H, according to their increasing thermal endurance.
+The internal temperature of all motors will rise during operation, but this escalation should be restricted
+to prevent deterioration of the insulation. For instance, older, open type, general service motors used in
+buildings are equipped with Class A insulation. When operated in 40°C ambient temperature, the internal
+temperature is allowed to rise 40 to 50°C maximum above the ambient temperature. Any increase above
+this limit would shorten the life expectancy of the insulation considerably. Late model general service motors
+are equipped with Class B insulation which has a much better heat resistance. The internal temperature is
+now allowed to rise 70 to 80°C above the ambient temperature of 40°C. As a general rule, it can be expected
+that life expectancy of insulation is halved for each 10 degree rise in temperature. The maximum allowable
+internal temperature rise is usually indicated on the motor identification tag as “maximum allowable tem-
+perature rise”, in °C.
+
+Duty
+Motors are designed for either continuous or intermittent duty.
+
+Service Factor
+This indicates permissible overload. It is often 15% for short periods of time. If nameplate voltage and fre-
+quency conditions are maintained, the motor may be loaded up to the power output obtained by multi-
+plying the nameplate power by the service factor. The maximum allowable temperature may, however, be
+reduced.
+
+Power
+Electric motors are power rated, however, not all power ratings are the same as some are rated under load
+and others as peak power. Hence, you may encounter 5 kW compressors with large motors and a 5 kW
+shop vac with a tiny motor. Another good indication of the true power is to look at the amperage rating.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                     Unit 19 • Chapter 81 • Motors & Generators
+254
+
+
+      RPM
+      This is the speed at which the motor shaft rotates. Typically, electric motors will indicate a synchronous speed
+      of 1800 or 3600 r/min (revolutions per minute). However, when the motor slip is accounted for, the motor
+      will actually rotate a little slower.
+
+      Electric Motor Operation & Maintenance
+      The engineer should be careful not to overload a motor because this causes high current flows in the field or
+      armature and can damage the windings Even when safety devices such as breakers are installed in the circuit
+      top in the case of overload, repeated overloading can cause the motor windings to overheat and cause dam-
+      age to the insulation or conductors. Always ensure that the motor is properly sized to the job it must do.
+      Like generators electric motors suﬀer most severely from the presence of moisture and dirt, Dirt build up
+      retards the heat dissipation which can cause insulation breakdown and the presence of moisture can lead to
+      short circuits and destruction of the machine. Thus the first rule of care and operation of electric motors is
+      to keep them dry and clean.
+      The engineer should ensure that motors are kept clean and are blown out periodically. When the machine
+      is shut down it should be carefully blown out as well as possible with compressed air to remove the dirt.
+      The frequency of cleaning will depend on the environment that the machine is working in. In clean indoor
+      conditions blowing out may be required only on a yearly basis. In dirty conditions, however, cleaning may be
+      required on a quarterly or even monthly basis. Some machines have screens over the ventilation openings.
+      These should be checked regularly and blown out to permit free passage of cooling air.
+      Electric motors have relatively few moving parts. However, the bearings require regular and careful atten-
+      tion. The engineer should ensure that the motor bearings receive the correct type, amount, and frequency
+      of lubrication. This will be specified by the manufacturer and should be followed closely. Just as the motor
+      will suﬀer from lack of lubrication, over lubrication will cause problems as well. Over lubrication may cause
+      lubricant to be drawn into the motor air passages where it will stick to the windings, slip rings, brushes, etc.
+      and attract dirt.
+      The engineer should feel the motor frame and bearings regularly to check for abnormal temperatures. He/
+      she should also inspect the action at the brushes if so equipped. Look for arcing which may be the result of
+      misalignment, vibration, or weak springs. When the machine is shut down the brushes and brush assembly
+      should be checked for wear and spring strength and if necessary the brushes and springs be replaced with
+      the appropriate replacement.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 19 • Chapter 81 • Motors & Generators                                                                         255
+
+
+
+  O BJECTIVE 4
+    Discuss and perform basic calculations relating to power factor and power
+    factor correction.
+
+
+
+POWER FACTOR
+The power in a DC current is equal to the product of voltage and current. Thus P = EI (watts). The same for-
+mula can be used for an AC circuit containing only resistance since voltage and current are in phase.
+Many AC circuits contain, besides resistance, capacitance or inductance; the current in these circuits will
+either be leading or lagging behind the voltage.
+This situation means that part of the current in these circuits will not do any useful work, as it simply surges
+back and forth in the circuit, heating it. This surging current is called the wattless (or reactive) current and
+the power being lost this way is called the wattless (or reactive) power. The power doing actual work is called
+actual power, while the power supplied to the system is called apparent power, the sum of actual and watt-
+less power.
+The ratio of actual power and apparent power is called the power factor, thus:
+
+                        actual power
+        power factor = ______________
+                       apparent power
+
+The power apparently supplied to a circuit with inductance or capacitance is expressed in volt amperes (VA)
+or kilovolt amperes (kVA), the product of applied voltage and current. The actual power is expressed in watts
+(or kilowatts) and is the product of voltage, current and power factor, thus:
+
+
+        actual power (P) = EI × power factor (watts)
+
+
+This is the power recorded by the wattmeter and kWh meter.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                     Unit 19 • Chapter 81 • Motors & Generators
+256
+
+      Example:
+      Power is supplied to a circuit at 240 V. The current drawn is 100 A, while the current doing actual work is 80 A.
+      What is the power factor, the apparent power, the actual power and the wattless power?
+
+      Solution:
+                                    actual power
+                    power factor = ______________
+                                   apparent power
+
+               actual power      actual
+              ______________
+               apparent power= 1
+                              __________
+                                   EI apparent
+
+                    power factor = 240 V x 80 A
+                                   ___________
+                                   240 V x 100 A
+
+
+                    power factor = 0.8 (Ans.)
+
+
+
+              apparent power = EI
+                                  = 240 V × 100 A
+                                 = 24 000 VA or 24 kVA (Ans.)
+
+
+                    actual power = EI × power factor
+                                 = 240 V × 100 A × 0.8
+                                 = 19 200 W or 19.2 kW (Ans.)
+
+
+                  wattless power = 240 V × (100 - 80 A)
+                                 = 240 V × 20 A
+                                 = 4800 W or 4.8 kW (Ans.)
+
+
+
+
+                                                    Fourth Class • Part B1
+Unit 19 • Chapter 81 • Motors & Generators                                                                         257
+
+
+POWER FACTOR CORRECTION
+Low power factor (pf), in general, is due to the number of induction motors and other inductive equipment
+connected to the AC distribution system.
+The greater the proportion of inductive current flow compared to resistive current flow, the greater the line
+current. Power losses in the distribution system are equal to I2R where I is the line current flowing in the
+system and R is the resistance of the distribution system. Power system losses increase according to the
+square of the current flow (I2).
+If the electrical user’s system power factor is kept close to unity (1), the system losses are decreased. Users
+that have a poor power factor (less than 0.8) may be penalized for the distribution losses with increased
+power rates by the utility.
+
+Capacitor Correction
+Capacitive reactance will cancel inductive reactance. Power factor correction is accomplished by placing
+capacitors in parallel with inductive circuits.
+In some systems, the power factor correction capacitors are connected to the main supply. If this is the
+case, the system power factor may change to a leading power factor with the distribution voltage rising as
+induction motors are shut oﬀ.
+Overcorrection beyond unity power factor causes high voltage, poor voltage regulation as well as increased
+line current. Cases have been documented where overcorrection has eliminated any savings realized by use
+of the proper amount of correction.
+Power factor correction capacitors are generally sized to yield a power factor of 0.95. The additional cost of
+capacitors is not warranted against the savings achieved by obtaining a unity (1.0) power factor.
+
+Synchronous Motor Correction
+Power factor correction may also be accomplished through the operation of synchronous motors. Induction
+motors take their excitation current from the ac supply line as reactive power. Synchronous motors use a
+separate dc power supply to provide excitation current. The level of dc excitation current may be adjusted to
+“underexcite”, provide unity power factor or to “overexcite” the synchronous motor.
+If the synchronous motor is underexcited, it draws reactive power from the ac system, yielding a lagging
+power factor similar to induction motors. As the level of dc excitation is increased, the power factor increases
+until the motor receives all its excitation power from the dc supply and the power factor is equal to one. If
+the excitation is further increased, the power factor will be leading. Synchronous motor operation with a
+leading power factor (overexcited) will supply reactive power to the system, correcting the lagging power
+factor of induction motors.
+
+Power Factor Control through Proper Selection of Induction Motors
+Proper selection of induction motors aids in maintaining a high system power factor. Induction motors oper-
+ating at low loads cause low power factors, yet, at full load, they will provide a power factor of approximately
+0.85. Many motors have been installed with lots of spare capacity, so the motor will never be overloaded and
+will have a long life span. However, the motor’s operating costs would be reduced substantially by sizing, it
+to meet its highest expected load and operating it fully loaded.
+
+
+
+
+                                           Fourth Class • Part B1
+

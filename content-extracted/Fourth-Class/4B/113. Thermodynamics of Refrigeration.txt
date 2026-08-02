@@ -1,0 +1,492 @@
+                                                                          4th Class • Part B2
+
+                                                      C H A P T E R 11 3
+
+
+              Thermodynamics of Refrigeration
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Explain the terms and principles associated with the thermodynamics of refrigeration.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Explain the fundamentals of refrigeration.
+
+    2. Describe the cycle of operations in a vapour compression refrigeration system.
+
+    3. Explain how operating temperatures and pressures are selected and related for a vapour
+       compression refrigeration system.
+
+    4. State how the capacity of a refrigeration system is described and how refrigeration
+       tables are used to calculate system performance.
+
+
+
+
+                                                                                                149
+                                                      Unit 25 • Chapter 113 • Thermodynamics of Refrigeration
+150
+
+
+      INTRODUCTION
+      The purpose of this chapter is to give the student an understanding of the physical properties of refrigerants
+      and how these are related to the operation, capacity, and performance of a refrigeration system.
+
+      The Use of Restricted Refrigerants
+      A number of refrigerants used domestically, commercially and industrially have been shown to have negative
+      eﬀects on air quality. The most widely discussed compound groups in this respect are the Chlorofluorocar-
+      bons (CFCs) and Hydrochlorofluorocarbons (HCFCs) which have been shown to have negatively impacted
+      the world’s ozone layer. Worldwide reductions in the use of HCFCs and CFCs have been ongoing since the
+      Montreal Protocol was signed by 93 nations in 1990.
+      Production of CFCs (R-11, R-12 , and R-113) was halted by the United States Environmental Protection Agen-
+      cy (EPA) Clean Air Act on January 1, 1998.
+      The production of HCFCs (R22, R141 etc) are also being reduced but at a slower pace. By January 1, 2010,
+      the majority of (HCFCs) refrigerants and equipment, imported into and manufactured in Canada, will be
+      eliminated.
+      Calculations and examples identifying refrigerants which are restricted are used for educational purposes
+      only and not intended for use in operating situations.
+      Both Canada and the US have ratified the Montreal Protocol. In September 2007, the majority of parties to
+      this agreement agreed to the acceleration of the phase out of HCFCs. By 2020, production of all HCFCs will
+      be eliminated except a baseline required for service (0.5%).
+      A number of replacements have been developed for these restricted refrigerants. Students should consult
+      with their jurisdictional authorities for applicable regulations describing the types of refrigerants whose use
+      or production have been restricted or banned.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 25 • Chapter 113 • Thermodynamics of Refrigeration                                                             151
+
+
+
+  O BJECTIVE 1
+    Explain the fundamentals of refrigeration.
+
+
+
+
+RELATIONSHIP BETWEEN BOILING POINT Ι PRESSURE FOR LIQUIDS
+It is well known that the boiling point of water (also known as saturation temperature), is 100°C (212°F),
+when atmospheric pressure is 101.325 kPa (14.7 psia). In a boiler, the boiling point can be raised by increasing
+the pressure above atmospheric pressure. For example, when the boiler pressure is raised to 103 kPa gauge
+(15 psig), the boiling point will be 121°C (250°F). Conversely, by lowering the boiler pressure below atmospheric
+pressure, the boiling point can be dropped below 100°C as is done in vapour heating systems.
+It should also be understood that when water is converted into steam at a certain temperature by the addi-
+tion of latent heat, this steam is still at the same temperature, and will convert back into water again when
+the latent heat is removed. Thus, at a given pressure, the boiling point of water and the condensing tempera-
+ture of steam are the same.
+From the discussion above we can now draw the following conclusion:
+In a closed vessel, the boiling point of water and the condensing point of its vapour can be raised by
+increasing the pressure in the vessel, and can be lowered by decreasing the pressure.
+The principles discussed above do not only apply to water but to other liquids as well, including the liquid
+refrigerants used in refrigeration systems. Liquid refrigerants are fluids which, when subjected to atmospher-
+ic pressure, have a boiling point considerably lower than that of water. Some of them have boiling points
+even lower than the freezing point of water. They are often called vaporizing liquids.
+
+
+FUNDAMENTALS OF REFRIGERATION
+Refrigeration is popularly defined as the thermodynamic process of lowering the temperature of a substance
+below the temperature of its surroundings and maintaining this substance at the lower temperature.
+The refrigeration process involves the transfer of heat, from the substance to be cooled, to a lower tempera-
+ture substance (called the refrigerant). The loss of heat from the first substance will cause its temperature
+to drop. Thus the heat removed from the substance is sensible heat. The heat absorbed by the refrigerant,
+however, will not cause an increase in its temperature. Instead, it will change the state of the refrigerant.
+Thus the heat absorbed by the refrigerant is latent heat.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                      Unit 25 • Chapter 113 • Thermodynamics of Refrigeration
+152
+
+      This principle is well demonstrated in one of the first applications of natural refrigeration, widely used until
+      the 1930s. The ordinary icebox, Figure 1, used ice as the refrigerant and air as the heat transfer medium
+      (substance that was cooled).
+
+      Figure 1          Heat Transfer in Icebox
+
+
+
+
+      In the icebox a piece of ice is placed in the upper compartment; the products to be cooled are stored in
+      the lower compartment. The heat given up by the stored products and the heat transmitted in through the
+      walls (from the surrounding, warmer room) raise the temperature of the air in the box. As a result, the air
+      expands, rises and then enters the ice compartment. When it passes over the ice, it is cooled as its sensible
+      heat is transferred to the ice. On cooling, the air becomes denser and sinks back into the lower storage com-
+      partment where it picks up heat to start a new cycle again. This cycling continues as long as suﬃcient ice is
+      available to absorb the heat.
+      When heat is picked up by the air from the stored product, the temperature of the product will drop, thus
+      the air picks up sensible heat. This heat is transferred to the ice by the air and causes the ice, once it has
+      reached 0°C, to melt, thus changing into water at 0°C. Therefore, the heat absorbed by the ice is latent heat
+      of fusion.
+      Ice as refrigerant has several disadvantages, such as the minimum temperature that can be obtained (0°C),
+      the need to replenish the ice at regular intervals, the need to dispose of the water, and the diﬃculty in con-
+      trolling the temperature. For these reasons, the use of ice as a refrigerant has been abandoned except for a
+      few special applications.
+      Figure 2 shows another application of natural refrigeration, in which the heat absorbed by the refrigerant is
+      latent heat of evaporation. It is a simple felt-covered canteen used in hot, dry regions to cool drinking wa-
+      ter.
+
+      Figure 2          Felt Covered Canteen
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 25 • Chapter 113 • Thermodynamics of Refrigeration                                                          153
+
+
+The felt covering of the canteen is moistened with water which serves as the refrigerant. This water evapo-
+rates (latent heat gain) as it absorbs heat from the water inside the canteen as well as from the surrounding
+air, resulting in a lowering of the temperature of the water in the canteen (sensible heat loss).
+Refrigeration by evaporation can also be produced by using vaporizing liquids, called refrigerants. As men-
+tioned previously, these liquids have a low boiling point at atmospheric pressure. For example, an insulated
+space could be adequately cooled by placing a container filled with liquid refrigerant in this space and con-
+necting the top of the container to the atmosphere as is illustrated in Figure 3.
+
+Figure 3          Basic Evaporative Refrigeration System
+                  (Atmospheric Pressure)
+
+
+
+
+As shown in the diagram, the liquid refrigerant, when subjected to atmospheric pressure boils at -29.8°C.
+The vapours produced are vented to the atmosphere. The latent heat required for the evaporation of the
+liquid is drawn from the warmer air surrounding the container. The air loses sensible heat and drops in tem-
+perature.
+Refrigeration is thus obtained by the withdrawal of sensible heat from the air in the space. This heat is used
+as latent heat of evaporation by the refrigerant and the heat is rejected to atmosphere by means of the es-
+caping vapours. The temperature of the air in the space will drop to the point where a balance is achieved
+between the flow of heat infiltrating through the walls of the space and the heat leaving with the vapour.
+Refrigeration will continue until all liquid is vaporized.
+The system described above actually represents the basic principle applied in the majority of refrigeration
+systems in use at the present time. However, to be of practical use, many changes have to be made, as will
+be discussed below.
+It should be noted that in a refrigeration system any container in which the refrigerant is vaporized by the
+absorption of heat from the surrounding medium is called an evaporator.
+
+
+
+
+                                          Fourth Class • Part B2
+                                                       Unit 25 • Chapter 113 • Thermodynamics of Refrigeration
+154
+
+
+      Controlling the Evaporation Temperature
+      In the basic refrigeration system shown in Figure 3, the refrigerant evaporates at -29.8°C (-21.6°F) since it
+      operates at an atmospheric pressure of 101.3 kPa (14.7 psi). The temperature of the space will, if the walls
+      are well insulated, drop steadily and may even reach -25°C (-13°F). For many refrigeration applications, this
+      temperature is far too low. However, the student has learned that in a closed vessel the boiling point of a liq-
+      uid can be raised by increasing the pressure. This principle is applied in the basic refrigeration system shown
+      in Figure 4.
+
+      Figure 4          Basic Refrigeration System
+                        (Operating Pressure Above Atmospheric Pressure)
+
+
+
+
+      The vent is now equipped with a valve, and by throttling this valve the escape of the vapour is restricted,
+      causing the pressure in the evaporator to rise and the refrigerant boiling point to increase correspondingly.
+      By carefully adjusting the valve it is possible to control the flow of vapour to maintain the pressure at specific
+      values, and enable the refrigerant to evaporate at any desired temperature between -29.8°C (-21.64°F) and
+      the space temperature.
+      The evaporator pressure in Figure 4 was allowed to rise to 197 kPa (28.6 psig), raising the boiling point of the
+      R-12 (Freon-12) to 21°C (30°F). Under a 6°C temperature diﬀerence for heat transfer, the space temperature
+      can now be maintained at a steady 5°C (41°F).
+      Should the vent valve be closed completely, preventing the escape of vapour, the evaporator pressure would
+      increase, and, in turn, raise the boiling point of the liquid. When the temperature of the liquid equals that
+      of the space, heat transfer, and thus evaporation, stops and the pressure will then remain constant at that
+      pressure corresponding with the boiling point of the liquid. If the space temperature remained steady at 5°C,
+      the evaporator pressure would stay at 261 kPa (37.9 psig).
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 25 • Chapter 113 • Thermodynamics of Refrigeration                                                             155
+
+
+When vaporizing temperatures below the boiling point at atmospheric pressure are required, the pressure
+in the evaporator has to be lowered below atmospheric. This can be done by means of a vacuum pump, or
+compressor, connected to the evaporator outlet, as shown in Figure 5.
+
+Figure 5          Basic Refrigeration System
+                  (Operating Pressure Below Atmospheric Pressure)
+
+
+
+
+The pump removes the vapours formed by the liquid refrigerant and, at the same time, maintains a vacuum
+in the evaporator. For example, if the pump maintains a vacuum of 37.1 kPa (5.38 psi) in the evaporator re-
+sulting in an absolute pressure of 64.2 kPa (9.3 psia), the boiling point of R-12 is lowered to 240°C (-40°F) and
+space temperature could be maintained at approximately -35°C (-31°F).
+
+
+
+
+                                           Fourth Class • Part B2
+                                                      Unit 25 • Chapter 113 • Thermodynamics of Refrigeration
+156
+
+
+
+        O BJECTIVE 2
+          Describe the cycle of operations in a vapour compression refrigeration system.
+
+
+
+
+      ACTUAL REFRIGERATION SYSTEMS
+      Actual refrigeration systems require two more modifications to the basic refrigeration system, described in
+      Objective 1.
+      First, in order to run continuously, the vapourized liquid refrigerant will have to be replaced by more liquid.
+      Figure 6 shows a basic refrigeration system with a:
+           • Serpentine coil type evaporator
+           • Container supplying the evaporator with a steady supply of liquid refrigerant via a control valve
+           • Vapour pump drawing the refrigerant vapour from the evaporator
+
+      Figure 6          Basic Refrigeration System (With External Supply and Control Valve)
+
+
+
+
+      The control valve regulates the flow of liquid refrigerant into the evaporator according to the rate of vapour-
+      ization of the supply of liquid in the evaporator. This ensures that the evaporator always contains suﬃcient
+      refrigerant to remove enough heat to keep the space and its contents at the desired temperature.
+      Even systems such as this are not very practical, however, because they depend on the loss of expensive
+      refrigerant to the atmosphere. More important, they would cause serious environmental damage. To over-
+      come these diﬃculties actual systems use a closed cycle of operations so that the same refrigerant is used
+      over and over again. To do this the refrigerant vapour from the evaporator must be returned to the liquid
+      state. This is the reason for the second major modification.
+      In order to return the refrigerant to its liquid state we need to cool it with some other medium. The only
+      widely available sources of cooling (apart from other refrigeration systems) are atmospheric air and locally
+      available lake, river, or sea water. Unfortunately, these coolants are at higher temperatures than the refrig-
+      erant leaving the evaporator! Since heat only flows unaided from high to low temperatures, how can we
+      transfer the heat absorbed by the refrigerant in the evaporator to air or water that are already at higher
+      temperatures?
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 113 • Thermodynamics of Refrigeration                                                          157
+
+
+Returning to our earlier discussion on the corresponding relationship between boiling point (which is the
+same as condensing point) and pressure, we can see that a refrigerant vapour can be condensed at a high
+temperature as long as its pressure is also high enough. In order to expel the heat from the refrigerant, us-
+ing normal air or water, we must therefore first increase its pressure. The high pressure vapour can then
+be condensed at a correspondingly higher temperature. We will have to replace our former vacuum pump
+with a compressor, which will simultaneously provide a low pressure in the evaporator (for low temperature
+evaporation), and a high pressure discharge, to condense the refrigerant vapour at a high temperature.
+After leaving the compressor as a high pressure vapour we can expose the refrigerant to air or water tem-
+peratures in a heat exchanger, called a condenser, where it will return to its liquid state. The high pressure
+liquid is then ready for re-use, at a lower pressure, in the evaporator.
+Thus constructed, a refrigeration system uses liquid refrigerant, an evaporator, condenser, control valve, and
+compressor, to transfer heat from a low temperature region (such as the inside of a refrigerator) to higher
+temperature outside air or water. This is referred to as a Vapour Compression refrigeration system. The
+evaporator and condenser pressures, maintained by the compressor and control valve, are essential to the
+proper operation of the system.
+
+
+
+
+                                          Fourth Class • Part B2
+                                                      Unit 25 • Chapter 113 • Thermodynamics of Refrigeration
+158
+
+
+
+        O BJECTIVE 3
+          Explain how operating temperatures and pressures are selected and related for a vapour
+          compression refrigeration system.
+
+
+
+      OPERATING PRESSURES Ι TEMPERATURE VAPOUR IN A
+      VAPOUR COMPRESSION SYSTEM
+      Figure 7 illustrates a compression refrigeration system using Freon-22 as the refrigerant. This system is used
+      to chill water that, in turn, is used to cool the air in a central air conditioning system. The evaporator is of
+      the shell-and-tube type. The chilled water flows through the tubes and the liquid refrigerant surrounds the
+      tubes. The condenser is water-cooled.
+      The pressures and temperatures in this refrigeration system are determined by the temperature required
+      for the air leaving the cooling coil in the air duct - in this case 13°C (55.4°F). The average temperature of the
+      air passing through the coil is approximately 18.5°C (65.3°F). Assume that the cooling coil is designed for a
+      temperature diﬀerence of 10°C (18°F) between the average air temperature and chilled water temperature.
+      The average temperature of the chilled water must be 7°C (47.3°F).
+      Since the water leaves the cooling coil at 10°C (50°F), it should be supplied at 7°C (44.6°F) in order to give
+      this average temperature.
+      From the above, it follows that the water enters the evaporator at 10°C and is chilled down to 7°C. Again,
+      assume that the evaporator is designed for a maximum temperature diﬀerence of 10°C between the average
+      chilled water temperature (which is 8.5°C) and the temperature of the boiling refrigerant. It is not practical
+      to operate the evaporator below freezing, so 0°C is the lowest temperature the evaporator can operate at.
+      This requires an evaporator pressure of 498 kPa (abs) (57.5 psig).
+      The cooling water enters the condenser at 18°C (64.6°F) and leaves at 25°C (77°F), giving an average cooling
+      water temperature of 21.5°C (70.7°F). Assuming the condenser is designed for a temperature drop of 8°C
+      (14.4°F), the condensing temperature of the refrigerant vapour must be 8°C higher than the average cooling
+      water temperature, thus 29.5°C (85.1°F). This requires a condenser pressure of 1177 kpa (abs) (156 psig).
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 113 • Thermodynamics of Refrigeration                                                           159
+
+
+Figure 7          Direct Refrigeration System
+
+
+
+
+Figure 8          Indirect Refrigeration System (Freon 22)
+
+
+
+
+In Figures 7 and 8, it is assumed that the temperature of the refrigerant in the low-side of the system remains
+constant at the boiling temperature corresponding with the evaporator pressure from the moment the liquid
+enters through the regulating valve, and cools down to evaporating temperature until the time the vapour
+passes through the suction inlet of the compressor. It is also assumed that the temperature of the refriger-
+ant on the high side remains constant at the condensing temperature of the gas corresponding with the
+discharge or head pressure, from the time the gas leaves the compressor and enters the high side until the
+time the liquid leaves this side through the regulating valve.
+In an actual system this will not be true. On the low side, after all the liquid refrigerant has completely va-
+porized, the cold vapour will continue to absorb heat, becoming superheated before it reaches the suction
+intake of the compressor. The compressed vapour enters the high-pressure side in a superheated state due
+to the heat energy absorbed during the compression process. Condensation of this vapour will not take place
+until this superheat has been removed in the condenser and the temperature of the vapour has dropped to
+that corresponding with the high-side pressure. The liquid refrigerant leaving the condenser does not usually
+flow directly to the control valve, instead, it may be held for some time in the receiver where its temperature
+may change.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                     Unit 25 • Chapter 113 • Thermodynamics of Refrigeration
+160
+
+      Figure 9 shows a diagrammatic layout of a Freon-12 compression system in which superheat and subcooling
+      are indicated. The low-side pressure of this system is 299 kPa (abs) (28.5 psig) corresponding with an evapo-
+      rating temperature of 21°C (30°F). The vapour, however, is drawn into the compressor at 10°C (50°F) due to
+      the superheat eﬀect, so any external heat absorbed at this point will superheat the vapour. The compressor
+      discharges the Freon vapour at 937 kPa (abs) (121 psig), corresponding with a condensing temperature of
+      39°C (102°F), but the vapour leaves the compressor superheated to 55°C (131°F) due to the heat absorbed
+      during the compression process. The liquid Freon leaves the condenser at 39°C (102°F) and flows into the
+      receiver.
+      The temperature of the liquid while held in the receiver will drop several degrees due to the heat given up to
+      the surrounding atmosphere. The liquid Freon is supplied, subcooled, to the evaporator control valve at 30°C
+      (86°F), 9°C (16°F) lower than the condensing temperature.
+
+      Figure 9          Refrigerating System Showing Subcooling and Superheat
+
+
+
+
+      It should be realized that the pressures indicated in the previous diagrams are average pressures. In actual
+      systems there will be a gradual pressure drop through each side of the system due to friction in the evapora-
+      tor, condenser and piping.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 25 • Chapter 113 • Thermodynamics of Refrigeration                                                             161
+
+
+
+  O BJECTIVE 4
+    State how the capacity of a refrigeration system is described and how refrigeration tables
+    are used to calculate system performance.
+
+
+
+CAPACITY OF A REFRIGERATION SYSTEM
+The capacity of any refrigerating system is the rate at which it will remove heat from the refrigerated
+medium.
+There are several ways in which the capacity of a refrigerating system can be expressed.
+    1. Kilojoules per second or kilowatts
+    2. Tonnes of refrigeration — the equivalent of the heat needed to melt 1 tonne (1000 kg) of ice at a
+       temperature of 0°C in 24 hours.
+Since it requires 335 kJ (the latent heat of fusion) to melt 1 kg of ice at 0°C, 1000 × 335 = 335 000 kJ are re-
+quired to melt 1 tonne of ice. Therefore, 1 tonne of refrigeration is equal to the absorption of 335 000 kJ per
+24 hours, 13 958 kJ/h, 233 kJ/min, 3.88 kJ/s, or 3.88 kW.
+In the Imperial system the capacity is expressed in:
+    1. Btu per hour or Btu per minute.
+    2. Tons of Refrigeration—the equivalent of the heat required to melt 1 ton (2000 lbs) of ice at 32°F in
+       24 hours.
+Since it requires 144 Btu to melt 1 lb of ice, 1 ton of refrigeration is equivalent to 288 000 Btu/24 hours, 12
+000 Btu/h, 200 Btu/min or 3.33 Btu/sec (equivalent to 3.51 kW).
+Note:   A metric tonne of refrigeration is approximately 10% greater than an Imperial ton of refrigeration.
+
+
+
+MISCELLANEOUS TERMS
+There are several terms that will help students understand various manufacturer specifications.
+
+Net Refrigerating Effect
+This is the amount of heat absorbed by the refrigerant in the evaporator. It can be expressed as kJ/kg (Btu/lb)
+of refrigerant, or as the heat removal rate in kJ/sec (Btu/min), or Tonnes (Tons) of Refrigeration, as discussed
+above.
+
+Coefficient of Performance (COP)
+The coeﬃcient of performance is the ratio of the amount of heat absorbed from the refrigerated medium
+by the evaporator, to the amount of energy used to drive the compressor. The higher the C.O.P., the more
+eﬀective the system.
+To find the C.O.P., first calculate the net refrigerating eﬀect of the evaporator per second, then divide this by
+the compressor power in kW.
+
+Compression Ratio
+The compression ratio is calculated by dividing the absolute discharge (condenser) pressure by the absolute
+suction (evaporator) pressure.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                      Unit 25 • Chapter 113 • Thermodynamics of Refrigeration
+162
+
+
+      REFRIGERANT TABLES
+      Certain properties of refrigerants such as the boiling and condensing points (referred to in tables as satura-
+      tion temperatures), absolute pressure, volume, density and enthalpy are known as thermodynamic proper-
+      ties of refrigerants. These values must be known in order to solve capacity and performance problems. All
+      these properties of refrigerants have been obtained by careful experiments and the values are tabulated in
+      the refrigerant tables.
+      For example, Table 3, Tab 2, “Properties of Refrigerants in SI Units” of the Academic Supplement received in
+      the 4th Class Package, lists the properties for various saturation temperatures of R-12 refrigerant. Consider
+      the columns as numbered from left to right.
+      Column 1 lists the saturation temperature (t) in °C for each absolute pressure.
+      Column 2 lists the absolute pressure (p) in kPa.
+      It should be remembered that the absolute pressure is obtained by the following formula.
+                       Absolute pressure = gauge pressure +101.3 kPa.
+      The student should observe, by examining the values in columns 1 and 2, that the temperature increases as
+      the pressure increases.
+      For example:
+                 t                  p
+              -75°C             8.899 kPa
+              -50°C             39.365 kPa
+              -30°C             100.415 kPa
+      Column 3 lists the specific volume (Vg) in m3 per kg of refrigerant vapour. Note that the specific volume of the
+      vapour decreases as the pressure increases.
+      For example:
+                t                    p                        Vg
+              -75°C             8.899 kPa                  1.564 m3
+              -50°C             39.365 kPa                 0.386 m3
+              -30°C             100.415 kPa                0.159 m3
+      Column 4 lists the density 1/(Vf) in kg/m3 of refrigerant liquid.
+      Column 5 lists the enthalpy (hf) in kJ/kg of liquid refrigerant for each temperature.
+      Column 6 lists the enthalpy (hg) in kJ/kg of evaporated refrigerant for each temperature.
+      Columns 7 and 8 list values of entropy, which are used for calculations beyond the scope of this chapter.
+
+
+
+
+                                                 Fourth Class • Part B2
+

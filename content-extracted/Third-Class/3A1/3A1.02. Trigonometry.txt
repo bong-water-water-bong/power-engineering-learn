@@ -1,0 +1,1487 @@
+Part A1                             CHAPTER 2
+
+                                    Trigonometry
+
+
+
+    Here is what you will be able to do when you complete each objective:
+
+       1. Identify the types of angles and specify angle size in degrees and radians.
+
+       2. Identify right, obtuse, and acute triangles and apply the naming convention for
+          sides and angles.
+
+       3. Use Pythagoras’ Theorem to calculate the side lengths of a right angle triangle
+          and solve simple problems involving right triangles.
+
+       4. Explain the sine, cosine, and tangent of an angle and determine the values of
+          these functions for all angles between 0 and 360 degrees.
+
+       5. Using sine, cosine, and tangent, find the dimensions of right triangles and
+          solve physical problems involving right triangles.
+
+       6. Define the Sine Rule and the Cosine Rule and use these rules to determine
+          the unknown dimensions of oblique triangles.
+
+
+
+
+                                                                            39
+                                                              Chapter 2 • Trigonometry          41
+
+
+
+ OBJECTIVE 1
+Identify the types of angles and specify angle size in degrees and
+radians.
+
+
+
+
+INTRODUCTION
+
+
+The term “trigonometry” derives from the Greek word “trigon”, which means
+“triangle”. In general, Trigonometry is a branch of Geometry that studies the
+relationships that exist between the sides and angles of triangles. These
+relationships become very useful, in fact mandatory, when solving many types of
+problems involving angular and triangular components, such as forces, lengths,
+distances, and so on.
+
+
+MEASUREMENT OF ANGLES
+
+An angle is formed when two straight lines meet at a point. Fig. 1 shows
+examples of angles of different sizes. Two lines, ‘a’ and ‘b’, join at one end and
+an angle, represented by the curved arrows, is created between them. Each of
+the angles shown is a particular type, which will be explained later in this
+objective.
+
+                                                                                     FIGURE 1
+                                                                                     Angles Between Two
+                                                                                     Lines
+
+
+
+
+There are two common conventions for the naming and measurement of angles.
+The most common, is degrees and the other, which is restricted to particular
+applications, is radians. Each is unique on its own, but there is a specific
+relationship between the two measurements.
+      42      A1 •Third Class • SI Units
+
+
+
+                        Degrees
+
+                        The basis for measuring angles in degrees is to consider lines as meeting at the
+                        center of a circle and then rotating one of the lines around the center. As the line
+                        rotates, the angle between the two lines gets progressively larger.
+
+                        Fig. 2 shows an example of two lines. ‘a’ and ‘b’, meeting at the center of a circle,
+                        ‘O’, and line ‘b’ then rotating away from line ‘a’. One complete rotation is
+                        divided into 360 equal measurements, called degrees. Therefore, if line ‘b’
+                        rotates completely around until it again reaches line ‘a’, it will have rotated
+                        through 360 degrees. This is denoted as 360°.
+
+
+FIGURE 2
+Angles in Degrees
+
+
+
+
+                        In Fig. 2, three examples are shown of intermediate positions as line ‘b’ rotates.
+
+                                •   In Fig. 2(a) line ‘b’ has rotated ¼ of the way around the circle. The
+                                    angle between the two lines is, therefore, 90° (¼ × 360°)
+
+                                •   In Fig. 2(b) line ‘b’ has rotated ½ of the way around the circle. The
+                                    angle between the two lines is now 180° (½ × 360°)
+
+                                •   In Fig.2(c) line ‘b’ has rotated ¾ of the way around the circle. The
+                                    angle between the two lines is now 270° (¾ × 360°)
+
+                               Important Note: Fig. 2(c) also demonstrates that there are two possible
+                               angles between the lines, depending on which direction one moves from
+                               A to D. The value of the smaller angle will be 90° (that is, 360° − 270°)
+                        For very precise measurements, the degree can be broken down further into
+                        minutes and seconds, where one minute is equal to 1/60th of one degree, and
+                        one second is equal to 1/60th of one minute. For example, an angle that lies
+                        between 32 and 33 degrees may be stated as “32 degrees, 45 minutes, and 20
+                        seconds”. The shortened notation is 32° 45” 20’.
+                                                                  Chapter 2 • Trigonometry   43
+
+
+When performing calculations, it is more common to work only in degrees and
+to represent fractions of degrees as decimals. This will be absolutely necessary
+when using an electronic calculator for trigonometry, since the calculator does
+not recognize minutes and seconds. The above example, 32° 45” 20’, must be
+converted to simply 32.756°. This conversion can be done as follows:
+
+                                  20
+                 20 seconds =        minutes = 0.333 minutes
+                                  60
+
+   so:           32° 45” 20’ = 32 degrees, 45.333 minutes
+
+                                  45.333
+   but:      45.333 minutes =            degrees = 0.756 degrees
+                                    60
+
+   so:           32° 45” 20’ = 32.756 degrees
+
+When analyzing triangles, it is important to note that the sum of the three angles,
+for any triangle, must equal 180°.
+
+Radians
+
+One radian is defined as “the angle subtended at the center of a circle by an arc
+that is equal in length to the radius of the circle”.
+
+To illustrate this definition, Fig. 3 shows three examples of radians. Let’s assume
+the radius OA remains stationary and a second radius rotates counterclockwise
+around the circle:
+
+         •   In Fig. 3(a), the second radius is at point B, so that lines OA and OB
+             are each a radius of the circle. The arc AB is the same length as the
+             radius (that is, AB = OA). Therefore, the angle created between OA
+             and OB is equal to 1 radian.
+
+         •   In Fig. 3(b), the second radius has moved to point C, such that the
+             arc AC is now two times the length of the radius (that is, AC = 2 ×
+             OA). Now the angle created between OA and OC is equal to 2
+             radians.
+
+         •   In Fig.3(c), the second radius has rotated completely around the
+             circle until it is back to point A. The length of the arc, from A to A, is
+             equal to the circumference of the circle and the circumference is
+             equal to 2π times the radius (that is, C = 2 π × OA). Therefore, the
+             angle created is 2π radians, or we can say that in one circle there are
+             2π radians.
+       44     A1 •Third Class • SI Units
+
+
+
+FIGURE 3
+Angles In Radians
+
+
+
+
+                        Converting Between Radians and Degrees
+
+                        Since one circle contains 2π radians and also 360°, then:
+
+                                           2π radians = 360°
+
+                                 2 × 3.1416 radians = 360°
+
+                                                             360o
+                                             1 radian =
+                                                          2 × 3.1416
+
+                                                     = 57.3°
+
+                        Types of Angles
+
+                        Fig. 4 shows the five angle types, which are named and described as follows:
+                           (a) Right angle, which is exactly 90°
+                           (b) Acute angle, which is less than 90°
+                           (c) Obtuse angle, which is greater than 90° but less than 180°
+                           (d) Straight angle, which is exactly 180°
+                           (e) Reflex angle, which is greater than 180°
+
+
+FIGURE 4
+Types of Angles
+                                                                 Chapter 2 • Trigonometry          45
+
+
+
+
+ OBJECTIVE 2
+Identify right, obtuse, and acute triangles and apply the naming
+convention for sides and angles.
+
+
+
+
+TYPES OF TRIANGLES
+
+
+By definition, a triangle is a closed figure that is bounded by three straight sides.
+The sides meet to form three angles within the triangle. Based upon these angles,
+there are three types, or classifications, that are commonly applied to triangles,
+namely right triangle, obtuse triangle, and acute triangle.
+
+Fig. 5 shows one example of each type, which is described as follows:
+        • Right Triangle: A triangle in which one angle is exactly equal to 90°
+                            (that is, a right angle). Fig 5(a) shows the right angle
+                            designated by a small square, which is the common
+                            notation for 90° angles.
+        • Obtuse Triangle: A triangle in which one angle is greater than 90°
+                            (that is, an obtuse angle)
+        • Acute Triangle: A triangle in which all angles are less than 90° (that
+                            is, acute angles)
+
+
+                                                                                        FIGURE 5
+                                                                                        Types of Angles
+      46     A1 •Third Class • SI Units
+
+
+
+                       Important Note:      In any triangle, the sum of the three angles equals 180°.
+                             This can be verified in the three examples of Fig. 5
+                               In the right triangle, the sum of the angles is 90° + 49° + 41° = 180°
+                               In the obtuse triangle, the sum of the angles is 116° + 37° + 27° = 180°
+                               In the acute triangle, the sum of the angles is 79° + 61° + 40° = 180°
+
+                       Naming Convention for Sides and Angles
+
+                       The naming convention for sides and angles refers to the labels that are applied
+                       to identify specific sides and angles in a triangle. When problems are presented
+                       involving triangles, it is important that the exact configuration of the triangle be
+                       understood, and one way to ensure this is to apply labels to the sides and angles.
+
+                       Fig. 6 shows the same three triangles from Fig. 5, but with labels attached to the
+                       sides and the angles. The general rules of thumb for these labels follow Fig. 6.
+
+FIGURE 6
+Naming of Sides and
+Angles
+
+
+
+
+                       Angles:     The three angles are each labeled with an upper case letter, with the
+                                    three letters being consecutive. The exact letters used and their
+                                    locations are not usually important, and they can be placed either
+                                    clockwise or counterclockwise around the triangle. Notice the
+                                    different sets of letters in Fig. 6(a), (b), and (c). Also, notice that A-
+                                    B-C and R-S-T are labeled counterclockwise, while X-Y-Z is labeled
+                                    clockwise.
+
+                                    There are three ways to identify an angle in a triangle. These ways
+                                    can best be shown by the following examples. In Fig. 6(a), the 41°
+                                    angles can be referred to as ∠ B = 41°, ∠ ABC = 41°, or ∠ CBA =
+                                    41°. Likewise, in Fig 6(c), the 61° angle may be referred to as ∠ R =
+                                    61°, ∠ TRS = 61°, or ∠ SRT = 61°.
+                                                                  Chapter 2 • Trigonometry   47
+
+
+Sides:     Each triangle side is labeled with a lower case letter, which
+            corresponds to the letter of the angle that the side is directly
+            opposite to. The concept of “opposite” is shown in Fig.6, where
+            side ‘a’ is opposite angle ‘A’, side ‘y’ is opposite angle ‘Y’, and side ‘s’
+            is opposite angle ‘S’.
+
+            A side may be referred to by the lower case letter or by the two
+            letters at each end of the line. For example, in Fig. 6(b), ‘line x’ may
+            also be called ‘line YZ’, and ‘line z’ may be called ‘line XY’.
+
+Triangles: The triangles themselves are referred to by the letters at their angles.
+           In Fig.6 they would be referred to as “triangle ABC”, “triangle
+           XYZ”, and “triangle “RST”.
+       48      A1 •Third Class • SI Units
+
+
+
+
+                          OBJECTIVE 3
+                          Use Pythagoras’ Theorem to calculate the side lengths of a right
+                          angle triangle and solve simple problems involving right triangles.
+
+
+
+
+                          PYTHAGORAS’ THEOREM
+
+
+                         Pythagoras, an ancient Greek astronomer/mathematician, has been given credit
+                         for discovering a specific relationship between the lengths of the sides of any
+                         right triangle. This relationship is commonly known as Pythagoras’ Theorem,
+                         Pythagoras’ Theory, or the Pythagorean Theorem. While this theorem does not
+                         directly involve Trigonometry, it is an important geometric concept because it is
+                         often used, in conjunction with Trigonometry, to solve triangular problems.
+                         Fig. 7 shows two right triangles, with the sides labeled ‘a’, ‘b’, and ‘c’. The
+                         common form of Pythagoras’ Theorem uses these labels. Note that the side ‘c’,
+                         which is opposite the right angle, is called the hypotenuse.
+
+
+FIGURE 7
+Right Triangle with
+Hypotenuse
+
+
+
+
+                         Pythagoras’ Theorem states, “In any right triangle, the square of the hypotenuse
+                         is equal to the sum of the squares of the other two sides”. Using the line
+                         convention in Fig. 7, this can be stated in a formula as:
+                                                   c2 = a2 + b2
+                         Using this equation, if the lengths of any two sides of a right triangle are known,
+                         the length of the third side can be calculated.
+                                                              Chapter 2 • Trigonometry   49
+
+
+Example 1:
+How long is the hypotenuse of a right triangle if the other two sides are 6 m and
+4 m long?
+Solution:
+
+                         c2 = a2 + b2
+                         c2 = (6 m)2 + (4 m)2 = 52 m2
+
+                          c =    52 m 2
+                            = 7.21 m (Ans.)
+
+Example 2:
+The hypotenuse and one side of a right triangle are 90 cm long and 30 cm long,
+respectively. How long is the other side?
+Solution:
+
+                         c2 = a2 + b2
+
+therefore:               a2 = c2 − b2
+
+                            = (90 cm)2 − (30 cm)2 = 7 200 cm2
+
+and:                      a =    7200 cm 2
+
+                            = 84.85 cm (Ans.)
+Example 3:
+A smokestack is 40 m high, and is held in position by six guy wires, which are all
+anchored to the ground at a distance of 15 m from the base of the stack. Find
+the length of the guy wires if three of them are fastened to the stack at 16 m
+from the ground and the other three are attached at 12 m from the top of the
+stack.
+50   A1 •Third Class • SI Units
+
+
+
+               Solution:
+               Make a simple sketch of the arrangement, as shown. Two right triangles are
+               formed, one with hypotenuse = z and the other with hypotenuse = c, where ‘z’
+               and ‘c’ represent the guy wires, attached at 16 m and 28 m, respectively.
+
+
+
+
+                                   c2 = (15 m)2 + (28 m)2              z2 = (15 m)2 + (16 m)2
+                                     = 1009 m2                            = 481 m2
+
+                                   c =    1009 m 2                      z =    481 m 2
+
+                                     = 31.76 m                            = 21.93 m
+               The guy wires are 31.76 m long and 21.93 m long (Ans.)
+
+               Example 4:
+
+               A steel A-frame is used to lift an air compressor from a truck deck. If the frame
+               pieces are 5.0 m long and 3 m apart at the floor, how high is the top of the frame
+               from the ground?
+                                                                 Chapter 2 • Trigonometry   51
+
+
+Solution:
+
+Draw a simple sketch of the A-frame arrangement. Since the A-frame is
+symmetrical, the vertical height, h, can be represented by a line, which is
+perpendicular to the base and meets the base at the mid point. This creates a
+right triangle with sides 5 m, 1,5 m, and ‘h’ m.
+
+
+
+
+                      (5 m)2 = h2 + (1.5 m)2
+
+                          h2 = (5 m)2 – (1.5 m)2 = 22.75 m2
+
+                           h =    22.75 m 2
+
+                             = 4.77 m (Ans.)
+
+
+Self Test Problems
+1.   If the sides of a right triangle are labeled x, y, and z, with ‘z’ being the
+     longest side, find the length of the third side in each of the following:
+              (a) x = 14 m, y = 16 m, z = ?
+              (b) y = 80 cm, z = 180 cm, x = ?
+              (c) z = 60 m, x = y, y = ? (that is, x and y are the same length)
+                                    (Ans. (a) 21.26 m (b) 161.25 cm (c) 42.43 m)
+
+2.   A radio antenna is 45 m high and is held by two sets of guy wires. The
+     north-south set is attached at a height of 25 m from the ground and is
+     anchored at 18 m from the base of the antenna. The east-west guy wires
+     are 6 m longer than the north-south set and are attached 2 m higher on the
+     stack. (a) How long are the north-south wires? (b) How far are the east-
+     west wires anchored from the base?
+                                                       (Ans. (a) 30.8 m (b) 25 m)
+       52     A1 •Third Class • SI Units
+
+
+
+
+                         OBJECTIVE 4
+                         Explain the sine, cosine, and tangent of an angle and determine the
+                         values of these functions for all angles between 0 and 360 degrees.
+
+
+
+
+                         THE BASIS OF TRIGONOMETRIC FUNCTIONS
+
+
+
+                        For our purposes, trigonometry involves relationships between the angles and
+                        sides in a triangle. The two main relationships, also called ‘trigonometric
+                        functions’, are sine and cosine, with the other most common one being
+                        tangent. The origin of these functions involved astronomy and studying the
+                        relationships between angles and distances of planets and stars in motion.
+
+                        Fig. 8 represents a circle with a radius of 1 unit. Imagine the circle resting on a
+                        grid with its center at point ‘0’ (zero). A horizontal axis (‘x’) and a vertical axis
+                        (‘y’) cut through the center of the circle and meet the circle at the coordinates
+                        shown in the figure. That is, the circle meets the x-axis at coordinates x = 1,
+                        y = 0 (1, 0) and at x = −1, y = 0 (−1, 0) and it meets the y-axis at coordinates
+                        x = 0, y = 1 (0, 1) and at x = 0, y = −1 (0, −1).
+
+FIGURE 8
+Sine, Cosine, Arc
+Relationship
+                                                                   Chapter 2 • Trigonometry           53
+
+
+Now, consider a point ‘P’, which starts at coordinate (1, 0) and moves
+counterclockwise around the circle. For every position that ‘P’ reaches on the
+circle a perpendicular line can be dropped down to the x-axis and another
+perpendicular line drawn across to the y-axis. Figs. 8 (a) and (b) show two such
+positions with these perpendiculars indicated.
+
+        •   The point where the perpendicular cuts the x-axis is equal to the
+            value of ‘cosine t’ (cos t)
+
+        •   The point where the perpendicular cuts the y-axis is equal to the
+            value of ‘sine t’ (sin t)
+
+We can say that the (x, y) coordinates of point ‘P’ are (cos t, sin t). Therefore, the
+x-axis represents the values of cosine, and the y-axis represents the values of sine.
+Notice that the values of both sine and cosine range from -1 to 1.
+
+Now, the size of the angle that an arc subtends at the center of a given circle is
+directly proportional to the length of the arc. Therefore the sine and cosine
+functions can be used to directly represent the size of the angle, rather than the
+length of the arc. Fig. 9 shows the same locations for point ‘P’, with the
+corresponding angles created (subtended) by the arcs. The angles are represented
+by the Greek letter ‘theta’ (denoted by θ).
+
+                                                                                           FIGURE 9
+                                                                                           Sine, Cosine, Angle
+                                                                                           Relationship
+
+
+
+
+In this case, the sine of the angle (that is, sin θ) is the value located on the y-axis,
+and the cosine of the angle (that is, cos θ) is the value located on the x-axis.
+
+If the point, ‘P’, is rotated completely around the circle, there will be values for
+sine and cosine at every location. It follows that, for every angle between 0º and
+360º, there are values for sine and cosine and these values lie between –1 and 1.
+54   A1 •Third Class • SI Units
+
+
+
+               Tangent of an Angle
+
+               A third trigonometric function for an angle is called tangent, or simply ‘tan’. The
+               tangent is the ratio between the sine of an angle and the cosine of the angle. This
+               can be stated as:
+
+                                               sin θ
+                                     Tan θ =
+                                               cos θ
+
+               Note: The value for tan θ cannot be defined at 90º or at 270º. This is because at
+                     both locations the value of cos θ is zero, and dividing a number by zero
+                     is not possible.
+
+               Quadrant Values for Sine, Cosine, and Tan
+
+               The sine, cosine and tangent of an angle are expressed as positive (+) values or as
+               negative (–) values, depending on which quadrant of the circle the angle fits into.
+               For this determination, the circle is divided into four quadrants, as shown in Fig.
+               10, each covering 90º of the circle.
+                             1st quadrant: 0º to 90º            3rd quadrant: 180º to 270º
+                            2nd quadrant: 90º to 180º           4th quadrant: 270º to 360º
+               Each of these quadrants can be summarized as follows:
+                       • 1st Quadrant: Values of Sine increase from 0 to +1, so Sin is
+                                       positive
+                                       Values of Cosine decrease from +1 to 0, so Cos is
+                                       positive
+                                       Tangent is (+ sin) ÷ (+ cos), so Tan is positive
+
+                       • 2nd Quadrant: Values of Sine decrease from +1 to 0, so Sin is
+                                       positive
+                                       Values of Cosine decrease from 0 to – 1, so Cos is
+                                       negative
+                                       Tangent is (+ sin) ÷ (– cos), so Tan is negative
+
+                       • 3rd Quadrant: Values of Sine decrease from 0 to – 1, so Sin is
+                                       negative
+                                       Values of Cosine increase from – 1 to 0, so Cos is
+                                       negative
+                                       Tangent is (– sin) ÷ (– cos), so Tan is positive
+
+                       • 4th Quadrant: Values of Sine increase from – 1 to 0, so Sin is
+                                       negative
+                                       Values of Cosine increase from 0 to +1, so Cos is
+                                       positive
+                                       Tangent is (– sin) ÷ (+ cos), so Tan is negative
+                                                                 Chapter 2 • Trigonometry         55
+
+
+
+                                                                                        FIGURE 10
+                                                                                        Quadrant Signs of Trig
+                                                                                        Functions
+
+
+
+
+A simple method of remembering the signs is shown in Fig. 10. Starting with the
+4th quadrant and moving counterclockwise, the acronym C-A-S-T indicates the
+function in each quadrant that is positive. All other functions in each quadrant
+are negative. Please note that scientific calculators will display the negative sign,
+where applicable, for sines, cosines, and tangents.
+
+Fig. 11 shows four angles, each in a different quadrant. The sine, cosine, and
+tangent of each angle are given, to demonstrate the correct application of
+negative and positive values.
+
+                                                                                        FIGURE 11
+                                                                                        Trig Values in Four
+                                                                                        Quadrants
+
+
+
+
+Sin 60º = + 0.8660   Sin 155º = + 0.4226   Sin 220º = – 0.6428   Sin 310º = – 0.7660
+Cos 60º = + 0.5000   Cos 155º = – 0.9063   Cos 220º = – 0.7660   Cos 310º = + 0.6428
+Tan 60º = + 1.7320   Tan 155º = – 0.4663   Tan 220º = + 0.8391   Tan 310º = – 1.1917
+
+
+Finding Trigonometric Values on a Calculator
+The values of sine, cosine, and tangent for any given angle between 0º and 360º
+can be found directly on a scientific calculator. Depending on the calculator, one
+of two possible keystroke progressions is used. Both cases involve the number
+keys and the function keys (SIN, COS, TAN).
+
+For example, to find the sine, cosine, and tangent of 125º, one of the following
+two key progressions will be used:
+56   A1 •Third Class • SI Units
+
+
+
+                   Method 1:      [push SIN key]….[push number keys 1, 2, 5 ]….[push “=” key]
+                   Method 2: [push number keys 1, 2, 5]….[push SIN key]
+                                  In both methods, the display should read “0.819152044”
+                                  Round this off to four places, giving sin 125º = + 0.8192
+                   Method 1:      [push COS key]….[push number keys 1, 2, 5]….[push “=” key]
+                   Method 2: [push number keys 1, 2, 5]….[push COS key]
+                                  In both methods, the display should read “– 0.573576436”
+                                  Round this off to four places, giving cos 125º = – 0.5736
+                   Method 1:      [push TAN key]….[push number keys 1, 2, 5 ]….[push “=” key]
+                   Method 2: [push number keys 1, 2, 5]….[push TAN key]
+                                  In both methods, the display should read “-1.428148007”
+                                  Round this off to four places, giving tan 125º = – 1.4281
+
+               Finding an Angle (less than 90º) when a Trig. Value is Known
+
+               In many problems, one or more of the sine, cosine, or tangent values are known
+               for an angle, but the angle itself is not known. Using a scientific calculator, it is
+               possible to find the unknown angle from the known trig value(s). This involves
+               use of the second function key on the calculator, usually marked “2ndF”, or
+               simply “2nd”. This key activates the second functions (SIN-1, COS-1, TAN-1),
+               which are indicated on the SIN, COS, and TAN keys, respectively. Again there
+               are two keystroke progressions, depending on the particular calculator used:
+
+               For example, if asked to find angle θ, which is less than 90º, given that Sin θ =
+               0.9064, one of the following keystroke progressions will be used:
+                   Method 1:      [push 2ndF key]….[push SIN-1 key ]..[enter number 0.9063]….
+                                  [push “=” key]
+                   Method 2: [enter number 0.9063]….[push 2ndF key]….[push SIN-1 key]
+                                  The display should read “65.01250455”
+
+                                  Round this off to two places, giving θ = 65.01º
+                                                               Chapter 2 • Trigonometry   57
+
+
+
+Similarly, if asked to find angle β, which is less than 90º, given that the Tan β =
+1.2799, use one of the following keystroke progressions:
+
+   Method 1:     [push 2ndF key]....[push        TAN-1     key]….[enter    number
+                 1.2799]….[push “=” key]
+   Method 2: [enter number 1.2799]....[push 2ndF key]….[push TAN-1 key]
+                 The display should read “51.99909584”
+
+                 Round this off to β = 52º
+
+Finding Angles Greater Than 90º
+
+As shown in the previous section, the SIN-1, COS-1, and TAN-1 keys enable us to
+find a given angle when we know the value of its sin, cos or tan. Calculators can
+find these angles, regardless of whether the sin, cos or tan value is a positive or
+negative, however they have one major limitation in this regard – they can only
+display one angle for any sin, or cos, or tan value. For example, if we know that
+sin θ = 0.454, then we can use sin-1 0.454 to determine that θ = 27°. However,
+as we saw in the earlier section on trigonometric functions of the four quadrants,
+there is a second angle (namely 153°) for which the sin is also 0.454. Since the
+calculator can only display one answer, it gives an answer that corresponds to the
+first quadrant angle (27°), rather than the second quadrant angle (153°).
+
+Note that negative values of trigonometric functions, such as sin-1 (-0.243) can be
+entered into your calculator by first entering 0.243, and then hitting the +/− (or
+“+ ↔ − ”) key.
+
+Since the trigonometric function of any angle has 2 quadrants where its value is
+positive, and 2 quadrants where it is negative, then if we know the value of sin,
+cos or tan (either positive or negative), and are working backwards to find the
+angle, there will always be two possible answers! For example, if:
+
+   i) sin θ = 0.843 then θ can be 57.5° and 122.5°, and if
+   ii) cos θ = −0.312 then θ can be 108.2° and 251.8°
+
+This concept is illustrated in Fig. 12, which shows four different angles, 60°,
+120°, 240°, and 300°, all having the same positive or negative numerical values.
+       58     A1 •Third Class • SI Units
+
+
+
+FIGURE 12
+Angles With Similar
+Trig Values
+
+
+
+
+                        Sin 60º = + 0.8660   Sin 120º = + 0.8660   Sin 240º = – 0.8660   Sin 300º = – 0.8660
+                        Cos 60º = + 0.5000   Cos 120º = – 0.5000   Cos 240º = – 0.5000   Cos 300º = + 0.5000
+                        Tan 60º = + 1.7320   Tan 120º = – 1.7320   Tan 240º = + 1.7320   Tan 300º = – 1.7320
+
+
+                        In these examples, notice that there are two angles with sine = + 0.8660, two
+                        angles with cosine = – 0.5000, two angles with tangent = +1.7320, and so on. In
+                        general, then, each value of sine, cosine, and tangent, represents two different
+                        angles between 0° and 360°.
+
+                        As noted, a calculator will only display one of the two possible angles for any
+                        given trigonometric function. When this is done, the calculator has a built in
+                        default mode for choosing the quadrant to display the angle. This may vary from
+                        calculator to calculator, but in general the “standard” quadrants used are as
+                        follows:
+
+                                a) When using sin, if the sin is +, the calculator will reference quadrant
+                                   I. If the sin is −, the calculator will reference a negative angle.
+                                   Negative angles are obtained by going counterclockwise from the 0°
+                                   line. For example, the angle whose sin is – 0.643 is given as – 40°.
+                                   This corresponds to 320° in quadrant IV.
+
+                                b) When using cos, if the cos is +, the calculator will reference quadrant
+                                   I. If the cos is −, the calculator will reference quadrant II.
+
+                                c) When using tan, if the tan is (+), the calculator will reference
+                                   quadrant I. If the tan is −, the calculator will reference a negative
+                                   angle.
+
+                        You can see that if any of sin, cos or tan values are +, the calculator will always
+                        reference the angle that occurs in quadrant I, whereas, if sin, cos or tan are
+                        negative, the calculator will respond with a negative angle (quadrant IV) for sin
+                        or tan, and a quadrant II angle for cos.
+                                                                   Chapter 2 • Trigonometry   59
+
+
+In practice, this situation is not as complicated as it may initially appear. In each
+question involving actual triangles, when we need to know the value of an angle,
+given its sin, cos or tan value, the context of the question will make it clear
+which quadrant the angle must be in. In particular, when we are using sin-1,
+cos-1 or tan-1 to solve for the angles in triangles, as will occur later in this module,
+we can note that no triangle can have a single angle that is greater than 180°, and
+therefore our choices will be limited to either quadrant I or quadrant II.
+
+In addition (and when necessary) we can always find both possible angles for any
+given trigonometric function value, if we treat the value as a positive number,
+and apply the following guidelines:
+
+        •    Let the angle in the 1st quadrant, corresponding to the known sine,
+             cosine, or tangent, be represented by ‘θ’ (note: this is called the
+             equivalent angle). Let the unknown angle be represented by ‘β’.
+
+        •    If the unknown angle, β, is in the 2nd quadrant, then: β = 180° – θ
+
+        •    If the unknown angle, β, is in the 3rd quadrant, then: β = 180° + θ
+
+        •    If the unknown angle, β, is in the 4th quadrant, then: β = 360° – θ
+
+Example 5:
+
+An angle, greater than 270°, has a cosine of 0.1736, what is the angle?
+
+Solution:
+
+Since the angle is greater than 270°, it is in the 4th quadrant.
+
+In the first quadrant: Cos θ = + 0.1736
+
+so:                          θ = 80°
+
+therefore:                   β = 360° – θ
+
+                                = 360° – 80°
+
+                                = 280° (Ans.)
+60   A1 •Third Class • SI Units
+
+
+
+               Example 6:
+               What two angles have a tangent of – 0.7265?
+               Solution:
+               Since the tangent is negative, the angles are in the 2nd and 4th quadrants.
+
+               In the first quadrant: Tan θ = + 0.7265
+
+               so:                         θ = 36°
+
+               therefore:                  β = 180° – θ, in 2nd quadrant
+                                             = 180° – 36°
+                                             = 144° (Ans.)
+               and:                        β = 360° – θ, in 2th quadrant
+                                             = 360° – 36°
+                                             = 324° (Ans.)
+
+
+               Self Test Problems
+               3. What are the sine, cosine, and tangent of the following angles?
+                       42° ………………… (Ans. sin = 0.6691; cos = 0.7431; tan = 0.9004)
+                      112° ……………… (Ans. sin = 0.9272; cos = – 0.3746; tan = – 2.4751)
+                      298° ……………… (Ans. sin = – 0.8829; cos = 0.4695; tan = – 1.8807)
+                      245° ……………… (Ans. sin = – 0.9063; cos = – 0.4226; tan = 2.1445)
+                      175° ……………… (Ans. sin = 0.0872; cos = – 0.9962; tan = – 0.0875)
+                       16° …………………. (Ans. sin = 0.2756; cos = 0.9613; tan = 0.2867)
+                     93.7°……………….. (Ans. sin = 0.9979; cos = – 0.0645; tan = – 15.4638)
+               4. To the nearest degree, give all possible angles, from 0º to 360º,
+                  represented by the following functions:
+                     sin = + 0.8090…………………………………………(Ans. 54° and 126°)
+                     tan = + 0.2126…………………………………………(Ans. 12° and 192°)
+                     cos = – 0.9397……………………………………….(Ans. 160° and 200°)
+                     cos = + 0.6691…………………………………………(Ans. 48° and 312°)
+                     sin = – 0.1736……………………………………….(Ans. 190° and 350°)
+                     tan = – 1.4825……………………………………….(Ans. 124° and 304°)
+               5. In each of the following, given two known functions, find the third
+                  function and the angle:
+                 sinθ = + 0.4226; cos θ = + 0.9063 ……….. (Ans. Tan θ = + 0.4663; θ = 25°)
+                 tanθ = – 1.4281; sin θ = + 0.8191 ……….(Ans. Cos θ = – 0.5736; θ = 125°)
+                 cosβ = – 0.6428; sin β = – 0.7660 ………(Ans. Tan β = + 1.1917; β = 230°)
+                 tanβ= – 2.1445; cos β = + 0.4226 ………. (Ans. Sin β = – 0.9063; β = 295°)
+                 sin = – 0.9962; tan θ = + 11.4300 …….. (Ans. Cos θ = – 0.0872; θ = 265°)
+                                                                Chapter 2 • Trigonometry         61
+
+
+
+
+OBJECTIVE 5
+Using sine, cosine, and tangent, find the dimensions of right
+triangles and solve physical problems involving right triangles.
+
+
+
+
+TRIGONOMETRIC FUNCTIONS OF RIGHT TRIANGLES
+
+
+
+The trigonometric functions (sine, cosine, and tangent) can be used to define
+relationships between the sides and the angles of a right triangle. Fig.13 shows
+how these relationships are developed.
+
+In Fig.13 (a), where point ‘P’ is revolving around the center of a circle, with
+radius = 1, we already know that the horizontal distance on the x-axis is equal to
+cosineθ and the vertical distance of the point above the x-axis is equal to sineθ.
+Since the radius is equal to 1, we can state relationships between the angle, θ, and
+the sides as follows:
+
+                          sin θ                                     cos θ
+                sin θ =                     and           cos θ =
+                            1                                         1
+
+                                    sin θ
+We also know that:        tan θ =
+                                    cos θ
+
+                                                                                       FIGURE 13
+                                                                                       Functions in Right
+                                                                                       Triangles
+
+
+
+
+Now, if we use these relationships and apply them to the same triangle, in Fig.13
+(b), but with the sides of the right triangle referred to as the hypotenuse, the
+opposite (the side directly across from angle θ), and the adjacent (the side that
+forms angle θ with the hypotenuse), we can re-state the relationships as follows.
+     62     A1 •Third Class • SI Units
+
+
+
+                                           opposite                                      adjacent
+                                Sin θ =                         and           Cos θ =
+                                          hypotenuse                                    hypotenuse
+                                               opposite
+                                      sin θ   hypotenuse   opposite
+                              Tan θ =       =            =
+                                      cos θ    adjacent    adjacent
+                                              hypotenuse
+
+                      Note: Although the example in Fig.13 has a hypotenuse equal to 1, realize that
+                            the sine, cosine, and tan ratios apply to any right triangle, regardless of
+                            hypotenuse length.
+
+                      Fig. 14 shows that the name attached to the sides of a right triangle, depends on
+                      the angle being considered. In Fig. 14 (a), the angle being considered is ∠ θ, so
+                      side ‘a’ is opposite and side ‘b’ is adjacent. In Fig.14 (b), the angle being
+                      considered is ∠ β, so side ‘b’ is opposite and side ‘a’ is adjacent. The values of
+                      sin, cos and tan for the two angles are:
+
+                                                    a                    b                  a
+                                          Sin θ =             Cos θ =             Tan θ =
+                                                    c                    c                  b
+
+                                                    b                    a                  b
+                                          Sin β =             Cos β =             Tan β =
+                                                    c                    c                  a
+
+FIGURE 14
+
+
+
+
+                      Solving Right Triangles with Trigonometry
+
+                      When two or more of the measurements (angle and sides) of a right triangle are
+                      known, the trigonometric functions can be used to find the remaining sides and
+                      angles. This process of determining all sides and angles is called solving the
+                      triangle. The following examples illustrate this process.
+
+                      Example 7:
+
+                      A right triangle has one acute angle of 32° and the length of the side (not the
+                      hypotenuse) adjacent to this angle is 10 m. Find the unknown sides and angles.
+                                                                     Chapter 2 • Trigonometry   63
+
+
+Solution:
+
+Draw a simple sketch of this triangle. The objective is to find the value of the
+unknown angle, α, the hypotenuse, ‘c’, and the unknown side, ‘a’.
+
+
+
+
+First, find the length of side ‘a’, using the tangent function for 32°:
+
+                                 oppposite     a
+                     tan 32° =             =
+                                  adjacent   10 m
+
+                           a = tan 32° × 10 m
+
+                              = 0.6249 × 10 m
+
+                              = 6.249 m (Ans.)
+
+Now, find the hypotenuse, ‘c’, using the cosine function for 32º:
+
+                                  adjacent    10 m
+                     cos 32º =              =
+                                 hypotenuse     c
+
+                                  10 m       10 m
+                           c =          o
+                                          =
+                                 cos 32     0.8480
+
+                              = 11.79 m (Ans.)
+
+Finally, find the angle, α, using the sum of angles in a triangle:
+
+             α + 32° + 90° = 180°
+
+                           α = 180° – 32° – 90°
+
+                              = 58° (Ans.)
+64   A1 •Third Class • SI Units
+
+
+
+               Example 8:
+
+               A right triangle has a hypotenuse that is 3 m long and one acute angle is 60°.
+               Find the remaining angle and sides.
+
+               Solution:
+
+
+
+
+               First, find the length of side ‘a’, using the cosine function for 60°:
+
+                                                 adjacent     a
+                                    cos 60° =              =
+                                                hypotenuse   3m
+
+                                          a = cos 60° × 3 m
+
+                                             = 0.5 × 3 m
+
+                                             = 1.5 m (Ans.)
+
+               Now, find the length of side ‘b’, using the sine function for 60°:
+
+                                                 opposite     b
+                                    sin 60° =              =
+                                                hypotenuse   3m
+
+                                          b = sin 60° × 3 m
+
+                                             = 0.8660 × 3 m
+
+                                             = 2.59 m (Ans.)
+
+               Finally, find the angle, α, using the sum of angles in a triangle:
+
+                            α + 60° + 90° = 180°
+
+                                          α = 180° – 60° – 90°
+
+                                             = 30° (Ans.)
+                                                              Chapter 2 • Trigonometry   65
+
+
+Example 9:
+
+Two sides of a right angle, neither being the hypotenuse, are 20 cm and 32 cm
+long. Solve the triangle.
+
+Solution:
+
+
+
+
+First, find angle ‘A’, using the tangent function:
+
+                             opposite   20 cm
+                  tan ∠A =            =       = 0.6250
+                             adjacent   32 cm
+
+                     ∠A = 32°
+
+Now, find angle ‘B’, using the sum of angles in a triangle:
+
+              ∠B + 32° + 90° = 180°
+
+                         ∠B = 180° – 32° – 90° = 58°
+
+Finally, find the hypotenuse, ‘c’. This can be done using Pythagoras’ Theorem or
+using trigonometry.
+
+Using Pythagorus:         c2 = a2 + b2
+
+                          c2 = (20 cm)2 + (32 cm)2 = 1424 cm2
+
+                           c =     1424 cm 2 = 37.74 cm
+
+                                   opposite
+Using trig:          sin ∠A =
+                                  hypotenuse
+
+                                  20 cm
+                      sin 32° =
+                                    c
+
+                                  20 cm      20 cm
+                           c =           o
+                                           =        = 37.74 cm
+                                  sin 32     0.5299
+66   A1 •Third Class • SI Units
+
+
+
+               The triangle has now been solved as:
+
+                ∠A = 32°, ∠B = 58°, ∠C = 90°, a = 20 cm, b = 32 cm, c = 37.74 cm (Ans.)
+
+
+
+
+               Self Test Problems
+               6.   In right triangle ABC, the hypotenuse is 50 cm and side ‘a’ is 30 cm.
+                    Find the third side and the acute angles.
+                                                 (Ans. b = 40 cm, ∠A = 36.87°, ∠B = 53.13°)
+
+               7.   In triangle ABC, side ‘a’ is twice as long as side ‘b’. If the hypotenuse is
+                    30 m long, solve the triangle.
+                                (Ans. a = 26.82 m, b = 13.41 m, ∠A = 63.437°, ∠B = 26.57°)
+
+               8.   In the right triangle ABC, ∠A is 70° and the opposite side is 70 cm long.
+                    Find the unknown sides and angles.
+                                                (Ans. b = 25.48 cm, c = 74.49 cm, ∠B = 20°)
+
+
+               Solving Problems Involving Right Triangles
+               The trigonometric functions are extremely useful when solving physical
+               problems in which one or more right triangles form part of the problem’s
+               configuration. These problems usually require a length, distance, or angle to be
+               found when other measurements are given. In some cases, the trig functions are
+               combined with Pythagoras’ Theorem to find the solution.
+               Example 10:
+               From a point that is 245 m from the base of a building, on level ground, the
+               angle of elevation to the top of the building is 38°. (a) How tall is the building
+               and (b) how far is the viewpoint, in a straight line, from the top?
+               Solution:
+               Draw a simple sketch of the configuration, with the measurements given
+                                                                  Chapter 2 • Trigonometry   67
+
+
+
+
+First, find the height of the building ‘h’, using the tangent function:
+
+                                 opposite     h
+                     tan 38° =            =
+                                 adjacent   245 m
+
+                           h = 245 m × tan 38°
+
+                              = 245 × 0.7813 m
+                              = 191.42 m (Ans.)
+Then use Pythagoras’ Theorem to find the distance from viewpoint to top:
+                           c2 = a2 + b2
+
+                           c2 = (245 m)2 + (191.42 m)2 = 96 666.6 m2
+
+                           c =         96 666.6 m 2
+
+                              = 310.9 m (Ans.)
+Example 11:
+
+The stairway from the floor to the burner deck of a boiler requires 18 steps.
+Each step has a tread depth of 22 cm and the deck is 3.6 m above the floor.
+What is the angle of inclination of the stairs?
+
+Solution:
+
+Draw a simple sketch of the configuration, with the measurements given.
+Note: The angle of inclination of each step is the same as the angle of
+       inclination of the entire stairway, so only one step needs to be
+       considered.
+
+
+
+
+First, find the height of each step:
+
+                                  height of deck   360 cm
+              height of step =                   =        = 20.0 cm
+                                 number of steps     18
+68   A1 •Third Class • SI Units
+
+
+
+               Now find the angle of inclination, using the tan function:
+
+                                                 opposite   20 cm
+                                       tan θ =            =       = 0.9091
+                                                 adjacent   22 cm
+
+               so,                        θ = 42.27° (Ans.)
+
+               Example 12:
+
+               An incinerator stack is 65 m high. One set of guy wires make an angle of 55º
+               with the stack. The wires are 57 m long. How far from the top of the stack are
+               they attached and how far from the base of the stack are they anchored to the
+               ground?
+
+               Solution:
+
+
+
+
+               First, find the height of attachment from the ground, using the cosine function,
+               and subtract this distance from the height of the stack:
+
+                                                  adjacent      a
+                                    cos 55° =               =
+                                                 hypotenuse   57 m
+                                          a = 57 m x cos 55°
+                                            = 57 x 0.5736 m = 32.7 m
+                                  distance, d = 65 m – 32.7 m
+                                            = 32.3 m (Ans.)
+               Now find the anchor point, using the sine function:
+                                                  opposite      b
+                                     sin 55° =              =
+                                                 hypotenuse   57 m
+                                          b = 57 m × sin 55°
+                                            = 57 × 0.8192 m
+                                            = 46.7 m (Ans.)
+                                                                Chapter 2 • Trigonometry   69
+
+
+Example 13:
+An extension ladder, partly extended, leans against a wall, making an angle of 75°
+to the ground. (a) How long is the ladder if the feet are 2.5 m from the wall? (b)
+How high up the wall will the ladder rest if the ladder is extended by 2 m, and
+what will be the new angle if the same distance (2.5 m) is maintained from the
+wall to the feet?
+
+Solution:
+
+
+
+
+First, find the ladder length, L1, using the cosine function:
+                                  adjacent    2.5 m
+                    cos 75° =               =
+                                 hypotenuse     L1
+
+                              2.5 m     2.5 m
+                      L1 =          o
+                                      =
+                             cos 75     0.2588
+
+                         = 9.66 m (Ans.)
+
+Now find the height, h, at the new ladder length, L2, using Pythagoras’ Theorem:
+
+                          L2 = 9.66 m + 2 m = 11.66 m
+
+                        (L2)2 = h2 + (2.5)2
+
+                          h2 = (L2)2 – (2.5)2
+
+                             = (11.66 m)2 – (2.5)2 = 129.71 m2
+
+                           h =     129.71 m 2
+
+                             = 11.39 m (Ans.)
+70   A1 •Third Class • SI Units
+
+
+
+               Finally, find the new angle, θ, using the sine function (or cosine, if you prefer):
+
+                                                 opposite    h    11.39 m
+                                     sin θ =               =    =         = 0.9768
+                                                hypotenuse   L2   11.66 m
+
+                                          θ = 77.63° (Ans.)
+
+
+
+
+               Self Test Problems
+               9.   A coal conveyor rises at an angle of 22° and empties into the top of a coal
+                    bunker that is 26 m above the bottom of the conveyor. If the discharge of
+                    the conveyor is 2 m above the bunker and 1 m inside the bunker wall, (a)
+                    how long is the conveyor and (b) how far is the bottom of the conveyor
+                    from the bunker wall?
+                                                               (Ans. (a) 74.75 m (b) 68.31 m)
+
+               10. What is the height and the slant angle of a symmetrical roof truss if the
+                   supporting walls are 13 m apart (at the outside), the truss overhangs by 1
+                   m at each wall, and the distance from truss end to roof top is 9.5 m?
+                   (Hint: divide the truss into two equal right triangles)
+
+                                                           (Ans. height = 5.48 m, angle = 40.1°)
+
+               11. A pulley block is located 20 m above the ground and lifts a vertical load.
+                   The winch for the pulley is located on a platform, 7 m above ground. If
+                   the winch is also located 4 m horizontally from the load cable, what is (a)
+                   the angle of the winch cable with the platform and (b) the distance from
+                   the winch to the pulley?
+
+                                                                       (Ans. (a) 13.6 m (b) 72.9°)
+                                                                 Chapter 2 • Trigonometry        71
+
+
+
+
+ OBJECTIVE 6
+ Define the Sine Rule and the Cosine Rule and use these rules to
+ determine the unknown dimensions of oblique triangles.
+
+
+
+
+SOLVING OBLIQUE TRIANGLES
+
+
+Triangles that do not contain a right angle are called oblique triangles. These can
+be either obtuse triangles (that is, one angle is greater than 90°) or acute triangles
+(that is, all angles are less than 90°). Oblique triangles cannot be solved directly
+with the trigonometric functions. However, when sufficient sides and angles are
+given, there are proven relationships, still involving trigonometry, which can be
+applied. These are the sine rule and the cosine rule.
+
+Fig. 15 shows typical triangles with no right angle. In Fig. 15 (a) normal labeling
+convention is followed, with each angle represented by a capital letter and the
+side directly opposite labeled with the corresponding lower case letter. In Fig. 15
+(b), the angles are designated by letters of the Greek alphabet.
+
+                                                                                         FIGURE 15
+
+
+
+
+THE SINE RULE
+
+
+The sine rule uses the relationship between the sines of the angles and the
+lengths of the sides opposite the angles. The basis of this rule is that the ratio of
+a side to its opposite angle is the same for all three sides. As an equation this can
+be stated as follows, using Fig.15 (a) as an example:
+
+                        a            b            c
+                              =             =
+                      sin A        sin B        sin C
+72   A1 •Third Class • SI Units
+
+
+
+               To illustrate that this basic relationship applies regardless of the naming
+               convention used, this formula can be stated for the triangle in Fig. 15 (b) as:
+
+                                         a           b            c
+                                               =           =
+                                       sin α       sin β        sin θ
+
+               Example 14:
+
+               Solve triangle ABC, given that ∠A = 35°, side a = 8 m, and side b = 12 m.
+
+               Solution:
+
+               Sketch the triangle, with the given information attached.
+
+
+
+
+               Since two sides are given, plus the angle opposite one of those sides, the sine rule
+               can be applied to find the remaining angles and side.
+
+                                    a       b
+                                        =
+                                  sin A   sin B
+
+                            b × sin A   12 × sin 35o   12 × 0.5736
+                  sin B =             =              =             = 0.8604
+                                 a            8             8
+
+               so: ∠B = 120.64° (that is, the angle, in the 2nd quadrant, whose sine is 0.8604)
+
+               therefore: ∠C =180° – 120.64° – 35° = 24.36° (from sum of angles = 180°)
+
+               Now, use the sine rule again to find side ‘c’:
+
+                                    a       c
+                                        =
+                                  sin A   sin C
+
+                                            a × sin C   8 m × 0.4125
+                                      c =             =              = 5.75 m
+                                              sin A        0.5736
+
+                                   ∠B = 120.64°, ∠C = 24.36°, c = 5.75 m (Ans.)
+                                                                 Chapter 2 • Trigonometry   73
+
+
+Example 15:
+
+In the following triangle, find the values of ∠θ, ∠β, and side ‘t’.
+
+
+
+
+Solution:
+
+                     13 cm    14 cm
+                            =
+                      sin β   sin 63°
+
+                                 13 × sin 63o   13 × 0.8910
+                       sin β =                =             = 0.8274
+                                     14             14
+
+                        ∠β = 55.8°
+
+therefore:              ∠θ = 180° – 55.8° – 63° = 61.2°
+
+                        t     14 cm
+                            =
+                      sin θ   sin 63°
+
+                                 14 cm × sin θ   14 × 0.8763
+                           t =                 =             = 13.77 cm
+                                     sin 63°        0.8910
+
+                        ∠β = 55.8°, ∠θ = 61.2°, t = 13.77 cm (Ans.)
+
+
+
+THE COSINE RULE
+
+
+Two cases in which the sine rule alone cannot be used to solve a triangle are:
+
+        (a) when the only information available is the lengths of all three sides
+        (b) when the only information available is two sides plus the angle
+            between them
+      74    A1 •Third Class • SI Units
+
+
+
+                      In these cases, the cosine rule must be applied first, to obtain sufficient
+                      information to apply the sine rule. In case ‘(a)’, the cosine rule will determine any
+                      of the three unknown angles; in case ‘(b)’, it will determine the third side. The
+                      cosine rule can be stated, with reference to each of the three sides, as follows:
+                      (refer to Fig.16)
+
+                                                  a2 = b2 + c2 – 2 b c cos A
+
+                                                 b2 = a2 + c2 – 2 a c cos B
+
+                                                  c2 = a2 + b2 – 2 a b cos C
+
+
+FIGURE 16
+
+
+
+
+                      Example 16:
+
+                      Find the unknown sides and angles in the following triangle.
+
+
+
+
+                      Solution:
+
+                      First, find side ‘a’, using the cosine rule:
+
+                                                  a2 = b2 + c2 – 2 b c cos A
+
+                                                     = (16 m)2 + (8 m)2 – 2 (16 m) (8 m) (cos 40°)
+
+                                                     = 256 m2 + 64 m2 – (256 x 0.7660 m2)
+
+                                                     = 123.9 m2
+
+                      therefore:                   a =    123.9 m 2 = 11.1 m
+                                                             Chapter 2 • Trigonometry   75
+
+
+
+Now use the sine rule to find ∠C:
+
+                       a           c
+                             =
+                     sin A       sin C
+
+            c × sin A   8 × sin 40°   8 × 0.6428
+sin C =               =             =            = 0.4632
+                a          11.1          11.1
+
+                       ∠C = 27.6°
+
+Finally, find ∠ B, using the sum of angles = 180°:
+
+                  ∠B = 180° – 27.6° – 40° = 112.4°
+
+                  ∠B = 112.4°, ∠ C = 27.6°, a = 11.1 m (Ans.)
+
+
+Example 17:
+
+A triangle has sides of 40 cm, 70 cm, and 90 cm. Find the angles that are
+opposite each side.
+
+Solution:
+
+Sketch the triangle with the given values. Apply a common naming convention
+to the unknown angles.
+
+
+
+
+First, find side ∠α, using the cosine rule:
+
+                   (70 cm)2 = (40 cm)2 + (90 cm)2 – 2 (40 cm) (90 cm) (cos α)
+
+                  4900 cm2 = 1600 cm2 + 8100 cm2 – 7200 cm2 (cos α)
+
+                                 4900 cm 2 - 1600 cm 2 - 8100 cm 2
+                      cos α =                                      = 0.6667
+                                            - 7200 cm 2
+
+so:                     ∠α = 48.19° (Ans.)
+76   A1 •Third Class • SI Units
+
+
+
+               Then, find ∠β, using the sine rule:
+
+                                      70      90
+                                           =
+                                     sin α   sin β
+
+                          90 sin α   90 sin 48.19°   90 × 0.7453
+                sin β =            =               =             = 0.9582
+                            70            70             70
+
+                                       ∠β = 106.6° (Ans.)
+
+               Finally, find ∠θ, using the sum of angles:
+
+                                       ∠θ = 180° – 48.19° – 106.6°
+
+                                           = 25.2° (Ans.)
+
+
+
+               Self Test Problems
+               12. For each of the following triangles, ABC, with the given information,
+                   find the unknown sides and angles, assuming normal labeling convention
+                   is applied.
+                       (a) ∠A = 24°, a = 38 m, b = 17 m
+                      (b) ∠B = 120°, b = 200 cm, c = 82 cm
+                       (c) ∠A = 36°, ∠B = 64°, c = 60 m
+                                              (Ans. (a): ∠B = 10.5°, ∠C = 145.5°, c = 53.1 m)
+                                              (Ans. (b): ∠A = 39.2°, ∠C = 20.8°, a = 146 c m)
+                                                 (Ans. (c): ∠C = 80°, a = 35.8 m, b = 54.8 m)
+
+               13. Solve triangle ABC, given that ∠C = 55°, a = 25 m, and b = 45 m
+                                                     (Ans. c = 36.9 m, ∠A = 33.7°, ∠B = 91.3°)
+
+               14. Solve each of the following triangles:
+                     (a) a = 50 m, , b = 60 m, c = 80 m
+                     (b) a = 130 cm, , b = 90 cm, c = 52 cm
+                     (c) b = 29 m, , c = 39 m, ∠C = 105°
+                                              (Ans. (a): ∠A = 38.6°, ∠B = 48.5°, ∠C = 92.9°)
+                                             (Ans. (b): ∠A = 130.6°, ∠B = 31.7°, ∠C = 17.7°)
+                                               (Ans. (c): ∠A = 29.1°, ∠B = 45.9°, a = 19.6 m)
+

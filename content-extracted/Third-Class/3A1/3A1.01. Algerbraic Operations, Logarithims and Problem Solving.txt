@@ -1,0 +1,1622 @@
+Part A1                               CHAPTER 1
+
+       Algebraic Operations,
+   Logarithms, and Problems
+
+
+    Here is what you will be able to do when you complete each objective:
+
+       1. Apply the rules for addition, subtraction, multiplication and division of positive
+          and negative quantities.
+
+       2. Simplify algebraic expressions and operations involving the removal or
+          insertion of brackets.
+
+       3. Apply the rules for powers and roots to the multiplication and division of
+          quantities and expressions.
+
+       4. Apply the rules of transposition to solve simple equations involving addition,
+          subtraction, multiplication and division.
+
+       5. Solve equations involving powers, roots, and fractions.
+
+       6. Explain common and Naperian (natural) logarithms. Using a calculator,
+          perform mathematical operations and solve equations that contain logarithms.
+
+       7. Apply an organized, systematic approach to solving a problem and presenting
+          the solution.
+
+
+
+
+                                                                              1
+                            Chapter 1 • Algebraic Operations, Logarithms, and Problems            3
+
+
+
+
+OBJECTIVE
+O JECTIVE 3 1
+Apply the rules for addition, subtraction, multiplication and division of
+positive and negative quantities.
+
+
+
+
+POSITIVE AND NEGATIVE QUANTITIES
+
+In arithmetic all quantities are positive (+). The minus sign is used only to
+indicate the subtraction of one quantity from another. Mathematics is greatly
+extended if the use of negative or minus (−) quantities is incorporated. A
+negative quantity is always preceded by a – (minus) sign, which shows that it is
+exactly opposite in value or meaning, to the same quantity proceeded by a +
+(plus) sign. The + sign is seldom written in front of a single + quantity, but the −
+sign is always placed in front of a negative quantity.
+
+Addition of +ve and –ve Quantities
+
+The addition of +ve quantities only requires simple arithmetic. But the
+introduction of −ve quantities complicates the process of addition. Using
+distance as a means of explaining the principles of addition, where negative
+quantities are concerned, Fig. 1 represent a road with the distance in kilometres.
+The distance travelled in an easterly direction represents a +ve measurement,
+while the distance travelled in the opposite or westerly direction be considered a
+−ve measurement.
+
+                                                                                       FIGURE 1
+
+
+
+
+Assuming that a man starts from 0 and travels east for 5 kilometres, the distance
+covered will be +5 km, as this is in a + direction. If the man turns around and
+walks back to the point from which he started, he will again cover 5 km, but this
+time it will be −5, as he is walking in a negative direction. The sum of his efforts
+will be 0, as the distance travelled in the –ve direction has nullified the distance
+travelled in the + direction, and he is back at the point from which he started.
+
+If a man starts from 0 and walks 5 km in a westerly direction, as shown in Fig. 2,
+he covers − 5 km. If he now turns around and retraces his steps for 7 km, he
+covers +7 km, as the direction is now east or +ve and he arrives at +2 km. The
+addition of – 5 and +7 gives +2.
+      4    A1 •Third Class • SI Units
+
+
+
+FIGURE 2
+
+
+
+
+                     In Fig. 3, a man travels 3 km west, or –3 km. He then walks an additional 3 km
+                     in the same direction, finishing up at –6 km. His total distance walked will be –
+                     6 km (– 3 + – 3).
+
+FIGURE 3
+
+
+
+
+                     Rules for Algebraic Addition
+
+                     From the previous illustrations, the following rules for algebraic addition may be
+                     applied:
+
+                         •   If the signs are alike, the quantities are added as in ordinary arithmetic
+                             and the common sign placed in front of the answers:
+
+                               (+5) + (+3) = +8
+                              (− 5) + (− 3) = − 8
+
+                         •   If the signs are unlike, subtract the lesser quantity from the greater
+                             quantity and place the sign of the greater quantity in front of the answer:
+
+                               (+5) + (–3) = +2
+                              (– 5) + (+ 3) = – 2
+                            Chapter 1 • Algebraic Operations, Logarithms, and Problems            5
+
+
+
+Subtraction of +ve and –ve Quantities
+
+A person starts walking in a –ve direction from the +2 point in Fig. 4 and
+finishes up at –3. By the rules of arithmetic, the change in position, or distance
+travelled, will be found by subtracting the starting point from the finishing point:
+
+        Finish – start = change
+
+Substituting the values in the example:
+
+         (− 3) – (+2) = – 5
+
+                                                                                       FIGURE 4
+
+
+
+
+From this example, the subtraction of a +ve quantity is equivalent to the
+algebraic addition of a –ve quantity. If the starting point had been at –2 and the
+finish at +3, the distance would be:
+
+        Finish – start = change
+
+Substituting the values in the example:
+
+         (+3) − (– 2) = +5
+
+This shows that the subtraction of a –ve quantity is equivalent to the algebraic
+addition of a +ve quantity. These examples prove the following rule.
+
+Rule for Algebraic Subtraction
+
+Change the sign of the quantity to be subtracted and then add the quantities
+algebraically:
+
+          (+5) – (+3)    = +2
+         (– 5) – (– 3)   = –2
+           (+5) – (–3)   = +8
+         (– 5) – (+3)    = –8
+6   A1 •Third Class • SI Units
+
+
+
+              Multiplication of Negative Quantities
+
+              Multiplication is simply a form of addition. An expression, such as (– 8) × (+3),
+              can be written as:
+                          (– 8) + (– 8) + (– 8)
+
+              Using the ordinary rule for addition, the sum of –8 taken three times will give
+              – 24. The converse, (– 3) x (+8), can also be written as –3 taken eight times in
+              an addition:
+
+                      (– 3) + (– 3) + (– 3) + (– 3) + (– 3) + (– 3) + (– 3) + (– 3) = – 24
+
+              If both quantities have a –ve value, the sign of the answer will be +ve. This can
+              be calculated, as per the following:
+
+              In the case of (– 8) x (+3), this could be written as –8 added three times:
+
+                      (– 8) + (– 8) + (– 8) = – 24
+
+              Then (– 8) x (– 3) must have the opposite meaning and signify that – 8 is to be
+              subtracted three times from 0, thus:
+
+                      – (– 8) – (– 8) – (– 8)
+
+              Using the rule of subtraction, the expression, 0 – (– 8) – (– 8) – (– 8), gives +24,
+              as can be seen by working it out a step at a time:
+
+                            0 – (– 8) = +8
+                        (+ 8) – (– 8) = +16
+                       (+16) – (– 8) = +24
+
+              The following rules for algebraic multiplication are:
+
+                      •   Like signs give a +ve answer
+
+                      •   Unlike signs give a –ve answer
+
+              Division of Negative Quantities
+
+              The same rules apply in division as in multiplication:
+
+                      •   Like signs equal a +ve answer
+
+                      •   Unlike signs equal a –ve answer
+                             Chapter 1 • Algebraic Operations, Logarithms, and Problems   7
+
+
+If the multiplication of (– 8) by (+3) gives – 24, then:
+
+        −24                −24
+            equals +3, and     equals – 8
+        −8                 +3
+
+In the case of addition, subtraction, multiplication and division of purely positive
+(+ve) quantities, the ordinary rules of arithmetic apply.
+
+
+
+ SUMMARY OF RULES
+
+
+Addition
+
+If the signs of the quantities to be added are alike, add them as in ordinary
+arithmetic and place this sign in front of the answer. If the signs are unlike, add all
+the +ve quantities and then add all the –ve quantities. Subtract the lesser sum
+from the greater and place the sign of the greater quantity in front of the answer.
+
+Subtraction
+
+Change the sign of the quantity to be subtracted and then add the quantities,
+algebraically.
+
+Multiplication and Division
+
+If the signs of the quantities to be multiplied or divided are alike (both +ve or
+both –ve), the sign of the answer will be +ve. If the signs are unlike (one +ve
+and the other –ve), the sign of the answer will be –ve.
+8   A1 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE
+               O JECTIVE 3 2
+               Simplify algebraic expressions and operations involving the removal
+               or insertion of brackets.
+
+
+
+
+              REMOVAL OF BRACKETS
+
+
+              Where bracketed quantities occur in an expression, it is necessary to remove the
+              brackets without altering the value of the expression. When the brackets are
+              preceded by a +ve or –ve sign, the following rules must be observed:
+
+                      •     Where a +ve sign precedes the brackets, simply remove the brackets:
+
+                            a + (b + c) = a + b + c
+                            a + (b – c) = a + b – c
+
+                      •     Where a –ve sign precedes the brackets, remove the brackets and
+                            change the signs of all the quantities within the brackets:
+
+                            a – (b + c) = a – b – c
+                            a – (b – c) = a – b + c
+
+                      •     Where a number appears immediately in front of the bracket, the
+                            brackets can be removed if all the quantities inside the brackets are
+                            multiplied by this number.
+
+              There will be no change in the signs if this multiplier is preceded by a +ve sign:
+
+                          a + b(c + d) = a + bc + bd
+                          a + b(c – d) = a + bc – bd
+
+              If the multiplier is preceded by a –ve sign, all the signs will be changed in
+              accordance with the rules of algebraic multiplication:
+
+                           a – b(c + d)    =   a – bc – bd
+                            a – b(c – d)   =   a – bc + bd
+                          5 – 6(4 + 3)     =   5 – 24 – 18
+                          5 – 6(4 – 3)     =   5 – 24 + 18
+                              Chapter 1 • Algebraic Operations, Logarithms, and Problems   9
+
+
+
+INSERTION OF BRACKETS
+
+
+If there is any factor contained in all the terms of an expression, each term may
+be divided by this common factor, bracketing the quotients and placing the common
+factor outside the brackets (usually in front) where it becomes a common
+multiplier.
+
+For example:
+
+             ab – ac – ad = a(b – c – d)
+            16 – 48 – 40 = 8(2 – 6 – 5)
+
+Algebraic Fractions
+
+Where fractions occur, they are simplified by the same methods as used in
+arithmetic. Divisions are reduced by cancellation. In the case of addition and
+subtraction, the fractions must be brought to a common denominator before the
+addition or subtraction is completed.
+
+Example 1:
+
+                   x-1 x-2
+Simplify:             -
+                    4   3
+
+Solution:
+
+The common denominator of the denominators is 12. Therefore, the numerator
+and denominator are multiplied by 3 in the first fraction, and by 4 in the second
+fraction:
+
+               x -1 x -2   3(x - 1) - 4(x - 2)
+                   -     =
+                4     3            12
+                                 3x - 3 - 4x + 8
+                             =
+                                       12
+                                 5- x
+                             =        (Ans.)
+                                  12
+
+Note the change in the last sign in the numerator when the brackets are
+removed. The numerator of the answer is arranged as 5 – x instead of –x + 5, to
+avoid having an expression beginning with a – sign.
+10   A1 •Third Class • SI Units
+
+
+
+               Example 2:
+
+                                  x + 3 2x - 1
+               Simplify:               -
+                                  x - 2 2x + 1
+
+               Solution:
+
+                        x + 3 2x - 1   (2x 2 + 7x + 3) - (2x 2 -5x + 2)
+                             -       =
+                        x - 2 2x + 1           (x - 2) (2x + 1)
+
+                                             2x 2 + 7x + 3 - 2x 2 + 5x -2
+                                         =
+                                                   (x - 2) (2x + 1)
+                                                  12 x + 1
+                                         =                      (Ans.)
+                                             ( x - 2) (2 x + 1)
+
+
+
+               Self Test Problems
+               Solve the following:
+
+               1. −3(2a2 – 7ab + 3b2)
+                                                                            (Ans. –6a2 + 21ab – 9b2)
+
+               2. y(1 + 3x) + [3x(x – y) – { – 2(x – 1) + 3x2} – y]
+                                                                                       (Ans. 2x – 2)
+
+               3. (a + 2)2 – (3a + 1) (2a – 4)
+                                                                              (Ans. – 5a2 + 14a + 8)
+                            Chapter 1 • Algebraic Operations, Logarithms, and Problems   11
+
+
+
+
+   JECTIVE
+ OBJEC TIVE 33
+ Apply the rules for powers and roots to the multiplication and
+ division of quantities and expressions.
+
+
+
+
+POWERS
+
+If the same quantity has to be taken a number of times as a factor in a
+multiplication, the expression may be shortened by writing the quantity or
+symbol and placing a small figure, called an index, at the right–hand top corner.
+This indicates the number of times that the number or symbol is taken as a
+factor:
+
+       23 may be written in place of 2 × 2 × 2, or a3 in place of a × a × a.
+
+In these particular cases, 23 is called the third power of 2 (or 2 cubed) and a3 is
+the third power of the letter a (or a cubed).
+
+Note the difference between expressions such as a4 and 4a. The first is
+a × a × a × a , whereas the second is simply 4 × a. The difference is noted much
+more clearly when figures are substituted for the symbols, if a = 3:
+
+                   a4 = a × a × a × a
+                      = 3×3×3×3
+                      = 81
+                   4a = 4 × a
+                      = 4×3
+                      = 12
+
+The second power of a quantity is usually spoken of as the square, the third
+power as the cube. Higher powers are the fourth power, the fifth power and the
+sixth power. The value of any power can be found by multiplying, but in the case
+of very high powers, it is more convenient to use logarithms.
+
+
+ROOTS
+
+In the expression 32 = 9, the number 3 is taken 2 times as a factor in a
+multiplication to give 9. This number 3 is called the second root or square root
+of 9, which can be written as:
+                                          9 =3
+12   A1 •Third Class • SI Units
+
+
+
+               The sign is called the radical, or root sign. It signifies that the square root of
+               the number under the sign is to be found.
+
+               Again, 23 = 8, or 2 taken three times as a factor in a multiplication will give 8,
+               hence 2 is the third or cube root of 8. In this case, a small figure 3 is placed in
+               the    part of the root sign to indicate that the third or cube root is required:
+
+                                       3
+                                           8 =2
+
+               If it is required to find a fourth root, a small 4 is placed in the V–part of the root
+               sign, if a fifth root a 5, and so on. Note that the top part of the root sign is really
+               a bracket and indicates that the root of the entire expression under the bracket
+               must be found:
+
+                              64 + 17 =           81 = 9
+
+
+
+                LAWS OF INDICES
+
+
+                       •   To multiply powers of similar quantities, add the indices:
+
+                                  a3 × a2 = a3 + 2
+
+                                            = a5
+
+                       •   To divide powers of similar quantities, subtract the indices thus:
+
+                                       a5
+                                           = a 5− 2
+                                       a 2
+
+
+                                           = a3
+
+                       •   To raise a power to a higher power, multiply the indices thus:
+
+                                    (a2)3 = a2 x 3
+
+                                            = a6
+
+               It should be remembered that the index applies only to the symbol that it
+               follows:
+
+                                  ab2 means that only b is to be squared.
+                                Chapter 1 • Algebraic Operations, Logarithms, and Problems   13
+
+
+If it was intended that a also be squared, then this should be written (ab)2, the
+index here applying to all the quantities within the brackets.
+
+Avoid confusing an index with a numerical coefficient. For example, 3b is not
+the same as b3, the first being 3 × b and the second b × b × b.
+
+The following are examples of the simplifying of expressions containing indices:
+
+                  a5 × a4 = a9
+                a 2b × ab 2 = a 3b 3
+               a 2b - ab 2 = a 2b - ab 2 (no change)
+                      ( ab )2 = ab × ab
+                              = a × a ×b ×b
+                              = a 2b 2
+                     ( 5r )2 = 25r 2
+                   ( a 2b 2 )2 = a 4b 4
+
+Example 3:
+
+Add together: 5mn + 19 + n2;              3n2 + 4;    –m2 + n2 – mn; 3m2 – 6
+
+               4mn + 17 + 5n2 + 2m2 (Ans.)
+
+Example 4:
+
+Add:           4e + h – f; 7e + 3h – f;              –3e – f + 2e+ 6h; –e – 4h – 3f;
+               7e– 3h – 2f
+
+               16e + 3h – 8f (Ans.)
+
+Example 5:
+
+                  x    x −3
+Simplify:            +
+                x −3     x
+
+                2x 2 - 6x + 9
+                              (Ans.)
+                  x(x - 3)
+
+Example 6:
+
+Simplify:      3(x + 2y) − 4(x-3y) + 4x
+
+               3x + 18y (Ans.)
+14   A1 •Third Class • SI Units
+
+
+
+               Example 7:
+
+               The Fahrenheit temperature corresponding to any given Celsius temperature is
+               found from the formula:
+
+                            9
+                       F=     C + 32, where F is Fahrenheit temperature and C is Celsius
+                            5
+                                      temperature
+
+               Find the Fahrenheit temperatures corresponding to the following Celsius
+               temperatures: –15; 0; –37.5.
+
+                                  5, 32, and –35.5 (Ans.)
+
+
+
+               Self Test Problems
+
+                                         5 2 × 5 × 55
+               4. Find the value of:
+                                            54 × 5 2
+                                                                                     (Ans. 25)
+
+                                          2 ×       2
+               5. Solve the following:
+                                                6
+                                                                                  (Ans. 1.155)
+                             Chapter 1 • Algebraic Operations, Logarithms, and Problems   15
+
+
+
+
+   JECTIVE
+ OBJEC TIVE 34
+ Apply the rules of transposition to solve simple equations involving
+ addition, subtraction, multiplication and division.
+
+
+
+
+ SIMPLE EQUATIONS
+
+An equation is a statement of equality. It indicates that a certain quantity or a
+group of quantities is equal to another quantity or group of quantities. The
+equality is indicated by the sign = placed between them.
+
+In a simple equation, only one quantity is unknown; all the rest are known.
+Substituting the known values in the formula, and then solving to find the
+unknown quantity by ordinary arithmetic, solves the equation.
+
+For example, to find the area of a circle of 4 m radius.
+
+The general formula for this case is:       A = π r2
+
+The values of π and r are substituted in the formula and simplified by
+arithmetic:
+
+                    A = π r2                    (stating the formula)
+
+                        = 3.1416 × 4 × 4        (substituting the values given)
+
+                        = 50.2656 m2 (Ans.) (solving by arithmetic)
+
+In the simple equation, it is only necessary to find the first power of the unknown
+quantity. When the unknown quantity appears as a power or root, the equation can
+be solved. But, when different powers of the unknown occur in the equation,
+such as A and A2, the equation cannot be solved by simple processes.
+
+If any arithmetical operation is performed on one side of an equation, the same
+operation must be performed on the other side of the equation. Otherwise, both
+sides will not be equal and the expression will no longer be an equation or
+expression of equality. This can be illustrated through the use of figures.
+16   A1 •Third Class • SI Units
+
+
+
+               Take the equation 4 + 4 = 8. If 2 is added to one side, it must also be added to
+               the other side to preserve the equality.
+
+                                  4+4 = 8
+
+                           4+4+2 = 8+2
+
+               If one side of an equation is multiplied by any number, the other side of the
+               equation must be multiplied by the same number in order to preserve the
+               equality. For example, if the previous equation is multiplied by 3,
+
+                                  4+4 = 8
+
+                         (4 + 4) × 3 = 8 × 3
+
+               Note: the brackets are to show that the addition is performed first.
+
+               Transposition Of Equations
+
+               In the previous calculations the statements have been in the form of simple
+               equations. One unknown quantity was placed on one side of the equation and a
+               number of known quantities on the other side. The only work involved was the
+               arithmetical solution of the known quantities. The unknown quantity is not
+               stated singly on one side of the equation. The equation must be rearranged or
+               transposed to isolate the unknown quantity, so that it alone forms one side of the
+               equation.
+
+               Transposition of Simple Equations Requiring Addition or
+               Subtraction
+
+               When the quantities in an equation are in the form of terms, transposition is
+               performed by the processes of addition or subtraction. Terms are quantities
+               separated from each other by + or – signs. Thus, the expression 8 + 6 – 3 has
+               three terms.
+
+               In the simple equation:
+
+                                  2+6 = 1+7
+
+               The term 2 is to be isolated on one side of the equation. This can be done by
+               subtracting 6 from each side, preserving the equality:
+
+                            2+6–6 = 1+7–6
+
+               As + 6 – 6 = 0, the equation can be written as:
+
+                                    2 = 1+7–6
+                            Chapter 1 • Algebraic Operations, Logarithms, and Problems   17
+
+
+To isolate 10 in the following equation:
+
+               10 – 2 = 4 + 4
+
+2 is added to each side:
+
+            10 – 2 + 2 = 4 + 4 + 2
+
+The equation becomes:
+
+                   10 = 4 + 4 + 2
+
+These examples show the actual mathematical process used in the transposition
+of terms. Examination of the work shows that the steps involved in the addition
+or subtraction has been equivalent to transferring a term to the other side of the
+equation and changing its sign.
+
+In the first example, + 6 was carried from the left side to the right side and its
+sign was changed to –. In the second case, – 2 was carried from the left side to
+the right and its sign changed to +.
+
+This gives the rule for the transposition of terms from one side of an equation to
+the other.
+
+To transpose a term in an equation, transfer it over to the other side of the
+equation and change its sign from + to –, or from – to +.
+
+Example 8:
+
+In the equation x + 8 = 14, find the value of the unknown quantity x.
+
+Solution:
+
+                x + 8 = 14
+
+                    x = 14 – 8             (Transposing + 8 over and changing
+                                           sign to –)
+
+                    x = 6 (Ans.)           (Subtracting 8 from 14)
+
+Example 9:
+
+In the equation 0.004 +D = 0.0042, what is the value of D?
+18   A1 •Third Class • SI Units
+
+
+
+               Solution:
+
+                           0.004 + D = 0.0042             (Remember that a quantity with no
+                                                           sign in front is +)
+
+                                  D = 0.0042 – 0.004      (Transposing 0.004 and changing sign
+                                                          to –)
+
+                                  D = 0.0002 (Ans.)       (Subtracting 0.004 from 0.0042)
+
+               Transposition of Simple Equations Requiring Multiplication or
+               Division
+
+               When an equation does not contain addition or subtraction and only
+               multiplication or division is indicated, it is made up of factors. The following
+               methods are used for transposing the various factors in order to isolate the
+               unknown quantity.
+
+               To isolate the quantity 6 in the following equation:
+
+                                  6 × 8 = 4 × 12
+
+               Dividing by 8 can eliminate 8 on the left hand side. But, this must also be done
+               on the right hand side, so the equation becomes:
+
+                                  6 × 8/   4 × 12
+                                         =
+                                    8/       8
+
+               As the 8' s cancel out on the left side, and the equation becomes:
+
+                                            4 × 12
+                                       6=
+                                              8
+                                       6   18
+               In the equation           =
+                                       8   24
+               To isolate the 6, multiply each side of the equation by 8. This will cancel the 8's
+               on the left side:
+
+                                   6 × 8/   18 × 8
+                                          =
+                                     8/      24
+
+               The equation becomes:
+
+                                            18 × 8
+                                       6=
+                                              24
+                              Chapter 1 • Algebraic Operations, Logarithms, and Problems   19
+
+
+The same result can be achieved in the first equation by carrying over the 8 to
+the opposite side of the equation and placing it on the opposite side of the division
+line. As 8 is a whole number, it is equal to 8 over 1, or above the division line.
+But, when it is moved over to the other side of the equation, it goes below the
+division line.
+In the second equation, the 8 was already below the line, so it goes above the
+division line when it is moved across. This gives the following rule for
+transposition of factors:
+To transpose a factor in an equation, carry it over to the other side and place it on
+the opposite side of the division line.
+Example 10:
+
+                  R1 R3
+In the formula,     =   , what is the value of R1, when R2 = 240, R3 = 12 and
+                  R2 R4
+R4 = 980?
+Solution:
+
+                     R1 R3
+                       =
+                     R2 R4
+
+                     R1   12
+                        =                    (Substituting the values given)
+                     240 980
+                             12 × 240
+                      R1 =                   (Transposing 240)
+                               980
+                     R1 = 2.939 (Ans.)
+
+Example 11:
+
+                     22
+Solve the equation      d = 16 .
+                     7
+
+Solution:
+
+                     22
+                        d = 16
+                     7
+                              16 x 7
+                        d=                (Transposing 22 and 7)
+                                22
+                          = 5.09 (Ans.)
+
+Note: This transposition involved both multiplication and division.
+20   A1 •Third Class • SI Units
+
+
+
+               Transposition of Simple Equations Requiring Addition,
+               Subtraction, Multiplication and Division
+
+               Where additions or subtractions are used along with multiplications and divisions
+               in the same equation, the unknown quantity is isolated by the same rules of
+               transposition used in the previous examples. But care must be taken to the order
+               in which they are applied.
+
+               For example, in the equation
+
+                                  7.5 = 36 – 4.5p
+
+               36 and –4. 5 cannot be transposed directly, as 4. 5 and p form part of one term to
+               be subtracted from another term. However, 36 can be transposed, giving:
+
+                             7.5 – 36 = – 4.5p
+
+               This gives a – quantity on each side. Having a – sign in front can be avoided if
+               each side is transposed, as taking them across changes the signs:
+
+                                  4.5p = 36 – 7.5
+
+               The rule for transposing can be used in which both sides are divided by 4.5,
+               giving:
+
+                                          36 − 7.5
+                                     p=
+                                            4.5
+                                      = 6.33
+
+               From the above, it will be seen that if the unknown quantity is a factor of a term,
+               that term must first be isolated using the rule for the transposition of terms.
+               Using the rule for the transposition of factors can then isolate the factor.
+
+               Example 12:
+
+               The formula used for changing readings on the Fahrenheit thermometer into the
+               corresponding readings on the Celsius thermometer is:
+
+                                           9
+                                    F =      C + 32
+                                           5
+
+               Find the Celsius reading corresponding to 212oF.
+                            Chapter 1 • Algebraic Operations, Logarithms, and Problems   21
+
+
+Solution:
+                          9
+                    F =     C + 32
+                          5
+
+                          9
+                 212 =      C + 32 (Substituting values given)
+                          5
+
+                          9
+            212 – 32 =      C (Transposing 32) Term
+                          5
+
+                          9
+                 180 =      C (Subtracting 32 from 212
+                          5
+
+             180 × 5
+                       = C (Transposing 9 and 5) Factors
+                9
+
+                   C = 100o (Ans.)
+
+Example 13:
+
+                  PV
+                   1 1   PV
+In the formula         = 2 2 , find the value of T2 if
+                   T1     T2
+
+                  P1   = 20
+                  V1   = 10
+                  T1   = 490
+                  P2   = 40
+                  V2   = 15
+
+Solution:
+
+              20 × 10 40 × 15
+                     =                 (Substituting values)
+               490      T2
+
+Following the rule for transposition of factors, the bottom quantity on the left
+hand side is now moved over to the other side, placing it on top of the division
+line. The same is done with the bottom quantity on the right hand side, moving
+it over on top on the left hand side. This process is called cross multiplication.
+22   A1 •Third Class • SI Units
+
+
+
+               The equation is now in this form:
+
+                        T2 × 20 × 10 = 490 × 40 × 15
+
+                                         490 × 40 × 15
+                                  T2 =                       (Transposing 20 and 10)
+                                            20 × 10
+
+                                      = 1470 (Ans.)
+
+
+
+               Self Test Problems
+
+                    3x 2 + 10 x + 3 x 2 - 4x + 3
+               6.                  =
+                         x +3            x -1
+                                                                                (Ans. x = -2)
+
+               7. Find the value of b in the following equation:
+                  (a + 5b) – 2(a – 4) = 3(2a + b) – 7(a - 3)
+                                                                                (Ans. b = 6.5)
+
+                         2      3      4
+               8. If        +      = 2      find x.
+                       x -3   x +2  x -x -6
+
+                                                                               (Ans. x = 1.8)
+                               Chapter 1 • Algebraic Operations, Logarithms, and Problems   23
+
+
+
+
+   JECTIVE
+ OBJEC TIVE 35
+ Solve equations involving roots, powers, and fractions.
+
+
+
+
+EQUATIONS REQUIRING FINDING OF POWERS OR ROOTS
+
+
+If an unknown quantity is in the form of a root, the equation is solved by
+substituting values and transposing until the root is isolated on one side of the
+equation. Square both sides of the equation if the root is a square root. Cube both sides
+if the root is a cube root. The examples shown deal with square root only, though
+the principle of solution is exactly the same when higher roots are involved.
+
+The reason for squaring the square root of the unknown quantity is to get the
+quantity itself, or its first power. If X is the unknown quantity, then X is to be
+found, not:
+
+                 X2, or   X
+
+To square the square root gives the quantity itself. For example, to square the
+square root of 4 gives 4, or:
+
+                 4× 4 =4
+
+Leaving the quantity as it is then removing the square root sign performs the
+operation of squaring a square root. As the same operation must be performed
+on both sides of an equation in order to preserve the equality, it is necessary to
+square the other side of the equation as well:
+
+                     64 = 8
+                     64 = 8 × 8 (squaring both sides)
+
+Example 14:
+
+                              0.842
+In the formula       H =            , find the value of n when H = 0. 475.
+                                 n
+24   A1 •Third Class • SI Units
+
+
+
+               Solution:
+                                             0.842
+                                     n   =                   (Substituting values and transposing)
+                                             0.475
+
+                                     n = 1.77262             (Squaring both sides)
+
+                                         = 3.142 (Ans.)
+
+               Example 15:
+
+                                      D     f +p
+               In the formula           =        , find the value of f when D = 4, d = 3, and
+                                      d     f −p
+                                     p = 1500.
+
+               The detailed working in this problem calls for the use of quite a number of the
+               various operations described in previous pages. These are all indicated in the
+               working and much of the transposition is done before the actual values are filled
+               in. It is often more convenient and less likely to cause errors if the symbols are
+               transposed first.
+
+               Solution:
+
+                                  D       f +p
+                                    =
+                                  d       f −p
+
+                                  D2 f + p
+                                     =                (squaring both sides
+                                  d2   f −p
+
+                        D2 ( f − p) = d 2 ( f + p )   (cross multiplying)
+
+                        D2 f − D2 p = d 2 f + d 2 p   (removing brackets)
+
+                        D 2 f − d 2 f = D 2 p + d 2 p (transposing terms to bring unknowns on left
+
+                                                       - hand side of equation )
+
+                        f ( D 2 − d 2 ) = p( D 2 + d 2 ) (taking out common factors f and p )
+
+                           f (16 − 19) = 1500(16 + 9) (substituting values)
+
+                                  7 f = 37500         (removing brackets and simplifying)
+
+                                         37500
+                                   f =                (transposing)
+                                           7
+                                     = 5357 (Ans.)
+                                Chapter 1 • Algebraic Operations, Logarithms, and Problems   25
+
+
+
+Equations Requiring Square Root
+In the work on equations requiring squaring, the unknown quantity was a square
+root or under the square root sign. It was necessary to square the expression
+under the root sign in order to get rid of it. When the unknown quantity is
+already a square, this process is reversed and a square root is extracted. For
+example, to find the value of A in the following equation:
+
+                    A2 = 81
+
+The square root of both sides is extracted:
+
+                  A = 81
+                    =9
+Just as the squaring of a square root eliminates only the root sign, so does the
+taking of the square root of a square eliminate the index of the power, or:
+
+       •      The Square of     x2 = x2
+
+       •      The Square Root of x2 = x
+
+The following examples illustrate the solution of equations where a square root
+must be taken.
+
+Example 16:
+
+                                       c2
+Find the value of c in the formula S =    , when S = 1.
+                                       30
+
+Solution:
+
+                           c2
+                      1=             (substituting values)
+                           30
+                     c 2 = 1 × 30   (transposing)
+
+                      c = 30         (taking square root of both sides)
+                         = 5.48 (Ans.)
+
+Example 17:
+
+                                      v2
+Find the value of v in the formula       + h = H, where H = 3.5, h = 3.3,
+                                      2g
+and g = 32.
+26   A1 •Third Class • SI Units
+
+
+
+               Solution:
+
+                                  v2
+                                     +h = H
+                                  2g
+
+                              v2
+                                 + 3.3 = 3.5         (substituting values given)
+                              64
+                                     v2
+                                        = 3.5 − 3.3 (transposing 3.3.)
+                                     64
+                                       v 2 = 0.2 × 64 (transposing 64)
+
+                                        v = 12.8      (taking square root of both sides)
+                                         = 3.6 (Ans.)
+
+               Example 18:
+
+                                  WV 2
+               In the formula F =      , find the value of V when F = 300, W = 0.8, g = 32,
+                                   gA
+               and A = 2.5.
+
+               Solution:
+
+                                       0.8 × V 2
+                              300 =
+                                       32 × 2.5
+
+                                       300 × 32 × 2.5
+                              V2 =                       (transposing for V 2 )
+                                            0.8
+                                         300 × 32 × 2.5
+                                  V=                    (taking square root of both sides)
+                                              0.8
+                                    = 173.2 (Ans.)
+
+               Example 19:
+
+                                       L
+               In the formula R =         × K, find the value of D when R = 3, L = 5280, and
+                                       D2
+               K = 58.3.
+                             Chapter 1 • Algebraic Operations, Logarithms, and Problems   27
+
+
+Solution:
+
+                      5280 × 58.3
+                 3=                   (substituting values given)
+                          D2
+                      5280 × 58.3
+               D2 =                   (transposing for D 2 )
+                           3
+                       58.3 × 5280
+                D=                 (taking square root of both sides)
+                            3
+
+                   = 102608
+
+                   = 320.3 (Ans.)
+
+
+
+SOLUTION OF FRACTIONAL EQUATIONS
+
+
+When equations contain terms in the form of common fractions, they are reduced to
+a common denominator by the same method that is used in the addition and
+subtraction of common fractions. This process gives the same common
+denominator on both sides of the equation. The denominator may be eliminated,
+leaving whole numbers only.
+
+For example, in the following simple arithmetical equation:
+         2 5 31
+          + =   (24 is the least common denominator so all the
+         3 8 24
+                 fractions are brought to this denominator)
+
+        16+15 31
+             =
+          24   24
+        16 + 15 = 31 (eliminating the common divisor or denominator)
+
+Example 20:
+
+                                                 x   3x   4.5
+Find the value of x in the fractional equation     +    =     .
+                                                 2    4    3
+28   A1 •Third Class • SI Units
+
+
+
+               Solution:
+
+               The common denominator of 2, 4 and 3 is 12. Bring all the fractions to this
+               denominator:
+
+                                  6x 9x 18
+                                    +  =   (bringing to common denominator)
+                                  12 12 12
+                                  6x + 9x = 18     (dropping the commonn divisor)
+                                       15x = 18
+                                         x = 18
+                                           = 1.2 (Ans.)
+
+               Example 21:
+
+                                                          V      V
+               Find the value of R from the formula         = C − , when V = 35, C = 7,and r =
+                                                          R      r
+               590.
+
+               Solution:
+
+
+                              35       35
+                                 = 7−                      (substituting values)
+                              R       590
+                                                           (the common denominator is 590R )
+
+                        590 × 35 7 × 590R 35 × R
+                                =        −       (bringing to the common denominator)
+                         590R      590R    590R
+                           20650 = 4130R − 35R             (dropping the common divisor)
+                                   = 4095R
+                                       20650
+                                  R=
+                                       4095
+                                   = 5.04 (Ans.)
+                            Chapter 1 • Algebraic Operations, Logarithms, and Problems       29
+
+
+
+
+O JECTIVE 3 6
+OBJECTIVE
+Explain common and Naperian (natural) logarithms. Using a
+calculator, perform mathematical operations and solve equations
+that contain logarithms.
+
+
+
+LOGARITHM
+
+
+General Definition
+
+The logarithm of a number is the power to which a base number must be raised
+in order to equal the number in question.
+                                                                                  FIGURE 5
+                                                                                  Logarithms
+
+
+
+
+Since the logarithm of a number is a power or exponent, a review of the power
+laws is provided in Table 1.
+
+      Law of a product:              an x am = a(n+ m)                            TABLE 1
+      Zero exponent                  a0 = 1                                       Power Laws
+      Negative exponent              a-n = 1 / an
+      Law of a quotient              an / am = a(n - m)
+      Power law                      (an)m = anm
+      Power of a product             (a x b)n = anbn
+      Power of a quotient            (a/b)n = an / bn
+
+
+
+COMMON LOGARITHM
+
+
+The base number used in common logarithms is 10. The power to which 10 is
+raised to obtain a number is the common logarithm of that number. The normal
+abbreviation for common logarithm is “log”.
+30   A1 •Third Class • SI Units
+
+
+
+               Example 22:
+
+                       (a)        100 = 102
+                              log 100 = 2, since 10 to the power of 2 equals 100
+
+                       (b)       1000 = 103
+                             log 1000 = 3, since 10 to the power of 3 equals 1000
+
+                       (c)            12 = 101.0792
+                                  log 12 = 1.0792, since 10 to the power of 1.0792 equals 12
+
+                       (d)       42.2 = 101.6253
+                             log 42.2 = 1.6253, since 10 to the power of 1.6253 equals 42.2
+
+               In the above examples the base is the number 10. When using common
+               logarithms the base, or the number that is raised to a power to describe another
+               number, is always 10.
+
+               The common logarithm (log) of a number is easy to find with a calculator. The
+               procedure is to type in the number and push the log key. Some calculators may
+               require the use of the 2nd function key to access the log functions; this can be
+               identified by the term log being written above the key instead of on the key.
+
+               Example 23:
+
+               Find the log of the following numbers:
+
+                       Number             Key Procedure         Logarithm
+
+                       42.2                   42.2 log            1.6253
+                       2275                   2275 log            3.3570
+                       0.02                   0.02 log          − 1.6990
+                       0.0005               0.0005 log          − 3.3010
+
+               Antilogarithm (Common)
+               If the logarithm of a number is known, it is required to find the number itself.
+               The antilogarithm, or antilog, is the opposite or inverse of the logarithm. The
+               antilog of a common log is found on the calculator by using the inverse key (on
+               some calculators the second function key) and pressing the 10x key.
+                            Chapter 1 • Algebraic Operations, Logarithms, and Problems   31
+
+
+Example 24:
+
+Find the number for which the logarithm is:
+
+     Logarithm           Key Procedure            Number
+
+       1.6253            1.6253 Inv log              42.2
+       3.3570            3.3570 Inv log             2275
+       −1.6990           1.6990 ± Inv log            0.02
+       −3.3010           3.3010 ± Inv log         0.0005
+
+Note: The result on the calculator may not be exactly as the number shown.
+      This is because the logarithm has been rounded to 4 decimal places. The
+      Inv key on some calculators is called 2ndF.
+
+Naperian (Natural) Logarithms
+
+A number that appears naturally in some higher-level mathematics is 2.718 28
+(correct to 5 decimal places). Since this number occurs frequently, it has been
+selected as another base to be used in logarithms, called natural or Naperian logs.
+The abbreviations for the natural or Naperian logarithm are ‘ln’ or ‘loge’. The
+letter ‘e ‘ is used to represent the number 2.718 28. On a calculator, the natural
+log is usually shown as ln or lnx. The antilog is shown as ex. Some references
+may use the Greek letter, Σ, to represent the number 2.718 28.
+
+Example 25:
+
+Given the following numbers, find the natural or Naperian logarithm of each.
+All answers are rounded to four decimal places.
+
+       Number            Key Procedure            Natural Logarithm
+
+         278                    278 ln                   5.6276
+         0.00075            0.00075 ln                  −7.1954
+         0.375                0.375 ln                  −0.9808
+         1295                  1295 ln                   7.1663
+
+Given the following natural (Naperian) logs, find the number for each:
+
+       Natural Log       Key Procedure               Number
+
+         9.2875          9.2875 Inv ln (or ex )     10 802.145
+         0.6758          0.6758 Inv ln                  1.9656
+         −0.2785         0.2785 ± Inv ln                0.7569
+         −4.9756         4.9756 ± Inv ln                0.0069
+32   A1 •Third Class • SI Units
+
+
+
+               Comparison of Common and Natural Logarithms
+
+               A comparison of the two logarithm systems may be helpful. If the values for the
+               common logarithm and the natural logarithm of any number are compared, a
+               relationship between the two logarithm systems can be developed:
+
+                   •     The common log system uses base 10
+
+                   •     The natural log system uses base 2.71828
+
+               For example, consider the number, 295.
+
+                               log 295 = 2.4698
+
+                                  ln 295 = 5.6870
+               And:
+
+                       ln 295 / log 295 = 5.6870 / 2.4698
+
+                       ln 295 / log 295 = 2.3026
+
+               Thus:              ln 295 = 2.3026 × log 295
+
+               In general terms:
+
+                                   ln A = 2.3026 × log A, A represents any number.
+
+               The number 2.3026 or 2.3 may be seen in equations involving logarithms. This
+               means that the formula is converting from one base system to another.
+
+               Problem Solving
+
+               The following equations are stated and values are given with no description of
+               the purpose of the equation. Units have not been included in order to illustrate
+               the use of logarithms.
+
+               Example 26:
+
+               Find the value of W, given the following equation and values.
+
+                                     W = P1V1ln rv
+
+               Where:                P1 = 295
+
+                                     V1 = 2
+
+                                      rv = 0.25
+                            Chapter 1 • Algebraic Operations, Logarithms, and Problems   33
+
+
+Solution:
+
+Substitute the given values into the equation:
+
+                   W = 295 × 2 × ln 0.25
+
+Calculator key procedure:
+
+              Key in: 295 x 2 x 0.25 ln =
+
+                   W = −817.9 (Ans.)
+
+Example 27:
+Solve for W, using the same values given in Example 25, if the equation is
+changed to:
+                   W = 2.3026 x P1V1 log rv
+Solution:
+Substitute the given values into the equation:
+                   W = 2.3026 × 295 × 2 × log 0.25
+              Key in: 2.3026 x 295 x 2 x 0.25 log =
+
+                   W = −817.9 (Ans.)
+Example 28:
+Find D, where D = 10 log (I1/I2), if I1 = 275 and I2 = 15.
+Solution:
+Substitute the given values into the equation:
+                   D = 10 log (275/15)
+              Key in: 10 x (275 / 15 ) log =
+                  Or: 275/15 = log x 10 =
+                   D = 12.63 (Ans.)
+
+Example 29:
+Find I1, if I2 = 390, and D = 25, using the following formula:
+                   D = 10 log (I1/I2)
+34   A1 •Third Class • SI Units
+
+
+
+               Solution:
+               Substitute the given values:
+                                    25 = 10 log (I1/390)
+               Divide each side of the equation by 10
+                                    2.5 = log (I1/390)
+               Find the antilog of each side of the equation:
+                           Antilog 2.5 = I1/390
+                                  316.2 = I1/390
+                                     I1 = 316.2 × 390
+
+                                        = 123 318 (Ans.)
+
+               Example 30:
+
+               Find S, when S = k ln W, k = 1.38 x 10-23, and W = 1.0 x 1029.
+
+               Solution:
+
+               Substitute the given values:
+
+                                     S = 1.38 × 10-23 × ln (1.0 × 1029)
+
+                              Key in: 1.38 x 10 yx 23 ± x ( 1.0 x 10 yx 29 ) ln =
+
+                                   Or: 1.38 EE 23 ± x (1.0 EE 29 ) ln =
+
+               The calculator display will show 9.2149 − 22, thus:
+
+                                     S = 9.2 x 10-22 (Ans.)
+
+               Example 31:
+
+               Use S = k ln W to solve for W, when k = 1.38 × 10-23 and S = 6.59 × 10-22.
+
+               Solution:
+
+               Substitute the given values:
+
+                           6.59 × 10-22 = 1.38 × 10-23 × ln W
+                            Chapter 1 • Algebraic Operations, Logarithms, and Problems   35
+
+
+Transposing:
+
+                 ln W = 6.59 × 10-22/1.38 × 10-23
+
+Find the antilog of each side of the equation:
+
+                   W = antiloge(6.59 × 10-22/1.38 × 10-23)
+
+                       = antiloge 47.75
+
+                       = 5.46 × 1020 (Ans.)
+
+The Exception
+
+There is one problem type where it is necessary to use logarithms even though
+the equation does not include logarithms. When the problem type requires you
+to find an unknown power, the use of logs may be the only practical method of
+solution.
+
+Example 32:
+
+Find the value of n in the formula P = Vn, if P = 20 and V = 9.
+
+Solution:
+
+Take the log of each side of the equation.
+
+                 log P = n × log V (from the Power Laws in Table 1)
+
+Therefore:
+                    n = log P/log V (transposing the formula)
+
+                       = log 20/log 9
+
+                       = 1.3010/0.9542
+
+               Key In: 20 log / 9 log =
+
+                    n = 1.3634 (Ans.)
+
+Example 33:
+
+Solve for n, given that P1V1n = P2V2n, and P1 = 3150, V1 = 0.014, P2 = 120, V2 =
+0.154.
+36   A1 •Third Class • SI Units
+
+
+
+               Solution:
+
+                                  P1V1n = P2V2n
+
+                     3150 × (0.014)n = 120 × (0.154)n
+
+               Transposing:
+
+                           3150/120 = (0.154)n/(0.014)n
+
+                                  26.25 = (0.154/0.014)n (from the Power Laws)
+
+                                  26.25 = 11n
+
+               Find the logarithm of each side:
+
+                            log 26.25 = n × log 11 (from the Power Laws)
+
+               Transposing:
+
+                                     n = log 26.25/log 11
+
+                                        = 1.3627 (Ans.)
+
+
+
+               Self Test Problems
+               9. Given p1 V1n = p2 V2n find n when p1 = 1.07, V1 = 2.15, p2 = 12.43 and
+                  V2 = 0.35
+
+                                                                                 (Ans. n = 1.351)
+               10. Find the natural logs for the following numbers.
+                   (a) 295 (b) 0.7685 (c) 4.2785 (d) 1425)
+                                               (Ans. (a) 5.6870 (b) – 0.2633 (c) 1.4536 (d) 7.2807)
+
+               11. Use W = P1V1 log (V2/V1) to solve for W, when P1=1800, V1= 4, and
+               V2=25.
+                                                                      (Ans. W = 5730)
+
+               12. Use S = k lnW to solve for W when: k = 1.38 × 10-23 and S = 4.2 × 10-22
+                                                                        (Ans. W = 1.65 x 1013)
+                             Chapter 1 • Algebraic Operations, Logarithms, and Problems   37
+
+
+
+
+ OBJECTIVE
+ O JECTIVE 3 7
+ Apply an organized, systematic approach to solving a problem and
+ presenting the solution.
+
+
+
+
+PROBLEM SOLVING
+
+
+Example 34:
+
+Given the equation: P1 V1n = P2 V2n
+
+   (1) Express P2 in terms of the other quantities
+
+   (2) Find the value of P2 when:
+
+                   P1   = 1.015
+                   V1   = 2.5
+                   V2   = 0.2
+                    n   = 1.4
+
+Solution:
+
+              P1 ×V1n = P2 × V2n
+
+Dividing both sides by V2n
+
+            P1 × V1n
+                        = P2
+              V2n
+
+                                    n
+                             ⎛V ⎞
+                   P2   = P1 ⎜ 1 ⎟ (Ans.)…(1)
+                             ⎝V2 ⎠
+
+Substituting the values into the equation and solving for P2:
+
+                                  (2.5)1.4
+                   P2 = 1.015
+                                    0.2
+
+                        = 1.015 × 12.51.4
+
+                        = 34.84 (Ans.)…(2)
+

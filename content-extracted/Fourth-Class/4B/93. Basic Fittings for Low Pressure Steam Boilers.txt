@@ -1,0 +1,339 @@
+                                                                        4th Class • Part B1
+
+                                                        CHAPTER 93
+
+                                    Basic Fittings for
+                          Low Pressure Steam Boilers
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe, and explain the operating principles of pressure gages and safety valves found
+    on low-pressure steam boilers.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the code requirements for pressure gauges on low-pressure steam boilers.
+
+    2. Describe the code requirements for the boiler connections and valves on low-pressure
+       steam boilers.
+
+
+
+
+                                                                                               449
+                                            Unit 21 • Chapter 93 • Basic Fittings for Low Pressure Steam Boilers
+450
+
+
+      I NTRODUCTION
+      Steam boiler fittings are devices directly attached to the pressure part of a boiler. They are necessary for the
+      proper operation of the boiler as well as its protection. Some examples of boiler fittings are the safety valve,
+      pressure gauge, and gauge glass.
+      A good knowledge of these fittings by the operator is vitally important. A poor understanding of the function
+      of these fittings, their operating principles, adjustment, testing, and maintenance may result in an ineﬃcient
+      boiler. More importantly, it can also lead to damage to the boiler or even a disastrous explosion.
+      Properly operating fittings will aid in the eﬃcient and uninterrupted operation of the boiler, protect the
+      safety of the operator, and ensure the safety and comfort of the building occupants.
+      Boiler fittings must comply with the requirements set out in the ASME Code. In Canada, they must also
+      comply with the rules in the CSA Standard B51 and the Provincial Boilers Acts. They must be approved and
+      registered by the regulating agency of the province in which they are to be used. Details on the minimum
+      requirements are discussed in the Codes Section of the program.
+      In order that valves and fittings are of the proper strength and material for the particular service for which
+      they are used, it is necessary that they be clearly marked or identified.
+
+      All fittings not properly or clearly identified should be rejected.
+
+      All markings shall be legible and must indicate the following minimum requirements:
+           • Manufacturer’s name or trade mark.
+           • Service designation, e.g., pressure-temperature rating for which the fitting is designated.
+           • Material designation, e.g., steel, cast, malleable, or ductile iron, ASTM No., etc.
+
+
+
+
+                                                   Fourth Class • Part B1
+Unit 21 • Chapter 93 • Basic Fittings for Low Pressure Steam Boilers                                            451
+
+
+
+  O BJECTIVE 1
+    Describe the code requirements for pressure gauges on low-pressure steam boilers.
+
+
+
+
+STEAM PRESSURE GAUGE
+Construction and Operation
+Each steam boiler must be equipped with a pressure gauge to indicate the steam pressure inside the boiler.
+The bourdon tube gauge is commonly used for this purpose.
+Figure 1 shows some of the dials of pressure gauge used on low-pressure steam heating boilers. Dial (a)
+indicates pressure in kilopascals (kPa); dial (b) indicates the same pressure as (a) but in pounds per square
+inch (psi). Dials (c) and (d) are used on compound gauges. Dial (c) shows pressure in kilopascals and vacuum
+in centimeters of mercury (cm Hg), while dial (d) shows equivalent values expressed in psi for pressure and
+inches of mercury (in. Hg) for vacuum.
+
+Figure 1           Pressure and Compound Gauges
+
+
+
+
+         (a)                     (b)                (c)                  (d)
+               Pressure Gauges                            Compound Gauges
+
+
+Code Requirements for a Steam Pressure Gauge
+According to the ASME Code Section IV, the following requirements apply to pressure gauges used on
+low-pressure steam heating boilers:
+    1. Each steam boiler shall have a steam gauge or a compound steam gauge connected either to the
+       steam space of the boiler, the water column, or to the steam connection of the water column.
+    2. The connection to the gauge shall contain a syphon or other device that maintains a water seal to
+       prevent steam from entering the gauge tube.
+    3. A shut-oﬀ cock shall be placed in the gauge connection adjacent to the gauge. The cock shall be
+       provided with a tee- or lever-handle arranged to be parallel to the pipe in which it is located when
+       the cock is open.
+    4. The connections to the boiler shall not be less than ¼ NPS (DN8 – 13.7 mm OD SCH.40) standard
+       pipe size, but where steel or wrought iron pipe or tubing is used, they shall not be less than NPS ½
+       (DN15 – 21.3 mm OD, SCH40) standard pipe size.
+    5. The scale on the dial of the steam gauge shall be graduated to not less than 200 kPa or more than
+       414 kPa. The travel of the pointer from 0 to 200 kPa shall be at least 75 mm.
+
+
+
+
+                                          Fourth Class • Part B1
+                                          Unit 21 • Chapter 93 • Basic Fittings for Low Pressure Steam Boilers
+452
+
+      On high-pressure boilers, a valve connection of at least 13.7 mm OD SCH40 pipe size is required for the
+      exclusive purpose of attaching the Inspector’s test gauge when the boiler is in service, so that the accuracy
+      of the boiler pressure gauge can be ascertained. This requirement is usually accomplished by installing a tee
+      with a 13.7 mm plug between the syphon and boiler pressure gauge.
+
+      Even though this arrangement is not mandatory on low-pressure boilers, it may be advisable to install this
+      connection anyway for the convenience of being able to check the reading of the boiler gauge during
+      operation with only minimal cost.
+
+      Figure 2 shows the gauge fittings, namely, the shut-oﬀ cock, the siphon, and the test connection. The shut-oﬀ
+      cock is used to isolate the gauge from the boiler in the event of repair or replacement of the gauge or when
+      the test gauge is attached.
+      The connection for the Inspector’s test gauge is a tee fitting with one branch plugged. To connect the test
+      gauge, it is necessary to shut oﬀ the lever-handle cock, remove the plug from the tee, and attach the test
+      gauge at this point. The inspector’s test gauge is used to confirm the pressure shown on the system gauge
+      while the boiler is in operation.
+
+
+       Figure 2          Gauge Fittings                         Figure 3          Siphon Operation
+
+
+
+
+                                                                            Courtesy Ametek/U.S. Gauge
+
+      The pipe siphon maintains a water seal between the steam in the boiler and the Bourdon tube in the pres-
+      sure gauge. It is filled with water that is forced into the Bourdon tube by the steam pressure and transmits
+      this pressure to the tube. It is necessary to prevent the steam from entering the Bourdon tube because the
+      high temperature of the steam aﬀects the accuracy of the gauge and can have a detrimental eﬀect on the
+      material of the gauge. Figure 3 illustrates the operation of the siphon.
+      When installing a gauge and siphon on a boiler, it is important to fill the siphon with water first, thus prevent-
+      ing steam from reaching the Bourdon tube.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 21 • Chapter 93 • Basic Fittings for Low Pressure Steam Boilers                                                 453
+
+
+PRESSURE GAUGE TESTING
+Pressure gauges may lose their accuracy due to wear and tear in the moving parts, metal fatigue of the
+Bourdon tube, excessive vibration or abuse. In many cases, loss of accuracy becomes obvious when the
+pointer does not return to the zero mark after the pressure is released. Some of the methods used to check
+the accuracy of pressure gauges include:
+     • Test gauge comparison
+     • Dead-weight tester
+     • Hydraulic Comparator
+
+Test Gauge Comparison
+The boiler pressure gauge may be tested while the boiler is in service by connecting an accurate test gauge
+to the test connection and comparing the reading of the boiler gauge to that of the test gauge. This is done
+by the Boiler Inspector during a boiler inspection. However, this method only compares the gauges at the
+particular pressure at which the boiler is operating.
+
+Dead Weight Tester
+More accurate testing that allows checking the gauge through its entire range can be done using a dead
+weight tester (Figure 4). This instrument consists of a hydraulic cylinder filled with oil, a hand pump, and a
+piston and platform assembly. A number of accurately machined weights are supplied which fit upon the
+platform.
+
+Figure 4          Dead Weight Tester
+
+
+
+
+                          (Courtesy Mansfield and Green Inc.)
+
+The gauge to be tested is removed from the boiler and is connected to the cylinder. The hand pump is then
+operated to increase the pressure in the cylinder suﬃciently to raise the piston-platform assembly oﬀ its
+bottom stop. Now the force exerted on the oil by the weight of the piston-platform assembly is equal to the
+force exerted by the oil under pressure upon the piston. In other words, the oil under pressure balances the
+platform assembly. This pressure will be indicated on the gauge.
+By placing weights (which are stamped to indicate the pressure they will produce) on the platform, the
+pressure in the cylinder is increased and the pressure shown by the gauge should increase accordingly, if the
+gauge is accurate.
+For example, if the weight of the piston-platform assembly has a pressure equivalent of 50 kPa (8 psi), the
+gauge will indicate 50 kPa (8 psi) at the beginning of the test. If we place weights with a 100 kPa (15 psi) pres-
+sure equivalent on the platform, one by one, the gauge pressure should increase by 100 kPa (15 psi) steps
+until the end of the pressure range is reached.
+When performing the test, the platform and piston assembly should be rotated slightly to reduce the eﬀect
+of friction between piston and cylinder.
+
+                                            Fourth Class • Part B1
+                                          Unit 21 • Chapter 93 • Basic Fittings for Low Pressure Steam Boilers
+454
+
+
+      Hydraulic Comparator
+      A less accurate method of testing a pressure gauge is by means of the hydraulic comparator shown in Figure 5.
+      Both the gauge to be tested and a master gauge are attached to a cylinder. Pressure is produced within the
+      cylinder by means of a hand pump and the readings of the two gauges are compared. The accuracy of this
+      method depends upon the accuracy of the master gauge.
+
+      Figure 5          Hydraulic Comparator
+
+
+
+
+                (Courtesy Mansfield and Green Inc.)
+
+      In both the dead weight tester and the hydraulic comparator, the liquid used to transmit the pressure is
+      usually a medium-weight oil.
+      Any plant that is remotely located or uses a large number of pressure gauges should have one of these
+      instruments on hand for calibration. However, many heating plants do not have this testing equipment and
+      the operator is advised to send the gauges out for calibration to a reputable firm that specializes in this type
+      of work.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 21 • Chapter 93 • Basic Fittings for Low Pressure Steam Boilers                                                455
+
+
+
+  O BJECTIVE 2
+    Describe the code requirements for the boiler connections and valves on low-pressure
+    steam boilers.
+
+
+
+BOILER CONNECTIONS
+The various fittings attached to a low-pressure steam boiler include:
+     • Steam outlet and stop valve
+     • Feedwater connection and valves
+     • Blow-oﬀ connection and valves
+     • Vent valve
+
+Steam Outlet and Stop Valve
+The steam produced in the boiler leaves the boiler through the steam outlet and flows through the main
+header to the branch lines which distribute the steam to the various parts of the heating system. ASME
+Code Section IV requires a stop valve to be installed in the steam outlet of a single boiler and the return pipe
+connections. It should be located as closely as possible to the boiler to be able to isolate the boiler from the
+heating system. Stop valves is are required on each boiler and return piping when several boilers are used to
+supply steam to a system.
+The two types of valves commonly used on the steam outlet of a boiler are the gate valve (Figure 7) and the
+globe valve (Figure 6). The connections may be threaded, flanged, welded or brazed. The gate valve is more
+likely to be used since it oﬀers the least resistance. It will be wide open during operation and no throttling is
+involved.
+
+ Figure 6           Gate Valve                            Figure 7          Globe Valve
+
+
+
+
+When the steam outlet is 51 mm pipe size or larger, it is generally recommended to use a stop valve of the
+outside screw and yoke type with a rising spindle.
+This type of valve has the advantage that the operator can see, even from a distance, whether the valve is
+open or closed. Also, since the threaded part of the spindle is outside the valve body, it is not exposed to
+corrosive action by steam or water, and can be easily lubricated.
+
+
+
+
+                                           Fourth Class • Part B1
+                                          Unit 21 • Chapter 93 • Basic Fittings for Low Pressure Steam Boilers
+456
+
+
+      Feedwater Connection and Check Valves
+      The feedwater connection is the point at which the water enters the boiler. It should be arranged so that the
+      water does not discharge directly against surfaces exposed to hot combustion gases or radiant heat from the
+      fire. Frequently, an internal pipe is used to direct the feedwater to a suitable point within the boiler.
+      Before it enters the boiler, the feedwater pipe must be fitted with a check valve adjacent to the boiler and a
+      stop valve between the check valve and the boiler.
+      The check valve allows the flow of water into the boiler and prevents any flow in the opposite direction.
+      The stop valve at the boiler allows the feedline to be isolated for repairs even when there is pressure in the
+      boiler.
+      The check valve used in the feedwater line may be the swing check or the lift check type. The operation of
+      the swing check valve is illustrated in Figure 8. The valve is shown in the open position in the left diagram,
+      where it allows feedwater to flow to the boiler. In the right diagram, the valve is in the closed position, thus
+      preventing a reverse flow of water from the boiler.
+
+      Figure 8          Operation of a Swing Check Valve
+
+
+
+
+      The feedwater stop valve can be either a globe valve or a gate valve. A gate valve is preferred for minimum
+      resistance, but when the valve is used to regulate the supply of feedwater, throttling is involved, and a globe
+      valve must be used. When a globe valve is used, the water should always be supplied under the disc. In this
+      way, if the valve disc becomes separated from the spindle, the disc can still be lifted oﬀ its seat by the pres-
+      sure of the water and the flow would not stop.
+      The Code requires that stop valves on heating boilers shall be properly identified with durable nametags
+      fastened to them.
+
+      Blowoff (Blowdown) Valves
+      The blowoﬀ connection is made to the lowest point of the boiler in order to drain the boiler, blow out mud
+      and sediment, and lower the concentration of dissolved impurities in the boiler water.
+      During the operation of the boiler, any sediment which has collected in the bottom of the boiler may be
+      blown out. Also, as steam is produced from the boiler water, most of the dissolved impurities do not pass
+      oﬀ with the steam but remain in the boiler water. As a result, the water becomes highly concentrated with
+      solids and may begin to foam and carry over. This concentration may be reduced by blowing out some of this
+      heavily concentrated water through the blowoﬀ connection and replacing it with feedwater with a relatively
+      low concentration of impurities.
+      Packaged firetube boilers have the blowoﬀ connection at the bottom of the shell close to the back end.
+      Boilers having water legs, such as some firebox types and cast iron boilers, have a blowoﬀ connected at the
+      lowest point of each water leg.
+      The size of the blowoﬀ piping varies between 19 mm (3/4 in) minimum and 51 mm (2 in) maximum depend-
+      ing on the capacity of the boiler.
+      The blowoﬀ pipe shall be fitted with a valve or cock of the same size, and the piping shall be full size to the
+      point of discharge.
+      Blowdown valves are installed for the same basic reason as blowoﬀ valves, only they are installed on devices
+      such as the water column and the float style low water fuel cutoﬀ. This equipment must be blown down on
+      a regular basis to remove any accumulation of sediment. The operation of a blowdown would be to quickly
+      open the valve and then close the valve. The ideal valve construction for this operation is the knife gate or
+      ball valve design. The discharge from these blowdowns should be collected and cooled before putting it into
+      the sanitary sewer.
+
+                                                 Fourth Class • Part B1
+Unit 21 • Chapter 93 • Basic Fittings for Low Pressure Steam Boilers                                            457
+
+
+Vent Valve
+Although not required by Code, most boilers are equipped with a small vent valve or cock, either on top of
+the shell or on top of the water column or its connections with the boiler.
+The vent valve is used for the following purposes:
+    • It allows air to escape from the boiler when the boiler is being filled with water.
+     • It allows air into the boiler when the boiler is being drained or cooled preventing the formation of a
+       vacuum.
+     • During the warm-up period of the boiler, the air freed from the water by heating as well as the air
+       that filled the steam space can be allowed to escape before the steam stop valve is opened.
+
+Figure 9 shows a diagram of a low-pressure steam heating boiler equipped with all the necessary fittings.
+
+Figure 9          Low-Pressure Steam Boiler Fittings
+
+
+
+
+                                          Fourth Class • Part B1
+

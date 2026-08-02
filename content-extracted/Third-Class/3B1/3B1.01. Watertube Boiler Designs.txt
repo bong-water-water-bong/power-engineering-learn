@@ -1,0 +1,712 @@
+Part B1                               CHAPTER 1
+
+                         Watertube Boiler
+                                 Designs
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Explain the difference between packaged, shop assembled, and field-erected
+          watertube boilers. Explain how boilers are rated.
+
+       2. Explain the process of water circulation in a watertube boiler and the factors
+          that influence circulation.
+
+       3. Identify examples of and describe the A, O, and D design configurations and
+          explain the water and gas circulation patterns for each. Define integral
+          furnace.
+
+       4. Define a steam-generating unit, identify oil and gas-fired units, and explain the
+          components, heating surfaces, and flow patterns through a typical unit. State
+          typical temperatures throughout the unit.
+
+       5. Differentiate between critical and super-critical boilers.
+
+       6. Explain the purpose and advantage of forced circulation and describe the flow
+          through a typical controlled circulation boiler.
+
+       7. Explain the purpose and design of a once-through boiler.
+
+
+
+
+                                                                            1
+                                                  Chapter 1 • Watertube Boiler Designs        3
+
+
+
+
+OBJECTIVE 1
+Explain the difference between packaged, shop assembled, and
+field-erected watertube boilers. Explain how boilers are rated.
+
+
+
+
+PACKAGED WATERTUBE BOILER
+
+
+A packaged watertube boiler is equipped and shipped complete with fuel burning
+equipment, mechanical draft equipment, and automatic controls and accessories.
+These units have water-cooled furnaces and the air for combustion is supplied
+under pressure from a forced draft fan. A steel casing covers the outside of the
+boiler and furnace and prevents combustion gas leakage into the boiler room. A
+simple skid-type steel foundation is included and the packaged boiler is bottom-
+supported.
+
+Capacities range from 2300 kg to over 65 000 kg of steam per hour and
+operating pressures usually range up to 1700 kPa although in some cases may be
+over 6200 kPa.
+
+Fig.1 shows a cutaway view of a two-drum packaged water tube boiler. The
+water-cooled furnace construction and the compact design of the unit with its
+steel clad exterior are clearly shown.
+                                                                                   FIGURE 1
+                                                                                   Two-Drum Packaged
+                                                                                   Boiler
+        4       B1 •Third Class • SI Units
+
+
+
+                           The main advantage of the packaged boiler is its low cost. The manufacturer's
+                           building costs are lower as the entire boiler is built and assembled in the factory
+                           rather than in the field. Also shipping costs are lower if the boiler is sent as a unit
+                           rather than in parts. Because the packaged boiler is shipped by truck or rail car,
+                           the width and height are standard for any particular design of boiler. Boiler
+                           length can be changed to create different capacities. Fig. 2 shows a 100 000 kg/h
+                           packaged boiler.
+
+
+FIGURE 2
+B&W Shop Assembled
+Boiler
+(Courtesy of Babcock and
+Wilcox)
+
+
+
+
+                           Shop Assembled Watertube Boiler
+
+                           Shop assembled watertube boilers are completely assembled at the
+                           manufacturer’s plant together with all of their auxiliaries and controls. The name
+                           is customarily applied to the biggest of the packaged boilers where each one is
+                           built to a customer specification as regards required output, types of fans,
+                           burners, pumps and controls.
+
+                           All of the packaged and shop-assembled boilers cost less than field-erected
+                           boilers of equivalent rating. The field-erected boilers’ cost is up to double that of
+                           the packaged unit.
+                                                  Chapter 1 • Watertube Boiler Designs        5
+
+
+
+Field-Erected Watertube Boilers
+Boilers too large for transport to the site in one piece must be field-erected.
+Large sections of water wall, superheaters and economizers can be constructed in
+the manufacturer’s plant and then shipped to the site for erection.
+
+The great majority of field-erected boilers have outputs of 150 000 kg/h or
+more. However, there are a few applications where, because of difficulty of
+access or some other special reason, a small field-erected boiler is the best
+solution. Fig. 3 is an example of a smaller field-erected watertube boiler.
+
+                                                                                   FIGURE 3
+                                                                                   Field Erected C-E
+                                                                                   Watertube Boiler
+                                                                                   C-E VU-60 Boiler Fired
+                                                                                   by C-E Type R
+                                                                                   Horizontal Burners
+                                                                                   (Courtesy Combustion
+                                                                                   Engineering)
+6   B1 •Third Class • SI Units
+
+
+
+             Arrows on the main body of the sketch show the gas path through the unit. The
+             cross-flow design provides maximum heat absorption and virtual uniformity of
+             temperature and flow of combustion gas across the width of the heating surface.
+             Arrows to the bottom right show air inlet to a duct under the furnace floor
+             tubes. This construction permits less overall unit height than is attainable in units
+             using overhead air ducts. Capacities range up to 163 000 kg/h steam at 6550 kPa
+             and 480°C. Fuel for this model of boiler can be natural gas or oil.
+
+             Boiler Ratings
+
+             Regulations made under various provincial legislative acts allow for three
+             different methods of calculating the output or rating of a boiler:
+
+                     1. One square metre of heating surface equals 10 kilowatts. The heating
+                        surface of a boiler must be determined by computing the area of the
+                        surface involved in square metres and where a computation is to be
+                        made of a curved surface, the surface having the greater radius shall
+                        be taken.
+
+                     2. Where electric power is used as the heating source, the boiler rating
+                        shall be the maximum kilowatt rating of the heating element.
+
+                     3. Where neither of the above methods is applicable, an hourly boiler
+                        output of 36 megajoules is equivalent to 10 kilowatts.
+
+             Steam Output
+
+             The output or capacity of a boiler is expressed in kilograms of steam per hour.
+             This is not a true measure of the thermal energy supplied by the boiler, because
+             other factors such as steam quality, steam temperature, and feedwater
+             temperature must be considered.
+
+             Steam generators are described in terms of maximum continuous steam output
+             in kg/h at design steam temperature and pressure. Where the boiler provides the
+             entire steam supply to an electric generating unit, the output of the boiler is
+             expressed in terms of power output of the generator (for example a 300
+             megawatt boiler).
+                                                    Chapter 1 • Watertube Boiler Designs         7
+
+
+
+
+OBJECTIVE 2
+Explain the process of water circulation in a watertube boiler and the
+factors that influence circulation.
+
+
+
+
+CIRCULATION IN WATERTUBE BOILERS
+
+
+In order to obtain heat from the heating surfaces of the tubes, there must be an
+adequate and positive circulation of water within the tubes. Circulation is the
+flow of water through the boiler tubes. Circulation in a watertube boiler is
+directed into definite paths by arranging the tubes to form circuits. The tubes are
+divided into two categories: downcomers and risers as shown in Fig. 4.
+
+The downcomers are located in the cooler regions of the boiler, or external to
+the furnace altogether. The risers are located in the hottest zones of the boiler,
+being exposed to radiant heat of the furnace or to the very hot flue gases near the
+furnace.
+
+The water within the downcomers is at saturation temperature or somewhat
+below and is much denser than the steam-water mixture within the riser tubes.
+Therefore, positive flow or circulation is produced.
+                                                                                      FIGURE 4
+                                                                                      Circulation in
+                                                                                      Watertube Boilers
+                                                                                      (Courtesy of Babcock and
+                                                                                      Wilcox)
+      8       B1 •Third Class • SI Units
+
+
+
+                       Fig. 5 shows the circulation flows in a typical boiler. Most downcomers run
+                       vertically between the steam drum and the mud drum. Water flows from the
+                       mud drum to the bottom of the wall sections. The flow then proceeds up the
+                       walls to top of the walls. These tubes are exposed to the high temperatures of the
+                       boiler gases. Steam bubbles are formed in the water. The flow goes back to the
+                       steam drum, where the steam separating equipment is located.
+
+FIGURE 5
+Circulation in a
+Watertube Package
+Boiler
+
+
+
+
+                       The steam separating equipment separates the steam from the steam/water
+                       mixture. The steam then exits the steam drum via the tubes coming off the top
+                       of the drum. These tubes lead to the superheater section or to the steam outlet
+                       header, depending on the boiler design. The water is routed back to the
+                       downcomers for another pass through the heated sections of the boiler.
+
+                       Factors That Influence Natural Circulation
+
+                       There are several factors that influence the natural circulation (circulation not
+                       aided by a pump) in a watertube boiler. These are:
+
+                               1. The height of the steam drum above the bottom drum or header.
+                                  The greater the height of the steam drum the greater the difference in
+                                  mass between the risers and downcomers. The greater difference in
+                                  mass results in a larger differential pressure and increased flow, or
+                                  circulation.
+
+                               2. The amount of heat applied to the tube. The hotter the tube
+                                  becomes, the more steam bubbles are formed, creating more mass
+                                  differential and thus more circulation.
+                                            Chapter 1 • Watertube Boiler Designs   9
+
+
+
+3. The operating pressure of the boiler. As boiler pressures increase, the
+   density of the steam increases. There is less of a difference between
+   the weight of the water in the downcomers and the weight of the
+   steam water mixture in the risers. Therefore, as the operating
+   pressure increases, the natural circulation decreases. Natural
+   circulation boilers designs are limited handle pressures below 14 000
+   kPa.
+
+4. The cleanliness of the tubes can also affect circulation. Dirty heating
+   surfaces on either the fireside or the steam-side will reduce heat
+   transfer. This results in less heat transfer and less steam being
+   produced in the riser tubes. Therefore circulation is reduced. The
+   deposits also physically restrict the flow of water.
+       10       B1 •Third Class • SI Units
+
+
+
+
+                          OBJECTIVE 3
+                          Identify examples of and describe the A, D, and O design
+                          configurations and explain the water and gas circulation patterns for
+                          each. Define integral furnace.
+
+
+
+
+                         A-TYPE BOILER
+
+
+                         Most boilers follow one of the structural configurations shown in Figs. 6, 7 and
+                         8. The A-type has two small lower drums or headers. The upper drum is larger to
+                         permit separation of water and steam. Most steam production occurs in center
+                         furnace-wall tubes entering the drum. A three-drum A-type of packaged boiler is
+                         shown in Fig. 6. The steam drum is centered above the two mud drums, forming
+                         an “A” shape. Bent tubes running from the upper drum to the two lower mud
+                         drums form the furnace enclosure. Burner, draft fan, control panel and other
+                         accessories are mounted on the boiler front.
+FIGURE 6
+A-Type Boiler
+                                                    Chapter 1 • Watertube Boiler Designs         11
+
+
+
+D-Type Boiler
+
+The D-type boiler, as shown in Fig. 7 has two drums. Bent tubes on one side of
+the boiler generating bank of tubes form a water-cooled furnace. This forms the
+“D”, which encompass the furnace. The burner or burners are located at one end
+of the furnace section firing parallel to the drums. The back wall, or target wall,
+usually has refractory with some tubes for cooling.
+                                                                                      FIGURE 7
+                                                                                      D-Type Boiler
+
+
+
+
+The D-type is a flexible design since the combustion chamber volume can be
+easily varied. The more active steaming tubes become risers and enter the drum
+near the water line. The boiler is fired between the outer “D” tubes either at the
+end or at the side. The tubes are bent to allow the burner entry. Superheaters
+and economizers can be added to the D-type radiant or convection zone with
+relative ease.
+
+O-Type Boiler
+
+The O-type boiler has an upper and a lower drum. The tubes connecting these
+two drums are arranged in an “O” shape to form a water-cooled furnace. The O-
+type as seen in Fig. 8, has a symmetrical design but exposes the least tube surface
+to radiant heat. The O-type is a compact steamer.
+      12        B1 •Third Class • SI Units
+
+
+
+FIGURE 8
+O-Type Boiler
+
+
+
+
+                         Manufacturers tend to standardize package boiler designs with regard to the
+                         outside dimensions of width and height and to vary the length according to the
+                         required boiler output rating. This is largely determined by the size limitations
+                         imposed on rail or road transportation.
+
+                         In each of the three designs, steam bubbles form in the hottest tubes and rise to
+                         the steam drum, where the steam is separated out of the water and steam
+                         mixture. Circulation is maintained by water returning to the mud drum through
+                         the cooler tubes. The hotter tubes, risers, are the ones in the radiant area of the
+                         furnace and the hottest areas of the generating bank of tubes.
+
+                         The flue gas flow through these units is not always the same. Typically the
+                         burners are on one end of the furnace. The flue gas reaches the other end of the
+                         furnace and is routed through the generating bank of tubes. The flow is then
+                         back to the burner end of the boiler. The flue gas is then cool enough to enter
+                         the economizer and heat the incoming feed water. This is a two pass of flue gas
+                         design. Often more than two passes can be used.
+
+                         Fig. 9 shows the flue gas path of a packaged boiler. The flow path in this design
+                         is a cross flow design. The gases make three passes through the generating bank
+                         tubes before exiting.
+
+                         Always consult the boiler manufacturer’s drawings before assuming the flue gas
+                         path. These are very compact units, and the flow path of the flue gas is not
+                         always apparent from the exterior of the unit. When the unit is open for
+                         inspection, the internal layout may be viewed.
+
+                         These types of boilers (A, D, and O) have furnaces cooled by watertubes lining
+                         the furnace walls. This water-cooled arrangement is often referred to as an
+                         “integral furnace” as the furnace wall tubes act as an integral part of the boiler
+                         circulation circuit.
+Chapter 1 • Watertube Boiler Designs       13
+
+
+
+                                FIGURE 9
+                                Flue Gas Flow Through
+                                an Integral Furnace
+                                Packaged Boiler
+14   B1 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 4
+               Define a steam generating unit, identify oil and gas-fired units, and
+               explain the components, heating surfaces, and flow patterns through
+               a typical unit. State typical temperatures throughout the unit.
+
+
+
+
+              STEAM GENERATING UNITS
+
+
+              A steam generating unit consists of a number of elements all of which contribute
+              to the production of steam, usually at high temperature and high pressure, which
+              is generally used to supply large turbines. The elements of a typical steam
+              generator include the boiler, superheater, reheater, economizer, air heater, fuel
+              equipment, draft fans, and ash removal equipment. The boiler itself consists of
+              the sections where water is converted into steam although the term “boiler” is
+              sometimes used to describe the entire unit.
+
+              The temperature of steam from the boiler section increases above the saturation
+              point by the addition of sensible heat in the superheater section. Superheated
+              steam driving a large turbine gives high plant efficiency and results in a reduction
+              in the amount of steam condensing in the lower pressure stages of the turbine.
+
+              Feed-water entering the boiler section first passes through the economizer
+              section where it is heated by the combustion gases leaving the boiler. In this way
+              some of the heat that would otherwise pass out the stack is recovered. Normally
+              the feed-water is heated to within 20°C of the boiler water temperature. A
+              temperature of 280-300°C would be normal for a drum temperature of 320°C.
+
+              Combustion air for the burners is preheated to 350°C in the air heater section by
+              combustion gases leaving the economizer section. In this way more heat is
+              recovered from the gases before they reach the smokestack. The heated air
+              improves combustion efficiency and assists in the burning of pulverized coal in
+              the burners. Where pulverized coal is the most economical fuel to use, coal
+              pulverizers are included as part of the fuel-burning equipment.
+
+              Generally two types of draft fans are used. A forced draft fan supplies air to the
+              air preheater. The preheated air (350°C) for combustion goes to the coal
+              pulverizers and to the burners. An induced draft fan exhausts the combustion
+              gases (170°C) from the air heater to the stack. Ash from the combustion of the
+              coal accumulates in the hopper at the bottom of the furnace. Removal of the ash
+              from the unit often involves the use of pneumatic or hydraulic equipment.
+                                                  Chapter 1 • Watertube Boiler Designs       15
+
+
+The arrangement of a typical steam-generating unit is shown in Fig. 10. Steam is
+produced from water in the furnace wall tubes. These wall tubes make up the
+steam producing section of the unit. The steam produced is separated from the
+water in the boiler steam drum. The temperature of the saturated steam is the
+saturation temperature for the operating pressure of the steam generator. For a
+drum pressure of 12 400 kPa the temperature is 320°C.
+
+The saturated steam passes from the boiler steam drum to the primary
+convection superheater and then to the radiant superheater. The temperature of
+the steam is increased in both of these sections. The outlet temperature of the
+superheated steam is typically 538°C.
+                                                                                   FIGURE 10
+                                                                                   Arrangement of Steam
+                                                                                   Generating Unit
+                                                                                   (Courtesy of Babcock and
+                                                                                   Wilcox)
+16   B1 •Third Class • SI Units
+
+
+
+              The superheated steam then passes to the high-pressure stages of a turbine. As
+              the steam expands through the turbine stages its temperature and pressure drops.
+              After passing through a certain number of stages the steam is returned to the
+              reheater section of the steam-generating unit.
+
+              In the reheater section, the temperature of the steam is raised to approximately
+              the original superheat temperature (538°C). The steam then leaves the reheater
+              and is supplied to the remaining stages of the turbine.
+              The feedwater supplied to the boiler is first heated in the economizer section
+              before it enters the boiler drum. Similarly, the air for combustion is heated in the
+              air heater before passing to the burners.
+              Fig. 11 shows a pulverized coal unit made in capacities of from 136 000 kg of
+              steam per hour and up. This unit employs a reheater and two superheater
+              sections. Steam from the drum is piped to the primary convection superheater
+              first and then to the secondary radiant superheater. After expanding through the
+              high-pressure stages of the turbine the steam is brought back to the reheater
+              section for reheating back to the original superheat temperature.
+              The path of the combustion gases in Fig. 11 is indicated by arrows showing the
+              travel through furnace, reheater, superheater, economizer, air heater and finally
+              to the induced draft fan which discharges to the stack. The air from forced draft
+              fan goes through the air heater to the burners.
+Chapter 1 • Watertube Boiler Designs      17
+
+
+
+                                FIGURE 11
+                                Pulverized Coal-Fired
+                                Steam Generator
+                                (Courtesy of Babcock and
+                                Wilcox)
+       18       B1 •Third Class • SI Units
+
+
+
+FIGURE 12
+Gas or Oil-Fired Steam
+Generator
+(Courtesy of Babcock and
+Wilcox)
+
+
+
+
+                           The unit shown in Fig. 12 is equipped to burn oil or natural gas and has a
+                           capacity of 450 000 kg of steam per hour. Steam pressure is 12 700 kPa and the
+                           steam is superheated to 538°C and reheated to 538°C. This unit uses a primary
+                           and a secondary superheater with an attemperator between them. The
+                           attemperator is a device for controlling steam temperature.
+
+                           Steam generators are made for practically any capacity. Some of the higher
+                           capacity ones produce over 3 000 000 kg of steam per hour at 17 900 kPa,
+                           superheated to 538°C and reheated to 538°C. The overall height of the larger
+                           units may be in excess of 61 metres.
+                                                    Chapter 1 • Watertube Boiler Designs        19
+
+
+
+                                                                                      FIGURE 13
+                                                                                      Stoker-Fired Steam
+                                                                                      Generator
+                                                                                      (Courtesy of Babcock and
+                                                                                      Wilcox)
+
+
+
+
+A stoker-fired steam generator is illustrated in Fig. 13. Capacity is 136 000 kg of
+steam per hour at 8960 kPa and superheated to 513°C. A reheater is not used in
+this arrangement.
+
+Temperatures for Steam Generators
+
+The following list of temperatures is typical for a steam generator operating at 12
+400 kPa that supplies steam to a 300 MW steam turbine generator unit (coal
+fired). Flows with corresponding temperatures are illustrated in the schematic in
+Fig. 14.
+
+       Furnace temperature           1650°C
+       Flue gas exit furnace         1100°C
+       Flue gas exit superheaters     600°C
+       Flue gas exit economizer       380°C
+       Flue gas exit air heater       170°C (to stack)
+       20      B1 •Third Class • SI Units
+
+
+
+FIGURE 14
+Temperatures for a
+Coal Fired Steam
+Generator
+
+
+
+
+                        Water inlet economizer   254°C (depends on number of stages of feed-water
+                                                        preheat)
+                        Water exit economizer    280°C
+                        Boiler drum              320°C (saturation temperature for 12 400 kPa)
+                        Steam temperature        538°C
+                        Reheat temperature       538°C
+                                                      Chapter 1 • Watertube Boiler Designs        21
+
+
+
+
+ OBJECTIVE 5
+Differentiate between critical and super-critical boilers.
+
+
+
+
+CRITICAL PRESSURE
+
+
+Natural circulation in a boiler depends upon the difference in the density of a
+column of water and the density of a column containing a steam/water mixture.
+The difference in density produces the circulation head. At low pressures, the
+difference in densities is large.
+
+The difference in density between water and saturated steam becomes
+progressively less with increased pressure and disappears altogether at the critical
+pressure 22 106 kPa. This is illustrated in Fig. 15. Above the critical pressure, the
+density of water and steam is the same. This means that for a boiler operating at
+the critical pressure, there can be no natural circulation, and pumps must be used
+to provide forced circulation.
+
+                                                                                        FIGURE 15
+                                                                                        Pressure-Density
+                                                                                        Curve for Water and
+                                                                                        Steam
+
+
+
+
+Steam generators operating above critical pressure are said to be super-critical
+and steam generators operating below critical pressure are classed as sub-critical.
+The boiler in Fig. 16 is a super-critical boiler built by B&W. Being a once-
+through forced circulation boiler, it has no steam drum. The other major
+components of the boiler are physically similar to those of a natural circulation
+boiler.
+       22       B1 •Third Class • SI Units
+
+
+
+FIGURE 16
+Supercritical Pressure
+Boiler
+(Courtesy of Babcock and
+Wilcox)
+                                                    Chapter 1 • Watertube Boiler Designs        23
+
+
+
+
+OBJECTIVE 6
+Explain the purpose and advantage of forced circulation and
+describe the flow through a typical controlled circulation boiler.
+
+
+
+
+FORCED CIRCULATION BOILERS
+
+
+Boilers designed to operate at high pressures, particularly those with intricate
+tube paths must be designed with great care in order to ensure good natural
+circulation, or alternatively they can employ a pump in the boiler water systems to
+give forced circulation. Fig. 17 shows how a pump can be used to aid circulation.
+
+The advantage of forced circulation in a boiler is a positive flow in all tubes. A
+positive flow in all tubes insures that no tubes become overheated due to a lack
+of internal water flow. Further, by fitting orifices or nozzles of varying sizes at
+tube inlets, the flow in the tubes can be regulated.
+
+The disadvantages are the increased cost of equipment, pumps, piping, etc. and
+the increase in maintenance and running costs. One particular difficulty lies in
+effectively sealing the glands of the circulating pump against a pressure
+breakdown to atmosphere. Forced circulation becomes advantageous at
+pressures of about 12 500 to 13 800 kPa upwards and is essential for supercritical
+steam.
+                                                                                      FIGURE 17
+                                                                                      Controlled Circulation
+                                                                                      Boiler Schematic
+                                                                                      (Courtesy of Babcock and
+                                                                                      Wilcox)
+       24       B1 •Third Class • SI Units
+
+
+
+                         Forced circulation boilers can be divided into two general classes:
+
+                                 1. “Controlled circulation” or “recirculating” boilers
+
+                                 2. Once-through boilers
+
+                         The basic components of controlled circulation boiler are shown schematically in
+                         Fig. 18. Feedwater is brought into the boiler drum through an economizer
+                         section of the boiler. In the economizer the boiler feed-water is preheated to
+                         very close to the saturation temperature of the boiler water. Once in the boiler
+                         drum the water flows through the downcomers to the circulation pumps.
+
+                         The main feature of a Controlled Circulation Boiler is a (circulating) pump,
+                         which is used to provide circulation. Water from the steam drum flows through
+                         downcomers to the circulating pump. From here it is pumped to an inlet header
+                         and is distributed to the steam generating tubes. Orifices in the inlet header
+                         control the amount of water fed to each steam generating circuit.
+
+                         The steam/water mixture produced in the steam generating tubes is discharged
+                         into the steam drum. By means of separating equipment, the steam is removed
+                         from the mixture. The saturated steam then flows through a superheater section
+                         where its temperature is raised to the desired point. It then travels to the
+                         superheated steam outlet.
+
+FIGURE 18
+Controlled Circulation
+Steam Generator
+Schematic
+                                                    Chapter 1 • Watertube Boiler Designs        25
+
+
+Fig. 19 shows a controlled circulation steam generator with final steam
+conditions of 18 100 kPa and 541°C, and reheat steam temperature of 541oC.
+The unit is fired with six Raymond bowl mills (pulverizers) and tilting tangential
+burners to give superheat temperature control.
+The supply of water to the waterwalls begins with the steam drum. The water
+travels down through the downcomers to the boiler circulating pumps. The
+circulating pumps discharge into headers, which have flow distributing orifices.
+The water flows up through the waterwalls, and is collected in a series of headers,
+above the furnace roof. This steam and water mixture flows through connecting
+tubes to the steam drum. In the steam drum the water is separated from the
+steam. The steam is piped to the superheater.
+                                                                                      FIGURE 19
+                                                                                      Controlled Circulation
+                                                                                      Dual-Furnace Boiler
+                                                                                      (Alstom Power)
+      26      B1 •Third Class • SI Units
+
+
+
+
+                       OBJECTIVE 7
+                       Explain the purpose and design of a once-through boiler.
+
+
+
+
+                       ONCE THROUGH BOILERS
+
+                       Once-through boilers use forced circulation. The feedwater is forced through the
+                       circuits of the boiler and the change of state (water to steam) takes place in its
+                       course along the full length of the tube.
+                       The arrangement of a once through boiler is shown below in Fig.20. There are
+                       no drums. The feed water is heated and then evaporated and superheated in one
+                       passage through the unit. The feed pump supplies water to the economizer inlet
+                       and after passing through the economizer. The heated water flows to the furnace
+                       wall tubes, which are in the radiant zone.
+                       Approximately 85% of the water is evaporated in this section and then the
+                       steam/water mixture passes to the final evaporator section where it is completely
+                       converted to steam. This final evaporator section is located in a zone of lower
+                       flue gas temperature. The steam leaving the final evaporator section flows to a
+                       radiant superheater section and finally through a convection superheater section
+                       to the steam outlet.
+
+FIGURE 20
+Once Through Boiler
+Schematic
+                                                   Chapter 1 • Watertube Boiler Designs       27
+
+
+Fig. 21 shows a Babcock and Wilcox universal pressure boiler (once-through)
+designed for both pulverized coal and oil firing, steam conditions are 16 500 kPa
+at 538°C with one reheat to 538°C. The capacity of the unit is 1 197 000 kg/h. at
+which the maximum capability of the unit approaches 400 MW. The single
+furnace is approximately 15 metres wide with firing through both front and rear
+walls. This once-through design steam generator requires no steam drum or
+circulating pumps.
+
+                                                                                    FIGURE 21
+                                                                                    B & W Universal
+                                                                                    Pressure (Once
+                                                                                    Through) Boiler
+                                                                                    (Courtesy of Babcock
+                                                                                    and Wilcox)
+

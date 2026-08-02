@@ -1,0 +1,700 @@
+                                                                        4th Class • Part B1
+
+                                                          CHAPTER 74
+
+
+                  Pump Operation & Maintenance
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the major considerations and procedures for pump operation and maintenance.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the construction and function of pump wearing rings.
+
+    2. Discuss pump shaft sealing and describe the process that is followed when replacing
+       compression type packing.
+
+    3. Describe the standard types of mechanical seals.
+
+    4. Describe pump bearing and shaft alignment equipment and procedures.
+
+    5. Describe pump start-up and priming procedures.
+
+    6. Apply pump troubleshooting steps.
+
+
+
+
+                                                                                              111
+                                                      Unit 17 • Chapter 74 • Pump Operation & Maintenance
+112
+
+
+      INTRODUCTION
+      This chapter discusses the operation of the various types of pumps found in use in power and heating plants
+      and explains the various maintenance procedures performed on these pumps.
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 17 • Chapter 74 • Pump Operation & Maintenance                                                                 113
+
+
+
+  O BJECTIVE 1
+    Describe the construction and function of pump wearing rings.
+
+
+
+
+WEARING RINGS
+In order to prevent leakage between the hub of the rotating impeller and the stationary parts of the pump,
+wearing rings are used. These rings are installed on the impeller, or the casing, or both. They reduce the
+clearance between the rotating impeller and the stationary casing to a very small amount. The smaller the
+clearance, the smaller the amount of water leaking from the discharge side of the pump to the suction side
+and the higher the pump eﬃciency will be. The rings also prevent wear of the impeller and casing (hence
+their name). When the wearing rings themselves wear, they are easily and cheaply replaced.
+The preferred materials for wearing rings are bronze and cast iron because they tend to wear in a smooth
+manner.
+Figure 1(a) illustrates the clearance space between the pump casing and impeller of a low cost pump without
+wearing rings. When wear enlarges the clearance to the point that the pump eﬃciency drops oﬀ drastically,
+both casing and impeller have to be replaced. Figure 1(b) shows a single flat wearing ring threaded on the
+eye of the impeller, while in Figure 1(c) a wearing ring is fitted onto a ridge on the casing. Both rings form a
+flat sealing joint similar to Figure 1(a), but the wearing ring can be readily renewed to restore the original
+clearance. Figure 1(d) shows the arrangement with renewable wearing rings for the casing as well as the
+impeller.
+Figure 1        Impeller and Casing Wearing Rings
+
+
+
+
+Wearing rings are installed on the hub of the impeller either by threading or shrinking. Casing wearing rings
+consist of either a continuous ring or two half rings which are pressed into place. The continuous ring is used
+with vertically split casings, while horizontally split casings are equipped with wearing rings consisting of two
+halves. Split rings can be fitted onto a ridge or into a groove in the casing which will prevent any axial move-
+ment should the rings work loose.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                        Unit 17 • Chapter 74 • Pump Operation & Maintenance
+114
+
+
+
+        O BJECTIVE 2
+          Discuss pump shaft sealing and describe the process that is followed when replacing
+          compression type packing.
+
+
+
+      PUMP SHAFT SEALING
+      In order to reduce leakage around the pump shaft where it passes through the casing, the following two
+      means of sealing are presently available:
+          1. Compression or jam type packing
+          2. Mechanical seals
+
+      Compression Type Packing
+      Rings of packing, made of a soft, pliable yet durable material, are placed in the stuﬃng box through which
+      the shaft leaves the housing. The packing bears against the pump shaft and the stuﬃng box walls thus reduc-
+      ing leakage around the shaft.
+      Packing is made from a wide variety of materials, including: asbestos, nylon, flax, Teflon, lead, copper and
+      aluminum. Frequently a lubricating material, called the saturant, such as graphite or grease, is incorporated
+      into the packing material.
+      Figure 2 shows the basic construction of a stuﬃng box that holds five rings of packing. The gland, also called
+      a follower, holds the rings in place and can be adjusted to put pressure on the packing by tightening the
+      adjusting nuts.
+
+      Figure 2          Stuffing Box and Packing
+
+
+
+
+      The sealing of the rotating pump shaft by means of packing is no easy matter. As long as the shaft is perfectly
+      round, has a smooth finish and is running dead true, no great diﬃculty will be encountered. But shafts usu-
+      ally run out a few micrometres due to clearance in the bearings. Grooves on the shaft make sealing a really
+      tough job regardless of the quality of the packing.
+      Packing in the stuﬃng boxes of a centrifugal pump is not designed to stop leakage entirely. It should only
+      throttle the fluid. The reason for this throttling is that the packing acts as a bearing and must be lubricated
+      as such. Lubrication comes from slight leakage of fluid from the pump or, in an emergency, from a lubricant
+      in the packing. It is sometimes necessary to provide lubricant from an outside source.
+      It is vitally important that the operator has a good understanding of the basic principle of the sealing action
+      of jam packing. If this principle is not fully understood, wasted packing, scored shafts, excessive down-time
+      and expensive repair may result.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 17 • Chapter 74 • Pump Operation & Maintenance                                                                     115
+
+
+Consider the following scenario. Figure 3(a), shows a ring of new packing before the gland has been tight-
+ened. When saturant is lost, the packing shrinks away from the shaft since its volume is reduced. This shrink-
+ing, of course, increases the fluid leakage along the shaft. Should the operator now tighten the gland so that
+all fluid flow stops, no fluid lubrication will be available (Figure 3(b)) and the shaft and packing will heat up
+through friction. This heating will cause the lubricant in the packing to go to work. The high temperature
+developed by the friction starts to melt the lubricant out of the packing which then lubricates the shaft to
+eliminate this emergency. Because this lubricant leaves the packing, the space taken by the packing is re-
+duced and the liquid from the casing will start flowing again, supplying the needed lubrication and carrying
+away the heat (Figure 3(c)).
+ Figure 3            Gland Packing
+
+
+
+
+The emergency is now over, but here is where trouble may start. A slight leakage is needed to lubricate shaft
+and packing, but should the operator tighten the gland again in the mistaken idea that the packing should be
+leakproof, the same procedure described above will take place again. However, packing only contains a lim-
+ited amount of lubricant and tightening up can only be repeated a limited number of times before the point
+will be reached where all saturant has left the packing and its volume cannot be reduced any further.
+When the gland is tightened again to stop leakage, the excessive heat caused by the friction will burn up the
+packing and score the shaft (Figure 3(d).) A full understanding of this simple principle will stop the operator
+from over-tightening the gland and help him to get the maximum service expected from the packing.
+Often the pressure inside the pump at the stuﬃng box is below atmospheric pressure and, instead of water
+leaking out through the packing, the tendency is for air to leak in. When this is the case, the stuﬃng box is
+provided with a sealing water connection and a lantern ring as shown in Figure 4.
+
+ Figure 4          Stuffing Box with Lantern Ring
+
+
+
+
+The lantern ring (also called the seal cage) is a metal ring having radial holes; it serves to distribute the sealing
+water to the packing. The sealing water not only helps to prevent air leakage, but also cools and lubricates
+the packing. This water is usually supplied from a higher pressure section of the pump. In cases where the
+pump is pumping water containing sand, grit or other abrasives, clean sealing water may be supplied from
+a separate source.
+
+
+
+
+                                             Fourth Class • Part B1
+                                                        Unit 17 • Chapter 74 • Pump Operation & Maintenance
+116
+
+
+      Replacing Pump Packing
+      Pump packing must be replaced periodically due to its deterioration from being compressed and its loss of
+      saturant. How often this job needs to be done will depend upon the operating conditions of the pump, the
+      quality of the packing used and the care with which the packing was installed and adjusted. The frequency of
+      replacement of the packing may vary between a matter of months in the case of severe operating conditions,
+      to several years under more moderate conditions.
+      The recommended steps for replacing packing are as follows:
+          1. Take out a work permit and notify all workers related to the pump’s operation, that it will be locked
+             and tagged out.
+          2. Shut down, isolate and drain pump. Make sure the pump motor switch is locked open or the fuses
+             are removed; then tag the switch with a “Do Not Operate” warning tag.
+          3. Remove gland adjusting nuts and slide gland away from the stuﬃng box. Then remove all the old
+             packing using some type of packing puller or hook (Figure 5). Make sure the stuﬃng box is thor-
+             oughly clean and free from any small pieces of old packing. Check that the sealing water connection
+             to stuﬃng box is clear.
+
+               Figure 5         Removing Packing
+
+
+
+
+          4. Check the conditions of the shaft or the shaft sleeve if a sleeve is installed over the shaft. If the
+             surface is grooved or scored, then it should be replaced, as any rough surface will damage the pack-
+             ing.
+          5. To determine the correct size (thickness) of packing to use, measure the bore of the stuﬃng box,
+             subtract the diameter of the pump shaft and divide the diﬀerence by two.
+              Example:
+              The stuﬃng box bore on a pump is 76.2mm and the shaft diameter is 57.2mm. What size packing
+              should be used?
+
+              Solution:
+              Diﬀerence between stuﬃng box bore and shaft diameter:
+                    76.2 mm – 57.2 mm = 19 mm
+              Packing size (thickness) = 19 mm/2 = 9.5 mm (Ans.)
+          6. Wrap a coil of the correct size packing around a rod (same diameter as shaft and held in a vice) and
+             cut through each turn as shown in Figure 6. If the packing is slightly too large, never flatten it with a
+             hammer. Place each turn on a clean surface and roll it out with a piece of pipe.
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 17 • Chapter 74 • Pump Operation & Maintenance                                                                117
+
+
+Figure 6         Cutting Packing Rings
+
+
+
+
+    7. Install the packing rings one at a time after putting a light coating of oil or grease on the inner diam-
+       eter of each ring. Slide each ring sideways over the shaft as shown in Figure 7 to prevent breaking of
+       the ring.
+
+Figure 7        Sliding Rings onto Shaft
+
+
+
+
+    8. Tamp the rings into place one at a time using a split wooden bushing, or metal ring, to push each ring
+       into the stuﬃng box. Make sure the ring joints are staggered and the lantern ring lines up properly
+       with the sealing water inlet. See Figure 8.
+
+
+    9. Put packing follower in place and compress the packing slightly by tightening the gland nuts. Then
+       loosen oﬀ to just finger tight to allow for packing expansion. In the case of small pumps, the shaft
+       should turn freely by hand.
+
+
+    10. The packing should be allowed to leak freely when the pump is first started. After about twenty
+        minutes of running, the follower should be gradually tightened until only the necessary operating
+        leakage is apparent.
+The above method for installing packing is essentially the same for centrifugal, rotary and reciprocating
+pumps.
+Figure 8          Lantern Rings
+
+
+
+
+                     (a)                                                      (b)
+
+
+                                           Fourth Class • Part B1
+                                                          Unit 17 • Chapter 74 • Pump Operation & Maintenance
+118
+
+
+
+        O BJECTIVE 3
+          Describe the standard types of mechanical seals.
+
+
+
+
+      MECHANICAL SEALS
+      Instead of employing a stuﬃng box with packing, many pumps use mechanical seals to prevent leakage along
+      the shaft. Mechanical seals have the following advantages over packing.
+           • They require much less maintenance.
+           • They do not produce wear of shafts or shaft sleeves as do packing rings.
+           • They reduce leakage to a minimum.
+           • They can be designed to work under very high temperatures and pressures.
+      On the other hand, mechanical seals have a greater initial cost and, when they fail, the pump must be taken
+      out of service for a longer period to replace the seal than would be necessary with the simple stuﬃng box
+      and packing method.
+      All types of mechanical seals feature two flat sealing faces perpendicular to the pump shaft. One is called the
+      sealing ring; it is held in position by a spring. The other, in contact with the sealing ring, is called the mating
+      ring.
+      Mechanical seals may be divided into two general types: the rotating seal and the stationary seal.
+
+      Rotating Mechanical Seal
+      In the rotating seal, sketched in Figure 9, the sealing ring and spring are held in place by a shell fastened to
+      the pump shaft with a set screw. Therefore the sealing ring will turn with the shaft. The mating ring, however,
+      is held stationary within the pump casing.
+      Figure 9           Rotating Seal
+
+
+
+
+      As the pump shaft turns, the rotating sealing ring is forced against the mating ring, consequently preventing
+      leakage between the faces. “O” ring type gaskets prevent leakage between the casing and the mating ring
+      and between the shaft and the sealing ring.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 17 • Chapter 74 • Pump Operation & Maintenance                                                               119
+
+
+Stationary Mechanical Seal
+In this type of seal, sketched in Figure 10, the sealing ring assembly is held stationary within the pump hous-
+ing. The mating ring is fastened rigidly to the shaft, usually against a shoulder or collar. As the pump shaft
+turns, so does the mating ring. The stationary sealing ring bears against the rotating mating ring and leakage
+between the two faces is prevented. “O” ring gaskets are used to stop leakage between the shaft and mating
+ring and between the sealing ring and housing.
+Figure 10         Stationary Seal
+
+
+
+
+Sealing Ring Materials
+The materials chosen for the sealing and mating rings vary depending upon such things as: the type of liquid
+being pumped, its temperature, its pressure, pump speed and seal design. Materials frequently used by vari-
+ous seal manufacturers are bronze, carbon graphite, ceramics, stellite and tungsten carbide.
+
+Care of Mechanical Seals
+It is extremely important that the seals never run in a dry condition; otherwise, the faces will become over-
+heated, grooved and scored. The following precautions should therefore be followed:
+     • Never run the pump in a dry condition, even for a few minutes.
+     • Vent any air present from the seal housing before start up.
+     • Make sure an adequate flow of quenching or cooling liquid is flowing to the seal.
+A squealing sound is an indication of a dry seal, but this sound is not always present if the seal runs dry.
+A leaking seal may be caused by the following:
+     • Seal faces scored or grooved.
+     • Seal housing bolts too tight causing distortion of rings.
+     • “O” ring gaskets cut or nicked during installation.
+     • Misalignment of piping causing distortion of pump parts.
+     • Excessive pump shaft vibration.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                         Unit 17 • Chapter 74 • Pump Operation & Maintenance
+120
+
+
+
+        O BJECTIVE 4
+          Describe pump bearing and shaft alignment equipment and procedures.
+
+
+
+
+      PUMP BEARINGS
+      The only moving parts of a centrifugal pump are the impeller and the shaft on which it is mounted. The shaft
+      is held in place and supported by its bearings which allow it to rotate with a minimum of friction. Pump bear-
+      ings can be divided into the following two general classes:
+          1. Bushings, or sleeve bearings, that carry a load by sliding.
+          2. Ball, or roller, bearings that carry a load on rolling or tumbling elements with little sliding involved.
+
+
+      PUMP ALIGNMENT                         FLEXIBLE COUPLINGS
+      The majority of centrifugal pumps used for various purposes in commercial buildings are driven by electric
+      motors. Nearly all these motors drive the pumps directly which means that pump and motor shafts are
+      coupled together so that the pump operates at the same speed as the motor. Direct drive requires the
+      pump and motor to be lined up in such a way that the centre line of both shafts are exactly in line, a perfect
+      alignment. If perfect alignment could be achieved and maintained during operation, the shafts could be con-
+      nected together by a rigid coupling. Unfortunately, in reality, perfect alignment is very diﬃcult to obtain and
+      practically impossible to maintain.
+      Two forms of shaft misalignment are illustrated in Figures 11(a)(b). Figure 11(a) shows angular misalignment.
+      The motor and pump shaft are in line looking down from the top, but, looking from the side, the center lines
+      are at an angle (the angle is exaggerated for the sake of clarity.
+      Figure 11(a)      Angular Misalignment
+
+
+
+
+      Figure 11(b) shows axial or oﬀset misalignment. The shafts are parallel, but their axes are beside each other.
+      Angular and oﬀset misalignments can also appear in combination with each other.
+
+      Figure 11(b)      Axial Misalignment
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 17 • Chapter 74 • Pump Operation & Maintenance                                                                121
+
+
+Misalignments of shafts connected by rigid couplings cause overheating and excessive wear of the bearings,
+increased power consumption, severe bending stresses in the shafts that may lead to shaft failure, vibrations
+and noise.
+The causes of misalignment are various. Poor installation or assembly is one of the main problems causing
+unsatisfactory service. Bearing wear, thermal expansion and flexing of shafts can cause misalignment during
+operation even though the original installation was correct.
+To protect the machinery against any of the dire results of misalignment, a flexible coupling is used to con-
+nect the pump and motor. This coupling should not be considered a cure-all for misalignment due to poor
+workmanship. Proper alignment is still vitally important, but a flexible coupling is used as a corrective means
+for the unavoidable misalignment that may develop during operation.
+Most flexible couplings allow a limited amount of angular, as well as oﬀset, misalignment. They dampen
+vibration and allow a certain amount of end float of the shafts.
+Figure 12 shows a few of the many diﬀerent types of flexible couplings available on the market.
+Figure 12             Flexible Couplings
+
+
+
+
+Figure 12(a) shows a jaw type coupling with a non-metallic spider-like insert with four, six or eight arms. This
+insert may be of synthetic rubber, laminated leather or bakelite.
+In Figure 12(b) demonstrates the triangular coupling members fit into the ends of a rubber-lined metal
+sleeve.
+In Figure 12(c) indicates the coupling flanges are fitted with pins that fit into the holes of the leather disk
+which becomes the yielding member.
+In Figure 12(d) demonstrates the fork-like coupling flanges are connected by springs.
+It was mentioned previously that proper alignment of pump and motor drive is necessary even when a
+flexible coupling is used. Serious misalignment of equipment connected by a flexible coupling may not only
+damage the coupling, but also result in vibration, noise and damage to bearings.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                       Unit 17 • Chapter 74 • Pump Operation & Maintenance
+122
+
+      For couplings with hubs or flanges of the same diameter and with suitable machined faces, a straight edge
+      can be used to check oﬀset or axial alignment (Figure 13(a)). The measurement is taken along the top and
+      side of the flanges. To check the angular alignment, a tapered feeler gauge is used (Figure 13(b)). When the
+      faces of the flanges are exactly parallel, the measurement at each 90° of the circumference should be the
+      same. Raise or lower the pump or motor, as necessary, during alignment by inserting shims under the feet of
+      either unit. Make sure to check the alignment again after the adjustments are made.
+
+      Figure 13        Checking Alignment
+
+
+
+
+      The use of straight edge and tapered feelers for alignment will give fairly accurate results; however, this
+      method cannot be used for all types of couplings. A more accurate method of alignment suitable for all types
+      of couplings uses a dial indicator that measures in micrometres. Figure 14 shows how this indicator is used
+      to measure oﬀset and angular misalignment. The coupling halves should be marked and a piece of rubber
+      should be placed between them at the center to hold them apart. Set the dial at 0 at the top. Rotate the two
+      halves together and take readings at each 90° angle. If the alignment is out, the amount of misalignment is
+      indicated by the gauge and adjustments can be made accordingly.
+
+      Figure 14        Dial Indicator
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 17 • Chapter 74 • Pump Operation & Maintenance                                                              123
+
+
+
+  O BJECTIVE 5
+    Describe pump start-up and priming procedures.
+
+
+
+
+CENTRIFUGAL PUMP PRIMING                                 STARTING
+The term priming, used in connection with pumps, simply means filling the pump casing and suction line with
+whatever liquid is being pumped.
+Before starting a centrifugal pump, it must be primed, otherwise the impeller will simply churn air and not
+produce any suction. In addition, the wearing rings will have no liquid to lubricate them and they may seize.
+Also, as mentioned previously, dry running will damage mechanical seals and packing.
+
+
+METHODS OF PRIMING
+In the case where the pump is below the source of supply, as in Figure 15, the pump is primed in the follow-
+ing manner.
+Figure 15         Flooded Suction Method
+
+
+
+
+Close the discharge valve and open the suction valve. Then open the air vent valves to allow the air in the
+pump casing to escape. When water flows from the vents, they can be closed. The pump is now in a primed
+condition ready for starting.
+When the pump is located above the source of supply (pump has a suction lift), various methods of priming
+can be used In each method, the pump suction line is equipped with a foot valve which is a flap type check
+valve which allows water to enter the suction line, but prevents the water from flowing back out of the suc-
+tion line.
+In Figure 16(a), the priming water comes from an external source. To prime the pump, the discharge valve
+is closed and the external supply valve is opened, as are the vent valves. The water flows into the pump and
+then into the suction line where it is prevented from escaping by the foot valve. The water fills the suction
+line and then the pump casing. When water flows from the vent valves, they and the external supply valve
+are closed. The pump is ready for starting.In Figure 16(b) the pump is primed by water supplied from the
+pump discharge line. The discharge valve is shut and the priming valve and the air vents are opened. Water
+from the discharge line fills the pump casing and the suction line. When water issues from the vents, the vent
+valves and the priming valve are closed. The pump is ready for starting.
+
+
+                                          Fourth Class • Part B1
+                                                         Unit 17 • Chapter 74 • Pump Operation & Maintenance
+124
+
+
+      Figure 16          Priming Methods
+
+
+
+
+                  (a) External Water Source                     (a) Internal Water Source
+
+      In Figure 17, a separate hand-operated priming pump is used. The main pump discharge valve is shut and the
+      priming pump valve is opened. The priming pump is operated; it exhausts air from the main pump casing and
+      suction line causing water to fill them. When water issues from the main pump vent, then the priming pump
+      valve is shut. The main pump is ready for starting.
+
+      Figure 17         Suction Lift Methods
+
+
+
+
+      Installation
+      Proper placement of pump and driver on their foundation, alignment and installation of the connecting
+      piping are usually the responsibility of the contractor. However, it is advisable that the operator familiarizes
+      themselves familiar with these procedures. In many new plants, troubles develop after a short period of
+      operation due to improper installation.
+      The best way to become familiar with the proper installation procedures for any particular type of equipment
+      is by studying the instruction manual supplied by the manufacturer.
+
+      Initial Start
+      Starting a centrifugal pump for the first time can be a troublesome experience unless a thorough check of
+      the unit is made during and after installation. More trouble develops during initial starting of a pump than
+      at almost any other time. Factors that should be considered before starting the pump are pipe cleanliness,
+      pump alignment, rotation and bearings.
+
+
+                                                 Fourth Class • Part B1
+Unit 17 • Chapter 74 • Pump Operation & Maintenance                                                            125
+
+
+Pipe Cleanliness
+Many single-stage pumps have close-clearance running parts that must be protected from abrasive particles
+often found in new piping systems. To prevent the larger particles from reaching the pump, install a flat or
+conical strainer made of 16 mm mesh screen backed with 63 mm mesh screen in the suction line as close as
+possible to the pump suction nozzle.
+When starting the pump for the first time, watch the suction pressure gauge. A drop in suction pressure
+indicates the screen is clogging. Stop the pump, remove the screens, clean and re-install them. It may be
+necessary to clean the screens several times during the first few days of operation. They can be removed
+permanently when no more clogging occurs.
+
+Pump Alignment
+The pump and its driver, usually an electric motor in small and medium sized heating and cooling systems,
+should be aligned before the pump is put into operation for the first time. Then, after the pump has run a
+short while and motor and pump have assumed their normal operating temperatures, the alignment should
+be rechecked. The change in temperature may have changed the alignment. Make sure the connected piping
+is properly supported; the pump should never support the weight of the connected piping. Turn the pump
+over by hand. It should turn freely, without binding, scraping or making any noise. Inspect pump footings to
+see that any devices for expansion of the casing are free and in good working condition.
+
+Rotation
+Always check the driver and pump rotation. Touch the starter button just long enough to make the motor
+turn a few revolutions. The pump shaft should turn in the direction of the arrow on the casing.
+
+Bearings
+Before any pump is started, its bearings must be carefully inspected, cleaned and lubricated. With oil lu-
+bricated sleeve bearings, remove the cap, linings and drain plug. Flush the housing with solvent. Wash the
+bearing parts thoroughly and reassemble them in the housing. Flush the bearing and housing with lubricat-
+ing oil. Replace the drain plug, caps and other parts and fill the bearing as directed by the manufacturer.
+Grease-lubricated ball, roller and needle bearings are usually packed with grease at the factory. Therefore,
+no lubrication may be necessary before starting the pump, but it is advisable to check the condition of the
+grease by removing the bearing housing cover.
+
+Starting the Pump
+To start a centrifugal pump in good operating condition, the following sequence can be followed:
+    1. Commission the cooling-water system for pump bearings, stuﬃng boxes and mechanical seals if
+       these parts are liquid cooled.
+    2. Check the oil level in the bearing housing if pump is equipped for oil lubrication.
+    3. Open the suction valve and close or open the discharge valve depending on the priming procedure
+       to be followed.
+    4. Close all drains in the casing, suction and discharge piping.
+    5. Make sure the pump is properly primed.
+    6. Start the pump and bring it up to speed.
+    7. If the pump is started with a closed discharge valve, open this valve slowly.
+    8. Check leakage from the stuﬃng boxes.
+    9. Adjust the sealing-liquid flow to ensure packing lubrication.
+    10. Check that the oil rings on sleeve bearings are turning freely.
+    11. Check the suction and discharge pressures.
+    12. Monitor the pump bearings for overheating.
+
+
+
+
+                                          Fourth Class • Part B1
+                                              Unit 17 • Chapter 74 • Pump Operation & Maintenance
+126
+
+
+
+      O BJECTIVE 6
+      Apply pump troubleshooting steps.
+
+
+
+
+                              TROUBLESHOOTING GUIDE
+                                CENTRIFUGAL PUMPS
+            COMPLAINT                                    POSSIBLE CAUSES
+                                  Lack of prime
+                                  Speed of pump driver too low
+
+              No Liquid           Discharge head too high
+              Delivered           Suction lift too high
+                                  Impeller plugged
+                                  Wrong direction of rotation
+                                  Plugged suction strainer
+                                  Causes under “No liquid delivered”
+                                  Air leaks in suction line and stuffing boxes
+                                  Suction head too low
+             Not Enough           Worn wearing rings
+           Liquid Delivered       Damaged impeller
+                                  Undersized foot valve
+                                  Oil viscosity too high
+                                  Worn gaskets
+                                  Speed too low
+                                  Worn wearing rings
+                                  Damaged impeller
+           Pump Discharge         Worn packing
+            Pressure Low          Gas or air in liquid
+                                  Pump water passages obstructed
+                                  Impeller undersized
+                                  Wrong direction of rotation
+                                  Incomplete priming
+                                  Suction lift too high
+                                  Air leaks in suction pipe or packing glands
+
+          Pump Loses Prime        Gas or air in liquid
+            After Starting        Suction line not filled completely
+                                  Inlet not completely submerged
+                                  Suction head too low
+                                  Plugged seal-liquid piping
+                                  Lantern ring in stuffing box out of place
+                                                                                 (continued...)
+
+
+
+
+                                     Fourth Class • Part B1
+Unit 17 • Chapter 74 • Pump Operation & Maintenance                                       127
+
+
+                            TROUBLESHOOTING GUIDE
+                              CENTRIFUGAL PUMPS
+          COMPLAINT                                     POSSIBLE CAUSES
+                                 Discharge head too low resulting in excessive capacity
+                                 Wrong liquid, viscosity too high
+                                 Speed too high
+                                 Wrong direction of rotation
+        Pump Overloads           Packing too tight
+            Driver
+                                 Distorted casing
+                                 Bent shaft
+                                 Mechanical failures
+                                 Misalignment
+                                 Mismatch of driver size to pump size
+                                 Packing too tight
+                                 Insufficient packing lubricant
+          Stuffing Box           Wrong grade of packing
+           Overheats             Insufficient seal lubricant
+                                 Incorrect installation of packing
+                                 Gas or air in liquid
+                                 Insufficient suction head
+                                 Pump misalignment
+           Excessive
+                                 Worn or loose bearings
+           Vibration
+                                 Unbalanced rotors (plugged or damaged)
+                                 Bent shaft
+                                 Non-rigid foundation
+                                 Oil level too low
+                                 Poor or wrong grade of oil
+                                 Dirt in bearings or oil
+                                 Moisture in oil
+            Bearings             Clogged or scaled cooler
+            Overheat             Insufficient cooling water
+                                 Bearings too tight
+                                 Too much grease in bearings
+                                 Misalignment
+                                 Oil seals fitted too closely
+                                 Misalignment
+                                 Bent shaft
+                                 Vibration
+                                 Excessive thrust due to mechanical failure
+         Bearings Wear
+                                 Lack of lubrication
+            Rapidly
+                                 Wrong bearings
+                                 Dirt in bearings
+                                 Moisture in oil
+                                 Excessive cooling of bearings
+
+
+
+                                    Fourth Class • Part B1
+

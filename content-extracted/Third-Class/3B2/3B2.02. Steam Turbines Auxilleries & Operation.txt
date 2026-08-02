@@ -1,0 +1,1105 @@
+Part B2                             CHAPTER 2
+
+             Steam Turbine
+    Auxiliaries & Operation
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Describe typical lube oil systems for small and large steam turbines.
+
+       2. Explain the purpose and describe the design and operation of barring gear
+          and jacking oil systems on a large turbine.
+
+       3. Describe a condensing turbine circuit and explain typical operating
+          parameters.
+
+       4. Explain and state the applications, where applicable, of the following governor
+          types: speed-sensitive, pressure-sensitive, nozzle, throttle, and bypass.
+          Explain governor droop and isochronous control.
+
+       5. Explain the operation and the major components of the three main speed-
+          sensitive governor systems: mechanical, mechanical-hydraulic, and
+          electronic-hydraulic.
+
+       6. Explain the operation and describe the components of typical mechanical and
+          electronic overspeed trip systems.
+
+       7. Explain the sequence followed for the cold start-up and the shutdown of a
+          non-condensing steam turbine.
+
+       8. Explain the sequence followed for the cold start-up and the shutdown of a
+          condensing and extracting steam turbine.
+
+
+
+
+                                                                          41
+                                         Chapter 2 • Steam Turbine Auxiliaries & Operation   43
+
+
+
+
+ OBJECTIVE 1
+Describe typical lube oil systems for small and large steam turbines.
+
+
+
+
+LUBE OIL SYSTEMS
+
+
+Turbines are the prime movers upon which the operation of a whole plant may
+depend and they must be provided with lubricating systems, which will ensure a
+reliable supply of lubrication oil to all parts in motion. The size of the turbine is
+the main criterion in deciding whether the lubricating system shall be of a simple
+or complex design. Small turbines of less than 150 kW, used to drive auxiliary
+equipment, are normally provided with ring-oiled bearings. The other moving
+parts are usually lubricated by hand.
+Moderate-sized turbines, particularly if driving through a reduction gear, may
+have both ring-oiled bearing and a circulating system. These oil systems not only
+supply oil in the form of a spray to the gears but also supply oil to the bearings
+of the gear set and the turbine.
+Large turbines have oil-circulating systems, which supply oil not only to the
+turbine bearings but also to the governor mechanisms, the hydraulically operated
+steam throttle valves and the bearings of the driven generators.
+The arrangement, shown in Fig. 1, represents a typical lube oil system. Oil is
+drawn from a reservoir and delivered at full pump discharge pressure, 350 kPa to
+500 kPa, to a header, which supplies oil to the governing and control
+mechanisms. Oil from this header, after being reduced in pressure to between 55
+to 103 kPa, flows through the oil cooler to another header, which supplies oil to
+all the bearings and other parts requiring lubrication. The oil, returning from the
+bearing and governor mechanism, drains back into the reservoir.
+Fig. 2 is a schematic diagram of a typical lubricating oil system for a turbine
+generator. The oil tank has a capacity of 4542 to 9084 litres, or more, depending
+on the size of the unit. The oil pumps take suction from the oil tank through
+strainers and discharge the oil at high pressure, 552 to 827 kPa. From here, the
+oil flows in two different directions:
+        •   To the power oil and governor relay oil systems
+        •   To the oil coolers and then to the turbine generator bearings
+       44       B2 • Third Class • SI Units
+
+
+
+                          Power oil, acting in servomotors, opens the emergency stop valves and
+                          governing valves by hydraulic pressure. Governor relay oil acts as a sensitive
+                          regulating medium. The power oil and the governor relay oil have to be at high
+                          pressure.
+                          Oil, used for lubrication, is at a lower pressure, typically in the 69 kPa to 138 kPa
+                          range. Therefore, before the oil passes to the coolers, it flows through a
+                          pressure-reducing valve. If the turbine has been operating for a length of time,
+                          the oil from the oil tank will be quite warm. Therefore, the oil will need cooling,
+                          in the oil coolers, before it flows through the bearings. Typical outlet
+                          temperatures, from the coolers, are in the 43° – 49°C range.
+                          Inside the bearings, the oil acts as a lubricant between moving surfaces, and also
+                          acts as a coolant for the bearings. From the bearings, the oil drains into a return
+                          header, which leads back into the oil tank. A thermometer is placed in each
+                          return line from the bearings to indicate bearing temperature.
+FIGURE 1
+Turbine Lubricating Oil
+System
+Chapter 2 • Steam Turbine Auxiliaries & Operation       45
+
+
+
+                                             FIGURE 2
+                                             Typical Lubricating Oil
+                                             System
+46   B2 • Third Class • SI Units
+
+
+
+
+               OBJECTIVE 2
+              Explain the purpose and describe the design and operation of
+              barring gear and jacking oil systems on a large turbine.
+
+
+
+
+                 BARRING GEARS
+
+
+              When a turbine is left cold and at a standstill, the weight of the rotor will tend to
+              cause the rotor to sag slightly. This is called bowing. If left at a standstill while
+              the turbine is still hot, the lower half of the rotor will cool faster than the upper
+              half and the rotor will bend upwards. This is called hogging. In both cases, the
+              turbine would be difficult, if not impossible, to start up. To overcome this
+              problem, the manufacturer supplies large turbines with a turning or barring gear
+              consisting of an electric motor, which, through several sets of reducing gears,
+              turns the turbine shaft at low speed. The normal speed of a turbine on barring
+              gear is between 20 to 40 r/min.
+
+              Before a cold turbine is started up, it should be on the barring gear for
+              approximately three hours. When a turbine is shut down, it should be barring
+              for the next 24 hours. If a hydrogen cooled generator is involved, the turbine
+              should be kept on barring gear to prevent excessive loss of hydrogen. In the
+              turning gear illustrated in Fig. 3, a belt-drive and a worm and wheel reduce the
+              motor speed. The disengaging gear wheel is carried on a yoke, which is slung
+              from the worm shaft. An oil-operated piston is arranged to rotate the yoke
+              about the worm shaft and so engage or disengage the turning gear from the
+              turbine shaft.
+                                       Chapter 2 • Steam Turbine Auxiliaries & Operation        47
+
+
+
+                                                                                     FIGURE 3
+                                                                                     Turning Gear
+
+
+
+
+The distance between the bearings of large turbines is considerable and when
+operating at temperatures above 400°C, it becomes necessary to keep the shaft
+turning after shut down to make sure that uniform cooling takes place
+throughout the turbine. The location of the under slung barring or turning gear
+is shown in Fig. 4. This view of a tandem double-flow turbine is being
+assembled for factory testing. Positioning of the barring gear at the side of the
+bearing enables the pinion to engage the shaft, below the turbine centerline. This
+diagram also illustrates a side-mounted barring gear and vertical driving motor
+and their location in relation to the turbine shaft and control console.
+       48        B2 • Third Class • SI Units
+
+
+
+FIGURE 4
+Illustrations of Barring
+(Turning) Gear
+
+
+
+
+                           Fig. 5 shows the installation of the barring or turning gear in a LP (Low Pressure)
+                           end of a turbine.
+
+FIGURE 5
+Barring Gear
+                                        Chapter 2 • Steam Turbine Auxiliaries & Operation   49
+
+
+
+JACKING OIL SYSTEMS
+
+
+Large turbines with heavy rotors are generally equipped with a jacking oil pump
+supplying the lower part of the bearings with oil, at approximately 10 000 kPa,
+thereby lifting the shaft and supplying lubricating oil. This oil pressure lifts or
+jacks the shaft a few millimeters, so that there will be no metal to metal contact
+during the initial start-up of the turning gear operation and also to reduce the
+starting load on the electric motor. The jacking oil is applied before start up of
+the barring gear and for operating the turbine at slow speed. The jacking oil
+pump is shut down at a turbine speed of 50 to 60 r/min.
+      50      B2 • Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 3
+                        Describe a condensing turbine circuit and explain typical operating
+                        parameters.
+
+
+
+
+                        CONDENSING TURBINE CIRCUITS
+
+
+                       There are two general classes into which all turbines fall:
+
+                               •   Condensing units, which exhaust at pressures below atmosphere
+                               •   Non-condensing units, which exhaust at or above atmosphere
+
+                       Fig. 6 shows a simple steam power plant in diagrammatic form. Heat, released in
+                       the boiler furnace, is transformed through the medium of steam produced in the
+                       boiler, into mechanical work, at the turbine shaft.
+FIGURE 6
+Simple Steam Power
+Plant
+
+
+
+
+                       Fig. 7 shows a similar cycle, but using a nuclear reactor as the heat source. A
+                       nuclear plant uses heat in a similar manner to do work in a prime mover, but in
+                       this case, the heat is produced from the reaction of a nuclear fuel. The heat
+                       produced is transferred to the heat exchanger by a circulating coolant. The
+                       working fluid in the cycle is steam flowing through the turbine, in the same
+                       manner as in Fig. 6.
+                                       Chapter 2 • Steam Turbine Auxiliaries & Operation       51
+
+
+
+                                                                                    FIGURE 7
+                                                                                    Simple Nuclear Steam
+                                                                                    Power Plant
+
+
+
+
+Fig. 8 shows a condensing steam turbine circuit, in more detail. The prime
+purpose of the steam in any power plant is to supply the turbine with heat
+energy, which can be transformed into mechanical power. However, there are
+several auxiliary pieces of equipment, such as feedwater heaters, evaporators and
+deaerators that depend upon the steam supply, which are essential to efficient
+and economic turbine operation.
+
+The main steam from the boiler expands in the HP (High Pressure) turbine, does
+work, and is then piped back to the reheater section, in the boiler. The steam
+from the reheater section then expands in the LP (Low Pressure) turbine, also
+doing work. The exhaust steam from the LP turbine passes to the surface
+condenser where the water from the circulating water pump removes the latent
+heat from the steam and condenses it into water.
+
+The condensate, from the condenser hotwell, is pumped to the low pressure feed
+heaters where the exhaust or extraction steam from the LP turbine is used to
+preheat the feedwater going to the boiler, in the low pressure feed heaters. The
+boiler feed pump pumps this water to the high pressure feed heaters where the
+exhaust or extraction steam from the HP turbine is also used to preheat the
+feedwater going to the boiler in the HP feed heaters. After passing though the
+high pressure feed heaters, the water then enters the economizer in the boiler
+where it is further heated through the use of the hot combustion gases in the
+boiler.
+      52      B2 • Third Class • SI Units
+
+
+
+FIGURE 8
+Condensing Turbine
+Circuit
+                                       Chapter 2 • Steam Turbine Auxiliaries & Operation   53
+
+
+
+
+OBJECTIVE 4
+Explain and state the applications, where applicable, of the following
+governor types: speed-sensitive, pressure-sensitive, nozzle, throttle,
+and bypass. Explain governor droop and isochronous control.
+
+
+
+STEAM TURBINE GOVERNORS
+
+
+Turbine governing systems control the steam flow to hold the speed of the
+turbine constant with varying loads, or to hold the pressure constant with varying
+demands for process steam.
+
+The governor on a condensing turbine driving an alternator will be required to
+control the turbine inlet steam flow so as to maintain constant speed with
+varying alternator load. In a backpressure turbine, supplying exhaust steam for
+process work, the supply of steam to the turbine must be controlled in such a
+way as to maintain the backpressure constant.
+
+In an extraction turbine, the governor must control the steam flow so that both
+the turbine speed and the pressure of steam, at the point of extraction, are
+maintained reasonably constant. This involves a regulation of the total amount
+of steam admitted to the inlet stages of the turbine and of the steam supplied to
+the turbine stages, following the extraction point.
+
+Governors fall into two classes:
+
+       •   Those responsive to speed changes
+       •   Those responsive to pressure changes
+
+
+SPEED SENSITIVE GOVERNORS
+
+
+Three methods of speed-sensitive governing are used in steam turbines:
+
+       •   Nozzle governing
+       •   Throttle governing
+       •   Bypass or overload governing
+       54       B2 • Third Class • SI Units
+
+
+
+                          Nozzle Governing
+
+                          Nozzle governing is only used in impulse turbines. It maintains a set turbine
+                          speed by regulating the flow of steam to inlet nozzles, which then direct the
+                          steam to the turbine blades. Two common arrangements are the bar-lift and the
+                          cam-lift systems, shown respectively in Figs. 9 and 10, respectively.
+
+                          In Fig. 9, the bar-lift design has a row of inlet nozzles above the first stage
+                          turbine blading and a set of nozzle valves, or plugs, that are held in a horizontal
+                          bar. Notice that the lengths of the stems on these plugs vary. The flyweight
+                          action moves the bar up and down to open and close the nozzles as required.
+                          The different lengths of the plug stems determine the sequence by which they
+                          open and close.
+FIGURE 9
+Bar Lift Nozzle Control
+Gear
+
+
+
+
+                          In Fig.10, the same principle is applied, but a cam-like device, which controls the
+                          sequence and opening of each nozzle, individually operates the nozzle valves.
+                                        Chapter 2 • Steam Turbine Auxiliaries & Operation        55
+
+
+
+                                                                                       FIGURE 10
+                                                                                       Cam Lift Nozzle
+                                                                                       Control Gear
+
+
+
+
+Throttle Governing
+
+An example of throttle governing is shown in Figs. 11 and 12. Here, a single
+valve at the inlet to the turbine adjusts the steam flow into the turbine casing
+and, from there, it is directed to the nozzles equally by the internal design of the
+turbine. The inlet, or throttle valve, responds to the governor to increase the
+steam flow for more speed or reduce the steam flow for less speed. In some
+larger turbines, there may be two throttle valves, arranged in parallel in the steam
+line.
+
+This type of governing is always used with reaction turbines since the pressure
+drop in the moving blading requires steam admission to the full circumference,
+and the multi-valve arrangement supplying steam to nozzle groups cannot be
+used. With throttle governing ,one or two control valves control the load from
+0% to 100%.
+       56         B2 • Third Class • SI Units
+
+
+
+FIGURE 11
+Simple Throttle
+Governor
+
+
+
+
+FIGURE 12
+Mechanical-Hydraulic
+Governor With Servo
+                                         Chapter 2 • Steam Turbine Auxiliaries & Operation          57
+
+
+
+Bypass or Overload Governing
+
+This system is used on both impulse and reaction turbines. It consists of two
+throttling valves, one at the inlet of the first stage of the turbine and the other at
+an inlet located downstream of the first few stages. The purpose of the second
+inlet point is to allow the turbine to maintain speed while producing extra power,
+during high load or overload conditions.
+
+Fig. 13 shows a steam chest with a stop and trip valve (on the left), followed by
+the main steam throttle valve and the bypass throttle valve (on the right). This
+steam chest/valve arrangement is mounted on the turbine so as to direct steam
+to the appropriate nozzles, as shown in the turbine cross-section of Fig. 14.
+
+                                                                                         FIGURE 13
+                                                                                         Steam Chest with Stop,
+                                                                                         Trip and Throttle
+                                                                                         Valves
+                                                                                         (Courtesy of C.A.
+                                                                                         Parsons)
+      58     B2 • Third Class • SI Units
+
+
+
+FIGURE 14
+Bypass-Governed
+Turbine
+
+
+
+
+                       PRESSURE SENSITIVE GOVERNORS
+
+
+                      Pressure sensitive governors either control a steady backpressure at the steam
+                      exhaust (outlet) of the turbine or they extract steam from part way through the
+                      turbine and discharge it at a controlled pressure, from that point. There is
+                      usually a combination of speed and pressure control to assure relatively steady
+                      turbine operation.
+
+                      Backpressure Governing
+
+                      This system uses a pressure-sensing element on the exhaust steam line from the
+                      turbine. A setpoint is entered into the controller, which then adjusts the position
+                      of the inlet steam throttle valve. If pressure is low, the throttle valve will open
+                      further to admit more steam and raise the exhaust pressure. If pressure is high,
+                      the throttle valve will close further. This system is commonly used with
+                      condensing turbines, where the pressure to the condenser should be as steady as
+                      possible. It is also used in processes where the exhaust steam from the turbine is
+                      used for heating and where the pressure must be steady to ensure good heat
+                      control.
+
+                      The efficiency of the backpressure turbine is very high because there are no
+                      exhaust steam losses. The disadvantage of this system is that the load output of
+                      the turbine is completely dependent on the demand for process steam.
+
+                      Extraction Governing
+
+                      Process steam can be supplied by extracting steam, at controlled pressure, from
+                      intermediate stages of a turbine. The control systems for extraction turbines are
+                      complicated, as they must allow changes in the turbine load without affecting the
+                                      Chapter 2 • Steam Turbine Auxiliaries & Operation    59
+
+
+steam extraction. They also must allow changes in the quantity of steam
+extracted without affecting the turbine output.
+
+A schematic of such a system is shown in Fig. 15. When the extraction steam
+demand increases, the extraction pressure decreases and this forces the pressure
+regulator piston downwards. This moves point “G” down, and since point “D”
+is kept stationary by the speed governor, the linkage makes point “F” move the
+extraction valve down and point “E” move the steam inlet valve up. The result
+is that less steam can get through the extraction valve, so increased extraction
+steam flows at constant pressure.
+
+If the load on the turbine increases, the speed will decrease and the speed
+governor will force point “A” downwards. Since point “B” is fixed and point
+“G” is held stationary by the pressure regulator, points “C” and “D” will move
+upwards and points “E” and “F” will move their respective valves upwards.
+This results in more high-pressure steam being admitted. The extra steam goes
+via the more open extraction valve to the low pressure stages of the turbine,
+giving increased load with no change in the extraction flow and pressure.
+
+                                                                                   FIGURE 15
+                                                                                   Combined Speed and
+                                                                                   Pressure Governor
+
+
+
+
+GOVERNOR DROOP
+
+
+Speed droop is the change in speed that results from an increase in load. An
+ideal governor will have the ability to maintain a constant speed at any load.
+However, there are mechanical losses within most governors that prevent
+achievement of this speed control. If the load on a turbine changes from zero
+(no-load), to maximum (full-load), the turbine will slow down and the governor
+may not be capable of restoring it to set speed.
+
+The difference between the no-load and full-load speed, expressed as a
+percentage of the set speed, is called the “droop” of the governor. As the load
+increases, the speed will “droop” below the set speed.
+60   B2 • Third Class • SI Units
+
+
+
+              For example, if the set speed of a turbine is 5 000 r/min, which is what it
+              operates at with no load, and the governor system can only achieve 4 500 r/min,
+              when the turbine becomes fully loaded, the droop of the governor is (500/5 000)
+              × 100 = 10%.
+
+              Governors with low droop are more sensitive to load changes and generally have
+              more accurate control than governors with high droop.
+
+
+               ISOCHRONOUS CONTROL
+
+
+              Isochronous governing gives perfect speed regulation with zero speed droop.
+              An isochronous governor regulates the turbine to a constant speed at all loads so
+              that the speed regulation or droop is zero percent. Isochronous governing is
+              used when prime movers are operating alone. If turbines are sharing load in a
+              parallel operation, an action called “hunting” can occur in which each turbine
+              attempts to pick up the change in load and they begin “fighting” each other for
+              control. This creates an uncontrollable cycling of the load and of the turbine
+              speeds and the end result may be that one machine ends up fully loaded while
+              another machine may have no load.
+                                       Chapter 2 • Steam Turbine Auxiliaries & Operation   61
+
+
+
+
+ OBJECTIVE 5
+Explain the operation and the major components of the three main
+speed-sensitive governor systems: mechanical, mechanical-
+hydraulic, and electronic-hydraulic.
+
+
+
+SPEED SENSITIVE GOVERNORS
+
+
+The speed governor is a proportional-action controller, in that each change in
+power causes a change in the turbine speed. The governor controls the opening
+of the control valves as a function of this speed change. Due to the governor
+speed droop, the frequency is not constant over the full range of load, without an
+external adjustment.
+
+The speed sensitive governor may be:
+
+       a) Mechanical
+       b) Mechanical – hydraulic
+       c) Electronic – hydraulic
+
+Mechanical Governors
+
+Fig. 16 shows the components and arrangement of a simple, mechanical
+governor. Attached to the end of the turbine shaft is a set of weights, called
+flyweights that pivot and have the ability to move in and out. The shaft ends of
+the flyweights contact the end of a governor, which is free to move to the left or
+right, but which is also acted upon by a counterspring. A governor valve, or
+steam inlet valve, is mounted at the inlet of the turbine and connected to the
+external steam supply line. The valve disc is double-seated and has a stem that
+extends out of the valve casing. Connecting the valve stem to the governor rod
+is a lever that is pinned to and free to pivot on a fixed fulcrum. This allows
+movement in the governor rod to be transmitted to the valve steam.
+
+The governor functions, as follows. Rotation of the turbine shaft causes the
+flyweights to pivot outwards, due to centrifugal force. The greater the speed of
+rotation, the greater the centrifugal force will be and the further outward the
+flyweights will move. Movement of the flyweights will cause movement of the
+governor rod, which, through the lever and fulcrum, will cause movement of the
+governor valve.
+      62      B2 • Third Class • SI Units
+
+
+
+FIGURE 16
+Mechanical Governor
+
+
+
+
+                       For example, referring to Fig. 17, if the load on the turbine increases, it will slow
+                       down slightly. This will cause the flyweights to move inwards (due to less
+                       centrifugal force) and the governor rod will move to the left, due to the force of
+                       the counterspring. The lever will pivot at the fulcrum and the lower end will
+                       move to the right, thus opening the governor valve further. Now, as more steam
+                       enters the turbine, the speed will begin to increase. The flyweights will move
+                       outwards again until the system becomes balanced at the set speed, under the
+                       new load.
+
+                       The disadvantage of simple mechanical governors is that they have a high-speed
+                       droop, usually around 10%. Therefore, they are not suitable for large machines
+                       or where control must be extremely accurate. Within limits, changing the pivot
+                       point at the fulcrum can reduce the effects of droop, so that the governor rod
+                       movement has more affect on the governor valve movement.
+                                        Chapter 2 • Steam Turbine Auxiliaries & Operation       63
+
+
+
+                                                                                       FIGURE 17
+                                                                                       Simple Centrifugal
+                                                                                       Mechanical Governor
+
+
+
+
+Mechanical-Hydraulic Governors
+The mechanical governor has a pilot valve and a hydraulic amplifier. This
+arrangement removes the direct linkage of the flyweights to the governor valve.
+Instead, the flyweights position an oil pilot valve that admits high-pressure oil to
+a piston that moves the governor valve. The advantage of the design is that the
+mechanical losses of the governor are greatly reduced. The flyweights require
+less force to position the pilot valve and the pilot provides the power to move
+the governor valve. The droop of this governor can be reduced to almost zero.
+Fig. 18 is a simple diagram of a mechanical-hydraulic governor. Oil, at
+approximately 500 kPa, is continuously supplied to the center of the pilot valve,
+which at normal speed covers the oil ports to the amplifier cylinder so that oil
+cannot enter or leave the cylinder. If the load drops and the turbine speed
+increases, the flyweights move outwards. This pulls the pilot valve upwards,
+admitting oil to the top of the cylinder while allowing oil to drain from the
+bottom of the cylinder. The piston moves downward, forcing the steam valve to
+close further.
+As the steam valve closes, the turbine speed decreases and the flyweights move
+inwards. At normal speed, the pilot valve will have returned to the central, or
+neutral, position and the turbine will continue to operate at the set speed, under
+the new load. Conversely, if the turbine load increases and the turbine speed
+drops, the pilot valve will admit more oil below the piston and cause the
+governor valve to open further.
+      64      B2 • Third Class • SI Units
+
+
+
+FIGURE 18
+Mechanical-Hydraulic
+Governor
+
+
+
+
+                       Fig. 19 shows the same governor as Fig. 18 with the addition of a hydraulic
+                       cylinder and piston. This hydraulic arrangement is often called a “servo” or
+                       “servo motor”. Note that the lever positions the pilot valve, while the servo
+                       piston positions the stream valve. Also, notice the speed changer. Adjustment
+                       of this wheel creates a slight change in the positioning of the servo piston, which
+                       then alternates the internal hydraulics to cause a change in the operating speed of
+                       the turbine.
+FIGURE 19
+Mechanical-Hydraulic
+Governor With Servo
+                                        Chapter 2 • Steam Turbine Auxiliaries & Operation   65
+
+
+Therefore, the effort required by the governor, can be reduced to a relatively
+small force by the use of an oil relay, as illustrated in Fig. 21. In this case, the
+governor arm operates only the pilot valve. When the pilot moves, it opens an
+oil port admitting oil, which forces the servo piston to move with it. The steam
+valve spindle movement shuts off the oil when the piston has caught up with the
+pilot. The pilot movement then admits high-pressure oil to one side of the servo
+piston and connects the other side to drain, producing a positive control.
+
+Mechanical-Hydraulic Governor System
+
+The following diagram and description, Fig. 20, demonstrates how components
+relate to each other to provide a complete governor system. Referring to the
+diagram, the turbine shaft drives a main, gear-type oil pump, which supplies the
+hydraulic oil pressure to the various governor components. An auxiliary oil
+pump, driven by an electric motor, provides oil pressure during start-up of the
+turbine, until the main oil pump can provide sufficient operating oil pressure.
+
+Before start-up, the overspeed trip assembly is manually re-latched so that the oil
+trip valve, “B”, is open, allowing oil pressure and flow to the other governor
+components. This includes the turbine stop valve, which is held open by the
+pressure under the operating piston in cylinder “C”.
+
+When the turbine is running steadily, the spinning flywheels take a position,
+balanced by their counterspring. Flyweight movement controls the position of a
+plunger sliding within sleeve “G”, which is part of the servo, or speed adjuster.
+The relative position of the plunger and the sleeve determines the opening of the
+oil ports in the sleeve.
+
+Meanwhile, high pressure oil goes directly to the pilot valve, “K”, in the control
+oil cylinder. The pilot valve regulates the oil pressure below the throttle valve
+cylinder, J, increasing pressure if the speed is high. The position of the throttle
+valve responds accordingly.
+
+However, the droop, proportionally and speed control of the governor is
+affected by the positioning of the moveable governor fulcrum, which is
+determined by the piston in cylinder, “H”. Oil to this cylinder is taken from the
+main oil supply, through valve “F”. The pressure in the line, and therefore the
+pressure below piston “H,” is determined by the position of the oil ports at “G”,
+in the servo. Adjusting the handwheel, “L”, will change the servo port openings,
+causing more or less oil to be drained, thus affecting the pressure to cylinder “H”
+and causing the speed of the turbine to change. The movement of “L” may be
+done manually or it may be activated by a small electric motor, with remote
+control.
+      66      B2 • Third Class • SI Units
+
+
+
+                       In an overspeed situation, the overspeed trip will close the oil supply cylinder,
+                       “B”. This will cause all oil pressure to be lost beneath the trip valve and the
+                       throttle valve. The turbine will come to quick stop, due to immediate loss of the
+                       steam supply.
+FIGURE 20
+Mechanical-Hydraulic
+Governor System
+
+
+
+
+                       Electronic-Hydraulic Governors
+
+                       Electronic-hydraulic governors use a combination of electronic and hydraulic
+                       controls. The turbine control console contains all the controls necessary for
+                       starting, accelerating, and loading the turbine, as well as for controlling the
+                       extraction steam flows and pressures if applicable.
+
+                       Referring to Fig. 21, the speed-measuring device, a permanent magnet generator,
+                       produces an electrical output signal that is amplified and compared to a reference
+                       signal by the computer in the control console. The difference is then amplified
+                       and applied to a servo-valve, which hydraulically positions the servo-rams,
+                       moving the steam valves and controlling the steam flow. The valve position is
+                       measured and fed back to the control console, providing more exact control.
+                       Provisions are made for on-line servicing of the computer circuit cards while the
+                       turbine is carrying load.
+
+                       Electro-hydraulic governor systems use a separate fluid power unit to provide
+                       high-pressure hydraulic oil to operate the servo-rams, rather than using part of
+                       the lube oil system. The fluid power unit supplies hydraulic oil, at pressures in
+                       the range of 8200 to 11 000 kPa.
+                                       Chapter 2 • Steam Turbine Auxiliaries & Operation       67
+
+
+
+                                                                                     FIGURE 21
+                                                                                     Electro-Hydraulic
+                                                                                     Governor System
+
+
+
+
+Fig. 22 shows a typical example of a basic electronic governor system for a
+turbine generator. The activator controls the pilot valve to readjust the position
+of the steam control valve and maintain the desired speed versus generator load
+changes. The force to move the throttle valve is usually hydraulic power acting
+through the servo piston.
+                                                                                     FIGURE 22
+                                                                                     Electronic-Hydraulic
+                                                                                     Governor System
+      68         B2 • Third Class • SI Units
+
+
+
+
+                           OBJECTIVE 6
+                           Explain the operation and describe the components of typical
+                           mechanical and electronic overspeed trip systems.
+
+
+
+
+                           MECHANICAL OVERSPEED TRIP SYSTEMS
+
+
+                          The mechanical overspeed trip on a steam turbine is an integral part of the
+                          governing system in that it prevents steam from entering the turbine, if the speed
+                          becomes dangerously excessive. The mechanical overspeed trip gear is generally
+                          located at the front end of the high pressure turbine shaft and is designed to shut
+                          off the steam supply to the turbine. The trip speed is usually 10 to 12% above
+                          the normal operating speed.
+
+                          A basic trip bolt is shown in Fig. 23. It consists of a weighted bolt that is held
+                          inside a specially made hole in the shaft. A spring is held in compression to keep
+                          this trip bolt inside the shaft during normal operating conditions, as shown in
+                          Fig. 23. If the turbine shaft reaches the overspeed setting, the spring
+                          compression is overcome and the bolt will be thrown out by centrifugal force, as
+                          shown in Fig. 24.
+FIGURE 23
+Overspeed Trip in The
+Normal Operating
+Position (Reset)
+
+
+
+
+FIGURE 24
+Overspeed Trip
+Position
+                                          Chapter 2 • Steam Turbine Auxiliaries & Operation        69
+
+
+Fig. 25 shows a mechanical overspeed trip system using a mechanical linkage to
+control the flow of steam to the turbine, during normal running conditions.
+
+                                                                                          FIGURE 25
+                                                                                          Mechanical Overspeed
+                                                                                          Trip System (Turbine
+                                                                                          Normal Operation)
+
+
+
+
+Fig. 26 illustrates an overspeed situation (movements are exaggerated for clarity).
+
+                                                                                          FIGURE 26
+                                                                                          Mechanical Overspeed
+                                                                                          Trip System (Turbine
+                                                                                          Tripped)
+
+
+
+
+The overspeed trip can be manually operated, at any time, by using the trip lever.
+The overspeed trip, in Fig. 27, shows clearly the operating principle of all
+overspeed trips for turbines with hydraulic governor systems. The spring loaded
+tripping bolt, located in the turbine shaft, has the center of gravity slightly off the
+center of the shaft in the direction of the bolt head. The nut, at the end of the
+bolt, provides a stop for the bolt in the tripped position and for the tripping
+speed adjustment. During normal operation, the main spring holds the relay rod
+against the tripping lever. Piston “A” closes the oil drain and the high-pressure
+oil passes between pistons ” A” and “B”, to the stop valve. Note: The gear is
+shown in the set position.
+      70     B2 • Third Class • SI Units
+
+
+
+FIGURE 27
+Emergency Overspeed
+Trip
+
+
+
+
+                      When the turbine speed increases to the trip setting, usually 110% of operating
+                      speed, the following occurs:
+
+                              •   Centrifugal force overcomes the bolt spring tension
+                              •   The bolt moves to the trip position and strikes the tripping lever
+                              •   This unlatches the relay rod
+                              •   The main spring moves the relay to the tripped position
+                              •   Piston “A” opens the stop valve oil-port to drain
+                              •   Piston “B” closes off the high-pressure oil inlet port
+
+                      Fig. 28 shows a bolt type overspeed trip located in the high-pressure turbine
+                      shaft end. The bolt is eccentric in the shaft, but is held in position by the spring,
+                      at normal speeds. The oil supply, maintaining the steam valves open, passes
+                      through ports “P” and “U” in the normal position. At an overspeed condition,
+                      the pin (bolt) trips the latch “R”. When “R” is tripped, the trip relay spring lifts
+                      the trip relay piston so that “P” is closed off and “U” is open to drain.
+                                     Chapter 2 • Steam Turbine Auxiliaries & Operation     71
+
+
+
+                                                                                  FIGURE 28
+                                                                                  Overspeed Trip Gear
+
+
+
+
+ELECTRONIC OVERSPEED TRIP SYSTEMS
+
+
+Steam turbines are fitted with a shutdown system to prevent damage to the
+machine. In the event the speed governor fails to control the speed, the
+overspeed trip actuates to shut down the machine. When the shaft speed exceeds
+a desired safe level, generally 10% overspeed, a latching device or oil dump
+mechanism is actuated to close a special emergency stop valve. This system is
+totally independent of the governor.
+       72      B2 • Third Class • SI Units
+
+
+
+                        Referring to Fig. 29, the turbine shaft contains a notched gear wheel. Inductive
+                        sensors, also known as magnetic speed pickups, are mounted to the turbine
+                        casing. As the gear teeth pass the sensors, the principle of magnetic induction
+                        generates an AC voltage that can be read by the ECM (Electronic Control
+                        Module), which contains pulse counting sensors. These units then convert the
+                        electronic pulse signals to revolutions per minute, for calculating the turbine
+                        shaft speed. Most modern steam turbines overspeed trip systems, installed with
+                        three magnetic speed pickups, require that two out of the three sensors agree that
+                        the unit has reached the overspeed condition, before a trip is initiated.
+FIGURE 29
+Magnetic Speed Pickup
+Sensor
+
+
+
+
+                        When overspeed reaches the set point, an action is initiated to shut the
+                        emergency stop valve. Referring to Fig. 30, electronic signals are sent from the
+                        electronic control module to the trip block that shuts off the supply of hydraulic
+                        oil that normally maintains the stop valve in an open position. Another signal is
+                        sent from the electronic control system to close the control valve, which also
+                        stops the flow of steam to the turbine.
+FIGURE 30
+Electro-Hydraulic
+Control System
+                                     Chapter 2 • Steam Turbine Auxiliaries & Operation   73
+
+
+
+
+OBJECTIVE 7
+Explain the sequence followed for the cold start-up and shutdown of
+a non-condensing steam turbine.
+
+
+
+
+STARTING A NONCONDENSING TURBINE
+
+
+     1. Check that the governor linkages are well lubricated, and grease cups,
+        if used, are filled.
+
+     2. If the bearings use a ring oiler, check oil levels in the bearing sumps.
+        If a pressure lubrication system is used, check the oil level in the main
+        oil reservoir.
+
+     3. Make sure all condensate is drained from steam and exhaust lines. If
+        these are drained by traps, open the bypass lines around the traps.
+
+     4. Slowly open the shutoff valve between the turbine and the exhaust
+        line.
+
+     5. If the turbine is equipped with a pressure lubricating system operated
+        by a separately driven oil pump, then start the pump. Verify that
+        sufficient oil pressures and flows are established.
+
+     6. If bearing oil sumps or oil reservoirs are water cooled, then turn on
+        the cooling water system.
+
+     7. Commission the unit that the turbine is driving, as per the
+        manufacturers recommended procedure.
+
+     8. Open the throttle valve part way to start the turbine rotor turning.
+        Close the valve again to the point where the rotor turns slowly.
+        Listen carefully for any noise indicating that the rotor is rubbing
+        against the casing. If oiler rings are used, check to see that the rings
+        are operating.
+74   B2 • Third Class • SI Units
+
+
+
+                      9. If no unusual noises or problems are detected, increase the turbine
+                         speed to 200-300 r/min. Maintain this speed for about half an hour
+                         to allow rotor and casing to approach operating temperature. For
+                         small turbines, warm-up time will be less, for large turbines, the time
+                         could be longer.
+
+                      10. Slowly increase the rev/min until the governor takes over, and then
+                          open the stop valve completely.
+
+                      11. Slowly adjust the governor to increase the speed until the turbine
+                          trips on overspeed, and then adjust the governor back to minimum
+                          speed.
+
+                      12. When the turbine speed has decreased to about 20% below normal
+                          operating speed, reset the stop valve and the trip gear.
+
+                      13. Slowly open the stop valve until the governor take over, open the
+                          stop valve completely and adjust the governor to operating speed.
+
+                      14. If a main oil pump driven by the turbine is installed, the separately
+                          driven auxiliary oil pump may now be shut down. Check oil
+                          pressures and flows again.
+
+                      15. Close steam line drains and trap bypasses.
+
+                      16. Gradually increase the load on the turbine.
+
+                      17. Enter in the logbook the date, time, and trip rev/min of the turbine.
+
+
+
+               STOPPING A NONCONDENSING TURBINE
+
+                      1. Reduce the turbine load to zero.
+
+                      2. If a separately driven auxiliary oil pump is used, start it.
+
+                      3. Shut off the steam supply to the turbine by manually closing the
+                         throttle valve.
+
+                      4. Shut off the cooling water to the oil coolers.
+
+                      5. When the turbine has come to a rest, close the exhaust line valve.
+                                     Chapter 2 • Steam Turbine Auxiliaries & Operation   75
+
+
+
+
+OBJECTIVE 8
+Explain the sequence followed for the cold start-up and the
+shutdown of a condensing and extracting steam turbine.
+
+
+
+
+STARTING A CONDENSING & EXTRACTION TURBINE
+
+
+      1. Make sure the main oil tank contains sufficient high quality turbine
+         lubricating oil.
+
+      2. Commission the external heating system for the lubricating oil supply
+         tank, if so equipped. The lube oil should be at the minimum
+         temperature recommended by the turbine manufacturer, usually in
+         the 35° to 40°C range.
+
+      3. Start the lubricating oil pump two to three hours before steam is
+         admitted to the turbine. The pump supplies lubricating oil to the
+         bearings in the range of 140 - 150 kPa. Check the lube oil return
+         sight glasses to make sure that each bearing is receiving a good supply
+         of oil.
+
+      4. Warm up the main supply and extraction steam lines to the turbine
+         by opening drain valves. If slugs of water are admitted into the
+         turbine at high velocity, they can cause severe damage to the rotor.
+
+      5. Establish a level in the surface condenser by adding demineralized
+         water. Commission the surface condenser level control system.
+         Continue adding demineralized water until the turbine is operating
+         and producing steam condensate.
+
+      6. Start the cooling water pump and establish cooling water flow
+         through the surface condenser, gland steam condenser and the air
+         ejector condenser.
+
+      7. Start the extraction (condensate) pump and circulate condensate
+         through the surface and gland steam condensers.
+
+      8. Start the jacking oil pump which supplies lubricating oil, at 8 000 to
+         10 000 kPa, to the bottom of the bearings to float and lift the turbine
+         shaft.
+
+      9. Commission the turning or barring gear.
+76   B2 • Third Class • SI Units
+
+
+
+                      10. Commission the unit that the turbine is driving.
+
+                      11. Admit sealing steam to the turbine glands.
+
+                      12. Put the air ejector into operation and draw a partial vacuum (−50
+                          kPa) on the condenser or start the mechanical vacuum pump.
+
+                      13. Verify that all the turbine trips have been satisfied and then reset the
+                          governor. Watch to make sure that the extraction valves go wide
+                          open, which will allow full steam flow to the condensing section of
+                          the turbine.
+
+                      14. Unblock the extraction steam block valve.
+
+                      15. Open the throttle or steam admission valve just enough to start the
+                          turbine rotating.    The barring gear will now disengage and
+                          automatically shut down.
+
+                      16. Increase the turbine speed to 200 – 300 r/min. Maintain this speed
+                          while checking around the turbine, listening and looking, for any
+                          unusual noises or vibrations.         Follow the manufacturer’s
+                          recommended startup procedure.
+
+                      17. Gradually admit more steam to the turbine to slowly increase the
+                          speed. If any unexpected vibrations do occur, then decrease the
+                          speed and continue warming up the turbine until it runs smoothly,
+                          when the speed is increased again. Monitor the turbine vibration
+                          panel, if so equipped.
+
+                      18. Shut off the supply of demineralized water, once a normal level is
+                          established in the surface condenser.
+
+                      19. When the governor takes over, open the throttle valve completely.
+
+                      20. When the oil has reached normal operating temperature, admit
+                          cooling water to the oil coolers to maintain the desired oil
+                          temperature. Shut off the external heating system for the lubricating
+                          oil supply tank, if so equipped.
+
+                      21. All drain valves may now be closed.
+
+                      22. Adjust the extraction valve to give the desired extraction and
+                          condensing flows.
+                                    Chapter 2 • Steam Turbine Auxiliaries & Operation   77
+
+
+
+STOPPING A CONDENSING & EXTRACTION TURBINE
+
+
+   1. Gradually reduce the turbine load to zero.
+
+   2. Shut off the supply of steam to the turbine by manually closing the
+      main inlet and the extraction block valves.
+
+   3. Shut off the air ejectors and break the condenser vacuum.
+
+   4. Shut off the gland condenser steam.
+
+   5. Open the demineralized water supply and verify that a normal level is
+      being maintained in the surface condenser.
+
+   6. Open the steam drain valves.
+
+   7. Start the jacking oil pump.
+
+   8. Start the turning or barring gear.
+
+   9. When the barring gear is up to normal barring speed, shut off the
+      jacking oil pump.
+
+   10. When the machine has cooled off, stop the cooling water pump.
+
+   11. Keep the turbine barring for 24 hours, then shut down the barring
+       gear. It should disengage automatically, but check for proper
+       disengagement.
+
+   12. Shut off the lubricating oil pump.
+

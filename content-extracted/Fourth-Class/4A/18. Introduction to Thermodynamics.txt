@@ -1,0 +1,663 @@
+                                                                         4th Class • Part A1
+
+                                                         CHAPTER 18
+
+
+               Introduction to Thermodynamics
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Explain the principles of thermodynamics, including the laws of thermodynamics and the
+    modes of heat transfer.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Define various terms associated with the study of thermodynamics.
+
+    2. Describe the laws and the different temperature scales used in thermodynamics.
+
+    3. Define heat and specific heat and perform sensible heat calculations.
+
+    4. Describe the expansion of solids and liquids.
+
+    5. Describe the three modes of heat transfer.
+
+
+
+
+                                                                                               241
+                                                        Unit 3 • Chapter 18 • Introduction to Thermodynamics
+242
+
+
+      INTRODUCTION
+      Thermodynamics is a branch of physics that deals with the conversion of heat into other forms of energy, or
+      other forms of energy into heat, and with the transfer of heat from one substance to another.
+      A Power Engineer is involved with heat transfer in many aspects of the job. For example, in boilers, heat en-
+      ergy is transferred from the burning fuel to water and then is used to produce steam. In internal combustion
+      engines, fuel is burned with air in a cylinder to perform work on a piston. In refrigeration systems, heat is
+      extracted from the substance to be cooled and transferred to other systems for utilization or disposal.
+      The eﬃcient transfer and utilization of heat energy is of major importance to the Power Engineer. Therefore,
+      it is essential to have a good understanding of thermodynamics.
+      To understand energy conversion, it is necessary to understand the concepts of temperature, heat, expan-
+      sion of liquids and solids, pressure, the general laws of thermodynamics and certain other topics fundamen-
+      tal to the study of thermodynamics
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 3 • Chapter 18 • Introduction to Thermodynamics                                                                 243
+
+
+
+  O BJECTIVE 1
+    Define various terms associated with the study of thermodynamics.
+
+
+
+
+DEFINITIONS
+The following definitions are for terms used throughout this chapter:
+Absolute pressure: The pressure measured above a perfect vacuum. It is the sum of atmospheric and gauge
+pressures and is expressed as kPa (abs).
+Absolute zero: The temperature at which all molecular vibrational motion ceases.
+Atmospheric pressure: This pressure, exerted by the earth’s atmosphere, can be expressed as follows:
+     • In SI units as kPa, mm of mercury (mmHg), or metres of water (mH2O).
+    • The standard atmospheric pressure expressed in SI units is 101.325 kPa, 760mm Hg or 10.33 m H2O.
+       It is the average atmospheric pressure at sea level. Actual atmospheric pressure varies from location
+       to location on the earth’s surface and from time to time at each specific location.
+Change of state: The altering of a substance from solid to liquid, liquid to gas or vice-versa.
+Conduction: The flow of heat from molecule to molecule within a substance or from molecules of one body
+to those of another body in direct contact with it.
+Convection: The transfer of heat within a fluid by movement of the fluid whereby warm fluid is displaced by
+cooler fluid.
+Cooling: The process of removing heat from a substance resulting in a decrease in temperature and/or a
+change in state.
+Density: The mass per unit volume of a substance expressed in kg/m3.
+Enthalpy or heat content: The amount of heat, expressed, in kJ/kg, contained in a substance relative to
+a base temperature at which the enthalpy is defined to be zero. For example, in calculating the enthalpy
+of steam, the base temperature of water is taken as 0°C and the enthalpy of the steam is the sum of the
+heat required to raise a unit mass of the water to its boiling point (sensible heat) and the heat required to
+evaporate this water into steam (latent heat). Should the steam be superheated, the heat required to raise
+the temperature of the steam above the boiling point (sensible heat) must also be added to arrive at the
+enthalpy. The enthalpy of refrigerants is determined in a similar way; however, the base temperature is taken
+as -40°C or as absolute zero.
+Gauge pressure: The pressure in a closed vessel as registered on a pressure gauge. This is pressure above
+atmospheric pressure expressed as kPa (gauge).
+Heat: This is a form of energy which, when supplied to a body or substance will increase the internal energy
+of that body or substance.
+Heating: The process of increasing the heat energy of a substance, resulting in an increase in temperature
+and/or change of state.
+Heat transmission: The movement of heat from a warmer (higher temperature) substance to a colder (lower
+temperature) substance.
+Latent heat: Heat that causes a change in state of a substance without changing its temperature.
+Latent heat of evaporation: The amount of heat required to change a unit mass of a substance from liquid
+to vapour without changing its temperature.
+Latent heat of fusion: The amount of heat required to change a unit mass of a substance from solid to liquid
+without changing its temperature.
+Pressure: Force per unit area. The unit of pressure in the SI system is the which equals . It is a force of acting
+uniformly over an area of 1 N/m2. It is the force of 1 newton (N) acting uniformly over an area of 1 m2. Since
+the pascal is a very small unit, the kilopascal (kPa) is commonly used to express pressures.
+
+
+                                            Fourth Class • Part A1
+                                                           Unit 3 • Chapter 18 • Introduction to Thermodynamics
+244
+
+      Radiation: The transfer of heat by electromagnetic waves causing a rise in temperature in the body by in-
+      creasing the motion of the molecules of that body.
+      Saturated steam: Steam that is fully saturated with latent heat and has no water particles present.
+      Saturation temperature: The temperature at which a liquid reaches its boiling point dependant on the pres-
+      sure on the surface of the liquid. For example, at atmospheric pressure at sea level (101.3 kPa absolute),
+      the saturation temperature or boiling point of water is 100°C. When the pressure is raised to 198.53 kPa, the
+      boiling point rises to 120°C.
+      Sensible heat: Heat that causes a change in the temperature of a substance without changing its state.
+      Specific heat: The amount of heat required to raise the temperature of a unit mass of a substance 1°C with-
+      out changing the state of the substance.
+      Specific Volume: The volume of a unit mass of a substance expressed in m3/kg. For gases specific volume will
+      depend on the temperature and pressure of the gas.
+      Superheat: The temperature increase, expressed in °C, of a gas or vapour above its saturation temperature
+      after all the liquid has been evaporated. It is expressed in °C, as in 50°C of superheat.
+      Temperature: A measure of the intensity or “hotness” of heat in a body.
+      Unit of heat energy: The unit used to measure heat energy. It is the joule (J) or kilojoule (kJ) in the SI system.
+      It takes approximately 1 kJ to raise the temperature of 1 m3 of air at standard atmospheric pressure.
+      Vacuum: The reduction in pressure below atmospheric pressure. It is usually expressed in mm Hg. If atmo-
+      spheric pressure on a particular day is 760 mm Hg, then a perfect vacuum would be 760 mm Hg of vacuum.
+      Wet Steam: Steam that does not have its full quantity of latent heat energy with the presence of water.
+
+
+
+
+                                                  Fourth Class • Part A1
+Unit 3 • Chapter 18 • Introduction to Thermodynamics                                                               245
+
+
+
+  O BJECTIVE 2
+    Describe the laws and different temperature scales used in th ermodynamics.
+                                                                      d
+
+
+
+
+LAWS OF THERMODYNAMICS
+There are two laws of thermodynamics that the student must fully understand:
+
+First Law of Thermodynamics
+The first law of thermodynamics states that heat and work are mutually convertible.
+This law can be stated in the general form:
+        Work = Heat
+In practice, usually only a part of the heat is converted to work or only a part of the work generates heat.
+For example, when considering the expansion of a gas in a cylinder moving a piston (called a nonflow pro-
+cess), then the heat supplied does work in moving the piston and the internal energy of the gas also increases
+so that:
+         Heat supplied (Q) = Increase internal energy + Work done
+                          Q = ΔU + W
+In a steam boiler, the same relationship applies. As the water is heated, the internal energy increases and
+work is done in increasing the volume of the water. When steam is produced, the internal energy increases
+and work is done to increase the volume during the change from water to steam at constant temperature.
+
+Second Law of Thermodynamics
+The second law of thermodynamics states that, unaided, heat will flow only from a hot substance to a colder
+substance. If it is required to transfer heat from a cold substance to a hotter substance (as in refrigeration),
+then external work must be performed.
+
+
+TEMPERATURE
+The temperature of a body is a measure of the speed at which the body’s molecules vibrate. A high tem-
+perature indicates an increased molecular velocity, while a low temperature indicates a decreased molecular
+velocity. A body at high temperature will have the ability to transfer heat to one of lower temperatures, so
+the temperature determines the direction of the heat flow between a body and its surroundings.
+For example, a piece of metal is lifted from the heat of a forge and set on an anvil; heat will flow from the
+red hot metal to the anvil.
+Alternatively, a block of ice is removed from a refrigerated locker and placed into an ice box. Heat will then
+flow from the contents of the ice box to the block of ice.
+Heat flows naturally from a point of high temperature toward one of low temperature; the temperature
+diﬀerence gradually decreases. The rate of temperature change between the points is called a temperature
+gradient.
+Heat is a measure of the quantity of internal vibrational energy in a substance.
+Temperature is a measure of the intensity or “hotness” of heat in a body. For example, a red hot rivet will
+contain a small quantity of high grade (high temperature) heat as compared to the water in a low pressure
+firetube boiler which could be said to contain a large quantity of low grade (low temperature) heat.
+Temperature is measured by means of a scaled instrument known as a thermometer. The scale on the ther-
+mometer is established with reference to two fixed points: the boiling point of water and the melting point
+of ice. The space between these fixed points is divided into equal parts; each division is called a degree (°).
+
+
+                                           Fourth Class • Part A1
+                                                         Unit 3 • Chapter 18 • Introduction to Thermodynamics
+246
+
+      The divisions are also extended above and below the fixed points in order to measure temperatures above
+      the boiling point of water and below the melting point of ice.
+      Two diﬀerent temperature scales are used in the SI system; the Celsius and the Kelvin. Two additional scales
+      are also seen; the Fahrenheit and the Rankine scales.
+
+      Celsius
+      The Celsius scale (previously called the Centigrade scale) considers the boiling point of water as 100° and the
+      melting point of ice as 0°C, giving 100 divisions or degrees between these points.
+
+      Kelvin
+      The Kelvin scale, based upon degrees Celsius, considers as the lowest possible temperature (absolute zero),
+      on the Celsius scale. Note that the degree symbol is not used with the Kelvin scale, the one used principally
+      in thermodynamics.
+
+      Fahrenheit
+      The Fahrenheit scale considers the boiling point of water as 212° and the melting point of ice as 32°, given
+      180 divisions or degrees between these points.
+
+      Rankine
+      The Rankine scale is based on Fahrenheit divisions and considers 0° as the lowest possible temperature that
+      may be theoretically achieved (absolute zero). This point is -460° on the Fahrenheit scale.
+      These four scales are shown in relation to each other in Figure 1.
+
+      Figure 1          Temperature Scales
+
+
+
+
+      The three fixed points used to compare the scales are:
+           • the boiling point of water
+           • the freezing point of water
+          • absolute zero
+      Thus 180 Fahrenheit degrees = 100 Celsius degrees. The relationships follow:
+              °F = 9/5°C + 32
+              °C = 5/9°F - 32
+
+
+                                                 Fourth Class • Part A1
+Unit 3 • Chapter 18 • Introduction to Thermodynamics                                                              247
+
+
+Absolute Scales
+It is useful in engineering and scientific work to have a range of temperatures beginning at absolute zero, the
+temperature at which all molecular motion is said to completely cease. The temperature scales beginning at
+absolute zero are called absolute scales and are particularly useful in the calculation of the behaviour pat-
+terns of gases and vapours.
+The Fahrenheit absolute scale is called the Rankine scale and begins at 492° below the melting point of ice or
+460° below zero on the Fahrenheit scale.
+The relationship between Fahrenheit and Rankine temperatures can be expressed as:
+        °R = °F + 460
+Note:   That the size of the degrees or divisions on both Fahrenheit and Rankin scales are the same.
+The Celsius absolute scale is called the Kelvin Scale and begins at 273° below the melting point of ice or 273°
+below zero on the Celsius scale.
+The relationship between Celsius and Kelvin temperatures can be expressed as:
+        K = °C + 273
+Note:   That the degrees or divisions on both Celsius and Kelvin scales are the same.
+From absolute zero to the melting point of ice (freezing point of water) measures a span of 492 Rankine de-
+grees and 273 Kelvin. The ratio 492 to 273 is the same as 9 to 5. Hence 9 Rankine degrees denotes the same
+temperature diﬀerence as 5 K.
+The relationship between Rankine and Kelvin temperatures can be expressed as:
+        °R = 9/5 x K
+        K = 5/9 x R
+
+
+MEASURING TEMPERATURE
+There is a considerable range of instruments available for the measurement of temperature. The particular
+type chosen depends upon the temperatures to be measured and the conditions under which the measure-
+ments will be made. Some of the types used in measurement of temperature are:
+     • Liquid-in-glass thermometers
+     • Bi-metal thermometers
+     • Pyrometers
+
+Liquid-in-Glass Thermometers
+The mercury or alcohol thermometer is constructed of a thick-walled glass tube with a small bore. A bulb is
+on one end and the other end is sealed. Before sealing, the bulb and glass tube are completely filled with
+liquid at the highest temperature of the thermometer. The liquid cools, the level drops and a vacuum is cre-
+ated above the liquid.
+The thermometer is calibrated by immersing the bulb in melting ice to obtain the freezing point of water and
+then exposing the bulb to steam rising from boiling water to obtain the boiling point. These points are marked
+on the stem or on a separate scale and the space between is divided into 100 equal divisions. The scale is
+then extended above and below the freezing and boiling points.
+
+Bimetal Thermometers
+Bimetal thermometers consist of two dissimilar metals rigidly fixed together. Due to their diﬀerent coef-
+ficients of linear expansions, these bimetal strips will bend when subjected to temperature changes. This
+movement can be transmitted, by linkages or directly, to a pointer to read the temperature on a graduated
+scale.
+
+Pyrometers
+The term pyrometer is used to describe instruments made for measuring temperatures in the range above
+that suitable for the mercury thermometer.
+
+
+                                           Fourth Class • Part A1
+                                                         Unit 3 • Chapter 18 • Introduction to Thermodynamics
+248
+
+      There are several types using diﬀerent principles of operation. Two common types of pyrometers are:
+
+      Thermoelectric Pyrometer
+      The thermoelectric pyrometer makes use of a thermocouple that produces an electrical voltage which is
+      proportional to temperature.
+      A thermocouple consists of two wires made of diﬀerent metals. The two wires are joined together at each of
+      their ends and if one of the joints is at a higher temperature than the other then a voltage is produced in the
+      wires. The high temperature joint is called the hot junction and the other joint is called the cold junction.
+      The voltage produced is proportional to the temperature diﬀerence between the junctions and this voltage
+      is measured by means of a millivoltmeter which is calibrated to read in degrees of temperature. Figure 2 is a
+      simplified sketch of a thermoelectric pyrometer.
+      Figure 2          Thermoelectric Pyrometer
+
+
+
+
+      Optical Pyrometer
+      This instrument is suitable for measuring extremely high temperatures. Its operation is based upon the fact
+      that the intensity of light emitted from a hot surface will vary with the temperature of that surface. In the
+      pyrometer, the brightness of the object to be measured is compared to the brightness of a filament.
+      The filament brightness is produced by an electric current which heats the filament. The amount of current
+      required to produce the necessary brightness is measured and will be proportional to the temperature of
+      the object.
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 3 • Chapter 18 • Introduction to Thermodynamics                                                               249
+
+
+
+  O BJECTIVE 3
+    Define heat and specific heat and perform sensible heat calculations.
+
+
+
+
+HEAT
+Heat is a form of energy which may be transferred from one body to another by virtue of a diﬀerence in
+temperature. Under normal circumstances, heat can only be transferred from a hot body to a colder body.
+If it is required to transfer heat from a cold body to a hot body (as in refrigeration), then external work is
+required to make the transfer.
+It should be noted that, if there is no temperature diﬀerence between the heat source and the substance,
+there can be no heat transfer.
+
+Heat Units
+The joule is the basic unit of all energy, including heat. Therefore, units of heat are expressed in joules or
+multiples of joules.
+            1 kilojoule (kJ) = 100 J or 103 J
+        1 megajoule (MJ) = 1 000 000 J or 106 J
+
+Mechanical Equivalent of Heat
+It has been shown by experiment that one joule is equivalent to the work done by a force of one newton
+moving through a distance of one metre in the direction in which the force is applied; thus, the work done is
+one newton metre which is equal to one joule.
+        1 Nm = 1 J
+In other words, the unit of work is numerically equal to the unit of heat.
+
+Specific Heat
+The specific heat of a substance is the quantity of heat required to raise the temperature of a unit mass of the
+substance by one degree. Expressed in SI units, the specific heat of a substance is the quantity of heat (in kJ)
+required to raise 1 kg of the substance 1K or 1°C. For example, the specific heat of fresh water is 4.2 kJ/kg°C
+(4.2 kilojoules per kilogram per degree Celsius).
+Other substances require diﬀerent amounts of heat energy to have one kg of their mass raised one degree
+Celsius in temperature. For instance, brass has a specific heat of 0.394 kJ/kg°C, aluminum 0.912 J/kg°C and
+ice 2.04 J/kg°C .
+
+Heat Quantities
+The quantity of heat absorbed by a substance when it is increasing in temperature depends on three fac-
+tors:
+     • Temperature rise
+     • Mass of the substance
+     • Specific heat of the substance
+
+
+
+
+                                                Fourth Class • Part A1
+                                                           Unit 3 • Chapter 18 • Introduction to Thermodynamics
+250
+
+      Heat quantity can be expressed in the form of a formula as follows:
+               Q = mc (t2 - t1)
+      Where:
+               Q = Heat absorbed by the substance (kJ)
+               m = Mass of the substance (kg)
+               c = Specific heat of the substance (kJ/kg°C)
+               t1 = temperature of the substance before heating (°C)
+               t2 = temperature of the substance after heating (°C)
+      Note:    Temperature can be expressed in either Celsius or Kelvin, but both t1 and t2 must be in the same
+               units.
+      Example 1:
+      Find the quantity of heat required to raise the temperature of one litre of fresh water from 10°C to 60°C, if
+      the specific heat of fresh water is 4.2 kJ/kg°C. Assume that 1 litre of fresh water has a mass of 1 kg.
+
+      Solution:
+
+               Q = mc (t2 - t1)
+                           4.2 kJ x (60°C - 10°C)
+                  = 1 kg x _____
+                            kg°C
+                        kJ
+                        __
+                  = 4.2 x 50°C
+                        C
+                  = 4.2 kJ x 50
+
+                  = 210 kJ (Ans.)
+      The quantity of heat required to raise the temperature of the water is 210 kJ.
+
+      Example 2:
+      Find the quantity of heat required to raise the temperature of one kilogram of copper from 10°C to 60°C, if
+      the specific heat of copper is 0.39 kJ/kg°C.
+
+      Solution:
+
+               Q = mc (t2 - t1)
+
+                  = 1 kg x 0.39 kJ/kg°C x (60°C - 10°C)
+
+                  = 0.39 kJ/C x 50°C
+
+                  = 0.39 kJ x 50
+
+                  = 19.5 kJ (Ans.)
+      The quantity of heat required to raise the temperature of the copper is 19.5 kJ.
+      A comparison of Examples 1 and 2 shows that the mass and temperature rise were the same in both cases,
+      but the copper only required 19.5 kJ of heat compared to 210 kJ for the water. In other words, the water
+      required over ten times the amount of heat that the copper did.
+      Obviously, the higher the value of the specific heat of a substance, the greater the amount of heat required
+      to raise the temperature of a given mass of the substance.
+
+
+
+
+                                                    Fourth Class • Part A1
+Unit 3 • Chapter 18 • Introduction to Thermodynamics                                                                251
+
+
+Table 1 lists the specific heat of some common substances.
+
+Table 1                   Specific Heat
+
+          Water                 4.2 kJ/kg°C
+
+           Ice                 2.04 kJ/kg°C
+
+         Copper                0.39 kJ/kg°C
+
+       Aluminum                0.912 kJ/kg°C
+
+
+Caution: When using the formula, Q = mc(t2 - t1) , it is vitally important that the substance not change state
+         (from solid to liquid, or liquid to gas, or vice versa) in the temperature range from t1 to t2. In other
+         words, the formula only works in a temperature range within which the substance does not melt,
+         freeze, vaporize or condense.
+
+
+
+
+                                              Fourth Class • Part A1
+                                                               Unit 3 • Chapter 18 • Introduction to Thermodynamics
+252
+
+
+
+        O BJECTIVE 4
+          Describe the expansion of solids and liquids.
+
+
+
+
+      LINEAR EXPANSION OF SOLIDS
+      Almost all solids will expand when their temperature increases. If a rod or pipe of a given length is raised in
+      temperature, its increase in length will be directly proportional to its initial length and to the rise in tempera-
+      ture.
+      The increase in length due to heating is referred to as linear expansion. The change in length per unit length
+      per degree rise in temperature is known as the coeﬃcient of linear expansion.
+      That is:
+                 Change in length = Original length x Coeﬃcient of linear expansion x Temperature rise
+      Example 3:
+      What is the increase in length of a steel bar 10 m long if its temperature is increased from 20°C to 70°C? The
+      coeﬃcient of linear expansion of steel is 0.000012/°C or 12 × 10-6°C.
+
+      Solution:
+
+                 Change in the length = Original length x Coeﬃcient of linear expansion x Temperature rise
+
+                                       = 10 m x 0.000 012/°C x (70°C - 20°C)
+
+                                       = 10 m x 0.000 012/°C x 50°C
+
+                                       = 0.006 m (Ans.)
+      The bar increases in length by 0.006 m or 6 mm.
+      It should be noted that the coeﬃcient of linear expansion gives the change in length per unit length per
+      degree change in temperature. That is, if the length of the steel bar is given in metres (m), the change of
+      length will be in metres. If the length of the steel bar is expressed in millimetres (mm), then the change of
+      length would be in millimetres.
+      The answer to the above problem is 0.006 m; this value does not give the student a physical feel for the
+      increase, so it would be better to express the answer as 6 mm which the student can readily visualize by
+      looking at a ruler or tape measure.
+      This linear expansion is of interest to an engineer when assembling metal parts of equipment that will be
+      subjected to temperature change, as diﬀerent materials possess diﬀerent coeﬃcients. Coeﬃcients of linear
+      expansion for some common materials are listed in Table 2.
+
+       Table 2                      Coefficients of Linear Expansion
+                 Material          Coefficient of Linear Expansion Per 0C
+
+                  Steel                            12 × 10-6
+                 Copper                           16.5 × 10-6
+                  Brass                           18.4 × 10-6
+
+      Since materials expand or contract by diﬀerent amounts for the same temperature change, allowance must
+      be made to avoid interference of one part upon another at high temperatures. It will be noticed that brass
+      and copper expand and contract considerably more than steel for the same temperature change.
+      When steam or feedwater piping is erected, the expected expansion is calculated and then allowance is
+      made by the use of expansion bends or joints.
+
+
+
+
+                                                   Fourth Class • Part A1
+Unit 3 • Chapter 18 • Introduction to Thermodynamics                                                              253
+
+Example 4:
+A large diameter steel steam pipe is erected at 20°C and is to carry steam at a temperature of 320°C. How
+much expansion would you expect in a 30 m straight section of this steam line?
+
+Solution:
+
+        Change in length = Original length x Coeﬃcient of linear expansion x Temperature rise
+
+                          = 30 m x 0.000 012/°C x (320°C - 20°C)
+
+                          = 30 m x 0.000 012/°C x 300°C
+
+                          = 0.108 m
+
+                          = 108 mm (Ans.)
+The pipe will expand 108 mm.
+
+
+VOLUMETRIC EXPANSION OF SOLIDS
+When a body is heated, it will expand along all its dimensions. That is, its linear dimensions of length, width
+and height will all increase due to the increase in temperature. In other words, the body’s volume will in-
+crease due to the rise in temperature and the increase will depend upon the coeﬃcient of volumetric expan-
+sion of that material which may be taken as being equal to three times the coeﬃcient of linear expansion of
+the same material.
+
+
+VOLUMETRIC EXPANSION OF LIQUIDS
+With the exception of water, all liquids will expand in direct proportion to their change in temperature when
+heated and will contract similarly when cooled.
+Water is a special case. When cooled, its volume decreases until a temperature of about 4°C is reached. At
+this point, there is a large increase in volume as the water cools further to 0°C and turns to ice.
+This peculiarity of water is the reason why the surface water of a lake will freeze while the water below the
+surface will not. As the lake water is cooled below 4°C, it will expand, become less dense and rise to the
+surface where it eventually freezes. The layer of ice formed then acts as an insulator and the below surface
+water remains between 0°C and 4°C.
+In general, the coeﬃcients of expansion of liquids are greater than those of solids.
+Like solids, diﬀerent liquids have diﬀerent coeﬃcients of expansion. However, unlike the coeﬃcients for
+solids which are considered to be constant at all temperatures, the coeﬃcients for liquids change in value as
+the temperature changes.
+For example, the coeﬃcient of expansion of alcohol between 0°C and 10°C is 0.0011. But between 10°C and
+60°C it is taken as 0.0013.
+
+
+
+
+                                           Fourth Class • Part A1
+                                                         Unit 3 • Chapter 18 • Introduction to Thermodynamics
+254
+
+
+
+        O BJECTIVE 5
+          Describe the three modes of heat transfer.
+
+
+
+
+      TRANSFER OF HEAT
+      Heat will always flow between two bodies if they are at diﬀerent temperatures. The flow will always be from
+      the body with the higher temperature to the body at the lower temperature. The rate at which the heat flow
+      takes place will depend upon the temperature diﬀerence and also upon the type of material through which
+      the flow takes place.
+      There are three methods by which the transfer of heat energy from one location to another takes place: con-
+      duction, convection and radiation. Any particular heat transfer may employ one or more of these methods.
+
+      Conduction
+      This method involves the flow of heat from molecule to molecule within a substance or from the molecules
+      of one body to those of another body which is in direct contact with the first body. Molecules at a high tem-
+      perature are considered to be in rapid vibration which is transferred to adjacent molecules within the same
+      body. This rapid vibration may also be transferred from the molecules of one body to those of another if the
+      two bodies are in direct contact.
+      A good example of heat transfer by conduction is an iron bar having one end in contact with a flame. The oth-
+      er end will soon become hot due to the conduction of heat from molecule to molecule through the metal.
+      The amount of heat transferred by conduction will depend upon the:
+           • temperature diﬀerence
+           • kind of material through which the flow takes place
+           • time during which heat flow occurs
+           • thickness of the material
+           • surface area involved.
+      The highest rate of conductive heat transfer is obtained in dense materials because the molecules are in
+      close contact with each other. For this reason solids, particularly metals, are good conductors of heat while
+      gases, in general, are poor.
+
+      Convection
+      The transfer of heat by convection involves the movement of a fluid (liquid or a gas). If a fluid is in contact
+      with a hot surface, the portion adjacent to the surface will be heated and will expand. Its density will there-
+      fore be decreased.
+      The lighter heated fluid will rise and be displaced by cooler and denser fluid which in turn is heated and dis-
+      placed. In this manner, a circulation of the liquid or gas will be set up.
+      Water in a boiler is heated by means of convection currents. The part of the water in contact with the hot tube
+      walls or shell will be heated and will be displaced by cooler water which in turn is heated and displaced.
+      Other examples of convection currents are:
+           • hot gases rising up in a stack
+           • air rising from a room radiator
+           • water heated in a heat exchanger and rising into a storage tank
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 3 • Chapter 18 • Introduction to Thermodynamics                                                                   255
+
+
+Forced convection may also be used in the transfer of heat. In this case, the movement of the fluid is brought
+about by means of a pump or a fan. An example of forced convection is the use of a pump to circulate hot
+water through a building heating system. Another example is the use of a fan to force air through an auto-
+mobile radiator.
+The fact that convection currents occur within a fluid must be considered when attempting to prevent a flow
+of heat. For example, still air is a good insulator since it has a fairly low conductivity. However, moving air will
+transfer a considerable amount of heat. A cold storage room with large air spaces within its walls will gain
+heat by the convection currents set up in these air spaces.
+By using an insulating material containing extremely small air spaces, convection currents are prevented
+because all the air is in extremely close proximity to the surface of the fibres or bubbles in the insulating ma-
+terial. Such surface air is bound to the surfaces of the insulating material in a layer called the boundary layer.
+Air in the boundary layer cannot move and hence cannot convect heat. Bound air is a good insulator.
+Insulating material such as fibreglass, styrofoam or cellulose has many fine fibres or air cavities that increase
+the surface area of the material and hence, increase the amount of bound air. It is the bound air that insu-
+lates, not the material itself. Because of this fact, very fine steel wool will actually act as a good insulator,
+whereas solid steel is a good conductor of heat. Wet insulation will be a poor insulator because all the bound
+air has been replaced by water, an excellent conductor.
+
+Radiation
+Radiation refers to the transmission of electromagnetic waves. All bodies emit these waves and the higher
+the body’s temperature, the greater will be this emission.
+These waves are similar to light waves in that they travel in straight lines and are able to pass through a
+vacuum. When they strike another body, they will be absorbed, reflected or transmitted through, depend-
+ing upon the material of the body. If the waves are absorbed by the body, they will be converted into heat.
+When the energy waves are absorbed, they increase the velocity of the molecules in the absorbing body and
+hence, the heat of the body.
+The condition of a body’s surface will determine the amount of electromagnetic radiation absorbed or re-
+flected. If the surface is black and rough, then the body will readily absorb the radiant energy. If the surface
+is smooth and highly polished, most of the radiant energy will be reflected. In the case of a substance such
+as air, the radiant energy will be transmitted through it to a great extent and only a small portion will be
+absorbed.
+A typical example of radiation is heat reaching the earth from the sun. The energy waves first pass through
+the vacuum above the earth’s atmosphere and then through the atmosphere itself where a portion is ab-
+sorbed. Upon striking the earth’s surface, much of the remaining energy is absorbed and converted to heat.
+Another example of radiation is the sun’s rays hitting the windows of a building. Some of the rays are re-
+flected back to the outside of the building, some are absorbed by the glass or the coatings on the glass, while
+others are transmitted through the glass where they are absorbed by the drapes, blinds or contents of the
+room.
+Diﬀerent window assemblies will reflect, absorb and transmit diﬀerent proportions of the sun’s radiation.
+Such considerations are of major concern when designing or replacing the windows in a building.
+
+
+
+
+                                            Fourth Class • Part A1
+

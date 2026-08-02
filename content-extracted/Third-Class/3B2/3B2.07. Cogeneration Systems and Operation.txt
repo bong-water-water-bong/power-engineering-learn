@@ -1,0 +1,807 @@
+Part B2                             CHAPTER 7
+
+    Cogeneration Systems
+           and Operation
+
+
+    Here is what you will be able to do when you complete each objective:
+
+       1. Define cogeneration and explain its purpose, advantages, and applications.
+
+       2. Explain the components and operation of simple-cycle cogeneration systems.
+
+       3. Explain the components and operation of combined-cycle, gas/steam turbine
+          cogeneration systems.
+
+       4. Explain the components and operation of a fully fired, combined-cycle
+          cogeneration system.
+
+       5. Explain single-shaft and dual-shaft combined-cycle power plants.
+
+       6. Explain the control strategies and components, for both power and steam
+          production, including diverter and duct burner operation.
+
+       7. Describe the various designs of heat recovery steam generators (HRSGs) and
+          explain their industrial applications.
+
+       8. Explain the environmental considerations and techniques in the operation of a
+          cogeneration system.
+
+       9. Describe typical cogeneration systems that use internal combustion engines
+          (gas or diesel) and heat recovery water heaters (HRWHs).
+
+       10. Explain a typical start-up procedure for a combined cycle cogeneration
+           system.
+
+
+
+                                                                        241
+                                        Chapter 7 • Cogeneration Systems and Operation   243
+
+
+
+ OBJECTIVE 1
+Define cogeneration and explain its purpose, advantages, and
+applications.
+
+
+
+
+COGENERATION
+
+
+Cogeneration can be defined as the utilization of one form of input energy to
+generate two (or more) forms of output energy. The input energy may be natural
+gas, gasoline, diesel, oil or coal, or a variety of waste fuels from industrial
+processes. The primary type of energy output may be mechanical energy, which
+can be used for:
+
+       •   Driving an alternator for electrical production
+       •   Driving rotating equipment, such as motors, fans, pumps and
+           compressors
+
+The secondary type of energy output utilizes the heat energy that is normally lost.
+This thermal energy is used for direct process applications or for the production
+of steam, hot water, or chilled water (absorption refrigeration).
+
+Most modern installations will have a gas turbine, gas engine or diesel engine
+generating electricity. The waste heat will be used to produce steam or hot water
+in some form of heat recovery boiler.
+
+Purpose
+
+The primary purpose of cogeneration is to reduce energy costs. A traditional
+plant using boilers, gas turbines, or internal combustion engines has an overall
+efficiency less than 40%. Cogeneration can increase the plant overall energy
+efficiency to a value between 60% and 90%.
+
+Advantages
+
+There are several advantages of cogeneration at both the micro (local) and macro
+(global) levels which have resulted in an increasing popularity of cogeneration
+units for business and industry.
+244   B2 •Third Class • SI Units
+
+
+
+               1. Micro (Local) Level
+
+               Advantages at the micro (local) level include:
+
+                       •   A reduction in the total energy bill when electricity and heat are
+                           required at the site. Economics may be further improved with the
+                           ability to sell excess power back to the utility companies.
+
+                       •   Cogeneration facilities are generally more compact and require less
+                           maintenance compared to a conventional plant of similar capacity.
+
+                       •   A cogeneration facility has a much shorter start-up time than a
+                           conventional plant of similar capacity.
+
+                       •   A wide range of configurations and sizes to meet the requirements of
+                           almost any industrial facility.
+
+               2. Macro (Global) Level
+
+               Advantages at the macro (global) level include:
+
+                       •   Cogeneration facilities that utilize cleaner burning fuels will reduce
+                           the load demand on heavier polluting, coal-fired generation facilities.
+
+                       •   The greater efficiency of cogeneration facilities will result in less fuel
+                           being burned resulting in preservation of energy reserves and the
+                           subsequent reduction in the emission of green house gases (especially
+                           CO2)
+
+                       •   Electrical production on site will reduce the requirement for the
+                           construction of new, large and expensive utility plants. Local
+                           production of electricity also results in a reduction of transmission
+                           line losses.
+
+               Applications
+
+               Cogeneration facilities are serving a growing list of business and industry
+               facilities. The applications of cogeneration can fall into three general areas.
+
+                       •   Schools, hospitals, hotels, universities, colleges, prisons, malls and
+                           other institutional or commercial establishments that have a heating
+                           and electrical demand for twenty four hours a day. The heating
+                           requirements of these facilities can normally be met with a fairly low
+                           temperature heat recovery unit.
+                                Chapter 7 • Cogeneration Systems and Operation   245
+
+
+
+•   Pulp and paper mills, petrochemical plants, refineries, gas processing
+    plants, food processing plants and other large scale industrial
+    processes. These types of plants may require high temperature
+    energy for some processes or require low temperature from
+    refrigeration units, or both.
+
+•   Localized central heating and cooling plants situated in industrial
+    areas or city centers, supplying the electrical, heating and cooling
+    requirements for a number of buildings or small industrial plants.
+      246     B2 •Third Class • SI Units
+
+
+
+
+                       OBJECTIVE 2
+                       Explain the components and operation of simple-cycle cogeneration
+                       systems.
+
+
+
+
+                       SIMPLE CYCLE COGENERATION SYSTEMS
+
+
+                       There are various types of simple-cycle cogeneration systems being used today.
+                       They include the following:
+
+                               •   Back Pressure Steam Turbine
+                               •   Waste Heat Cogeneration
+                               •   Heat Engine Cogeneration
+                               •   Gas Turbine
+
+                       Back Pressure Steam Turbine
+
+                       The backpressure steam turbine, as shown in Fig. 1, is a type of a simple-cycle
+                       cogeneration system. The system shown consists of a fuel, which may be gas,
+                       oil, coal, or waste fuel, burned in a boiler. The steam produced drives a steam
+                       turbine, which in turn supplies mechanical energy to an alternator. The LP (Low
+                       Pressure) exhaust steam from the turbine is controlled at a specific pressure to
+                       supply the required heat to the process. The condensed steam from the process
+                       is returned to the boiler.
+
+FIGURE 1
+Back Pressure Steam
+Turbine Cogeneration
+                                        Chapter 7 • Cogeneration Systems and Operation           247
+
+
+
+Waste Heat Cogeneration
+
+Fig. 2 shows a simple sketch of a waste heat cogeneration system. The primary
+purpose is to burn a fuel to produce heat for a process and then to use the waste
+heat from the process to produce steam in the boiler. The steam from the boiler
+is fed to the steam turbine to turn a generator and produce electrical power. The
+LP (Low Pressure) exhaust steam from the turbine is used to drive other turbines
+or in feedwater heaters. The process may be the incineration of municipal waste
+or wood wastes from a pulp mill.
+
+                                                                                      FIGURE 2
+                                                                                      Waste Heat
+                                                                                      Cogeneration
+
+
+
+
+Heat Engine Cogeneration
+
+Fig. 3 is a simple sketch of a heat engine cogeneration system. The fuel used
+may be natural gas, oil, gasoline, or diesel. The heat engine turns a generator for
+the production of electricity and the exhaust gases from the heat engine provide
+the heat source for the heat recovery unit. The steam produced may be utilized
+for building heating or an industrial process.
+
+                                                                                      FIGURE 3
+                                                                                      Heat Engine
+                                                                                      Cogeneration
+     248      B2 •Third Class • SI Units
+
+
+
+                       Gas Turbines
+
+                       Fig. 4 is a simple line sketch of a gas turbine turning an electrical generator. The
+                       waste heat, produced by the gas turbine, passes through an exhaust heat boiler.
+                       The steam produced by the boiler is used for heating purposes and for an
+                       absorption refrigeration system. This unit may be used to provide heating and
+                       cooling for an office building, shopping center, or public institution.
+
+FIGURE 4
+Gas Turbine
+Cogeneration System
+                                        Chapter 7 • Cogeneration Systems and Operation          249
+
+
+
+ OBJECTIVE 3
+Explain the components and operation of combined-cycle,
+gas/steam turbine cogeneration systems.
+
+
+
+
+COMBINED-CYCLE SYSTEMS
+
+
+Combined cycle cogeneration refers to the production of electricity from two
+sources utilizing one fuel source. The combined cycle cogeneration system,
+shown in Fig. 5, has a gas turbine and its compressor. Fuel, for the gas turbine,
+is burned in the conventional gas turbine combustors. The exhaust from the gas
+turbine is used as the combustion air for the boiler, which produces steam for
+the condensing steam turbine. This steam not only drives the steam turbine, but
+it is bled off from sections of the turbine and used as a heat source in the feed
+heaters. The steam turbine is connected to a second electrical generator.
+
+Since the boiler is “pressurized” by the gas turbine exhaust, neither forced draft
+(FD) nor induced draft (ID) fans are required. The combustion of fuel in the
+boiler is an entirely separate process and does not affect the gas turbine so that
+any boiler fuel may be used in this case.
+
+                                                                                     FIGURE 5
+                                                                                     Combined-Cycle
+                                                                                     Gas/Steam Turbine
+                                                                                     Cogeneration System
+      250       B2 •Third Class • SI Units
+
+
+
+                           The combined cycle unit, shown in Fig. 6, demonstrates a different
+                           configuration. The compressor supplies pressurized combustion air to the
+                           boiler, with the outlet gases from the boiler being fed to the gas turbine. The
+                           products of combustion in the boiler are used as the working gas for the gas
+                           turbine so that, in this case, the fuel used in the boiler must be acceptable for the
+                           gas turbine, particularly with regard to blade fouling.
+
+                           The hot exhaust gases from the gas turbine heat the incoming feedwater in the
+                           economizer. The gas turbine is coupled to an electrical generator and the steam,
+                           produced in the boiler, drives a steam turbine. This steam turbine, in turn, runs a
+                           second electrical generator.
+
+FIGURE 6
+Combined-Cycle
+Steam/Gas Turbine
+Cogeneration System
+
+
+
+
+                           The combined cycle shown in Fig. 7 shows a generator on the same shaft as the
+                           compressor/ turbine. The exhaust gases from the gas turbine pass into the heat
+                           recovery steam generator (HRSG) where superheated steam is produced. The
+                           superheated steam passes to a steam turbine connected to another generator, and
+                           the exhaust steam is condensed and returned to the boiler.
+FIGURE 7
+Combined Cycle
+System Schematic
+(Courtesy of Babcock and
+Wilcox))
+                                        Chapter 7 • Cogeneration Systems and Operation   251
+
+
+
+
+OBJECTIVE 4
+Explain the components and operation of a fully fired, combined-
+cycle cogeneration system.
+
+
+
+
+FULLY FIRED COMBINED-CYCLE COGENERATION SYSTEM
+
+
+
+A fully fired combined-cycle cogeneration system is shown in Fig. 8. This system
+consists of a gas turbine, steam turbine, generators and a fired heat recovery
+steam generator (HRSG). The gas and steam turbines are each coupled to a
+generator.
+
+Ambient air is drawn through the inlet air system where it is filtered and directed
+to the inlet of the air compressor section of the gas turbine. The air is
+compressed and passed to the combustion chamber where it is mixed with fuel,
+natural gas or oil, and is then ignited. The compressed and heated combustion
+gases flow to the turbine section where these hot gases expand. The expansion
+of these gases creates work, which drives the compressor and an electricity
+generator.
+
+The hot gases, leaving the gas turbine, still contains energy, which would be
+wasted if the gas turbine were used alone or in "open cycle" mode. In a
+combined cycle plant, the heat recovery steam generator (HRSG) extracts most
+of this remaining energy to produce steam. But, the absorption of this heat
+energy in the HRSG is not sufficient to maintain the designed volume and/or
+temperature of the steam entering the steam turbine. Therefore, the heat
+recovery steam generator (HRSG) also contains a series of auxiliary burners,
+which are used to maintain these steam conditions. These auxiliary burners also
+use natural gas, or oil, as fuel.
+
+The steam, produced in the HRSG unit, is used to drive a turbine that is
+connected to a generator. The steam, after expanding in the steam turbine,
+enters the condenser where it is condensed into water through the use of
+circulating cooling water. This condensate, or water, is then pumped to the
+HRSG unit.
+
+The extra electricity produced by the "combined cycle" plant results in a
+significant increase in thermal efficiency. This means less fuel is used and
+emissions to atmosphere are lower when compared to a conventional, steam
+generating plant.
+      252      B2 •Third Class • SI Units
+
+
+
+FIGURE 8
+Fully Fired Combined-
+Cycle Cogeneration
+System
+                                         Chapter 7 • Cogeneration Systems and Operation         253
+
+
+
+ OBJECTIVE 5
+Explain single-shaft and dual-shaft combined-cycle power plants.
+
+
+
+
+SINGLE-SHAFT COMBINED-CYCLE POWER PLANT
+
+
+A single shaft combined-cycle power plant has the compressor, gas turbine and
+generator all on a common shaft. This arrangement, shown in Fig. 9, has the
+generator in between the gas turbine and the steam turbine. In this manner, the
+energy output of the gas and steam turbines are applied to a common generator.
+
+Countries with small capacity systems, may require small capacity additions, favor
+combined cycle power plants in the range of 100 to 300 MW. This can be easily
+accommodated with a large gas turbine and a steam turbine located on a single
+shaft.
+
+The most attractive operating and performance characteristics of any power
+plant arrangements are achieved in a combined cycle with a single-shaft
+gas/steam turbine arrangement. Such power blocks provide the following major
+benefits:
+
+       •   Highest level of thermal efficiency
+       •   Extremely low capital costs
+       •   Highest operating flexibility, for example, fast start-up
+       •   Short project and construction times
+       •   Low operation and maintenance costs
+                                                                                     FIGURE 9
+                                                                                     Single Shaft
+                                                                                     Combined-Cycle Power
+                                                                                     Plant
+     254     B2 •Third Class • SI Units
+
+
+
+                       Fig. 10 is another type of single shaft arrangement in which the gas turbine is
+                       attached to the generator. The hot exhaust gas from the gas turbine pass to the
+                       heat recovery steam generator where steam is produced and used in process
+                       work.
+
+FIGURE 10
+Single Shaft
+Combined-Cycle Power
+Plant
+
+
+
+
+                       Fig. 11 is a diagram of the actual layout of a single shaft combined cycle power
+                       plant.
+
+FIGURE 11
+Single Shaft
+Combined-Cycle Power
+Plant
+                                      Chapter 7 • Cogeneration Systems and Operation      255
+
+
+
+DUAL-SHAFT COMBINED-CYCLE POWER PLANT
+
+
+A dual shaft combined-cycle power plant arrangement, shown in Fig. 12, consists
+of one gas turbine and one steam turbine. The exhaust gases from the gas
+turbine are routed to the heat-recovery steam generator, to raise superheated
+steam for the turbine without any additional fuel consumption. A generator is
+attached to the steam turbine and the gas turbine for the generation of power.
+
+Countries with smaller grids or special grid requirements prefer multi-shaft
+combined cycle plants with several smaller gas turbines in the same power range
+combined with one or more steam turbines. Multi-shaft type has high efficiency
+at base load operation.
+                                                                                  FIGURE 12
+                                                                                  Dual Shaft Combined-
+                                                                                  Cycle Cogeneration
+                                                                                  System
+256   B2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 6
+               Explain the control strategies and components, for both power and
+               steam production, including diverter and duct burner operation.
+
+
+
+
+               CONTROL STRATEGIES
+
+
+               The selection of a control strategy will be dependant on the primary function of
+               the cogeneration system as determined by the type of facility. The fuel supplied
+               may first produce electrical power with the thermal energy produced as a
+               byproduct.      This type of cogeneration system, called a topping cycle
+               cogeneration, may be used in institutional or commercial establishments such as
+               hospitals, colleges, universities, pulp and paper, and food processing. In a
+               bottoming cycle cogeneration system, the primary fuel produces high
+               temperature thermal energy for processes such as steel making, gas plants, and
+               petrochemical facilities. The heat exhausted from these processes is utilized to
+               produce electrical energy from a HRSG.
+
+               Electrical Load Control
+
+               The cogeneration system may be connected to the utility grid or be separated
+               from the electrical utility grid. A system that is not connected to the electrical
+               grid will supply all of the electrical requirements of the site, including that
+               required for emergency backup and shutdowns. The process utilizes the waste
+               heat from the electrical production. Some waste heat may be lost to the
+               atmosphere if the heating requirements of the process are less than the heat
+               produced by the system. Other heating systems, such as boilers or auxiliary
+               firing, may be required if the waste heat produced is less than that required for
+               the process.
+
+               A system connected to the electrical grid may be either a base loaded system or a
+               set electrical demand from the utility grid. The base loaded system has the
+               electrical production from the cogeneration system fixed at its maximum
+               production and changing electrical requirements met by the electrical utility grid.
+               The set electrical demand has the electrical supply from the utility grid fixed and
+               the cogeneration system looks after the changing electrical requirements. In both
+               cases, the sizing of the system may require the ability to exhaust excess waste
+               heat or to supply additional heat to the process from other boilers or from
+               auxiliary firing.
+                                         Chapter 7 • Cogeneration Systems and Operation        257
+
+
+
+Thermal Load Control
+
+The thermal load control may be either a fixed production of a minimum
+thermal energy or varying requirement for thermal energy. With the first
+strategy, the production of the thermal energy is fixed at the minimum
+requirements for the site, and the prime mover will operate at full load, all the
+time. Further thermal requirements are met using other boilers or auxiliary
+firing. The second strategy involves the production of thermal energy to meet
+the changing requirements of the process at all times. In this case, the prime
+mover will have a varying output. Either purchasing or selling power to the
+electrical utility grid meets changes in electrical requirements for both of these
+strategies.
+
+Diverter and Duct Burner Control
+
+Fig. 13 shows a control system utilizing a duct burner and a diverter. Low
+thermal requirement may occur during startup, during times of low production
+for a process, or low electrical requirements in the case of a combined cycle.
+During low thermal requirements, the diverter valve is positioned to close off the
+exhaust gases to the HRSG. These exhaust gases are then vented to the
+atmosphere. As the thermal requirements increase, the diverter is positioned to
+allow more and more exhaust gases through the HRSG. Once the diverter is
+positioned to completely close off the exhaust gases to the atmosphere, the duct
+burner (auxiliary firing) will begin to fire and modulate to control further changes
+in the requirements for thermal energy.
+                                                                                       FIGURE 13
+                                                                                       Cogeneration Control
+                                                                                       with Duct Burners and
+                                                                                       Diverter Valve
+      258      B2 •Third Class • SI Units
+
+
+
+
+                         OBJECTIVE 7
+                         Describe the various designs of heat recovery steam generators
+                         (HRSGs) and explain their industrial applications.
+
+
+
+
+                        HEAT RECOVERY STEAM GENERATOR (HRSG)
+
+
+                        The heat recovery steam generator (HRSG) is sometimes referred to as a waste
+                        heat recovery boiler (WHRB), or turbine exhaust gas (TEG) boiler. The main
+                        application for these boilers is steam generation using gas turbine exhaust gas as
+                        a heat source.
+                        The specific design of the HRSG will be dependant on the electrical
+                        requirements of the plant (gas turbine size) and the thermal requirements of the
+                        plant site. The flexibility of the HRSG allows for different industrial
+                        configurations to meet the specific requirements of each specific plant site.
+                        The gas flow can be either horizontal or vertical, depending upon the floor space
+                        available. The horizontal type is the most common. The HRSG may be
+                        designed for operation with multiple separate pressure steam-water loops to
+                        meet applications requirements and maximize heat recovery. Circulation of
+                        HRSG may be forced circulation or natural circulation with most horizontal gas
+                        flow HRSG boilers using natural circulation. Some HRSG boilers are of the
+                        once through forced circulation design. Some have high alloy tubes, and can
+                        operate without water-flow through the tubes.
+FIGURE 14
+HRSG with Auxiliary
+Firing
+                                         Chapter 7 • Cogeneration Systems and Operation          259
+
+
+HRSG units may be unfired (waste heat only) or have auxiliary, or duct, burners
+to raise the gas temperature inlet of the HRSG coils. The duct burners can be
+used to:
+        • Increase the production of steam
+        • Control the superheater temperatures
+        • Meet process steam temperature requirements
+
+The HRSG, as shown in Fig.14, has a duct burner. Heating surfaces include:
+superheater, boiler/evaporator tubes, and an economizer. It is a natural
+circulation boiler with a steam drum. This HRSG would be found at a plant site
+with a fairly high electrical requirement (larger gas turbine) and a requirement for
+superheated steam, possibly for steam turbines in a combined cycle cogeneration
+plant.
+                                                                                       FIGURE 15
+                                                                                       Vertical HRSG
+                                                                                       (Courtesy of Combustion
+                                                                                       Engineering)
+
+
+
+
+The vertical HRSG in Fig. 15 has two ducts for gas turbine exhaust. It is a drum
+type with natural circulation. The horizontal HRSG as shown in Fig. 16, is used
+in a cogeneration cycle. It produces high-pressure steam at 7000 kPa, which is
+fed to a turbine generator. It has an intermediate (2400 kPa) and a low-pressure
+(350 kPa) steam drum. The steam from these drums is used for process heating.
+
+                                                                                       FIGURE 16
+                                                                                       External view of
+                                                                                       Horizontal HRSG
+                                                                                       (Courtesy of Babcock and
+                                                                                       Wilcox)
+260   B2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 8
+               Explain the environmental considerations and techniques in the
+               operation of a cogeneration system.
+
+
+
+
+               ENVIRONMENTAL CONCERNS
+
+
+               The environmental impact of a cogeneration system will be dependant on the
+               type of fuel used and the type of prime mover, either gas turbine or internal
+               combustion engine. Cogeneration systems can be designed for coal, oil, gasoline,
+               natural gas, and waste fuels. Each of these fuels has their own environmental
+               impact, due to the formation of the following gases:
+
+                       •   Nitrous oxides
+                       •   Carbon dioxide
+                       •   Sulphur dioxide
+               Nitrous Oxides (NOX)
+               Oxides of nitrogen (NOX) are produced by burning a fuel in air. The level of
+               NOX emissions is dependent on combustion conditions and particularly on
+               temperature, pressure, combustion chamber geometry and the air/fuel mixture.
+               The primary environmental consideration for natural gas is the development of
+               nitrous oxides (NOX) due to the high temperature of combustion. The
+               production of nitrous oxides leads to acid rain and are generally regulated by
+               local environmental agencies. The newer combustor designs have greatly
+               reduced the development of NOX within the gas turbine. In locations where
+               there is a greater environmental requirement for the reduction of nitrous oxides,
+               the temperature of the flame can be reduced by the injection of steam into the
+               combustion region, thereby greatly reducing the development of nitrous oxides.
+               But, this has the disadvantage of reducing the temperature of the exhaust gases
+               through the HRSG and therefore, reducing the efficiency of the unit.
+               The formation of nitrous oxides can also be reduced through the use of selective
+               catalytic reduction (SCR). This involves the injection of ammonia prior to the
+               catalyst. This process is extremely dependant on temperature and the flexibility
+               of the HRSG allows the ammonia and catalyst to be installed at a precise location
+               in the temperature profile of the exhaust gases exiting the gas turbine. The
+               exhaust gases leaving the gas turbine are about 550°C and the optimal
+               temperature for SCR is between 350°C and 450°C. The use of SCR with steam
+               injection can reduce the nitrous oxides from 150 ppm to less than 10 ppm. Fig.
+               17 shows the ammonia injection and SCR in a HRSG.
+                                        Chapter 7 • Cogeneration Systems and Operation          261
+
+
+
+                                                                                      FIGURE 17
+                                                                                      Selective Catalytic
+                                                                                      Reduction of NOX
+                                                                                      (Courtesy of Babcock and
+                                                                                      Wilcox)
+
+
+
+
+Carbon Dioxide
+
+The most important product of the combustion process is carbon dioxide, well
+known for its contribution to the greenhouse effect and climatic change.
+However, where cogeneration replaces the separate fossil fuel generation of
+electricity and heat, it reduces primary fuel consumption by about 35%. This
+means a similar reduction in CO2 emissions.
+
+Sulphur Dioxide
+
+Emissions of sulphur dioxide vary directly with the sulphur content of the fuel.
+In the case of natural gas, this is negligible and condensing heat exchangers can
+be used to maximize heat recovery wherever appropriate. Diesel fuel and biogas
+do contain sulphur and where the sulphur content exceeds the limit set by the
+manufacturer, some form of fuel cleaning is necessary prior to use. Furthermore,
+the cost of installing a stainless steel heat exchanger and exhaust flue to counter
+the corrosive nature of the condensate usually precludes the use of condensing
+heat recovery systems with these fuels.
+262   B2 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 9
+                Describe typical cogeneration systems that use internal combustion
+                engines (gas or diesel) and heat recovery water heaters (HRWHs).
+
+
+
+
+               INTERNAL COMBUSTION ENGINE COGENERATION SYSTEMS
+
+
+               For small facilities an internal combustion (IC) engine with an electrical
+               generator and heat recovery water heater (HRWH) may provide sufficient
+               electrical and thermal energy to meet requirements. The IC engine may be
+               burning diesel, propane, natural gas or gasoline, depending on the local
+               availability and cost. In small systems, the IC engine with a HRWH can be quite
+               efficient, especially if the system is designed with water jackets to:
+
+                       •   Recover the heat produced to cool the engine
+                       •   Cool the air surrounding the engine
+                       •   Cool the lubricating oil of the engine
+
+               The IC engine has the added advantage of being capable of intermittent
+               operation when required, and not being subjected to load changes due to
+               changes in ambient temperature (as a gas turbine would be). Fig. 18 shows an
+               internal combustion engine turning a generator (not shown) with the exhaust
+               gases either passing to atmosphere or through a HRWH. The water flow is from
+               the process to the oil cooler, then to the air cooler, and finally to the water cooler
+               before passing to the hot water (or steam) coils. The heat recovery water heater
+               may be of the completely filled boiler (non evaporator) or of the once through
+               tubular design.
+
+               This type of installation would be used where the electrical energy demand is
+               higher than the thermal energy demand. Small businesses and institutions may
+               find this type of system functional for providing all or part of the electrical and
+               thermal requirements.
+                                        Chapter 7 • Cogeneration Systems and Operation         263
+
+
+
+                                                                                      FIGURE 18
+                                                                                      Cogeneration Using
+                                                                                      Internal Combustion
+                                                                                      Engine
+
+
+
+
+HEAT RECOVERY WATER HEATER
+
+
+Fig. 19 shows an arrangement that is very common in installations such as
+district or institution heating plants, where relatively small amounts of power are
+required (500-1500 kilowatt range) and the demand for heat is also relatively
+small. In this arrangement, internal combustion engines fueled by gas or light oil
+are used to drive a number of generators. The hot exhaust from each engine
+discharges into a common header that carries it to a Heat Recovery Hot Water
+Generator (HRHWG). Water in the facility’s heating system is heated and then
+circulated throughout the facility and returned back to the HRHWG.
+                                                                                      FIGURE 19
+                                                                                      Hot Water
+                                                                                      Cogeneration System
+264   B2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 10
+               Explain a typical start-up procedure for a combined cycle
+               cogeneration system.
+
+
+
+
+               START-UP PROCEDURE
+
+
+               The start up sequence of each cogeneration system will be unique to the specific
+               design of the installation. The manufacturers guidelines and operating
+               instructions should be consulted prior to attempting to start the system. The
+               start up sequence may be as easy as pushing a button and having electronic
+               controls proceed through the start sequence or as complex as a major power
+               plant start up. The start up sequence found below would be for a small (under 5
+               MW) electrical generation plant with the waste heat supplying a steam turbine
+               attached to a generator, or supplying heat to a absorption refrigeration system, or
+               supplying the heating system directly.
+
+               With reference to Fig. 20 and Fig. 21, the following is a brief overview of the
+               starting sequence of this system.
+
+               1)      The operator initiates a turbine start up from the control room. A
+                       programmable logic controller (PLC) directs the starter motor through
+                       the start up and speed commands.
+
+               2)      The PLC sends the following commands to the variable frequency driver
+                       (VFD).
+                       a) EY9016A -          Close Starter Motor A Breaker
+                       b) EY9016B -          Close Starter Motor B Breaker
+                       c) SC9015 A -         Gas Turbine “A” Starter Motor Speed Control
+                       d) SC9015 B -         Gas Turbine “B” Starter Motor Speed Control
+
+               3)      The PLC receives the following information from the starter system
+                       a) ZSC9002A -         Gas Turbine “A” Starter Breaker Closed
+                       b) ZSC9002B -         Gas Turbine “B” Starter Breaker Closed
+
+               4) The turbine is rotated to about 55% of rated speed using a 480 V variable
+                  frequency drive electric motor. A clutch in the gearbox will keep the starter
+                  motor engaged until the torque from the driver is overcome by the torque of
+                  the turbine.
+                                       Chapter 7 • Cogeneration Systems and Operation        265
+
+
+
+5) During start up, the diverter valve will be open to atmosphere and the air
+   from the turbine will pass up through the silencer, purging the gas turbine of
+   combustibles. At 25% rated speed, the diverter valve will reposition to allow
+   air to pass through the HRSG, purging any combustible gases from this
+   region. The diverter valve is again repositioned to pass the exhaust gases to
+   atmosphere through the silencer.
+
+6) The turbine is then run up to staring speed (55% of rated speed) and the fuel
+   is admitted to the combustor and ignited. The generator is then allowed to
+   pick up electrical load.
+
+7) Once the generator is stable, the diverter valve is slowing opened to allow
+   hot combustion gases to enter the HRSG and slowly warm the water in the
+   tubes. Once the HRSG is producing steam, the diverter valve is opened to
+   allow 100% of the combustion gases to pass through the HRSG. The
+   auxiliary burner may be started once the diverter is closed and steam demand
+   is high enough to require the additional firing.
+
+8) The steam turbine is started and its generator is allowed to pick up the
+   additional electrical load, following the manufacturers recommended startup
+   procedure.
+                                                                                    FIGURE 20
+                                                                                    Gas Turbine Starter
+                                                                                    Schematic
+      266     B2 •Third Class • SI Units
+
+
+
+FIGURE 21
+Gas Turbine Exhaust
+Schematic
+

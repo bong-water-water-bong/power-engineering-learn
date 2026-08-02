@@ -1,0 +1,325 @@
+                                                                           4th Class • Part B2
+
+                                                      CHAPTER 123
+
+                                    Absorption Refrigeration
+                                                   Systems
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the operating principle of the absorption refrigeration systems.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the theory and operation of an ammonia absorption refrigeration system.
+
+    2. Describe the theory and operation of a lithium bromide absorption refrigeration system.
+
+    3. Compare the advantages and disadvantages of absorption and compression
+       refrigeration systems.
+
+
+
+
+                                                                                                 309
+                                                    Unit 26 • Chapter 123 • Absorption Refrigeration Systems
+310
+
+
+      INTRODUCTION
+      The energy used to drive a compression refrigeration system is supplied as mechanical energy from an
+      electric motor or a steam turbine. However, if there is a low cost source of heat or a source of waste heat
+      available, then absorption refrigeration may be used to provide the required cooling. Heat energy partly
+      replaces the compressor of a compression refrigeration system, thus reducing the amount of electrical en-
+      ergy consumed.
+      This chapter describes the operation and maintenance of two absorption systems, ammonia and lithium
+      bromide. The emphasis is on the quantity of heat that these systems can transfer rather than on the degree
+      of cooling that they are capable of producing. Similar systems may be employed in refrigerators and freezers
+      such as those used in holiday trailers.
+
+
+      BASIC ABSORPTION REFRIGERATION SYSTEMS
+      In the compression refrigeration system, the compressor’s function is to maintain a low evaporator pressure
+      by withdrawing the refrigerant vapour from the evaporator. The compressor then raises the vapour pressure
+      (and corresponding saturation temperature) of the refrigerant to the point where it can be condensed at
+      ambient temperature in a condenser.
+      Absorption systems also require a condenser, a liquid receiver, an expansion valve, and an evaporator. The
+      compressor, however, is eliminated and its functions are now performed by:
+          1. An absorber containing a liquid, the absorbent, which withdraws the refrigerant vapour from the
+             evaporator by absorbing it.
+          2. A generator in which a strong solution with a high concentration of refrigerant in the absorbent is
+             heated, driving the refrigerant vapour out of the solution, and raising the vapour pressure.
+          3. A pump that moves the strong solution from the low-pressure absorber to the high-pressure generator.
+
+
+
+
+                                               Fourth Class • Part B2
+Unit 26 • Chapter 123 • Absorption Refrigeration Systems                                                         311
+
+
+
+  O BJECTIVE 1
+    Describe the theory and operation of an ammonia absorption refrigeration system.
+
+
+
+
+AMMONIA ABSORPTION SYSTEM
+During the early development of absorption refrigeration, ammonia was the most commonly used
+refrigerant. Water is used as the liquid absorbent in ammonia absorption systems because cool water has the
+ability to absorb ammonia vapours in large quantities and at a rate equaling the rate that vapour forms in the
+evaporator. A diagram of a basic ammonia absorption system is shown in Figure 1.
+A controlled amount of high-pressure liquid ammonia passes through the expansion valve into the low-
+pressure evaporator. As the refrigerant’s pressure and temperature drops, it begins to absorb heat from the
+chilled water, thus causing the temperature of the chilled water to drop. The heat absorbed by the refriger-
+ant causes the refrigerant to boil into a low-pressure, low-temperature vapour.
+Figure 1          Basic Ammonia Absorption System
+
+
+
+
+The low-temperature, low-pressure ammonia vapour is then drawn into the absorber where it is absorbed by
+a spray of water. The water spray causes the vapour to condense back to a liquid, as it is mixed with the wa-
+ter spray. This mixture of condensed vapour and water forms what is called a strong aqueous solution. This
+condensing of the vapour produces and maintains the low pressure in the absorber and the evaporator.
+A generator pump is used to move the strong aqueous solution from the low-pressure absorber to the high-
+pressure generator. In the generator, steam or hot water coils are used to heat the strong aqueous solution,
+in order to boil oﬀ the ammonia absorbed by the water in the absorber. This produces a high-pressure,
+high-temperature ammonia vapour. The water left in the generator is called a weak aqueous solution, which
+flows back to the absorber. The generator must produce a pressure and temperature high enough to raise
+the ammonia temperature above the condensing temperature in the condenser.
+The high-pressure, high-temperature ammonia vapour leaves the generator and enters the condenser, where
+it is condensed back to a liquid by cooling water flowing through cooling coils. The liquid ammonia then
+drains into the receiver, which acts as a storage tank until the liquid ammonia is required in the evaporator.
+Ammonia absorption systems are used in commercial applications where large quantities of low-pressure
+steam or hot water are available and would otherwise go to waste. Small capacity ammonia absorption
+systems are widely used in refrigerators for home application or for use in mobile equipment, such as camp-
+ers and trailers. These small units have certain refinements, which allow the elimination of the aqua pump
+and the use of gas (usually propane) as a heat source, so they do not need an electric power supply.
+Ammonia systems are seldom used for air conditioning purposes in large buildings because of the toxic prop-
+erties of ammonia. The system more suitable for large buildings is the lithium bromide absorption system.
+
+
+
+                                          Fourth Class • Part B2
+                                                     Unit 26 • Chapter 123 • Absorption Refrigeration Systems
+312
+
+
+
+        O BJECTIVE 2
+          Describe the theory and operation of a lithium bromide absorption refrigeration system.
+
+
+
+
+      LITHIUM BROMIDE ABSORPTION (WATER VAPOUR) SYSTEM
+      The lithium bromide absorption or water vapour system is used as a water chiller for large air conditioning
+      systems. This system uses water as the refrigerant and a lithium bromide solution as the absorbent.
+      The boiling point of water is reduced by lowering the pressure in the evaporator below that of the
+      atmosphere. (high vacuum) When water is used as a refrigerant, the system must operate under an extreme-
+      ly high vacuum in order to reduce the boiling point to a usable temperature.
+      For example, when the pressure is 1.70 kPa (0.247 psia) water boils at about 15°C (59°F). If this pressure is
+      reduced to 0.61 kPa (0.09 psia), the boiling point drops to 0°C (32°F).
+      These temperatures may be verified in a set of steam tables. From Table II, Saturation Temperatures of the
+      Steam Tables in SI Units, a boiling point of 15°C (59°F) corresponds to a pressure of 1.7051 kPa absolute. A
+      boiling point of 0°C (32°F) corresponds to a pressure of 0.6109 kPa absolute.
+      Since very low temperatures are not required for air conditioning purposes, a lithium bromide absorption
+      system maintains an evaporator temperature of 4°C to 7°C (40°F to 45°F), requiring an absolute pressure in
+      the evaporator of 0.84 kPa (0.12 psia) to 1.01 kPa (0.15 psia). These temperature and pressure conditions in
+      the evaporator provide a suﬃcient temperature diﬀerential between the chilled water and the refrigerant
+      for rapid heat transfer to take place.
+      The basic operating cycle of a lithium bromide absorption unit is based on two factors:
+           • The lithium bromide solution has the ability to absorb water vapour readily.
+           • Water will boil at low temperatures when it is subjected to a high vacuum. As the water enters the
+               evaporator some of it will vapourize by absorbing heat from the remaining water, thus cooling the
+               water to about 30°C.
+      The operating cycle in an absorption unit is continuous. To make the cycle easier to understand, it is illus-
+      trated in Figure 2, using two separate vessels.
+      Figure 2          Absorption Unit Components
+
+
+
+
+      Figure 2 illustrates two closed vessels, one partially filled with a lithium bromide solution, the other with
+      plain water. When a pipe is connected between the two vessels and the air is evacuated to create a high
+      vacuum, only water, water vapour, and lithium bromide are present. The lithium bromide, having an aﬃnity
+      for water, begins to absorb the water vapour. This causes the pressure to drop, and the water in the evapo-
+      rator to boil, thus generating more vapour. Because the heat used for evaporating the water is taken from
+      the remaining water, its temperature drops. When the water temperature drops below the temperature of
+      its surroundings, heat starts flowing into the water from the surroundings, more water evaporates, and the
+      lithium bromide absorbs this vapour. In this way a cooling eﬀect is achieved. This process continues until the
+      lithium bromide is too diluted by water vapour to absorb any more.
+      Figure 3 shows how the eﬃciency of the operation is improved. Since water vapourizes easily and quickly
+      when it is in a finely divided state, the evaporator is equipped with a pump, which forces the water through
+      a spray header. The evaporator is fitted with a water coil through which the chilled water returning from the
+      cooling coils in the air conditioning system is pumped. This chilled water is cooled by evaporation of part of
+      the water sprayed on the outside of the tubes.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 26 • Chapter 123 • Absorption Refrigeration Systems                                                           313
+
+
+Figure 3          Improved Arrangement
+
+
+
+
+Similarly, to speed up the absorption of water vapour by the lithium bromide, the absorber is equipped with
+a pump, which circulates the lithium bromide/absorbed water solution through a spray header. The spray
+provides much greater contact with the water vapour, increasing the absorption rate.
+Applying the temperature and pressure guidelines set down earlier, the pressure in the absorber and the
+evaporator is usually about 0.84 to 1.0 kPa (0.12 to 0.14 psia), which results in a water boiling point of 4.5°C
+(40°F) in the evaporator. The chilled water, however, being at a diﬀerent pressure in the chilled water system,
+enters the evaporator tubes at approximately 12°C (54°F) and is cooled to approximately 7°C (45°F) by trans-
+fer of the heat from the chilled water to the spray of refrigerant water in the evaporator.
+When the lithium bromide has absorbed a quantity of water vapour, it becomes diluted (weak), and its ability
+to absorb more vapour decreases. The weak solution is pumped to a generator (also called a concentrator)
+where heat is applied to a steam or hot water coil, or by a natural gas burner. The water is boiled oﬀ and
+the concentrated solution is returned to the absorber where it absorbs more water vapour. This principle is
+illustrated in Figure 4. Since the weak solution going to the generator must be heated and the strong solu-
+tion coming from the concentrator must be cooled, a heat exchanger (H.X.) is used in the solution circuit to
+conserve energy by transferring heat from the concentrated solution to the weak solution.
+
+Figure 4          Arrangement with Generator
+
+
+
+
+The water vapour boiled from the weak solution raises the pressure in the generator to about 10 kPa (1.45
+psia) absolute. This vapour is condensed back to a liquid by cooling water coils in the condenser, and flows
+from the condenser through an expansion valve into the evaporator. This cycle illustrated in Figure 5 prevents
+the loss of any water or lithium bromide solution.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                      Unit 26 • Chapter 123 • Absorption Refrigeration Systems
+314
+
+
+      Figure 5          Arrangement with Generator and Condenser
+
+
+
+
+      The absorption reaction liberates heat that must be removed by cooling water to enable the absorption
+      process to continue. The cooling water first passes through a tube bundle located in the absorber, where
+      the water picks up the heat generated by the lithium bromide solution as it absorbs the water vapour. The
+      cooling water then passes through the condenser where it picks up additional heat as it condenses the water
+      vapour.
+      In review, the high-pressure, high-temperature water enters the low-pressure, low-temperature evaporator.
+      As the water enters the evaporator some of it will vapourize, thus cooling the remaining water. The tem-
+      perature of the remaining water will be lower then the temperature of the chilled water flowing through the
+      chilled water tubes. Therefore, this water will be able to cool down the chilled water, which is used in the air
+      conditioning system. The pressure and temperature of the water drops and it begins to absorb sensible heat
+      from the chilled water, causing the temperature of the chilled water to drop. The water takes this sensible
+      heat and uses it as latent heat to boil the water, creating a low-pressure, low-temperature vapour. An evapo-
+      rator pump is used to spray the water over the chilled water coils to speed up the heat transfer process.
+      The water, which is vaporized in the evaporator, is absorbed in the absorber section by the lithium bro-
+      mide solution flowing from the generator through a heat exchanger. The absorber pump continually with-
+      draws some of this solution from the bottom of the absorber section and recirculates it back to the absorber
+      through spray nozzles. This spraying action increases the absorption of the water vapour. This absorption of
+      water vapors increases the temperature of the lithium bromide solution as it absorbs the heat given up by
+      the water vapours as they condense. This condensing of the water vapours produces and maintains the low
+      pressure in the evaporator and the absorber. A cooling water coil is used to cool the absorber chamber. The
+      spray eventually absorbs enough water to become a weak lithium bromide solution.
+      The low-temperature, low-pressure water vapour is drawn into the absorber where a spray of strong lithium
+      bromide solution mixes with the vapour. The water vapour gives up its latent heat and changes back to a
+      liquid. The lithium bromide uses this heat as sensible heat, causing the solution temperature to increase.
+      Cooling water is used to remove the sensible heat from the solution so that the absorption process can
+      continue. As the water vapour condenses into the lithium bromide solution, this produces and maintains the
+      low pressure in the evaporator and the absorber. A pump is used to spray the solution over the vapour so
+      that the absorption process is quicker. The spray eventually absorbs enough water to become a weak lithium
+      bromide solution.
+      A generator pump is used to pump the weak solution from the low-pressure absorber through the heat
+      exchanger into the high-pressure generator.
+      In the heat exchanger, the weak lithium bromide solution is heated up so less steam or hot water is required
+      in the generator, and at the same time the exchanger cools down the concentrated solution going to the
+      absorber so less cooling water is required in the absorber.
+      In the generator, steam or hot water passes through heating coils, which heats up the weak solution in order
+      to flash oﬀ the water absorbed in the absorber. The water absorbs heat from the coils and uses this heat
+      as latent heat, causing the water to boil into a high-pressure, high-temperature vapour so that the vapour
+      temperature is high enough to be above the condensing temperature in the condenser. The pressure cre-
+      ated in the generator must be high enough so that the condensing temperature of the vapour is above the
+      temperature of the cooling water. The concentrated lithium bromide then returns to the absorber through
+      the heat exchanger.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 26 • Chapter 123 • Absorption Refrigeration Systems                                                          315
+
+
+The water vapour leaves the generator and enters the condenser where it is condensed back into liquid and
+the water then returns to the evaporator.
+The absorption cycle described above is divided into a high-pressure side of 10 kPa (1.45 psia) absolute and a
+low-pressure side of 0.84 kPa (0.12 psia) absolute. The high side consists of the generator and condenser; the
+low side consists of the evaporator and absorber. In actual absorption machines, the high side units are usual-
+ly combined in one vessel and the low side units in another vessel. This is shown diagrammatically in Figure 6.
+Figure 6            Lithium Bromide Absorption System
+
+
+
+
+                          (Courtesy of Carrier Corporation)
+
+
+In another absorption system design, the four main components (evaporator, absorber, generator or concen-
+trator, and condenser) are enclosed in a single shell. Figure 7 shows a diagram of this arrangement.
+Lithium bromide absorption systems have to operate under an extremely high vacuum. Maintenance of this
+vacuum is vital for proper operation; air infiltration must be prevented at all costs. For this reason, these
+absorption units are all built on the “hermetic” principle. This means that the parts of the units which are
+subjected to the vacuum are completely seal welded. The pumps are also of the hermetic design so no
+external seals are used. All absorption units are equipped with purge systems to remove any noncondens-
+able gases that may infiltrate, in spite of the hermetic construction of these units.
+
+
+
+
+                                           Fourth Class • Part B2
+                                               Unit 26 • Chapter 123 • Absorption Refrigeration Systems
+316
+
+
+      Figure 7   Hermetic Absorption Chiller
+
+
+
+
+                                          Fourth Class • Part B2
+Unit 26 • Chapter 123 • Absorption Refrigeration Systems                                                         317
+
+
+
+  O BJECTIVE 3
+    Compare the advantages and disadvantages of absorption and compression
+    refrigeration systems.
+
+
+
+COMPARISON OF ABSORPTION                                  COMPRESSION SYSTEMS
+The pump or pumps in an absorption system require less electrical power than a compressor in a compres-
+sion system.
+If a steam or hot water boiler is to be kept in operation for other purposes, it may be more economical to use
+this heat supply for the generator of an absorption system than to use electrical power for a compression
+refrigeration system. The use of an absorption system may be more economical if waste or exhaust steam is
+available. A critical factor is the simultaneous availability of waste heat and the requirement for cooling.
+Slugs of liquid carried over from the evaporator do no damage in the absorption system whereas liquid
+carryover will damage a compressor.
+The absorption system requires more space than the compression system.
+Cooling water requirements are larger for an absorption system than for a compression system.
+More items of equipment and piping are required for an absorption system than for a compression system.
+
+
+
+
+                                          Fourth Class • Part B2
+

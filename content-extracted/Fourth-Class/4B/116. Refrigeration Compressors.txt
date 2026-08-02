@@ -1,0 +1,737 @@
+                                                                           4th Class • Part B2
+
+                                                       C H A P T E R 11 6
+
+
+                              Refrigeration Compressors
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the operating principles and the components of refrigeration compressors.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the construction and operation of a reciprocating refrigeration compressor.
+
+    2. Describe the construction and operation of a rotary refrigeration compressor.
+
+    3. Describe the construction and operation of a centrifugal refrigeration compressor.
+
+    4. Describe the construction and operation of seals for refrigeration compressors.
+
+    5. Calculate the capacity, volumetric efficiency and compression ratio of a refrigeration
+       compressor.
+
+
+
+
+                                                                                                 189
+                                                           Unit 25 • Chapter 116 • Refrigeration Compressors
+190
+
+
+      INTRODUCTION
+      The compressor is the heart of the refrigeration system. By understanding its operation, its characteristics
+      can be understood and its performance eﬃciency can be determined.
+      The function of the compressor is to draw the refrigerant from the evaporator where it has absorbed heat
+      by changing from a liquid to a vapour. The compressor must then raise the pressure of the refrigerant va-
+      pour suﬃciently so that the condensing temperature of the vapour will be higher than that of the cooling
+      medium.
+
+      Compressors can be divided into three main classifications:
+          • Reciprocating compressors, in which a piston travels back and forth in a cylinder, drawing in and
+            compressing the vapour.
+          • Rotary compressors, which use helical rotors (screws) or an eccentric rotor with vanes to compress
+            the vapour.
+          • Centrifugal compressors, which use rapidly revolving impellers to draw in the vapour and discharge it
+            at high velocity by centrifugal force. The high velocity, low pressure vapour is converted to low veloc-
+            ity, high pressure vapour before it leaves the compressor.
+
+
+
+
+                                               Fourth Class • Part B2
+Unit 25 • Chapter 116 • Refrigeration Compressors                                                               191
+
+
+
+  O BJECTIVE 1
+    Describe the construction and operation of a reciprocating refrigeration compressor.
+
+
+
+
+RECIPROCATING COMPRESSORS
+A basic diagram of a reciprocating compressor is shown in Figure 1. The piston is forced up and down in
+the cylinder by means of a connecting rod, which is attached to a rotating crankshaft driven by an electric
+motor. In remote or industrial installations, other types of drives may be used. Suction and discharge valves
+are mounted in the cylinder head. These valves operate automatically as explained in Figure 1.
+The operating cycle of a reciprocating compressor consists of two strokes: a suction and a discharge stroke.
+This cycle is repeated during each revolution of the compressor.
+
+Figure 1          Operating Cycle of Refrigeration Compressor
+
+
+
+
+  a)
+
+
+
+
+  b)
+
+
+
+
+                                          Fourth Class • Part B2
+                                                            Unit 25 • Chapter 116 • Refrigeration Compressors
+192
+
+
+      Reciprocating Compressor Types
+      Reciprocating compressors may be divided into three types according to their design:
+           • Open
+           • Hermetic
+           • Serviceable or semi-hermetic
+      Open Type
+      This type of compressor is called “open” because one end of the crankshaft extends outside the crankcase
+      and a sealing arrangement is required to prevent the refrigerant from escaping along the shaft. This type
+      of compressor is suitable for a variety of drives, such as an electric motor, turbine or internal combustion
+      engine. The driver can be either directly coupled to the crankshaft or it can drive the compressor by means of
+      pulleys and V-belts. The compressor shown in Figure 2 is of the vertical single-acting reciprocating type.
+
+      Figure 2          Operating Cycle of Refrigerating Compressor
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 25 • Chapter 116 • Refrigeration Compressors                                                                   193
+
+
+Hermetic Type
+The hermetic compressor (Figure 3) is driven by an electric motor directly connected to the crankshaft. Com-
+pressor and motor are mounted within the same housing so that the need for shaft sealing is eliminated.
+Since the housing is sealed by welding, servicing in the field is not possible. To provide for cooling of the mo-
+tor windings, the low temperature vapour drawn from the evaporator is often passed around these windings
+before it enters the suction of the compressor. The sealed hermetic design is applied mainly to low-capacity
+compressors used in appliances, such as self-contained refrigerators, freezers and air conditioning units.
+
+Serviceable or Semi-hermetic Type
+The serviceable semi-hermetic screw compressor is similar in design to the hermetic type. However, the cyl-
+inder heads, end plates and bottom plate can be removed for servicing of the internal mechanism.
+Compressor Cylinder Arrangements
+Reciprocating compressors are also identified by the number of cylinders.
+Two-stage compressors are used for some applications, but usually single-stage compression is suﬃcient to
+provide the necessary pressure diﬀerential. Quite often, however, the single-stage compressor has two or
+more cylinders acting in parallel.
+Another method of classification is by arrangement of cylinders. Depending on the arrangement of the
+cylinders, compressors are classified as vertical, horizontal, 45° inclined, V-type, W-type and radial.
+Refrigeration compressors may be either single-acting or double-acting. The single-acting type is usually
+arranged with vertical cylinders, while the double-acting type is normally arranged with horizontal cylinders,
+although sometimes the vertical or V arrangement is used.
+Modern reciprocating refrigeration compressors are built for high speed operation and are therefore quite
+compact.
+
+Reciprocating Compressor Parts
+The main parts of a refrigerant compressor are the:
+      • compressor body                      • suction and discharge valves
+      • crankshaft                           • safety head
+      • pistons     and    connecting        • compressor bearings
+        rods
+
+Compressor Body
+The compressor body may be either of one-piece or two-piece construction. A one piece type has the crank-
+case and cylinders cast in one block while the two-piece type has these parts cast separately and then bolted
+together with a gasket in between. The cylinders are made with integral fins for air cooling. If water is used
+for cooling, then the cylinder must be made with a water jacket.
+Cylinders of larger machines may be provided with replaceable cylinder liners.
+
+Crankshaft
+The main and connecting rod bearing surfaces of crankshafts are perfectly round, usually case hardened and
+highly polished. When forced lubrication is used, the shafts have drilled oil passages. Small capacity compres-
+sors are often equipped with an eccentric type of crankshaft, as shown in Figure 5, while larger compressors
+are equipped with the conventional type crankshaft, as illustrated in Figure 6.
+
+ Figure 3            Eccentric Type Crankshaft           Figure 4          Conventional Type Crankshaft
+
+
+
+
+                                           Fourth Class • Part B2
+                                                             Unit 25 • Chapter 116 • Refrigeration Compressors
+194
+
+
+      Pistons and Connecting Rods
+      Refrigeration compressor pistons are usually the automotive type.
+      Except for the smallest sizes, the pistons are fitted with piston rings, which provide a flexible seal to prevent
+      the compressed vapour from escaping into the crankcase.
+      The lower ring is usually an oil ring, which distributes the lubricating oil evenly over the cylinder wall and
+      allows excess oil to return to the crankcase.
+      The connecting rods are connected to the pistons by means of piston, or wrist pins, made of case-hardened
+      steel. A wrist pin may be immovably locked in the piston so that the connecting rod moves on the pin, or is
+      locked in the connecting rod so that the pin moves in the piston. The pin may also be free floating within both
+      the piston and the connecting rod.
+
+      Suction and Discharge Valves
+      Two basic types of compressor valves are commonly used: flexible reed and disc valves and nonflexible ring
+      valves as illustrated in Figure 7.
+
+      Figure 5          Compressor Valves
+
+
+
+
+      Flexible reed and disc valves consist of a thin, flexible piece of spring steel, part of which covers the
+      suction or discharge port in the valve plate located at the top of the cylinder. Some reed valves are anchored
+      firmly to the valve plate and held in position by a valve cage. The inherent spring tension of the valve tends
+      to keep it closed. The valve will open when the force exerted below it becomes larger than the spring tension
+      and the force above the valve.
+      Flexible reed valves are available in numerous shapes and sizes. Figure 7(a) (left) shows a reed valve (also
+      called a flapper) covering two ports. The movement of the valve is restricted by a valve guard bolted onto
+      the valve plate.
+      The beam type reed valve, in Figure 7(a)(right), consists of a rectangular reed covering the port and an
+      upward bent rigid beam. Two bolts passing through holes in the end of the beam and the reed hold the valve
+      in position, while two springs hold the beam and the reed down on the valve plate.
+      During normal operation, the lift of the reed is restricted by the beam. However, should any liquid enter the
+      compressor, the resulting high pressure at the end of the stroke will force the reed and the beam upwards,
+      providing a large port opening for the escape of the compressed vapour and trapped liquid. Thus, damage to
+      the compressor may be prevented.
+      The diaphragm valve, in Figure 7(b)(left), is centrally attached to the valve plate. It covers a series of ports
+      which form a circle. Gas pressure will cause the outer rim of the diaphragm to flex upward.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 116 • Refrigeration Compressors                                                                     195
+
+
+A cross-sectional view of a non-flexible ring valve is shown in Figure 7(b) (right). The ring covers a number of
+ports placed in a circle. It is held in position by the valve cage; a number of light springs assure proper seating
+of the ring. It is lifted oﬀ its seat when the cylinder pressure overcomes the combined force of the vapour
+pressure on top of the ring and the tension of the springs.
+The tightness and proper seating of compressor valves is extremely important in a refrigerating system. Leak-
+ing valves allow some of the hot compressed vapour to flow back from the discharge line into the compres-
+sor or from the compressor back into the suction line.
+Leaking valves will reduce the compressor output and, therefore, the capacity of the refrigeration system and
+also cause the compressor to operate at higher than normal temperatures which could result in compressor
+damage if the failed valve is not repaired in time.
+Leaking compressor valves should be repaired as soon as possible. Flexible reeds and discs should be re-
+placed and the seats resurfaced by grinding. Ring plates often can be resurfaced as well.
+
+Safety Head
+As previously mentioned, it is possible that, under certain conditions, liquid refrigerant may enter the
+compressor through the suction. To prevent damage to the compressor by the hydraulic pressure resulting
+from trapped liquid at the end of the compression stroke, compressors are often fitted with a safety head.
+See Figure 8.
+This head is kept firmly in place by a heavy spring during normal operation, but the entire head will lift when
+the pressure in the cylinder becomes too high, due to liquid refrigerant in the cylinder. This lifting action al-
+lows the liquid to pass into the discharge line without doing any damage.
+The same principle of construction is often applied in compressors equipped with ring plate valves. However,
+only the valve assembly, instead of the entire cylinder head, is held down by the spring. The valve assembly
+lifts when excessive pressure occurs in the cylinder. This construction is shown in Figure 6.
+
+ Figure 6          Compressor Showing Valve Assembly With Safety Spring
+
+
+
+
+Compressor Bearings
+Compressor bearings are usually the sleeve and shell type. The material used for crankshaft bearings is
+bronze for smaller compressors and steel or bronze backed babbitt for large ones. Ball and tapered roller
+bearings are used to a limited extent.
+The connecting rod bearings of small compressors are usually made of bronze. When eccentric type connect-
+ing rods are used, the entire rod is made of bearing bronze so that no separate bearings are required. Larger
+compressors still use steel or bronze backed babbitt bearings.
+The bearings are lubricated either by the splash system or the pressure system. The former system uses the
+bottom part of the crankcase for oil storage; the level is kept high enough for the crank to dip into the oil and
+splash it over the moving parts. The pressure system uses a gear pump, mounted on the end of the crank-
+shaft, which draws oil from a sump in the crankcase and delivers it under pressure through special oil lines or
+drilled passages to the bearings and cylinder walls.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                              Unit 25 • Chapter 116 • Refrigeration Compressors
+196
+
+
+
+        O BJECTIVE 2
+          Describe the construction and operation of a rotary refrigeration compressor.
+
+
+
+
+      ROTARY COMPRESSORS
+      In rotary compressors, the compression of the low-pressure vapour drawn from the evaporator is produced
+      by rotary motion instead of the reciprocating motion that takes place in a piston type compressor. Rotary
+      compressors have several diﬀerent designs, some of which are:
+           • stationary single-blade
+           • rotating sliding vane
+           • helical rotor or screw
+
+      Stationary Single-Blade Design
+      The stationary single-blade rotary compressor, widely used for low capacity refrigeration applications,
+      features a rotor or roller within a cylinder. This rotor or roller is eccentric to the cylinder and drive shaft so
+      that, as the roller rotates, one point on its circumference is always in contact with the cylinder. The vapour to
+      be compressed is pushed around ahead of the roller (Figure 9).
+      In the arrangement of the rotor and cylinder shown in Figure 9, the single blade is spring loaded and is
+      mounted in a slot in the cylinder wall. As the rotor turns, the blade, which is in firm contact with the rotor at
+      all times, moves back and forth in the slot. The blade provides a separation between the suction inlet and the
+      discharge outlet of the cylinder. The discharge port is equipped with a check valve or reed valve to prevent
+      back flow of the high-pressure vapour via the compressor into the low-pressure side when the compressor
+      is not running.
+
+      Figure 7          Operation of a Single-Blade Rotary Compressor
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 25 • Chapter 116 • Refrigeration Compressors                                                                  197
+
+
+Referring to Figure 9, the operation of this compressor is as follows:
+   Position 1: The rotor covers the discharge port while the suction port is open to allow the housing to fill
+               with low-pressure vapour.
+   Position 2: The rotor has moved past the suction port. The vapour ahead of the rotor is being compressed
+               while the increasing cylinder volume behind the rotor draws vapour from the evaporator.
+   Position 3: The vapour ahead of the rotor has reached condenser pressure and is now being displaced
+               through the discharge. Suction still continues behind the rotor.
+   Position 4: Most of the compressed vapour has been discharged from the housing but suction still con-
+               tinues behind the rotor.
+When the rotor returns to the first position, all the compressed vapour is removed from the housing, the
+suction is completed, and a new cycle begins.
+
+Rotating Sliding Vane Design
+The rotating vane compressor, used in low and medium capacity compressors, consists of a cylindrical rotor
+having radial slots into which sliding vanes fit. The rotor is mounted eccentrically in the cylinder so that it
+nearly touches the wall between suction and discharge ports. Heads or end plates close the cylinder oﬀ and
+hold the rotor shaft. The arrangement of rotor, vanes, and cylinder is shown in Figure 10.
+
+Figure 8          Basic Diagram of a Rotating Vane Compressor
+
+
+
+
+During operation, the vanes move back and forth in the slots of the rotating rotor following the contour
+of the cylinder wall, but the edges are held firmly against the wall by centrifugal force, maintaining a good
+seal.
+The refrigerant vapour is drawn in through suction slots or ports in the cylinder wall in the section of the
+cylinder where the volume of the space between vanes, rotor, and wall is increasing. This vapour is trapped
+between the vanes and pushed toward the section with decreasing volume. As a result, the vapour is
+compressed. This compressed vapour is forced into the discharge line via discharge ports in the cylinder wall
+and a reed or check valve.
+
+Helical Rotor (or Screw) Design
+The application of the helical rotor design is primarily in medium and high-capacity refrigeration compres-
+sors. A cutaway view of this type of compressor is illustrated in Figure 11.
+The compressor consists essentially of two mating, specially shaped, helically grooved rotors or screws, in-
+stalled within twin cylinders in a double casing. The casing also contains the inlet and outlet channels as well
+as a hydraulically operated slide valve for capacity control. The male (driving) rotor usually has four helical
+lobes along the length of the rotor, which mesh with the corresponding helical grooves or flutes (usually six)
+on the female (driven) rotor.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                              Unit 25 • Chapter 116 • Refrigeration Compressors
+198
+
+
+      Figure 9          Helical Rotor (or Screw) Compressor
+
+
+
+
+                      (Courtesy of Dunham-Bush)
+
+      Figure 10         Operation of Helical Rotor (or Screw) Compressor
+
+
+
+
+                             (Courtesy of York Corporation)
+
+      Referring to Figure 12, the operation of the screw compressor is as follows:
+          a) As the rotors turn, the vapour is drawn in via the inlet opening into the space between the groove
+             on the female rotor open to the vapour and the corresponding lobe on the male rotor.
+          b) As the rotors continue to rotate, the lobe cuts oﬀ the space from the inlet port so that the vapour is
+             trapped. Rotation of the gears forces this vapour charge axially along and circumferentially through
+             the rotors while, at the same time, reducing the space occupied by the vapour. In this way the va-
+             pour is compressed.
+          c) The interlobe space opens up to the outlet port and the vapour is discharged.
+      This procedure takes place four times per revolution of the male rotor, and since the rotors revolve at very
+      high-speed (up to 3550 r/min), the flow of vapour through the compressor is practically continuous. The
+      screw compressor is a positive displacement unit.
+      When used in a refrigeration system, the compressor is usually directly driven by an electric motor. Motor
+      and compressor are often combined in a single casing to form a hermetic unit.
+      The direction of rotation in rotary compressors is critical. Operation in a reverse direction will cause immedi-
+      ate damage to a screw type design. For this reason, screw compressors are almost always equipped with a
+      phase sequence control which ensures proper rotation. This control looks at the phase configuration of the
+      power supply coming into the compressor control panel.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 116 • Refrigeration Compressors                                                                      199
+
+
+
+  O BJECTIVE 3
+    Describe the construction and operation of a centrifugal refrigeration compressor.
+
+
+
+
+CENTRIFUGAL COMPRESSORS
+In both the reciprocating compressor and the rotary compressor the vapour was compressed by the direct
+action of pistons, vanes, rollers or gears which pushed the vapour into a decreasing space, thus compressing
+it. That is, there is positive displacement forcing the vapour into a smaller volume. In the centrifugal com-
+pressor, however, the vapour is given high velocity by means of a rapidly rotating impeller. Then the high
+velocity vapour travels through specially shaped passages of increasing cross-sectional area where the high
+velocity is converted to pressure. In terms of energy transformation, the kinetic energy of the low pressure,
+high velocity vapour is transformed into potential energy in the high pressure, low velocity vapour.
+The centrifugal compressor consists essentially of a bladed wheel or impeller, which rotates at high speed.
+As was discussed in the chapter on centrifugal compressors, the impeller is surrounded by a volute shaped
+casing and, in many cases, by a ring of diﬀuser vanes in addition to the casing. The refrigerant vapour from
+the suction line is drawn into the centre, or eye, of the impeller. From there the vapour is forced radially
+outwards to the impeller periphery by the action of centrifugal force due to the rapidly rotating impeller. The
+vapour leaves the impeller at high velocity, then flows through the nozzle-shaped channels (diﬀusers) where
+some of the velocity is converted into pressure. Finally, the vapour passes through the volute casing where a
+further conversion of velocity into pressure takes place.
+The advantage of a centrifugal compressor over other types of compressors is its simplicity of operation.
+There are no valves, pistons or cylinders. Since the shaft and impeller are the only moving parts, only the
+bearings supporting the shaft are subjected to wear, thus maintenance is minimal.
+Since the pumping eﬃciency of the centrifugal compressor increases with speed, it is operated at high speed,
+and can therefore be directly coupled to an electric motor or other type of high speed driver.
+Centrifugal compressors are designed as open type compressors (shaft extends through housing) or her-
+metic type compressors (compressor and motor are sealed in one housing).
+One of the main disadvantages of a centrifugal compressor with a single impeller (single stage) is that it is
+usually unable to boost the pressure of the vapour drawn from the evaporator up to the required condenser
+pressure, so the vapour condenses back to a liquid. Only in a few applications where the pressure diﬀerence
+between evaporator and condenser is quite small will a single impeller manage to raise the pressure suﬃ-
+ciently. In most applications the compressor must be equipped with two or more impellers (stages).
+With this arrangement the pressure is boosted in stages. After the vapour pressure is raised a certain amount
+in the first impeller, it is discharged into the inlet of the second impeller which will raise the pressure an equal
+amount.
+This process can be repeated through several more stages. Compressors equipped with more than one im-
+peller are called multistage compressors.
+Multistage compressors are distinguished by the number of pressure stages supplied: two-stage, three-stage,
+etc. The rotor of a two-stage centrifugal compressor is illustrated in Figure 13.
+
+Figure 11          Two-Stage Compressor Rotor
+
+
+
+
+           (Courtesy of York Corporation)
+
+
+
+
+                                            Fourth Class • Part B2
+                                                              Unit 25 • Chapter 116 • Refrigeration Compressors
+200
+
+
+
+        O BJECTIVE 4
+          Describe the construction and operation of seals for refrigeration compressors.
+
+
+
+
+      COMPRESSOR SEALS
+      Shaft seals are used on open type compressors when the compressor and motor are connected together
+      outside of the compressor crankcase. These seals prevent refrigerant and oil leakage along the shaft whether
+      the compressor is operating or at rest. They must also prevent moisture and air from passing into the
+      compressor.
+      In principle, the operation of seals on refrigeration compressors is similar to that of seals used on pumps.
+      Seals can be classed as stationary or rotating.
+
+      Packing Gland Seals
+      This type is used mainly on large capacity ammonia compressors operating at low speeds. The shaft, extend-
+      ing through the compressor crankcase, is sealed by packing made of semi-metallic material impregnated
+      with graphite. When the bolts on the packing gland are tightened, the packing is compressed to form a tight
+      seal (Figure 14).
+
+      Figure 12         Packing Gland Shaft Seal
+
+
+
+
+      A hollow perforated ring called a lantern ring is placed between the two sets of packing. Lubricating oil is
+      pumped to the lantern ring to provide pressurized oil lubrication for the shaft and packing.
+
+      Bellows Seal
+      Figure 15 shows a typical stationary crankshaft seal used on refrigeration compressors.
+      It consists essentially of a metallic bellows soldered at one end to a ring (seal nose) which bears either against
+      a shoulder on the shaft or a seal ring mounted on the shaft. The other end is fastened to a flange which is
+      tightly held against the housing by a cover plate. A seal gasket prevents leakage at this point.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 25 • Chapter 116 • Refrigeration Compressors                                                               201
+
+
+Figure 13         Stationary Crankshaft Seal
+
+
+
+
+Diaphragm Seal
+This rotating type, shown in Figure 16, has a diaphragm soldered to a seal nose; it is held between the
+compressor body and cover plate. The stationary seal nose rubs against the seal collar that rotates with the
+shaft.
+The diaphragm maintains a small but constant pressure between the seal nose and the rotating collar
+regardless of the endwise pressure on the shaft. Oil from the lubrication system reduces friction between the
+stationary nose seal and the rotating collar.
+
+Figure 14         Diaphragm Seal
+
+
+
+
+                                          Fourth Class • Part B2
+                                                              Unit 25 • Chapter 116 • Refrigeration Compressors
+202
+
+
+      Rotating Mechanical Seals
+      Instead of using packing glands, many compressors use mechanical seals to prevent leakage along the shaft.
+      Although mechanical seals have a greater initial cost, they have the following advantages over packing
+      seals:
+           • They require less maintenance.
+           • There is reduced wear on rotating shafts.
+           • Leakage is reduced to a minimum.
+
+      All types of mechanical seals feature two flat sealing surfaces at right angles to the compressor shaft. One of
+      these faces is called the sealing ring and is held in position by a spring. The other, which contacts the sealing
+      ring, is called the mating ring.
+      In the rotating seal illustrated in Figure 17, the sealing ring and spring are held in place by a shell fastened to
+      the compressor shaft with a set screw so the sealing ring rotates with the shaft. The mating ring, however, is
+      held stationary within the compressor casing.
+
+       Figure 15         Rotating Seal
+
+
+
+
+      As the shaft turns, the rotating sealing ring is forced against the mating ring, preventing leakage between the
+      two faces. “O” ring gaskets prevent leakage between the casing and the mating ring as well as between the
+      shaft and the sealing ring.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 25 • Chapter 116 • Refrigeration Compressors                                                                 203
+
+
+
+  O BJECTIVE 5
+    Calculate the capacity, efficiency, and compression ratio of a refrigeration compressor.
+
+
+
+
+COMPRESSOR CAPACITY
+Refrigerant, when vaporized at a temperature corresponding to the pressure in the evaporator, has a definite
+volume. A compressor must remove this vapour as fast as it is formed, otherwise a rise in vapour pressure
+will cause an increase in the boiling point of the liquid refrigerant, which will have an adverse eﬀect on the
+entire cooling system. At the same time, the compressor must increase the pressure of the vapour so its
+saturation temperature is above that of the cooling medium in the condenser. A refrigeration system must
+also be designed so that the compressor has adequate capacity to meet peak load demands.
+
+
+PISTON DISPLACEMENT
+Piston displacement is the volume of refrigerant that can be circulated through all the cylinders in a recipro-
+cating compressor per unit of time. Most manufacturers rate the displacement of compressors in terms of
+cubic meters per minute or hour.
+The volume displaced per minute or hour depends on the
+     • cylinder bore
+     • length of stroke
+     • number of cylinders
+     • number of revolutions per minute
+     • volumetric eﬃciency
+As a compressor completes one revolution, each cylinder is permitted to fill with low-pressure refrigerant on
+the intake stroke. Then the vapour is compressed to the condenser pressure when each piston completes its
+upward or compression stroke. The size of compressor required for a particular application will depend on
+the volume to be compressed.
+Piston displacement can be calculated by the following formula:
+         V=AxLxNxR
+Where:
+         V = Volume, m3/ min (ft3/min)
+         A = Cross-sectional area of cylinder, m2 (ft2)
+         L = Length of stroke, m (ft)
+         N = Number of cylinders
+         R = Revolutions per minute
+
+
+
+
+                                            Fourth Class • Part B2
+                                                              Unit 25 • Chapter 116 • Refrigeration Compressors
+204
+
+      Example 1
+      A two cylinder compressor has a 100 mm (3.94 in) bore and a stroke of 120 mm (4.7 in). Calculate the volume
+      compressed per minute and per hour if the compressor operates at 400 r/min.
+
+      Solution:
+              Diameter = 100 mm
+                          = 0.10 m
+              Radius      = 0.05 m
+                       A = πr2
+                          = 3.14 x (0.05)2 m2
+                            = 3.14 x 0.0025 m2
+                            = 0.00785 m2
+                       L = Stroke = 120 mm
+                          = 0.12 m
+                       V = A x L x N x R ( per minute )
+                            = (0.00785 m2 x 0.12 m)/r x 2 x 400 r/min
+                            = (0.00942 m3) x 2 x 400/min
+                            = 0.001884 x 400 m3/min
+                            = 0.754 m3/min (Ans.)
+                  Volume
+                  _______
+                            = 0.754 m3 x 60 min/h
+                   hour
+                            = 45.24 m3/h (Ans.)
+
+
+
+      If we extend Example 1 by assuming that the refrigerant is R-717 (ammonia) and that the evaporator oper-
+      ates at -15°C (standard conditions), then the specific volume of the vapour is 0.508788m3/kg (from Refriger-
+      ant Tables). Thus, the compressor in Example 1 will circulate the following mass of refrigerant per minute:
+
+                          volume/min
+              Mass/min =_____________
+                        specific volume
+                             0.754 m3/min
+                          = ______________
+                            0.508788 m3/kg
+
+                          = 1.48 kg/min (Ans.)
+
+
+      Example 1 shows the theoretical amount of vapour compressed. The actual amount will be somewhat lower
+      as there is always a small amount of vapour remaining in the clearance between the piston and the cylinder
+      head after completion of the compression stroke. Refrigerant in this space will not be discharged. Instead, it
+      must expand to the suction or evaporator pressure before additional vapour can enter the compressor.
+
+
+
+
+                                                    Fourth Class • Part B2
+Unit 25 • Chapter 116 • Refrigeration Compressors                                                                   205
+
+
+VOLUMETRIC EFFICIENCY
+In the preceding discussion, it was assumed that at each stroke of the piston the cylinder would fill com-
+pletely with vapour at exactly the same pressure and temperature at which it left the evaporator. This result
+is not true of actual compressors.
+The volume, and therefore the mass, of refrigerant that flows into a cylinder is always less than this theoreti-
+cal amount for several reasons.
+One reason is the fact that the walls of the compressor cylinder are considerably warmer than the cold va-
+pour leaving the evaporator. The hot cylinder walls raise the temperature of the vapour that flows into the
+cylinder. The heated vapour in the cylinder expands and prevents additional cold vapour from entering.
+Another reason is the fact that the vapour entering the cylinder must first flow through the suction valves. In
+doing so, there is a pressure drop due to the friction of the vapour flowing through the small valve openings.
+As a result, the pressure inside the cylinder is always somewhat lower than that in the evaporator and the
+suction pipe. Therefore, the vapour inside the cylinder will expand, resulting in a smaller mass of refrigerant
+in each cubic metre of cylinder space.
+Still another reason is that all reciprocating compressors are built with a slight clearance, about 0.4 mm to
+0.8 mm, between the top of the piston and the cylinder head. If the piston could just touch the top of the
+cylinder at the end of each stroke, all of the vapour left in the cylinder would be forced out through the
+discharge valve. However, due to the clearance space, a small amount of gas will remain in the cylinder after
+the piston reaches the top of its travel. As the piston starts its downward stroke, this trapped vapour expands.
+Thus, instead of having an empty cylinder which can fill completely with vapour from the evaporator, the
+cylinder is already partially filled with vapour. As this trapped vapour always remains in the cylinder, it de-
+creases the mass of vapour that can flow into the cylinder from the evaporator.
+For these reasons, the compressor cylinder cannot be filled with a volume of vapour equal to its piston dis-
+placement. Although the eﬀect of clearance volume can be computed, the total eﬀect of the various factors
+that decrease the mass of refrigerant vapour flowing into a cylinder cannot be computed exactly. Therefore,
+it is necessary to run tests on compressors in order to determine how much vapour can actually enter into a
+cylinder of a given size. From the results of these tests, it is possible to compute the mass of vapour that can
+flow into the cylinder of any compressor.
+The eﬀect of all the foregoing factors determines the volumetric eﬃciency of a compressor. Volumetric
+eﬃciency is the ratio of the actual mass of refrigerant in a cylinder to the mass that the cylinder can theoreti-
+cally hold, or:
+                                             Actual mass
+                 Volumetric Eﬃciency = ______________ x 100%
+                                         Theoretical mass
+Example 2
+The theoretical mass of refrigerant moved in the compressor in Example 1 was 8.28 kg/min. If the compres-
+sor had a volumetric eﬃciency of 75%, then what is the actual mass moved?
+
+Solution:
+Transposing:
+                                         Actual mass
+                 Volumetric Eﬃciency = ______________ x 100%
+                                       Theoretical mass
+                          Actual mass = Volumetric Eﬃciency x Theoretical mass
+
+                          Actual mass = 0.75 x 8.28 kg/min
+
+                          Actual mass = 6.21 kg/min (Ans.) or 13.7 lb/min
+
+Thus, the actual refrigerating eﬀect of this system will be considerably less (25% less) than its theoretical
+refrigerating eﬀect.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                             Unit 25 • Chapter 116 • Refrigeration Compressors
+206
+
+
+      COMPRESSION RATIO
+      Compression ratio may be defined as the absolute head or discharge pressure divided by the absolute suc-
+      tion or inlet pressure.
+      Note that a pressure gauge mounted on a compressor will indicate zero pressure when connected to a sys-
+      tem under only atmosphere pressure. To find the absolute pressure in a system, one must add approximately
+      101 kPa (more precisely, the local atmospheric pressure at the time of observation) to the gauge pressure.
+
+      Example 3
+      If the gauge pressure at a compressor discharge indicates 1120 kPa (162 psi) and the suction pressure gauge
+      indicates 70 kPa (10 psi), what is the compression ratio?
+
+      Solution:
+                                  absolute discharge pressure
+              Compression Ratio = _______________________
+                                   absolute suction pressure
+
+                                 = 1120 kPa + 101 kPa
+                                   ________________
+                                    70 kPa + 101 kPa
+
+                                 = 1221  kPa
+                                   ________
+                                    171 kPa
+
+                                 = 7.14 ( Ans. )
+      Note that the compression ratio is not equal to the ratio of the discharge gauge pressure to suction gauge
+      pressure.
+      A compressor should be operated at its designed compression ratio for highest operating eﬃciency. An
+      increase in the compressor ratio will result in higher discharge temperatures and larger power consumption.
+      Higher temperatures will also accelerate the chemical reaction of materials such as lubricating oil and oxy-
+      gen, resulting in higher maintenance costs.
+
+
+
+
+                                                   Fourth Class • Part B2
+

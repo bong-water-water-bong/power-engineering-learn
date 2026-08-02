@@ -1,0 +1,819 @@
+                                                                            4th Class • Part B2
+
+                                                       CHAPTER 136
+
+
+                                              Heat Gains & Losses
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the various ways a building gains and loses heat.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Define heat transmission terminology.
+
+    2. Describe the heat gains that occur in a building due to conduction, infiltration, radiation
+       and ventilation.
+
+    3. Describe the heat gains that occur in a building due to people, lighting, electric motors,
+       appliances and cooking.
+
+    4. Describe the heat losses that occur in a building due to conduction, convection,
+       radiation, infiltration and ventilation.
+
+
+
+
+                                                                                                     535
+                                                               Unit 28 • Chapter 136 • Heat Gains & Losses
+536
+
+
+      INTRODUCTION
+      Buildings gain and lose heat in many ways. Building operators must recognize these gains and losses which
+      must be kept to a minimum to control operating costs of the building.
+      Too much heat gain means the air conditioning equipment will have to work longer than needed to maintain
+      a comfortable temperature in the summer months
+      Too much heat loss means the heating system equipment will have to work longer than needed to maintain
+      a comfortable temperature in the winter months.
+
+
+
+
+                                              Fourth Class • Part B2
+Unit 28 • Chapter 136 • Heat Gains & Losses                                                                           537
+
+
+
+    OBJECTIVE 1
+   Define heat transmission terminology and identify conversions or related units.
+
+
+
+DEFINITIONS                 SYMBOLS
+Thermal transmission or rate of heat flow: the quantity of heat flow from all mechanisms, in unit time, under
+the conditions prevailing at that time (Q or W).
+Note:    Heat energy always moves from a warmer source to a cooler source.
+Thermal conductivity (λ): the thermal heat flow, by conduction only, through a unit area of a single uniform
+type of material (W/m°C) (Btu/hr/ft2°F).
+Thermal conductance (C): the thermal heat flow through a unit area of a non-uniform, composite material
+when a unit average temperature diﬀerence is established between the surfaces (W/square m°C) (Btu/hr/
+ft2°F).
+Thermal resistance (R): the reciprocal of thermal conductance. In other words, it is the value of a given ma-
+terial’s ability to resist heat transfer or flow. Simply stated, the higher the R-value, the greater the insulating
+value or resistance to heat flow. 1/C as well as 1/h, 1/U or x/λ, where x is thickness (square m°C/W) (ft2°F/
+Btu/hr).
+Thermal transmittance or U-factor (U): It is the thermal heat flow (transmission) through unit areas of a wall,
+door, window, etc., for every degree temperature diﬀerence between the air/fluid inside and the air/fluid
+outside. (W/square mK or W/square m°C) (Btu/hr/ft2°R or Btu/hr/ft2°F).
+
+
+
+
+                                            Fourth Class • Part B2
+                                                                     Unit 28 • Chapter 136 • Heat Gains & Losses
+538
+
+
+      CONVERSIONS                  CONVERSION FACTORS
+      Many texts used in industry today are in USCS (Imperial) units. When you purchase a new boiler or furnace,
+      etc. the capacity may be listed in USCS heat units, the British Thermal Unit (Btu per hour).
+      The following conversion factors will be useful when needed:
+
+                                Conversion Factors
+                   USCS Heat Unit: British Thermal Unit (Btu)
+                       SI Heat Unit: Joule (J) and 1J/s = 1W
+                                     1 Btu    =     1055 J
+                                   1 Btu/s    =     1055 J/s
+                                              =     1055 W
+                                              =     1.055 kW
+                                   1 Btu/h    =     1055 J/h
+                                              =     17.5833 J/min
+                                              =     0.2931 J/s
+                                              =     0.2931 W
+                                      1W      =     3.412 Btu/h
+                                       1 ft   =     0.3048 m
+                                1 square ft   =     0.092 903 square m
+                                 1 cubic ft   =     0.028 317 cubic m
+                                       1m     =     3.2808 ft
+                               1 square m     =     10.7639 square ft
+                                 1 cubic m    =     35.3145 cubic ft
+         1 CFM (CFM = cubic feet per min-     =     0.472 L/s or 1.7 cubic m/h
+                                     ute)
+                                      1 L/s   =     2.1186 CFM
+                              1 cubic m/h     =     0.5882 CFM
+                                     1 h.p.   =     746 W or 2545 Btu/h
+                                      1W      =     0.001 341 h.p.
+                                   1 Btu/h    =     0.000 392 9 h.p.
+                       1 Btu/h/square ft°F    =     5.678 W/square m°C
+                          1 W/square m°C      =     0.1761 Btu/h/square ft°F
+                                      1 psi   =     6.89 kpa
+                            1 pound force     =     4.45 newtons
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 28 • Chapter 136 • Heat Gains & Losses                                                                      539
+
+
+
+     O BJECTIVE 2
+     Describe the heat gains that occur in a building due to conduction, infiltration, ventilation
+     and radiation.
+
+
+
+HEAT GAINS
+Heat gets into an air conditioned space in many diﬀerent ways, all of which must be considered. The amount
+of heat gained from each cause must be calculated before the total heat gain, or its equivalent cooling load,
+can be estimated.
+The major types of heat gains may be divided into two groups: external heat gains and internal heat gains.
+
+External Heat Gains
+External heat gains include those by conduction, infiltration, ventilation and solar radiation.
+
+Conduction Heat Gains
+Conduction heat gains are based on the assumption that the temperature of the outer surface of the building
+is the same as the outdoor design condition. That is, they do not include the additional heat that will flow
+through the wall, roof and glass areas when the sun’s rays fall directly upon these surfaces. Solar heat gains
+change from hour to hour, according to the position of the sun; they will be discussed later.
+When calculating conduction heat gains, it is important to know the construction details of the walls as well
+as the roof and the types of windows and doors because of the diﬀerence in the U-factor value of each com-
+ponent, which will be explained shortly.
+The amount of heat that will flow through a square metre of shaded window, wall, roof or floor depends
+upon the overall resistance, or thermal conductivity, of the materials used in construction and the diﬀerence
+in the temperatures of their inner and outer surfaces. Stating this principle in another way: the more resis-
+tance the insulation in the construction oﬀers against the conductance of heat, the smaller will be the total
+amount of heat flowing through the material during a unit length of time, for each degree of temperature
+diﬀerence.
+The transmittance to heat flow is known as the overall coeﬃcient of heat transmission, commonly called
+the U-factor. The U-factor for common types of walls, floors, roofs, windows, ceilings and partitions can be
+found in tables published in the ASHRAE Handbooks of Fundamentals. Excerpts of some of these tables are
+included in this chapter for example and assignment calculations
+Note that Table 3 lists the thermal resistance value (R) for each of the components included in various types
+of walls. To convert the total thermal resistance (RT) of the wall to the U-factor, use the equation:
+         U factor for a material =      1
+                                    ________
+                                    R (Total)
+
+Or                                1
+                              U = __
+                                  RT
+
+
+
+
+                                           Fourth Class • Part B2
+                                                                   Unit 28 • Chapter 136 • Heat Gains & Losses
+540
+
+      The amount of heat a known surface area will transfer into a conditioned space can easily be determined
+      when the U-factor and the dry-bulb temperatures on both sides of the surface in question are known and
+      substituted in the conduction heat gains formula:
+               H = A x U x TD
+      Where    H = heat conducted through the surface, in J/s or W (Btu/hr)
+                                               2   2
+               A = net area of surface, in m (ft )
+                                                                            2
+               U = coeﬃcient of heat transmission, in W/m2°C (Btu/hr ft °F)
+              TD = the temperature diﬀerence, or Delta T (ΔT), between the desired design indoor temperature,
+                    e.g.: plus 20°C (68°F), and the design outdoor temperature on the coldest day (on average),
+                    e.g.: minus 30°C (-22°F). Delta T in this case would be 50°C (50°F).
+
+      Figure 1          Insulated Frame Wall
+
+
+
+
+               1. Outside surface (6.7 m/s wind or 22 ft/sec, 15 mi/hr)
+               2. Wood siding, 12.7 mm by 203.2 mm (1/2 in, x 8 in) lapped (average)
+               3. Sheathing, 12.7 mm (1/2 in) vegetable fibre board
+               4. R-11 mineral fibre batt
+               5. Nominal 50 mm by 100 mm (2 in x 4 in) wood stud
+               6. Gypsum wallboard, 12.7 mm (1/2 in)
+               7. Inside surface (still air)
+      Example 1:
+      Calculate the U-factor of a 38.1 mm by 88.9 mm stud wall, similar to the one illustrated in Figure 1. There is
+      an 88.9 mm mineral fibre insulation (R-1.94) in the stud space. The inside finish is 12.7 mm gypsum board;
+      the outside is finished with 12.7 mm vegetable board sheathing and 12.7 mm by 203.2 mm wood lapped
+      siding. Deem the season to be winter, studs to be of spruce, framing to be 15% of total area and surfaces to be
+      non-reflective.
+
+
+
+
+                                                   Fourth Class • Part B2
+Unit 28 • Chapter 136 • Heat Gains & Losses                                                                    541
+
+Solution 1:
+Use Table 1 and Table 3 (later in this chapter) to obtain the total R value for the wall.
+
+                                                 Insulation              Framing
+     1. Outside Surface (6.7 m/s wind)             0.030                  0.030               Table 1
+     2. Wood bevel lapped siding                   0.140                  0.140               Table 3
+     3. 12.7 mm sheathing                          0.230                  0.230               Table 3
+     4. 88.9 mm mineral fibre batt                 1.940                     -                Table 3
+     5. 38.1 mm by 88.9 mm stud                      -                     0770               Table 3
+          (nominal 50 x 100 mm)                      -                       -
+     6. 12.7 mm gypsum wallboard                   0.079                  0.079               Table 3
+     7. Inside surface (still air)                 0.120                  0.120               Table 1
+          Totals                                   2.540                  1.370
+                                                    (R1)                   (R2)
+
+
+The resistance of the heat paths through both the insulation and the stud are diﬀerent and have to be
+considered separately. Then, a “U-factor” for each can be calculated. Finally, an average U-factor for the
+wall can be determined. However, R value for the studs cannot be read directly from Table 3. The R value
+listed is the range 9.37 - 7.70 per m thickness, depending on the wood density. Without further information,
+we must assume the worst case, which is R = 7.70/m. Since the studs are nominally 100 mm or 0.1 m thick,
+R = 7.70/m x 0.1m = 0.770.
+Therefore:
+        U1 = 1
+             __
+             R1
+
+                  1
+        U1 = ___________
+             2.54 m2°C/W
+
+        U2 = 1
+             __
+             R2
+
+                  1
+        U2 = ___________
+             1.37 m2°C/W
+
+              = 0.73 W/m2°C
+
+
+Since framing is 15% of the wall, the average U will be:
+        Uav = (0.85 x 0.39 W/m2°C) + (0.15 x 0.73 W/m2°C)
+              = 0.33 W/m2°C + 0.11 W/m2°C
+              = 0.44 W/m2°C (Ans.)
+
+
+
+
+                                            Fourth Class • Part B2
+                                                                    Unit 28 • Chapter 136 • Heat Gains & Losses
+542
+
+      Example 2:
+      Determine the U-factor of a window with wood storm sash and frame, containing double insulating glass
+      with 13 mm air space, for winter conditions.
+
+      Solution:
+      From Table 4, the U-factor is 1.8 W/m2°C with no shade and 1.4 W/m2°C with indoor shade. The wood sash
+      and window frame also must be considered when determining the window U-factor. Table 5 gives Adjust-
+      ment Factors which cover this; from Table 5, the factor is found to be 0.95. Therefore, the calculation be-
+      comes as follows:
+      With no shade: 1.8 × 0.95 = 1.71 W/m2°C (Ans.)
+      With indoor shade: 1.4 × 0.95 = 1.33 W/m2°C (Ans.)
+      The “overall” average transmittance of a wall (Uo) can be found by using the following formula, or by calculat-
+      ing each part of the wall separately.
+
+                  U x A + Uwindow x Awindow + Udoor x Adoor
+                  _________________________________
+              Uo = wall wall
+                                  Ao
+
+      where       Awall = net area of wall
+                   AO = gross area of wall
+
+      Infiltration
+      The inconvenience of fumes, smoke and odours is controlled by continuously exhausting some of the air and
+      replacing it with outdoor air, to dilute the contaminants in the occupied space. This cleaning is achieved by
+      infiltration and ventilation.
+      The leakage of outdoor air into a building through cracks and openings is called infiltration. The forcing of air
+      into a building by means of fans is called ventilation. Both are accompanied by external heat gains.
+      When outdoor air infiltrates into an air conditioned space during summer, it carries with it the higher sen-
+      sible and latent heat of hot, humid outdoor air. Heat must be removed from this outside air to cool it to the
+      indoor design temperature, which imposes an additional load on the air conditioning equipment, called the
+      infiltration or ventilation load.
+      In order to estimate this load, the amount of air involved must be determined. There are two methods of
+      estimating the quantity of air entering by means of infiltration:
+           • The crack method
+           • The air change method
+      The crack method is based upon the average quantities of air known to enter through doors and through
+      cracks of various widths around windows and doors when the wind velocity is constant. Table 6 lists the
+      approximate number of cubic metres per hour of infiltration per lineal metre of crack for various types of
+      windows.
+      Note:   An assumed wind velocity of 24 km/h (15 mph) is used to calculate the winter infiltration heat
+              losses. An assumed wind velocity of 12 km/h (7.5 mph) is used to calculate summer infiltration
+              heat gains.
+      The air change method is quicker, but less accurate than the crack method; consequently, its use is limited to
+      residences and small commercial buildings. It involves the use of tables showing the number of air changes
+      per hour expected in rooms with various exposures. For instance, as indicated in Table 7, rooms with win-
+      dows or doors in one wall will have one air change per hour; rooms with exposures in three or more walls
+      will have two air changes per hour.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 28 • Chapter 136 • Heat Gains & Losses                                                                          543
+
+Example 3:
+A corner oﬃce, 3.75 m x 3 m x 2.75 m (12.3 ft x 9.8 ft x 9 ft) high, has one window on each of the two exterior
+walls. Using the air change method, calculate the amount of window infiltration air.
+
+Solution:
+                Volume of room = 3.75 m x 3 m x 2.75 m (12.3 ft x 9.8 ft x 9 ft)
+                                  = 30.94 m3 (1092.4 ft3)
+        Estimated air changes = 1.5 per hour
+             Infiltration volume = 1.5 x 30.94 m3 (1.5 x 1092.4 ft3)
+                                  = 46.41 m3/h (1638.64 ft3/h) (Ans.)
+
+Ventilation
+Most local codes specify a minimum amount of outdoor air which must be supplied for buildings of various
+occupancy types and activities. Typically, the amount of outdoor air suggested, in m3/h (cubic metres/hour)
+per person, may vary from a minimum of 8.5 m3/h (300.1 ft 3/h) per person in places where there is no smok-
+ing, to up to 85 m3/h per person for places where there is heavy smoking.
+One should never depend upon infiltration to provide the necessary ventilation, as on still days infiltration
+can drop to zero unless windows are opened; open windows will place an excessive load on the air condition-
+ing system.
+Furthermore, the fact that infiltrating air carries with it dust, and sometimes fumes and smoke, seldom
+makes this alternative acceptable for comfort conditions.
+The introduction of a controlled amount of ventilation air into a building oﬀers the following advantages:
+     • The ventilation air is introduced through the air conditioning equipment in a constant quantity to
+       maintain a positive pressure within the building. This positive pressure will cause an outward escape
+       of air through cracks, windows and doors and thus control or eliminate infiltration.
+     • Ventilation air can easily be filtered, thereby reducing the labour and expense involved in cleaning
+        and redecorating.
+The amount of ventilation air required to adequately pressurize a space is seldom less than one air change
+per hour. In all cases, it must be greater than the total infiltration rate plus the positive exhaust rate created
+by exhaust fans serving rest rooms and kitchens. It must also meet the m3/h per person ventilation require-
+ments listed in Table 8.
+To summarize, the ventilation rate is based upon the larger of two requirements:
+     • Infiltration rate plus exhaust rate plus a small additional rate to maintain a positive pressure.
+      • The m3/h (ft3/h) requirements per person.
+Caution: After 1973, the drive for energy conservation became so intense that ventilation almost became
+            a bad word. It was an easy target for energy conservation; a few changes in control settings and
+            the building energy consumption could be reduced. However, this is a dangerous procedure; by
+            decreasing the rate of ventilation, we risk aﬀecting not only comfort, but potentially also public
+            health.
+The arbitrary reduction of ventilation rates to save energy is a poor practice. Losses in employee eﬃciency
+and increased sick time may well more than oﬀset the savings. Reducing infiltration rates and banning smok-
+ing in the building could be more eﬀective.
+It is also important to remember that changes in the use and occupancy of buildings may well necessitate
+changes in the ventilation rate. The original rate set by the designer should be periodically reviewed and
+reset to suit the actual occupancy and use.
+Once the volume of outdoor air required for ventilation needs is established, the heat gain load can be
+calculated.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                                    Unit 28 • Chapter 136 • Heat Gains & Losses
+544
+
+
+      Solar Heat Gains
+      Thus far, the heat gains considered are the result of air temperature diﬀerence only. If it were possible to
+      have perfect shading to prevent the sun’s rays from striking a building, the conduction heat gains would be
+      the only external gains to consider. However, in most applications, the sun load, or solar heat gain, must be
+      taken into account.
+      Solar heat is the result of the radiant rays of the sun. Radiant heat rays are similar to light rays, because they
+      travel in straight lines. Furthermore, these rays do not heat the air space directly, but heat the object or
+      surface on which they fall. The object or surface will in turn transmit this heat by conduction, radiation and
+      convection to the air space or other objects. As well, radiant solar rays can, like light rays, be reflected by a
+      bright surface. Transparent materials reflect or absorb a small percentage of the radiant or solar rays; thus, a
+      portion of the solar energy passing through glass results in heat gain by convection and radiation.
+      Solar heat gains are variable and will change depending on
+           • the latitude
+           • the season of the year
+          • the time of day
+      Each one of these aﬀects the angle of the sun’s rays, which determines the amount of reflected energy.
+      One of the most diﬃcult problems is determining the peak load time. It will be appreciated that, because of
+      the varying types of heat gains, some care must be taken to establish when the peak load will occur. The time
+      of the maximum solar heat gain should not always be assumed to be the time of the overall maximum load.
+      It is possible a building, such as a restaurant, may have a heavy occupancy occurring at a time when the solar
+      heat gain will be low. In calculating solar heat gains, the orientation of the building and the type of shading
+      both aﬀect the solar gain.
+      Various methods are used to reduce summer solar heat gains. Windows may be furnished with reflective
+      glass, heat absorbing glass, awnings, shades or blinds, each of which is eﬀective in reducing solar gains. A
+      new building should be designed with the reduction of summer cooling load as a prime consideration.
+      Adequate insulation is essential and light coloured roofing will also reduce the cooling load considerably.
+      When making a cooling load survey of an existing building, it is important to remember how the overall
+      cooling load may be reduced by using any or all of the above means.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 28 • Chapter 136 • Heat Gains & Losses                                                                         545
+
+
+
+  O BJECTIVE 3
+    Describe the heat gains that occur in a building due to people, lighting, electric motors,
+    appliances and cooking.
+
+
+
+HEAT GAINS
+Internal heat gains include gains from people, lighting, motors, appliances and cooking.
+
+Heat Gains from People
+The heat load due to people will depend on the activity of the people in the building to be air conditioned,
+and will be in the form of both sensible and latent heat. The latent heat is contained in the water vapour is
+liberated from a body in the form of perspiration. This latent heat must be removed from the water vapour,
+which will cause the water to condense on the coil of the cooling equipment.
+Table 9 indicates various types of activity and application, with the resulting heat gain expected.
+
+Heat Gains from Lighting
+The heat given oﬀ by light fixtures is not greatly aﬀected by the room temperature, but depends mainly upon
+the power rating.
+The heat gain from incandescent lighting fixtures is calculated by adding the power rating of each fixture. The
+resulting sum represents the heat gain, in watts.
+To calculate the heat gain from fluorescent lighting fixtures, total the power ratings and multiply by 1.2 to
+allow for the additional heat generated by the ballast. In other words, add 20% to the heat gained from the
+power consumption of the fluorescent tubes.
+Heat gains from lighting can be reduced by recessing the fixtures to keep some of the heat from entering
+the room. Fixture manufacturers issue data books showing correction factors to use for the various arrange-
+ments and types of fixtures.
+
+Heat Gains from Electric Motors
+Electric motors give oﬀ sensible heat while running. The heat equivalent of the motor load must be removed
+by the cooling equipment. This is true whether the motor load is in the conditioned room or in the air stream.
+As an example, consider a motor driving a supply fan. Assume the output of the motor is 3.73 kW (5 HP) and
+that the motor is outside the fan chamber. The 3.73 kW (5 HP)delivered to the fan is energy added to the
+air stream. The heat equivalent of 3.73 kW is 3730 W (12 725 Btu/h). Regardless of where the 3730 W came
+from, the cooling equipment must still do the same cooling job whether the heat gain comes from the room,
+through the ductwork or from the fan.
+Of course, motors aren’t 100% eﬃcient. So, in order for the motor to put out 3.73 kW, its input must be larger
+than 3.73 kW. Assume the eﬃciency of a 3.73 kW motor is 80%. Then the input to the motor is 4.66 kW
+(3.73 kW/0.80 = 4.66 kW). Of course, this energy arrives at the motor in the form of electricity, but even-
+tually it is all converted to heat. Generally, the heat equivalent of the input electrical energy is considered
+part of the room load. Table 10 takes this fact into consideration; all that is necessary is to multiply the last
+column by the nameplate rating (in HP) of the motor. The motor not running continuously, must be taken
+into account.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                                 Unit 28 • Chapter 136 • Heat Gains & Losses
+546
+
+
+      Heat Gained from Appliances
+      Restaurants have food preparation equipment installed in conditioned areas for preparing meals. In beauty
+      parlours, devices such as hair dryers, permanent wave machines and hair clippers all add to the internal heat
+      gains and must be accounted for.
+      Heat gains from various types of electric equipment and gas fired equipment are given in Table 11 and
+      Table 12.
+
+      Heat Gained from Cooking
+      If cooking equipment installed in a conditioned space is hooded and an exhaust fan is installed, only 50% of
+      the calculated heat gain from the equipment should be considered. If all the calculated heat gained during
+      cooking is used, the heat gain from each serving of food should not be added.
+      However, if food is cooked outside the conditioned area, the sensible and latent heat given oﬀ by the food
+      when it is served should be considered. A common practice is to use 8.8 W of sensible heat plus 8.8 W of
+      latent heat gains per serving.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 28 • Chapter 136 • Heat Gains & Losses                                                                         547
+
+
+
+  O BJECTIVE 4
+    Describe the heat losses that occur in a building due to conduction, convection,
+    radiation, infiltration and ventilation.
+
+
+
+HEAT LOSSES FROM A BUILDING
+When outdoor temperature is below the temperature inside a building, heat will escape from the building.
+The lower the outdoor temperature, the more heat will escape. To maintain comfortable conditions inside a
+building, any heat loss must be replaced by the heating system. To keep the cost of heating as low as possible,
+it is necessary to keep heat losses to a minimum. Heat is lost from a building by conduction, convection, and
+radiation.
+
+Conduction, Convection, and Radiation
+Heat is conducted through building walls, ceilings and floors from the warmer inner surfaces to the cooler
+outer surfaces.
+Warm room air near the cooler outside walls and ceiling gives up some of its heat. As the air cools, it be-
+comes heavier, falls toward the floor and is replaced by warmer air which, in turn, gives up heat. Convection
+currents are set up; heat is thus lost by convection.
+Warmer objects and surfaces in the rooms radiate heat to the colder outside walls.
+These heat losses can be reduced to a large extent by adding a layer, or layers, of insulation such as fibreglass
+or Styrofoam to the surfaces. Heat losses through large, single-pane window sections are four times as great
+as through ordinary walls. By using double glass panes, these heat losses can be cut in half.
+
+Infiltration
+Heat is also lost by the leakage of air into and out of the building, defined earlier as infiltration. Most of
+this air leakage takes place around windows and doors and, to some extent in cases of poor construction,
+through building walls. Cold air which leaks into a building must be heated by the heating system which in-
+creases fuel consumption. Warm air will tend to leak out of the building as well.
+Infiltration can be reduced by thoroughly caulking around frames and by weather stripping of doors and
+windows.
+The amount of heat lost by conduction, convection, radiation and infiltration is directly aﬀected by the wind
+velocity. The stronger the winds, the more heat is lost.
+
+Ventilation
+Although infiltration should be kept to a minimum, a certain amount of fresh air is required to provide
+ventilation and prevent excessive moisture build-up within a building. This air is provided by opening win-
+dows in smaller buildings or mechanical ventilating systems in larger buildings.
+Since the heat of the stale warm air vented to the outside is lost and the cold fresh air has to be warmed
+again, ventilation puts an extra load on the heating system. Therefore, ventilation should be limited to what
+is necessary to maintain comfortable conditions in the building.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                                        Unit 28 • Chapter 136 • Heat Gains & Losses
+548
+
+
+
+      Table 1            Surface Conductances for Air W/m °C
+                                                           Surface Emittance
+      Position of        Direction of            Non-Reflective                     Reflective             Reflective
+      Surface            Heat Flow                  ε = 0.90                         ε = 0.20               ε = 0.05
+                                                 hi            R               hi                R    hi                R
+      STILL AIR
+      Horizontal         Upward                 9.26          0.11        5.17               0.19    4.32           0.23
+      Sloping - 45º      Upward                 9.09          0.11        5.00               0.20    4.14           0.24
+      Vertical           Horizontal             8.29          0.12        4.20               0.24    3.35           0.30
+      Sloping - 45º      Downward               7.50          0.13        3.41               0.29    2.56           0.39
+      Horizontal         Downward               6.13          0.16        2.10               0.48    1.25           0.80
+
+      MOVING AIR                                 ho            R
+      6.7 m/s Wind       (winter)               34.08         0.030
+      3.4 m/s Wind       (summer)               22.72         0.044
+                                                         (Courtesy of ASHRAE)
+
+
+
+      Table 2         Coefficients of Transmission (U) for Doors W/m2K
+                                                                                Winter                       Summer
+      Door       Description                                No           Wood                Metal         No
+      Thickness,                                            Storm        Storm               Storm         Storm
+      mm                                                    Door         Door                Door          Door
+      34.93           Wood, solid core flush door           2.22         1.48                1.59          2.16
+      44.45           Wood, solid core flush door           1.87         1.59                1.42          1.82
+                        with single glazing                 2.61         1.65                1.82          2.50
+                        with insulating glass               2.10         1.42                1.53          2.04
+      44.45           Steel, solid urethane foam core
+                        with thermal break                  1.08         0.91                0.97          1.02
+      44.45           Steel, solid urethane foam core
+                        without thermal break               2.27         ---                 ---           2.22
+                                                        (Courtesy of ASHRAE)
+
+
+
+
+                                                        Fourth Class • Part B2
+Unit 28 • Chapter 136 • Heat Gains & Losses                                                                                          549
+
+
+Table 3                Thermal Properties of Typical Building and Insulating Materials --- Design Values
+                                                                                                  Resistance (R)
+
+                                                                                  Conduc-     Per m          For Thick-   Specific
+                                                                  Conductivity     tance    Thickness       ness Listed     Heat
+                                                    Density           λ             (C)        (1/λ)           (1/C)         kJ/
+Description                                          kg/m3          W/mºC         W/m2ºC     mºC/W            m2ºC/W       (kgºC)
+BUILDING BOARD
+ Boards, Panels, Subflooring, Sheathing,
+ Woodboard, Panel Products
+ Gypsum or Plaster Board 12.70 mm                      800             ---         12.61         ---          0.079          ---
+ Plywood (Douglas Fir) 9.53 mm                         544             ---         12.10         ---          0.083          ---
+ Vegetable Fibre Board Sheathing, regular density
+ 12.70 mm                                              288             ---         4.32          ---           0.23         1.30
+ Particle board, medium density                        800           0.135          ---         7.36            ---         1.30
+
+INSULATING MATERIALS
+  Blanket and Batt
+ Mineral Fibre, fibrous form processed from rock,
+ slag, or glass 76.2-101.6 mm                       4.8 - 32.0         ---         0.52          ---           1.94          ---
+ Board and Slabs
+ Glass fibre, organic bonded                         64 - 144        0.036          ---        27.76            ---         0.96
+ Expanded polystyrene, molded beads                    16.0          0.037          ---        23.25            ---          ---
+LOOSE FILL
+ Cellulosic insulation
+ (milled paper or wood pulp)                        36.8 - 51.2   0.039 - 0.046     ---     25.68 - 21.72       ---         1.38
+ Sawdust or shavings                                128 - 240        0.065          ---        15.41            ---         1.38
+PLASTERING MATERIALS
+ Cement plaster, sand aggregate                       1865           0.720          ---         1.39            ---         0.84
+ Gypsum plaster:
+ Lightweight aggregate 12.70 mm                        720             ---         17.72         ---          0.056          ---
+ Sand aggregate on metal lath 19.05 mm                  ---            ---         43.74         ---          0.023          ---
+MASONRY MATERIALS
+ Cement Mortar                                        1856           0.720          ---         1.39            ---          ---
+ Stucco                                               1856           0.720          ---         1.39            ---          ---
+MASONRY UNITS
+ Brick, common                                        1920           0.720          ---         1.39            ---          ---
+ Concrete blocks, three oval core: sand & gravel
+ aggregate, 203.2 mm                                    ---            ---          5.11         ---           0.20          ---
+SIDING MATERIALS (on flat surface)
+ Asphalt insulating siding (12.70 mm bed)               ---            ---         3.92          ---           0.26         1.47
+ Wood, bevel, 25.4 x 203.2 mm, lapped                   ---            ---         6.99          ---           0.14         1.17
+ Aluminum or Steel, over sheathing, hollow backed       ---            ---         9.14          ---           0.11         1.22
+WOODS (12% Moisture Content)
+ Hardwoods
+ Oak                                                659 - 749     0.161 - 0.180     ---      6.18 - 5.55        ---          ---
+ Maple                                              637 - 704     0.157 - 0.171     ---      6.52 - 6.11        ---          ---
+ Softwoods
+ Southern Pine                                      570 - 659     0.144 - 0.161     ---      6.94 - 6.18        ---          ---
+ Hem-Fir, Spruce-Pine-Fir                           392 - 502     0.107 - 0.130     ---      9.37 - 7.70        ---          ---
+ West Coast Woods, Cedar                            347 - 502     0.098 - 0.130     ---     10.27 - 7.70        ---          ---
+ California Redwood                                 392 - 448     0.107 - 0.118     ---      9.37 - 8.47        ---          ---
+
+
+
+
+                                                     Fourth Class • Part B2
+                                                                          Unit 28 • Chapter 136 • Heat Gains & Losses
+550
+
+
+      Table 3           Thermal Properties of Typical Building and Insulating Materials --- Design Values
+                                                                                                    Resistance (R)
+
+                                                                                 Conduc-          Per m       For Thick-     Specific
+                                                              Conductivity        tance         Thickness    ness Listed       Heat
+                                                  Density         λ                (C)             (1/λ)        (1/C)           kJ/
+      Description                                  kg/m3        W/mºC            W/m2ºC          mºC/W         m2ºC/W         (kgºC)
+                                                  (Courtesy of ASHRAE)
+
+
+      Table 4          Overall Coefficients of Heat Transmission (U-Factor) of Windows
+                                                                                    Glass Outdoor Storm Sash 25.4 mm
+                                               No Storm Sash                       Air Space Added to Described Product
+                                      No Shade               Indoor Shade                 No Shade              Indoor Shade
+                                   Winter    Summer         Winter       Summer        Winter     Summer      Winter        Summer
+
+      Single glass, Clear            6.2        5.9          4.7          4.6           2.3         2.8         2.5           2.8
+
+      Insulating glass, Double
+        5 mm air space               3.5        3.7          3.0          3.3           2.1         2.3         1.7           2.1
+       13 mm air space               2.8        3.2          2.4          3.0           1.8         2.2         1.4           2.1
+      Insulating glass, Triple
+        6 mm air space               2.2        2.5          1.8          2.3           1.5         1.8         1.3           1.7
+       13 mm air space               1.8        2.2          1.5          2.0           1.3         1.8         1.1           1.7
+                                                      (Courtesy of ASHRAE)
+
+
+      Table 5          Adjustment Factors for Various Windows
+                                      (Multiply U-Factors from Table 4 by These Factors)
+                                                                            Double                Triple        Storm Sash
+                                                        Single            Insulating            Insulating      Applied Over
+      Product Description                               Glass               Glass                 Glass         Single Glass
+      All Glass                                           1.00                  1.00              1.00                 1.00
+      Wood Frame                                          0.90                  0.95              0.97                 0.95
+      Metal Frame                                         1.05                  1.25              1.40                 1.30
+      Thermally Improved Metal Frame                      0.95                  1.05              1.15                 1.05
+                                                      (Courtesy of ASHRAE)
+
+
+
+      Table 6           Window Infiltration – Crack Method m3/h/lineal m of crack
+                                                                                                            Wind Velocity
+      Type of Window             Description of Window                                                       12             24
+      Double-hung,               Total for average window, nonweatherstripped,
+      Wood Sash,                 2 mm crack and 1.5 mm clearance:                                            1.3            3.5
+      Unlocked                   As above but weatherstripped:                                               0.7            2.2
+                                 Total for poorly fitted window, nonweatherstripped,
+                                 2.5 mm crack and 2.5 mm clearance:                                          4.5           10.3
+                                 As above but weatherstripped:                                               1.2            3.2
+      Double-hung,               Nonweatherstripped, locked                                                  3.1            6.5
+      Metal Sash                 Nonweatherstripped, unlocked                                                3.2            6.9
+                                 Weatherstripped, unlocked                                                   1.2            3.0
+                                                 (Courtesy of ASHRAE)
+
+
+
+                                                  Fourth Class • Part B2
+Unit 28 • Chapter 136 • Heat Gains & Losses                                                          551
+
+
+Table 7          Infiltration – Air Change Method
+          Windows in Room                         Air Changes Per Hour
+No Windows or Outside Doors                                     0.75
+Windows or Doors in One Wall                                    1.00
+Windows or Doors in Two Walls                                   1.50
+Windows or Doors in 3 or 4 Walls                                2.00
+Stores                                                          2.00
+                 (Courtesy of Trane, a Division of American Standard)
+
+
+
+Table 8           Outdoor Air Requirements
+                                                                                     m3/h/m2 Floor
+                                                                   3
+                                                                 m /h/person            Space
+         Application              Smoking          Recommended             Minimum     Minimum
+Apartment
+ Average                            Some                   34                  17          -
+ Deluxe                             Some                   34                  17          -
+Banking Space                     Occasional               17                  13          -
+Barber Shops                     Considerable              26                  17          -
+Beauty Parlors                    Occasional               17                  13          -
+Brokers’ Board Rms                Very Heavy               85                  34          -
+Cocktail Bars                          -                   68                  43          -
+Corridors
+ Supply or Exhaust                     -                    -                   -        4.60
+Dept. Stores                         None                  13                  8.5       0.90
+Directors’ Rms                     Extreme                 85                  51          -
+Factories                            None                  17                  13        1.80
+Hospitals
+ Operating Rms                       None                   -                   -        36.6
+ Private Rms                         None                  51                  43        6.00
+ Wards                               None                  34                  17          -
+Hotel Rooms                         Heavy                  51                  43        6.00
+Kitchens
+ Restaurant                            -                    -                   -        76.9
+ Residence                             -                    -                   -        36.6
+Offices
+ General                             Some                  26                  17          -
+ Private                             None                  43                  26        4.60
+ Private                         Considerable              51                  43        4.60
+Toilet Exhaust                         -                    -                   -        36.6
+                              (Courtesy of Trane, a Division of American Standard)
+
+
+
+
+                                            Fourth Class • Part B2
+                                                                               Unit 28 • Chapter 136 • Heat Gains & Losses
+552
+
+
+      Table 9              Heat Gain From Occupants of Conditional Spaces J/s or W
+                                                                                                     Total         Sensible   Latent
+      Degree of Activity                                     Typical Application
+                                                                                                     Heat          Heat       Heat
+      Seated: At Rest                                        Theater                                 105           65         40
+      Seated: Very Light Work                                Office, Hotel, Apartment                120           65         55
+      Moderate Active Office                                 Office, Hotel, Apartment                135           65         70
+      Standing, Light Work, Slow Walk                        Dept. Store                             135           65         70
+      Sedentary Work                                         Restaurant                              160           70         90
+      Light Bench Work                                       Factory                                 220           70         150
+      Walking, Moderate to Heavy Work                        Factory                                 300           100        200
+      Heavy Work                                             Factory                                 425           150        275
+      Bowling                                                Bowling Alley                           425           150        275
+
+                                                                  (Courtesy of ASHRAE)
+
+
+
+      Table 10              Heat Gain From Electric Motors
+                                                             Approximate                         Heat Gain, kW/HP
+                 Nameplate Rating                             Efficiency                     for Continuous Running
+      Up to & including ¼ HP (0.185 kW)                             60                                     1.231
+      ½ to 1 HP (0.370 to 0.750 kW)                                 70                                     1.055
+      1 ½ to 5 HP (1.12 to 3.73 kW)                                 80                                     0.938
+      7 ½ to 20 HP (5.6 to 14.9 kW)                                 85                                     0.879
+      Over 20 HP (14.9 kW)                                          88                                     0.850
+      Note: Nameplate ratings are in HP since many motors today are labelled as such. The kW rating is in parentheses.
+                                   (Courtesy of Trane, a Division of American Standard)
+
+
+
+      Table 11               Heat Gain from Electrical Appliances - Watts
+
+      Lights, Heating Devices, Toasters, Kettles, etc.                          The Rating per ID Plate
+      Electric Range         Small Burner                                                    1000
+                             Medium Burner                                                   1200
+                             Large Burner                                                    2260
+                             Oven                                                            2990
+                             Warming Compartment                                              300
+
+
+
+
+                                                         Fourth Class • Part B2
+Unit 28 • Chapter 136 • Heat Gains & Losses                                     553
+
+
+Table 12           Heat Gain from Gas Appliances - kW
+
+Appliance                                          Sensible    Latent   Total
+Restaurant Range, 4 Burners & Oven                      20.5      8.8   29.3
+Steam Tables: Per Square Metre of Top Surface            3.1      3.1    6.2
+Coffee Urns                                              1.5      1.5    3.0
+Enclosed Steak Broilers                                 17.5            17.5
+Tubular Gas Burners                                               3.2
+Dishwasher: Per Square Metre of Top Shelf Area           1.9             1.9
+Gas Hair Dryer: Per Helmet                                        0.8
+Clothes Pressing Machines                                2.9      2.1    5.0
+Natural Gas: MJ/m3                                             37.26
+Mixed Gas: MJ/m3                                               31.67
+Manufactured Gas: MJ/m3                                        19.93
+
+
+
+
+                                     Fourth Class • Part B2
+

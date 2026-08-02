@@ -1,0 +1,326 @@
+                                                                          4th Class • Part A2
+
+                                                          CHAPTER 42
+
+                                                      Solid & Liquid
+                                                  Thermal Pollutants
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Discuss methods of handling solid pollutants produced by power plants and the problems
+    and solutions in regard to liquid thermal pollutants.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the construction and operation of various types of mechanical collectors.
+
+    2. Describe the construction and operation of electrostatic precipitators.
+
+    3. Describe how flyash is removed from a steam generator and the operation of a
+       cooling pond.
+
+
+
+
+                                                                                                29
+                                                         Unit 9 • Chapter 42 • Solid & Liquid Thermal Pollutants
+30
+
+
+     INTRODUCTION
+     The combustion of solid fuel, especially coal, produces varying amounts of a solid residue called ash. Thermal
+     coal produces varying amounts of ash, dependent upon the quality of coal used, the grinding equipment,
+     the furnace and the combustion process itself. Ash exists in several forms called flyash and bottomash. Bot-
+     tomash is left as a residue in the bottom of the furnace and is typically used as base material for pavement
+     and landfill drainage layer construction. A large percentage of the ash carried through the flu gas stream
+     is a very fine solid material. If it is not collected it escapes the plant through the stack resulting in an envi-
+     ronmentally unacceptable emission. This flyash is a fine powder, which can vary in size from <1 μm to over
+     150 μm. The major portion of the flyash is less than 30 μm in diameter.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 9 • Chapter 42 • Solid & Liquid Thermal Pollutants                                                              31
+
+
+
+  O BJECTIVE 1
+    Describe the construction and operation of various types of mechanical collectors.
+
+
+
+
+MECHANICAL COLLECTORS
+Baﬄe-type flyash collectors (Figure 1) separate the flyash from the flue gases by projecting the particles out
+of the gas stream when the gases make an abrupt change in direction. Usually, the baﬄes are arranged in
+rows so that the gas stream is divided into a series of narrow ribbons.
+This type of collector can be designed to operate on natural draft installations or induced draft (I.D.) fans
+when the available draft is limited. The collection eﬃciency is best with the larger, heavier particles. In Figure
+1, two configurations are shown in which the change in direction is caused either by an abrupt change in
+the flow path (a) or an obstacle in the flow path (b). Location A, B, and C show the relative particle numbers
+before, during and after the change in direction respectively.
+Figure 1               Combination Flyash Collector and Induced Draft Fan
+
+
+
+
+Mechanical Centrifugal Collectors
+These devices achieve particulate removal by centrifugal, inertial, and gravitational forces developed in a
+vortex separator. The dust-laden gas is admitted either tangentially or axially over whirl vanes (Figure 2) to
+create a high velocity in the cylindrical portion of the device.
+The dust-laden gas circulates around the inner wall of the vortex separator and the dust is sucked into the
+hopper by the action of the I.D. fan. The dust “centrifuges” onto the walls of the hopper and falls out for col-
+lection. The flue gas continues into the stack.
+
+
+
+
+                                            Fourth Class • Part A2
+                                                        Unit 9 • Chapter 42 • Solid & Liquid Thermal Pollutants
+32
+
+
+     Figure 2          Cyclone Separator Operation
+
+
+
+
+     Particles are subjected to an outward centrifugal force and an oppositely directed viscous drag. The balance
+     between these two forces determines whether a particle will move to the wall or be carried into the vortex
+     and be passed on to the clean-gas outlet tube and I.D. Fan.
+     The collecting force developed is more eﬀective with larger particles. The centrifugal collector is relatively
+     simple in design, construction, and operation, having no moving parts; it is, therefore, a relatively inexpen-
+     sive collector both in initial cost and operating cost.
+     This mechanical collector is not suitable for high eﬃciency collections of fine particulates such as those found
+     in a coal-fired utility boiler. It has the added disadvantage of a relatively high pressure drop which results in
+     excessive power consumption by the induced draft fan motor.
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 9 • Chapter 42 • Solid & Liquid Thermal Pollutants                                                             33
+
+
+Figure 3 illustrates a centrifugal collector arrangement.
+
+Figure 3           Centrifugal Collectors
+
+
+
+
+     (Courtesy of Western Precipitation Corp.)
+
+Fabric Filters
+Fabric filters operate by trapping or impinging the dust on fine cloth filters or bags, usually tubular in shape;
+a number of bags are enclosed in a large chamber. As the collection of fine flyash and dust continues, the
+dust particles adhere to the fabric surface. The fabric filter obtains its maximum eﬃciency during this period
+of dust buildup. After a fixed operating period, the bags are cleaned by a rapper system or by pulses of com-
+pressed air which simply shake the bags; the dust or flyash falls into a hopper. Figure 4 shows the air flow
+through a bag house filter system
+Figure 4          Bag House Filters (Fabric)
+
+
+
+
+                                            Fourth Class • Part A2
+                                                         Unit 9 • Chapter 42 • Solid & Liquid Thermal Pollutants
+34
+
+     Figure 5 illustrates the principle of operation of a bag filter. Immediately after cleaning, the filtering eﬃciency
+     is reduced until the buildup of collected ash takes place. The fabric filter (baghouse) can be applied in any
+     process area where dry collection is desired and where the temperature and humidity of the gases to be
+     handled will not damage the cloth. For particulate matter, eﬃciencies above 99% can be achieved with fabric
+     filters.
+
+      Figure 5          Fabric Filter
+
+
+
+
+                                              (Courtesy of Flakt Canada Ltd.)
+
+     Wet Collectors or Scrubbers
+     Wet scrubbers remove dust from a gas stream by collecting it with a suitable liquid. Figure 6 illustrates a spray
+     type wet scrubber.
+
+      Figure 6          Spray-Type Wet Scrubber
+
+
+
+
+     Wet scrubbers operate by passing the gas stream through a sprayed mist. Deflectors may be added to
+     provide an impinging surface and the particulate matter is removed by the liquid stream. Figure 7 illustrates the
+     principle of operation of a wet cyclonic scrubber.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 9 • Chapter 42 • Solid & Liquid Thermal Pollutants                                                          35
+
+
+Figure 7          Cyclonic Scrubber Operation
+
+
+
+
+Unlike other mechanical particulate collectors, wet scrubbers simultaneously remove dust and some
+gaseous pollutants. They are eﬃcient on particles 1 to 5 micrometers (μm) in diameter. However, they
+have a serious drawback in cases where the combustion gases contain sulphur dioxide (SO2). Sulphur
+dioxide, in water, forms a weak acid which is corrosive to steel, an irritant to human skin and a soil
+pollutant. Since, in this case, the discharge water from the spray type scrubber is acidic, it requires a safe
+disposal site. The scrubbing water may be treated with lime or dolomite to control water pH, resulting in
+higher operating and maintenance costs.
+Figure 8 illustrates a venturi type wet scrubber.
+
+Figure 8          Venturi Scrubber
+
+
+
+
+                        (Courtesy of Babcock & Wilcox)
+
+
+
+                                           Fourth Class • Part A2
+                                                        Unit 9 • Chapter 42 • Solid & Liquid Thermal Pollutants
+36
+
+
+
+       O BJECTIVE 2
+         Describe the construction and operation of electrostatic precipitators.
+
+
+
+
+     ELECTROSTATIC PRECIPITATORS
+     Electrostatic precipitators (Figure 9) produce an electric charge on the particles to be collected and then pro-
+     pel the charged particles by electrostatic forces to the collecting electrodes. This supplied voltage is between
+     10 000 and 100 000 volts DC.
+
+     Figure 9          Electrostatic Precipitator
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 9 • Chapter 42 • Solid & Liquid Thermal Pollutants                                                          37
+
+
+The precipitator operation involves four basic steps: (Figure 10)
+    1. An intense electrostatic field is maintained between the high voltage discharge electrode and the
+       collecting electrodes.
+    2. Particles, entrained in a gas, become electrically charged when subjected to a strong electrostatic
+       field.
+    3. The negatively charged particles, still in the presence of an electrostatic field, are attracted to the
+       positively charged (grounded) collecting electrodes.
+    4. The collected dust is knocked oﬀ the electrodes, by rapping or vibrating, into storage hoppers.
+
+Figure 10         Principle of Electrostatic Precipitator Operation
+
+
+
+
+                                          Fourth Class • Part A2
+                                                       Unit 9 • Chapter 42 • Solid & Liquid Thermal Pollutants
+38
+
+     Figure 11 illustrates the details of an electrostatic precipitator’s basic components. The discharge electrodes
+     are usually rows of wires suspended vertically in the gas stream, held in position by weights attached to their
+     bottom ends. Collector electrodes are usually steel plates; and the two types of electrodes are arranged in
+     alternating rows parallel to the gas stream.
+
+     Figure 11         Electrostatic Precipitator
+
+
+
+
+     Precipitators operate at 80–99% eﬃciency, resulting in a high percentage of particulate removal from the flue
+     gases from solid fuel-fired boilers.
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 9 • Chapter 42 • Solid & Liquid Thermal Pollutants                                                           39
+
+
+
+  O BJECTIVE 3
+    Describe how flyash is removed from a steam generator and the operation of a
+    cooling pond.
+
+
+
+
+FLYASH REMOVAL
+In coal-fired power plants, flyash removal is typically accomplished by use of either mechanical or electrical
+collectors, or a combination of both, to ensure that no atmospheric pollutants escape.
+The ash removal system is either hydraulic or pneumatic. A pneumatic transfer disposal system is shown in
+Figure 12.
+
+Figure 12         Pneumatic Flyash Removal System
+
+
+
+
+In the pneumatic system, flyash from the dust collectors drops into hoppers, and a high velocity air stream
+picks up the ash and carries it to an ash storage bin for disposal.
+The most eﬀective method of disposal is to bury the flyash under a suitable landfill. At some plants, flyash is
+a saleable product to the concrete industry; therefore, the equipment becomes more than just a pollution
+control device.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                       Unit 9 • Chapter 42 • Solid & Liquid Thermal Pollutants
+40
+
+
+     LIQUID THERMAL POLLUTANTS
+     One of the main factors to be taken into consideration when choosing the location of a power plant is the
+     availability of a suﬃcient and suitable supply of cooling water. The condensing steam turbine requires
+     considerable quantities of cooling water for use in the main condensers. After the water travels through the
+     condensers and other related equipment, it is discharged back to its source at an elevated temperature. This
+     process causes thermal pollution.
+     As water warms, its ability to dissolve oxygen decreases, (the “deaeration principal”). Reductions in the
+     percentage of dissolved oxygen can have lethal eﬀects for many kinds of water life. These eﬀects have been
+     proven both by experiment and actual observations in the vicinity of power plant eﬄuent discharge. While
+     certain tropical forms of water life may survive in a temperature as high as 35°C (Persian Gulf in August),
+     water life on the North American continent can not adapt to such a thermal environment. Especially in a
+     narrow river, the power plant eﬄuent in moderate quantities may represent a deadly asphyxiation snare to
+     the fish passing through it.
+
+     Cooling Ponds
+     Cooling ponds are an eﬀective means to combat thermal pollution. If cooling water can be supplied in
+     unlimited quantities and there is also suﬃcient flat space around the power plant, a cooling pond system
+     might be the answer.
+     Figure 13         Cooling Pond System
+
+
+
+
+     The arrangement shown in Figure 13 employs two ponds in series, although only one might be used at a time.
+     When both ponds are used in series, then valves A, C, F and G are open, while B, D and E are closed. High
+     temperature water enters through A and its temperature is recorded at thermometer “a”. The water then
+     goes through the sprays of the main pond where it is discharged in a fine spray above the surface.
+     The droplets coming into contact with the atmospheric air not only cool down, but also have a chance to
+     enrich themselves in oxygen. A barrier, as shown, retains the water in the pond for a maximum length of
+     time. The water now exits through valve C, its temperature is recorded at “b” and it enters the suction of the
+     auxiliary pump. Now, the spraying process is repeated in the auxiliary pond and the temperature is recorded
+     at “c”. The cooled water is discharged into the river or lake.
+
+     Cooling Towers
+     Cooling towers can be eﬀective tools for controlling thermal pollution. Various types of cooling towers are
+     covered in detail in Unit 16, Chapter 70 entitled “Cooling Towers”.
+
+
+
+
+                                               Fourth Class • Part A2
+

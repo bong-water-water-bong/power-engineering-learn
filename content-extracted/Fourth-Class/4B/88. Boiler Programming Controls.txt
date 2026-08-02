@@ -1,0 +1,541 @@
+                                                                         4th Class • Part B1
+
+                                                          CHAPTER 88
+
+
+                        Boiler Programming Controls
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the operation of programming controls for boilers and discuss testing and
+    maintenance procedures for these controls.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the operation of equipment that is used to automatically start up and
+       shut down boilers.
+
+    2. Interpret operating sequence bar graphs and provide a typical sequence of start-up
+       and shutdown events.
+
+    3. Apply a boiler start-up and shutdown programmer troubleshooting guide.
+
+
+
+
+                                                                                               371
+                                                           Unit 20 • Chapter 88 • Boiler Programming Controls
+372
+
+
+      INTRODUCTION
+      Boiler combustion control is of two types: on-oﬀ (or multi-range) and modulating. On-oﬀ control is common
+      in small packaged boilers, especially those used in building heating systems. Automatic boiler programming
+      controls require on-oﬀ or multi-range control rather than modulating control.
+      In on-oﬀ and multi-range control the fuel and air for combustion are either flowing at full rate (or in multi-
+      range at one of several set rates, such as low, medium or high) or completely shut oﬀ. Each time the boiler
+      starts up, it has to go through the standard checks associated with a safe start-up procedure. The start-up
+      programmer is the device that coordinates these checks and the ignition sequence.
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 20 • Chapter 88 • Boiler Programming Controls                                                                 373
+
+
+
+  O BJECTIVE 1
+    Describe the operation of equipment that is used to automatically start up and
+    shut down boilers.
+
+
+
+PROGRAMMING CONTROLS
+Boilers equipped with interrupted pilots or with direct spark ignition require controls that will provide proper
+order of operation, or sequencing of combustion controls, during start-up or shutdown. Such a control sys-
+tem must also insure that proper operating conditions, such as water level or fuel pressure, exist for safe
+boiler operation.
+
+Programmed Startup of Boilers with Natural Draft
+A common type of controller or programming relay system used on gas and oil-fired heating boilers with
+either natural or forced draft is illustrated in Figure 1. Modern controllers use microprocessor based systems.
+An example from Cleaver Brooks is seen in Figure 2.
+
+Figure 1          Programming Control
+
+
+
+
+When used on gas-fired boilers with natural draft, the operation of this control system is as follows:
+    1. The operating control initiates a startup and closes its switch.
+    2. The load relay of the programming control closes its electrical contacts and energizes the ignition
+       transformer along with the pilot gas valve to light the pilot flame.
+    3. When the pilot flame is established, the flame detector senses the flame and causes the program-
+       ming control to close the electrical circuit to the main gas valve.
+    4. The main gas valve opens and the burner is ignited by the pilot flame.
+    5. When the main flame is established by the pilot flame, the ignition transformer and pilot gas valve
+       are de-energized and closed, if an interrupted pilot is used.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                              Unit 20 • Chapter 88 • Boiler Programming Controls
+374
+
+
+       Figure 2          Programmed Start-up of Oil-Fired Boiler with No Pilot”
+
+
+
+
+                               (Courtesy of Cleaver Brooks)
+      The programming control will keep the main burner in operation until the desired preset operating steam
+      pressure or water temperature is reached. At this time, the operating control will open the switch causing the
+      load and flame relay of the programming control to also open and close the main fuel valve. The programming
+      control system is now ready to be started again when the boiler steam pressure or water temperature drops
+      to the lower desired value. The operating control may be similar to the on-oﬀ controller with a glass tube
+      mercury switch described in a the chapter Basic Boiler Instrumentation and Controls.
+      Sometimes during start-up, the pilot burner may fail to ignite, or, if the pilot does light, the gas burner may
+      fail to ignite. In either case, a lockout switch will be energized after a short trial period of 15 to 30 seconds
+      from the time of start-up. This switch will open the electrical circuit to the ignitor, pilot, and main gas valve so
+      the start-up sequence will be stopped until the operator resets the control by pushing the reset button. Some
+      control systems may permit a second attempt to light the pilot and main burner after a false start before the
+      control has to be reset. The control must also be reset if the main burner should fail.
+
+      Programmed Startup of Oil-Fired Boilers with No Pilot
+           1. The operating control closes a switch when the boiler pressure or water temperature drops to a
+              preset desired value.
+           2. The load relay of the programming control closes its electrical contacts. This energizes the ignition
+              transformer, fuel oil shut-oﬀ valve, and the motor driving the air fan or blower and fuel pump.
+           3. The spark from the ignition transformer ignites the main burner.
+           4. The flame detector (photocell) senses the flame and causes the flame relay to close.
+           5. The ignition transformer is then de-energized.
+      In case of ignition failure during boiler start-up or main burner failure during operation, the control will lock
+      out. The operator must correct the problem and reset the control before the ignition sequence can start
+      again.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 20 • Chapter 88 • Boiler Programming Controls                                                                 375
+
+
+Programmed Control Sequence of Automatic Boilers
+A fully automatic packaged firetube heating boiler has a highly sophisticated programming control which
+includes one or more timers and several relays. The control unit may activate these timers or relays electri-
+cally or through software. This control serves two primary functions:
+     • It programs the operation of the forced draft fan or blower, ignition system, fuel valves, and control
+       system in a proper sequence. This includes a suitable purge period before ignition and after burner
+       shutdown.
+    • It monitors both the pilot and main flames, and does not allow the electrical circuit to the main fuel
+       valve to be energized unless the pilot flame has been established and proven. It also de-energizes the
+       electrical circuit to the fuel valve within 1 to 4 seconds upon loss of flame.
+The programming control also includes safety features related to boiler start-up. If any part of the starting
+sequence is not properly completed, it terminates the start-up sequence and purges the furnace.
+Purging a furnace means forcing a flow of air through the furnace for a set period of time when the burner
+is not in operation. The purpose of purging is to remove any combustible gases that may have collected in
+the furnace while the burner is not in operation, and which could cause a furnace explosion when the pilot
+is lit again.
+Programming controls used on packaged firetube boilers will vary in their operation, especially in the timing
+of the programming sequence, as diﬀerent types of burners, methods of ignition and operating controls may
+be used. However, the principle of operation for each of these controls is very similar.
+Since it is impossible to give a detailed description of the operation of every type of programming control
+used on boilers, only a general description of operation of a typical programming control will be described.
+Any person who requires specific information about a particular boiler should consult the manufacturer’s
+operations manual supplied with the boiler.
+A careful study of the electrical diagram of a typical burner circuit shown in Figure 2 is necessary in order to
+understand the general operating principles of a programming control system.
+This diagram shows how the various components of the combustion equipment for a gas-fired boiler are
+controlled by the programmer. Before describing the actual operation, the following points should be ob-
+served:
+     • The operation of the timer motor is controlled by the master relay through contacts A and B.
+     • The timer motor operates the “T” switches by means of cams located on its shaft, or timing is per-
+       formed digitally with this signal electronically driving relay “T” switches.
+     • The flame failure relay in the control circuit of the main fuel valve is closed only when the scanner
+       sights the flame of either the pilot or the main burner.
+     • All the operating and limit switches (1-6) are placed in series. Power is supplied to the master relay
+       and switches T2, T3, and T4 only when all the limit switches are closed.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                            Unit 20 • Chapter 88 • Boiler Programming Controls
+376
+
+
+      Figure 3          Basic Packaged Boiler Control Circuit
+
+
+
+
+      Startup Conditions
+      Before a steam or hot water boiler can be started by its programming controller, several conditions, known
+      as ‘permissives’, must be satisfied. Until satisfied, the programming controller will not initiate the automatic
+      startup sequence. The conditions listed below, while not exhaustive, are typical of boiler permissives:
+           • The water in the boiler drum must be above the cut-oﬀ point of the low-water fuel cut-oﬀ (or both
+             cut-oﬀs if two are required as shown in the diagram) so its switch is closed (points 5 and 6).
+           • The steam pressure or water temperature must be at or below the cut-in setting of the operating
+             control so its switch (2) is closed. The switch for the high limit control (3) will also be closed.
+           • If the boiler is gas-fired, the fuel supply pressure to the burner valves must be above the cutout point
+             of the low gas pressure cut-oﬀ (4) so this switch can be closed. All manually operated valves in the
+             fuel lines to the pilot and main burner must be open.
+              If the boiler is oil-fired, the fuel lines and oil pump must be properly primed to assure uninterrupted
+              fuel supply to the burner control valve(s). Manually operated valves in these lines must also be
+              open.
+           • The main power switch or breaker must be closed so the electronic circuit in the programming
+             control panel is energized and power is available to the motor starting relays. Either the starting switch
+             (1) or the operating control (2) is open depending on whether the boiler is started manually or auto-
+             matically. Once the manual switch (1) is closed on initial boiler startup after maintenance and inspec-
+             tion, the operating control (2) will start the firing sequence when the pressure drops to the minimum
+             desired value.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 20 • Chapter 88 • Boiler Programming Controls                                                                377
+
+
+Startup Sequence
+    1. Boiler ignition sequence is initiated when the starting switch and operating control is closed. This
+       energizes the master relay which opens its B contacts and, at the same time, closes the A contacts.
+       This energizes the timer motor through switch T5. The cam on the timer motor shaft closes switch
+       T1 immediately to start the fan motor. When the air flow to the burner is established, the low air
+       pressure switch is closed.
+    2. Air is now blown through the furnace to purge it of any combustible gases which may have collected
+       there.
+    3. When the purge period is completed, the timer closes switch T2, which energizes the ignition trans-
+       former and causes the ignitor to start sparking. Switch T3 is also closed at this time to energize the
+       solenoid which will open the pilot gas valve. The sparking of the ignitor lights the pilot flame.
+    4. The flame detector senses the pilot flame immediately, and its signal is amplified by the electronic
+       circuit to close the flame failure relay.
+    5. After allowing a short period of time for the pilot flame to be established, the timer closes switch T4.
+       This closes the electrical circuit to the solenoid of the main gas valve, so the main gas valve opens
+       and the main burner is lit by the pilot flame.
+    6. After the main flame is established, the timer opens switches T2 and T3 to open the electrical circuit
+       to the igniter and pilot gas valve. The flame detector or scanner is now supervising the main burner
+       flame only.
+    7. The timer then changes switch T5 to the B circuit of the master relay. Since the circuit that is
+       connected to T5 is open, the power to the timing motor is shut oﬀ, and the timer motor stops.
+Note:   This programming sequence can also be applied to an oil-fired boiler equipped with a pilot except
+        that the pilot is usually kept lit during the “on” period of the boiler.
+
+Shutdown Sequence
+    1. When the steam pressure or hot water temperature rises to the cutout point of the pressure or
+       temperature operating control, such as a glass tube mercury switch, the on-oﬀ controller opens its
+       switch. This opens the electrical circuit (#2 in Fig. 2) to de-energize the solenoid of the burner fuel
+       valve. The burner valve closes and extinguishes the flame.
+    2. Since the flame scanner no longer senses the flame, the electronic circuit is broken and the flame
+       failure relay is opened.
+    3. The opening of the pressure or temperature control switch also de-energizes the master relay. As
+       a result, contact A opens and contact B closes. Since switch T5 is closed in the B circuit, the power
+       supply to the timer motor is re-established and the timer starts again. The timer opens switch T4 in
+       the electrical circuit to the main fuel valve.
+    4. After a short period of time, known as the post purge, the timer will open switch T1 and shut oﬀ
+       the fan. At the same time, the timer moves T5 back to the A circuit. Since the master relay is de-
+       energized and the A contacts are open, the power supply to the timer motor is interrupted and it
+       stops.
+    5. When the steam pressure or hot water temperature drops back again to the cut-in point of the
+       operating control, the control switch closes again. This energizes the master relay to start the tim-
+       er, and the startup sequence will be carried out again. Once the power supply to the boiler has
+       been established and the starting switch has been closed, the operation of the boiler becomes fully
+       automatic.
+
+
+
+
+                                          Fourth Class • Part B1
+                                                           Unit 20 • Chapter 88 • Boiler Programming Controls
+378
+
+
+
+        O BJECTIVE 2
+          Interpret operating sequence bar graphs and provide a typical sequence of start-up and
+          shutdown events.
+
+
+
+      OPERATING SEQUENCE BAR GRAPHS
+      As mentioned earlier, there are variations in the operating sequence of programming controllers and the
+      timing of the various steps in each sequence. These variations are most easily shown with the aid of bar
+      graphs. Below follow examples of the application of a programming control for two boilers, each with
+      diﬀerent burners and operating controls.
+      It is assumed that all permissives for start-up as described previously have been met.
+
+      Oil-Fired Boiler
+      The bar graph in Figure 3 shows an operating sequence of a programming control for an oil-fired boiler with
+      on-oﬀ operating control, single nozzle burner, and direct spark ignition. The chart following the bar graph
+      describes the events in the starting sequence.
+      Figure 4          Bar Graph for Fire-Eye Programming Control
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 20 • Chapter 88 • Boiler Programming Controls                                                                     379
+
+
+
+ Table 1         Startup Process
+    Time             Dial
+                                                                   Startup
+  (Seconds)       Indication
+       0                0         Starting switch or operating control switch closes; master relay energized.
+                                  Timer starts. Fan motor starts. Start of purge period
+       8                -         Low air flow cutout switch must be closed otherwise ignition will not take
+                                  place and time will recycle to start position
+       10               -         Timer stops if flame relay is not in open position. Lock-out switch is then
+                                  energized
+
+       30               -         Timer stops if fuel pressure switch is not closed
+
+       37               1         End of purge period. Ignition transformer energized, igniter starts spark-
+                                  ing. Fuel valve opens. Stat of ignition for drive period
+       44               A         End of ignition trial period. During this period the flame sensor must have
+                                  picked up sight of flame and flame relay must have pulled in, otherwise
+                                  fuel valve closes and safety lock-out switch is energized.
+       47               2         No action with direct spark ignition
+
+
+       57               3         Ignition off when interrupted spark is used. When intermittent spark is
+                                  used, it will stay on during entire firing period
+       60             DOT         End of startup cycle. Beginning of normal firing period. Timer stops.
+                                  Burner and blower remain in operation until heat demand is satisfied and
+                                  operating control reaches its cutout point
+       60             DOT         Operating control switch opens or starting switch on panel is moved to
+                                  “off” Master relay de-energized, fuel valve closes. Scanner loses sight of
+                                  flame, flame relay opens switch. Timer restarts. Start of after-purge
+       75               0         End of after-purge period. Blower motor stops, timer stops. The system
+                                  is now ready again for a restart whenever operating control reaches its
+                                  cut-in point.
+
+When the burner fails to ignite during the ignition trial period, the lock-out switch is energized and actuates
+an alarm (light, bell, or horn). The timer will return to its starting position (0 on dial), however, it will not be
+able to start a new cycle until the heater of the lock-out switch has cooled down and the switch has been
+manually reset by pushing the button. The same procedure takes place when the flame fails during normal
+operation.
+Each time the operating control or a limit switch, such as the low water fuel cut-oﬀ, opens and shuts down
+the boiler, or when the power fails, the boiler will automatically start up again when the switch closes or
+power has been restored. In these cases, the lock-out switch will not be actuated.
+
+
+
+
+                                             Fourth Class • Part B1
+                                                             Unit 20 • Chapter 88 • Boiler Programming Controls
+380
+
+
+      Gas-Fired Boiler
+      The bar graph in Figure 4 shows an operating sequence of a programming control for a gas-fired boiler with
+      modulating control and pilot ignition. The chart that follows describes the events in the sequence.
+
+      Figure 5         Bar Graph for Programming Control
+
+
+
+
+      Table 2     Startup Process
+        Time          Timer
+                                                                          Startup
+      (Seconds)     Indication
+           0            0        Starting switch closed. Operating control in cut-in position. Master relay energized.
+                                 Timer starts. Blower (fan) starts. Programmer takes command of damper motor,
+                                 damper set in high fire position. Start of purging period at maximum air flow
+           7            -        Low air flow switch must be closed
+          20            -        Damper placed in low fire position for purge at reduced flow. Low fire switch must
+                                 close otherwise ignition cannot take place
+         27-40          -        Flame relay switch must be open otherwise timer stops and lock-out switch is ener-
+                                 gized
+          45            1        End of purge period, ignition energized. Pilot gas valve opens, start of trial period.
+                                 When scanner sights pilot flame, flame relay closes
+          55            2        Main gas valve energized, main burner lights, Start of main burner ignition.
+          70            3        Pilot valve and ignition de-energized. The programmer releases control of damper
+                                 motor. Damper and fuel valve are now placed in high fire position by the modulating
+                                 operating control if boiler is on automatic control, or they are placee on the demand
+                                 setting of the firing rate selector switch if boiler is on manual control
+          105         DOT        End of starting cycle. Beginning of normal firing period. Timer motor stops. Burner
+                                 and blower remain in operation until heat demand is satisfied and operating controls
+                                 reaches its cutout point
+                                                                        Shutdown
+           0          DOT        Operating control opens. Master-relay and fuel valve de-energized. Scanner loses
+                                 sight of flame, flame relay opens. Timer restarts. Programmer takes control of modu-
+                                 lating motor and holds it in low fire position. Start of after-purge period at low air flow
+          15            0        End of after purge period. Blower stops. Timer stops
+      The system is now ready for startup whenever the operating control closes again.
+
+
+                                                 Fourth Class • Part B1
+Unit 20 • Chapter 88 • Boiler Programming Controls                                                              381
+
+
+Note:   Should the pilot fail to ignite during its trial period, with the result that the scanner does not
+        detect a flame, then the pilot and ignition will be shut oﬀ and the main fuel valve will not be
+        energized. Should the main burner fail to ignite during its trial period, the fuel valve will close.
+        In both cases, the timer completes its full cycle during which time a lock-out switch will trip,
+        actuating an alarm (light, bell, or horn) and prevent the timer from starting a new cycle. Only after
+        the lock-out switch has been manually reset, will the timer be able to start up again.
+It should be pointed out again that the starting sequences shown in Figures 3 and 4 are only examples of
+the many control sequences possible. The timing of many other sequences varies considerably from those
+described above.
+Each time the operating control or a limit switch, such as the low water cut-oﬀ switch or the fuel pressure
+switch, opens and shuts down the boiler, or after a power failure, the boiler starts up automatically again
+when the switch closes or power has been restored. However, should the boiler shut down due to a flame
+failure, it will not start again until the lock-out relay has been manually reset.
+The operating sequences discussed are for mechanical programming controllers. All boilers manufactured
+today have electronic versions of this control but the firing and safety functions are the same.
+One advantage of the new controls is the operator can see the startup and shutdown sequence progression
+by viewing the readout on the programming relay. The electronic versions also have the ability to display the
+actual fault should the boiler lockout. This provides the operator with a head start in diagnosing the reason
+for the boiler failure.
+
+
+
+
+                                          Fourth Class • Part B1
+                                                          Unit 20 • Chapter 88 • Boiler Programming Controls
+382
+
+
+
+        O BJECTIVE 3
+          Apply a boiler start-up and shutdown programmer troubleshooting guide.
+
+
+
+
+      TROUBLESHOOTING GUIDE (AUTOMATICALLY FIRED BOILERS)
+      On the following pages some general guidelines are given to find the cause of the trouble that may occur
+      during start-up and operation of automatically fired heating boilers.
+      It is assumed that the boiler has been properly installed and adjusted and that it has been in operation for
+      some time prior to the onset of the problem. It is further assumed that the operator is thoroughly familiar
+      with the firing equipment and controls as well as the manual for the boiler.
+      The points under each heading are stated as briefly as possible to simplify locating the source of trouble.
+      Methods of correcting the trouble can usually be found in the boiler manual or the accompanying equipment
+      bulletins.
+      A good knowledge of the control system will make troubleshooting much easier. Costly downtime or delays
+      can be prevented by systematic checks of the actual operation against the normal sequence to determine at
+      what point the operation strays from normal. Follow a routine in order not to overlook an obvious cause of
+      trouble.
+      The following troubleshooting guide is based on an analog system. The logic used in digital systems does not
+      diﬀer that much and digital systems have the advantage of computer based diagnostics.
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 20 • Chapter 88 • Boiler Programming Controls                                                                    383
+
+
+
+Table 3                        Troubleshooting Guide - Automatically Fired Boilers
+
+POSSIBLE CAUSE                               REMEDY
+
+Problem: Blower Does Not Start
+1. Main disconnect switch open               Close switch
+2. Blown fuses, tripped overloads,           Refer to manufacturer’s manual. Check for power on power supply
+   loose electrical connections              terminals on programming control. If master relay pulls in and timer
+                                             starts but blower motor does not start, check for power on solenoid
+                                             circuit of motor starter
+
+3. Combustion control safety                 Reset safety lock-out switch
+   lock-out switch tripped
+4. Limit control circuit not                 Boiler pressure or temperature above cut-in setting of operating
+   completed                                 control. Water below required level. Low water indication light, if
+                                             provided, should indicate this condition. Check manual reset
+                                             button, if provided, on low water fuel cut-off
+5. Motor Defective                           Replace motor
+6. Blower starts but stops again             Check the low air pressure switch
+   after 5-10 seconds
+Problem: No Ignition
+1. Lack of spark                             Electrodes grounded or porcelain cracked. Improper electrode
+                                             setting. Loose terminal on ignition cable, cable shorted. Inoperative
+                                             ignition transformer. Check appropriate program relay contacts.
+2. Spark but no flame                        Lack of fuel due to closed manual valves, clogged oil filter, empty
+                                             fuel tank, incorrect pilot gas pressure. Inoperative solenoid on pilot
+                                             or low-fir fuel valve
+3. Low fire switch open                      Damper motor not operative, slipped cam, defective switch.
+                                             Damper jammed or linkage binding
+4. Timer switch in test position             Reset timer switch to run the position
+   and timer stopped in pre-purge
+Problem: Pilot or Low-Fire Flame, No Main Flame
+1. Insufficient pilot or low-fire flame      Adjust pilot or low-fire flame
+2. Supply to main nozzles                    Check for obstruction, closed valve. Inoperative solenoid valve.
+   restricted or cut off                     Check oil nozzles
+3. Inoperative programmer                    If flame relay does not pull in when pilot flame lights, check
+                                             flame, detector, contacts, amplifier. Flame detector defective,
+                                             sight tube obstructed, or detector lens dirty. If flame relay pulls
+                                             in but fuel valve is not energized, check for voltage at test jacks
+                                             of programmer.
+
+
+Problem: Burner Stays On Low-Fire
+1. Boiler pressure above high-low            Wait until pressure drops to where there is a load demand
+   fire control setting
+2. Damper positioning switch in              Check damper linkage
+   wrong position
+3. Inoperative damper motor                  Check motor for cause and replace if necessary
+4. Defective high-low fire or                Replace modulating control
+   modulating control
+5. Binding or loose linkage,                 Repair linkages
+   cams, setscrews, etc.
+
+
+
+
+                                               Fourth Class • Part B1
+                                                                Unit 20 • Chapter 88 • Boiler Programming Controls
+384
+
+
+      Table 3                       Troubleshooting Guide - Automatically Fired Boilers
+
+      POSSIBLE CAUSE                              REMEDY
+
+      Problem: Shutdown Occurs During Firing
+      1. Loss or stoppage of fuel                 Check fuel system for reason
+      2. Defective fuel valve, loose              Repair or replace fuel valve
+         electrical connections
+      3. Flame detector weak or                   Change director
+         defective
+      4. Lens dirty or sight tube                 Clean lens or sensing tube
+         obstructed
+      5. If the programmer lock-out               The flame failure light is energized by ignition failure, inadequate
+          switch has not tripped, check           flame signal, or open control in the non-recycling interlock circuit.
+          the limit circuit controls,             The light will not be energized by the opening of any control in the
+                                                  limit circuit
+          interlock, or blower motor
+      6. Lock-out switch has tripped              Check fuel lines and valves.
+                                                  Check flame detector.
+                                                  Visually check appropriate timer and relay contacts (refer to
+                                                  program control manual).
+                                                  Check blower motor and all interlocks. Lock-out switch
+                                                  malfunctioning.
+                                                  Sticky contacts; repair or replace.
+      7. Improper air-fuel ratio                  Slipping linkage. Damper stuck open. Fluctuating fuel supply.
+                                                  Temporary obstruction in fuel line. Pressure reducing valve in gas
+                                                  line defective.
+      8. Interlock device inoperative             Replace or repair interlock
+         or defective
+
+      Problem: Blower Does Not Start
+      1. Damper positioning switch in             Place switch in correct position
+         wrong position
+      2. Linkage loose or jammed                  Repair linkage
+      3. Motor does not drive to “open”           Check appropriate contacts (See manual)
+         or “close” during pre-purge or
+         close on burner shutdown
+      4. Motor does not operate on                Damper positioning switch in wrong position. High-low fire or
+         demand                                   modulating control improperly set or inoperative.
+
+
+
+
+                                                    Fourth Class • Part B1
+

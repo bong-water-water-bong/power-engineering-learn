@@ -1,0 +1,1226 @@
+Part B2                            CHAPTER 9
+
+    Compressor Auxiliaries
+           and Operation
+
+
+    Here is what you will be able to do when you complete each objective:
+
+       1. Describe the control devices and strategies for air compressors,
+          including start-stop, variable speed, constant speed; describe pilot and
+          unloader devices.
+
+       2. Explain the design and operation of an anti-surge system for a dynamic
+          compressor.
+
+       3. Describe the designs of water and air-cooled aftercoolers and
+          intercoolers, with separators.
+
+       4. Describe the components, arrangement, and parameters of a typical,
+          complete instrument air system, including wet and dry receivers, dryers.
+
+       5. Describe the components and operating principles and sequences of
+          instrument air dryers. Explain dewpoint monitoring of air systems.
+
+       6. Describe the design, fittings, and operating consideration for air
+          receivers.
+
+       7. Explain the start-up procedure for a positive displacement compressor.
+
+       8. Explain the start-up procedure for a dynamic compressor/blower.
+
+
+
+
+                                                                     309
+                                       Chapter 9 • Compressor Auxiliaries and Operation   311
+
+
+
+ OBJECTIVE 1
+Describe the control devices and strategies for air compressors,
+including start-stop, variable speed, constant speed; describe pilot
+and unloader devices.
+
+
+
+AIR COMPRESSOR CONTROLS
+
+
+The demand for compressed air in most industrial operations varies widely. It is
+necessary that the compressor should have some means to regulate its output in
+accordance with the volume of air required. Some form of control therefore
+becomes necessary in order to match the compressor output, to maintain the
+receiver air pressure within reasonable operating limits. Regulation systems fall
+into three main types: Start and Stop Control, Variable Speed Control, and
+Constant Speed Control.
+
+Start-and-Stop Control
+
+This system is normally employed only in conjunction with small electrically
+driven compressing units. As the name implies, a compressor would start up at a
+predetermined minimum receiver pressure, run at a constant speed and then stop
+at a predetermined maximum receiver pressure.
+
+For example, in order to supply a system with air at 700 kPa, the control could
+be arranged to start the compressor when the pressure drops to 650 kPa and to
+stop the compressor when the pressures rises to 750 kPa.
+
+Two conditions can make start-and-stop control exceedingly uneconomical.
+These are an almost continuous demand for air and too small a receiver. Both
+these factors would cause a very rapid pressure drop the compressor would start
+up very soon after stopping, thus negating all savings on power consumption,
+since the starting load current of an electric motor is in excess of its normal full
+load consumption. The compressor should be automatically unloaded during the
+start-up period.
+
+This type of control is used mostly for Utility Air systems where the load
+demand is generally steady, but may be reduced for prolonged periods of time
+such as day and night shifts. An example for this application would be a small
+reciprocating compressor or a sliding vane compressor. With the sliding vane
+compressor the starting torque is small in comparison to the full load torque, as
+the sliding vanes do not begin to function normally until a speed about of 40 %
+of full-load speed has been attained.
+312   B2 •Third Class • SI Units
+
+
+
+               Variable Speed Control
+
+               Variable speed control can be used when a steam engine, a turbine, an internal
+               combustion engine, or a variable speed electric motor drives the compressor. In
+               order to maintain the system pressure at a constant value, the compressor is
+               speeded up or slowed down according to the system demand. If the demand for
+               air decreases, then the receiver pressure will increase causing a pressure actuated
+               control to slow down the driving engine, motor or turbine. On an increased
+               demand for air, the receiver pressure will drop and the control will speed up the
+               engine, motor or turbine.
+
+               Variable speed control can be used with rotary compressors as well as dynamic
+               compressors. The disadvantage of using this control with dynamic compressors
+               is if the compressor speed is reduced too much, the compressor will go into a
+               surge condition.
+
+               Constant Speed Control
+
+               With this method, the compressor driver, usually an electric motor, runs at
+               constant speed at all times. The output from the compressor is varied in
+               accordance to the air demand by some type of unloading device. This type of
+               control is used for both positive displacement and dynamic air compressors.
+               Due to the various methods of controlling air compressor loads at constant
+               speed, this topic will be divided into three separate sections:
+
+                       •   Reciprocating Compressors
+                       •   Rotary Compressors
+                       •   Dynamic Compressors
+
+
+               RECIPROCATING COMPRESSOR CONTROL
+
+
+               The methods used to control the load for reciprocating compressors are:
+
+                       •   Inlet air unloader
+                       •   Suction line unloading valve
+                       •   Inlet air modulating valve
+
+               Inlet Air Unloader
+
+               A method of unloading frequently used with reciprocating compressors is
+               holding the compressor inlet valves in the open position. The air passes freely in
+               and out of the compressor cylinder without being compressed.
+                                      Chapter 9 • Compressor Auxiliaries and Operation          313
+
+
+Fig. 1 shows an inlet valve unloader. It consists of fingers, which can be moved
+by a diaphragm. When the system air demand decreases, the receiver pressure
+rises. When it reaches the cutout pressure, a spring loaded pilot valve, as shown
+in Fig. 2, opens and admits air to the underside of the diaphragm. The diaphragm
+moves upwardly causing the fingers to hold the inlet valve open. There
+advantages of this type of unloader are:
+
+                                                                                     FIGURE 1
+                                                                                     Inlet Valve Unloader
+
+
+
+
+•      When the valves opened by the unloader the power consumption is
+       minimal. The only power required is used to overcome the friction of the
+       machine.
+
+•      This system can be used where the compressor load changes frequently,
+       as the pilot valve will automatically cause the unloader to load and unload
+       the compressor according to the air receiver pressure.
+
+•      The pilot valve causes the unloaders to load and unload. Adjusting the
+       pilot spring can easily change the operating range of the compressor.
+
+The disadvantage of this type of unloader the extra time required to repair the
+valves. The unloader sits on top of the valve and has to be removed before the
+valve can be repaired. This results in extra repair costs and longer downtime for
+the compressor.
+       314    B2 •Third Class • SI Units
+
+
+
+FIGURE 2
+Pilot Valve
+
+
+
+
+                       Referring to the pilot valve in Fig. 2 the piston is held in the closed position by a
+                       spring. This piston is exposed to air receiver pressure. When the air receiver
+                       pressure rises to a preset pressure (set by adjustment of the spring), the piston is
+                       forced downwards. This allows the air to flow to the diaphragm of the inlet
+                       unloader. The purpose of the handle on the side of the pilot valve is for start up
+                       of the compressor. The lever forces the piston down so the air pressure from the
+                       receiver holds open the inlet valves. The compressor is started in the unloaded
+                       position. It can also be used to unload the compressor before shutting it down.
+
+                       Suction Line Unloading Valve
+
+                       A suction unloading valve in Fig. 3 is inserted in the intake pipe, shuts off the air
+                       from the inlet valves when the pressure in the receiver rises above a
+                       predetermined point. A small piston is actuated by the pressure in the receiver
+                       against the resistance of a spring. When the pressure in the receiver becomes too
+                       high the piston is moved sufficiently to open a small port, admitting air to a
+                       plunger valve of larger area. This plunger valve is forced against its seat
+                       preventing further suction by the compressor until the pressure in the receiver
+                       drops below the maximum pressure for which the mechanism is set. The
+                       compressor is unable to draw in any air, does no work in the compressor cylinder
+                       and delivers no air.
+                                      Chapter 9 • Compressor Auxiliaries and Operation           315
+
+
+
+                                                                                      FIGURE 3
+                                                                                      Cross-Sectional View
+                                                                                      of a Suction-Unloading
+                                                                                      Valve
+
+
+
+
+There are several advantages with this type of unloader.
+
+       •   When the suction-unloading valve is closed the power consumption
+           is minimal, as the only power required is that needed to overcome the
+           friction of the machine.
+
+       •   This system can be used where the compressor load changes
+           frequently, as the air receiver pressure directly controls the operation
+           of the unloader.
+
+       •   The operating range of the unloader can easily be changed by
+           adjustment of the adjusting nut.
+
+       •   The compressor suction valves can be changed more quickly, as there
+           is no unloader to remove before repairing the suction valves.
+
+The disadvantage of this type of unloading device is that the compressor and
+suction piping (from suction unloading valve to compressor) is operating under
+a vacuum whenever the suction unloading valve is closed. This can result in
+gasket leaks on the compressor and suction piping.
+
+Inlet Modulating Valve
+
+One method of unloading a compressor often used in the case of mechanically
+operated suction valves, is closing the valves so no air can be taken into the
+cylinder. This is shown diagrammatically in Fig. 4. When both valves are closed
+there is slight compression in each end of the cylinder but no work is done.
+Slight compression will be produced in each end of the cylinder but no air will be
+delivered.
+      316     B2 •Third Class • SI Units
+
+
+
+FIGURE 4
+Compressor Cylinder
+Unloading – Suction
+Valves Closed
+
+
+
+
+                       The advantages of this type of control method are:
+
+                               •   The control range can vary from to 0 % to 100 %
+                               •   It is energy efficient
+
+                       The disadvantages of this type of control method are:
+
+                               •   Danger of the compressor cylinder over heating due to the slight
+                                   compression of air in each end of the cylinder while the suction
+                                   valves are closed
+
+                               •   The control strategy can be very complex
+
+
+                       ROTARY COMPRESSOR CONTROL
+
+                       The methods used to control the load for Rotary Compressors are:
+
+                               •   Start-stop method
+                               •   Load-unload method
+                               •   Modulating inlet valve
+                               •   Microprocessor-based control system
+
+                       Start-Stop Control
+
+                       This type of control is used for a sliding vane compressor. It is similar to a start-
+                       stop control for a reciprocating compressor.
+                                         Chapter 9 • Compressor Auxiliaries and Operation            317
+
+
+
+Load-Unload Control
+
+Referring to Fig. 5, the operation of the valve is effected by the high-pressure air,
+which is controlled by a pilot valve. This pilot valve is fitted with a spring, against
+which the pressure has to operate. When the delivery pressure exceeds the
+required setting, the pilot valve opens and admits air to the top of the piston.
+The piston moves downwards to its seat, thus shutting off the suction of the
+compressor from the atmosphere.
+
+At the same time the release valve is opened. The underside of this valve is
+connected to the discharge of the compressor, and when it is opened air that may
+be inside the machine is discharged to atmosphere, and the compressor runs
+under vacuum. This reduces the power absorbed at the shaft to about 20% of
+the full load value, depending on the working pressure. When the pressure in the
+delivery air main has fallen by the required amount, usually from 35 to 85 kPa,
+the spring on the pilot valve causes it to close. The space on top of the operating
+piston is opened to the atmosphere, and the spring opens the main valve and
+closes the release valve.
+
+You will notice that there is a handle on the pilot valve diagram labeled “handle
+in start position” This is used to start the compressor in an unloaded position,
+and to unload the compressor before shutting it down. This method of load
+control is suitable for steady load demands. The pressure at which the
+compressor loads and unloads can be manually adjusted by means of an
+adjustment screw.
+                                                                                          FIGURE 5
+                                                                                          Arrangement of
+                                                                                          Suction Control Valve
+                                                                                          and Pilot Valve
+        318       B2 •Third Class • SI Units
+
+
+
+                            Modulating Inlet Valve
+
+                            This method allows the compressor capacity to be adjusted to match the load
+                            demand. This arrangement is shown in Fig. 6. A pressure transmitter senses the
+                            discharge pressure and sends a signal to the regulating valve controller. The
+                            controller positions the inlet valve to the compressor. Closing the inlet valve
+                            reduces the mass flow of air to the compressor. This method of compressor load
+                            control is energy efficient as power consumption is directly linked to load
+                            demand.
+
+FIGURE 6
+Modulating Inlet Valve
+Control
+(Courtesy of Atlas Copco)
+
+
+
+
+                            Microprocessor-Based Control System
+
+                            The two previous methods of rotary compressor control systems described can
+                            be done by means of microprocessors. Most rotary air compressors now
+                            incorporate this type of control. The microprocessor takes the place of the
+                            analog controller. The microprocessor control system relies on electrical
+                            transducers and sensors, which sense variables such as air pressure and flow, and
+                            will load and unload the air compressor accordingly. A microprocessor can also
+                            monitor large numbers of variables. This type of control will also modulate the
+                            inlet valve according to the air discharge pressure. This microprocessor control
+                            system is faster and more accurate than pneumatic control systems.
+                                      Chapter 9 • Compressor Auxiliaries and Operation   319
+
+
+
+DYNAMIC COMPRESSOR CONTROL
+
+
+The methods used for dynamic compressor load control are inlet vane control,
+electro-pneumatic control, and microprocessor-based control.
+
+Inlet Vane Control
+
+This method is used on smaller sized dynamic air compressors. The inlet vanes
+are controlled by a signal from the air receiver. The disadvantage with this type
+of control is that if the load demand is reduced significantly the compressor can
+go into a surge condition, with the possibility of compressor damage.
+
+Electro-Pneumatic Control System
+
+Most air compressors in use today utilize electro-pneumatic control systems.
+These compressors feature electric and mechanically controlled devices such as
+pressure switches, and solenoid valves. They adjust the loading and unloading
+through the use of an inlet throttle or bypass valve. These control systems
+typically rely on mechanical pressure switches to monitor the compressor’s
+discharge pressure. In addition, electro-pneumatic systems typically feature a
+series of mechanical trip switches that will discontinue compressor operation
+when pressures or temperatures reach critical levels.
+
+Microprocessor-Based Control System
+
+This is the latest and fast becoming the preferred method of control for dynamic
+compressor systems. Processes with complicated and varying demand cycles,
+which can include several compressors of different sizes and configurations to
+maintain system pressure, require a more sophisticated control system. Instead of
+common pressure and metering devices, the microprocessor control system relies
+on electrical transducers and sensors. These devises sense air pressure and
+temperature values, which are then transmitted to a central microprocessor. The
+microprocessor interprets the information and adjusts the compressor’s output
+through an integrated control system.
+      320     B2 •Third Class • SI Units
+
+
+
+
+                       OBJECTIVE 2
+                       Explain the design and operation of an anti-surge system for a
+                       dynamic compressor.
+
+
+
+
+                       SURGING
+
+
+                       Surging is the reversal of flow within a compressor. Surging occurs when the
+                       flow through the compressor drops to a point where the pressure being
+                       generated is not sufficient to maintain flow. At this point, the direction of flow
+                       will reverse, and the inrush of air from the discharge piping causes a shock wave
+                       to develop. This shock wave can be audible, and may be severe enough to
+                       damage the impeller or piping. Once the pressure in the discharge line drops
+                       below the surge point, the air will again flow through the compressor. The
+                       reversal of flow will rapidly repeat itself, until there is a sufficient volume flowing
+                       through the compressor.
+
+                       Both the centrifugal compressor and the axial flow compressor are subject to a
+                       condition known as surging or pumping. In the case of the centrifugal
+                       compressor, as seen in the pressure-volume curve in Fig. 7, at low volumes (low
+                       flows or capacities) the pressure drops off. The curves first rise and then drop,
+                       with the highest point being the surge point.
+
+FIGURE 7
+Pressure-Capacity
+Graph for Dynamic
+Compressors
+                                      Chapter 9 • Compressor Auxiliaries and Operation   321
+
+
+Severe surging must be avoided. Throttling the inlet valve or reducing the
+compressor speed will reduce surging. Preferably, the load is prevented from
+dropping below the surge point. The most common surge control is automatic
+venting of the discharge line to the atmosphere, using a flow meter to control the
+bypass valve. In the case of valuable or toxic gases, the bypass valve has a line
+returning the gases to the compressor inlet.
+
+This means that if the volume or demand is to the left of the point marked
+“surge limit” on the curve then the compressor will not produce a pressure equal
+to that in the system. A reversal of flow will occur and air will flow from the
+system back to the compressor. As soon as this occurs the system pressure will
+drop and the compressor will begin discharging again to the system. These flow
+reversals or surges will occur rapidly and as a cycle.
+
+There are several methods that are used to prevent surging of centrifugal and
+axial flow compressors. One method used is to open a discharge line blow-off
+valve to the atmosphere when the flow through the compressor decreases to
+near the surge point. The blow-off valve can be operated automatically by means
+of a flow meter. If the flow from the compressor reaches a pre-set low flow
+condition, the blow-off valve will be opened by a signal from the flow meter.
+This will increase the flow through the compressor, and keep it from going into a
+surge condition. Once the flow reaches a certain point, the flow transmitter will
+send a signal to close the blow-off valve.
+
+Another method is to have a recirculation valve (anti-surge valve) open up and
+put flow back to the suction of the compressor, in order to keep the flow
+through the compressor away from the surge limit. The danger with this is that
+the compressor will eventually heat up and shut down on high discharge
+temperature, if the recirculating air does not go through an air cooler.
+
+The latest technology used for anti-surge control for centrifugal and axial
+compressors involves microprocessor controllers. The entire compressor control
+scheme – discharge control, anti-surge control, and startup/shutdown control is
+implemented in an integrated system. These systems respond much quicker to
+process changes than the older distributed control systems.
+
+The antisurge control system in Fig. 8 uses a kickback valve to recirculate air
+from the discharge to the suction of the compressor. The surge controller SC has
+three inputs fed into it. They are: the suction airflow to the compressor, the
+suction pressure and the discharge pressure. If the discharge pressure falls below
+a certain value for a corresponding flow rate, the surge controller starts to open
+the recycle flow valve. Opening the flow valve will stabilize the machine for that
+flow rate.
+      322      B2 •Third Class • SI Units
+
+
+
+                        Two pressures or the differential pressure across the pressure across the
+                        compressor is also fed into the surge controller. The purpose of the compressor
+                        differential transmitter is to ensure that a certain pressure differential is
+                        maintained across the compressor when in operation, for protection of the
+                        compressor (an additional input into the anti-surge controller). If the pressure
+                        differential gets too high or too low, the compressor will shut down, as that is an
+                        indication that there is a problem with the compressor. Also if the differential
+                        pressure is high when the compressor is shut down, it will not allow a re-started.
+                        This is to prevent overloading the motor on start-up.
+
+                        When the compressor is shut down, or shuts down for any reason, the anti-surge
+                        valve will open. On start-up, after the compressor is up to speed, the anti-surge
+                        controller will begin to close the anti-surge valve.
+FIGURE 8
+Anti Surge Control
+System on a
+Centrifugal
+Compressor
+                                      Chapter 9 • Compressor Auxiliaries and Operation   323
+
+
+
+ OBJECTIVE 3
+Describe the designs of water and air-cooled aftercoolers and
+intercoolers, with separators.
+
+
+
+
+INTERCOOLERS AND AFTERCOOLERS
+
+
+The cooling of the compressed air after it has left the compressor can be
+conveniently divided up into two distinct types of operation. Intercooling is the
+cooling of air between stages of a multistage compressor. Aftercooling is the
+final cooling of the air after it leaves the compressor. The reasons for cooling
+the air are as follows:
+
+       •   To remove water vapor and oil vapor from the air between
+           compression stages and after the last stage. When the air is cooled,
+           the water and oil vapors will condense and can be drained from the
+           bottom of the coolers.
+
+           If the oil vapor is not condensed and removed, it can have a
+           detrimental effect on air operated instruments and may also build up
+           deposits in pipes and reservoirs that could ignite and explode.
+
+           If water vapor is not removed from the air, it may collect in pipelines
+           and cause water hammer or damage from freezing. In the case of air
+           driven tools and machinery, the water will wash away lubricating oil
+           from the machine surfaces.
+
+       •   Intercoolers decrease the amount of power required to compress the
+           air. Cooling the air during compression will increase the efficiency of
+           operation so that costs are reduced. The use of an intercooler to cool
+           the air between stages of compression will reduce the power required
+           for compression by approximately fifteen percent. For this reason, in
+           addition to using intercoolers, compressors are usually water jacketed
+           to aid in removing the heat of compression.
+
+       •   Other purposes in reducing the air temperature by means of coolers
+           are: to make cylinder lubrication more effective, to reduce weakening
+           of parts due to high temperatures and to reduce the possibility of an
+           explosion of oil vapor mixed with air.
+     324      B2 •Third Class • SI Units
+
+
+
+                       Intercoolers
+
+                       Intercoolers may be air-cooler or water-cooled. Intercoolers provided between
+                       the stages of air-cooled compressors are usually air-cooled. They are constructed
+                       of finned tubing to increase the heat transfer area. A current of air is directed
+                       across the tubing by a fan, which is driven by the air compressor unit. Portable
+                       compressors that are air cooled normally have air-cooled intercoolers.
+
+                       When the air compressor cylinders are water-cooled, the usual arrangement is for
+                       the intercooler to be water-cooled. Except for the very small sizes, water-cooled
+                       intercoolers are often shell and tube heat exchangers. Referring to the intercooler
+                       in Fig. 9, the cooling water makes several passes through the tubes. Baffle plates
+                       direct the air flowing around the tubes.
+
+FIGURE 9
+Two-Stage
+Compressor with
+Water-Cooled
+Intercooler
+                                        Chapter 9 • Compressor Auxiliaries and Operation           325
+
+
+Drains must be provided on all intercoolers so that water that condenses when
+heated compressed air is cooled may be removed. A drip leg and a trap do this.
+The arrangement is shown in Fig. 10. It should be noted that only a portion of
+the entrained moisture should condense in the intercooler, as the purpose of the
+intercooler is to reduce the volume of the air, not to condense entrained
+moisture. A properly designed intercooler will maintain an outlet temperature
+slightly above saturation temperature. The majority of the entrained moisture will
+condense in the aftercooler.
+
+Air entering the first-stage cylinder contains a certain amount of entrained
+moisture. After compression it is passed into the intercooler. The water will not
+be deposited in the compression cylinder since the air is heated above its original
+temperature thus increasing its water-carrying capacity. In other words the
+relative humidity of the air is reduced.
+                                                                                         FIGURE 10
+                                                                                         Automatic Condensate
+                                                                                         Drain or Trap
+                                                                                         (Courtesy of Atlas Copco)
+
+
+
+
+Due to the decrease in temperature that takes place in the intercooler, the air
+loses its water-retaining capacity and moisture condenses out on the cooling
+tubes. This moisture ultimately finds its way to the bottom of the intercooler
+shell and so to the drain.
+
+All intercoolers must be provided with a safety valve, pressure gauges, and
+thermometers on the compressed air side. If the intercooler is water-cooled a
+thermometer is provided on the cooling waterside.
+
+Aftercoolers
+
+Most aftercoolers are water-cooled. The finned tube type is used for portable
+type of air compressors, like the ones that are used in private workshops, and
+portable rental units. The purpose of the aftercoolers is to cool the compressed
+air prior to being delivered to the point of use or the receiver. It is usual to bring
+the temperature of the compressed air down to that of the existing atmospheric
+temperature.
+      326       B2 •Third Class • SI Units
+
+
+
+                         Aftercoolers, like intercoolers, are fitted with pressure gauges and thermometers
+                         and, if there is a shut-off valve between the aftercooler and the air receiver, the
+                         aftercooler must also be fitted with a safety valve. Aftercoolers should always
+                         have a means of collecting the moisture that is condensed out of the air stream.
+                         A water separator, located at the outlet of the air cooler, usually accomplishes
+                         this. The water separator is often fitted directly to the aftercooler. It is
+                         constructed as an integral part of the aftercooler. When it is built as a separate
+                         vessel, it is installed as close as possible to the aftercooler.
+
+                         The aftercooler shown in Fig. 10 is known as the pipeline type. It is of shell-and-
+                         tube construction and is arranged for the compressed air to flow through the
+                         tubes. The cooling water flows around the tubes. It has a water separator located
+                         at the air outlet as shown in the illustration. The moisture and other particles are
+                         removed from the air stream by the rapid change of direction of the air.
+
+                         Water separators are often of the internal baffle type, where the direction of the
+                         airflow is changed to separate the moisture particles from the air stream. Another
+                         type is the Cyclone Separator, where airflow is given a swirling motion to
+                         separate moisture from the air stream.
+
+FIGURE 11
+Pipeline Aftercooler
+                                      Chapter 9 • Compressor Auxiliaries and Operation        327
+
+
+The aftercooler in Fig. 12 is air-cooled. Hot compressed air enters at the bottom
+of the cooler. It then flows through the finned tubes, where cooling takes place.
+An electric motor driven fan moves air across the finned tubes. Moisture is
+drained off the bottom of the cooler by an automatic trapping arrangement.
+
+                                                                                    FIGURE 12
+                                                                                    Air Cooled Aftercooler
+                                                                                    (Courtesy of Atlas Copco)
+      328     B2 •Third Class • SI Units
+
+
+
+
+                       OBJECTIVE 4
+                       Describe the components, arrangement, and parameters of a
+                       typical, complete instrument air system, including wet and dry
+                       receivers, dryers.
+
+
+
+                       INSTRUMENT AIR SYSTEM ARRANGEMENT
+
+
+                       A typical plant air system is designed to supply dry air to all instrumentation in
+                       the plant. It also supplies air to other users such as power tools. This air is
+                       commonly referred to as plant air or maintenance air. It may not be required to
+                       have plant air as dry as the instrument air. Often an arrangement such as the one
+                       in Fig. 13 is used. It has two air receivers. The wet receiver supplies plant air and
+                       the dry air receiver supplies the instrument air. Air in the wet air tank is still drier
+                       than atmospheric air. It has been compressed, and cooled knocking out entrained
+                       moisture.
+
+                       The air enters the system through the inlet filter. An air filter should always be
+                       installed in the inlet line of the compressor to prevent dust and other particles
+                       from being carried into the compressor. Where possible, the air supplied to the
+                       inlet should be outside air. The intake should be located away from engine or
+                       process exhaust outlets. The inlet piping should be at least as large as the
+                       compressor intake connection to prevent pressure drop in the piping.
+
+FIGURE 13
+Compressed Air
+System With Two Air
+Receivers
+                                       Chapter 9 • Compressor Auxiliaries and Operation   329
+
+
+The air is compressed in two stages to the required pressure, and cooling is
+provided between the two stages and after the second stage. Air goes through the
+aftercooler moisture separator to the wet air receiver. In this receiver additional
+moisture is condensed out of the air stream as the air temperature drops. The
+cooled air goes through the air dryer prefilter which removes any particulate and
+moisture from the air stream, thus protecting the air dryer from getting
+contamination with foreign matter and from being overloaded with moisture.
+Next the air goes through the air dryer where the dew point of the air is lowered
+sufficiently to prevent freezing of moisture at low ambient temperatures. Then
+the air goes through an afterfilter to remove any particulate carried with the air
+stream from the dryers. From the afterfilter the air goes to the dry air receiver,
+which serves as a demand reservoir for the air system.
+
+
+INSTRUMENT AIR SYSTEM COMPONENTS
+
+
+Air Compressor
+
+The type of compressor chosen: reciprocating, rotary or centrifugal will depend
+on the load requirements of the air system, compressor operating costs, and if
+the air compressor is to be an oil-free or oil-lubricated air compressor. If the air
+compressor is to be oil-lubricated, then an elaborate and thus expensive filtering
+system must be used to ensure oil-free air. The air filters designed to remove oil
+from the air are called coalescing filters.
+       330       B2 •Third Class • SI Units
+
+
+
+FIGURE 14
+Packaged Compressor
+Rotary Screw Type
+(Courtesy of Atlas Copco)
+
+
+
+
+                                         1 - Air in                            6 - Air out
+                                         2 - Low Pressure stage                7 - Oil sump
+                                         3 - After cooler                      8 - Oil filter
+                                         4 - High Pressure stage               9 - Oil cooler
+                                         5 - Water separator and drain         10 - Inter cooler
+
+                            The air compressor in Fig. 14 is a packaged two-stage Rotary Screw oil-free air
+                            compressor. The term “Packaged Air Compressor” means that the unit and its
+                            auxiliaries come in one unit. The package contains a two-stage compressor with
+                            an electric motor drive, lubricating oil system, coolers, and a control system. The
+                            intercooler, aftercooler and lube oil coolers are water-cooled. The control
+                            system for this compressor is microprocessor based. The compressor load is
+                            varied by means of a modulating inlet valve.
+
+                            Moisture Separator
+                            The moisture condensed in the aftercooler is removed from the air stream in a
+                            centrifugal or cyclone separator.
+
+                            Air Receivers
+
+                            There are two types of air receivers that are used in an instrument air system: the
+                            wet air receiver and the dry air receiver. If both the instrument air and the plant
+                            airflows are dried, one air tank is all that is required.
+                                        Chapter 9 • Compressor Auxiliaries and Operation   331
+
+
+1.      Wet Air Receiver
+This receiver is located on the discharge of the air compressor, downstream of
+the moisture separator. This vessel acts like an air reservoir and thus provides
+three important functions. The first one is additional moisture separation, to
+reduce the amount of moisture going to the air dryers. As the air flows through
+the wet air receiver the velocity of the air is reduced. Any moisture not removed
+in the upstream separator will drop out in this receiver. The second function is to
+stabilize the flow through the air dryers on system load changes. This vessel acts
+like a demand reservoir. The third function is providing storage capacity to
+prevent rapid compressor cycling on sudden load changes.
+
+2.      Dry Air Receivers
+
+There are several functions the dry air receiver provides. The first one is to
+stabilize the system pressure as it acts as a demand reservoir. And because this
+vessel acts like a demand reservoir it helps to avoid overloading the air
+purification system with surges in air demand. The third one is it dampens out
+the dew point and temperature spikes that follow regeneration. In a system that
+uses a heated regeneration cycle for the air dryers, when the regenerated dryer
+tower comes on line, the initial air flow from the regenerated tower will be
+warmer then the air in the system. The dew point will be higher also. The cooler
+and dryer air in the dry air receiver helps to dampen out the temperature and dew
+point increases. The air supply to the system will be fairly constant in regards to
+temperature and dew point.
+
+Filters
+The removal of particulates, liquids and oil vapors from the air is key to ensuring
+the instrument air system functions efficiently. The two types of filters used in an
+instrument air system are prefilters and afterfilters. The prefilters are coalescing
+filters if the compressor is not an oil free design. The coalescing filters are
+located upstream of the air dryers. The purpose of these filters is to remove
+moisture and oil vapors from the air stream, so the dryers do not become
+overloaded. It also protects the dryer desiccant from becoming contaminated
+with oil vapor, and other contaminants.
+
+A coalescing filter contains a filtering media that gathers together (coalesces) tiny
+moisture droplets from the air stream as the air passes through the filter media.
+The air stream enters the top opening of the filter element and moves through
+the filter media from the inside to the outside. As the air passes through the
+media, the moisture droplets become caught on the media fibers and begin to
+cling to each other. Once the moisture droplets have moved through the media,
+the larger, heavier droplets drain away to the bottom of the filter casing by
+gravity. The moisture can be drained from the filter casing manually or by means
+of a drain trap.
+       332       B2 •Third Class • SI Units
+
+
+
+FIGURE 15
+Instrument Air Filter
+(Courtesy of Atlas Copco)
+
+
+
+
+                            An after filter is a particulate filter that is located downstream of the air dryers. Its
+                            purpose (Fig. 15) is to remove any particles that may carry over with the air
+                            stream from the air dryers. The airflow is from the outside of the filter media to
+                            the inside of the filter media. The outer layer removes the large particles, while
+                            the media removes the smaller particles. It has a differential pressure gauge to
+                            indicate when the filter media needs changing.
+
+                            Air Dryers
+
+                            The purpose of the air dryers is to lower the dew point of the air, so that there
+                            will be no water contamination of air operated instruments. Freezing problems
+                            with the air system in cold weather will also be avoided. There are two main
+                            types of dryers that are used in the industry today. They are refrigerated dryers
+                            and desiccant dryers. The refrigerated dryer uses a separate refrigeration system
+                            to cool the air. Adjusting the flow of refrigerant through a heat exchanger
+                            controls the cooling.
+
+                            The desiccant dryer removes the moisture from the air by adsorption in which a
+                            hydroscopic material such as alumina or silica gel is used. The dryer may be
+                            heated or heatless. The heatless type of dryer uses air that has been dried to
+                            regenerate the bed. The heated type of dryer uses a heater (internal or external)
+                            and a low-rate air purge to regenerate the moisture-laden bed.
+                                       Chapter 9 • Compressor Auxiliaries and Operation   333
+
+
+
+INSTRUMENT AIR SYSTEM OPERATING PARAMETERS
+
+
+The instrument air system illustrated in Fig. 13 is typical of systems found in
+many types of industrial and power plants. The operating range of the dry air
+receiver fluctuates between 720 kPa and 780 kPa. The compressor discharge
+pressure fluctuates between 750 kPa and 810 kPa. The difference is due to the
+pressure drop though the system components such as the air dryers. The
+discharge air temperature varies widely (40°C to 5°C) as the air intake for the
+compressor is outside air, which can vary between 30°C in the summer and –
+30°C in the winter. It is important to ensure that the aftercooler discharge
+temperature does not get too high, as this can very quickly overload the air dryers
+with moisture. If the aftercooler is air-cooled, be sure to keep the finned tubes
+free of dust and fluff. The air dryer pressure dew point is usually between minus
+60° and minus 80°C. This range provides a safe operating margin during cold
+weather.
+
+The coalescing prefilter and particulate afterfilter differential pressures should
+not be allowed to go over 70 kPa. Once the differential pressure reaches 70 kPa
+the filter element should be replaced. If there is a failure of the air purification
+system, all the low point drains on the entire air system should be blown down
+immediately, as well as air pressure regulators.
+      334      B2 •Third Class • SI Units
+
+
+
+
+                         OBJECTIVE 5
+                         Describe the components and operating principles and sequences
+                         of instrument air dryers. Explain dewpoint monitoring of air systems.
+
+
+
+
+                        AIR DRYER COMPONENTS
+
+
+                        Air dryers are critical components of the instrument air system. If the dryers fail
+                        to reduce the dew point of the air adequately, moisture will be carried into the air
+                        system. There will be water contamination of the air operated instruments and
+                        freezing problems with the air system in cold weather. There are several
+                        different types of dryers in use, the refrigerant type of air dryer, the heated
+                        regeneration type, and the heatless regenerating type.
+
+                        The components of an air dryer system are:
+
+                                •   Prefilters
+                                •   Dryer tanks or towers
+                                •   Afterfilters
+
+                        The components of a typical air dryer package are shown in Fig. 16. The package
+                        has two towers so that one is adsorbing while the other is either regenerating or
+                        on standby. A pair of three-way switching valves is attached to each dryer to
+                        direct flow for the appropriate cycle, adsorption or regeneration.
+
+FIGURE 16
+Adsorbent Air Dryer
+Package
+                                       Chapter 9 • Compressor Auxiliaries and Operation         335
+
+
+The diagram shows Dryer ‘A’ in adsorption, with the wet air from the
+compressor flowing up through the bed and the dry air leaving through the top
+valve. The dry air passes through a set of cartridge-type after filters to ensure no
+desiccant particles enter the air system.
+
+Dryer ‘B’ is in regeneration. In this cycle a small air blower draws in atmospheric
+air and blows it through a heater, down through the bed, then out to atmosphere.
+The steam or electric heater increases the regeneration air temperature to about
+80°C, which heats the bed and vaporizes the water from the desiccant. Normally,
+automatic timers are used to control the cycling of the dryers between adsorption
+and regeneration. Moisture sensors may also be used to continuously monitor the
+system.
+
+Figure 17 shows a common variation of this package, in which a slipstream of
+the outlet airflow, rather than a blower, is used to produce the regeneration flow.
+This arrangement also has external heater, and uses dried heated air to regenerate
+the off stream drier.
+                                                                                       FIGURE 17
+                                                                                       Regenerative Air Dryer
+                                                                                       System
+
+
+
+
+In this system a restriction orifice in the air supply line creates a pressure drop
+that allows flow through the regenerating dryer. After passing through the heater
+and the desiccant, the regeneration air, laden with water, is cooled condensing
+the removed water. The water is dropped out in a separator and then the
+regeneration air rejoins the flow into the adsorbing dryer.
+       336       B2 •Third Class • SI Units
+
+
+
+
+                            DRYER OPERATING PRINCIPLE
+
+
+                            Desiccant dryers normally consist of two chambers, or tanks filled with desiccant
+                            like the ones in Fig. 18. The desiccant is the material, which actually performs
+                            the drying function. The standard desiccant used is silica gel or activated alumina.
+                            For lower dewpoints, − minus 60°C and lower, a molecular sieve desiccant is
+                            used. The desiccant takes the form of spheres, or small balls that are 2 to 5 mm
+                            in diameter (approximately ⅛"). The balls contain thousands of microscopic
+                            pores, which are in the size range of water vapour molecules.
+
+FIGURE 18
+Air Dryer Package
+(Courtesy of Atlas Copco)
+
+
+
+
+                            For the tower in the drying cycle, as the moisture laden air passes over the pores,
+                            the water vapor molecules are attracted, adsorbed, into the tiny pores of the
+                            desiccant balls. Once these pores become fully loaded with condensate, the bed
+                            is saturated or exhausted, as it cannot adsorb any more water vapor molecules
+                            from the air. Prior to the desiccant bed becoming completely saturated, it must
+                            be removed from service, to prevent moisture from carrying over into the
+                            system.
+
+                            This bed is now put into the regeneration cycle. In the heatless dryer
+                            regeneration of the bed is accomplished by depressurizing the bed to
+                            atmospheric pressure, which puts the condensate into the vapour state. Then a
+                            flow of very dry, low vapour pressure air is used to remove the water vapour
+                            from the desiccant bed. This dry air is referred to as purge air.
+                                      Chapter 9 • Compressor Auxiliaries and Operation   337
+
+
+The dryer package in Fig. 18 uses a blower and internal electric heaters to heat
+the purge air. The chamber to be regenerated is depressured to atmosphere
+before the purge airflow is started. The purpose of reducing the pressure to
+atmospheric pressure is to reduce its dewpoint and vapour pressure. For
+example, if the system pressure is 690 kPa gauge and the dewpoint of the air is
+minus 40°C, at 0 kPa gauge the dewpoint of the air is approximately minus 57°C.
+As the purge air flows through the desiccant bed the condensate is desorbed, or
+evaporated, into the low vapour pressure heated purge air, which carries it away,
+and vents it to atmosphere.
+
+The cycling of the two towers between the drying cycle and the regeneration
+cycle is carried out by a timer system or PLC (programmable logic controller),
+which controls the various regeneration valves, and the timing sequence.
+
+
+DEWPOINT MONITORING
+
+Dewpoint is defined as the temperature, at which the water vapor in the air will
+begin to condense (form dew) at the specified pressure. If the air temperature
+drops below the Dewpoint temperature at any time, liquid water can form. In
+compressed air applications you will hear references to Atmospheric Dewpoint
+and Pressure Dewpoint.
+
+Atmospheric Dewpoint is the temperature of the air at which moisture will condense
+at ambient air conditions.
+
+Pressure Dewpoint is the air temperature which moisture will condense at system
+pressure conditions. The pressure dewpoint of the air is something that the
+operator must check on a regular basis. If the dewpoint begins to rise (minus
+60°C to minus 40°C), the operator must take immediate action to rectify the
+situation, before moisture accumulates in the instrument air lines.
+
+There are several ways that the operator can check the dewpoint of the
+compressed air. One of the easiest ways is to monitor the read-out on the front
+of the dewpoint analyzer as shown in Fig. 19. In some cases this reading is
+transferred from the analyzer to a read-out on the front of the air dryer control
+panel.
+
+The dewpoint analyzer receives an electrical signal from a moisture-sensing
+probe like the one shown in Fig. 20. It is situated in the air line downstream of
+the air dryers. The analyzer measures the signal and converts it to a numeric
+value, which indicates the pressure dewpoint of the compressed air.
+
+If there were an afterfilter downstream of the air dryers, this sensing probe
+would be placed downstream of the afterfilter. This protects the probe from
+becoming contaminated with desiccant dust.
+      338         B2 •Third Class • SI Units
+
+
+
+                           The moisture-sensing probe consists of a stainless steel housing with several
+                           holes, to allow the flow of air through the housing. Inside this casing are two
+                           electrodes, and between the two electrodes is a moisture-sensing element, which
+                           is composed of porous aluminum oxide. A small current of electricity is
+                           established between the two electrodes. As the air from the dryer flows through
+                           the sensing element, the moisture content in the air will create a resistance to the
+                           electrical current flowing between the two electrodes. This resistance is sent as an
+                           electrical signal to the analyzer. The analyzer measures the signal, and converts
+                           the reading to a numeric value in degrees C, which corresponds to the pressure
+                           dewpoint of the compressed air.
+FIGURE 19
+Instrument Air
+Dewpoint Analyzer
+(Joslyn Sunbank
+Company, LLC)
+
+
+
+
+FIGURE 20
+Moisture Sensing
+Probe – ADC
+(Joslyn Sunbank
+Company, LLC)
+
+
+
+
+                           Many air dryer systems have a small glass bulb filled with desiccant that has a slip
+                           stream of the outlet air from the dryer flowing through it. When the air is dry,
+                           the desiccant is blue. If the air is wet, then the desiccant changes color. Another
+                           way is to take a portable analyzer and hook it up to a sample point downstream
+                           of the air dryers. The portable unit functions like the analyzer in Fig. 19, with the
+                           moisture sensor housed the analyzer case. There are several different types of
+                           portable dew point monitors available.
+                                        Chapter 9 • Compressor Auxiliaries and Operation          339
+
+
+
+
+OBJECTIVE 6
+Describe the design, fittings, and operating consideration for air
+receivers.
+
+
+
+
+AIR RECEIVERS
+
+
+An air receiver is a pressure vessel, which is used as a reservoir in a compressed
+air system. In addition to acting as a reservoir, it acts to dampen pulsations in the
+discharge pressure of a reciprocating compressor. Another function of the
+receiver is to allow dust, moisture, and oil droplets to settle out from the air. The
+settled material collects at the bottom of the receiver and is drained periodically.
+
+Air receivers may be either horizontal or vertical and are usually of welded
+construction. Their specifications must conform to the ASME Code, Section
+VIII, Pressure Vessels. They must be fitted with a safety valve, pressure gauge,
+drain valve, openings for inspection and cleaning, and a regulator connection. A
+vertical air receiver is shown Fig.21.
+
+                                                                                        FIGURE 21
+                                                                                        Vertical Air Receiver
+       340       B2 •Third Class • SI Units
+
+
+
+                            The size of the receiver merits attention. If too small, the pressure in the receiver
+                            will fluctuate more rapidly, causing the air compressor to cycle more often,
+                            resulting in increased power consumption. The air receiver should be placed as
+                            near the compressor as possible. A shut off valve should never be placed in this
+                            line unless a safety valve is installed between the valve and the compressor. By
+                            following this guideline the discharge line cannot be over pressured by running
+                            the compressor with the shut-off valve closed.
+
+                            A similar safeguard must be provided in cases where the compressor discharge is
+                            connected to a large air main also served by other compressors. A safety valve
+                            must be fitted between the compressor and the first shut-off valve in the main.
+                            This will safeguard the compressor if it is started up before the shut-off valve is
+                            opened. All safety valves should be serviced on a regular basis to ensure that they
+                            will open and reset at the correct pressures. A typical air receiver installation is
+                            shown in Fig. 22. The air receiver is mounted outdoors to aid in cooling the
+                            compressed air.
+
+FIGURE 22
+Air Receiver
+Installation
+(Courtesy of Atlas Copco)
+
+
+
+
+                            To minimize the possibility of corrosion, the receiver should be checked for
+                            moisture on a regular basis. If moisture is collecting in the wet receiver then the
+                            upstream moisture separator should be checked to ensure that it is draining
+                            properly. If the dry air receiver has a lot of moisture in it then the operation of
+                            the air dryers should be checked. The air receivers should also be inspected on a
+                            regular basis and hydrostatically tested as required by the local pressure vessel
+                            authorities.
+                                    Chapter 9 • Compressor Auxiliaries and Operation   341
+
+
+
+ OBJECTIVE 7
+ Explain the start-up procedure for a positive displacement
+ compressor.
+
+
+
+
+START-UP PROCEDURE FOR A POSITIVE
+DISPLACEMENT COMPRESSOR
+
+1.    Check to be sure that no one is working on the compressor. Ensure that
+      all maintenance personnel have completed their work on the unit, and
+      that the compressor has been properly turned back to operations, in
+      accordance with safe operating procedures. Do an inspection to ensure
+      that all flanges are tight, and that all tools have been removed from the
+      compressor unit. Be sure that all required safety guards have been put
+      back into place to prevent personal injury.
+
+2.    Check to ensure that all blinds have been removed from the compressor
+      inlet and outlet and from the cooling water supply and return lines.
+
+3.    Turn on the cooling water for the compressor cylinders. The purpose of
+      the cooling water is to protect the compressor cylinders from damage
+      due to over heating. Check for leaks on the cooling water system. If
+      leaks are found, they must be repaired before the compressor can be
+      started.
+
+4.    Open the suction and discharge valves. Listen for leaks on flanges that
+      were taken apart when the compressor was down for repair work. Be
+      sure that all leaks are tightened up prior to starting the compressor.
+
+5.    Be sure that the compressor is in the unloaded position, to avoid
+      overloading the motor when starting the compressor, and perhaps
+      damaging the motor.
+
+6.    Close the breaker for the compressor motor. Before closing the motor
+      breaker, be sure that the local start/stop switch is in the stop position.
+      This will prevent the motor from starting as the breaker is being closed,
+      and may also prevent the creation of sparks between the breaker
+      connections as the breaker is being closed.
+
+7.    Check the crankcase/gearbox oil level.          Be sure that the
+      crankcase/gearbox oil levels are at the required levels, so that the
+      compressor will have adequate lubrication when in service. Lack of
+342   B2 •Third Class • SI Units
+
+
+
+                       adequate lubrication can result in damage to the compressor crankshaft,
+                       bearings or gears. If the levels are low, add additional lube oil as required.
+
+               8.      Ensure the cylinder lubricator is full, so that the compressor cylinders
+                       will get the proper lubrication when the compressor is started.
+
+               9.      Start the compressor.
+
+               10.     Slowly load up the compressor. As the compressor is loaded up, check
+                       the suction and discharge pressures as well as the lube oil pressures. If
+                       any of the pressures are abnormally low or high, shut down the
+                       compressor, and have the problem rectified, before restarting the
+                       compressor.
+
+               11.     Check around the compressor for leaks, and listen for any unusual
+                       noises. If any leaks are found, tighten them up and if there are any
+                       unusual noises, find the cause of the noise, and have it corrected. You
+                       may need maintenance support to tighten the leaks or to remedy the
+                       cause of the noise.
+
+               12.     Ensure that the cylinder lubricator is working. If the lubricator is not
+                       working, the result will be excessive wear of the cylinder walls and
+                       pistons.
+                                    Chapter 9 • Compressor Auxiliaries and Operation   343
+
+
+
+
+OBJECTIVE 8
+Explain the start-up procedure for a dynamic compressor/blower.
+
+
+
+
+START-UP PROCEDURE FOR A DYNAMIC
+COMPRESSOR/BLOWER
+
+1.   Check to be sure that no one is working on the compressor. Ensure that
+     all maintenance personnel have completed their work on the unit, and
+     that the compressor has been properly turned back to operations, in
+     accordance with your safe operating procedures. Do an inspection to
+     ensure that all flanges are tight, and that all tools have been removed
+     from the compressor unit. Be sure all required safety guards have been
+     put back to prevent personal injury.
+
+2.   Ensure that the compressor lube oil system is ready for service. Be sure
+     that the lube oil reservoir has an adequate level in it.
+
+3.   Be sure that the surge valves are wide open, and that the suction flow
+     control valve/variable inlet vanes are in the closed position, so the
+     compressor can be started in the unloaded position. With some
+     compressors, the permissive to start the compressor will not be granted
+     unless the surge valves and the inlet flow control valve/variable vanes are
+     in the correct “start-up” position.
+
+4.   Be sure that any manual block valves in the suction or discharge lines are
+     open. This is very important, so that the system will not shut down due
+     to low suction pressure, or high discharge pressure. In either case,
+     damage could be done to the system or the compressor.
+
+5.   Close the motor breaker. With some of the larger motors, the breaker
+     may have to be closed by an electrician. Be sure to follow you safe
+     operating procedures for the closing of electrical breakers.
+
+6.   Start the lube oil system, and check the system for leaks, and for any
+     unusual noises. If any leaks are found shut down the system and have the
+     leak repaired. If any unusual noises are observed, find the cause of the
+     noise before proceeding with the start-up of the compressor. Ensure
+     that the lube oil pressures are within the normal operating range, and that
+     there is adequate flow of lube oil to all the bearings.
+344   B2 •Third Class • SI Units
+
+
+
+               7.      Start the compressor and operate it unloaded, while checking for
+                       abnormal conditions such as oil leaks.
+
+               8.      Slowly load up the compressor, or ensure that the compressor
+                       microprocessor brings the compressor on line properly.
+
+               9.      Check around the compressor for leaks, and listen for any unusual
+                       noises. If you observe any leaks or hear any unusual noises check the
+                       cause of the leak or the noise, and shut down the compressor if required.
+

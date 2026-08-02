@@ -1,0 +1,513 @@
+                                                                             4th Class • Part A2
+
+                                                             CHAPTER 60
+
+                                                        Water Columns &
+                                                         Gauge Glasses
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe different types of direct and inferential level gauges or indicators.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe direct type water level indicators.
+    2. Describe indirect type water level indicators.
+
+
+
+
+                                                                                                   329
+                                                        Unit 13 • Chapter 60 • Water Columns & Gauge Glasses
+330
+
+
+      INTRODUCTION
+      The methods used to sense and display liquid levels in open and closed vessels are quite varied. No single
+      method is universally suitable for the entire range of applications. Solids, liquids, corrosive and explosive
+      conditions, extremes of heat and cold and variation in pressure are some of the conditions encountered in
+      level measurement and indication.
+      Liquid level may be measured and indicated directly or indirectly. Common examples of direct level
+      measurement and indication include the:
+           • Dipstick
+           • Gauge glass
+           • Float gauge
+
+      Some indirect level measurement and indication may use a pressure sensing device to measure the
+      pressure exerted by the depth of the liquid. The dial (or scale) of the gauge is calibrated to indicate level. Other
+      methods may use electrical sensing devices.
+      Examples of the indirect method include:
+           • Bubbler systems
+           • Diﬀerential pressure level meters
+           • Electrical capacitance level gauges
+           • Ultrasonic level gauges
+
+
+
+
+                                                  Fourth Class • Part A2
+Unit 13 • Chapter 60 • Water Columns & Gauge Glasses                                                                 331
+
+
+
+  O BJECTIVE 1
+    Describe direct type water level indicators.
+
+
+
+
+DIRECT METHODS
+One of the simplest techniques for indicating liquid level is by means of a transparent chamber through
+which the level can be seen visually. A common method of providing such visual indication is by installing
+transparent ports in the vessel itself. These are placed at diﬀerent locations to indicate the liquid height.
+More often, separately mounted gauge glasses are used to provide a continuous indication of level over a
+certain vertical distance on the vessel. Various types of gauge glasses used to directly indicate the liquid level
+include:
+     • Tubular
+     • Armored-type (flat)
+     • Bicolour
+
+Tubular Gauge Glass
+The simplest and least costly method of liquid level indication is the tubular gauge glass. Two slightly diﬀer-
+ent designs are illustrated in Figures 1 and 2. Both are simply transparent vertical tubes with their lowest
+visible point connected to the tank or boiler at the lowest level of interest. The top of the glass may be open
+to the atmosphere if the tank is open or to the unfilled part of a closed vessel above or at the highest level
+permitted. Isolating valves are placed above and below the gauge glass connections.
+Figure 1 shows a gauge glass with slow closing valves. In Figure 2, the valves shown are the quick closing type
+where a one quarter turn of the valve spindle will change the valve from the fully open to the fully closed
+position. The valve spindles are fitted with levers to which chains may be attached to operate the valves from
+ground level if the vessel is located at a higher position. Drain valves or cocks may also be installed below the
+gauge glass to remove any solid material that may collect.
+
+Figure 1          Gauge Glass
+
+
+
+
+                                            Fourth Class • Part A2
+                                                      Unit 13 • Chapter 60 • Water Columns & Gauge Glasses
+332
+
+
+      Figure 2          Water Gauge with Quick-Closing Valves
+
+
+
+
+                 (Courtesy of Jerguson Gage and Valve Co.)
+
+
+      Since many tanks and pressurized vessels are not under continuous supervision, a broken gauge glass may
+      allow a large amount of liquid to escape. To prevent this problem, the lower valve on the gauge glass is often
+      equipped with a safety shutoﬀ device consisting of a stainless steel ball which closes oﬀ the fluid passage
+      when the glass breaks. Figure 3 shows one type of installation. One disadvantage of this type of safety device
+      is that it requires more maintenance.
+
+      Figure 3          Safety Shutoff Gauge Valve
+
+
+
+
+               (Courtesy of Jerguson Gage and Valve Co.)
+
+      Under normal conditions, the steel ball remains in the recess in front of the valve seat. However, when the
+      gauge glass breaks, the sudden rush of fluid through the valve will force the ball against the valve opening
+      thereby shutting oﬀ the flow.
+      The gauge glass is usually surrounded by a number of metal rods or a transparent shield to protect it from
+      breakage and the operator from flying particles in case the gauge glass shatters.
+      The use of tubular gauge glasses is limited to lower pressures and temperatures, and restricted to non-toxic
+      and non-hazardous material. Tubular gauge glasses should not exceed 750mm in length. If the level range to
+      be observed exceeds this length, then two or more gauge glasses should be installed so that they overlap, as
+      shown in Figure 4. In this system, the gauges are mounted on the vessel.
+      The glass tube is held tightly in place at each end by a washer or packing ring and a nut. If the gauge glass
+      leaks, the isolating valves should be closed and the drain opened to prevent injuries before any maintenance
+      is done.
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 13 • Chapter 60 • Water Columns & Gauge Glasses                                                             333
+
+
+Figure 4          Multiple Gauge Mounting
+
+
+
+
+Boiler Gauge Glass Installations
+Steam generating boilers are equipped with at least one gauge glass. It indicates the level of water in the
+boiler, so the operator can be assured that the level is within safe limits. The level must be high enough to
+completely cover all parts of the heating surface to prevent overheating and low enough so that water is not
+carried over with the steam. All such boiler installations must comply with ASME and CSA regulations.
+The installation in Figure 5 uses a gauge glass similar to the one in Figure 1. Note the drain valve which
+permits all the connections to be blown through daily to be sure that they are not plugged with sludge or
+sediment. The valves can be slow or quick opening. This method of attachment is commonly used only on
+firetube boilers that provide a straight vertical surface, unobstructed by reversing chamber or smoke box,
+such as the cast-iron heating boiler or some types of vertical boilers.
+
+Figure 5          Direct Connected Gauge Glasses
+
+
+
+
+A more usual construction is to have the gauge glass connected to a water column which, in turn, is con-
+nected to the boiler as shown in Figure 6. The water column acts as a reservoir to dampen agitation in the
+water.
+In addition, the column traps any sludge or sediment and prevents it from collecting in the glass connections.
+The column also provides a place for installation of high and low level alarms and controls. Try cocks are
+installed on the column to provide a means of point level detection when the gauge glass is being replaced.
+
+
+                                          Fourth Class • Part A2
+                                                       Unit 13 • Chapter 60 • Water Columns & Gauge Glasses
+334
+
+
+      Figure 6          Water Column and Gauge Glass
+
+
+
+
+      Note:   A.S.M.E. codes require that, for a firetube boiler, the bottom of the gauge glass must be 76 mm above the
+              top row of firetubes, flue or crownsheet, to prevent overheating. This positioning will ensure that the
+              tubes are covered even when the gauge glass shows zero level. Heating boilers have a lowest permissible
+              water level marked by the manufacturer. The lowest visible level in the gauge glass should be 50 mm or
+              more above this marker.
+      When a water column houses an alarm, a water level control or a low-water fuel cutoﬀ device, isolating
+      valves are not permitted in the piping between the column and the boiler.
+
+      Tubular Gauge Glass Replacement
+      Gauge glasses are susceptible to corrosion caused by alkalinity and silica depletion at higher temperatures.
+      Alkalinity causes thinning of tubular glasses above the water line; its eﬀect increases drastically as the pH of
+      the water rises. Condensate formed due to cooling of steam in the gauge glass dissolves some of the silica in
+      the glass and weakens it. Both cause eventual failure of the glass. Misalignment of fittings also causes failure
+      of gauge glasses.
+      The following steps should be taken when a gauge glass fails:
+          1. Shut oﬀ the steam and water valves on the gauge. These valves are usually equipped with chains and
+             levers so they can be closed from the operating floor.
+          2. Open the drain valve on the gauge.
+          3. Unscrew the nuts at each end of the glass and remove the washer and broken glass.
+          4. Crack open the gauge glass valves to blow out any fragments of glass and then close the valves again.
+             A suitable face shield should be worn to avoid injury.
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 60 • Water Columns & Gauge Glasses                                                                 335
+
+
+    5. If there is no gauge glass of correct length, cut a new glass to the correct length using a glass cut-
+       ter. Ensure the new glass is made of the correct material and meets the pressure and temperature
+       specifications of the boiler.
+    6. Place the nuts and new washers on the glass. Install the gauge in the gauge fittings. Putting graphite
+       on the washers to act as a lubricant between the washers and nuts will prevent the glass from
+       turning when tightening the nuts. The nuts should be only hand tightened. Tighten them alternately by
+       holding one while tightening the other. If “O” rings are used instead of washers, tightening with a
+       wrench will be required. Note that the top fitting of the gauge glass is deeper than the bottom so
+       that the gauge glass must be inserted into the steam fitting first and then lowered into the bottom
+       of the water fitting before tightening the nuts.
+    7. Heat the glass slowly by cracking open the steam valve and leaving the drain valve open. Then close
+       the drain valve and partially open the water valve. Open the gauge steam and water valves fully
+       when the water level in the glass stabilizes.
+The operator should wear a face shield or use a portable shield to prevent injury when opening the valves,
+especially if the gauge valves are not equipped with chains for remote operation.
+If the gauge glass leaks when put into service, do not tighten the nuts while the glass is under pressure.
+Always close the steam and water valves on the gauge and open the drain before tightening the nuts.
+During the time that the gauge glass is out of service, the boiler drum level may be checked by means of try
+cocks, a second gauge glass or a drum level recorder if so equipped.
+
+Armored-Type (Flat) Gauge Glass
+Round tubular gauge glasses are not recommended for pressures above 2800 kPa. For higher pressures, a
+flat type gauge glass is used that consisting of glass plates bolted in a steel forged housing. A flat gauge glass
+is shown attached to a water column in Figure 7.
+
+Figure 7          Water Column and Flat Glass
+
+
+
+
+          (Courtesy of Jerguson Gage and Valve Co.)
+
+The following are armored gauge glass types, suitable for temperatures exceeding 250°C and pressures up to
+70 000 kPa:
+     • Transparent
+     • Reflex
+
+
+                                            Fourth Class • Part A2
+                                                       Unit 13 • Chapter 60 • Water Columns & Gauge Glasses
+336
+
+
+      Transparent Gauge Glass
+      The transparent gauge glass, illustrated in Figure 8, consists of a one piece central chamber with cover plates
+      on each side that hold the two glass windows.
+      The chamber and cover plates have machined recesses that keep all the parts aligned and prevent the gas-
+      kets and cushions from shifting. To indicate the level of caustic or acidic fluids present, the inside surfaces
+      of both glasses are lined with a protective coating of transparent mica. After prolonged exposure to high
+      temperature, chemically-treated water, the mica will become opaque. This discolouration indicates that the
+      mica has failed and water is now in direct contact with the glass. When this phenomenon is observed, the
+      glass should be changed before it fails.
+      The glass itself is also tempered for resistance to both mechanical and thermal shock. Care must be taken
+      when assembling the unit and tightening the bolts to prevent glass failure. It is safest to use the crossover
+      method of tightening by starting at the centre and working outwards.
+      Besides being suitable for caustic and acidic liquids, the flat glass is also eﬀective for dirty materials, high
+      pressure steam applications and other service where it is necessary to illuminate the glass from the rear.
+      Figure 8          Transparent Gauge Glass (view from top)
+
+
+
+
+      Reflex Gauge Glass
+      The reflex gauge, illustrated in Figure 9, is best suited for clean, colourless, non-viscous and non-corrosive
+      fluids including light and heavy hydrocarbons. This gauge has special optical properties that create a sharp
+      line of demarcation at the liquid level. A dark area represents the liquid in the glass gauge, contrasted by a
+      light area above the liquid.
+      Figure 9          Reflex Gauge Glass
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 60 • Water Columns & Gauge Glasses                                                             337
+
+
+Armored-Type (Flat) Gauge Glass Replacement
+The following procedure is recommended when changing the glass:
+    1. Close the steam and water valves on the gauge glass. Open the gauge glass drain.
+    2. Remove the bolted covers, glass, gaskets and the mica. At this time, the threads on the studs should
+       be coated with graphite and the nuts run down to clean the threads.
+    3. Remove any remaining gasket material, being careful not to create low spots on the surfaces of the
+       joints. Scraping the gasket oﬀ the metal surfaces may form burrs.
+    4. Clean both ends of the gauge so gasket material will not plug the valves on the gauge.
+    5. Polish the gauge surfaces perfectly smooth. Check the surfaces to be sure they are perfectly level
+       with no high or low spots. Checking includes the surfaces of the gauge body and the bolted covers.
+    6. Apply molybdenum disulphide on the contact surfaces of the new glass. This permits the glass to
+       slip into place easily. Never reuse old gauge glasses. Be sure that the glass is suitable for high tem-
+       perature service.
+    7. Install a new gasket, new mica and new glass on one side and install the cover. Replace the nuts on
+       the cover.
+    8. Tighten the nuts on the cover evenly. It is best to start at the centre of the glass and tighten evenly
+       on both sides of the glass.
+    9. Repeat steps 6, 7 and 8 on the other side of the glass.
+    10. If the boiler is in service, allow the new glass to warm up gradually through conducting heat. Never
+        open the gauge valves until the new glass is heated up.
+    11. With the drain valve still open, crack open the steam valve and permit steam to slowly blow through
+        to heat the glass further.
+    12. When the glass is at operating temperature, close the drain valve and crack open the water valve to
+        allow water into the glass.
+If everything appears normal and a water level is visible in the glass, open the steam and water valves fully.
+On high-pressure boilers, many gauge glass failures occur because the new glass is not heated gradually.
+
+Bicolour Gauge Glass
+Figure 10 is an illustration of one type of bicolour multiport gauge glass using the point level method of
+indication. Instead of a water column, this gauge is attached to a circulating tie bar that has top and bottom
+connector blocks with gauge valves, plus a bottom connection for a drain line. The gauge glass consists of a
+number of sealed circular glasses (or double bullseye assemblies) with spot lights connected at the back. The
+steam space is indicated in red while the water space is green.
+
+
+
+
+                                          Fourth Class • Part A2
+                                                      Unit 13 • Chapter 60 • Water Columns & Gauge Glasses
+338
+
+
+      Figure 10         Bicolour Multiport Gauge Glass
+
+
+
+
+                                        (Courtesy of Jerguson Gage and Valve Co.)
+
+      Figure 11 illustrates the method used for indicating the drum level. A green and red filter or screen is placed
+      between a lamp and each double bullseye (or circular glass). These circular glasses are placed at a slight
+      angle, so the light can be diﬀracted in the proper direction.
+      Figure 11 (a) shows the passage of light through the water in the gauge glass. Green light is allowed to pass
+      through both glasses and this colour becomes visible to the operator. The red light is bent, or diﬀracted, so
+      it is not visible.
+      In Figure 11 (b), the red light is visible through the steam space while the green light is not allowed to pass
+      through. By proper design, the diﬀerent refractive indexes for steam and water can be made to indicate red
+      in the circular glass when steam is present, and green if water is at that level.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 60 • Water Columns & Gauge Glasses                                                            339
+
+
+Figure 11         Bicolour Gauge Glass Operation
+
+
+
+
+Figure 12 shows one way this bicoloured gauge glass can be used to indicate the drum level to a person on
+the operating floor below. A hooded mirror is connected directly to the front of the gauge glass and adjusted
+to a proper angle, so it will reflect the red and green light to another mirror on the operating floor.
+Figure 12         Mirror Arrangement
+
+
+
+
+Gauge Glass Error
+During normal boiler operation, the gauge glass generally indicates a water level lower than the actual level
+in the boiler drum. This indication is because the water in the gauge glass and in the water connection from
+the gauge glass to the drum is cooler and denser than the water within the drum.
+This error may be quite substantial. For example, in a boiler operating at 13 800 kPa, the level in the gauge
+glass may be 20 percent lower than the actual level in the drum. The amount of the error depends upon the
+temperature diﬀerence between the water in the gauge and its connection and the water in the drum.
+
+
+
+
+                                          Fourth Class • Part A2
+                                                       Unit 13 • Chapter 60 • Water Columns & Gauge Glasses
+340
+
+      Error is aﬀected by such factors as the:
+           • Ambient temperature
+           • Velocity of the air flowing past the gauge
+           • Amount of gauge surface radiating heat to the atmosphere
+           • Length of the gauge glass
+           • Level of the liquid in the gauge glass
+
+      Testing a Directly Connected Gauge Glass
+      For a gauge glass to indicate the correct level, all connections to the gauge and the gauge glass itself should
+      be free of any obstructions. To be sure that this condition exists, each connection should be cleared in the
+      following manner:
+          1. The gauge is assumed to be in service; when the drain valve is shut and the steam and water valves
+             are both open.
+          2. Close the water valve on the gauge glass and open the drain valve. Blowing of steam through the top
+             connection will prove this connection and the gauge glass are clear. Close the drain valve.
+          3. Close the gauge glass steam valve; open the gauge water valve, then the drain valve. This procedure
+             forces water through the lower connection and proves that it is clear.
+          4. Close the drain valve on the gauge and open the steam valve to put the gauge glass back into
+             service.
+      When safety shutoﬀ valves are used on the water gauge, the opening of the drain valve during the testing
+      procedure would cause a surge of steam or water through the valves and the balls would be forced against
+      their seats. This seating would prevent proper flow through the respective passages. To prevent the balls
+      from seating during testing procedure, each valve is fitted with a pin extending through the valve seat.
+      During the testing procedure, the valves are only partially opened to keep the ball oﬀ its seat which permits
+      the steam or water (depending on which valve is open) to flow freely.
+
+      Testing of Water Column and Gauge Glass during Operation
+      Note:   Refer to ASME Section I for the requirements concerning the placement of column isolation valves in the
+              steam and water lines connecting the column to the boiler. This testing procedure is for connections hav-
+              ing the isolation valves installed.
+      When a gauge glass is connected to a water column, the connections to the column from the boiler, in ad-
+      dition to the gauge connections, must be proven clear. The following procedure is recommended for high
+      pressure boilers:
+          1. Close the gauge steam and water valves to isolate the gauge before checking the column connec-
+             tions.
+          2. Close the column water valve, and then open the column drain valve. This act permits steam to blow
+             through the steam connection and the column to prove them clear. Close the column drain valve.
+          3. Close the column steam valve, open the column water valve, then the column drain valve. Water
+             flow through the water connection proves that this passage is clear.
+          4. Close the column drain and open the column steam valve. This process puts the column back in
+             operation.
+          5. Open the gauge steam valve, then the gauge drain valve. This procedure permits steam to blow
+             through the top gauge connection, proving it is clear. Close the gauge drain valve.
+          6. Close the gauge steam valve, open the gauge water valve, then the gauge drain valve. Water flow
+             from the drain proves the lower connection is clear.
+          7. Close the drain valve on the gauge and open its steam valve to put the gauge glass back in opera-
+             tion.
+
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 60 • Water Columns & Gauge Glasses                                                           341
+
+
+All the connections to both the column and gauge have now been proven clear. As a final check, the try cocks
+may be operated in turn to verify the water level. Since shutoﬀ valves are not permitted in the connecting
+piping of a water column on a low-pressure heating boiler, the following procedure is used to clear the
+passages on the column and gauge glass:
+    1. Close the gauge water valve to prevent steam from bypassing through the gauge glass.
+    2. Open the column drain to allow steam and water to blow through the connections and the column
+       to drain.
+    3. Close the column drain valve and open the drain on the gauge glass to prove the steam connection
+       and the glass are clear.
+    4. Close the gauge steam valve and open the gauge water valve to prove the water passages on the
+       gauge glass are clear.
+    5. Close the gauge glass drain and open the gauge steam valve to put the gauge glass back in service.
+       The water should rise quickly to its true level indicating all the passages are clear.
+The water column and gauge glass should be blown down every shift to remove any sediment that may
+collect. This procedure is highly recommended on smaller high-pressure boilers. On large boilers where the
+gauge glass contains mica, blowing down of the gauge glass would be less frequent. Frequent blowing down
+will shorten the life of the mica and increase maintenance costs.
+Gauge glasses should be renewed if they become obscured by internal corrosion or deposits. Every plant
+should carry a substantial reserve of gauge glasses and washers or packing rings. Gauge glasses should be
+stored in a safe place where they will not be damaged.
+
+
+
+
+                                         Fourth Class • Part A2
+                                                     Unit 13 • Chapter 60 • Water Columns & Gauge Glasses
+342
+
+
+
+        O BJECTIVE 2
+          Describe indirect type water level indicators.
+
+
+
+
+      INDIRECT (REMOTE) LEVEL INDICATORS
+      A remote water level indicator is one that can be located at the operating floor. The operating element
+      consists of a large sensitive diaphragm with the top side connected to the steam space of the boiler and the
+      bottom to the water space. One such indicator is the Hopkinsons Remote Water Level Indicator. (Figure 13)
+
+      Figure 13        Remote Water Level Indicator
+
+
+
+
+                                             (Courtesy of Hopkinsons Ltd.)
+
+
+
+                                               Fourth Class • Part A2
+Unit 13 • Chapter 60 • Water Columns & Gauge Glasses                                                                 343
+
+
+A condenser at the boiler drum is provided to maintain a fixed head pressure of water on the steam side. The
+water side is connected at the minimum permissible water level in the drum and is subjected to a varying
+head pressure as the drum level changes. The diﬀerence in head pressure on the two sides of the diaphragm is
+balanced by a spring when the level is at minimum, so the diaphragm moves up and down in accordance with
+the water level. As the water level in the drum rises, the pressure due to the varying head of water increases
+causing the diaphragm to rise and move the indicator upwards. As full boiler pressure is exerted equally on
+both sides of the diaphragm, boiler pressure has no eﬀect upon its movement.
+Coloured screens illuminate the inside of the indicator with blue in the lower portion, representing the water
+level, and red in the upper part to represent steam. These two colours are separated by the reflecting shutter
+which moves the indicating pointer.
+The motion of the diaphragm is transmitted to the shutter through a lever mechanism connected to the
+diaphragm. If the drum level rises, the increased force under the diaphragm causes it to rise and move the
+shutter upwards so more blue and less red is indicated. This action is reversed when the drum level drops.
+The shutter may also be used to energize high and low drum level alarms.
+A remote level indicator, shown in Figure 14, is widely used on high pressure boilers. The steam condenser
+maintains a constant head of water acting at the top of the indicator glass that contains a coloured indicating
+liquid. The right column of water, or varying head, is exposed to the liquid level in the drum and the right side
+of the U-tube containing the indicating liquid (usually blue or green in colour). When the level in the boiler
+steam drum is at minimum, the pressure diﬀerential between the two heads will be the greatest.
+Figure 14         “Igema” Remote Water-Level Indicator
+
+
+
+
+The indicating liquid will be forced downward to the bottom of the indicator glass. As the level rises in the
+drum, the indicating liquid will also rise in the glass, giving a coloured indication of level to the operators on
+the operating floor.
+Dirt traps are installed on both connections to the indicating glass to prevent contamination of the indicating
+liquid. A special liquid whose relative density is greater than water is used. Care must be taken when adding
+this liquid as overfilling will cause the level indication to be higher than it should be.
+A great advantage of this remote indicator is that there are no moving mechanical parts.
+
+
+
+
+                                            Fourth Class • Part A2
+

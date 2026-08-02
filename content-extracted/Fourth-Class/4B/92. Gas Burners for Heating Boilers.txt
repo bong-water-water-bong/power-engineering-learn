@@ -1,0 +1,329 @@
+                                                                          4th Class • Part B1
+
+                                                         CHAPTER 92
+
+                 Gas Burners for Heating Boilers
+
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the operation of the various types of gas burners used on heating boilers.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the operation of various types of gas burners.
+
+    2. Describe the construction and operation of automatic gas valves.
+
+
+
+
+                                                                                                437
+            Unit 21 • Chapter 92 • Gas Burners for Heating Boilers
+438
+
+
+
+
+      Fourth Class • Part B1
+Unit 21 • Chapter 92 • Gas Burners for Heating Boilers                                                             439
+
+
+
+  O BJECTIVE 1
+    Describe the operation of various types of gas burners.
+
+
+
+
+GAS BURNERS
+Gas is already in a vapour state. Further vapourization or atomization at the burner is not possible, therefore
+the main function of the gas burner is to provide for complete and turbulent mixing of the gas and combus-
+tion air.
+Classification of gas burners is based on whether combustion air is mixed with the gas inside the burner
+before the gas leaves the burner head (premix burner), or if the combustion air is mixed with the gas after it
+leaves the burner (after-mix).
+Types of gas burners are listed in the following sections.
+
+Atmospheric Burners
+A very popular premix type burner is the atmospheric burner. It finds wide application in domestic applianc-
+es, such as gas stoves, hot water heaters and heating furnaces, but it is also used extensively in commercial
+heating boilers.
+A basic diagram of the mixing head of this burner is shown in Figure 1.
+
+Figure 1          Atmospheric Burner Mixing Head
+
+
+
+
+The principle of operation is quite simple. Gas passes through the small orifice (or nozzle) into the mixer
+head, exits as a straight flowing, high velocity jet and enters the throat of the Venturi tube: a passage with a
+gradually increasing cross-sectional area. When the gas enters the tube, it spreads out and draws in, or aspi-
+rates, part of the air needed for combustion. The momentum of the gas carries the air-gas mixture through
+the tube and into the burner head, from where it issues through the ports. The mixture burns at the ports
+and additional air is supplied from the surrounding atmosphere to complete combustion. The air coming in
+through the Venturi is the primary air; that supplied around the flame is the secondary air.
+On smaller burners, the gas flow through the orifice is not adjustable, with the amount depending on the
+size of the orifice (or nozzle) and the gas supply pressure. The gas flow in larger burners can be adjusted by
+a small needle valve. The amount of primary air can be adjusted by enlarging the air opening in the mixing
+head by means of a disc or plate.
+
+Premix Percentage
+If the burner-port size and shape is fixed and the gas pressure is at a set value, the nature of burning depends
+largely on the amount of primary air, or premix. With the premix low, the flame is long and pale blue. It may
+have a yellow tip indicating some hydrocarbon cracking and presence of free carbon. Increasing the primary
+air shortens the flame as burning becomes more rapid and a greenish inner cone appears. When speed of
+burning, or flame propagation, exceeds that of the gas issuing from the port, the flame flashes back into the
+mixing tube.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                         Unit 21 • Chapter 92 • Gas Burners for Heating Boilers
+440
+
+      Operation is generally satisfactory with 30 to 40% premix, which should produce a blue, non-luminous flame.
+      In some special designs, 100% primary air is used.
+      Although physically simple, an atmospheric burner must be proportioned with considerable skill to conserve
+      the relatively small amount of energy in the low-pressure (2 kPa or 1/4 psi) gas stream. It is this energy which
+      entrains the primary air. How well this is done depends on primary air percentage, gas orifice size, ratio of
+      mixer throat to burner-port area and, in boilers especially, furnace draft.
+
+      Burner Heads
+      A wide variety of burner heads are available, the type and size depending on their application. Rectangular
+      burner heads are most common for use in heating boilers. Figure 2 shows an atmospheric burner complete
+      with burner head, which has a single row or multiple rows of small nozzles through which the gas-air mixture
+      issues.
+
+      Figure 2          Round Port Atmospheric Burner
+
+
+
+
+      Another design of a rectangular burner is shown in Figure 3. The gas-air mixture leaves the burner head
+      through ports formed by herring-bone type stainless steel ribbons, which give the burner a quiet operation.
+      Another feature of this burner is the fast light-oﬀ when the burner is started. It is suitable for use with vari-
+      ous gases.
+
+      Figure 3          Ribbon Type Atmospheric Burner
+
+
+
+
+      Refractory Burners
+      Refractory burners are often used for packaged firetube boilers. They consist of a slab of refractory material
+      containing a number of circular holes, called mixing tubes or tunnels, placed in the entrance of the furnace.
+      Gas is supplied into each tunnel by small jets and mixes thoroughly with the combustion air passing through
+      the tunnels supplied either by natural or mechanical draft. This mixture is heated by the refractory, ignites
+      and enters the furnace where complete combustion takes place.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 21 • Chapter 92 • Gas Burners for Heating Boilers                                                             441
+
+
+Three diﬀerent designs for refractory burners are shown below in Figure 4.
+
+Figure 4            Refractory Burners
+
+
+
+
+The burner illustrated in Figure 4(a) has a flat, hollow cast-iron gas manifold mounted in front of the refrac-
+tory slab. Gas is admitted into each tunnel through several small jets at an angle such that the air stream acts
+to “shear” the gas yielding good O2 to fuel contact.
+Figure 4(b) shows a burner having the gas admitted to each tunnel by a small jet. Proper mixing with the
+combustion air is achieved by vanes, which give the air a swirling motion.
+Figure 4(c) shows a cross-sectional view of a completely assembled refractory burner with venturi-shaped
+tunnels. The gas is admitted through small jets mounted on a grid-type manifold. Louvres in front of the
+burner assembly control the amount of combustion air.
+The use of refractory burners has the following advantages:
+    1. The gas and air mixture is thoroughly preheated before it enters the furnace, resulting in high com-
+       bustion eﬃciency with a minimum of excess air.
+    2. The metal burner parts are protected against high temperatures by the refractory.
+    3. The short, relatively luminous flame spreads over a large cross-section of the furnace resulting in a
+       high radiant heat transfer.
+The main disadvantage, however, is a higher cost due to the more complex design.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                         Unit 21 • Chapter 92 • Gas Burners for Heating Boilers
+442
+
+
+      Ring Burners
+      A type of burner commonly used in packaged boilers is called a ring burner (Figure 5).
+      It is a ring-shaped, hollow casting mounted in the firing opening of the furnace. Small openings are drilled in
+      the face of this ring through which the gas is directed into the air stream at or near right angles to promote
+      shearing of the gas. The combustion air is supplied through the center of the gas ring. Deflector vanes give
+      the air a spreading or swirling motion before it enters the furnace in order to promote intensive mixing with
+      the gas.
+      This type of burner is known as an after-mix or outside mixing type since the gas and air mix together after
+      they leave the burner.
+
+      Figure 5          Ring-Type Gas Burner
+
+
+
+
+      Combination Burners
+      The use of natural gas as a boiler fuel has many advantages. One is that no storage space is required, as with
+      oil and coal, since gas is received directly from the gas companies’ distribution line; this can also be a disad-
+      vantage since an interruption in the supply will shut down the plant.
+      In many heating plants, provision is made to have a stand-by fuel available for use during periods of inter-
+      rupted natural gas supply. Liquefied petroleum (LP) gas or fuel oil is commonly used for this purpose.
+      Many gas burners are designed to be used with natural gas as well as LP gas provided that separate controls
+      are used on each fuel supply line to the common burner, since the heating value of these fuels is considerably
+      diﬀerent. When oil is used as a stand-by fuel for a gas-fired boiler, a separate oil burner is required.
+      An example of a combined gas- and oil-fired burner installation is shown in Figure 5, where the boiler is
+      equipped with a ring type burner for gas firing and a gun type burner for oil firing.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 21 • Chapter 92 • Gas Burners for Heating Boilers                                                             443
+
+
+Pilots for Gas Burners
+The main burners of gas-fired heating equipment are lit by the flame of a pilot burner. This pilot burner can
+be:
+    • Continuous
+     • Intermittent
+     • Interrupted
+A continuous pilot (standing pilot) burns at all times and has to be manually ignited. There is no provision to
+shutdown the pilot in the event of a flame failure or a system shutdown. The continuous pilot is most often
+used on smaller boilers, hot water heaters, and warm air furnaces equipped with atmospheric burners. It
+has a dual function: besides being used to light the main burner, it also forms part of the safety circuit which
+ensures that the main gas valve cannot be opened if the pilot is not burning and which shuts the gas supply
+oﬀ in case the pilot flame goes out.
+An intermittent pilot is automatically ignited at the start of each burner operation and continues to burn
+throughout the main burner “on” period. This is commonly referred to as “direct” ignition (no pilot flame)
+on oil-fired boilers. It is a feature that prevents furnace-side puﬀs should the liquid fuel supply become low
+enough to draw in air.
+An interrupted pilot is used to light oﬀ the main burner but does not burn throughout the burner “on”
+period.
+Intermittent and interrupted pilots are ignited electrically by means of electrodes. The ignition system is
+similar in design to the system used for oil burners.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                           Unit 21 • Chapter 92 • Gas Burners for Heating Boilers
+444
+
+
+
+        O BJECTIVE 2
+          Describe the construction and operation of automatic gas valves.
+
+
+
+
+      AUTOMATIC GAS VALVES
+      Although most fuel valves used on automatically operated boilers are electrically controlled, their basic de-
+      sign varies widely. Two important factors are applicable to these automatic fuel valves. Positive shutoﬀ is
+      one. It is common to use the supply pressure as a closing force, thus flow through the valve should act to
+      close it. Another factor is a slow opening action, especially on larger boilers. Should the valve open wide
+      quickly, a furnace “puﬀ-back” could result. For small burners this is not as much of an issue. Below, we will
+      discuss the most common types of valves used to allow the flow of gas to the burners of a heating boiler.
+
+      Diaphragm Gas Valve
+      The diaphragm gas valve, illustrated in Figure 6, is very popular as a control valve for low capacity, gas-fired
+      heating boilers and furnaces.
+
+       Figure 6          Diaphragm Gas Valve
+
+
+
+
+      In the closed position shown, the force from the gas pressure acting on top of the weighted diaphragm is
+      larger than that from the gas pressure acting under the diaphragm, thereby keeping the valve disc held firmly
+      on its seat. The gas is supplied on top of the diaphragm through a narrow gas supply port from the main gas
+      supply.
+      The valve has a two-way pilot valve. When it is down, it closes a bleed port and opens a “closing” port which
+      allows supply pressure gas to flow to the top of the diaphragm “closing chamber” and hold the main valve
+      closed. This pressure creates a high downward force since the top of the diaphragm has more area than the
+      underside. When activated by the electromagnetic coil, the pilot switches so that the “closing” port closes
+      and the bleed port opens. This allows the supply pressure acting on top of the diaphragm to bleed oﬀ, thus
+      eliminating the downward force on the diaphragm. Since the supply pressure now acts on the underside of
+      the diaphragm, the upward force this creates forces the valve open and flow through will occur.
+      Once demand is met, the electromagnet de-energizes and the pilot valve switches so that the bleed port is
+      now closed and the “closing” port is open. The valve is once again being held closed by the supply pressure
+      acting on the top side of the diaphragm. Note that this is a “fail-safe” device: should the activating circuit fail,
+      the valve will close.
+      Failure of the power supply will de-energize the relay coil, causing the valve to close to prevent overheating
+      of boiler or furnace.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 21 • Chapter 92 • Gas Burners for Heating Boilers                                                           445
+
+
+Solenoid Valve
+Solenoid valves are used on gas- and oil-fired boilers and furnaces. The valve shown in Figure 7 is used as a
+shut-oﬀ valve in pilot and main burner supply lines.
+The valve and valve housing are quite similar to those used on manually operated valves. However, the
+valve stem is connected to a soft-iron plunger which can move up and down in the center core of an electro-
+magnet or solenoid. When the solenoid is energized, it draws the plunger up into the core, thus opening the
+valve. The gas is supplied above the valve disk. When the coil is de-energized, the weight of the disc, stem
+and plunger plus the action of the gas on the valve disc forces the disc back onto the valve seat
+
+Figure 7           Solenoid Gas Valve
+
+
+
+
+Larger capacity burners should not immediately be supplied with a full flow of fuel on start-up because
+ignition is not always instant, and a slight accumulation of unburned fuel could result in a puﬀ when ignition
+finally occurs. The puﬀ will be accompanied by odours and some carbon accumulation on the burner and
+electrodes, especially with oil-fired burners.
+To prevent a furnace puﬀ, larger size solenoid type oil and gas valves usually have a delayed opening action
+so that it takes 4 - 5 seconds to open the valve up wide, but it closes instantly when de-energized.
+
+Motorized Gas Valve (Hydramotor Valve)
+The hydramotor valve consists basically of two components: the valve operator and the valve body. The valve
+is hydraulically opened and the valve operator consists mainly of a hydraulic cylinder and piston, a small
+hydraulic oil pump driven by an electric motor and a solenoid-operated relief valve. All components are com-
+pletely submerged in the hydraulic fluid filled housing (Figure 8).
+There are two main principles used with these valves: cam and pump. Both, however, yield the same fea-
+tures:
+     • Slow to open, quick to close
+     • Fail-safe
+     • Spring and supply pressure to close
+Both types contain an electric motor. The cam type motor drives a rotating shaft via a gearbox. The roller cam
+attached to the shaft forces the main valve stem to open the valve. Position limiting switches on the valve
+stem open the circuit to stop the motor when required. A second electric circuit acts to activate a ratchet-
+pawl type latch that keeps the valve open once the motor is de-energized. Maxon is a common name associ-
+ated with these valves.
+
+
+
+
+                                          Fourth Class • Part B1
+                                                         Unit 21 • Chapter 92 • Gas Burners for Heating Boilers
+446
+
+      The pump type also has a motor, but it operates a hydraulic oil pump. This pump supplies pressure to a
+      cylinder containing a piston; as the cylinder receives oil, it forces the valve open. Position limiting switches
+      open the circuit to the motor as required. Additionally, there is an electromagnetic circuit which acts to close
+      a bleed valve as required. It is this valve which directs the oil from the pump back to the oil reservoir on the
+      discharge side of the pump. On opening the circuit of this valve, the oil in the cylinder is forced back into the
+      oil reservoir by the action of a spring against the piston. Common names associated with these valves are
+      General Controls’ “Hydramotor” (see Figure 8).
+
+      Figure 8          Hydramotor Gas Valve
+
+
+
+
+                                                 Fourth Class • Part B1
+

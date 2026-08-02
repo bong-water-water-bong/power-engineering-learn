@@ -1,0 +1,1137 @@
+Part B2                              CHAPTER 4
+
+    Gas Turbine Principles
+             and Designs
+
+
+    Here is what you will be able to do when you complete each objective:
+
+       1. Explain gas turbine advantages and disadvantages, background and industrial
+          applications. Identify the types of gas turbines, their major components and
+          describe the operating principles of a simple gas turbine.
+
+       2. Explain single and dual shaft arrangements for gas turbines. Describe open
+          cycle and closed cycle operation.
+
+       3. Describe a typical open cycle gas turbine installation, including buildings or
+          enclosures, intake and exhaust systems, auxiliary systems, and reducing
+          gear.
+
+       4. Explain the efficiency and rating of gas turbines and describe the purpose and
+          applications of gas turbine cycle improvements, including intercooling,
+          regenerating, reheating and combined cycle.
+
+       5. Describe various aspects of compressor design and centrifugal and axial
+          types of compressors.
+
+       6. Describe the types, operation, components and arrangements of combustors.
+
+       7. Describe turbine section design and operation especially with respect to
+          blading and materials.
+
+       8. Explain the types and functions of the control systems and instrumentation
+          needed for gas turbine operation.
+
+       9. List the typical operating parameters of a gas turbine; describe the effects of
+          compressor inlet temperature, compressor discharge pressure, and turbine
+          inlet temperature on gas turbine performance.
+
+                                                                           117
+                                          Chapter 4 • Gas Turbine Principles and Designs   119
+
+
+
+
+ OBJECTIVE 1
+Explain gas turbine advantages and disadvantages, background
+and industrial applications. Identify the types of gas turbines, their
+major components and describe the operating principles of a simple
+gas turbine.
+
+
+
+INTRODUCTION
+
+
+Gas turbines are a major source of power for a variety of industrial applications.
+They are designed in a wide range of sizes and configurations. Their capabilities,
+efficiency and power output are continually being improved through design
+changes.
+
+
+GAS TURBINE ADVANTAGES
+
+
+Modern gas turbines have a number of significant advantages over other types of
+power plants, including:
+
+       •   Capability to produce large amounts of power, currently up to 250
+           MW
+
+       •   High power to weight ratio, making them especially suitable for
+           applications (such as offshore) where weight must be minimized
+
+       •   Ability to use a wide range of liquid and gaseous fuels
+
+       •   Ability to start rapidly, which is important for backup power
+           generation
+
+       •   Relatively simple and compact design with few and simple auxiliary
+           systems
+
+       •   High availability and reliability and ability to minimize outage time by
+           quick replacement of the gas turbine in case of major failure
+
+       •   Remote operation capability with minimal operational manpower
+           requirements
+120   B2 •Third Class • SI Units
+
+
+
+
+               DISADVANTAGES
+
+
+                       •   The turbine engine has a few drawbacks, which have prevented its
+                           widespread use in automotive applications
+
+                       •   Turbine engines have high manufacturing costs - Because of the
+                           complicated design, manufacturing is expensive
+
+                       •   A turbine engine changes speed slowly - A gas turbine is slow to
+                           respond, relative to a reciprocating engine, to changes in throttle
+                           request
+                       •   A gas turbine is less suitable for low-power applications - At partial
+                           throttle conditions, the efficiency of the gas turbine decreases
+
+                       •   A turbine requires intercoolers, regenerators and/or reheaters to
+                           reach efficiencies comparable to current gasoline engines; this adds
+                           significant cost and complexity to a turbine engine
+
+
+
+               TYPES OF INDUSTRIAL GAS TURBINES
+
+
+               There are two basic types of industrial gas turbines: aero-derivative - derived
+               from the jet engines used in aircraft; and heavy-duty gas turbines – only designed
+               for land-based applications. Each type has advantages and disadvantages, which
+               make them more suitable for certain applications.             However, there is
+               considerable overlap in their usage and there are no hard and fast application
+               rules.
+
+               Aero-derivative gas turbines, such as the 55 MW General Electric LM 5000 in
+               Fig. 1, are aircraft (jet) engines adapted for industrial use either by:
+
+                       •   Expanding the engine gases through an added power turbine to drive
+                           a generator or mechanical load, rather than expanding the exhaust
+                           through a jet nozzle as occurs in aircraft
+
+                       •   Converting a turboprop engine
+                                           Chapter 4 • Gas Turbine Principles and Designs       121
+
+
+
+                                                                                     FIGURE 1
+                                                                                     Aero Derivative Gas
+                                                                                     Turbine
+                                                                                     (Courtesy of General
+                                                                                     Electric)
+
+
+
+
+In general, aero-derivative gas turbines are:
+
+        •   Low weight which makes them suitable for locations such as offshore
+            platforms, ships, trains and vehicles where weight is important
+
+        •   Easily maintained, removed and replaced which maximizes
+            availability
+
+        •   Fast starting which is crucial for backup power generation and
+            pipeline applications
+
+        •   Usually less durable with a shorter life than heavy-duty gas turbines
+
+        •   Potentially more efficient than reciprocating engines with the same
+            power rating (depending on the way they are integrated into the plant
+            power system)
+
+        •   Able to use either natural gas or good quality liquid fuels and
+            sometimes designed to allow switching between them
+
+Heavy-duty gas turbines share many design aspects with steam turbines,
+compressors and plant machinery. Because weight is less of an issue in many
+applications, their layout is more flexible and their design is more rugged than
+aero-derivatives.
+
+In general, heavy-duty gas turbines are:
+
+        •   Larger and heavier than their aero-derivative equivalents
+
+        •   Very durable with long intervals between overhauls which makes
+            them especially suitable for base load applications
+     122         B2 •Third Class • SI Units
+
+
+
+                                  •   More efficient than aero-derivative engines of the same capacity
+
+                                  •   Able to use all fuels including distillates, residuals and crude oil
+
+                                  •   Able to accommodate a flexible layout between compressor,
+                                      combustors and turbine to allow for inter-cooling, regeneration,
+                                      steam injection, combined cycle, closed cycle and reheat
+
+                          An example is the gas turbine shown in Fig. 2. The identification of the major
+                          components of the gas turbine unit, and in particular, that one of those
+                          components is referred to specifically as the turbine. The term "gas turbine" is
+                          commonly applied to the entire collection of components, including the turbine
+                          section. However, when the term "turbine" is used on its own, this refers only to
+                          the specific turbine section of the gas turbine.
+
+FIGURE 2
+Heavy-Duty Gas
+Turbine
+
+
+
+
+                          INDUSTRIAL APPLICATIONS OF GAS TURBINES
+
+
+                          Industrial gas turbines are used for a very wide range of applications, for both
+                          electric power generation and to drive equipment such as pumps and
+                          compressors.
+
+                          When gas turbines are used to generate electricity, it can be to produce either a
+                          "base load", or to provide emergency (back-up power), or to produce "peak
+                          power". Base load, as the term suggests, means that the unit produces electricity
+                          on an on-going basis, within a fairly steady demand range. Peak power, on the
+                          other hand, refers to the production of power only during those periods of the
+                                         Chapter 4 • Gas Turbine Principles and Designs        123
+
+
+day when the overall electrical distribution network for a community (town, city,
+province, state or larger region) is close to being overloaded.
+
+In Canada, this is typically between 4 pm and 7 pm during the winter months,
+when there is heavy simultaneous domestic load, such as stoves and washing
+machines. In such cases, large electrical producers and distributors create
+incentives for companies to provide some of their own power during those
+periods. These incentives more than compensate for the cost of the gas turbine
+unit.
+
+Base load systems range from very small to plants in excess of 250 MW. Fig. 3
+shows a 28 kW micro turbine producing base load power. The hot exhaust gases
+from the gas turbine pass to the once through boiler where steam is generated at
+a pressure of 800 kPa and is used for process work.
+                                                                                    FIGURE 3
+                                                                                    Micro Gas Turbine
+
+
+
+
+GAS TURBINE MAJOR COMPONENTS
+
+While gas turbines exist in many different designs, every gas turbine has three
+major components, which are shown in Fig. 3:
+
+       •   Compressor section
+       •   Combustion section, also called a combustor
+       •   Turbine section
+      124     B2 •Third Class • SI Units
+
+
+
+
+                       SIMPLE GAS TURBINE OPERATING PRINCIPLES
+
+
+                       Referring to Fig. 4, ambient air enters the air compressor and is compressed to a
+                       pressure of 1100 - 3000 kPa and then passes to the combustion chamber. The
+                       combustion chamber adds fuel (natural gas or oil) to some of the air from the
+                       compressor to achieve continuous combustion. This combustion causes a
+                       sudden increase in temperature to about 2000°C, which is the flame temperature.
+                       By mixing the combusted products with the remaining compressed air, the
+                       temperature is reduced to 918°C at the exit of the combustion section to achieve
+                       a temperature low enough for the turbine materials.
+
+                       The hot gases from the combustion chamber then enter the turbine. The turbine
+                       expands the air from the combustion section and produces mechanical power to
+                       drive the air compressor and a generator, which produces electricity. These gases
+                       exit the turbine at nearly atmospheric pressure, but still at a temperature of up to
+                       500 - 640°C.
+FIGURE 4
+Simple Gas Turbine
+                                          Chapter 4 • Gas Turbine Principles and Designs         125
+
+
+
+
+OBJECTIVE 2
+Explain single and dual shaft arrangements for gas turbines.
+Describe open cycle and closed cycle operation.
+
+
+
+
+SINGLE SHAFT
+
+
+In the single shaft arrangements shown in Fig. 5, the compressor, turbine and
+load are all connected and rotate at the same speed. The more common
+situation is for the load to be connected to the turbine, as shown in Fig. 5(a) and
+Fig. 6. Another arrangement, as shown in Fig. 5(b), is for the load to be
+connected to the compressor.
+                                                                                      FIGURE 5 (a), (b)
+                                                                                      Single Shaft Layouts
+
+
+
+
+                                                                                      FIGURE 6
+                                                                                      Single Shaft Gas
+                                                                                      Turbine
+                                                                                      (Courtesy of Clark)
+     126      B2 •Third Class • SI Units
+
+
+
+
+                       DUAL SHAFT
+
+
+                       In the dual shaft arrangement shown in Fig. 7, the compressor is driven by a high
+                       pressure turbine while the load is driven by a low pressure turbine with no
+                       mechanical linkage between the low pressure and the high pressure turbines. A
+                       single-shaft arrangement is used for power generation where a constant speed is
+                       required but is rarely used for other applications. It is mechanically simpler than
+                       a two-shaft arrangement, but requires a large starting motor. This is because,
+                       during start-up, the compressor of a gas turbine must provide a threshold air
+                       pressure for ignition in the combustor. In single shaft systems, the starting
+                       motor must turn the turbine and load mass, as well as the compressor, whereas
+                       in two-shaft arrangements, the starting motor does not have to turn the load
+                       mass along with the compressor.
+
+                       The advantage of this arrangement is greater flexibility. The load may be
+                       operated at varying speeds while the compressor speed remains constant.
+                       Conversely, the load speed may be constant as in the case of a generator while
+                       the compressor speed may be varied. Another advantage of the dual shaft
+                       machine is that a smaller starting motor may be used, as during start-up it is only
+                       necessary to turn the compressor and the high-pressure turbine.
+FIGURE 7
+Dual Shaft
+Arrangement
+                                           Chapter 4 • Gas Turbine Principles and Designs         127
+
+
+
+OPEN CYCLE OPERATION
+
+
+An open cycle gas turbine system is shown in Fig. 8. Air is drawn into the
+compressor inlet from the atmosphere, compressed and supplied to the turbine
+after heating with oil in the combustion chamber. It then expands through the
+gas turbine and exhausts to atmosphere. The system is termed “open cycle”
+because the working fluid (air) is drawn from the atmosphere at the beginning of
+the cycle and returned to atmosphere at the end of the cycle. The term “simple”
+is used because the plant has no additional features such as heat exchangers,
+reheaters, intercoolers, and so on.
+
+                                                                                       FIGURE 8
+                                                                                       Simple Open-Cycle
+                                                                                       Gas Turbine System
+
+
+
+
+CLOSED CYCLE OPERATION
+
+
+The simple, open cycle can be modified so that the working fluid is contained
+and re-circulated within the system, rather than being drawn in from and
+exhausted to the atmosphere. Atmospheric air may be, however, used in the
+combustor and heat exchanger to heat the re-circulating working fluid. Fig. 9
+shows a closed cycle gas turbine system. Starting at the inlet of the compressor,
+the working fluid is pressurized, as in the open cycle, but it is then pre-heated in
+a regenerator by the hot exhaust gases from the turbine exhaust before its main
+heating process in the air heater.
+      128     B2 •Third Class • SI Units
+
+
+
+                       The air heater is a heat exchanger in which hot combustion gases, from the
+                       burning of a fuel, transfer heat to the working fluid. The fluid then expands
+                       through the turbine. To be re-used, the hot gases at the exit of the turbine must
+                       be cooled before compression. To accomplish this, the gases give up their
+                       residual heat, first in the regenerator (where they preheat the working fluid en-
+                       route to the air heater) and then in the cooler, where they exchange heat with
+                       cooling water.
+
+                       Closed cycle systems are associated with modifications whose purpose is to
+                       increase the net power output and thermal efficiency of the equipment, which is
+                       discussed more thoroughly in Objective 4. In that section, more detail will be
+                       given regarding the purpose and operation of the regenerator and air heater
+                       shown in Fig. 9.
+
+FIGURE 9
+Closed Cycle Gas
+Turbine System
+
+
+
+
+                       Closed Cycle System Advantages
+
+                               •   Higher pressures can be used throughout the cycle and therefore
+                                   higher densities of the working fluid are obtained. This increases the
+                                   output of the machine for the same physical dimensions.
+
+                               •   The working fluid is clean, and does not cause corrosion or erosion
+                                   of the turbine.
+
+                               •   The working fluid need not support combustion and may be chosen
+                                   for its superior thermodynamic properties.
+
+                               •   A cheap fuel may be used.
+                                       Chapter 4 • Gas Turbine Principles and Designs   129
+
+
+
+Closed Cycle System Disadvantages
+
+     •   A supply of cooling water is required.
+
+     •   Heat-exchanger efficiencies are considerably lower than those of
+         direct internal combustion.
+
+     •   The complexity, size, and cost of the system have been considerably
+         increased.
+     130      B2 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 3
+                        Describe a typical open cycle gas turbine installation, including
+                        buildings or enclosures, intake and exhaust systems, auxiliary
+                        systems and reducing gear.
+
+
+
+
+                       GAS TURBINE INSTALLATION
+
+
+                       A gas turbine installation involves a number of additional components, systems
+                       and equipment that vary widely depending on the type of gas turbine, its
+                       location, environmental conditions and application. The following describes the
+                       items that are usually part of a gas turbine installation. Fig. 10 gives a
+                       comprehensive picture of most systems needed with a gas turbine.
+FIGURE 10
+Overview Of Systems
+For A Gas Turbine
+                                          Chapter 4 • Gas Turbine Principles and Designs   131
+
+
+
+Buildings and Enclosures
+
+Many gas turbines are contained in an enclosure that protects it from the
+environment, reduces noise and provides protection for personnel in case of
+failure. Especially in colder climates, the unit may be located in a separate
+building with lay-down space for maintenance. The buildings or enclosures may
+incorporate heat and gas detection, ventilation systems and fire suppression, such
+as CO2 or Halon.
+
+Intake and Exhaust
+
+A gas turbine always has an air intake that filters the air to remove contaminants
+and prevent damage from foreign objects. The intake plenum ensures smooth
+flow into the gas turbine compressor section. Since cooler air is denser than
+warm air, some air intakes incorporate special cooling systems to decrease the air
+inlet temperature. This increase in air density means that more mass can flow
+through the turbine and therefore produce more power.
+
+The exhaust system provides a safe exit for the hot exhaust gases and may
+include a silencer to reduce sound to acceptable limits. The exhaust may also
+flow to a waste heat recovery heat exchanger to supply heat to some other
+process at the overall facility. This will be discussed later in this module. Both
+the intake and exhaust need to operate with the lowest possible pressures losses
+to minimize resultant losses in power and efficiency.
+
+Auxiliary Systems
+
+A number of auxiliary systems are needed to support the operation of the gas
+turbine, including:
+
+       •   A fuel gas system to ensure that fuel is provided to the combustion
+           section at the proper temperature and pressure
+
+       •   Fuel treatment systems to clean and treat fuels, if required
+
+       •   A lube oil system for the lubrication of bearings
+
+       •   A hydraulic oil system for the operation of the fuel valves
+
+       •   A steam injection system to reduce emissions and/or increase output,
+           if required
+
+       •   Anti-icing systems, which provide heat to the air intake to eliminate
+           the buildup of ice in very cold climates
+132   B2 •Third Class • SI Units
+
+
+
+               Reducing Gears
+
+               For many applications, it is necessary to reduce the speed of the power turbine to
+               match that of the load equipment. This is especially true for gas turbines that
+               drive generators, which need to run at a constant speed, usually 1800/3600
+               r/min for 60 Hz generators and 1500/3000 r/min for 50 Hz.
+                                          Chapter 4 • Gas Turbine Principles and Designs   133
+
+
+
+
+OBJECTIVE 4
+Explain the efficiency and rating of gas turbines and describe the
+purpose and applications of gas turbine cycle improvements,
+including intercooling, regenerating, reheating and combined cycle.
+
+
+
+EFFICIENCY AND RATING OF GAS TURBINES
+
+
+Gas turbines are normally rated in terms of the power produced at the output
+shaft where it connects to the generator or compressor. The power rating
+specified by the manufacturer will be in kilowatts, at a standard of 15°C and at
+sea level, using natural gas as a fuel, air with 60% humidity and with no intake or
+exhaust losses.
+
+Thermal efficiency is the ratio in % of the rated power and the fuel energy rate.
+The fuel energy rate is calculated by multiplying the fuel flow rate by the lower
+heating value of the fuel. Modern gas turbines are able to reach efficiencies of
+35% to 40% in simple cycle mode without the cycle improvements or combined
+cycle described below.
+
+
+CYCLE IMPROVEMENTS
+
+
+In order to improve the efficiency of the basic gas turbine cycle, three methods,
+or a combination of them, can be implemented. As simple cycle gas turbines are
+improving in efficiency, these cycle improvements are becoming less necessary as
+combined cycle, utilizing waste heat for other purposes, is becoming more
+prevalent. Since these cycle improvements are generally not applied to aircraft
+engines because of the weight penalty involved, aero-derivative engines are
+usually not able to use them.
+
+The three possibilities for improving the gas turbine cycle – intercooling,
+regeneration and reheat - are shown together in Fig. 11.
+
+Regeneration
+
+The most common cycle improvement is regeneration where exhaust heat is
+used to increase the temperature of compressed air before combustion. This is
+accomplished by installing a heat exchanger in the exhaust to preheat the air
+between the compressor and the combustors.
+      134      B2 •Third Class • SI Units
+
+
+
+                        This approach, which is becoming less common, allows the efficiency of the gas
+                        turbine to be improved by 15-20%. Disadvantages are the increased capital cost
+                        and the fact that there are increased pressure losses with the newer high-pressure
+                        ratio compressors. Instead, many installations now use the exhaust heat for
+                        combined cycle or cogeneration.
+
+FIGURE 11
+Intercooling, Reheat
+And Regeneration
+
+
+
+
+                        Intercooling
+                        In some gas turbine arrangements, the compression of the inlet air is done in two
+                        stages with the air being cooled between the stages in a heat exchanger
+                        (intercooler). Since isothermal compression (compression without an increase in
+                        temperature) takes less work than adiabatic compression (compression where no
+                        heat is removed so that the air temperature increases), more of the turbine power
+                        will be available for the output load. Another advantage of intercooling is that
+                        the specific volume of the air is reduced, permitting a smaller physical size for
+                        the machine.
+                        The beneficial effect of intercooling decreases as pressure ratio increases. A
+                        high-pressure ratio also means that losses through the intercooler become more
+                        significant. Using an intercooler is more beneficial if it is combined with
+                        regeneration as more of the exhaust heat will be recovered and this will improve
+                        the overall cycle efficiency.
+                                         Chapter 4 • Gas Turbine Principles and Designs     135
+
+
+The intercooler is a shell and tube heat exchanger similar in construction to the
+regenerator. Cooling water passes through the tubes while the air passes over the
+outside of the tubes. In some cases the air may pass through tubes surrounded
+by water.
+
+Reheat
+
+In addition to compressing the air in two stages and intercooling between these
+stages, the gas turbine plant may also be arranged to expand the hot gases in two
+stages, with the gases being reheated between the stages. The gases are expanded
+first in a high-pressure turbine and then reheated before entering a low-pressure
+turbine. The location of the reheater is shown in Fig. 11.
+
+The effect of this reheating is to increase the energy content of the gases and
+thus improve the thermal efficiency of the cycle. As a result, less air must be
+compressed to do the same amount of work. The reheating is done by burning
+fuel in a second combustion chamber using the excess oxygen content of the
+gases from the high-pressure turbine for combustion.
+
+Combined Cycle
+
+Gas turbines can be integrated into a wide variety of combined cycle or
+cogeneration systems. Many of these are in use today, and their utilization is
+increasing. These systems usually extract the exhaust heat from the gas turbine
+by means of a heat exchanger, usually a type of boiler. Steam is produced, which
+can be used to drive a steam turbine, or to provide steam for process plant
+purposes or other heating applications. The steam turbine can be connected to
+the same generator as the gas turbine, another generator, a compressor or some
+other mechanical drive. An example is shown in Fig. 12.
+
+                                                                                    FIGURE 12
+                                                                                    A Typical Combined
+                                                                                    Cycle
+136   B2 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 5
+                Describe the various aspects of compressor design and centrifugal
+                and axial types of compressors.
+
+
+
+
+               COMPRESSOR DESIGNS
+
+
+               A highly efficient and capable compressor is critical for the efficient operation of
+               a gas turbine. Two types of compressors are used in gas turbines:
+
+                       •   Centrifugal or radial
+                       •   Axial
+
+               In small gas turbines, centrifugal compressors are often used, in combination
+               with several axial stages. The majority of large gas turbines use a multi-stage axial
+               compressor. Since the compressor absorbs up to Τ of the energy provided by
+               the fuel, it must be structurally sound, as well as efficient.
+
+
+               CENTRIFUGAL (RADIAL) COMPRESSORS
+
+
+               These compressors take air in at the centre or “eye” of the rotor. Due to the
+               high rotational speeds of the rotor, the air is accelerated by the blades and forced
+               radially to the edge of the rotor at high velocity by centrifugal force. There, the
+               air is received by the diffuser, which in turn, converts the high velocity to
+               pressure energy. The components of a centrifugal compressor rotor are shown
+               in Fig.13. A multistage centrifugal compressor design is shown in Fig. 14.
+               Advantages of the radial or centrifugal compressor are simplicity, strength and
+               short length.
+                                          Chapter 4 • Gas Turbine Principles and Designs         137
+
+
+
+                                                                                      FIGURE 13
+                                                                                      Centrifugal
+                                                                                      Compressor
+
+
+
+
+                                                                                      FIGURE 14
+                                                                                      Multistage Centrifugal
+                                                                                      Compressor Rotor
+                                                                                      (Courtesy of Elliott
+                                                                                      Company)
+
+
+
+
+AXIAL COMPRESSORS
+
+
+This type of compressor operates on a principle similar to a turbine, but acting in
+reverse. The moving blades act upon the air so as to increase its velocity and
+discharge it axially into the next row of fixed blades, rather as though each
+moving blade was a small section of a propeller. The fixed blades tend to slow
+the air down in its passage through them and so raise its pressure.
+
+If the moving blades are properly shaped, they will cause the air to be
+compressed in its passage through them so that compression takes place in both
+fixed and moving blading. If the pressure rise in each is equal, the compressor is
+symmetrically staged and is similar to a reaction turbine (in reverse). An axial
+flow compressor rotor is shown in Fig. 15.
+      138     B2 •Third Class • SI Units
+
+
+
+FIGURE 15
+Multi-Stage Axial
+Compressor Rotor
+                                         Chapter 4 • Gas Turbine Principles and Designs   139
+
+
+
+
+OBJECTIVE 6
+Describe the types, operation, components and arrangements of
+combustors.
+
+
+
+
+COMBUSTORS
+
+
+The combustion chamber, or combustor, in the open cycle gas turbine is used to
+heat the working air after its discharge from the compressor and before entry to
+the gas turbine. It must do this with a minimum loss of pressure and with the
+minimum of combustion impurities since these will be carried with the air into
+the turbine blading.
+
+About 20 per cent of the air entering the combustor is mixed with the fuel in the
+flame tube as combustion air; the remainder - 80% - flows on the outside of the
+tube and services as cooling air.
+
+The temperature of the burning gases in the tube will be 1370°C to 1650°C but
+the final mixture of the air and hot gas leaving the combustor is limited to the
+temperature that the turbine blading can withstand over its working life. This is
+about 650 to 700°C in present day practice so that the cooling air and hot gas
+must be thoroughly mixed before leaving the combustor.
+
+Some of the gas turbine designs use a single, large volume combustor and others
+a series of smaller combustors disposed radially around the engine between the
+compressor and the turbine. Generally the large combustion chamber will be
+used when a regenerator is included in the plant or where heavy oil is to be the
+fuel used.
+
+Fig. 16 shows a section of a combustion chamber of the single type as used by
+Brown Boveri. The air inlet is located low down and the air flows upwards
+between the inner and outer jackets. Approximately halfway up, some of the air
+is mixed with the combustion gases through adjustable mixing nozzle. The
+remaining air serves to cool the telescopically arranged cylindrical sections
+forming the inner tube, finally flowing through the annular spaces between
+sections. Almost 20% of the total inlet air reaches the top of the combustor and
+enters the swirler to act as combustion air for the fuel. An electrically heated
+ignition rod is positioned close to the swirler.
+       140       B2 •Third Class • SI Units
+
+
+
+                           Fig. 17 illustrates a section through a combustor used by Associated Electrical
+                           Industries (Canada) Ltd. Six of these combustors are used on a machine of 6.5
+                           MW output burning natural gas or distillate oil.
+
+                           Each combustor is made up of an inner chamber, which is carried on radial pins
+                           to allow relative expansion, and an outer casing. Interconnecting pipes are
+                           provided between the six combustors to give uniform combustion conditions
+                           and to carry the flame from one to the other during the starting sequence, only
+                           two of the combustors carry igniter elements.
+
+FIGURE 16
+Gas Turbine
+Combustion Chamber
+(Courtesy of Brown
+Boveri (Canada) Limited)
+
+
+
+
+FIGURE 17
+Gas Turbine
+Combustion Chamber
+Arrangement
+(Courtesy of Associated
+Electrical Industries
+(Canada) Ltd.)
+                                          Chapter 4 • Gas Turbine Principles and Designs       141
+
+
+
+TYPES OF COMBUSTORS
+
+
+There are three basic designs for combustors:
+
+       •   Can-annular
+       •   Annular
+       •   Single-can
+
+Can-Annular
+
+In the can-annular design, combustion takes place in multiple combustors, also
+called combustion cans, which are placed around the centerline of the gas
+turbine. Some are straight through, as shown in Fig. 18. Usually these are older
+aero-derivative designs where minimum frontal area is important.
+
+The advantage of a “Can” setup is that problems associated with aerodynamics
+and combustion, such as non-uniform outlet temperatures, are minimized. The
+disadvantages are that multiple igniters and fuel lines are required and also that
+the 'Can' setup is not the most efficient use of space in an annular volume.
+                                                                                     FIGURE 18
+                                                                                     Straight Through Can-
+                                                                                     Annular Combustor
+                                                                                     (Courtesy of Rolls-Royce)
+     142     B2 •Third Class • SI Units
+
+
+
+                      Annular
+
+                      This type of combustion chamber, shown in Fig. 19, consists of a single
+                      concentric flame tube surrounding the spools. This is the most efficient use of
+                      the space available to the airflow. The main advantage of the annular
+                      combustion chamber is that for the same power output, there is up to 25 %
+                      reduction in the weight. As a single large combustion chamber, the combustion
+                      process is more evenly distributed in the tube.
+
+FIGURE 19
+Annular Combustor
+Cross Section
+
+
+
+
+                      Single Can
+
+                      Chambers are arranged around the engine and the air is delivered into ducts in
+                      each chamber. Each chamber has an inner flame tube. All the tubes are
+                      interconnected which allows each tube to operate at the same pressure. The early
+                      axial flow compressor engines used this type of chamber. The burners are
+                      arranged in a circular fashion around the engine. Each chamber has a separate
+                      flame tube although they are all interconnected. Each tube operates at the same
+                      pressure, which provides identical operating conditions.
+                                          Chapter 4 • Gas Turbine Principles and Designs   143
+
+
+
+ OBJECTIVE 7
+Describe turbine section design and operation especially with
+respect to blading and materials.
+
+
+
+
+TURBINE DESIGN
+
+
+The turbine extracts power from the hot gases supplied from the combustion
+section by decreasing pressure and temperature. It is used first to drive the
+compressor and then provides mechanical power for the generator, compressor
+or other load. As was discussed earlier, the turbine may be split into one, two or
+even three separate sections and shafts. Similar to compressors, turbines can be
+of the axial-flow or radial-inflow type although axial-flow turbines are much
+more common. Turbines operate at very high temperatures, high blade loading
+and large rotational stresses.
+
+Axial-Flow Turbines
+
+Because energy can be extracted much more efficiently, fewer stages are needed
+in the turbine than in the compressor. In the axial-flow turbine, a stage consists
+of a row of stationary blades, usually called nozzle guide vanes or nozzles, and a
+row of rotating blades, sometimes called buckets. The nozzles increase the
+velocity with a partial pressure drop and the moving blades extract power with a
+further drop in pressure and temperature. This design is usually of the impulse-
+reaction type.
+
+In impulse turbines, the nozzles decrease in area to convert pressure into velocity
+and this kinetic energy is used to drive the turbine, which is of constant area.
+With reaction turbines, the nozzles are of constant area and serve only to redirect
+the flow at the right angle for the turbine blades, which have divergent passages
+to reduce pressure and increase velocity. All gas turbines utilize turbines of the
+impulse-reaction type, which is a combination of the two.
+
+
+BLADE COOLING
+
+
+Many gas turbines use air-cooled (and sometimes water-cooled) blades to reduce
+metal temperature and increase life. Air is supplied from the compressor section,
+circulated through the blade and then extracted through holes in the leading
+edge, trailing edge and surface of each blade. The incorporation of complicated
+       144       B2 •Third Class • SI Units
+
+
+
+                          cooling passages in turbine nozzles and blades is also a major manufacturing
+                          challenge that has resulted in many special techniques and methods.
+
+
+                          TURBINE MATERIALS
+
+
+                          The greatest challenges in gas turbine materials are in the turbine nozzles and
+                          blades, particularly the first stage. Conventional nozzles are cast with special
+                          nickel-based super alloys such as Inconel, Udimet, Waspalloy and Hastelloy. Gas
+                          turbine blading is made of heat resisting steel, forged and machined to shape.
+                          Steps are taken in some designs to cool the blading, using hollow blading with
+                          some coolant such as compressed air flowing through. Fig. 20 (a) and (b) show a
+                          turbine moving blade and a turbine fixed blading half diaphragm.
+
+FIGURE 20 (a), (b)
+Gas Turbine Blades
+(Courtesy of Associated
+Electrical Industries
+(Canada) Ltd.)
+
+
+
+
+                          The stresses in the turbine rotors and blading are high because of the high gas
+                          temperatures. In order to withstand this, the rotors are made from heat resisting
+                          steel and, owing to the difficulty of making large forgings of this material, the
+                          rotors are generally made up of discs bolted or welded together. Fig. 21, (a) and
+                          (b), show a Westinghouse Gas turbine rotor of bolted construction.
+                                         Chapter 4 • Gas Turbine Principles and Designs     145
+
+
+
+                                                                                   FIGURE 21
+                                                                                   Gas Turbine Rotor Of
+                                                                                   Bolted Construction
+                                                                                   (Courtesy of Canadian
+                                                                                   Westinghouse Company
+                                                                                   Limited)
+
+
+
+
+Special casting techniques are now able to manufacture superior strength and
+temperature resistance. Ceramic components are becoming a reality and will
+allow a significant increase in firing temperatures.
+
+At very high temperatures and stresses, materials suffer from a phenomenon
+called creep. This is a stretching of a material over time, which opens up voids
+and ultimately causes catastrophic rupture and failure of turbine blades. This
+usually requires replacement of turbine blades at a fixed interval, typically
+between 75,000 and 100,000 hours of operation.
+146   B2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 8
+               Explain the types and functions of the control systems and
+               instrumentation needed for gas turbine operation.
+
+
+
+
+               CONTROL SYSTEMS
+
+
+               Control of a gas turbine is affected by varying the fuel flow to the nozzles
+               according to operating requirements and conditions. Although the final control
+               system configuration varies according to the application and type of fuel used,
+               the block diagram, Fig. 22, shows some of the basic control units common to
+               both liquid and gaseous fuel systems. The supply of pressurized fuel may come
+               from a liquid fuel reservoir and engine-driven gear pumps incorporating a bypass
+               system, or in the case of gaseous systems, directly from a gas supply line through
+               a pressure regulator.
+
+               The gas turbine unit shown in the block diagram is a dual shaft machine with
+               separate compressor drive (or gas producing) turbine and power turbine.
+
+               All-speed governing of the power turbine is used to control the speed and power
+               output of the unit. A reset mechanism in the governor determines the position
+               of the fuel metering valve and hence, controls the engine fuel flow.
+
+               Initially, the operator at the loading station sets the desired engine speed. This
+               establishes a speed reference setting in the reset mechanism. If engine speed is
+               above or below the setting, a proportional error signal is transmitted to the
+               metering valve positioner. The valve is repositioned until the error is eliminated
+               and the power turbine is at the desired output.
+
+               Various override trims, such as over temperature and overspeed protection for
+               the gas producer, are applied on the governor reset mechanism through the
+               loading station to produce an artificial error signal until the adverse condition is
+               overcome.
+
+               To avoid compressor surge during acceleration, a separate signal, applied directly
+               to the metering valve positioner, overrides the governor error signal. The
+               acceleration fuel flow schedule is based on the rise in compressor outlet pressure.
+                                          Chapter 4 • Gas Turbine Principles and Designs        147
+
+
+An automatic emergency trip system closes the main fuel shutoff valve if:
+
+   •   The lubricating oil pressure drops to an unsafe value
+   •   The exhaust temperature exceeds the allowable limit
+   •   Either of the rotor speeds becomes excessive
+
+Manual shutdown is also affected through this circuit by means of a manual
+hydraulic valve.
+                                                                                       FIGURE 22
+                                                                                       Gas Turbine Control
+                                                                                       System
+
+
+
+
+INSTRUMENTATION
+
+
+The following instrumentation is normally provided for control and monitoring
+of a gas turbine:
+
+       •   Rotor speed for each shaft, in r/min
+
+       •   Air inlet temperature in °C, preferably after the intake filter but often
+           ambient air temperature.
+148   B2 •Third Class • SI Units
+
+
+
+                       •   Differential pressure across the intake filters
+
+                       •   Compressor discharge pressure measured at the exit of the
+                           compressor and before combustion, in kPa
+
+                       •   Exhaust gas temperatures in °C, usually measured at multiple
+                           circumferential points and as an average after the first or second
+                           turbine stage or in between the engine turbine and power turbine
+
+                       •   Vibration, using accelerometers mounted on the engine case if anti-
+                           friction bearings are used (applies to most aero-derivatives)
+                       •   Vibration using eddy-current displacement probes if journal or tilt-
+                           pad bearings are used (applies to most heavy-duty gas turbines)
+
+                       •   Bearing temperatures in °C if journal or tilt-pad bearings are used
+                           (applies to most heavy-duty gas turbines)
+
+                       •   Fuel gas flow, pressure and temperature
+
+                       •   Oil system pressures and temperatures
+
+                       •   Generator output, in kW, or compressor shaft power
+
+               Operator Interface
+
+               With every control system, there is an operator interface (sometimes called an
+               MMI – Man Machine Interface or HMI – Human Machine Interface). It allows
+               an operator to:
+
+                       •   Startup or shutdown the gas turbine
+                       •   Control the turbines speed
+                       •   Modify the control system logic, with special access only
+                       •   Monitor measured parameters
+
+               Startup and Shutdown Sequencing
+
+               The startup and shutdown of a gas turbine may occur automatically if
+               predetermined conditions occur. For example, a backup power generation unit
+               may start if there is an increase in demand and a compressor may start if the
+               pressure drops in a process. Often, operators monitoring the overall process will
+               initiate a manual start. Once the start or shutdown is initiated, the sequencing is
+               almost always automatic.
+                                        Chapter 4 • Gas Turbine Principles and Designs   149
+
+
+
+Protection
+
+A number of protective devices will first alarm and then shutdown the engine if
+certain levels are exceeded. They normally protect against:
+
+       •   Power turbine overspeed
+       •   Exhaust gas temperatures higher than the maximum limit
+       •   Excessive vibration
+       •   Excessive oil and bearing temperatures
+       •   Fuel gas pressure too low or too high
+       •   Excessive air intake filter differential pressure
+     150     B2 •Third Class • SI Units
+
+
+
+                              •
+                       OBJECTIVE 9
+                       Explain the typical operating parameters of a gas turbine; describe
+                       the effects of compressor inlet temperature, compressor discharge
+                       pressure, and turbine inlet temperature on gas turbine performance.
+
+
+
+
+                      OPERATING PARAMETERS
+
+
+                      The operation of a gas turbine is defined by a number of operating parameters
+                      that consist mainly of flows, pressures and temperatures along the gas path of
+                      the engine. It is possible to produce a map of these parameters, such as the one
+                      shown in Fig. 23, which shows the interrelationship between these parameters
+                      over a range of operating conditions up to some predetermined maximum limit.
+                      Producers of gas turbines provide electrical production performance data in
+                      terms of the heat rate input. Heat rate is the amount of joules required to
+                      produce one kWh of electrical energy (MJ/kWh).
+
+FIGURE 23
+Performance Graph
+For a Gas Turbine
+
+
+
+
+                      Effect of Inlet Air Temperature
+
+                      The temperature of the air entering the gas turbine has a great impact on its
+                      operation and performance. As the air temperature decreases, its density
+                      increases and the mass airflow through the engine increases, accordingly. The
+                      power that is produced by the gas turbine is proportional to the mass flow.
+                                          Chapter 4 • Gas Turbine Principles and Designs   151
+
+
+Therefore, a gas turbine will produce more power at lower ambient temperatures.
+This is the basis for using heat exchangers that increase power by cooling the
+inlet air.
+
+From Fig. 23, it can be seen that the rated power at standard conditions of 15°C
+is 9500 kW. At 45°C, the power output drops to approximately 6600 kW. At an
+ambient air temperature of −30°C, the power output is almost 12 000 kW.
+
+Effect of Compressor Discharge Pressure and Turbine Inlet
+Temperature
+
+The two major factors in determining efficiency and power are compression ratio
+across the compressor and turbine inlet temperature:
+
+       •   The greater the compressor ratio, the higher is the cycle efficiency
+           and the greater the power output.
+
+       •   An increase in the turbine inlet temperature has the same effect
+           because more work is done by the same amount of air.
+
+Although factors, such as compressor and turbine efficiency and pressure losses,
+are important, the largest efforts in gas turbine design have been to increase the
+compression ratio and to improve combustion and turbine materials so that the
+turbine inlet temperature can be increased. With these improvements, simple
+cycle efficiency has now reached 40%. With combined cycle applications, the
+total efficiency of the gas turbine plant can exceed 60%.
+
+Maximum Power
+
+The maximum power that can be achieved is also a function of the life expected
+of the hot gas path components. Vendors usually specify a maximum power that
+will permit the engine to achieve a reasonable life. They also specify a maximum
+peak power limit that can be applied if a user is willing to incur higher
+maintenance costs. This tradeoff is sometimes used for peak power generation
+where gas turbines operate for only short periods of time to satisfy peak load
+conditions. For base load operation, this is not desirable because of the
+increased maintenance costs and the risk of failure.
+

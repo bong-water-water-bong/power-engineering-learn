@@ -1,0 +1,726 @@
+                                                                           4th Class • Part B2
+
+                                                      CHAPTER 135
+
+                                                        Air Conditioning
+                                                        System Controls
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the control systems used in air conditioning.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe various ventilation control strategies for air conditioning systems.
+
+    2. Describe preheat coil control strategies for air conditioning systems.
+
+    3. Describe heating coil control strategies for air conditioning systems.
+
+    4. Describe humidification control strategies for air conditioning systems.
+
+    5. Describe dehumidification and cooling control strategies for air conditioning systems.
+
+    6. Describe volume control with static pressure regulation for air conditioning systems.
+
+    7. Describe complete air conditioning control systems.
+
+
+
+
+                                                                                                 511
+                                                       Unit 28 • Chapter 135 • Air Conditioning System Controls
+512
+
+
+      INTRODUCTION
+      To establish any understanding of a control system for air conditioning, it is necessary to first define what air
+      conditioning is. In the beginning, the emphasis was on a simple heating system to keep back the ravages of
+      winter. This was followed by cooling systems to make summer heat more bearable, and by humidification for
+      health and comfort reasons. With modern technology providing the ability to measure and control systems
+      to a close tolerance, air conditioning has come to mean the process of heating, cooling, ventilating, humidify-
+      ing and cleaning the indoor atmosphere in which we reside.
+      Electronic measurement and control equipment will give optimum performance in a stable environment.
+      Some computers require a totally air conditioned atmosphere in which to operate. In addition, many indus-
+      trial materials and processes require controlled temperature and humidity conditions. This chapter will con-
+      centrate on air conditioning systems in major building applications, principally looking at the need to meet
+      the demands of the occupants.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 28 • Chapter 135 • Air Conditioning System Controls                                                            513
+
+
+
+  O BJECTIVE 1
+    Describe various ventilation control strategies for air conditioning systems.
+
+
+
+
+VENTILATION CONTROL
+Ventilation, often called outside air control, is the continuous adjustment of the quantity of outside air (fresh
+air) brought into the air circulation system. The system is established by the proportion of (mixed) outside
+air (OA) to returned air (RA). When total exhaust of the air is required, as in some special applications, 100%
+makeup of outside air is mandatory. The manufacture of many goods, such as paper and leather, requires
+100% exhaust and outside air makeup, as in Figure 1.
+The thermostat demand will start the fan and the control system will energize the damper solenoid air valve,
+permitting control air to flow to the damper operator to open the damper. When the fan stops, the solenoid
+air valve is de-energized, which shuts oﬀ the supply air to the damper operator and closes the damper.
+Figure 1          Outdoor Air Damper Control (100% OA)
+
+
+
+
+Manual repositioning of the damper to selectively reduce the amount of outside air is possible via the instal-
+lation of a gradual switch (ratio adjustment or stepping switch), as shown in Figure 2.
+
+Figure 2          Outdoor Air Damper Control (Manual Selection of Damper Opening)
+
+
+
+
+                                           Fourth Class • Part B2
+                                                      Unit 28 • Chapter 135 • Air Conditioning System Controls
+514
+
+      The vast majority of commercial building systems demand a mixture of OA and RA. This mixture can call for a
+      minimum amount of OA at all times, or a proportion related to the outside air temperature as compared to
+      the control temperature. Minimum demand is usually about 15% of maximum to take care of the basic needs
+      of stale air replacement and the elimination of resident odours. With a single OA control damper, the blades
+      are opened suﬃciently to allow the minimum air flow as soon as the fan is running. Further opening is then
+      under the demand of the thermostat.
+      More often, dual dampers are used, with the minimum air flow damper controlled by a fully open two-
+      position control function when the fan is started (Figure 4). Mixing control is provided by either proportional
+      or floating control so the correct ratio is established to maintain the desired temperature.
+      Synchronization must exist between exhaust air, return air and makeup air from outside. Outside air and
+      return air dampers are either mechanically interconnected or have damper controls that operate simulta-
+      neously, opposing each other to maintain a steady flow of air through the system (Figure 3). When the OA
+      damper increases the flow of fresh air, the return air damper throttles down to reduce the volume of RA.
+      The exhaust air (EA) damper opens in proportion to the opening of the OA damper to balance the ventila-
+      tion air, drawn in from outside, with the air being exhausted. A good quality control system includes a ratio
+      control feature that permits adjustment of either the outside air or exhaust air dampers when balance is not
+      achieved.
+      Figure 3          Adjustable Outdoor Air Damper Control with Low Limit Thermostat Protection
+
+
+
+
+      Figure 4          Outdoor Air Damper Control (Mixing Chamber Thermostat)
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 28 • Chapter 135 • Air Conditioning System Controls                                                            515
+
+
+When the need for oxygen replenishment increases, or there is a demand for reduction or dilution of odours
+existing in the building, or allowance for the night and day operation of washroom exhausts is needed, the
+ratio control can be adjusted to provide the necessary clean air balance; this can be accomplished with the
+gradual switch shown in Figure 2, or by changing the ratio setting on the damper control where it is pro-
+vided.
+When the supply and exhaust fans are stopped, OA and EA dampers are automatically closed and the RA
+damper opens fully.
+With the ventilating system described, provision must be made to prevent freezing of any preheat coils or
+water sprays that may exist downstream of the inlet air chamber. This prevention can be accomplished by
+closing the outside air damper when the ambient temperature thermostat detects too low an OA tempera-
+ture, or by the operation of the preheater coil, which will be fully covered later in the chapter.
+The types of ventilation control systems can be summarized as follows:
+     • A two-position damper control is interlocked with the fan to provide 100% outside air (Figure 1)
+     • The damper outlined above can be provided with a gradual switch to permit a ratio of damper open-
+       ing as soon as the fan starts (Figure 2)
+     • A mixed air system can use a single damper which can provide a minimum volume of outside air
+       when the fan is started, and can be further throttled to provide the correct mixture with return air on
+       demand of the thermostat (Figure 3). Provision must be made to prevent freezing
+     • The system in Figure 3 can be improved by the addition of a gradual switch to provide a desired ratio
+       of outside air to return air. A low limit thermostat is used to prevent freeze-up. This low level limit
+       overrides the gradual switch and closes the OA damper if the mixed air temperature drops below
+       the set point of the main thermostat. The control thermostat should have the desired temperature
+       (set point) set high enough to protect the downstream equipment from freezing if the temperature
+       of the outside air drops drastically
+     • Dual dampers for split control can provide for the minimum outside air requirements. A two-position
+        control opens the minimum air damper fully when the fan is started, as shown in Figure 4. The
+        maximum damper is under proportional or floating control; it is interlocked with the return air
+        damper to provide the cooling control when the mixed air thermostat in the mixing chamber is
+        above the set point
+With the split control of outside air, as shown in Figure 4, both the minimum and maximum dampers are
+closed when the fan is oﬀ and the return air fan is open fully. When the fan is started by demand of the main
+thermostat, the solenoid valve opens, sending full control air pressure to the minimum OA damper, driving
+it wide open. The control air also passes to the mixed air thermostat, where it is modulated before passing
+to the return air damper and the interlocked maximum OA damper. Close control of the mixed air is accom-
+plished this way.
+Yet another ventilation control method uses dual dampers for split OA control and dual thermostats for
+supply (or fan discharge) air temperature control. Figure 5 shows such a system. Rather than measuring the
+temperature of the mixed air in the mixing chamber, one sensing element is located in the return air duct
+(T-1), while the second one (T-2) is located in the discharge air duct. Thermostat T-2 controls the discharge
+temperature by throttling the steam flow to the heating coil and the maximum OA and RA damper operators.
+An increased temperature in the conditioned air space will cause a rise in the temperature in the return air
+duct that will be detected by the return air thermostat. The output signal of T-1 is transmitted to the set point
+of T-2, lowering the demand. The steam valve closes in response to the lower set point to lower the discharge
+temperature; the maximum OA damper opens and RA damper closes in sequence to bring about the desired
+temperature in the conditioned space.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                     Unit 28 • Chapter 135 • Air Conditioning System Controls
+516
+
+
+      Figure 5         Outdoor Air Damper Control (Return and Discharge Air Thermostats)
+
+
+
+
+      Note:   This is an example of “cascade” control. In both pneumatic and electronic control systems, the
+              system is said to be cascaded when the output of the master controller is used to establish the set
+              point of the second controller. In the system depicted in Figure 5, the return air thermostat (T-1) is
+              the master controller and the discharge air thermostat (T-2) is the “submaster” or “slave”
+              controller.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 28 • Chapter 135 • Air Conditioning System Controls                                                              517
+
+
+
+  O BJECTIVE 2
+    Describe preheat coil control strategies for air conditioning systems.
+
+
+
+
+PREHEAT COIL CONTROL
+If the air temperature is quite low, outside air must be heated prior to mixing with return air to prevent the
+freezing of equipment. The instrumentation for such a system is shown in Figure 6. The OA thermostat (T-1)
+modulates the control valve (V-1) on the preheat coil to provide the necessary preheat. The temperature
+controller has a throttling range width of 2°C (3.6°F), from 3.5°C to 1.5°C (38.3°F to 34.7°F). At a 3.5°C (38.3°F)
+OA temperature, the valve starts to open and is fully open at 1.5°C (34.7°F). This range of OA temperature
+should create a temperature rise in the coils to control the rise of the mixed air temperature to 18°C (64.4°F).
+Care must be taken to prevent the mixed air temperature from rising too high, which would result in too high
+a temperature in the conditioned air space.
+ Figure 6          Preheat Coil Control by Outdoor Thermostat
+
+
+
+
+If a rise of more than 18°C is required in severely cold weather, it may be necessary to employ two preheat
+coils controlled separately. A system, as shown in Figure 7, can be designed to meet this requirement. The
+temperature control (T-1) opens the valve closest to the fresh air inlet as the temperature drops to 3.5°C
+(38.3°F). If the OA temperature falls further, T-2 will open at 1.5°C (34.7°F), raising the temperature through
+its coil. Single thermostats with split range valve positioners on the control valves can be used to provide the
+correct sequence of operation.
+ Figure 7          Multiple Preheat Coils Controlled by Outdoor Thermostats
+
+
+
+
+                                            Fourth Class • Part B2
+                                                     Unit 28 • Chapter 135 • Air Conditioning System Controls
+518
+
+      To protect the preheat coils from freezing, the OA damper must be fully closed when the fan is oﬀ. Also, if
+      steam is the heat source, the coil and piping should be designed to provide a natural drain for the conden-
+      sate. It may be necessary to avoid the use of steam traps and provide a control valve to dump the condensate
+      when the system shuts oﬀ.
+      If hot water is the energy source, flow through the preheat coils should be continuous when the OA tempera-
+      ture is below freezing. The control system should provide fan shut-oﬀ when the temperature drops below
+      2°C (35.6°F).
+      A control system using a preheat coil with split damper operation is shown in Figure 8.
+
+       Figure 8         Preheat System with Face and Bypass Dampers
+
+
+
+
+      When the fan is started, the two-position damper is opened to provide the minimum OA demand. The OA
+      thermostat modulates the opening of the control valve on the preheat coil, so that it is fully open at 1.5°C
+      (38.3°F). The thermostat on the mixed air discharge (T-2) modulates the preheater bypass damper admitting
+      cooler OA to maintain the mixed air temperature at the desired value. The return air and exhaust air dampers
+      are synchronized with the OA bypass damper to provide balanced temperature and pressure in the system.
+      Cold weather conditions do not threaten freeze-up of the preheat coils with this system.
+      In the previous considerations of ventilation control, it has been shown that a balance of mixed air is
+      necessary for good temperature control. In designing a system it is essential good mixing take place, this is
+      accomplished by several methods:
+           • Place the dampers opposite each other in the plenum chamber, so that the outside and return air
+             experience dynamic impact and achieve good mixing
+           • Other damper configurations put the dampers 90° oﬀset from each other, rather than 180° when
+             located opposite
+           • Other devices to promote mixing include propeller fans and baﬄe plates, all giving suﬃcient direc-
+             tion change to air streams to provide good mixing
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 28 • Chapter 135 • Air Conditioning System Controls                                                      519
+
+
+
+  O BJECTIVE 3
+    Describe heating coil control strategies for air conditioning systems.
+
+
+
+
+HEATING COIL CONTROL
+Heating coils in ventilating systems are controlled by measuring the temperature in the conditioned space
+or the discharge air (DA) duct, and modulating the steam or hot water valve to maintain the desired tem-
+perature. The temperature of mixed air systems can be controlled by a thermostat in the DA duct, but it is
+usually modified by the master thermostat in the conditioned space, the return air duct, or the outside air
+temperature.
+Heat regulation can be achieved in several ways:
+    • By direct modulation of the control valve on the steam or hot water to the heating coil
+    • By modulating the position of a 3-way mixing valve on the hot/cold water line to the heating coil
+    • By modulating the relative positions of face and bypass dampers controlling the air flow across the
+      heating coil
+    • By modulating the actuators on the steam or water supply in conjunction with the coil bypass
+      damper
+     • By modulating the valve and the face and bypass dampers in unison
+Heating control of a ventilating system is shown in Figure 9. This basic control operation simply measures
+the discharge air (DA) temperature and modulates the steam or hot water valve to maintain the desired
+temperature.
+Figure 9         Heating Coil Control from Fan Discharge
+
+
+
+
+                                         Fourth Class • Part B2
+                                                      Unit 28 • Chapter 135 • Air Conditioning System Controls
+520
+
+      In Figure 10, the heating coil is maintained at a constant temperature by steam or hot water flow and the DA
+      temperature is controlled by positioning of the face and bypass dampers. This method can be used for OA as
+      well as for mixed air systems.
+      Figure 10         Temperature Control by Face and Bypass Dampers
+
+
+
+
+      A combination of the systems shown (Figures 9 and 10) can be used in some mixed air systems where the
+      operation of the heating coil control valve and the bypass damper occur in sequence, as shown in Figure 11.
+      On an increase in return air temperature, the thermostat signal throttles the control valve of the coil while
+      opening the bypass damper, thus reducing the air flow across the heating coil. This combined action results
+      in a lowering of the DA temperature.
+      Figure 11         Sequence Operation of Control Valve and Bypass Damper
+
+
+
+
+      If the DA temperature falls lower than desired, the low-limit thermostat assumes control, closing the bypass
+      damper and opening the coil control valve.
+      It may be desirable to use the control function to modulate the heating coil control valve in conjunction with
+      both face and bypass dampers, with the valve and dampers operating in sequence. On an increase in return
+      air temperature, the thermostat will begin to throttle the heating coil control valve while the bypass and face
+      dampers, operating simultaneously, will modulate open and close, respectively.
+      From the above descriptions and illustrations it can be seen that air conditioning is achieved by
+           • a combination of tempering control functions.
+           • the selective mixing of warm return air and cooler outside air.
+           • selective heating by passing the air through heating coils.
+           • proportioning the amount of air flow through the face dampers for heat addition, or through the
+             bypass dampers for no heat addition.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 28 • Chapter 135 • Air Conditioning System Controls                                                              521
+
+
+
+  O BJECTIVE 4
+    Describe humidification control strategies for air conditioning systems.
+
+
+
+
+HUMIDITY CONTROL
+The humidistat is an instrument that responds to the relative moisture content of air, making that variable
+measurable, which is vital in an air conditioned system. The concern here will not be how the humidistat
+accomplishes its purpose, but rather how the data obtained is used to provide eﬀective control for air
+conditioning.
+Some home humidification is accomplished by freestanding portable units, which exhaust specific volumes
+of atomized tap water into the atmosphere. These units are inexpensive and can provide a degree of humid-
+ity level to a single room on a limited basis. Once the reservoir is emptied, it has to be refilled prior to reuse,
+thereby establishing a time cycle on which these units operate. An atomizing stream from a 5 litre (1.1 gal.)
+volume lasts 8 hours at normal delivery.
+In large systems used in major building air conditioning, there are several methods used to obtain an accept-
+able level of relative humidity. The more common methods will be discussed.
+Steam pan and steam grid humidifiers diﬀer only in the equipment used to infuse moisture into the air
+stream. The pan type humidifiers are generally used on smaller systems with low moisture requirements. A
+two-position or proportioning controller is satisfactory with this humidifier, since there is a considerable time
+lag between the addition of steam and the vapourizing of the water in the pan.
+Figure 12 illustrates the pan type humidifier. The humidistat will sense any lowering of the relative humidity
+in the conditioned space, and signal the steam control valve to open and increase the steam flow. The water
+in the pan evaporates, increasing the moisture content of the air. Relative humidity levels of 40 to 50 percent
+are possible with this system.
+ Figure 12         Humidifying Control
+
+
+
+
+Steam grid humidifiers are controlled in the same way, with the humidistat located either in the conditioned
+air space or the return air duct. The control mode is usually proportional or floating to give a non-cycling
+humidity level. Normally using low-pressure steam, the response to the control demand signal is immediate,
+without the time lag experienced with the pan type humidifier. Figure 13 illustrates the steam grid humidi-
+fier.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                      Unit 28 • Chapter 135 • Air Conditioning System Controls
+522
+
+
+      Figure 13         Control of Steam Grid Humidifier
+
+
+
+
+      When steam is not available, water sprays can be readily used for humidification, provided that precaution
+      is taken to provide full water pressure to the atomizing jets on the spray nozzles. When water is the medium
+      used for humidity control, a two-position valve is essential to provide it at the needed pressure. The throt-
+      tling action provided by proportional control could close the valve supplying the water to the point where
+      incomplete atomizing would result, severely reducing the quality of the humidifying process. When the two-
+      position (on-oﬀ) valve is used, full line pressure is felt at the spray nozzles and the humidification is quite
+      eﬀective. The valve is interlocked with the fan motor, so when the fan is started, the valve is opened wide,
+      and when the fan stops, the valve is fully closed. This action prevents excessive moisture collecting in the
+      ductwork. Figure 14 illustrates the water spray humidifier.
+
+      Figure 14         Humidifying Control
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 28 • Chapter 135 • Air Conditioning System Controls                                                            523
+
+
+
+  O BJECTIVE 5
+    Describe dehumidification and cooling control strategies for air conditioning systems.
+
+
+
+
+DEHUMIDIFICATION                        COOLING CONTROL
+The humidifying systems outlined previously can be described as winter, or heating. In summer process
+dehumidification is also necessary, especially in humid areas. Dehumidification is achieved by cooling the air
+to the dewpoint temperature corresponding to the desired relative humidity in the conditioned air space.
+The control function has the ability to detect any loss of the dry bulb temperature in the dehumidification
+process and apply reheat to restore it.
+Either air washing or cooling coils can be used for dehumidification or dewpoint control. Figure 15 shows
+a typical control system applied to an air washer; pushing air though a cooling coil could be used as an
+alternative.
+Figure 15         Dewpoint Controller
+
+
+
+
+The thermostat, sensing the air temperature leaving the washer, maintains the air at the required dewpoint
+temperature by controlling the temperature of the spray water at the outlet of a converging mixing valve.
+Chilled water is mixed with returned water through the mixing valve in proportion to the demand of the
+thermostat. There can be wide changes in the load demand in the dehumidifying and cooling operation. The
+modulating valve may raise the average water temperature at the sprays when the load is light, causing a
+reduction in the latent cooling, though the percentage of latent cooling needed under light loads becomes
+greater. To compensate for load changes, a humidistat measuring the relative humidity in the conditioned
+space can be cascaded to the dewpoint thermostat in the cooling plenum chamber. The humidistat becomes
+the master controller, and the dewpoint temperature controller is the slave, or submaster controller.
+It should be noted air washers can be used for several functions. They can wash the air by wetting the air-
+borne particles and dropping them out, they can humidify the air by the addition of moisture and they can
+dehumidify the air by cooling it to its dewpoint.
+Air washers consist of a spray chamber or spray casing containing the spray nozzle assembly, a receiving tank
+for collecting the spray water, a circulating pump and an eliminator grid for the removal of water droplets
+from the air stream.
+A basic need for the control of these units is to have the spray water pump interlocked with the main air fan,
+either with the fan motor starter auxiliary switch or through a sail switch on the air flow.
+In a cooling operation, the controls can be either those applying to cold water cooling coils or to direct expan-
+sion cooling coils.
+
+
+                                           Fourth Class • Part B2
+                                                      Unit 28 • Chapter 135 • Air Conditioning System Controls
+524
+
+      The simplest method of control for cold water coils is with a two-position thermostat controlling an on-oﬀ
+      control valve. When the conditioned space calls for cooling, the thermostat opens the control valve wide
+      open to give the maximum cooling at the coil. A disadvantage of two-position control is the cyclic, warm to
+      cold, air temperature in the conditioned space. Even though maximum dehumidification is provided, it is not
+      the most acceptable method of control. Figure 16 shows this type of system.
+
+      Figure 16         Cooling and Dehumidifying Control
+                        Water Cooling Coils
+
+
+
+
+      A better method of control for cooling coils is to have a modulating thermostat that will control the flow of
+      the water to the cooling coil according to the temperature of the air leaving it. Problems associated with load
+      changes mentioned with the air washers will also be experienced here. The illustration shown in Figure 16 is
+      typical of this system, with the cooling coil substituted for the air washer.
+      Figure 17         Cooling and Dehumidifying Control
+                        Water Cooling Controls
+
+
+
+
+      Control of the water coil may also be accomplished with the use of the face and bypass dampers shown in
+      Figure 17. When the conditioning equipment is arranged in this manner, it is possible to regulate the tem-
+      perature of the delivered air without sacrificing the dehumidification eﬀect of the low coil temperatures. The
+      coil is maintained at its minimum temperature level; the throttling eﬀect is gained by varying the propor-
+      tions of air passing through and around it. In order to maintain proper humidities, reheat may be required in
+      systems that experience relatively high latent heat loads. It may be diﬃcult for the cooling coil to discharge
+      the air at a condition that will satisfy both the dry bulb and dewpoint temperatures. Also, certain control
+      methods will not give proper dehumidification under modulating conditions, particularly with the use of
+      throttling valves.
+      If a modulating valve is used, the addition of reheat and a humidity controller will correct the system. The
+      thermostat modulates the position of the valve in the cold water line to the coil, but if the relative humidity
+      becomes too high, the humidistat will assume control of the modulating valve to assure proper dehumidi-
+      fication. At the same time, the thermostat will modulate the steam valve to maintain the correct dry bulb
+      temperature. The system is shown in Figure 18.
+      Figure 18         Cooling and Dehumidifying Control
+                        Water Cooling with Reheat
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 28 • Chapter 135 • Air Conditioning System Controls                                                          525
+
+
+In small and medium sized air conditioning systems, cooling is accomplished by passing the air through a
+direct expansion fin-and-tube heat exchanger. The simplest control system is an on-oﬀ control mode, which
+simply starts and stops the refrigeration compressor. Operation of the compressor is controlled by the ther-
+mostat, located in the conditioned space or the return air duct (Figure 19).
+Figure 19         Control by Starting and Stopping
+                  Refrigeration Compressor
+
+
+
+
+An increase in air temperature above the set point will cause the thermostat to start the compressor. The
+reverse action takes place when the temperature drops below the set point. To prevent too frequent start-
+ing and stopping of the compressor, with consequential maintenance problems, the compressor can be run
+continuously with the main fan; the thermostat can provide the control of the refrigerant flow by sequential
+operation of cylinder unloaders.
+The principal disadvantage of the on-oﬀ control function is it adversely aﬀects comfort level by creating
+somewhat wide variations in the discharge temperature and humidity.
+To prevent the discomfort caused by swings in temperature and humidity, it is often desirable to modulate
+the flow of the refrigerant to the cooling coil by means of a thermostatic expansion valve, as shown in Figure
+20. This auxiliary device operates in conjunction with the space or return air thermostat. It controls the flow
+of the refrigerant to the cooling coil either by means of a solenoid valve in the feed line to the expansion
+valve, or by a modulating attachment to the expansion valve itself.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                      Unit 28 • Chapter 135 • Air Conditioning System Controls
+526
+
+
+      Figure 20        Thermostatic Expansion Valve
+
+
+
+
+      The system is illustrated in Figure 21. The compressor operation is either interlocked with the fan motor or
+      controlled by a refrigerant suction pressure controller.
+      Figure 21        Cooling Control by Thermostatic Expansion Valve with Modulating Attachment
+
+
+
+
+      Figure 22 illustrates the use of a backpressure controller to maintain a constant temperature leaving the
+      direct expansion coil. As the load changes, the thermostat modulates the backpressure regulator, causing a
+      change in the suction temperature to meet the load conditions. This method is used where it is required to
+      have a constant dewpoint of the discharge air. A reheat coil is also necessary to provide the dry bulb tem-
+      perature control.
+
+
+
+
+                                               Fourth Class • Part B2
+Unit 28 • Chapter 135 • Air Conditioning System Controls                                                        527
+
+
+Figure 22         Cooling and Dehumidifying Control
+                  Using Backpressure Controller
+
+
+
+
+Another method of controlling backpressure of the refrigerant compressor is illustrated in Figure 23. The
+modulating thermostat resets the point at which the unloader mechanism on the compressor operates,
+in eﬀect varying the suction temperature in accordance with the room temperature. This system has the
+disadvantage of raising the suction temperature under light load conditions which, in turn, reduces the level
+of dehumidification performed by the direct expansion coils.
+Figure 23         Cooling and Dehumidifying Control
+                  Using Compressor Unloaders
+
+
+
+
+The face and bypass damper installation shown in Figure 24, controls the direct expansion coil by positioning
+the dampers to regulate the amount of flow through the coil. The discharge air temperature is modulated to
+satisfy the room temperature; the dehumidifying eﬀect is not lost on light loads.
+
+Figure 24         Cooling and Dehumidifying Control
+                  Using Damper Control
+
+
+
+
+                                          Fourth Class • Part B2
+                                                      Unit 28 • Chapter 135 • Air Conditioning System Controls
+528
+
+
+
+        O BJECTIVE 6
+          Describe volume control with static pressure regulation for air conditioning systems.
+
+
+
+
+      VOLUME CONTROL WITH STATIC PRESSURE REGULATION
+      The air in a single duct system is often supplied to the various conditioned spaces at a constant temperature.
+      Since the heating or cooling load in each zone may vary considerably due to sun and wind exposure, the tem-
+      perature in each zone is often kept at the desired value by regulating the amount of conditioned air supplied
+      by means of a thermostatically controlled damper in the zone air supply duct.
+      Due to variation in the settings of all supply dampers in a system, the total volume of air flowing through
+      the system may vary considerably and, as a result, the static pressure in the system will change, potentially
+      resulting in changing air velocities producing increased noise levels and undesirable air flow patterns at the
+      air outlets in the conditioned space.
+      To deal with these two problems, one must be able to control the static pressure in the system. A simple
+      method of static pressure control is shown in Figure 25. A diﬀerential pressure controller measures the static
+      pressure in the supply duct and at some other point of reference. This reference could be in the duct on the
+      suction side of the fan or simply the outside air pressure. The controller, in response to the diﬀerential pres-
+      sure, modulates the inlet damper on the fan.
+      Figure 25         Static Pressure Control in Variable Volume System
+
+
+
+
+      If, during the heating season, the temperature of one or more zones increases, the zone thermostat throttles
+      the volume dampers to reduce the amount of heated air supplied to the zones. This throttling results in in-
+      creased static pressure in the main distribution duct, which is sensed by the diﬀerential pressure controller.
+      The controller’s output throttles the static pressure damper on the inlet air to lower the flow of incoming
+      air and hold the pressure at the desired value. The reverse takes place when the zone thermostats open the
+      zone dampers to supply more heated air when the zone temperature decreases.
+      In the cooling season, the zone thermostats will operate in a like manner with the same results.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 28 • Chapter 135 • Air Conditioning System Controls                                                               529
+
+
+
+  O BJECTIVE 7
+    Describe complete air conditioning control systems.
+
+
+
+
+COMPLETE CONTROL SYSTEMS
+Common systems used to control unit functions of air conditioning have been discussed up to this point in
+the chapter. How these individual control functions can be combined to provide complete year-round air
+conditioning systems will now be described.
+The control of a central fan system for a single duct installation is illustrated in Figure 26.
+ Figure 26         Control System for Central Fan Air Conditioning System
+
+
+
+
+The system can be described as an automatic summer/winter system consisting of mixing dampers, a water
+cooling coil, a steam coil and a grid humidifier. The control signal medium can be pneumatic, electric or elec-
+tronic, but usually the pneumatic type is preferred when the system becomes more complex.
+The system operates as follows. When the system is shut oﬀ (not operating), the outside air dampers (D-1 and
+D-2) and the exhaust damper (D-4) are closed. The return air damper (D-3) is open. The preheat coil steam sup-
+ply control valve (V-1) is closed, as are the control valves on the cooling coil, the reheat coil, and the humidifi-
+er (V-2, V-3 and V-4 respectively). When the fan is started, a relay (E-1) interlocked with the fan motor starter
+is energized, permitting control air to flow to the minimum OA damper (D-1) thus allowing the minimum air
+flow to the suction duct. Control air also flows to the control thermostat (T-1) and to the humidistat (H). On
+demand of the signal through the proportional controller (T-1) control air flows to the outdoor air thermostat
+(T-2) which takes control of the air mixing via dampers (D-2 and D-3) and the exhaust air damper (D-4) to
+provide the ventilating control.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                      Unit 28 • Chapter 135 • Air Conditioning System Controls
+530
+
+      The humidistat takes control of control valve (V-4) feeding the humidifier sprays. At the same time, the
+      control valve (V-1) on the preheat coil is controlled proportionally by the thermostat (T-1). This control ther-
+      mostat (T-1) maintains the mixed air temperature at the preheat coil discharge at 13°C (55.4°F) by modulat-
+      ing the preheat coil valve (V-1). During the heating operation, this is the discharge temperatures low limit.
+      During milder weather, when the mixed air temperature is higher than 13°C, the controller modulates the
+      preheat valve to reduce heat flow. The maximum OA damper is modulated to the more open position while
+      the RA damper closes proportionally to provide the natural cooling of the outside air.
+      At 13°C (55.4°F) outside air, the OA damper (D-2) will be fully open and the RA damper (D-3) will be closed.
+      The exhaust air damper (D-4) throttles in synchronization with the OA damper (D-2). When the outside air
+      temperature reaches approximately 21°C (70°F) and is no longer useful for cooling, the two-position thermo-
+      stat (T-2) closes the OA and exhaust dampers and opens the RA damper.
+      The reheater coil control valve (V-3) is controlled by the slave controller (submaster) on the fan discharge.
+      This thermostat is cascaded with the master controller (T-4) in the RA duct which automatically adjusts the
+      desired value, or set point, of the slave thermostat (T-3) in accordance with the temperature demand of the
+      return air which monitors the temperature of the conditioned air space. With this cascade function, any rise
+      in the space temperature will be sensed by the RA thermostat; it will adjust the set point of the discharge
+      thermostat (T-3)to throttle the reheater valve (V-3). At the same time the RA thermostat will be modulating
+      the cooling coil valve (V-2) to maintain the desired space temperature.
+      The relative humidity is controlled by the humidistat in the RA duct. This proportional controller modulates
+      the control valve (V-4) on the humidifier. Set points are established to maintain 40 to 50% relative humidity
+      during the winter season, depending upon the outside air temperature. During cooling operation in the sum-
+      mer season, the outdoor relative humidity is often quite high, so some dehumidification may be required.
+      The humidifying valve (V-4) would be closed under these conditions.
+      The temperature control for a double duct system using pneumatic controls is shown in Figure 27.
+      A three-way solenoid interlocked with the fan starter control circuit is energized when the fan is started. Sup-
+      ply air is then fed to a two-position switch-over thermostat, to the cold duct thermostat and to the minimum
+      OA damper which opens fully.
+      Figure 27         Temperature Control for a Double Duct System
+
+
+
+
+                                              (Courtesy of Johnson Controls)
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 28 • Chapter 135 • Air Conditioning System Controls                                                          531
+
+
+Control of the hot duct temperature is by means of the submaster thermostat which modulates the heating
+coil valve. This slave controller is cascaded with the master outdoor thermostat, which continually adjusts
+the set point of the submaster controller according to a predetermined range. This adjustment ensures any
+heat loss from the building during the winter heating season is balanced by the supply of heated air.
+The cold duct thermostat maintains the air in the cold supply duct at the desired dewpoint temperature. As
+the outdoor temperature rises to a preset value, the air conditioning system is first switched to natural cool-
+ing by the two-position switch-over thermostat. This action sends a triggering signal to a three-way air pilot
+valve which switches the cold duct thermostat output signal to the actuators on the maximum OA damper,
+the RA damper and the exhaust air damper. The cold duct thermostat now modulates the position of these
+dampers to maintain the cold duct temperature naturally. If this move is not suﬃcient to maintain the dew-
+point temperature, the control transfers to a three-way mixing valve on the cooling coil.
+The dual duct temperature control system, illustrated in Figure 27, can be modified to perform additional
+functions. Preheat control can be incorporated for colder climates, washer or humidifier controls can be
+introduced and the maximum OA damper can be throttled down along with the exhaust damper, while open-
+ing the RA damper in the event the OA temperature is too high for natural cooling.
+
+
+
+
+                                           Fourth Class • Part B2
+

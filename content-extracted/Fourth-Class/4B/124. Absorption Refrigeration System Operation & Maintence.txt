@@ -1,0 +1,648 @@
+                                                                          4th Class • Part B2
+
+                                                      CHAPTER 124
+
+               Absorption Refrigeration System
+                     Operation & Maintenance
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the various operation and maintenance procedures used on absorption
+    refrigeration systems.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Explain crystallization, equilibrium concentration and dilution.
+
+    2. Describe how to purge the system.
+
+    3. Explain the operation and purpose of the controls found on the system.
+
+    4. Describe how to start and stop the system.
+
+
+
+
+                                                                                                321
+                          Unit 26 • Chapter 124 • Absorption Refrigeration System Operation & Maintenance
+322
+
+
+      INTRODUCTION
+      Since the lithium bromide absorption system is more commonly used for large air conditioning projects than
+      other absorption systems, and since its operation is complex and detailed, this chapter will focus on the op-
+      eration, auxiliary equipment, controls, and maintenance of lithium bromide absorption system.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 26 • Chapter 124 • Absorption Refrigeration System Operation & Maintenance                                    323
+
+
+
+  O BJECTIVE 1
+    Explain the operation of absorption refrigeration systems with respect to crystallization,
+    equilibrium concentration and dilution.
+
+
+
+CONCENTRATION                      CRYSTALLIZATION OF A SOLUTION
+When a salt is dissolved in water, the two substances form a solution. At a given temperature, only a specific
+amount of salt can be dissolved in water. When the solution contains as much salt as it possibly can hold, it is
+said to be saturated and the solution has then reached its maximum salt concentration. The addition of more
+salt will not increase the concentration; the added salt will not dissolve, but simply precipitate.
+Most salt solutions, including that of lithium bromide, follow the rule that the higher the solution tempera-
+ture, the more salt can be dissolved. From this principle it follows that when a saturated solution is heated,
+it becomes unsaturated because it will be able to contain a higher salt concentration at the higher tempera-
+ture. Conversely, when a saturated solution is cooled, it will not be able to hold all the salt in solution and
+some salt will precipitate as crystals. This process is called crystallization.
+Crystallization occurs when the temperature of a strong but still unsaturated solution is lowered so far that
+its salt concentration exceeds the maximum concentration possible at the lower temperature. Crystallization
+of a solution does not have the same expansion eﬀects as the freezing of water; when it occurs in a circulat-
+ing system, the salt deposits restrict or even block circulation.
+
+Equilibrium of a Solution
+Consider a closed tank partially filled with a salt solution at a temperature well below the boiling point of
+the solution. Under these conditions some molecules of water vapour will actually escape from the solution.
+However, the same number of water vapour molecules will also be absorbed back into the solution again.
+There will thus be a steady stream of water vapour molecules leaving and entering the solution.
+As long as this balance exists, the solution is said to be in equilibrium. No change in concentration will take
+place since the ratio of water and salt does not change. The water vapour molecules above the solution exert
+a vapour pressure, usually expressed in kilopascals (absolute) (pounds per square inch, absolute).
+When the temperature of the solution is raised, the molecular movement of the water vapour increases,
+causing more water vapour molecules to leave and enter the solution; but again, the concentration remains
+constant. However, the larger molecular flow does increase the vapour pressure above the solution.
+From the above discussion, it is clear that the vapour pressure above a solution is directly dependent on
+the temperature of the solution. When the temperature is high, the vapour pressure is high; a low solution
+temperature gives a low vapour pressure. This pressure also depends on the concentration of the solution.
+The weaker the solution is, the more water it contains, and the higher the vapour pressure will be at a
+given temperature, since a proportionally larger number of water vapour molecules will leave and enter the
+solution.
+
+Temperature, Pressure, and Concentration Changes During the Lithium
+Bromide Absorption Cycle
+With basic knowledge of the behaviour of a salt solution, it becomes much easier to understand the operat-
+ing principle of a lithium bromide absorption refrigeration unit. With the aid of the unit illustrated in Figure
+1, we can trace the cycle of what happens in the absorption unit.
+
+
+
+
+                                           Fourth Class • Part B2
+                          Unit 26 • Chapter 124 • Absorption Refrigeration System Operation & Maintenance
+324
+
+
+      Figure 1                   Lithium Bromide Absorption Unit
+
+
+
+
+                                   (Courtesy of Trane, a Division of American Standard)
+
+      The unit is divided into two pressure sections: the low-pressure section consisting of an evaporator and an
+      absorber, and the high-pressure section consisting of a concentrator or generator, and a condenser. Since all
+      air has been evacuated from the unit, the pressures in the high- and low-pressure sections will be equal to
+      the vapour pressure in these sections, which, in turn, depends on the temperature and concentration of the
+      solution in each area.
+      Because of the low temperature and high concentration of the lithium bromide solution in the absorber, the
+      vapour pressure in the low-pressure section is only about 0.84 kPa (absolute) (6.3 mm Hg or 0.25 in. Hg).
+      The solution temperature in the concentrator is approximately 99°C (210°F) and the lithium bromide solu-
+      tion is diluted with water, therefore the vapour pressure in the high-pressure section is considerably higher,
+      approaching 9.3 kPa (absolute) (70 mm Hg or 2.75 in. Hg).
+      Observe how the concentration of the solution changes in the unit. Start at the point in the cycle where the
+      low temperature, diluted solution is drawn from the absorber by the concentrator or generator pump. This
+      solution is pumped through the heat exchanger to the concentrator. In the heat exchanger the diluted solu-
+      tion picks up heat from the concentrated solution leaving the concentrator. This raises the temperature of
+      the diluted solution, and as a result, the vapour pressure increases. The concentration, however, remains
+      constant.
+      In the concentrator, additional heat is supplied by a steam or hot water coil and the temperature of the
+      solution is raised to its boiling point. The vapour pressure rises to 9.3 kPa (70 mm Hg or 2.75 in. Hg). Since
+      the concentrator is connected to the condenser, the vapour molecules leaving the solution are no longer
+      confined. The vapour condenses on the cool surfaces of the cooling coils in the condenser, causing a flow of
+      vapour into the condenser. This disrupts the equilibrium of the solution in the concentrator. As more heat
+      is added to this solution, more water is evaporated, and the solution becomes more concentrated. If the
+      amount of heat added is controlled, it follows that the final concentration of the solution leaving the concen-
+      trator can be controlled.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 26 • Chapter 124 • Absorption Refrigeration System Operation & Maintenance                                        325
+
+
+The concentrated solution leaving the concentrator flows back through the heat exchanger to the absorber.
+In the exchanger it gives up much of its heat to the dilute solution. At the same time, the vapour pressure of
+the concentrated solution drops considerably. The low temperature concentrated solution flows to the flash
+chamber connected to the absorber. Here the pressure of the solution is equalized with that in the absorber
+and any excess sensible heat is removed by evaporation (flashing) of some of the water in the solution.
+The concentrated solution is mixed with some of the dilute solution drawn from the absorber by the absorb-
+er pump. This mixed or intermediate solution is sprayed over the absorber tube bundle, where it is cooled
+and then absorbs refrigerant vapour drawn from the evaporator.
+The solution in the absorber is not in equilibrium since more molecules of water vapour are absorbed than
+are leaving the solution. As a result, the solution becomes increasingly dilute.
+
+Concentration and Dilution
+It may seem strange that the solution, after having been concentrated, should be mixed again with diluted
+solution since the concentrated solution has a higher ability to absorb water vapour than the intermediate
+solution.
+There are several reasons for mixing diluted and concentrated solutions together to form an intermediate
+solution. One of the reasons is that the concentrated solution, after having been cooled down in the heat
+exchanger, will come very close to its saturation point. If it was directly sprayed on the cooling coils in the
+absorber, its temperature would drop below that required to hold all the salt in solution and crystallization
+would occur; dilution prevents this. Another reason is that a higher solution flow rate is required in the ab-
+sorber than in the concentrator. Some recirculation of the dilute solution is required to obtain this higher
+rate.
+
+Action of the Refrigerant
+The water collected in the lower part of the condenser is at a pressure of 9.3 kPa (70 mm Hg or 2.75 in. Hg)
+and a corresponding condensing temperature of 45°C (113°F). It passes through several small orifices as it
+enters the evaporator section. Since the pressure in this section is only 0.84 kPa (6.3 mm Hg or 0.25 in. Hg)
+corresponding to a boiling point of 4.5°C (40°F), the sensible heat content of the water entering the evapo-
+rator is considerably higher than that possible at the lower pressure in the evaporator. This causes part of
+the water to flash into vapour using the excess sensible heat as latent heat of vapourization. The remaining
+water, cooled down to about 4.5°C, together with the water recirculated by the evaporator pump, is distrib-
+uted over the chilled water cooling coil in the evaporator. It picks up sensible heat from the chilled water,
+lowering the temperature of the chilled water. This heat is added as latent heat to the refrigerant water in the
+evaporator, evaporating part of it. The water is thus used as the refrigerant. The water vapour formed in the
+evaporator is drawn into the absorber section where it is absorbed by the lithium bromide solution.
+
+Crystallization in an Absorption Unit
+The concentrated lithium bromide solution, after giving up part of its heat in the heat exchanger, approaches
+its saturation point. Crystallization could occur if, for any reason, the temperature of this solution continues
+to drop before it is mixed with the dilute solution to form the intermediate solution.
+It is for this reason that an absorption unit, before it is shut down, has to go through a dilution cycle. Dur-
+ing this cycle, the dilute and concentrated solutions are mixed so that crystallization is prevented when the
+temperature drops during the shutdown period.
+Crystallization is of particular concern when a power failure occurs and the unit cannot operate through its normal
+dilution cycle. If the unscheduled shutdown were to last for any length of time, the temperature of the concentrated
+solution could drop so much that crystallization would occur and the passages become blocked, especially in the heat
+exchanger.
+
+
+
+
+                                            Fourth Class • Part B2
+                          Unit 26 • Chapter 124 • Absorption Refrigeration System Operation & Maintenance
+326
+
+
+
+        O BJECTIVE 2
+          Describe an absorption system heat exchanger bypass system.
+
+
+
+
+      HEAT EXCHANGER BYPASS
+      The diagram in Figure 1 shows a direct connection between concentrator and absorber called the heat
+      exchanger bypass. The purpose of this bypass is twofold.
+      First, it serves to limit the solution level in the concentrator by bypassing excess solution directly back to
+      the absorber. During start-up, the level in the concentrator has a tendency to rise since the proper pressure
+      diﬀerence between concentrator and absorber has not been established. The bypass holds the solution at
+      the design level.
+      The second function of the bypass is to conduct the full flow of heated concentrated solution directly back to
+      the absorber in case the regular return through the heat exchanger is blocked by crystallization. This direct
+      return of hot solution to the absorber increases the temperature of the diluted solution pumped through the
+      heat exchanger to the concentrator. The extra heat provided may dissolve the crystals blocking the return
+      passages.
+      The lower loop of the bypass tube remains filled with solution at all times, thereby forming a loop seal
+      between the high- and low-pressure sides of the system.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 26 • Chapter 124 • Absorption Refrigeration System Operation & Maintenance                                        327
+
+
+
+  O BJECTIVE 3
+    Describe pump motor lubrication and cooling.
+
+
+
+
+PUMP MOTOR LUBRICATION                                   COOLING
+The concentrator, absorber, and evaporator circulating pumps used on an absorption unit are of the hermetic
+type to prevent infiltration of atmospheric air into this high vacuum unit. The motors are specially construct-
+ed with passages for liquid cooling, and are equipped with plastic or carbon type bearings, which are usually
+lubricated by the liquid that is circulated by the pump.
+With hermetically sealed motors, the stator electrical windings are protected from direct contact with the
+fluid by being sealed in a material that is impervious to moisture. Some motors may have a very thin stainless
+steel liner between the rotor compartment and the stator laminations and windings. Since the same fluid
+which cools the motor is also used as the lubricant for the motor bearings, it is very important that no solid
+particles such as scale or metallic slag be allowed to enter the motor assembly. To protect the motor from
+the possibility of bearing scoring or cutting of the liner by stray particles, a strainer consisting of a screen and
+a magnetic core is installed on the coolant inlet of each fluid cooled motor. These strainers must be cleaned
+whenever the system is opened for maintenance.
+On older absorption systems, the evaporator, absorber, and concentrator pumps were generally installed as
+separate units. On some newer models the concentrator and absorber pumps are often combined in one
+housing and are driven by a single motor.
+At least one manufacturer has gone a step further, combining all three pumps into a tandem housing and
+driving them with one motor. Basically, the cooling and lubricating of the motors is the same in principle for
+any arrangement.
+The diagram in Figure 2 illustrates a three-motor cooling and lubricating arrangement. Note that the coolant
+supply originates at the discharge of the evaporator pump and is distributed to the three motors through a com-
+mon supply line. The return from each motor is led to a common return line, which discharges the warm cool-
+ant into the refrigerant sump. Note also the HTC bulb representing the high temperature cutout device which
+trips the motor circuit if the coolant return from any one of the motors should indicate a high temperature.
+ Figure 2          Lubrication and Cooling Circuits
+
+
+
+
+             (Courtesy of of Trane, a Division of American Standard)
+
+
+
+
+                                            Fourth Class • Part B2
+                          Unit 26 • Chapter 124 • Absorption Refrigeration System Operation & Maintenance
+328
+
+
+
+        O BJECTIVE 4
+          Describe the purging system for an absorption refrigeration system.
+
+
+
+
+      SYSTEM PURGING
+      There are always some noncondensable gases collecting in an absorption unit. The most common cause of
+      noncondensable gases is a leak somewhere in the unit. Accumulation of these gases has the following seri-
+      ous eﬀects on the operation of the unit:
+           • Reduction in capacity and higher chilled water outlet temperature. The increased vapour pressure in
+             the absorber caused by the noncondensable gases raises the evaporation temperature of the refrig-
+             erant in the evaporator. This results in a higher than normal temperature of the chilled water leaving
+             the evaporator coils and a decrease in system cooling capacity.
+           • Crystallization - Normally, a reduction in load results in a decreased evaporator and absorber tem-
+             perature. The heat supply to the concentrator is then cut back and the unit continues operation, but
+             with a more dilute solution. If the reduction in capacity is the result of noncondensable gases, the
+             heat supply to the concentrator is not cut back since the chilled water outlet temperature is higher
+             than normal. The concentration of the solution leaving the concentrator may become so high that
+             crystallization occurs in the heat exchanger when the solution is cooled by the dilute solution coming
+             from the absorber, which is at a lower than normal temperature due to the reduced load.
+            • Corrosion - Oxygen in the noncondensables combined with the lithium bromide solution produces
+                a corrosive solution, which attacks the metal components of the system.
+      It is vitally important that noncondensable gases be purged from the absorption unit. The purge systems
+      used are divided into two types:
+           • Systems with a mechanical vacuum purge pump
+           • Systems with non-mechanical automatic continuous purge
+
+      Mechanical Purge System
+      Figure 3 illustrates the basic principle of a mechanical purge system consisting of a purge pickup tube, purge
+      chamber, manual shutoﬀ valve, safety solenoid valve, oil trap and vacuum pump.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 26 • Chapter 124 • Absorption Refrigeration System Operation & Maintenance                                    329
+
+
+Figure 3          Basic Mechanical Purge System
+
+
+
+
+         (Courtesy of Trane, a Division of American Standard)
+
+The purge chamber is basically a small absorber, mounted externally on smaller units and internally on larger
+models. It is fitted with a cooling coil that maintains the temperature (and therefore the pressure) at a lower
+level than that in the absorber. A small slipstream of lithium bromide solution, taken oﬀ the line leading to
+the absorber spray headers, is sprayed over the cooling coil. The noncondensable gases which collect in the
+absorber since it has the lowest pressure in the entire unit, together with some water vapour are drawn via a
+pickup tube from the absorber into the purge chamber. Here they come in contact with the lithium bromide
+solution. The water vapour is absorbed by the solution on the surfaces of the coil and the dilute solution falls
+to the bottom of the purge chamber and drains back to the absorber. The noncondensable gases collect near
+the bottom of the purge chamber and are drawn oﬀ by the vacuum pump, which compresses these gases to
+a pressure high enough to be discharged to the atmosphere.
+The vacuum pump is of the two-stage, oil sealed, rotary vane type. It is a low volume unit, capable of oper-
+ating with very low suction pressures. The suction line of the pump is equipped with a solenoid valve and
+an oil trap. The oil trap prevents oil from being drawn into the absorption unit. The solenoid valve acts as a
+fail-safe device during operation. Should the power fail or a vacuum pump drive belt break, the valve closes
+automatically to prevent air from leaking back into the unit.
+
+Automatic Purge System
+A diagram of a purge unit that automatically keeps the absorption unit free of noncondensable gases and
+does not require a vacuum pump is illustrated in Figure 4. It consists of a hermetically sealed, welded as-
+sembly of three cylindrical vessels.
+Suction chamber “A” functions as a low-pressure vessel where noncondensable gases are drawn from the
+absorber. Return chamber “B” serves as a separating point for the noncondensable gases from the lithium
+bromide solution. Storage chamber “C” collects the noncondensable gases before they are discharged to
+atmosphere.
+The operation of the unit is as follows. A measured amount of weak lithium bromide solution is supplied to
+the suction chamber. Since the chamber serves as a low-pressure area, noncondensable gases are drawn into
+the chamber. Some of the solution also flows into the storage chamber.
+The solution and noncondensable gases flow from the suction chamber to the return chamber via a check
+valve. In this chamber the noncondensable gases separate out of the lithium bromide solution and bubble up
+into the storage chamber. The solution returns to the absorber through the purge return valve.
+With the noncondensable gases collected in the storage chamber, there is no possibility of them return-
+ing into the system. As the storage chamber fills with noncondensable gases, it displaces the solution. The
+solution is pushed down into the return chamber, and from here it returns to the absorber. When the solu-
+tion level is lowered to a predetermined level, it triggers a switch, which turns on an indicator light on the
+control panel signaling the need to exhaust the purge unit.
+
+
+
+                                           Fourth Class • Part B2
+                          Unit 26 • Chapter 124 • Absorption Refrigeration System Operation & Maintenance
+330
+
+
+      Figure 4          Automatic Purge Unit
+
+
+
+
+                        (Courtesy of Carrier Corporation)
+
+
+      To start the purge, the purge return valve is closed. The solution supply now compresses the noncondens-
+      able gases above atmospheric pressure and refills part of the storage chamber. The exhaust valve is now
+      cracked open and the noncondensable gases trapped in the upper part of the storage chamber are bled to
+      atmosphere, usually via a hose with the end submerged in a water filled bottle so the escaping gases can be
+      observed. After all gases have been purged, the exhaust valve is closed, and the purge return valve is opened
+      to start a new cycle.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 26 • Chapter 124 • Absorption Refrigeration System Operation & Maintenance                                   331
+
+
+
+  O BJECTIVE 5
+    Describe the start-up sequence for an absorption refrigeration system.
+
+
+
+
+START-UP SEQUENCE FOR AN ABSORPTION CHILLER
+A sequence for the start-up of a typical absorption unit and the capacity regulation of this unit during opera-
+tion is as follows. Automated controls ensure that each step in the sequence is completed before the next
+step is permitted.
+    1. The sequence is initiated by a manual pushbutton.
+    2. The chilled water pump motor is started.
+    3. Chilled water flow is detected by a flow switch.
+    4. The chilled water temperature rises to the point where cooling is required, as detected by a tem-
+       perature switch.
+    5. The condenser cooling water pump motor is started.
+    6. The cooling water temperature controller starts and assumes control of the cooling tower fan mo-
+       tor.
+    7. The absorption unit is placed in operation by an automatic start switch.
+    8. After a preset time delay, the absorber and generator pump motor(s) are started.
+    9. The chilled water temperature controller assumes control of the steam or hot water flow to the
+       generator.
+    10. If the chilled water temperature drops below its control range, a dilution cycle and system shutdown
+        is initiated.
+
+
+
+
+                                           Fourth Class • Part B2
+                          Unit 26 • Chapter 124 • Absorption Refrigeration System Operation & Maintenance
+332
+
+
+
+        O BJECTIVE 6
+          Describe the seasonal start-up and shutdown procedures of an absorption
+          refrigeration system.
+
+
+
+      OPERATION
+      The start-up and shutdown procedures for various absorption units diﬀer, depending on the make and model
+      of these units. Since it is not possible to discuss each procedure separately, only general guidelines can be
+      given. Many of these units operate only on a seasonal basis, so the following guidelines are for seasonal
+      start-up and shutdown.
+
+      Seasonal Prestart Service
+          1. Lock out all sources of energy.
+          2. Clean all cooling and chilled water strainers, and the cooling tower sump.
+          3. Check the lubricant in circulating pumps and cooling tower fans. Check them for free rotation.
+          4. Open the necessary valves in the cooling and chilled water systems. If the systems were drained
+             during shutdown, fill them with clean water. Vent all the air from the systems. It may take one or two
+             days of circulation before all the air is removed.
+          5. Add the required water treatment chemicals.
+          6. Check the magnetic strainers in the absorption unit pump motor cooling circuit and clean them.
+          7. If the absorption unit is equipped with a mechanical purge system, check the purge pump. Follow
+             the manufacturer’s recommended procedure.
+          8. If the refrigerant sump is empty, connect a temporary clean water supply for pump motor lubrica-
+             tion and cooling.
+          9. Start all pumps briefly (for a few seconds) to ensure they will start.
+          10. Ensure that there is a suﬃcient charge of lithium bromide in the system.
+
+      Seasonal Start-up
+          1. Open the air supply valve to the pneumatic control system. Check the air supply pressure. It should
+             not exceed 140 kPa (20 psig).
+          2. Make sure starting switches are in the “oﬀ ” position, then close the main breakers.
+          3. Place the condenser water pump and cooling tower fan switches in the “automatic” position.
+          4. Open the manual shutoﬀ valve in the steam or hot water supply line to the unit. If a temporary water
+             supply is used for the unit pump motor circuit, open the supply valve. Limit water pressure to 35 kPa
+             (5 psig).
+          5. Start the auxiliaries and the absorption unit following the procedure recommended by the manufac-
+             turer.
+          6. When the refrigerant sump has filled, stop the unit. Disconnect the temporary water supply to the
+             pump lubrication and cooling circuit, and open the valves in the regular supply circuit. Restart the
+             unit.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 26 • Chapter 124 • Absorption Refrigeration System Operation & Maintenance                            333
+
+
+    7. After the absorption unit has been operating for approximately 30 minutes, start the purge unit.
+       Check all temperatures, pressures and flows. Enter the required data on the log sheet.
+    8. Add octyl alcohol to the unit as recommended. (See the section later in this chapter titled Octyl
+       Alcohol Charge).
+
+Seasonal Shutdown
+    1. Turn the unit switch on the control panel to “oﬀ ” and allow the machine to complete the dilution
+       cycle.
+    2. Stop the chilled water pump. This stops the cooling water pump and cooling tower fan.
+    3. Close the manual steam or hot water supply valve.
+    4. Open all breakers
+    5. Turn oﬀ the air supply to the pneumatic control system.
+    6. Drain the cooling water circuit.
+    7. Service all the auxiliary pumps, the cooling tower and the fan, etc. Follow the manufacturer’s
+       instructions.
+    8. Service the purge pump (if so equipped).
+
+Start-up After Short Shutdown (Weekend or Less)
+    1. Open the manual shutoﬀ valve in the steam or hot water supply line.
+    2. Start up the unit according to the manufacturer’s recommended procedure.
+    3. Start the purge unit after operating for one half-hour.
+
+Shutdown for Short Period (Weekend or Less)
+Perform steps 1, 2, and 3 of the seasonal shutdown procedure.
+
+
+
+
+                                          Fourth Class • Part B2
+                          Unit 26 • Chapter 124 • Absorption Refrigeration System Operation & Maintenance
+334
+
+
+
+        O BJECTIVE 7
+          Describe the preventive maintenance that should be performed on an absorption
+          refrigeration system.
+
+
+
+      MAINTENANCE
+      Mechanical Purge System
+      The following checks should be performed on a monthly basis:
+          1. Check pulley alignment and V-belt tension. The belt should move inward midway between the pul-
+             leys about 15 mm (5/8 inch) under light thumb pressure.
+          2. Clean the belts of dust, dirt and lint.
+          3. Change oil in the vacuum pump. Run the pump until the oil is hot, after which the oil will drain freely.
+             Follow the manufacturer’s instructions closely to avoid damaging a shaft seal.
+      On a yearly basis, the pump motor must be lubricated according to the manufacturer’s instructions.
+
+      Strainers
+      Clean all strainers and traps in the steam or hot water supply, condensate return, and cooling water circuits
+      two weeks after seasonal start-up, again at midseason, and at seasonal shutdown. Clean the magnetic strain-
+      er in the cooling and lubrication line to the absorption unit pump motors monthly.
+
+      Reclaiming the Solution
+      During normal operation some lithium bromide solution may be carried over into the refrigerant. A refriger-
+      ant sample should be taken weekly and its relative density (specific gravity) should be measured. If contami-
+      nation exists, the solution should be reclaimed. This is done by draining part of the refrigerant into the solu-
+      tion circuit through either an automatically or manually operated valve. This refrigerant evaporates out of
+      the solution again in the concentrator, and returns via the condenser to the evaporator. This process results
+      in lithium bromide-free refrigerant in the evaporator.
+
+      Circulating Pumps, Cooling Tower Fan
+      Once a week, check for proper oil level in oil-lubricated bearings, leakage from stuﬃng boxes and seals, bear-
+      ing temperatures, unusual sounds and vibration, etc. Grease the bearings as recommended by the manufac-
+      turer.
+
+      Water Treatment
+      For the cooling water, perform daily checks of the pH and TDS (total dissolved solids) of the water. Add
+      chemicals and adjust the bleed oﬀ as required. Check for algae growth in the cooling tower. For the chilled
+      water, check the strength of the anticorrosion agent monthly.
+
+      Octyl Alcohol Charge
+      Octyl alcohol acts as a wetting agent and helps the lithium bromide solution absorb water vapour, increasing
+      the eﬃciency of the system. It should be added to the system at intervals as recommended by the manufac-
+      turer.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 26 • Chapter 124 • Absorption Refrigeration System Operation & Maintenance                                 335
+
+
+To add octyl alcohol to a system:
+    1. Connect a charging tube to the access valve located on top of the concentrator sump as shown in
+       Figure 5.
+    2. Raise the open end of the tube and fill it with distilled water to remove all the air.
+    3. Place the open end of the tube in a flask containing the recommended amount of alcohol. Do not
+       spill the alcohol on clothing as the smell is long lasting.
+    4. With the unit in operation, slowly open the access valve, allowing the alcohol to be drawn into the
+       system. Quickly close the valve the instant that the last of the alcohol leaves the flask.
+
+Figure 5          Charging Alcohol into the System
+
+
+
+
+Control System
+The control system of an absorption refrigeration unit is set and adjusted by the manufacturer’s service
+representative at the time that the unit is placed in service. Unless the operator is fully familiar with the
+controls and their servicing, repairs should not be attempted when malfunctions occur. It is recommended
+that a service company be called; tinkering with the controls may aggravate the trouble.
+
+Log Sheets
+The best way to spot gradual changes in the performance of the absorption unit is by the use of log sheets or
+computer printouts on which periodic readings of pressure/temperature conditions are recorded. They help
+the operator recognize normal operating conditions and the trend of any changes in operating conditions,
+diagnose unit troubles and plan maintenance requirements. These log book entries hold legal status if they
+are ever presented in a court of law.
+
+
+
+
+                                          Fourth Class • Part B2
+                         Unit 26 • Chapter 124 • Absorption Refrigeration System Operation & Maintenance
+336
+
+
+
+        O BJECTIVE 8
+         Apply an absorption refrigeration system-troubleshooting guide.
+
+
+
+      The following guide may help in determining the cause of several common problems encountered when
+      operating an absorption refrigeration system.
+
+                                     ABSORPTION REFRIGERATION SYSTEM
+                                         TROUBLESHOOTING GUIDE
+
+         TROUBLE                   POSSIBLE CAUSE                             CORRECTIVE ACTION
+
+                        Noncondensable gases in machine          Search for and stop leaks. Purge.
+
+                        Purging ineffective                      Check purge equipment and valves.
+
+                        Lithium bromide requires octyl alcohol   Add octyl alcohol charge.
+      Decreased
+                        Fouled condenser                         Clean condenser tubes. Check water treatment.
+      Capacity
+                        Cooling water too warm                   Check cooling tower, pumps, strainers and valves.
+
+                        Faulty capacity control setting          Check for loose connections, readjust setting.
+
+                        Low solution temperature in generator    Check control valves, strainers, steam traps,
+                                                                 steam pressure or hot water temperature.
+                        Noncondensable gases in machine          Purge the machine.
+      Crystallization
+      Following         Faulty purging                           Check the purge system.
+      Startup
+                        Condenser cooling water too cold         Adjust cooling tower control.
+
+                        Noncondensable gases in machine          Purge the machine.
+
+                        Faulty purging                           Check the purge system.
+
+      Crystallization   Condenser cooling water too cold         Adjust cooling tower control.
+      During
+      Normal            Lithium bromide solution requires        Add octyl alcohol charge.
+      Operation         octyl alcohol
+                        Steam temperature too high               Reduce steam pressure.
+
+                        Low refrigerant temperature              Reduce flow rate of condensing water.
+
+                        Chilled water pump inoperative during    Check pump operation.
+      Crystallization   dilution cycle
+      at                Dilution cycle is too short              Adjust control to recommended setting.
+      Shutdown
+                        Improper operation of capacity control   Check chilled water thermostat and steam or hot
+                                                                 water control valve. Check low limit control.
+                        Motor temperature control trips out      Reset. Determine reason for trip.
+      Safety
+      or                Chilled water flow switch opens          Reset. Determine reason for opening.
+      Interlock
+      Shutdown          Low temperature control switch opens     Reset. Determine reason for opening.
+
+                        Chilled water pump trips out             Reset. Determine reason for trip.
+
+
+
+
+                                                  Fourth Class • Part B2
+

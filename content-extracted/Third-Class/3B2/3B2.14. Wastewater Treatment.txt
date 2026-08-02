@@ -1,0 +1,625 @@
+Part B2                           CHAPTER 14
+
+     Wastewater Treatment
+
+
+
+    Here is what you will be able to do when you complete each objective:
+
+       1. State the purpose of wastewater treatment, list typical waste liquids,
+          and explain the legislation and permitting, including parameters, for the
+          disposal of wastewater.
+
+       2. Sketch an industrial wastewater treatment system and describe the
+          processes that occur at each stage of treatment.
+
+       3. Describe the equipment and process involved in the removal of
+          suspended solids from wastewater, including screening, flotation, and
+          sedimentation.
+
+       4. Describe the equipment and process involved in the removal of colloidal
+          solids from wastewater, including chemical coagulation, flocculation,
+          and clarification.
+
+       5. Describe the equipment and process involved in the biological removal
+          of solids from wastewater, including activated sludge, rotating biological
+          contactors, and trickling filters.
+
+       6. Describe the control strategy for a wastewater treatment system. Define
+          and explain the control of and sampling points for the main control
+          parameters, including nutrients, BOD, COD, pH, and settleability.
+
+
+
+
+                                                                     491
+                                                       Chapter 14 • Wastewater Treatment   493
+
+
+
+ OBJECTIVE 1
+ State the purpose of wastewater treatment, list typical waste liquids,
+ and explain the legislation and permitting, including parameters, for
+ the disposal of wastewater.
+
+
+
+WASTEWATER TREATMENT PURPOSE
+
+
+The purpose of wastewater treatment is to remove and properly dispose of
+pollutants by the most practical and economic means, and then disinfect the
+wastewater before it is discharged to the receiving water.
+
+
+WASTE LIQUIDS
+
+When water is used in our homes or industries, it can be mixed with undesirable
+materials. The water quality then becomes unacceptable until the contaminants
+are removed or reduced.
+
+The following is a list of typical waste liquids that can be found throughout
+industries and plants in Canada:
+
+        •   Cooling tower blowdown water
+        •   Storm water runoff from rain and melting snow
+        •   Boiler blowdown water
+        •   Water used for processing in industrial plants
+        •   Agricultural pesticides
+
+Parameters
+
+There are various factors that affect the quality of water:
+
+        •   Toxicity
+        •   Acidity
+        •   Oxygen levels
+        •   Temperature
+      494        B2 • Third Class • SI Units
+
+
+
+                          Toxicity
+
+                          Wastewater contains various chemicals that, in certain concentrations, cause
+                          adverse affects on the health and well being of human life. Some of these
+                          chemicals are included in Table 1.
+
+TABLE 1                                           Chemical           Maximum Allowable
+                                                                       Concentration
+Chemical                                          Cadmium                 0.005 mg/L
+Concentrations                                    Benzene                 0.005 mg/L
+                                                  Malathion               0.019 mg/L
+                                                  Chromium                0.05 mg/L
+                                                    Lead                  0.010 mg/L
+
+
+
+                          Acidity
+
+                          The pH of wastewater must be restricted to an upper (basic) level of 8.5 and a
+                          lower (acidic) limit of 6.5. If the discharge has the ability to push the pH level of
+                          the receiving water beyond safe limits, then aquatic life may be adversely
+                          affected, or the water may be unfit for other uses.
+
+                          Oxygen Levels
+
+                          Oxygen levels in water are affected by both the number of bacteria and protozoa
+                          that feed on organic waste in the water and by the chemicals oxidizing in the
+                          water.
+
+                          Biochemical oxygen demand (BOD) is the rate at which the microorganisms
+                          consume oxygen in water at 20°C, while decomposing organic waste matter.
+
+                          Chemical oxygen demand (COD) is the amount of oxygen consumed by
+                          chemical oxidants in the water. If BOD and COD rates are high, oxygen levels
+                          in the water may be reduced enough to adversely affect fish and aquatic plant
+                          life.
+
+                          Temperature
+
+                          Temperature also affects the ability of water to retain dissolved oxygen. High
+                          temperature water should not be dumped into receiving water as the increase in
+                          temperature produces deaeration of the water and increases oxygen demand.
+                          Where the temperature of a stream or lake will be noticeably affected by a
+                          quantity of higher temperature water, some method of cooling must be
+                          employed to drop the incoming water temperature to near that of the receiving
+                          stream.
+                                                      Chapter 14 • Wastewater Treatment   495
+
+
+Retention ponds are used to allow water to cool down. Long serpentine
+channels have also been useful; where the water sometimes travels up to several
+kilometres before it is cool enough to dump into the stream. If there is not
+enough low-cost land area for a pond or cooling channel, then cooling towers
+may be employed. Water is pumped to the top of the tower and is cooled by
+evaporation as it cascades down the tower. The heat is transferred to the
+counter-flowing air and rejected to the atmosphere. One added benefit of the
+cooling tower is that the exposure of the water to air helps increase the dissolved
+oxygen content of the water before it is dumped.
+
+
+LEGISLATION
+
+Government agencies establish guidelines for water quality and wastewater
+discharge. Following are a few of the commonly used acronyms that may be
+encountered when reviewing information on wastewater.
+
+       •   CCME – Canadian Council of Ministers of the Environment
+       •   CEQG – Canadian Environmental Quality Guidelines
+       •   CWQG – Canadian Water Quality Guidelines
+       •   US EPA – United States Environmental Protection Agency
+      496      B2 • Third Class • SI Units
+
+
+
+
+                         OBJECTIVE 2
+                         Sketch an industrial wastewater treatment system and describe the
+                         processes that occur at each stage of treatment.
+
+
+
+
+                        INDUSTRIAL WASTEWATER TREATMENT PLANT
+
+                        The plant layout indicated in Fig.1 is a typical system for wastewater treatment in
+                        a small to medium industrial plant. Each plant has different requirements
+                        depending on the type of wastewater produced. The circled numbers in Fig. 1
+                        indicate various steps in the treatment process.
+FIGURE 1
+Industrial Wastewater
+Treatment Plant
+
+
+
+
+                        Collection System (1)
+                        Wastewater from all plant components is drained by gravity to the oil/water
+                        separation pond. Piping must be large enough to handle flow from individual
+                        buildings. If the plant is not built on a slope, lift pumps may be required to raise
+                        wastewater from collection tanks to the oil/ water separation pond.
+                        Oil/Water Separation Pond (2)
+                        Oil and scum float to the top of the pond where it is skimmed off and sent to
+                        the flare pit (3). Gravity causes heavy materials to settle to the bottom of the
+                                                      Chapter 14 • Wastewater Treatment   497
+
+
+pond. The pond should be large enough to retain average flow for two to four
+days to allow reasonable separation. Effluent from the collection pond is drawn
+off halfway between the surface and the bottom, so that it does not collect
+floating material or sediment.
+Flare Pit (3)
+In the flare pit, waste hydrocarbons are burned off.     The fire is assisted by a
+burner system for complete combustion.
+Stabilization Lagoon (4)
+Effluent from the oil/water separation pond either flows or is pumped to the
+stabilization lagoon that is large enough to contain one month’s discharge from
+the plant. Compressed air is bubbled into the bottom of the lagoon through a
+grid system of pipes and diffuser heads. The rising bubbles circulate and diffuse
+dissolved oxygen through the liquid. Aerobic bacteria and other organisms use
+the dissolved oxygen to break down organic components in the wastewater. The
+wastewater flows from the stabilizing lagoon to the wastewater heater.
+Wastewater Heater (5)
+The discharge from the wastewater heater flows to the first stage aeration tank.
+First Stage Aeration Tank (6)
+The discharge from the wastewater heater is mixed with activated sludge.
+Activated sludge has a high concentration of microorganisms that feed on the
+organic material in the flow. The wastewater remains in the first stage for three
+to six hours. Air diffusers in the bottom of the tank aerate and stir the
+wastewater continuously.
+Second Stage Aeration Tank (7)
+Flow enters one or more second stage aeration tanks where aeration and organic
+decomposition continues. Wastewater remains in these tanks for two days.
+Clarifiers (8)
+A sludge pipe in the bottom of the clarifier removes a portion of the activated
+sludge and sends it back to the first stage aeration tank where microorganisms
+continue to break down any remaining organic material. The remainder of the
+sludge is sent to disposal. Plants with high sludge concentrations may further
+process the sludge. Clear water from the top of the clarifier flows to the
+polishing pond.
+Polishing Pond (9)
+Final adjustment of the clear water takes place over several days before it is sent
+to the outfall. Outfall is the end-of-pipe in this system.
+498   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 3
+                Describe the equipment and process involved in the removal of
+                suspended solids from wastewater, including screening, flotation,
+                and sedimentation.
+
+
+
+
+                GRIT REMOVAL
+
+
+               Grit includes sand and other heavy particles that settle out when the wastewater
+               slows down. Abrasive wear caused by grit can damage equipment such as
+               pumps.
+
+               A grit chamber removes grit from the wastewater. Heavy materials settle into the
+               conical sump in the bottom of the grit chamber. An auger type screw conveyer
+               or a bucketed chain system is used to lift grit from the chamber.
+
+               If there is a small quantity of grit, the grit chamber is cleaned out once or twice a
+               year by a vacuum truck. Otherwise, the chamber is shut down temporarily and
+               the material is shoveled out by hand. If there is a substantial quantity of grit,
+               there may be an on-line method of handling the build up. For high quantities of
+               grit, a continuous or intermittent removal mechanism is required. If the grit has
+               a high organic material content, it is washed as it is removed to a landfill for
+               disposal.
+
+
+                SCREENS AND SHREDDERS
+
+
+               If the wastewater has a high content of bulky or fibrous material, the material is
+               either screened out, or shredded by using a bar screen or a rotating screen. A bar
+               screen is made up of vertical or horizontal steel bars. A vertical unit, called a
+               barminutor, employs a high-speed shredder that traverses the bar screen,
+               shredding any material that may have accumulated on the face of the screen.
+               The bars can be manually cleared if the quantity of material trapped is low, or
+               mechanically cleaned for higher amounts.
+
+               With a rotating trash screen, called a comminuter, material accumulates on the
+               screen face. It is intermittently rotated and a jet of water helps to clean the
+               material off the screen. If the material on the screen is high in organics, it is not
+               as acceptable as landfill material. If the material should be processed rather than
+               disposed of, then the material is shredded rather than removed.
+                                                      Chapter 14 • Wastewater Treatment          499
+
+
+In municipal wastewater systems, the removal of cans, rags, sticks, plastics, sand,
+gravel and other inorganic material is carried out in grit chambers and screen
+sections. This removal section is often referred to as the headworks.
+
+
+FLOATATION AND SEDIMENTATION
+
+Gravity facilitates the primary separation of suspended solids in wastewater. The
+introduction of very small air bubbles cause floating materials to rise to the
+surface of the tank where they are skimmed off. In the later stages of treatment,
+the sludge may be subjected to gravity separation. Enhanced gravity separation
+is achieved by the addition of chemicals to promote settlement.
+
+Fig. 2 shows a flotation tank where clear effluent is returned to a dissolved air
+tank in which it is pressurized with compressed air. When air and water are
+combined under pressure, air dissolves in the water. When this mixture is
+depressurized, the air comes out as tiny bubbles, just as carbon dioxide bubbles
+out of soda pop when the cap is removed. This air/water mixture is introduced
+into the flotation tank with the activated sludge influent. The tiny bubbles that
+escape from the water attach to suspended material and float it to the top of the
+tank where the concentrated sludge is skimmed off by a slow moving skimmer.
+The concentrated sludge is then sent to a dewatering process or directly to
+disposal.
+                                                                                      FIGURE 2
+                                                                                      Flotation Tank
+500   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 4
+                Describe the equipment and process involved in the removal of
+                colloidal solids from wastewater, including chemical coagulation,
+                flocculation, and clarification.
+
+
+
+
+               COLLOIDAL MATERIALS
+
+
+               Colloidal particles are very small particles ranging from 5 to 5 000 ångström units
+               in size. An ångström unit is 10-10 m or 0.000 000 0001 mm. These particles,
+               when suspended in water, are so small that they will not settle to the bottom or
+               float to the top. They are too small for filtration to be effective. A high
+               concentration of colloidal materials in water is not acceptable, especially if they
+               are organic particles. For example, colloidal silica forms highly insulating,
+               difficult to remove deposits in cooling water systems, boilers and turbines.
+               Therefore, they must be removed.
+
+
+                FLOCCULATION
+
+
+               Finely divided particles with the same charge repel each other because most of
+               the surfaces are negatively charged. When colloidal particles have a charge they
+               repel each other and disperse throughout the wastewater, making them hard to
+               remove. If the charges can be neutralized, or if the particles can be attracted to
+               something of opposite charge, then the particles can be collected. This is called
+               flocculation. Iron and aluminum salts, such as alum (aluminum sulphate), are
+               used to promote the attraction of particles to each other. A floccule is a little
+               “tuft” of particles that have been attracted together. It looks like a little ball of
+               loose wool or cotton.
+
+
+                COAGULATION
+
+
+               Floccules can be strengthened by attaching them to long-chain chemical
+               polymers, known as polyelectrolytes. The polymers are coagulant aids. As the
+               particles are collected and coagulated, they become heavier and settle out more
+               easily. Alum and polymer are introduced to the flow and mixed rapidly for a few
+               minutes followed by about 30 minutes for the floc to begin forming, then about
+               four hours for sedimentation to occur.
+                                                       Chapter 14 • Wastewater Treatment           501
+
+
+Fig. 3 shows a series process with a combined rapid mix (sometimes known as
+“flash mix”) section, followed by a flocculator section, and a settling tank. This
+whole procedure of mixing, flocculation and settling is known as coagulation.
+
+                                                                                        FIGURE 3
+                                                                                        Coagulation Section
+
+
+
+
+ CLARIFIER
+
+
+Fig. 4 shows a clarifier, which may or may not have a flash mixer preceding it. If
+coagulant aids are used, then there may be a flash mixer before the clarifier.
+Mixed effluent from the aeration tanks enters the clarifier where the sludge
+settles to the bottom. Clear liquid at the top spills over the edge of the collection
+trough. The influent cannot flow directly to the effluent because there is a baffle
+placed around the clear water section of the clarifier. If scum forms on the
+outside of the baffle it is drawn off and returned to the aeration tank. Air
+bubbled into one leg of the “U” tube acts as a pump to return the scum or
+activated sludge to the aeration tanks. Excess sludge that is not recycled as
+activated sludge from the cone section is discharged for dewatering or direct
+disposal.
+       502   B2 • Third Class • SI Units
+
+
+
+FIGURE 4
+Clarifier
+                                                      Chapter 14 • Wastewater Treatment   503
+
+
+
+ OBJECTIVE 5
+Describe the equipment and process involved in the biological
+removal of solids from waste water, including activated sludge,
+rotating biological contactors, trickling filters.
+
+
+
+BIOLOGICAL REMOVAL OF SOLIDS
+
+
+The biological removal of solids from wastewater can be carried out with the
+following processes:
+
+       •   Activated sludge
+       •   Rotating biological contactors
+       •   Trickling filters
+
+Activated Sludge
+
+As the wastewater flows through the aeration tanks, air is injected into the
+wastewater.
+
+Fine bubbles rise through the wastewater and provide the oxygen necessary for
+the bacteria in the activated sludge to live. These bacteria feed on the organic
+material in the wastewater and convert it to water and carbon dioxide.
+
+The effluent from the activated sludge tanks enters the secondary clarifiers at the
+center of the clarifiers and flows outward to the effluent weirs along the edge of
+the clarifier. As the wastewater flows outward, the biological mass settles to the
+bottom of the clarifier. Collector arms rotate around the bottom of the clarifier
+collecting the biological mass or solids that has settled. This biological mass
+contains active healthy growing bacteria that have developed in the aeration
+tanks.
+
+Rotating Biological Contactors
+
+A rotating biological contactor (RBC), shown in Fig. 5, is an aeration device for
+reducing the BOD value of a liquid effluent. The RBC is composed of a series
+of discs made up of stacks of pie-shaped plastic sheets. The discs may be up to
+two metres long. The sheets are spaced about 19 mm apart by cones on the
+sheet surfaces. The discs are arranged in a radial fashion around a shaft so that
+each section resembles a large drum. There may be up to four sections on one
+shaft.
+      504      B2 • Third Class • SI Units
+
+
+
+FIGURE 5
+Rotating Biological
+Contactor
+
+
+
+
+                        The shaft is mounted just above the level of the wastewater so that more than
+                        half of the RBC is exposed to air. The unit slowly rotates (one or two r/min),
+                        dipping the bundles of sheets into the wastewater, and rotating out into the air
+                        again. A biological film of microorganisms develops on the surface of the sheets.
+                        The microorganisms consume organics in the wastewater, and air is supplied as
+                        the unit rotates into the atmosphere again. The layer sloughs off when it builds
+                        up to a great enough depth. Wastewater flow is axial along the length of the unit.
+                        The individual sections may be baffled from the adjacent sections to allow
+                        enough contact time and to prevent rapid flow-through of unprocessed material.
+                        The residual sludge that sloughs off the contactor is carried away in the effluent
+                        stream where it is then removed through gravity settling. The RBC units are
+                        usually contained in a covered structure, particularly in colder climates.
+
+                        An RBC can maintain a higher biological population than in a conventional
+                        activated sludge plant. As a result an RBC can be relatively small, and the effluent
+                        discharged from an RBC may have a BOD value of less than 20 mg/L. Flow
+                        balancing and management systems are advisable if high quality effluents and, in
+                        particular, if low ammoniacal nitrogen values are to be achieved routinely.
+
+                        Trickling Filters
+
+                        A trickling filter, shown in Fig. 6, consists of a permeable media made of a bed
+                        of rock, slag, or plastic over which wastewater is distributed and trickles through.
+                        Rock or slag beds can be up to 70 metres in diameter and 1 to 3 metres deep
+                        with rock size varying from 25 mm to 100 mm. Packed plastic filters are
+                        narrower and deeper, 4 to 12 m, more like towers.
+                                                       Chapter 14 • Wastewater Treatment           505
+
+
+This design also includes an open drain system that collects the filtrate as well as
+solids. This open drain system also serves as a source of air for the
+microorganisms on the filter. The treated wastewater and solids are piped to a
+settling tank where the solids are separated. A part of the liquid is then
+recirculated back to the trickling filter to dilute the incoming wastewater and
+keep the filter moist. It is essential that sufficient air be available for the
+successful operation of the trickling filter. Large ventilation ports are provided at
+the bottom of the filter to allow the entry of air from natural drafts.
+
+The organic material in the wastewater is absorbed by a population of
+microorganisms (fungi, algae and protozoa) attached to the media as a biological
+film or slime layer (approximately 0.1 to 0.2 mm thick). This film is formed, as
+the wastewater flows over the media, from microorganisms already in the liquid
+that gradually attach themselves to the rock, slag or plastic surface. The aerobic
+microorganism in the outer layer of the slime layer degrades the organic material.
+
+As the layer thickens with microbial growth, oxygen cannot penetrate to the
+media dace, and anaerobic organisms develop. As the biological film continues
+to grow, the microorganisms next to the surface lose their ability to cling to the
+media, and a portion of the slime layer falls off the filter. This is known as
+sloughing and is the main source of solids picked up by the underdrain system.
+                                                                                        FIGURE 6
+                                                                                        Trickling Filter
+506   B2 • Third Class • SI Units
+
+
+
+               Anaerobic Digesters
+               In the anaerobic process, activated sludge and primary sludge are combined in a
+               covered digester tank. The digesters have to be heated as the process occurs at
+               an optimal temperature around 37°C. The process takes about 25 days and can
+               be used in conjunction with other treatments for more complete destruction.
+               Naturally occurring anaerobic bacteria break down the organic contents of the
+               sludge into stable substances such as water, carbon dioxide and methane. The
+               digested sludge becomes less odorous, and most of the disease-causing
+               organisms are destroyed. The gas produced is rich in methane and can be used
+               as fuel gas to heat the process, and the excess can be used in internal combustion
+               engines to produce electrical power. Waste heat from the engines may be used in
+               a co-generation system.
+                                                      Chapter 14 • Wastewater Treatment   507
+
+
+
+
+OBJECTIVE 6
+Describe the control strategy for a wastewater treatment system.
+Define and explain the control of and sampling points for the main
+control parameters, including nutrients, BOD, COD, pH, and
+settleability.
+
+
+
+ CONTROL STRATEGY
+
+The control strategy for a specific plant is as diverse as the type of plants
+concerned. If the plant is operated at a steady-state condition, year in and year
+out, there is not likely to be much variation in the wastewater treatment
+requirements. If the plant experiences seasonal or high load operations, the
+wastewater reflects these changes. Topographical features of the plant may cause
+storm water or snow melt to enter the wastewater flow. This will change the ratio
+of organic to inorganic material in the flow stream and also dilute the flow.
+
+The view of the wastewater treatment plant is really a view of a “bug farm”. If
+the “bugs” are happy then the process is working properly. If the nutrient
+supply in the water suddenly falls off, then the bugs will starve. The ideal occurs
+when new microorganisms (as in activated sludge) are introduced to a fresh flow
+of nutrient rich wastewater. When the quantity of material in the wastewater is
+properly matched to the right quantity and type of microorganisms, and
+conditions are optimized, then the wastewater is properly cleaned up to meet or
+exceed the guidelines for the plant.
+
+
+ SAMPLE POINTS
+
+The usual point of sampling is at the end of a process to be sure that the desired
+conditions have been met. A single sample does not give a representation of the
+total condition of the process. Multiple samples drawn over a period of time
+give a better picture of conditions. The discharge from one part of the process is
+the same as the inlet to the next stage, so the only place that inlet samples are
+taken is at the headworks, or inlet, to the beginning of the wastewater plant. A
+wide variation in inlet conditions may necessitate a change in the operating
+strategy of the plant, while the abnormal condition continues.
+508   B2 • Third Class • SI Units
+
+
+
+               Nutrients
+
+               Domestic wastewater is usually high in the nutrients required for plant growth.
+               Phosphorus and nitrogen compounds are removed from the wastewater in a
+               process known as the biological phosphorus and nitrogen removal process
+               (BPNR). In the BPNR process, there are three different zones in which different
+               naturally occurring microorganisms perform their function. The three zones are:
+
+                       •   Anaerobic, which has no dissolved oxygen
+                       •   Anoxic, which has no dissolved oxygen but does have nitrite
+                       •   Aerobic, which has dissolved oxygen
+
+               In the anaerobic chamber, bacteria release stored phosphorus. As the bacteria
+               progress to the aerobic chamber they absorb more phosphorus than they release.
+               When these bacteria are sent to waste along with the activated sludge, they carry
+               off the excess phosphorus.
+
+               Nitrifying bacteria in the aerobic zone, through the nitrification process, convert
+               ammonia (NH3) to nitrite (NO2) and further to nitrate (NO3). Denitrifying
+               bacteria in the anoxic zone convert the nitrate (NO3) to nitrogen gas (N2). The
+               nitrogen gas then escapes into the atmosphere.
+
+               Oxygen Demand
+
+               The biochemical oxygen demand (BOD) water test is used to determine how
+               much oxygen aerobic microorganisms that have been placed in the water to
+               decompose organic matter are using. The chemical oxygen demand (COD) is
+               the amount of oxygen required to degrade the organic compounds of
+               wastewater. The larger the COD value of wastewater, the more oxygen the
+               discharges demand from water bodies. Samples of BOD and COD give a good
+               representation of the effectiveness of the treatment process. If a high oxygen
+               demand exists in a sample then there is still material in that sample that has not
+               been converted to more stable substances.
+
+               In the BOD test, a measured amount of wastewater sample is placed in a bottle
+               that is half-filled with buffered, nutrient enriched water. The top of the bottle
+               contains air. A mercury manometer is attached to the bottle and the process is
+               sealed. The bottle is incubated and stirred for 5 days. As the bacteria consume
+               the organic material in the wastewater, oxygen from the air above the sample is
+               removed, causing a reduction in pressure. A chemical contained in the bottle cap
+               removes carbon dioxide, generated by the bacteria, and the pressure drop reflects
+               the amount of oxygen consumed. The reduction of pressure in the bottle causes
+               the mercury in the manometer to rise to produce the reading. The manometer is
+               calibrated to read mg/L of BOD.
+                                                        Chapter 14 • Wastewater Treatment   509
+
+
+
+pH Control
+
+Varying conditions and temperatures in each of the stages of treatment may
+cause a change in the pH level. The different reactions in each stage may require
+a change of pH for optimum process conditions. If, however, the flow becomes
+too acidic or too alkaline, it must be adjusted. If a sample showed that the pH
+had dropped too low (become too acidic), the addition of an alkaline solution
+such as sodium hydroxide would bring the flow back within parameters.
+Likewise, if the process became too alkaline, the addition of an acid would be
+necessary.
+
+Settle Ability
+
+Samples are drawn from the clarifier to determine if the sludge is separating
+properly from the flow stream. A sample is drawn and placed in a 1000 mL
+graduated cylinder and left to stand. At the end of 30 minutes, the sample is
+examined to determine if the sludge is settling with a clean defining line between
+sludge and clear water. The level of sludge in the cylinder also indicates the
+quantity of sludge settling out. If there is not an acceptable level of settling, then
+the process must be adjusted, either in aeration for a given time period, or in the
+food to microorganism ratio (which is adjusted by activated sludge return).
+

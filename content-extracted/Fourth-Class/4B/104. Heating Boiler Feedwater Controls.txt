@@ -1,0 +1,413 @@
+                                                                          4th Class • Part B2
+
+                                                     CHAPTER 104
+
+                                                    Heating Boiler
+                                                Feedwater Controls
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the various feedwater control methods and devices used on low-pressure steam
+    boilers.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the operation of a feedwater float switch operating a valve and a pump.
+
+    2. Describe how condensate is collected and returned to the boiler.
+
+    3. Explain the purpose and function of heating boiler feedwater and condensate piping
+       connections.
+
+
+
+
+                                                                                                3
+                                                Unit 23 • Chapter 104 • Heating Boiler Feedwater Controls
+4
+
+
+    INTRODUCTION
+    In low-pressure steam boilers, there are several ways feedwater flow is controlled to the boiler and many
+    ways condensate is collected and returned to the boiler. This chapter will cover some of the common meth-
+    ods of feedwater control in use today.
+
+
+
+
+                                            Fourth Class • Part B2
+Unit 23 • Chapter 104 • Heating Boiler Feedwater Controls                                                         5
+
+
+
+  O BJECTIVE 1
+    Describe the operation of a feedwater float switch operating a valve and a pump.
+
+
+
+
+L OW -W ATER F UEL C UT -O FF WITH C OMBINED F UNCTIONS
+Combination Low-Water Fuel Cut-Off and Feedwater Supply Switch
+The feedwater supply to most steam heating boilers is usually controlled by a float switch, the float following
+the fluctuations of the boiler water level. Rather than using a separate float and housing, the feedwater con-
+trol switch is commonly operated by a low-water fuel cut-oﬀ float. This arrangement is shown in Figure 1.
+
+Figure 1          Basic Diagram of a Float Operated Low-Water Fuel Cut-Off
+
+
+
+
+The three-wire (double-pole) switch, shown in Figure 2 (b), is used as a cut-oﬀ switch for the fuel valve and
+as an alarm switch. The two-wire (single-pole) switch, Figure 2 (a), controls the operation of either the feed-
+water pump or the feedwater control valve.
+
+Figure 2          Single and Double-Pole Mercury Switches
+
+
+
+
+           Single-Pole                                                 Double-Pole
+               (a)                                                         (b)
+
+Note:   Mercury switches are hazardous material and must be disposed of properly.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                   Unit 23 • Chapter 104 • Heating Boiler Feedwater Controls
+6
+
+    Figure 3 shows how a combined low-water fuel cut-oﬀ and feedwater control switch controls the water level
+    in a steam boiler.
+
+    Figure 3          Control of Water Levels
+                      in a Steam Boiler
+
+
+
+
+    At level A, the highest operating level of the water in the boiler, the feedwater supply switch opens, stopping
+    the power supply to either feedwater pump or control valve, thus stopping feedwater supply to the boiler.
+    When the water level drops to level B, the control switch closes again and feedwater supply resumes.
+    Should the pump fail to start or the water supply be insuﬃcient to maintain the level, the water level in the
+    boiler would continue to drop. When it reaches level C, the fuel cut-oﬀ switch opens and cuts oﬀ the power
+    to the fuel valve. At the same time, the alarm circuit is energized.
+    The boiler cannot be started again unless the water is raised above level C, the operating level of the fuel
+    cut-oﬀ switch.
+    The fuel cut-oﬀ switch should open when the level in the glass (level C) shows at least 20 mm (3/4”) of water.
+    Levels B and A, the cut-in and cut-out levels of the feedwater control switch, may vary depending on type
+    and size of boiler used.
+    A basic sketch of a small steam boiler plant is shown in Figure 4. The boiler supplies steam to the various
+    parts of the heating system, where the steam gives up its heat in the radiators and convectors and then
+    condenses. The resulting condensate returns from the heating system to the boiler room through the con-
+    densate return main and collects in the condensate receiver, from which it is pumped into the boiler by the
+    boiler feed pump. The diagram shows the combination low-water fuel cut-oﬀ and pump control mounted
+    at the right side of the boiler. The boiler is also equipped with a dedicated second low-water cut-oﬀ device,
+    required by code.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 23 • Chapter 104 • Heating Boiler Feedwater Controls                                                    7
+
+
+Figure 4         Basic Steam Plant
+
+
+
+
+Combination Low-Water Fuel Cut-off and Feeder Valve
+Float operated low-water fuel cut-oﬀs are often combined with a valve assembly that is used to control the
+flow of feedwater to the boiler. A cut-away view of this combination cut-oﬀ is shown in Figure 5.
+Since control of the feedwater supply is now the primary function of the cut-oﬀ device, a second cut-oﬀ is
+again required by code.
+
+Figure 5         Float style Low Water Fuel Cut-off on a Hot Water Boiler
+
+
+
+
+                                         Fourth Class • Part B2
+                                                   Unit 23 • Chapter 104 • Heating Boiler Feedwater Controls
+8
+
+
+    Low-Water Fuel Cut-Off Controlling Secondary Supply of Feedwater
+    When a heating plant contains only a single boiler and the low-water cut-oﬀ stops the firing of this boiler due
+    to a low water condition, the heating system will soon stop the supply of heat to the building. A boiler shut-
+    down could result in damaging freeze-ups during cold weather if the water level is not restored and opera-
+    tion resumed within a short time. This condition is particularly true in buildings that are not occupied during
+    nights or week-ends, where a boiler shut down may go unnoticed for a long time. For this reason, many heat-
+    ing boilers are equipped with a second source of water supply (usually city water) that starts feeding water
+    into the boiler when the normal source of supply is either insuﬃcient or fails altogether.
+    This second source of supply is controlled by the low-water fuel cut-oﬀ device in one of the following ways:
+
+    Electric Feeder Valve
+    Besides the cut-oﬀ switch in the power supply to the burner, the low-water fuel cut-oﬀ device is also equipped
+    with a second switch which controls the power supply to an electric valve in the city water supply line. When
+    the water level in the boiler drops well below normal, but before the level is reached at which the cut-oﬀ
+    switch opens the burner circuit, the float closes the second switch, energizing the electric valve, which then
+    opens to allow the flow of city water into the boiler. This arrangement is illustrated in Figure 6.
+    After the water level is raised, the switch breaks the circuit and the valve is closed again. Should the supply
+    of make-up water fail or be insuﬃcient, the low-water cut-oﬀ will stop the burner before the level drops to a
+    dangerous point. A second low-water cut-oﬀ device would also be required on this boiler.
+    Figure 6          Low Water Cut-off Operating Electric Valve in Secondary Feedwater Supply
+
+
+
+
+    Float Operated Mechanical Feeder Valve
+    In Figure 7, the float of the low-water fuel cut-oﬀ operates a feeder valve which controls the city water
+    supply.
+    When the water level drops below the normal operating level, the float will open up the feeder valve by
+    means of a lever system allowing the auxiliary water supply to enter the boiler. As the water level rises, the
+    float will close oﬀ the feeder valve again.
+    If the auxiliary supply is not able to maintain a safe water level in the boiler and the level continues to drop,
+    the low-water cut-oﬀ switch will break the circuit to the fuel valve.
+    Note that the auxiliary water supply should not open until the water level has dropped well below the cut-in
+    level of the feedwater pump which allows for ample space for fluctuations in water level without the necessi-
+    ty of feeding any make-up water. The feeder valve should act merely as a stand-by for low water conditions.
+
+
+
+
+                                               Fourth Class • Part B2
+Unit 23 • Chapter 104 • Heating Boiler Feedwater Controls                              9
+
+
+Figure 7        Feeder Valve on Secondary Water Supply Operated by Low Water Cut-off
+
+
+
+
+                                      Fourth Class • Part B2
+                                                    Unit 23 • Chapter 104 • Heating Boiler Feedwater Controls
+10
+
+
+
+       O BJECTIVE 2
+         Describe how condensate is collected and returned to the boiler.
+
+
+
+
+     FEEDWATER SUPPLY
+     In a steam heating system, consisting of various pieces of heat exchange equipment (radiators, convectors
+     and unit heaters) connected by supply and return piping, the steam gives up its heat and condenses back
+     to water, forming what is commonly called steam condensate, which is then returned to a boiler to be con-
+     verted to steam.
+     In this chapter, whenever mention is made of feedwater supplied to a low-pressure steam heating boiler, it
+     should be understood that most, if not all, of the feedwater is actually steam condensate returned from the
+     heating system. Feedwater can be supplied to the boiler using the following methods:
+          • Gravity feed with Hartford loop
+          • Pump
+
+     Gravity Feed with Hartford Loop
+     In older small steam heating systems, the condensate from the various parts of the heating system is piped to
+     a common condensate return line, or return main, which feeds the condensate directly back into the boiler
+     by gravity.
+     The condensate is fed into the boiler through a return commonly called a Hartford loop, (Figure 8.) If the con-
+     densate return line is directly connected to the feed connection in the lower part of the boiler, the possibility
+     exists that the steam pressure would force the boiler water back into the return line should the check valve
+     fail to close; potentially causing the water level in the boiler to drop below the safe minimum level.
+     The Hartford loop prevents this happening. The return line is connected to the loop at the height of the low-
+     est safe water level. Where the heights of the water in the boiler and in the loop will be equal, and the steam
+     pressure above the water in boiler and loop will be the same. Since water height and steam pressure in both
+     boiler and loop are balanced, no water can be forced out of the boiler; ensuring suﬃcient water will cover
+     the heating surfaces to prevent overheating.
+
+     Figure 8          Hartford or Return Loop
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 23 • Chapter 104 • Heating Boiler Feedwater Controls                                                         11
+
+
+Feedwater Supply by Pump
+In larger systems, all the condensate is returned to a common condensate receiver or tank from which it is
+returned to the boiler by a boiler feedwater pump.
+In a well balanced system, the amount of condensate returning from the heating system is equal to the
+amount of steam leaving the boiler. Therefore, the water level in the boiler can be kept fairly constant. For
+this system, a simple feedwater supply arrangement, as shown in Figure 9, will work reasonably well. The
+condensate or boiler feedwater pump is controlled by a float-operated switch mounted on the receiver. The
+boiler is equipped with a combination feeder valve and low-water cut-oﬀ to maintain a safe minimum water
+level in case of a failure of the boiler feed pump, or to shut oﬀ the burner should the level drop below safe
+limits.
+
+Figure 9          Feedwater Control by Float Switch in Condensate Tank
+
+
+
+
+The system in Figure 9 is not suitable for systems where the condensate return is irregular. Heating systems
+with long horizontal condensate return lines, such as those found in large shopping centres and warehouses,
+or systems with irregular steam consumption which have a tendency to accumulate large amounts of con-
+densate since the steam supply is faster than the condensate return. This accumulation would cause a low
+water level in the boiler, causing the feeder valve to open up and allow extra water to flow into the boiler to
+make up for the condensate hung up in the system. When the condensate returns to the receiver, the float
+switch will attempt to maintain a steady level by pumping it back into the boiler, causing the water level in
+the boiler to become excessively high.
+It should be noted that the boiler in Figure 9 is fitted with a Hartford loop, which is also used on boilers
+equipped with non-positive displacement feed-pumps (such as a centrifugal pump) as failure of the check
+valve in the feed line could allow the steam pressure to force the boiler water back into the tank via the
+pump, creating a low water condition in the boiler.
+Figure 10 shows a feedwater system commonly used to maintain a steady boiler water level in spite of an ir-
+regular condensate return. The boiler is equipped with a combination pump control and low-water cut-oﬀ.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                    Unit 23 • Chapter 104 • Heating Boiler Feedwater Controls
+12
+
+
+     Figure 10         Feedwater Control by Float Switch on Boiler
+
+
+
+
+     The float will follow the water level in the boiler and start and stop the feedwater pump as required to assure
+     a steady water level within close limits. Fluctuations in the condensate return will only aﬀect the level in the
+     condensate receiver. A make-up feeder is installed on the receiver to ensure that suﬃcient water is available
+     at all times to maintain the boiler water level and prevent the pump from running dry.
+     Although this system is quite reliable, there is still the possibility of developing a low water condition in the
+     boiler due to failure of the pump or its power supply resulting in a shut-down by the low-water cut-oﬀ. This
+     situation can be prevented by installation of a secondary means of water supply controlled by a float-operat-
+     ed (or electrically controlled feeder) valve as discussed earlier in this chapter.
+     In multiple boiler heating plants, the control of the water level in each boiler is independent from the other
+     boilers, but the feedwater is usually supplied through a common feed line by a single pump (Figure 11).
+     When one of the boilers requires water, its float operated control switch closes, energizing the motorized
+     valve in the feedwater branch line to the boiler. As soon as this valve reaches the open position, it closes an
+     attached pump starting switch; the condensate starts flowing from the receiver to the boiler. When the wa-
+     ter in the boiler reaches its maximum level, the pump control switch opens the circuit, the motorized valve
+     closes and the pump stops.
+
+     Figure 11         Multiple Boiler System with Feedpump and Motorized Valves
+
+
+
+
+     If any of the other boilers requires feedwater while the pump is already feeding into one boiler, its pump
+     control switch will energize the motorized feedwater valve on that boiler and the pump will then supply both
+     boilers. Since the second motorized valve also closes an attached pump starting switch, it will be the valve
+     closing last that will shut the feedwater pump down.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 23 • Chapter 104 • Heating Boiler Feedwater Controls                                                            13
+
+
+
+  O BJECTIVE 3
+    Explain the purpose and function of heating boiler feedwater and condensate
+    piping connections.
+
+
+
+FEEDWATER CONNECTIONS
+Condensate Receiver Tank Level Controllers
+An important requirement of a well-designed boiler feedwater system is a condensate receiver of adequate
+size, together with a reliable method of make-up water supply to the receiver. An undersized receiver may
+cause loss of condensate, while an unreliable make-up feeder could result in boiler shut-downs due to low
+water conditions if the boilers are not equipped with feeder valves.
+As a general rule, the size of the receiver should be suﬃcient to hold a volume of condensate equivalent to
+the water evaporated by the boiler in a twenty to thirty minute period at normal load. A smaller size receiver
+may be used when the condensate returns easily, as in heating systems used in high-rise buildings. In systems
+extended over a large area (factories and warehouses), condensate return will be lengthy and a larger size
+tank should be used.
+The make-up valve should have suﬃcient capacity to supply the water required at the normal firing rate of
+the boiler. If one of smaller capacity is used, the valve is commonly installed in the upper part of the receiver,
+leaving a larger volume available for accumulation of condensate. Enough water will be stored in the receiver
+to supply the feed to the pump during its operating cycle.
+Two arrangements of make-up water feeders and controls are shown in Figures 12 and 13. The float mecha-
+nism of the feeder, shown in Figure 12, is mounted directly in the tank. The disadvantage of this arrangement
+is that the water level in a condensate receiver can be subjected to violent fluctuations due to the return of
+the condensate in slugs which will aﬀect the float control and cause very unsteady valve operation.
+
+Figure 12          Receiver with Internal Float Makeup Valve
+
+
+
+
+An externally mounted float controlled feeder valve is preferred on most installations (Figure 13). The float
+chamber is attached to the receiver by equalizing lines which dampen the level fluctuations in the chamber,
+resulting in a smooth flow of make-up water.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                   Unit 23 • Chapter 104 • Heating Boiler Feedwater Controls
+14
+
+
+     Figure 13             Receiver with External Float Makeup Valve
+
+
+
+
+     A large capacity receiver, such as one serving a multiple boiler plant, requires a higher volume of make-up
+     water and thus a larger size feeder valve. The float controlled feeder valve, as used in Figure 13, serves then
+     as a pilot valve actuating a high capacity diaphragm valve in a make-up water line as shown in Figure 14.
+
+     Figure 14             Receiver with Float-Controlled Hydraulically Operated Makeup
+                           Valve
+
+
+
+
+     City water is supplied on top of the diaphragm of the make-up valve and to the float controlled valve through
+     a small diameter control line which has a needle valve to control the water flow. When the level in the re-
+     ceiver is normal and no make-up is required, the float control valve is closed. The full pressure of the city
+     water will act on the diaphragm of the make-up valve, keeping it closed. When the level drops slightly below
+     normal, the float control valve will open slightly, bleeding some of the water out of the control line. With a
+     restricted flow of water through the needle valve, the bleed-oﬀ will cause the pressure in the control line
+     to drop which reduces the force on the diaphragm and allows spring pressure to open the make-up valve
+     slightly.
+     The lower the level in the receiver drops below normal, the more water the control valve will bleed out of
+     the control line and the lower the pressure in this line will drop which, in turn, allows the make-up valve to
+     open more.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 23 • Chapter 104 • Heating Boiler Feedwater Controls                                                       15
+
+
+Figure 15 shows an electric float control actuating a motorized valve in the make-up water line to the re-
+ceiver. This control is modulating; it opens up the make-up valve in proportion to the drop in water level in
+the receiver.
+Figure 15          Receiver with Float-Controlled Electrically Operated Makeup Valve
+
+
+
+
+Some condensate receivers are equipped with a low-water cut-oﬀ switch. Should the level in the receiver
+drop so low that the pump could lose suction, the switch will cut oﬀ the power supply to the motor, prevent-
+ing damage to the pump.
+
+
+IMPURITY PROBLEMS IN CONDENSATE
+Oxygen and carbon dioxide can both be present in condensate. The oxygen will not cause problems until it
+reaches the high temperature boiler where it produces a corrosion phenomenon called pitting. The carbon
+dioxide however will cause a low temperature corrosion phenomenon called grooving in the condensate
+return lines due to the formation of carbonic acid.
+Corrosion caused by carbon dioxide can be prevented by using filming amines which will coat the metal to
+prevent the attack of the acid or by neutralizing amines which will neutralize the acid.
+Corrosion caused by oxygen is either treated in the boiler or in a deaerator.
+
+
+
+
+                                          Fourth Class • Part B2
+

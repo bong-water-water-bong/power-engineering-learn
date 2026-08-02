@@ -1,0 +1,493 @@
+                                                                            4th Class • Part B1
+
+                                                           CHAPTER 72
+
+
+                         Internal Combustion Engines
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the application, construction, and operation of internal combustion engines.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Discuss the fuels used in internal combustion engines.
+
+    2. Describe the working cycles of the 4-stroke and 2-stroke spark ignition engines.
+
+    3. Describe the working cycle of the 4-stroke compression ignition (i.e., diesel) cycle.
+
+    4. Describe the construction of basic spark and compression cycle engines.
+
+    5. Explain the basic operating considerations for diesel engines.
+
+
+
+
+                                                                                                  77
+                                                           Unit 16 • Chapter 72 • Internal Combustion Engines
+78
+
+
+     INTRODUCTION
+     The Power Engineer of today frequently comes into contact with internal combustion engines in the course
+     of a workday. They are employed as small standby or emergency generating units in many power plants or as
+     the driving unit for an item of auxiliary equipment, such as a fire pump.
+     The term “internal combustion engine” is applied to all engines in which the burning of the fuel takes place
+     within the engine cylinder. Compare this concept with the steam engine, where work is done by steam in the
+     engine cylinder, but the transfer of the chemical energy in the fuel into useful heat in the steam takes place
+     in the boiler.
+     To describe an internal combustion engine type, it is necessary to specify the fuel used and the working
+     cycle. In addition, for each type of fuel and cycle there are diﬀerent possibilities for the method of ignition,
+     the method of fuel delivery to the cylinder and the way in which the output of the engine is governed. Fur-
+     thermore, a particular engine will be quoted on its number and arrangement of working cylinders and brake
+     power.
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 16 • Chapter 72 • Internal Combustion Engines                                                                79
+
+
+
+  O BJECTIVE 1
+    Discuss the fuels used in internal combustion engines.
+
+
+
+
+FUEL USED
+The most commonly used fuels in internal combustion engines are natural gas, gasoline, light oil fuels and
+heavy oil fuels. Propane is slowly gaining acceptance as a fuel for internal combustion engines, but mainly for
+vehicles rather than stationary power generation.
+
+Natural Gas
+Natural gas is generally considered an environmentally “clean” alternative to other fuels. Compressed meth-
+ane extracted from natural gas is stored, usually in cylinders, for use in mobile engines. Stationary engines
+burning this fuel are commonly in use where natural gas is readily accessible and can be piped in, particularly
+as the drive units for gas compression machinery. These engines can work on a two or four-stroke cycle with
+ignition supplied by a hot ignition tube or electric spark. Governing is by throttling of the fuel.
+
+Gasoline
+Gasoline is a liquid consisting primarily of hydrocarbons, but it is enhanced with benzene or iso-octanes to
+increase the octane rating, a measure of the fuel’s resistance to premature detonation which causes engine
+knock. The gasoline engine is a high speed type working on either a two- or four-stroke cycle. Ignition is by
+spark. The fuel is in liquid form and is vapourized by being drawn through fine jets by the powerful suction of
+the engine during the intake stroke. This process of vapourization is known as carburetion. Governing takes
+place by throttling the resulting air/fuel mixture. Most modern engines now use direct fuel injection into the
+intake manifold.
+
+Light Oil Fuel
+Engines using light oils, such as kerosene, are not as extensively used as the gasoline engine. The cycle used
+may be two-stroke or four-stroke. The fuel is sprayed into a vapourizer heated by the exhaust gases and then
+drawn into the cylinder together with air. Governing is by throttling of this air/fuel mixture. Most modern
+engines now use direct fuel injection into the intake manifold.
+
+Heavy Oil Fuel
+Heavy oil refers to fuel oils with a higher viscosity and specific gravity and are used in an important type of
+high compression engine which it may be low speed, or high speed, two-stroke or four-stroke cycle. Com-
+pression is carried out on a charge of air and then fuel is injected, in atomized liquid form, near the end of
+the compression stroke. Ignition of the fuel occurs by virtue of the high temperature developed during the
+compression of the air, hence the name “compression ignition engine”. Governing is carried out by varying
+the fuel quantity injected at each stroke; reduced fuel quantity gives reduced engine output.
+Note that since the air quantity drawn in remains the same, the air/fuel mixture changes with each load
+setting. This is quite diﬀerent from the gasoline engine where the governing is by quantity of mixture.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                          Unit 16 • Chapter 72 • Internal Combustion Engines
+80
+
+
+
+       O BJECTIVE 2
+         Describe the working cycles of the 4-stroke and 2-stroke spark ignition engines.
+
+
+
+
+     WORKING CYCLE
+     Internal combustion engines can be grouped according to the number of strokes that constitute a working
+     cycle. Working cycles for internal combustion engines include two-stroke and four-stroke cycle spark ignition
+     as well as two-stroke and four-stroke cycle compression ignition.
+
+     Four-Stroke Spark Ignition Cycle
+     The four-cycle engine, more properly called the “four-stroke cycle” engine, was developed earlier than the
+     two-cycle engine. One “stroke” is taken as meaning a complete movement of the piston in one direction,
+     corresponding to one-half revolution of the crankshaft. Each cylinder is fitted with two or more “poppet”
+     valves, intake and exhaust, which are kept closed by springs and opened at a precise moment by cams on a
+     camshaft which is geared to the crankshaft.
+     Referring to Figure 1, it will be seen that the four-cycle engine requires four strokes or two complete
+     crankshaft revolutions to produce one power stroke.
+
+     Figure 1          Four-Stroke Cycle Gasoline Engine Operating Principle
+
+
+
+
+         (a) Intake Stroke: The inlet valve is open while the piston moves down, drawing a mixture of gasoline
+             and air from the carburetor into the cylinder.
+         (b) Compression Stroke: The inlet valve is closed and the piston moves upward, compressing the mix-
+             ture in the combustion chamber. Near the upper end of this stroke, the spark plug is timed to ignite
+             the mixture.
+         (c) Power Stroke: The mixture burns, generating a high pressure which forces the piston downward.
+             This downward motion forces the crankshaft to turn and produces useful power. Near the end of this
+             stroke, the exhaust valve opens to begin the removal of burned gases from the cylinder.
+         (d) Exhaust Stroke: The exhaust valve remains open while the piston moves upward and pushes out
+             most of the remaining burned gases in preparation for the next intake stroke.
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 16 • Chapter 72 • Internal Combustion Engines                                                              81
+
+
+Using the example of a four cylinder engine, each piston is connected to the same crankshaft and all four of
+these strokes are happening, at the same time, in diﬀerent cylinders. Therefore, one of the four pistons is
+always on a power stroke turning the crankshaft.
+The four-cycle engine is usually lubricated by oil in its crankcase which is either pumped under pressure
+to the bearing surfaces or is splashed onto them by rotation of the crank webs. The piston rings limit the
+amount of oil entering the combustion chamber and keep the carbon deposits to a minimum.
+The four-cycle engine gives good fuel economy, good control at all speeds and high torque at low speeds;
+though, it is more mechanically complicated and heavier than a two-stroke engine of the same power rat-
+ing.
+
+Two-Stroke Spark Ignition Cycle
+The two-stroke cycle engine is noted for its simplicity. As can be seen in Figure 2, this engine functions by
+utilizing three openings, or “ports” in its cylinder wall which are covered or uncovered by the piston. Thus,
+there are no valves of the ordinary type and no camshaft.
+Since the intake and exhaust functions are performed simultaneously during only a part of one stroke, the
+two-cycle engine gives a power stroke every crankshaft revolution.
+As shown in Figure 2 (a), the upward stroke of piston F compresses a mixture of gasoline vapour and air into
+the combustion chamber D. The same piston stroke also creates a partial vacuum in crankcase B which draws
+in the next mixture charge from the carburetor through port A. Near the upper end of the stroke, spark plug
+G is timed to ignite the compressed mixture.
+In Figure 2 (b), the pressure in the cylinder resulting from fuel combustion forces piston F downward on its
+power stroke, closing intake port A, and compressing the new mixture charge in the crankcase B. Near the
+lower end of this stroke, the piston uncovers exhaust port E which releases cylinder pressure and discharges
+most of the burned gases.
+Figure 2           Two-Stroke Cycle Engine Operating Principle
+
+
+
+
+Further piston movement then uncovers the transfer port C which allows the compressed new mixture in the
+crankcase to flow upward into the combustion chamber where it assists in pushing the exhaust gases through
+the exhaust port E. The head of the piston is usually shaped to direct the flow of new mixture upward to get
+the maximum displacement of exhaust gas with minimum loss of new mixture out of the exhaust port.
+The two-cycle engine is lubricated by thoroughly mixing a measured quantity of special lubricating oil with
+the gasoline in the tank. When this gasoline/oil mixture passes through the carburetor, the gasoline is va-
+pourized. The oil is carried through as an oil fog and lubricates all parts of the engine during its passage.
+Theoretically, the two-stroke engine should produce twice as much power as a four-stroke of the same
+size and speed, but it does not because of its less eﬃcient cylinder scavenging. Two-cycle engines find
+application where maximum power with minimum size and mass are required; they will operate best at high
+engine speeds.
+
+
+
+
+                                          Fourth Class • Part B1
+                                                           Unit 16 • Chapter 72 • Internal Combustion Engines
+82
+
+
+
+       O BJECTIVE 3
+         Describe the working cycle of the 4-stroke compression ignition (i.e., diesel) cycle.
+
+
+
+     Almost identical diagrams could be drawn to illustrate the operation of diesel engines (compression
+     ignition); both two- and four-stroke cycles can be used. The major diﬀerences are that the fuel is injected at
+     high pressure directly into the engine cylinder in liquid form, though finely atomized, and that ignition takes
+     place without the aid of a spark.
+
+     Four-Stroke Compression Ignition Cycle
+     The four strokes in sequence are suction, compression, power and exhaust. Here Figure 4 shows diagram-
+     matically the operation of a four-stroke cycle diesel. It is almost self-explanatory.
+     Figure 3          The Four-Stroke Cycle Compression Ignition Engine
+
+
+
+
+         a) Suction Stroke
+             On the suction stroke, the inlet valve is opened just before the piston reaches the top dead centre
+             position, and the exhaust valve closes just after the piston reaches top dead centre. These actions
+             allow a charge of air to be drawn into the cylinder through the inlet valve as the piston descends.
+         b) Compression Stroke
+             After the piston has passed the bottom dead centre position, the air inlet valve is closed and
+             compression begins as the piston rises. Shortly before top dead centre, fuel injection begins.
+             Meanwhile, compression of the air will have raised its temperature to between 540 and 650°C, and
+             its pressure in the range 2800 to 4200kPa. Under these temperature and pressure conditions, the
+             fuel will ignite almost as soon as it enters the cylinder and mixes with the hot air. There is a momen-
+             tary increase of temperature and pressure as the fuel burns and the power stroke commences.
+         c) Power Stroke
+             The hot gases of combustion expand and force the piston downwards. Before it reaches bottom
+             dead centre, the burning gases have expended their energy and the exhaust valve is opened to allow
+             them to escape from the cylinder.
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 16 • Chapter 72 • Internal Combustion Engines                                                                   83
+
+
+    d) Exhaust Stroke
+        As the piston again ascends in the cylinder, the remaining exhaust gases are forced out through the
+        open exhaust valve. Just before the piston reaches the top dead centre position, the inlet valve is
+        opened and the whole cycle of events is repeated.
+
+Two-Stroke Compression Ignition Cycle
+Figures 4 and 5 show two types of two-stroke cycle diesel engines. One diﬃculty experienced in two-stroke
+engines is in achieving a complete clearing of the exhaust gases from the cylinder after the completion of one
+working cycle and before the beginning of the next.
+The removal of exhaust gases is called “scavenging”. In order to get a more complete clearance of the
+cylinder, it is common, in the larger engine sizes, to provide inlet air by forced induction since the engine does
+not have an induction stroke and cannot draw the necessary air in by itself. The most common methods of
+air induction are superchargers and turbochargers.
+Figure 4 shows cylinder scavenging being carried out across the cylinder much as was done in Figures 2
+(A & B), the two-stroke gasoline engine.
+Figure 4          Cylinder Scavenging                 Figure 5           Uniflow Form of the Two-Stroke Cycle
+
+
+
+
+         (a)                        (b)
+                                                                   (a)                        (b)
+
+Figure 5 shows an alternative method with the air inlet in the same position, but the exhaust being carried
+through the exhaust valve in the cylinder head, giving a “Uniflow” type of action. In other words, the flow of
+scavenge air and exhaust gas is unidirectional.
+Note:   with this latter arrangement, we have a two-stroke engine with valves.
+
+
+
+
+                                            Fourth Class • Part B1
+                                                          Unit 16 • Chapter 72 • Internal Combustion Engines
+84
+
+
+
+       O BJECTIVE 4
+         Describe the construction of basic spark and compression cycle engines.
+
+
+
+
+     BASIC ENGINE CONSTRUCTION
+     Spark Ignition Engine
+     Figure 6 shows a four-stroke gasoline engine in diagrammatic form. This engine operates with spark ignition;
+     thus, it has a carburetor to vapourize the fuel. The major parts are indicated and named. Only one cylinder is
+     shown, though the engine may comprise four, six, eight or even twelve cylinders.
+     Figure 6          Schematic Diagram of Four-Stroke Cycle Gasoline Engine
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 16 • Chapter 72 • Internal Combustion Engines                                                                 85
+
+
+Four-Cycle Diesel Engine
+Figure 7 shows the basic construction of a four-cycle diesel engine. Diesel engines use compression ignition,
+and so have no carburetor. Fuel, delivered to the cylinder via a pump and injector nozzle, mixes with air in
+the cylinder. The frame and bedplate will be of either cast or welded construction depending upon engine
+size. The frame carries the cylinder liners. Note that the illustration shows only one cylinder because it is an
+end view, but in fact, there may be four, six, eight, twelve or sixteen cylinders.
+
+Figure 7          Parts of Four-Cycle Diesel Engine
+
+
+
+
+The cylinder head closes one end of the cylinder and the moving piston closes the other. Figure 7 shows the
+piston approaching top dead centre with both inlet and exhaust valves closed and fuel being injected into
+the cylinder through the fuel nozzle.
+The cylinder head holds the fuel nozzles, the valves and their operating rockers and is cast with passages for
+connection to inlet and exhaust manifolds. Both cylinder and head have water jackets through which cooling
+water is circulated.
+The moving parts, pistons, connecting rods, crank pins, crankshaft and main bearings, are essentially similar
+to those of a steam engine. The camshaft is driven by gears, or a chain, from the crankshaft and operates
+the valve push rods by forcing them to ride up over the lobes, or peaks, on the cams. Each individual push
+rod is operated by its own respective cam. The push rods in turn operate rocker arms and so transmit their
+movement to the valves. The fuel pump supplies high pressure fuel to the nozzle and is driven from the
+camshaft in this case.
+Note that the spark plug, high tension coil and distributor of the spark ignition engine are absent from
+Figure 7.
+The cylinder head, liner and piston top form the combustion space into which a charge of air is compressed
+to high pressure and temperature. Fuel oil is then introduced using a fuel pump and injector at a higher pres-
+sure to cause the oil to break into a finely atomized spray. The high pressure, as a result of the high compres-
+sion ratio (as high as 25:1) and the resulting temperature of compression, produce spontaneous combustion
+when contact with the fuel is made. The resulting combustion of the air and fuel mixture in the cylinder
+provides the driving force for the engine.
+The arrangement shown can be said to be typical of four-stroke diesel engines. Individual engines will diﬀer
+in details, but the general principle is standard.
+
+                                           Fourth Class • Part B1
+                                                            Unit 16 • Chapter 72 • Internal Combustion Engines
+86
+
+
+
+       O BJECTIVE 5
+         Explain the basic operating considerations for diesel engines.
+
+
+
+
+     DIESEL ENGINE OPERATION
+     The following are some operating notes for diesel engines. These notes must be considered as general
+     remarks only; where manufacturer’s instructions are available, they must be strictly adhered to.
+
+     Starting
+     The majority of stationary industrial type diesel engines are started by the use of compressed air; although,
+     some of the smaller ones may have electric starter motors or even be hand-cranked. In any case, the object
+     is to turn the engine crankshaft and so produce in the air charge a temperature capable of igniting the fuel
+     when it is injected into the cylinder.
+     Starting by compressed air takes one of two forms: the air might be directed to an air motor to carry out
+     cranking, or it might be led through a distributing device to one or more of the main power cylinders of the
+     diesel engine.
+     In the latter arrangement, the air distributing device is operated by the camshaft and serves to direct high
+     pressure air, usually about 2100 kPa, to each cylinder in turn on its power stroke through air-starting valves
+     fitted in the cylinder heads. The air thus admitted drives the pistons in a similar manner to that of steam
+     driving a steam engine.
+     Before starting up, special care should be taken to see that the fuel injection pump is primed to deliver fuel
+     oil to the cylinders with the first revolution of the engine.
+     Precautions should also be taken to see that all valves work freely in their guides. If the valve stems should
+     appear sticky, a little clean kerosene applied with a brush will usually free them.
+     All lubricators, mechanical and otherwise, should be filled, the feeds opened and the pumps primed to
+     ensure prompt delivery of lubricating oil to all the moving parts. In circulation systems, the level of oil in the
+     main reservoir should be checked and where auxiliary pumps are employed, they must be put into operation
+     before starting the engine. Some engines have hand operated lubricating pumps fitted to the engine
+     circulation system so that oil can be manually fed to the moving parts before the engine actually starts up. In
+     such cases, these pumps must be used.
+     The starting air is now applied via the starting air control valve through the distributor to those cylinders
+     fitted with starting air valves as mentioned earlier. After the engine has commenced turning on compressed
+     air, the fuel is injected into the cylinders by the fuel injection pump. The starting air is then shut oﬀ and the
+     engine operates by burning fuel in all cylinders. Both two-stroke and four-stroke engines may be started in this
+     manner.
+
+     System Checks
+     During the operation of a diesel engine, temperatures and pressures of the lubricating oil and the cool-
+     ing water as well as the engine exhaust temperatures must be monitored and prevented from exceeding
+     manufacturers’ specifications.
+     One of the problems that can occur is the pistons, cylinder walls, fuel injectors and exhaust valves can be-
+     come coated with deposits which may be caused by impurities in the fuel oil or the intake air, or carbon as a
+     result of incomplete combustion or the burning of lubricating oil. If these deposits are allowed to accumulate
+     rapidly, frequent engine cleaning will become essential; cleaning is always a costly procedure so every eﬀort
+     must be made to avoid incorrect operating procedures.
+     A dirty, smoky exhaust and excessively high exhaust gas temperatures are usually good indicators of
+     incomplete combustion which may result from any one of the following: improper fuel injection, insuﬃcient
+     combustion air, unsuitable fuel, overloading or overcooling.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 16 • Chapter 72 • Internal Combustion Engines                                                                   87
+
+
+Improper fuel injection may be due to worn or choked injector orifices, leaking nozzle or pump check valves,
+wear in the fuel pump or its driving cams and cam followers. Insuﬃcient air will occur if excessive piston
+blowby permits the compressed air to leak past the piston during compression, or if inlet or exhaust valves
+fail to seat properly. Compression pressures should be checked at regular intervals since a drop in this
+pressure will give warning of the development of these conditions. Two-stroke engines may suﬀer from
+improper scavenging due to partially clogged air ports or dirty air intake filters, either of which will result in
+incomplete combustion.
+Improper fuel oil selection may also be the cause of incomplete combustion by being too heavy to atomize
+correctly when injected into the cylinder, or by having poor ignition qualities with too small a proportion of
+highly volatile components.
+Under some circumstances, overloading can be responsible for incomplete combustion. Cylinder overload-
+ing may occur even though the engine as a whole is not overloaded; this condition would be indicated by a
+high cylinder exhaust temperature.
+
+Engine Cooling
+The engine manufacturer’s instructions with regard to the cooling system and arrangements should now
+receive detailed attention and any recommendations strictly observed.
+Figure 8 shows one typical diesel engine cooling system layout. This exchange system employs heat ex-
+changers between the jacket water circulating in the diesel engine cooling system and the raw water
+circulating in the cooling water system. This allows the jacket water to be kept in a clean and treated condi-
+tion which, in turn maintains the cylinder jacket cooling passages clean and free from sludge and scale.
+Figure 8          Closed Cooling System with Shell and Tube Heat Exchanger
+
+
+
+
+Engine cooling is a particularly important item in the correct operation of a diesel engine. An ideal state of
+aﬀairs exists when the cooling system is so arranged that the discharge water temperature can be main-
+tained at the engine manufacturer’s suggested figure at all loads and at normal full flow.
+In closed cooling systems, such as shown in Figure 8, control will be eﬀected by regulating the cooling water
+flow through the heat exchanger. In open systems the outlet temperature from the engine may be main-
+tained during periods of light load by recirculating or bypassing a portion of the discharge water. This method
+is preferred because reducing the jacket cooling water flow can result in localized hot spots developing in
+the engine.
+
+
+
+
+                                            Fourth Class • Part B1
+                                                             Unit 16 • Chapter 72 • Internal Combustion Engines
+88
+
+     High speed automotive type diesel engines run best with cooling water temperatures near boiling point.
+     Larger, heavier, industrial type engines run most eﬃciently with lower cooling water temperatures. In the
+     absence of a specified temperature, this might be taken to be in the region of 50° - 65°C. Water temperatures
+     much above this range will reduce the sealing qualities of the lubricating oil film on the cylinder walls and
+     encourage piston leakage. Water temperatures much below this range will tend to make this oil film too thick
+     and sluggish, preventing proper distribution and causing oil drag on the pistons. Both conditions will result in
+     cylinder deposits and reduced engine eﬃciency.
+     Figures 9, 10, 11 and 12 illustrate some applications of internal combustion engines in industry.
+     Figure 9          16 Cylinder Natural Gas Engine Driving a Compressor
+
+
+
+
+     Figure 10         Bristol Siddeley V 12 970kW Diesel Engine Applied to
+                       Electric Generator as a Package Unit
+
+
+
+
+                                (Courtesy of Rolls Royce )
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 16 • Chapter 72 • Internal Combustion Engines            89
+
+
+Figure 11      Horizontally Opposed Compressor Driven
+               by a Two-Cycle Turbo-Charged Gas Engine
+
+
+
+
+Figure 12       Large Gas Engine Driven Compressor
+
+
+
+
+                                     Fourth Class • Part B1
+                                                         Unit 16 • Chapter 72 • Internal Combustion Engines
+90
+
+     Figure 13 shows a solid injection system on a small engine. Each cylinder, or ram, of the fuel pump supplies
+     one cylinder of the four cylinder engine.
+     The section shows the operation in one of the cam driven plungers; the circled detail shows the external
+     appearance of the fuel pump.
+     The oil for each cylinder is discharged through an injection nozzle in the cylinder head which atomizes and
+     directs the spray.
+     Figure 13        Solid Injection Fuel System
+
+
+
+
+                                              Fourth Class • Part B1
+

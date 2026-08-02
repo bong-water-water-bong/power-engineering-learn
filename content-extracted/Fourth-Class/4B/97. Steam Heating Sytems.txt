@@ -1,0 +1,431 @@
+                                                                       4th Class • Part B1
+
+                                                        CHAPTER 97
+
+
+                                     Steam Heating Systems
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the operating principles and maintenance procedures of steam heating
+    systems and the components of these systems.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe standard types of piping and equipment layout for steam heating systems.
+
+    2. Describe the general operation and maintenance of steam heating systems.
+
+    3. Apply a steam heating system trouble-shooting guide.
+
+
+
+
+                                                                                             503
+                                                                Unit 22 • Chapter 97 • Steam Heating Systems
+504
+
+
+      INTRODUCTION
+      The piping and heating units of a steam heating system must be so arranged that:
+         • Steam can flow freely and in suﬃcient quantities to all heating units.
+         • The condensate can be removed freely from these units and returned to the boiler.
+         • The air can be expelled from the heating units and piping.
+      In all systems, the horizontal steam supply pipes between boiler and heating units are called the mains; the
+      vertical pipes to the various floors, the risers. When the supply mains are located below the heating units
+      they serve, and the steam is supplied upwards through the risers to the heating units, the system is called
+      an upfeed system.
+      In a downfeed system, the mains are located above the heating units. The pipes carrying the condensate
+      back to the condensate tank or boiler are called the return risers and return mains.
+      When the return main of a gravity return system is located below the level of the water line in the boiler,
+      and therefore is always filled with water, it is called a wet return. On the other hand, a return main located
+      above the water line, which is usually only partly filled with condensate and will drain dry when the flow of
+      condensate ceases, is called a dry return.
+      Many types of steam heating systems have been developed, each having advantages and disadvantages over
+      the others. These systems are classified according to piping arrangement, operating pressure, and method
+      of returning condensate to the boiler.
+      In regard to classification by piping arrangement, the heating system may be either the one-pipe or the
+      two-pipe design.
+      In terms of operating pressures, the system may be high pressure, low pressure, vapour, or vacuum.
+      In regard to methods of returning condensate to the boiler, the system may use a gravity return, a return
+      trap, a condensate return pump, or a vacuum pump.
+      Some of these designs, such as the one-pipe system, are obsolete and hence are no longer used in modern
+      installations. However, they are described in order to help the student understand the principles involved in
+      steam for heating buildings.
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 22 • Chapter 97 • Steam Heating Systems                                                                         505
+
+
+
+  O BJECTIVE 1
+    Describe standard types of piping and equipment layout for steam heating systems.
+
+
+
+
+PIPING            EQUIPMENT LAYOUT FOR STEAM HEATING SYSTEMS
+The types of piping arrangements for steam heating systems include:
+    • One-pipe gravity return system                           • Hartford loop
+    • Two-pipe gravity return system                           • Two-pipe condensate pump system
+    • Two-pipe gravity steam system with steam traps           • Two-pipe vacuum return system
+    • Two-pipe return trap system                              • Two-pipe with variable vacuum system
+
+One-Pipe Gravity Return System
+The one-pipe system, also called the air vent system, was one of the first steam heating systems to be
+developed. A single main is used to carry both the steam supply from the boiler to the radiators and the
+steam condensate from the radiators back to the boiler. Each radiator has only a single connection and steam
+is fed from the main to the radiator through this connection. As the steam in the radiator condenses, it drains
+by gravity back to the steam main through the single connection. The end of the steam supply main is tied
+into the condensate return main. All piping is sloped downward so that the condensate can flow freely by
+gravity back to the boiler without interfering with the flow of the steam.
+
+Two-Pipe Gravity Return System
+To overcome the diﬃculties encountered when steam and condensate flow in opposite directions in the
+same pipe, the two-pipe steam heating system was developed. In this system, which operates at pressures
+between 0 – 103 kPa, separate steam and condensate return mains are used. Each radiator has two connec-
+tions. The steam flows from the steam main through the radiator valve to the radiator. As the steam condenses,
+it flows out through another valve into the return main and back to the boiler. Air vents in the upper part of the
+radiator remove the air.
+This system, now obsolete, had the disadvantage that, during start-up, some steam could pass through a
+radiator without condensing and could enter other radiators via the return main, thus trapping the air in the
+centre.
+
+Two-Pipe Gravity Steam System with Steam Traps
+With the introduction of steam traps, this system was able to overcome many of the problems associated
+with the movement of steam into the condensate return piping. The installation of the steam trap now iso-
+lates the steam main from the condensate return main.
+
+Two-Pipe Return Trap System
+In a gravity return system, the boiler would be placed well below the lowest radiator or convector in the
+heating system in order to obtain suﬃcient static head for the returning condensate to overcome the boiler
+pressure. In buildings with low basement ceilings, it was sometimes necessary to set the boiler in a pit below
+the floor in order to obtain the required static head.
+This diﬃculty was overcome by the use of a return trap, which returns the condensate to the boiler. Figure 1
+shows a diagram of a return trap system, while Figure 2 shows a basic diagram of the return trap itself.
+Note:   The return trap is mounted at least 457 mm above the waterline in the boiler. This ensures that, due
+        to the static head, there is enough force to overcome piping resistance and allow the condensate
+        to flow from the trap.
+
+
+
+
+                                            Fourth Class • Part B1
+                                                                      Unit 22 • Chapter 97 • Steam Heating Systems
+506
+
+
+        Figure 1            Return Trap System                         Figure 2            Return Trap
+
+
+
+
+      The trap consists of a large housing containing a ball float. This ball float operates a steam valve and a vent
+      valve alternately. When the boiler operates slightly above atmospheric pressure, the static head in the return
+      main is high enough to return the condensate directly to the boiler via check valves located on the boiler
+      return line.
+      The housing of the return trap will be nearly empty, the float in its lowest position keeping the vent valve
+      open. When the boiler pressure increases above the point at which the condensate from the heating system
+      will flow back into the boiler by gravity, check valve A closes and the condensate collects in the housing of
+      the return trap, raising the ball float.
+      When the float is suﬃciently raised by the incoming condensate, the float arm trips the weighted levers
+      operating the steam and vent valves, closing the vent valve and opening the steam valve. Steam will flow into
+      the trap through the balance pipe, equalizing the pressure in the trap with the pressure in the boiler, causing the
+      upstream check valve B to close. Because the return trap is mounted at least 457 mm above the water line in the
+      boiler, static head pressure of the condensate will now flow from the trap through the downsteam check valve (A)
+      into the boiler. As the water flows out, the float falls and the weighted levers drop back to their former positions,
+      closing the steam valve and opening the air vent, allowing condensate from the heating system to collect
+      again in the housing.
+
+      The Hartford Loop
+      In smaller steam heating systems, the condensate from the various parts of the heating system is piped to a
+      common condensate return line or return main which feeds the condensate directly back into the boiler by
+      gravity.
+      The condensate is fed into the boiler through a return or Hartford loop, Figure 3. If the condensate return line
+      was directly connected to the feed connection in the lower part of the boiler, the possibility would exist that
+      the steam pressure could force the boiler water back into the return line should the check valve fail to close,
+      and the water level in the boiler could drop below the safe minimum level.
+      The Hartford loop prevents this. In case of an accident or failed check valve, the return line is connected to the loop at
+      the height of the lowest safe water level. The steam pressure and water level in the boiler and in the loop will be equal.
+      Once the water reaches just below the level of the connection, no more water can be forced out of the boiler and
+      suﬃcient water will cover the heating surface to prevent overheating.
+      It was because of the potential danger created from a boiler losing its water, exploding, and causing serious
+      property damage (and possible loss of life) that this loop was invented many years ago.
+      In larger systems, all the condensate is returned to a common condensate receiver or tank, from which it is
+      then returned to the boiler by a boiler feed pump.
+
+
+
+
+                                                     Fourth Class • Part B1
+Unit 22 • Chapter 97 • Steam Heating Systems                                                                       507
+
+
+Figure 3 shows a simplified Hartford loop.
+
+Figure 3          Return or Hartford Loop
+
+
+
+
+Two-Pipe Condensate Pump System
+In larger systems, all the condensate is returned to a common condensate receiver or tank where it is then
+returned to the boiler by a boiler feed pump.
+In many two-pipe heating systems, it is not possible to return the condensate directly to the boiler by gravity.
+Either insuﬃcient static head in the return line is available or it is not possible to use a return trap.
+In this situation, the condensate pump system is used. All the condensate flows by gravity to a condensate
+tank, which may be located well below the boiler water level. A condensate pump then returns the water
+from the tank through a Hartford loop into the boiler. Figure 4 shows a diagram of this system.
+This system must be balanced to return the condensate to the boiler at the same rate the steam is being
+produced. The pump is operated by a float control in the receiver tank.
+Figure 4          Condensate Pump System
+
+
+
+
+Two-Pipe Vacuum Return System
+In all the steam heating systems described above, the condensate flows back to the boiler, return trap, or
+condensate receiver by gravity. In larger buildings, however, proper gravity flow is diﬃcult to achieve due to
+the resistance in long runs of return piping.
+In the two-pipe vacuum return system, the steam is supplied to the radiators or convectors, equipped with
+modulating valves and thermostatic steam traps, at pressures up to 103 kPa (15 psi). The condensate and air
+discharged from radiators or convectors are drawn through the return line to an accumulator tank by a
+vacuum pump which creates a partial vacuum in the return lines and tank, resulting in a more positive flow
+in these lines. Note that special air vents that prevent the re-entry of air into the system must be used on
+a vacuum return system. The vacuum pump then draws the air and condensate from the accumulator tank
+and discharges them into an air separator tank where the air is vented to atmosphere and the condensate is
+
+
+                                             Fourth Class • Part B1
+                                                                  Unit 22 • Chapter 97 • Steam Heating Systems
+508
+
+      returned to the boiler. A complete description of the operation of the vacuum pump is provided in the chap-
+      ter Steam Heating Equipment.
+      Figure 5 shows a diagram of this system. Note that all supply and return mains, as well as convector connec-
+      tions, are pitched to promote the drainage of condensate. Drip lines equipped with steam traps are installed
+      on the steam risers and the end of the steam main to remove any condensate formed in these lines.
+      Figure 5          Vacuum Return System
+
+
+
+
+      Two-Pipe System with Variable Vacuum
+      The design of this system is almost identical to that of the vacuum return system. Its operation, however, is
+      diﬀerent since the steam supply pressure to the heating units is atmospheric or higher during severe winter
+      conditions. During the remainder of the heating season, the steam is supplied under a partial vacuum, which
+      may vary from a few kilopascals below atmospheric pressure during mild winter conditions to as much as
+      85 kPa (12 psi) below atmospheric pressure during severe weather.
+      As was the case in the vapour system, the varying pressures in the heating system aﬀect the density of the
+      steam or vapour as well as the temperature so that the heat output of the heating units can be matched to
+      the heat demand during varying weather conditions. In the sub-atmospheric system, however, much closer
+      control can be obtained, since steam temperatures can be varied from 105°C (221°F) with no vacuum condi-
+      tion to as low as 55°C (131°F) under a high vacuum condition.
+      The rate of steam supply is adjusted either by thermostatically controlling the firing rate of the boiler or by an
+      automatic modulating type of control valve in the steam supply main. When steam is needed for other than
+      heating purposes, the latter method, illustrated in Figure 6, is used. The boiler is then operated at pressures
+      above atmospheric.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 22 • Chapter 97 • Steam Heating Systems                                                                     509
+
+
+Figure 6          Variable Vacuum System
+
+
+
+
+The vacuum in the condensate return system is maintained by the vacuum pump, 7 to 10 kPa (1-1.15 psi)
+higher than the vacuum in the supply main. For example, if the vapour is supplied under a vacuum of 51 kPa
+(7.4 psi) the vacuum in the return main should be maintained at 58 to 61 kPa (8.4-8.9 psi). A diﬀerential con-
+troller, measuring the vacuums in the supply and return mains, controls the operation of the vacuum pump
+and so maintains the desired vacuum diﬀerence.
+As the student can see, there are many diﬀerent types of steam systems capable of supplying heat to a
+building. Depending on the engineering of a building, modern heating systems will use steam for a number
+of applications. The main heating plant could be a steam boiler which would supply steam for converters
+using circulating hot water as a medium for the building heat. The steam could also be used as a medium for
+humidification in large air handling units ducted for ventilation air in the building.
+
+
+
+
+                                          Fourth Class • Part B1
+                                                                     Unit 22 • Chapter 97 • Steam Heating Systems
+510
+
+
+
+        O BJECTIVE 2
+          Describe the general operation and maintenance of steam heating systems.
+
+
+
+
+      SYSTEM OPERATION                           MAINTENANCE
+      Steam System Startup
+      A brand new system should be tested and commissioned by the heating contractor and is also, as a rule,
+      inspected by a Provincial Inspector before it is accepted, so the following remarks mainly apply to a system
+      that has already been through this process and spent some time in operation.
+      Assuming that the operator has just taken charge of the building and heating system, it should be given a
+      thorough inspection before firing up. Look the boiler over carefully; make certain that it has a current
+      inspection certificate. Make sure that it is clean, inside and out, and that the fittings and dampers are in good
+      order. Trace and inspect all accessible pipelines, checking particularly for broken fittings, signs of old leaks,
+      broken hangers causing sags and pockets in the pipelines, and pipes jammed or blocked in any way that would
+      prevent their free expansion. Try all valves on mains or branches to see that they open and close easily. Check
+      all strainers for obstructions and clean if necessary. Inspect all the heating units, control valves, air vents,
+      steam traps and exposed piping in rooms.
+      Make sure that none of the air vents or traps have been broken oﬀ or damaged in any way.
+      If everything is in order, fill the boiler to about half its maximum operating level and start the fire. When the steam
+      gauge begins to show pressure, leave someone in charge of the boiler and make another tour of the entire sys-
+      tem. Note whether there are any leaks and check to ensure that all sections of the piping and heating units are
+      warming up. If some sections remain cold, they are not receiving steam or they are defined as being air
+      bound. The cause may be a closed valve, a broken valve spindle which makes it impossible to lift the disc or
+      gate, or a defective air vent or steam trap. The defective part should be located and repaired or replaced.
+      Returning to the boiler, immediately verify that the returns are coming back freely to the boiler, receiver, or
+      vacuum pump, and keep a close eye on the water level in the boiler. If the water is being held up in the sys-
+      tem or the traps or pumps are not working properly, the level will fall rapidly in the boiler. If the water level
+      threatens to fall too low, shut down the boiler and locate the trouble. If the plant is to be operated safely, it
+      is absolutely necessary that the condensate be returned to the boiler without delay or interruption.
+      Using approved procedures, test the safety valve by raising the steam pressure to the blowing oﬀ point. Try
+      the blowoﬀ valve and test the water column and gauge glass to make sure that all the passages are clear.
+
+      Radiator, Convector and Univent Maintenance
+      In the case of radiators and convectors, the main sources of trouble are the valves and the traps. If the
+      radiator valve is not the packless type, then it must be repacked periodically to prevent leakage around the
+      valve spindle. A valve not shutting oﬀ tightly should be replaced.
+      A leaking steam trap will allow steam to blow from the radiator into the return lines. Besides interfering with
+      the normal flow of condensate in the returns, it will also escape to atmosphere through the vent on the
+      condensate receiver, thus wasting heat energy.
+      Air vents may become plugged with deposits and should be cleaned regularly. They should be replaced
+      if they leak steam or water constantly. The nipples connecting radiator sections often become corroded
+      and start to leak. They must then be replaced. Both radiators and convectors, especially finned convectors,
+      should be kept free of dust.
+      The filters, heating coils, dampers, and fan blades of univents must be kept free of dust and gummy deposits.
+      Motor and fan bearings should be lubricated according to the manufacturer’s recommendations.
+      It is common practice to arrange for the overhaul of each item during the summer (oﬀ) season. Preventive
+      maintenance of this type will reduce the possibility of heating problems occurring when the system is in
+      service.
+
+
+
+
+                                                    Fourth Class • Part B1
+Unit 22 • Chapter 97 • Steam Heating Systems                                                                     511
+
+
+
+ O BJECTIVE 3
+   Apply a steam heating system troubleshooting guide.
+
+
+
+
+Table 1                     Troubleshooting Guide - Steam and Vapour Heating Systems
+
+COMPLAINT: Slow or insufficient heat throughout the building
+
+POSSIBLE CAUSE                   CHECK                                           CURE
+Firing Rate Too Low              Time required to raise steam pressure           Increase fuel supply to
+                                 7 kPa (1 psig) or to reduce vacuum 7 kPa        burner
+                                 (2 in Hg). It should take 20-30 minutes for
+                                 the average boiler operating above atmo-
+                                 spheric pressure and with all heating units
+                                 on; 15 minutes for a vacuum system
+
+
+
+Insufficient Radiator or         Calculate heat loss of a building and           Increase firing rate to raise
+Convector Surface                heating unit capacity required;                 steam or vapour pressure
+                                 Compare with actual capacity installed          or install extra heating unit
+                                                                                 capacity
+
+
+Insufficient steam supply        Piping undersized, flow of steam                Correct pipe size and pitch
+to heating units                 and condensate restricted;
+                                 Piping improperly pitched for
+                                 proper drainage of condensate
+                                 Possible bypassing of steam to                  Eliminate bypassing
+                                 return line
+
+                                 Valves and nipples clogged;                     Clean valves, clean or
+                                 Valves on mains partly closed;                  replace nipples;
+                                 Improper types of valves                        Replace improper valves
+
+                                 Air openings on air vents clogged;              Clean vent openings;
+                                 Vents passing stream                            Replace corroded air vents
+
+                                 Return trap and air eliminator on               Clean or repair poorly
+                                 vapour system not working                       operating return trap air
+                                                                                 eliminator
+
+Excessive make up water to       Manual makeup valve open or automatic           Close manual makeup
+condensate return tank           makeup valve sticking open and hot              valve; repair automatic
+                                 condensate is overflowing to sewer;             makeup valve
+                                 colder boiler feedwater reduces steaming
+                                 capacity of the boiler
+
+Water leaves boiler              Water level too high, causing carry-over;       Adjust or repair water level
+with steam                       water in the piping obstructs steam flow,       control
+                                 overloads steam traps, causing heating
+                                 units to fill with water
+
+                                 Foaming boiler, water line unstable             Blow off boiler several times
+                                                                                 to remove impurities or
+                                                                                 clean boiler
+
+
+
+
+                                            Fourth Class • Part B1
+                                                                 Unit 22 • Chapter 97 • Steam Heating Systems
+512
+
+
+      Table 1 (continued)      Troubleshooting Guide - Steam and Vapour Heating Systems
+
+      COMPLAINT: Slow or insufficient heat throughout the building
+
+      POSSIBLE CAUSE                CHECK                                           CURE
+      Vacuum equipment              Condensate not returning properly, air not      Clean or repair equipment
+      defective                     being removed, vacuum drop
+
+
+
+      Insufficient steam            Size of supply and return piping,               Install correct piping
+      supply to heating unit        connections, and valves                         and valve
+
+                                    Improper pitch                                  Correct pitch
+
+                                    Clogging of connections and valve               Clean or replace
+                                                                                    connections
+                                    Defective radiator valve                        Repair valve
+
+      Poor air venting              Air vent clogged, defective or improperly       Clean or replace vent
+                                    sized
+
+      Radiator or convector         Condensate will not drain out readily,          Pitch unit in proper direction
+      improperly pitched            restricting steam flow
+
+      Faulty Steam Trap             Heating unit cold;                              Repair or replace trap
+                                    air and condensate trapped
+
+
+      Convector fins clogged        Airflow through unit restricted                 Clean fins
+      with dirt, lint, etc
+
+
+      Supply main and               Insufficient static head for removal of         Install condensate return
+      heating unit on lower         condensate; steam flow blocked                  tank below level of lowest
+      floor flooded                                                                 heating
+
+
+
+
+                                               Fourth Class • Part B1
+

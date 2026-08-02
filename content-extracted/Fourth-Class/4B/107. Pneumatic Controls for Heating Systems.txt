@@ -1,0 +1,432 @@
+                                                                            4th Class • Part B2
+                                                     CHAPTER 107
+
+                                       Pneumatic Controls for
+                                            Heating Systems
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Explain the purpose of the various components found in a pneumatic control system.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the layout of a pneumatic control system and the construction and operation
+       of pneumatic controllers.
+
+    2. Describe the construction and operation of final control elements.
+
+    3. Explain the function of the various auxiliary devices associated with pneumatic
+       control systems.
+
+    4. Describe a typical self-contained pneumatic control system.
+
+
+
+
+                                                                                                  45
+     Unit 23 • Chapter 107 • Pneumatic Controls for Heating Systems
+46
+
+
+
+
+       Fourth Class • Part B2
+Unit 23 • Chapter 107 • Pneumatic Controls for Heating Systems                                                      47
+
+
+
+  O BJECTIVE 1
+    Describe the layout of a pneumatic control system and the construction and operation of
+    pneumatic controllers.
+
+
+
+PNEUMATIC CONTROL/CONTROLLER SYSTEMS
+In many larger commercial and institutional buildings, pneumatic systems are used to control the operation
+of the heating, ventilating, and air conditioning systems. In principle, pneumatic systems are very similar in
+design and operation to the various electrical and electronic control systems used in buildings. However, the
+diﬀerence is that the controllers operate the controlled devices by means of a compressed air signal instead
+of an electrical signal.
+A pneumatic control system consists of four essential parts:
+     • An air compressor with storage tank, filter and reducing valve
+     • Air piping and tubing forming the air distribution system
+     • Controllers, such as thermostats and humidistats
+     • Controlled devices, such as convector valves, zone valves and damper operators
+Figure 1 illustrates a basic pneumatic control system showing the various components.
+Figure 1          Basic Pneumatic Control System
+
+
+
+
+Air is supplied by the compressor to the storage tank at a pressure of 480–550 kPa (70 - 80 psi). The air is held
+in the tank until needed by the control equipment. Before passing into the supply air main, it flows through
+a filter to remove oil, moisture and other impurities, then through a reducing valve. This valve maintains the
+air supplied to the various controllers at a constant pressure, often 103 kPa (15 psi).
+As in an electric control system, the controller senses the change in the condition of the space it is mounted
+in and regulates the position of the controlled device. In a pneumatic system it regulates by taking air at 100
+kPa from the supply main and delivering it through control air lines to the controlled device at a pressure
+varied according to the magnitude of change required. The controller is, in eﬀect, a pressure regulator that
+varies the air pressure automatically with the variations in controlled conditions.
+
+
+
+
+                                           Fourth Class • Part B2
+                                             Unit 23 • Chapter 107 • Pneumatic Controls for Heating Systems
+48
+
+
+     Pneumatic Controllers
+     The sensing element of a pneumatic controller measures a change in temperature, humidity or pressure in
+     the controlled space, and adjusts its output or control pressure, and thus the pressure in the control line to
+     the controlled device, accordingly.
+     When the controller increases the control pressure on an increase in the controlled condition, it is called
+     direct-acting. When it decreases the control pressure on an increase in the controlled condition, it is called
+     reverse-acting.
+     When the control pressure is either at a maximum or minimum with no intermediate steps, the control is
+     said to have two-position (positive) action. It then produces “on-oﬀ ” control. When the control pressure var-
+     ies in proportion to the change in controlled condition, it changes the control pressure and thus the position
+     of the controlled device, gradually. This process is known as proportional (gradual) action.
+     Controllers are divided into two basic classes according to the method used to vary control pressure:
+          • Bleed-type
+          • Non-bleed-type
+     Bleed-Type Controller
+     Figure 2 shows diagrammatically the basic operating principle of a bleed-type space thermostat. This ther-
+     mostat uses a bimetal sensing element, which operates a vane in front of a bleed nozzle. When the bimetal
+     element is mounted for direct action (solid line), the vane moves closer to the nozzle when the air tempera-
+     ture rises and moves further away when it drops.
+     Figure 2          Basic Principle of Bleed-Type Thermostat
+
+
+
+
+     Air, supplied to the thermostat at 103 kPa (15 psi), passes through a restriction (a small orifice or adjustable
+     needle valve which limits the air flow) into the branch or control line to which the bleed-oﬀ line with the
+     nozzle is connected.
+     The operation of a direct-acting pneumatic thermostat is as follows.
+     When the air temperature in the controlled space is above the thermostat setting, the bimetal element will
+     hold the vane tightly against the nozzle, preventing any escape of air; the pressure in the control line will
+     equal that of the supply, 103 kPa. This pressure will hold the valve operator or damper motor in the closed
+     position, so that the heat supply to the space is shut oﬀ.
+     When the temperature drops slightly below the setting, the bimetal element moves the vane slightly away
+     from the nozzle, allowing some air to escape. Since the air escapes from the nozzle faster than it can flow
+     through the restriction, the pressure in the control line drops; the valve or damper motor opens slightly to
+     allow heat supply to the space to compensate for the heat loss. The farther the temperature drops below the
+     thermostat setting, the more the vane moves away from the nozzle. The control pressure drops and the heat
+     supplied increases in proportion to the temperature drop.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 23 • Chapter 107 • Pneumatic Controls for Heating Systems                                                  49
+
+
+Direct-acting thermostats are used when the controlled device is in the open position when no pressure
+is applied and applied control pressure causes the device to close in. The controlled device is said to be
+normally open (N.O.). When a normally closed (N.C.) controlled device is used, applied pressure opens the
+device. A reverse-acting thermostat is then required to operate this device. Figure 2 shows the position of
+the bimetal element for reverse action (dashed line). The bimetal element closes oﬀ the nozzle when the
+temperature drops, causing the control pressure to increase, resulting in the opening of the damper motor
+or control valve to increase heat supply.
+
+Non-Bleed-Type Controller
+The bleed-type controller maintains the control line pressure below the supply pressure by continuous bleed-
+ing, thus wasting a considerable amount of compressed air. The non-bleed controller only bleeds air when it
+reduces the control line pressure; thus air consumption is drastically reduced. The principle of a non-bleed
+controller is illustrated in Figure 3.
+Figure 3 (a) represents a direct-acting thermostat. The upper part is the sensing device (bellows); the lower
+part is a control valve with supply port, atmospheric exhaust port and the connection for the branch or con-
+trol line. When both ports are closed, constant pressure is maintained in the control valve, control line and
+controlled device; a constant heat supply is maintained.
+
+Figure 3          Basic Principle of Non-Bleed Controller
+
+
+
+
+When the temperature of the air in the controlled space rises, the bellows expands; this movement is trans-
+mitted to the valve diaphragm by a linkage system. The downward force exerted on the diaphragm now ex-
+ceeds the upward force of the air in the valve chamber. The downward movement of the diaphragm is then
+transmitted to the main lever, which rotates and opens the supply port. Supply air now flows into the cham-
+ber, raising the pressure in the chamber, control line and controlled device. The damper motor or control
+valve closes in to reduce heat supply. When the force exerted on the diaphragm by the increased air pressure
+in the chamber balances the downward force exerted by the bellows, the lever closes the supply port again.
+The pressure in the chamber is now maintained at the new increased level.
+The opposite happens when the air temperature drops. The bellows contracts and the diaphragm rises, rais-
+ing the lever to open the exhaust port to bleed oﬀ air and regain balance on the diaphragm. The reduced
+pressure on the controlled device results in an increased heat supply.
+The purpose of the interval valve spring is to seat the supply port valve when the lever is in balance and to
+unseat the exhaust port valve when the pressure on the diaphragm drops. The main spring counteracts part
+of the force exerted by the bellows. The temperature setting of the thermostat can be changed by adjust-
+ing the force of this spring. Figure 3 (b) shows the position of the linkage system for reverse action of the
+thermostat.
+Figure 3 only explains the basic principle of operation of pneumatic thermostats. The student should keep in
+mind there is little resemblance between these diagrams and the actual construction of the thermostats as
+far as number, shape or arrangement of parts that make up the actual thermostat is concerned.
+Pneumatic thermostats are used for the same purposes as thermostats used in other types of control sys-
+tems, such as room, insertion, remote, outdoor and duct thermostats.
+
+
+
+
+                                          Fourth Class • Part B2
+                                              Unit 23 • Chapter 107 • Pneumatic Controls for Heating Systems
+50
+
+     Figure 4 illustrates a popular pneumatic room thermostat with some of the parts indicated.
+     Figure 4          Pneumatic Room Thermostat
+
+
+
+
+     Throttling Range
+     The eﬀective range of control pressure used in 103 kPa circuits is usually considered to be from 20 to 90 kPa
+     (3 - 13 psi) which allows, at either end of the range, for variation in supply pressure, friction in equipment and
+     other factors that would aﬀect the normal operation at pressures below 20 and above 90 kPa.
+     The throttling range of a modulating controller of this type is defined as the change in the controlled
+     condition, such as temperature, which will change the control line pressure from 20 - 90 kPa. For example,
+     a direct-acting thermostat with a throttling range of 2°C and set to maintain a temperature of 21°C would
+     maintain a control line pressure of 20 kPa at 20°C and 90 kPa at 22°C. Between these limits, the pressure would
+     be proportional to the temperature level. Thus, at 21°C, the pressure would be 55 kPa; at 21.5°C, 72.5 kPa.
+     However, some controllers use the full 0 - 100 kPa range; some operate at diﬀerent supply pressure ranges.
+
+     Dual Temperature Thermostats
+     Some pneumatic control systems are equipped with dual temperature thermostats used for day-night
+     control of heating systems or summer-winter control of heating/cooling systems. These thermostats are set
+     at two diﬀerent temperatures. The transfer from one to the other is made by changing the supply air pres-
+     sure, normally at 100 kPa and 125 kPa. The lower supply air pressure is used for the day cycle of dual heating
+     thermostats and the heating cycle of heating/cooling thermostats. The higher supply pressure is used for the
+     night cycle of the dual heating thermostats and the cooling cycle of heating/cooling thermostats.
+
+     Pneumatic Humidistats
+     These humidistats work on the same principle as the thermostat: their sensing element, reacting to a change
+     in humidity, actuates the controlling action.
+     Some of the sensing elements used in humidistats include:
+          • The human hair element, which changes length when the humidity changes
+          • The membrane element made of a hygroscopic material, which reacts the same way as the human
+            hair element
+          • The bi-wood element consisting of two layers of diﬀerent wood bonded together. These woods
+            absorb moisture and change length at diﬀerent rates causing the element to bend
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 23 • Chapter 107 • Pneumatic Controls for Heating Systems                                                   51
+
+
+
+  O BJECTIVE 2
+    Describe the construction and operation of final control elements.
+
+
+
+
+FINAL CONTROL ELEMENTS
+The final control element is defined as the controlled device: the equipment the control signal, from the con-
+troller, directs to eﬀect corrective change to the process to maintain it at the desired value (or set point).
+The final controlled device could be a pneumatic or electric actuated control valve, a damper of the in-line
+type, a slide or clam-shell gate, a conveyer drive, a pump or fan motor or a set of louvres.
+
+Pneumatic Controlled Devices
+Pneumatic controlled devices include the following:
+     • Dampers
+     • Pilot positioners
+     • Damper operators
+Dampers
+A control damper, in conjunction with its operator, is a controlled device which usually controls the flow of
+air through a duct, although a damper may be found in a wall opening, controlling the flow of air through
+the opening.
+There are two basic types of dampers: opposed blade and parallel blade (shown in Figure 5).
+
+Figure 5          Basic Types of Dampers
+
+
+
+
+Opposed Blade Damper              Parallel Blade Damper
+
+
+Generally, parallel blade dampers are used for on-oﬀ or open-closed operation, such as an exhaust damper
+which opens fully when the exhaust fan is running and closes when the fan is stopped. Opposed blade damp-
+ers are generally used for modulation or proportional operation, such as in mixed air control, where outside
+air and return air are mixed by the dampers to maintain a constant air temperature. In this case, the outside
+air damper is normally closed for fail-safe operation to prevent cold outside air from freezing the preheat
+coil in case of compressed air failure. The return air damper will then be normally open, the two dampers
+working in opposition to each other.
+The reason for the diﬀerent applications becomes apparent when looking at what happens with each type
+as the damper first begins to open. Figure 6 shows both parallel and opposed blade dampers approximately
+one-quarter open.
+Note the diﬀerence between the amount of opening between adjacent blades. The parallel blade damper
+will almost immediately allow a large quantity of air through, as soon as the opening begins; while the op-
+posed blade damper, with the same degree of opening, allows a much smaller air flow thus achieving a much
+greater control of the air flow.
+
+
+                                          Fourth Class • Part B2
+                                              Unit 23 • Chapter 107 • Pneumatic Controls for Heating Systems
+52
+
+
+     Figure 6          Parallel and Opposed Blade Dampers
+
+
+
+
+     Pilot Positioners
+     Pilot positioners are sometimes called positive positioning relays; positioning is the key word. Again, as with
+     controllers, the concern is with the physical or mechanical position of the controlled device. The pilot po-
+     sitioner senses the physical position of the valve or damper by sensing the physical position of the damper
+     operator shaft or the valve stem. At the same time, it receives a signal from the controller, which tells the po-
+     sitioner exactly what the physical position of the valve damper should be. It will compare these two sources
+     of information and force the controlled device to the exact position demanded by the controller.
+     The pilot positioner operates in a manner similar to that of a valve positioner.
+
+     Damper Operators
+     Damper operators are available in two types: metal bellows and piston. Since the piston type is the one most
+     commonly used, a short description of it will be given.
+     Figure 7 shows a piston type operator in its two extreme positions. This operator has a long, powerful,
+     straight stroke. The air chamber over the piston is sealed by a rolling diaphragm, preventing any air leakage
+     between piston and cylinder. A strong spring forces the piston to its normal position when the air chamber
+     is not pressurized. When air pressure is applied on the diaphragm by the controller, it forces the piston and
+     stem outwards against the force of the spring. The movement of the stem is used to adjust the position of
+     one or more dampers in an air duct.
+     The movement of the piston varies proportionally with the air pressure applied. For example, when the range
+     of the control pressure is 20 - 90 kPa (2 - 13 psi), each 7 kPa (1 psi) increase of control pressure will move the
+     piston 1/10th of its stroke. It will reach its half-stroke position when the control pressure is 55 kPa.
+     Figure 7          Piston Damper Operator
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 23 • Chapter 107 • Pneumatic Controls for Heating Systems                                                   53
+
+
+
+  O BJECTIVE 3
+    Explain the function of the various auxiliary devices associated with pneumatic
+    control systems.
+
+
+
+AUXILIARY DEVICES
+There are several auxiliary devices associated with pneumatic controls systems including:
+     • Electric-pneumatic relays
+     • Pneumatic-electric switches
+     • Manual pneumatic selector switches
+     • Pneumatic gradual switches
+     • Three-way air valves
+     • Pneumatic relays
+
+Electric-Pneumatic Relays
+This electric solenoid operated air valve is used where the control of a pneumatically operated device is
+dependent on an electric circuit. When the solenoid is energized, the air valve is opened allowing air to pass
+through for the operation of the pneumatic device. When the solenoid is de-energized, air is exhausted and
+the device returns to its normal position.
+An example of the application of this relay is the control of outdoor air intake louvres. These louvres are
+closed when the fan is stopped. When the fan is started up, the electric-pneumatic relay is energized at the
+same time, allowing air to pass to a damper motor, which then opens the louvres.
+
+Pneumatic-Electric Switches
+These switches are operated by an air pressure change in a pneumatic system in order to energize or
+de-energize an electric circuit. They are commonly used to control the operation of:
+     • Valves
+     • Fans
+     • Compressors
+     • Pumps
+
+Manual Pneumatic Selector Switches
+In many pneumatically controlled systems, it is often necessary to put certain pieces of equipment on man-
+ual control or to provide manual means of switching. A manual switch, such as the one shown in Figure 8, is
+used for this purpose. Switches of this type are available in two, three or four position selector models.
+Figure 8          Auto-Manual Selector Switch
+
+
+
+
+                                          Fourth Class • Part B2
+                                              Unit 23 • Chapter 107 • Pneumatic Controls for Heating Systems
+54
+
+
+     Pneumatic Gradual Switches
+     When equipment is under manual control, it may be necessary to provide proportional adjustment. A gradual
+     switch, such as illustrated in Figure 9, is used for this purpose. It is basically a very accurate pressure reducing
+     valve equipped with a knob and graduated dial.
+      Figure 9          Gradual Switch
+
+
+
+
+     Three-Way Air Valves
+     These pneumatically operated valves are used to switch control systems with dual supply pressures for day-
+     night or summer-winter control from a remote point ( a central control board). Figure 10 shows a basic
+     diagram of a dual pressure air supply system showing the position of the three-way valve and the remote
+     selector switch. The three-way valve is a two-position valve allowing either 100 kPa or 125 kPa (15 or 18 psi)
+     air to enter the supply line to the control system.
+
+      Figure 10         Dual Pressure Air Supply
+
+
+
+
+     Pneumatic Relays
+     The construction and operation of a pneumatic relay (sometimes called a cumulator) is quite similar to that
+     of a non-bleed type controller. However, the diﬀerence is it does not use the direct force of a sensing device,
+     as shown in Figure 3. Instead, the relay is activated by the control signal from one or more controllers. It is
+     used to convert one kind of control action to another. For example, it can change a direct-action control sig-
+     nal into a reverse-action signal, amplify the control signal from a controller or coordinate the signals of two
+     or more controllers so as to produce one consistent control action signal.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 23 • Chapter 107 • Pneumatic Controls for Heating Systems                                                      55
+
+
+
+  O BJECTIVE 4
+    Describe a typical self-contained pneumatic control system.
+
+
+
+
+SELF-CONTAINED CONTROL SYSTEM
+In most control systems, controllers and controlled devices are usually mounted some distance apart. For
+example, a thermostat mounted on the inside wall of a room may control the supply valve on the convector
+against the outside wall, or it may control the fuel valve of a boiler placed on the floor below.
+In the self-contained control system, the sensor, controller and controlled device form a combined unit.
+No external power or other connection is required. The energy needed to adjust the controlled device is
+provided by the reaction of the sensing device. The thermo-hydraulic control, illustrated in Figure 11, is one
+example of a self-contained control system.
+
+Figure 11         Thermo-Hydraulic Control
+
+
+
+
+This control unit consists of a flow control valve mounted in the supply line to a steam or hot water convector
+and a temperature-sensing unit which operates the valve hydraulically. The sensing unit consists basically of
+a sensing bulb located in the cool air entrance to the convector, a diaphragm or bellows attached to the stem
+of the flow valve and a capillary tube which connects the sensing bulb with the bellows. The sensing unit is
+filled with liquid.
+The operation of the unit depends on the change in temperature of the air entering the convector and pass-
+ing over the sensing bulb and the corresponding change in volume of the liquid in the bulb. A rising air tem-
+perature causes the liquid in the bulb to expand. The excess liquid travels via the capillary tube to the bellows
+which then lengthens and forces the valve to close in, thus reducing the flow of steam or hot water.
+Conversely, when the temperature of the air is passing over the bulb drops, the liquid contracts. Some of the
+liquid in the bellows returns again to the bulb, allowing the bellows to shorten and the flow valve to open up
+again. Thus the sensing element modulates the valve opening according to the heat requirement. The tem-
+perature control setting can be raised or lowered by means of an adjusting knob on the front of the convector
+housing. By turning the knob, some fluid is either withdrawn from or added to the sensing element, resulting
+in an increased or decreased valve opening.
+
+
+
+
+                                           Fourth Class • Part B2
+

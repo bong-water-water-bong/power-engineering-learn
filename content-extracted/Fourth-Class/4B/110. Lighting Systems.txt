@@ -1,0 +1,649 @@
+                                                                          4th Class • Part B2
+
+                                                      C H A P T E R 11 0
+
+
+                                                     Lighting Systems
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Explain the various lighting systems and some of the basic design considerations for
+    lighting a space.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the common types of lighting equipment and systems.
+
+    2. Explain the various methods of lighting control.
+
+    3. Describe the general requirements and criteria for emergency lighting in buildings.
+
+    4. Discuss the interrelationship between lighting, air conditioning and energy conservation
+       in buildings.
+
+
+
+
+                                                                                                  89
+                                                                     Unit 24 • Chapter 110 • Lighting Systems
+90
+
+
+     INTRODUCTION
+     Lighting design for buildings under construction is usually done by engineering specialists on the architec-
+     tural design team.
+     However, on-site personnel are sometimes called upon to assist in the modification of existing lighting. In
+     some cases (small companies in particular), they may interact with subcontractors in the design and installa-
+     tion of lighting systems as part of the landlord’s improvements to a tenant’s newly leased premises. Finally,
+     almost all power engineers are involved in the operation and maintenance of lighting systems.
+     It is, therefore, useful for power engineers to have some idea of the factors determining the design of the
+     lighting system they are operating, maintaining or having installed. The student in this course is expected to
+     develop an overall understanding of design terminology, but is not expected to understand the detailed de-
+     sign process. Some of this material on design is provided as reference material the power engineer can use if
+     there is a need to become involved in lighting design in a retrofit situation or lighting troubleshooting.
+
+
+
+
+                                               Fourth Class • Part B2
+Unit 24 • Chapter 110 • Lighting Systems                                                                           91
+
+
+
+  O BJECTIVE 1
+    Describe the common types of lighting equipment and systems.
+
+
+
+
+LUMINAIRES
+A luminaire is a complete lighting unit, including the lamp, a voltage controlling device or ballast and the
+means of light control (reflector and refractor).
+It is the function of the luminaire to direct or control the light produced by the lamp. This function can be
+accomplished by the use of transparent, translucent or opaque surfaces that refract, reflect or absorb light,
+thereby directing it to the zones where it is required and preventing it from reaching the zones where it is
+not (Figure 1).
+
+Figure 1          Light Control in a Fluorescent Fitting
+
+
+
+
+Types of Luminaires
+There are a great numbers of luminaires on the market that provide either direct or indirect lighting or a
+combination of the two, including:
+     • Recessed troﬀers
+     • Ceiling mount wraparounds
+     • Open reflectors
+     • Structural lighting
+Recessed Troffers
+These are the most commonly used fluorescent luminaires for general lighting in oﬃces and commercial in-
+teriors. The shielding and control are provided by a prismatic panel (acrylic or glass) that supplies an eﬃcient
+light distribution. Because of the large number of luminaires required in a large installation, the system can
+sometimes appear excessively bright.
+
+
+
+                                           Fourth Class • Part B2
+                                                                       Unit 24 • Chapter 110 • Lighting Systems
+92
+
+
+     Ceiling Mount Wraparounds
+     These have plastic enclosures, usually prismatic, that surround the lamp. They give a broad light distribution
+     and are relatively cheap and eﬃcient, but will appear too bright in many installations.
+
+     Open Reflectors
+     These are typically used in industrial installations or in storage areas of commercial buildings. The reflectors
+     serve as a shield to partially screen the lamps from view.
+
+     Structural Lighting
+     Lamps are fitted into coves, cornices, valances and wall brackets that are architectural components of the
+     room. Furthermore, desks and furniture may have built-in structural lighting to provide task lighting to sup-
+     plement the ambient lighting.
+     The use of special lenses, baﬄes and louvres is an eﬀective means of controlling excessive brightness. These
+     reduce eﬃciency and usually add cost to the system; but the added comfort that is achieved may oﬀ-set the
+     added costs.
+
+
+     TYPES OF ILLUMINATION
+     There are three main types of illumination:
+          • General (uniform)
+          • Local or supplementary
+          • Combined general/local
+
+     General (Uniform)
+     This is a system designed to provide a uniform illumination level throughout the area. Most oﬃces have
+     uniform lighting since it is diﬃcult to predict desk locations and areas that might get by with lower lighting
+     levels. Also, if task locations are shifted, the uniform system will be able to provide adequate illumination
+     regardless of where desks and work areas are located. The spacing between luminaires in this type of instal-
+     lation is uniform, or very nearly so.
+
+     Local or Supplementary
+     In this case, local high-level lighting is provided for a work area or display without consideration of overall
+     uniform ambient lighting. An example would be track lighting that illuminates wall displays.
+
+     Combined General/Local (Non-Uniform or Task Lighting)
+     With this method, a reasonable general lighting level is provided, but an eﬀort is made to identify specific
+     task areas and increase their illumination levels. This type of system requires a little more design work, but
+     will be more energy eﬃcient than a uniform system.
+     An example where this nonuniform lighting would be eﬀective is in a small oﬃce. Here, the locations of desks,
+     filing stations and video display terminals are usually known in advance. Therefore, it is possible to locate
+     luminaires to provide high illumination levels for critical tasks and lower levels for general areas. Displays,
+     charts and pictures can be highlighted using accent lighting provided by supplementary luminaires or sys-
+     tems (i.e., wall-washers, valances, coves, wall brackets or spotlights).
+     The use of task or nonuniform lighting should be encouraged as much as possible. Not only will it prove to be
+     more energy eﬃcient, but it will also provide a more attractive and interesting space.
+     When compared with a uniform system, a nonuniform installation will generally result in higher task visibility
+     and reduced initial and operating costs. Its disadvantage lies in the diﬃculty of altering the lighting system if
+     the room is rearranged.
+     Designing a lighting system for energy eﬃcient operation has a tremendous impact on costs. The final deci-
+     sion on which lighting system to install should always consider the initial, operating and maintenance costs.
+     An inexpensive system (low initial cost) could cost the owner much more to operate and maintain than a
+     system with a high initial cost.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 24 • Chapter 110 • Lighting Systems                                                                            93
+
+
+DIRECT             INDIRECT LIGHTING
+Ambient light can be improved by direct, indirect or a combination of direct and indirect lighting.
+In direct lighting, all or most of the luminous intensity is directed down toward the work area. Indirect
+lighting means that all, or most, of the luminous intensity is directed up at the ceiling; it arrives at the work
+area indirectly by reflection oﬀ the ceiling.
+The advantages and disadvantages of the two systems are listed in Tables 1 and 2.
+
+Table 1                Analysis of Direct Lighting
+Advantages                                   Disadvantages
+More energy efficient                        Harsh shadows
+Low initial cost                             Greater potential for direct glare
+Lower floor to ceiling height possible       Greater potential for veiling reflections and reflected glare
+Easier to control and direct                 Excessive luminance ratios on the ceiling
+                                             Excessive luminance and glare causes a change in focal
+                                             point to the ceiling
+
+Table 2                Analysis of Indirect Lighting
+Advantages                                             Disadvantages
+Potential for maximum visual comfort                   Less energy efficient
+Greater direct glare control                           Requires a uniform, unobstructed diffuse
+                                                       reflecting ceiling surface
+Blends in with the environment, reducing the           Increase in building cost, due to increased
+potential focus point change                           floor-to-ceiling height for good uniformity
+Produces uniform, diffuse/shadow-free light            Canadian Electrical Code requirements and
+                                                       electrical distribution system may increase cost
+
+A common misconception relative to indirect lighting is that better energy utilization is possible with it. In-
+truth, an indirect system can never be as energy eﬃcient as a direct system. However, because an indirect
+system will usually provide a low brightness installation, it will provide less glare and more comfort.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                                        Unit 24 • Chapter 110 • Lighting Systems
+94
+
+
+
+       O BJECTIVE 2
+         Explain the various methods of lighting control.
+
+
+
+
+     LIGHTING CONTROLS
+     The flow of electric current in the various lighting circuits within a building must be controlled. This control is
+     accomplished using a variety of switches capable of opening and closing the circuits.
+
+     On-Off Controls
+     Types of Switches (On-Off Control)
+     Normal methods of switch construction include single-pole, double-pole, 3-way, 4-way and momentary con-
+     tact. Switch wiring symbols are shown in Figure 2.
+
+      Figure 2          Switch Wiring Symbols
+
+
+
+
+     A single-pole switch opens only one wire. It has two terminals and is inserted in one of the two wires (the
+     hot (live) wires, red or black) to a lamp to turn it on and oﬀ. It is sometimes desired (and is required under
+     some circumstances) to open both wires. If the circuit is 240 volts, or if you are switching 2 separate circuits,
+     you will need to use a two pole single throw switch (Single throw means both sets of contacts are opened
+     or closed at the same time). In this case, a double-pole switch is used. It has four terminals for connection
+     to the wires.
+     When control from multiple locations is required, 3-way and 4-way switches are used. Switching for control
+     from multiple locations always requires the use of two 3-way switches, the remainder (if any) being 4-way
+     switches. For example, if it is desired to control a light from 4 locations, two 3-way and two 4-way switches
+     are required.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 24 • Chapter 110 • Lighting Systems                                                                             95
+
+
+Low-Voltage Switching
+The previous discussion on switches dealt with full voltage switches, which are placed directly in the line to
+interrupt the circuit supplying current to the lights.
+A system of switching using a light-duty, low-voltage circuit to control relays which, in turn, control the load/
+light circuit is shown in Figure 3. The advantages of this system include:
+     • Local and remote control of lights is permitted, allowing centralization of control points and an in-
+       crease in flexibility.
+     • The switching circuits are low voltage (24 V); control wires without conduit, and lighter gauge of
+       wire, can be used, greatly reducing costs.
+     • The full voltage circuitry is shortened, running only between the lights and the relays, thus reducing
+       the quantities of expensive wiring required.
+     • Alteration work, moving the switch locations, is simple and economical.
+Figure 3          Low-Voltage Switching Control
+
+
+
+
+Residential applications usually put the master control in the master bedroom. Commercial applications
+would be hospitals, schools and industrial facilities where centralized control is desirable without the incon-
+venience of switching at the main panel. The combination of local and centralized control is of great impor-
+tance in energy conservation since it permits lights to be controlled without physically going to each switch
+point, while at the same time retaining the local control necessary for energy economy.
+
+Circuit Breaker Switching
+The Canadian Electrical Code requires all branch circuits to have circuit protection, which is normally accom-
+plished with a circuit breaker. Although the circuit breaker could be used to switch the lighting load, at an
+initial saving of a switch leg (circuit to a control device), it should never be used to replace switches. Overuse
+of circuit breakers for switching purposes could weaken the springs and heater elements used to signal an
+overload and may either cause premature tripping or may, in worst cases, not let the breaker trip when it
+should, thus possibly causing an overload condition and possibly a fire. For energy eﬃciency, the lights in
+unoccupied spaces should be turned oﬀ; this eﬃciency can best be accomplished by separate switches con-
+trolling those lights.
+
+Photoelectric Controls
+Originally, photocells were used for automatic light control. More recently, the cadmium-sulphide cell has
+come into general use. Its operation is based on the variable resistance of the cadmium-sulphide cell under
+diﬀerent light conditions. The cell has a very high (15 megaohms) resistance when dark, but when exposed
+to light its resistance drops to less than 1000 ohms. The cell is placed in series with the holding coil of a nor-
+mally closed relay.
+In high lighting levels, the resistance of the cell is low and suﬃcient current flows through the relay coil to
+hold the relay contacts open and keep the light oﬀ. As the illumination level drops, the resistance of the cell
+increases and the current through the relay coil decreases. When the light level reaches the control setting,
+the relay contacts close and the light is energized. The control circuit for the cadmium-sulphide cell is shown
+in Figure 4.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                                       Unit 24 • Chapter 110 • Lighting Systems
+96
+
+
+     Figure 4          Cadmium-Sulphide Cell Control Circuit
+
+
+
+
+     Timers
+     A timer or time clock is a device that energizes or de-energizes a light at a preset time. The most elementary
+     timers have a single ON and a single OFF time for each 24 hour period.
+     Seven-day timers are available to allow for diﬀerent ON and OFF settings for diﬀerent days. For example, in
+     an oﬃce, it may be desirable to set switching times for weekends to be diﬀerent from work days. Astronomi-
+     cal clocks that can be adjusted to compensate for seasonal changes at dusk and dawn are available.
+     It is usually worthwhile to purchase clocks with carryover springs. These are springs maintained in a wound-
+     up position by a small electric motor. During a temporary power outage, they keep the clock operating, thus
+     overcoming the necessity of checking and resetting all the clocks after a power failure. Newer electronic time
+     clocks have the ability to oﬀer multiple on/oﬀ times per day and diﬀerent time for each day of the week.
+     They also oﬀer battery back-up in case of a power failure. Although they will not keep the “timed” equip-
+     ment operating, they will preserve the time and the programing.
+
+     Occupancy Sensors
+     Occupancy sensors are being used in large buildings to reduce electrical bills by turning lights on when
+     people enter a room and oﬀ when they leave, after a programed or set time. Employing occupancy sensors
+     can reduce lighting costs by 20 to 60 percent. With these savings, the sensors can pay for themselves in less
+     than two years. Sensor lighting control is most eﬀective in spaces where there are transient types of activities
+     and lights are easily forgotten. Some of these areas include:
+          • Conference and meeting rooms
+          • Hallways
+          • Washrooms
+          • Storage rooms
+          • Warehouses
+     Occupancy sensors are automatic switching devices that sense motion. The two most common types are
+     infrared and ultrasonic detectors.
+     Infrared motion detectors respond to heat. They sense changes in patterns of heat radiated by objects warm-
+     er than their surroundings, such as a person walking across the room. This kind of sensor only receives a
+     signal from within a line of sight.
+     Ultrasonic motion detectors sense motion with ultrasound. These units send out an inaudible tone, capable
+     of bouncing oﬀ walls and around corners. The returning tone is compared with the tone sent out and any
+     change in tone frequency indicates occupancy. Ultrasonic sensors will automatically turn the lights on when
+     motion occurs from any source (person or an object) in the room.
+     When selecting a sensor, area coverage and beam pattern are important factors to consider. Check the area
+     the unit is rated to cover to make sure the sensor is adequate. There are diﬀerent beam patterns available
+     such as ellipse, circle, fan shape and square or rectangle.
+     False triggering is another factor to consider when choosing the type and location of an occupancy sensor.
+     Infrared devices may consider a mirrored image or daylight as a signal that a space is occupied. An ultrasonic
+     device may be triggered by vibrations, such as the starting of an air conditioning system or direct air motion
+     on the unit.
+     Using occupancy sensors in areas where fluorescent lights are frequently being turned on and oﬀ will aﬀect
+     the lamp life and the lamp replacement schedule in the building.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 24 • Chapter 110 • Lighting Systems                                                                          97
+
+
+Light Level Control
+Dimming
+The most eﬀective means of controlling the level of illumination is by use of a dimmer. The original dimmer
+(for incandescent lamps) was a resistance type that diverted some of its current through a variable resistor
+(rheostat). This type of dimmer does not save energy since the dimmer itself dissipates the power that was
+not used by the lamp.
+Solid state dimmers have virtually taken over the market. The principle of operation is reasonably simple and
+the energy consumption of the dimmer itself is low. Solid state dimmers eﬀectively reduce the average volt-
+age across the lamps by turning on or oﬀ at a particular instant in each half of the ac wave cycle. The trigger
+time can be adjusted; thereby the average voltage across the lamp can be varied (Figure 5).
+
+Figure 5          Dimmer Characteristics for Alternating Current
+
+
+
+
+Fluorescent and high intensity discharge (H.I.D.) dimmers require special dimming ballasts. These dimmers
+are not interchangeable with incandescent types. Control from 100% to 0% is not provided, but the lower
+levels are usually so low that the lamp is assumed to be oﬀ. These dimmers are complex and expensive com-
+pared to incandescent dimmers, but they may result in energy savings if properly used.
+Dimming may be interfaced with photocells and a control station to eﬀectively control the illumination level
+to accommodate changes in lumen output, varying daylight contribution and dirt accumulation.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                                       Unit 24 • Chapter 110 • Lighting Systems
+98
+
+
+
+       O BJECTIVE 3
+         Describe the general requirements and criteria for emergency lighting in buildings.
+
+
+
+
+     EMERGENCY LIGHTING
+     Emergency lighting is required when the normal source is interrupted for any of three reasons:
+          • Interruptions of current flow through operation of a circuit disconnect (for example, inadvertent
+            disconnection of a circuit at a panel or switchboard)
+          • Failure of the building’s electrical system
+         • General power failure
+     Emergency systems that cover the above three reasons/situations are normally defined as follows:
+          Type 1 - all three situations
+          Type 2 - situation 2
+          Type 3 - situation 3
+     Therefore, sensors for Type 1 systems are highly localized, Type 2 less so and Type 3 are only placed at the
+     service entrance point.
+
+     Occupancies Requiring Emergency Lighting
+     Since the topic of emergency lighting involves safety, it is covered by several codes; all may have jurisdiction
+     and all may not agree in their requirements. When the requirements of the codes diﬀer, clarification can be
+     obtained from the local authorities.
+     The Life Safety Code (National Fire Protection Association Code N.101) requires emergency lighting be pro-
+     vided automatically for means of egress (exit) in the occupancies as follows:
+          • Places of assembly for 300 to 1000 people: Type 1, 2 or 3
+          • Places of assembly for more than 1000 people: Type 1
+          • Structures into which daylight does not penetrate,
+          • With occupancy of 100 people or more: Type 1, 2 or 3
+          • All educational and institutional occupancies: Type 1 or 2
+          • Multiple residences with 25 or more dwelling units: Type 1, 2 or 3
+          • Oﬃce buildings with occupancy in excess of 1000 people: Types 1, 2 or 3
+     Table 3 provides some general criteria for consideration when designing and installing emergency lighting
+     systems.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 24 • Chapter 110 • Lighting Systems                                                                              99
+
+
+Table 3       General Criteria for Preliminary Consideration for Emergency Lighting Applications
+
+                                                         Type of Auxiliary
+                  Maximum           Recommended           Power System
+  Specific       Tolerance            Minimum                                              System
+   Need          Duration of          Auxiliary                                          Justification
+                Power Failure        Supply Time       Emergency    Standby
+
+
+Evacuation    Up to 10 seconds,     2 hours                X                   Prevention of panic, injury, loss
+of            preferably not more                                              of life. Compliance with building
+Personnel     than 3 seconds                                                   codes and local, provincial and
+                                                                               federal laws. Lower insurance
+                                                                               rates. Prevention of property
+                                                                               damage. Lessening of losses
+                                                                               due to legal suits.
+Perimeter     10 seconds            10-12 hours            X           X       Lower losses from theft and
+and                                 during all dark                            property damage. Lower
+Security                            hours                                      insurance rates. Prevention of
+                                                                               injury.
+Warning       From 10 seconds       To return to           X                   Prevention or reduction of
+              up to 2-3 minutes     prime power                                property loss. Compliance
+                                    source                                     with building codes and local,
+                                                                               provincial, and federal laws.
+                                                                               Prevention of injury and loss of
+                                                                               life
+Restoration   1 second              Until repairs          X           X       Risk of extended power and light
+of Normal     to indefinite         completed and                              outage due to a longer repair
+Power         depending on          power restored                             time
+System        available light
+General       Indefinite; depends   Indefinite;                        X       Prevention of loss of sales.
+Lighting      on analysis and       depends on                                 Reduction of production losses.
+              evaluation            analysis and                               Lower risk of theft. Lower
+                                    evaluation                                 insurance rates
+Hospitals     0.1 second to         To return of           X           X       Uninterruptible service to
+and           uninterruptible. Life prime mover                                patients by surgeons, medical
+Medical       Safety Code (NFPA                                                doctors, nurses, and aides.
+Areas         No. 101) allows 10                                               Compliance with all codes,
+              seconds for engine                                               standards, and laws. Prevention
+              to start and power                                               of injury or loss of life. Lessening
+              to be available.                                                 of losses due to legal suits.
+Orderly       0.1 second to         10 minutes to          X                   Prevention of injury or loss of
+Shutdown      1 hour                several hours                              life. Prevention of property loss
+Time                                                                           by a more orderly and rapid
+                                                                               shutdown of critical systems.
+                                                                               Lower risk of theft. Lower
+                                                                               insurance rates
+
+
+
+
+                                           Fourth Class • Part B2
+                                                                         Unit 24 • Chapter 110 • Lighting Systems
+100
+
+
+
+        O BJECTIVE 4
+          Discuss the interrelationship between lighting, air conditioning, and energy conservation
+          in buildings.
+
+
+
+      LIGHTING              AIR CONDITIONING
+      In cold months, buildings can benefit from lighting heat even if they don’t have a specially designed system
+      for heat recovery or heat redistribution. The thermal energy from light fixtures is delivered directly to the
+      occupied space and takes the place of heat from the building’s heating system by simply preventing the
+      thermostat from calling for more heat. However, in multilevel buildings, the interior must often be cooled
+      even in winter due to the heat provided by lighting, people and equipment.
+      Heat removal luminaires (Figure 6) remove a large portion of lighting system heat before it enters the
+      occupied space, thereby reducing cooling and ventilation requirements. In addition to improving the lamp
+      eﬃciency and extending ballast life, the lighting system heat which is removed can be moved to other areas,
+      or reclaimed for other purposes, thus saving energy. Heat removal luminaires (air supply or air bypass) can
+      improve the ceiling’s appearance by eliminating air diﬀusers and air grills.
+
+      Figure 6          Heat Removal Fixture
+
+
+
+
+      ENERGY CONSERVATION                             LIGHTING MAINTENANCE
+      The lighting load on an industrial-commercial building can be a substantial portion of the total electrical load.
+      For example, in the case of large oﬃce buildings, approximately 60% of the total electrical energy consump-
+      tion is typically used by the lighting system. As a result, every eﬀort should be made by both the designer and
+      the owner to ensure that energy requirements are minimized. Some of the steps that can be taken in energy
+      conservation include:
+           • Specify the correct level of illumination
+           • Use eﬃcient light sources
+           • Use luminaires that provide optimum light utilization
+           • Decorate interiors with light reflecting finishes
+           • Maintain lighting systems
+           • Avoid wasting light
+
+      Specify the Correct Level of Illumination
+      Lighting systems should be designed to provide the user with the right quantity and quality of illumination
+      for eﬃcient and comfortable vision. Illumination requirements vary for a variety of tasks. Select the proper
+      level for a specific task or area. The levels are usually for a specific task, rather than for a general area. En-
+      ergy savings can be realized by reducing the illumination levels in areas adjacent to the task areas requiring
+      higher levels of illumination. For example, the circulation areas in oﬃces and banks can be at a lower lighting
+      level than work areas. The concept of task or nonuniform lighting may be a viable alternative to general or
+      uniform lighting.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 24 • Chapter 110 • Lighting Systems                                                                           101
+
+
+Use of Efficient Light Sources
+Lamp eﬃciency is expressed in lumens per watt (eﬃcacy). Figure 7 illustrates the average eﬃciency of mod-
+ern lamp systems (ballast losses included). Therefore, the eﬃciency of the lamp system, rather than the ef-
+ficacy of the lamp, is illustrated.
+
+Figure 7          Lamp System Efficiencies
+
+
+
+
+Eﬃciency is only one of a number of lamp characteristics; the suitability of a lamp for a particular application
+is influenced by other factors, such as life, colour rendition, cost and warm-up time. The eﬃciency of each
+type of lamp is aﬀected by its wattage. In general, the larger the wattage, the greater the eﬃciency, as shown
+in Figure 8.
+Figure 8          Light Source Efficiency-Lumens per Watt
+
+
+
+
+Note, however, that energy savings through the use of the largest and most eﬃcient lamp should not be
+considered unless acceptable standards of visual comfort, uniformity and safety can be met. Some methods
+used to reduce the consumption of energy include:
+     • Energy saving lamps
+     • High eﬃciency fluorescent ballasts
+     • Reduced light output ballasts
+     • Solid state ballasts
+
+
+
+                                           Fourth Class • Part B2
+                                                                         Unit 24 • Chapter 110 • Lighting Systems
+102
+
+
+      Energy Saving Lamps
+      Fluorescent lamps that operate at a reduced wattage (35 W vs 40 W) and have a reduced lumen output
+      (3000 lumens vs 3150 lumens) may also be an alternative, particularly in retrofit situations.
+
+      High Efficiency Fluorescent Ballasts
+      High eﬃciency ballasts can reduce energy consumption by as much as 9% due to decreased wattage losses
+      within the steel core and copper windings. The lower operating temperature of these eﬃcient ballasts re-
+      sults in an average ballast life that is two to three times longer than that of their conventional counterparts.
+      Reduced Light Output Ballasts
+      Reduced light output ballasts reduce energy consumption by reducing the amount of current to the lamps
+      by as much as 20%. Because light output is correspondingly reduced, these ballasts should be used only if
+      reduced light output is compatible with needs.
+
+      Solid State Ballasts
+      Use of solid state ballasts are rapidly gaining popularity due to their high eﬃciency. These ballasts use much
+      less power than conventional ballasts. For example, a typical 2-lamp fluorescent luminaire equipped with
+      two 40-watt lamps uses approximately 100 watts of power (80 watts for the two 40-watt lamps, 20 watts for
+      the ballast). The use of a solid state ballast would probably reduce the power used by this system to 85 watts
+      (80 watts for the 2 lamps, 5 watts for the ballast).
+
+      Use of Luminaires that Provide Optimum Light Utilization
+      The coeﬃcient of utilization (CU) describes the percentage of light produced by the lamps that arrives on the
+      work plane. CU is an important consideration in an energy eﬃcient installation. For example, a typical 2-lamp
+      fluorescent “wrap-around” with a 25 cm prismatic lens has a CU of 0.61 in a particular installation. The same
+      manufacturer can supply a similar luminaire with a 41 cm lens having a CU of 0.72 in the same installation,
+      allowing an energy saving of 15%. However, the CU should not be the only criteria used in determining the ef-
+      fectiveness of a luminaire. The optimum system employs luminaires that are as eﬃcient as possible without
+      adversely aﬀecting the comfort and visibility in the space they are lighting.
+
+      Decorate Room Interiors with Light-Reflecting Finishes
+      Light surfaces reflect more light than dark surfaces. Since the amount of light arriving on the work surface
+      depends in part on the light reflected from the room surfaces, the higher the reflectance of the room ceiling,
+      wall and floor, the more light will reach the task. While a sterile all-white interior would provide the highest
+      lighting eﬃciency, it would not be aesthetically pleasing. However, by using darker, more vibrant finishes on a
+      small percentage of the wall areas, the average utilization of light can be maintained at a relatively high level,
+      while still providing an interesting and comfortable visual environment. Figure 9 gives relative energy use for
+      diﬀerent percentages of wall and ceiling reflectances.
+      Figure 9 is based on a 7 m x 20 m oﬃce with a 2.6 m ceiling illuminated to a level of 1000 lux by a system using
+      2-lamp surface-mounted luminaires. It lists the relative energy used for various room reflectances. For
+      comparison purposes, note that for a ceiling reflectance of 50% and a wall reflectance of 30%, the compara-
+      tive energy used is 116% (Arrow A in the figure) when compared to the same installation where the ceiling
+      reflectance is 80% and the wall reflectance is 50% (Arrow B.) The energy saving for this small oﬃce would be
+      about 1900 kilowatt hours per year.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 24 • Chapter 110 • Lighting Systems                                                                              103
+
+
+Another way of improving lighting levels and reducing energy consumption by increasing surface reflectance
+is to paint the walls and ceilings of parking garages white.
+
+ Figure 9          Relative Electric Energy Use
+
+
+
+
+Maintaining Lighting Systems
+The lighting system should be able to perform its function of providing adequate light at a minimum cost
+throughout its year-to-year operation. Without a proper maintenance program, the lighting level provided
+by a system will depreciate substantially over time due to dirt collection in luminaires, room surface depre-
+ciation due to dirt, lamp lumen depreciation and burnouts that are not promptly replaced. Key points to be
+included in a lighting system maintenance plan include:
+     • Relamping
+     • Cleaning
+Relamping
+In a group relamping plan, all lamps are replaced at a preplanned time in the life of the group of lamps. Group
+relamping can mean a considerable reduction in labour costs (10%–25%) compared to a plan whereby indi-
+vidual lamps are replaced at burnout. The most economical time to relamp can be predicted on the basis of
+the known rate of burnouts at a certain point in the life of a group of lamps. Ordinarily, the most economical
+group relamping period is about 70% of rated life. However, since less light loss will occur with more frequent
+group relamping and cleaning, a cost calculation could show that the optimum cost per unit will result in
+group relamping at as low as 50% of rated life.
+
+Cleaning
+Significant light losses will result from dirt accumulation on luminaires. Even in very clean environments,
+light output can drop 5% per year. In dirtier conditions, light loss is correspondingly higher. Cleaning is usually
+required no more than once a year, but no less than once every three years. Coinciding cleaning with group
+relamping may be the most economical solution.
+
+Avoid Wasting Light
+One of the most obvious, but most often ignored, methods for saving electrical energy is to switch oﬀ
+lighting systems when they are not required. Good management dictates that both energy use and costs
+can be reduced by such methods as switching oﬀ lights when not in use, especially in “dead” storage areas.
+Inexpensive photoelectric and time-switch controls are readily available for automatic switching of lighting
+systems when not required. In all cases, the safety of people using the premises must be considered before
+lighting systems are switched oﬀ.
+
+
+
+
+                                            Fourth Class • Part B2
+

@@ -1,0 +1,357 @@
+                                                                          4th Class • Part B2
+
+                                                      C H A P T E R 11 5
+
+                              Compression Refrigeration
+                                              Systems
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the operating principles of compression refrigeration systems.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the basic layout of compression refrigeration systems.
+
+    2. Distinguish between direct and indirect refrigeration systems.
+
+    3. Explain how compression refrigeration system temperatures and pressures are related.
+
+    4. Describe the layout of packaged refrigeration systems and the role of a refrigeration
+       economizer.
+
+
+
+
+                                                                                                177
+                                                  Unit 25 • Chapter 115 • Compression Refrigeration Systems
+178
+
+
+      INTRODUCTION
+      Refrigeration may be broadly defined as a controlled process of cooling or removing heat from a substance
+      and then maintaining the temperature of that substance below that of the surrounding atmosphere.
+      One of the first methods of refrigeration made use of the fact that, in order to evaporate a liquid, heat must
+      be supplied to bring about the evaporation. It was found that water could be cooled by placing it in porous
+      jars. The evaporation of the moisture seeping through the jars was brought about by the absorption of heat
+      from the remaining water in the jar. Another early method of refrigeration involved the use of ice, which was
+      kept in insulated storehouses. The melting ice absorbed heat from the substances to be cooled.
+      Ice is still used to some extent for refrigeration, but has the disadvantage of not being able to cool below a
+      temperature of 0°C.
+      Most modern refrigeration systems make use of the principle of absorbing heat by the rapid evaporation or
+      boiling of a working medium, called the refrigerant. The heat required for this evaporation is drawn from
+      the material to be cooled. The refrigerant is then returned to its liquid state by discarding the heat to the
+      atmosphere – condensing of the refrigerant vapour. As this process involves the use of certain machinery, it
+      is known as mechanical refrigeration.
+      Most refrigeration systems work on the closed cycle principle. In the closed cycle system, the vapour from
+      the evaporator is collected continuously and this vapour is then compressed, condensed, and returned to the
+      evaporator so that the same refrigerant is used over and over again.
+      Closed cycle refrigerating systems can be divided into two classes according to the method used to raise the
+      pressure of the refrigerant after it leaves the evaporator. The two classes are:
+           • The compression system
+           • The absorption system
+      In this chapter we will only be looking at the compression system.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 25 • Chapter 115 • Compression Refrigeration Systems                                                         179
+
+
+
+  O BJECTIVE 1
+    Describe the basic layout of compression refrigeration systems.
+
+
+
+
+COMPRESSION                   REFRIGERATION SYSTEM
+A simple closed-cycle compression refrigeration system, shown in Figure 1, consists of five principal parts,
+namely the:
+     • evaporator
+     • compressor
+     • condenser
+     • liquid refrigerant control or regulating valve
+     • liquid receiver
+
+Figure 1          Basic Closed-Cycle Direct Compression Refrigeration System
+
+
+
+
+The operation of this system is as follows. A controlled amount of high pressure, high temperature liquid
+refrigerant passes through the regulating valve into the evaporator. Because the pressure in the evaporator is
+kept low, the corresponding boiling point of the liquid will be lower than the temperature at which the liquid
+enters the evaporator. This causes part of the entering liquid to flash into vapour. This vapourization absorbs
+heat from the remaining liquid, thereby cooling the remaining liquid to its boiling point.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                  Unit 25 • Chapter 115 • Compression Refrigeration Systems
+180
+
+      The low pressure, low temperature liquid/vapour mixture then flows through the evaporator, absorbing
+      heat from the surrounding medium. When the refrigerant reaches the end of the evaporator, all of the liquid
+      refrigerant will have been evaporated. This low pressure, low temperature vapour must now be collected
+      and condensed back to a liquid so that it can be used over again.
+      All that is really needed to condense this vapour is the removal of the latent heat of evaporation that was
+      absorbed in the evaporator. This is done in a condenser, and a condensing medium (air or water) is used
+      to absorb this heat from the refrigerant. Air used as a condensing medium is usually ambient air at normal
+      temperatures. When water is used, it is either supplied by the city main or by a cooling tower.
+      To remove the latent heat from the refrigerant vapour in order to condense it seems simple, but there is
+      one problem. Since heat flows from hot to cold, if the latent heat in the refrigerant vapour is to flow to the
+      condensing medium such as air or water, the saturation temperature of the vapour must be higher than that
+      of the medium. However, the saturation temperature of the vapour leaving the evaporator is usually consid-
+      erably cooler than the condensing medium. Therefore, in order to make it possible for the heat in the vapour
+      to be absorbed by the condensing medium, the condensing point (saturation temperature) of the vapour
+      must be raised above the temperature of this medium. This is the function of the compressor.
+      The compressor draws the low pressure, low temperature vapour from the evaporator and compresses the
+      vapour, increasing the pressure to a point at which the corresponding saturation temperature of the refrig-
+      erant vapour is above the temperature of the condensing medium. Thus heat transfer from the refrigerant
+      vapour to the condensing medium can now take place.
+      The work done on the vapour during compression will also cause an increase in the temperature of the
+      vapour to a temperature that is higher than the saturation temperature corresponding to the vapour’s pres-
+      sure, thus superheating the vapour.
+      This high pressure, superheated vapour is now discharged into the condenser where it gives up the heat of
+      compression and the latent heat of evaporation of the refrigerant vapour. The heat given up by the vapour is
+      carried away by the condensing medium.
+      The resulting condensed refrigerant, at a saturation temperature corresponding to the discharge pressure of
+      the compressor, then flows out of the condenser into the liquid receiver from where it flows when needed
+      to the control valve in the liquid supply line to the evaporator.
+      In the closed cycle, the compressor not only removes the vapour from the evaporator, but also keeps the
+      pressure in the evaporator at that constant value which gives the desired vapourization temperature of the
+      liquid refrigerant.
+      A schematic of a compression refrigeration system is shown in Figure 2. The centre line shown divides the
+      system into two sections, each having a definite pressure and temperature level.
+
+      Figure 2          Compression Refrigeration System Schematic
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 25 • Chapter 115 • Compression Refrigeration Systems                                                       181
+
+
+The low-pressure side of the system includes the downstream side of the regulating valve, the evaporator,
+the suction of the compressor, and all interconnected tubing and piping. The pressure on this side is deter-
+mined by the evaporation temperature that is required to obtain the proper refrigeration eﬀect.
+The high-pressure side consists of the compressor discharge, the condenser, the receiver, and the upstream
+side of the regulating valve, and connected tubing and piping. The pressure on the high side is determined by
+the required condensing temperature of the refrigerant vapour, which, in turn, depends on the temperature
+of the available condensing medium.
+It is also important to note that the heat removed from the refrigerant by the condensing medium is equal to
+the heat added to the refrigerant in the evaporator, plus the work done on the refrigerant by the compressor.
+This is the basic energy flow in the compression refrigeration system.
+
+
+
+
+                                          Fourth Class • Part B2
+                                                    Unit 25 • Chapter 115 • Compression Refrigeration Systems
+182
+
+
+
+        O BJECTIVE 2
+          Distinguish between direct and indirect refrigeration systems.
+
+
+
+
+      DIRECT            INDIRECT REFRIGERATION SYSTEMS
+      A refrigeration plant may use either a direct system or an indirect system.
+
+      Direct System
+      The direct system is one in which the evaporator is in direct contact with the material or space being refrigerated
+      or is located in air circulating ducts communicating with such spaces. The system shown in Figure 1 is a direct
+      system, since the evaporator is located directly within the space being refrigerated. Direct refrigeration sys-
+      tems are often called direct expansion systems. A household refrigerator is an example of a direct system.
+
+      Indirect System
+      The indirect system, on the other hand, is one in which a liquid, such as brine or water, is cooled by the re-
+      frigerant. This brine or water is then circulated by means of a pump to the material or space being refriger-
+      ated.
+      Figure 3 shows the arrangement of an indirect system. The evaporating coils are located within a tank of
+      brine and, as the refrigerant is evaporating within the coils, the brine is cooled. The cold brine is then pumped
+      through brine coils that are located within the space to be refrigerated. The brine absorbs the heat from this
+      space and then circulates back to the brine tank to be cooled once again.
+
+       Figure 3          Indirect Refrigeration System
+
+
+
+
+      This method is commonly used for skating and hockey rinks in which the brine is cooled to about -11°C
+      (12°F) to provide the freezing eﬀect for the ice surface. The brine used for this service is usually a solution of
+      calcium chloride, which can be subjected to temperatures as low as -51°C (-60°F) without freezing.
+      Indirect refrigeration systems are frequently used in larger air conditioning systems. Water is used instead of
+      brine as the heat transfer medium in these applications.
+      The water is cooled in a chiller (not to be confused with an absorption chiller) by evaporation coils and is
+      then circulated through cooling coils over which the air to be cooled is passed. Since the air is not cooled any
+      lower than 13°C (55°F), the temperature of the chilled water can be kept high enough to prevent freezing.
+      Normally, the chilled water temperature is kept at or above 5°C.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 25 • Chapter 115 • Compression Refrigeration Systems                                                        183
+
+
+
+  O BJECTIVE 3
+    Explain how compression refrigeration system temperatures and pressures are related.
+
+
+
+
+COMPRESSION SYSTEM OPERATING TEMPERATURES
+  PRESSURES
+It is reasonable to expect that the operator of a refrigerating system should be able to tell whether the sys-
+tem is working properly or not by reading the pressure and temperature gauges on the system. To be able to
+do so, the operator should have an understanding of what the temperature and pressure readings should be
+for a particular system and what changes in readings can be expected when conditions change.
+
+Low Side Pressure and Temperature
+The low side pressure of a refrigeration system depends on the application of the system and the type of
+evaporation used.
+The first consideration is the temperature required for the medium to be cooled. This may vary from -30°C
+(-22°F) for deep freeze storage up to 13°C (55°F) for cool air supply in air conditioning systems.
+The next consideration is the evaporation temperature of the liquid refrigerant. In order to get suﬃcient heat
+transferred from the medium to be cooled to the liquid refrigerant, the evaporation temperature should be
+well below that of the medium.
+As a general rule, the evaporation temperature should be between 5°C (41°F) and 10°C (50°F) lower than
+that of the cooled medium. The proper size evaporator is also important. For a given amount of heat trans-
+fer, an undersized evaporator will require a lower evaporation temperature; an oversized evaporator can be
+operated at a higher temperature.
+
+High Side Pressure and Temperature
+The high side pressure, often called the head pressure, corresponds with the condensing temperature of
+the refrigerant vapour. This temperature directly depends on the temperature of the cooling medium (air or
+water) and the type and size of the condenser.
+Since the heat flow is from the refrigerant vapour to the cooling medium, the condensing temperature of the
+vapour has to be higher than that of the cooling medium. As a general rule, the condensing temperature of
+the vapour will be approximately 15° to 20°C (27° to 36°F) higher than the temperature of the water when
+a water-cooled condenser is used.
+
+
+
+
+                                          Fourth Class • Part B2
+                                                    Unit 25 • Chapter 115 • Compression Refrigeration Systems
+184
+
+      The application of this principle is illustrated in the diagram in Figure 4.
+       Figure 4          Direct Refrigeration System (Freon-12)
+
+
+
+
+      In this system the coil type of evaporator is located in a cooling room, and the condenser is air-cooled. The
+      temperature in the cooler is to be kept at 2°C (35.6°F). The boiling point of the refrigerant in the evaporator
+      is kept at –6°C (21°F), 8°C lower than the space temperature. This requires the pressure in the evaporator to
+      be maintained at a value corresponding to a boiling point of –6°C, which is 252 kPa(abs) (21.7 psig)
+      The air enters the condenser at 24°C (75°F), absorbs the heat from the vapour, causing it to condense, and
+      leaves the condenser at 32°C (90°F). The condensing temperature of the vapour is 40°C, which is 16°C higher
+      then the ambient air inlet temperature. This means that the compressor has to raise the pressure of the
+      refrigerant vapour, drawn from the evaporator at 252 kPa(abs), to 961 kPa(abs) (124.7 psig), the pressure
+      corresponding to the required condensing temperature.
+      After the refrigerant gives up its heat, it leaves the condenser as a liquid at 40°C and 961 kPa(abs) and is then
+      temporarily stored in the receiver, from where it is subsequently supplied through the control or expansion
+      valve to the evaporator.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 25 • Chapter 115 • Compression Refrigeration Systems                                                          185
+
+
+
+  O BJECTIVE 4
+    Describe the layout of packaged refrigeration systems and the role of a
+    refrigeration economizer.
+
+
+
+PACKAGED WATER CHILLERS (CENTRIFUGAL UNITS)
+The main components of a refrigerating plant (compressor, evaporator, condenser, and liquid receiver, as
+well as auxiliary equipment and controls can be ordered and installed separately. However, the present-day
+practice is to use factory assembled, packaged units which contain as many of the components of a refrig-
+erating system as can be placed in one location. This is especially true for chilled water systems with water-
+cooled condensers used for air conditioning systems.
+There are many advantages to a packaged refrigeration unit. The components of such a system are designed
+to match each other in order to obtain the greatest operating eﬃciency. The unit is very compact, with all the
+components mounted on a single frame so space requirements are kept to a minimum. It is equipped with all
+the required auxiliary equipment such as gauges and controls so that it is easily and quickly installed and con-
+nected in the shortest possible time. The unit is factory tested and the manufacturer takes full responsibility
+for design and performance, provided it is installed according to their recommended procedure.
+The basic flow diagram of a centrifugal unit is shown in Figure 5. Of particular interest is the economizer
+installed between the condenser and chiller (evaporator). The function of this device is to control the flow of
+liquid refrigerant from the high pressure condenser to the low pressure evaporator and to reduce pressure
+and temperature in stages.
+
+Figure 5          Flow Diagram of Large Water Chiller with Economizer
+
+
+
+
+                                       (Courtesy of Carrier Corporation)
+
+This economizer has two chambers: the upper or condenser float chamber connected to the bottom of the
+condenser, and the lower or economizer float chamber connected via the compressor motor to the second
+stage inlet of the compressor. The liquid refrigerant level in each chamber is controlled by a float-operated
+valve, which ensures a liquid seal between each pressure stage.
+
+
+
+                                           Fourth Class • Part B2
+                                                   Unit 25 • Chapter 115 • Compression Refrigeration Systems
+186
+
+      When liquid refrigerant, at condenser pressure and temperature, passes from the upper chamber into the
+      intermediate pressure lower chamber via the float valve, part of the liquid flashes into vapour thereby cool-
+      ing the remaining liquid to a temperature corresponding to this lower pressure. The vapour is drawn oﬀ to
+      the suction of the second stage impeller.
+      From the lower chamber the cooled liquid flows into the evaporator via the second float valve. More flashing
+      takes place and the liquid is now cooled to evaporator temperature.
+      The economizer also provides an intercooling eﬀect for the compressor. The cool vapour from the intermedi-
+      ate chamber cools the first stage compressor discharge gas, reducing the power required for compression
+      in the second stage. The amount of flash vapour produced when the liquid refrigerant eventually enters the
+      evaporator is considerably less than in similar refrigeration systems in which the pressure reduction from
+      condenser to evaporator pressure takes place in a single step. This lesser amount of flash vapour produces an
+      increased refrigerating eﬀect per kilogram of liquid entering the evaporator and increases the refrigerating
+      capacity of a system of a given size.
+      Since the flash vapour from the lower chamber of the economizer only has to pass through a single compres-
+      sor stage to reach condenser pressure again, a reduction in power requirement is also achieved.
+
+
+      COMPRESSION UNIT
+      Figure 6 shows a diagrammatic layout of a Freon-12 compression system in which superheat and subcooling
+      are indicated. The low side pressure of this system is 299 kPa(abs) (28.7 psig), corresponding to an evapo-
+      rating temperature of -1°C (30°F). The vapour, however, is drawn into the compressor at 10°C (50°F) due
+      to superheat. The compressor discharges the Freon vapour at 937 kPa(abs) (121 psig), corresponding to a
+      condensing temperature of 39°C (102°F), but the vapour leaves the compressor superheated to 55°C (131°F)
+      due to the heat absorbed during the compression process. The liquid Freon leaves the condenser at 39°C
+      (102°F) and flows into the receiver. The temperature of the liquid while held in the receiver will drop several
+      degrees due to the heat given up to the surrounding atmosphere. The liquid Freon is supplied, subcooled, to
+      the evaporator control valve at 30°C (86°F), 9°C (16°F) lower than the condensing temperature.
+      Figure 6          Freon-12 Compression System
+
+
+
+
+      It should be realized that the pressures indicated in the previous diagrams are average pressures. In actual
+      systems there will be a gradual pressure drop through each side of the system due to friction in the evapora-
+      tor, condenser and piping.
+
+
+
+
+                                                 Fourth Class • Part B2
+

@@ -1,0 +1,400 @@
+                                                                           4th Class • Part A1
+
+                                                           CHAPTER 21
+
+
+                                    Sketching Fundamentals
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Make basic engineering sketches of plant equipment.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Set up a sketch using centre lines and dimensioning.
+
+    2. Recognize standard views of an object.
+
+    3. Apply simple techniques for drawing circles, ellipses and parallel lines.
+
+    4. Apply and recognize cross hatching methods in sectional drawings.
+
+
+
+
+                                                                                                 291
+                                                                 Unit 4 • Chapter 21 • Sketching Fundamentals
+292
+
+
+      INTRODUCTION
+      A technical sketch may be drawn by freehand or with the use of some simple drawing instruments. Its pur-
+      pose may be to describe a machine part to the person responsible for making the part, or to illustrate an idea
+      without making a formal drawing.
+      Whatever its particular purpose at the time, a sketch is always a valuable aid to eﬀective communication
+      between Power Engineers. To be able to sketch clearly is one of the most useful abilities a Power Engineer
+      can possess.
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 4 • Chapter 21 • Sketching Fundamentals                                                                      293
+
+
+
+  O BJECTIVE 1
+    Set up a sketch using centre lines and dimensioning.
+
+
+
+
+CENTRE LINES
+During the operation of a plant, a special repair part may be required which must be made to certain specifi-
+cations. By means of a sketch, all the necessary information regarding shape and size that is required for the
+making of the part can be conveyed in a few lines. Without a sketch, it may be a diﬃcult matter to explain
+verbally or in writing just what is wanted. There will be a greater possibility of error.
+Some hints on sketching freehand are included in this chapter. However, it may be just as quick to use a few
+simple drawing instruments which make a much better job. The following inexpensive instruments are all
+that are required:
+     • Two triangles (60° and 45°)
+     • Scale or ruler
+     • Compasses
+     • Pencil
+     • Eraser
+The proper way to make a sketch can be summed up in the following simple instructions:
+         1. Make sketches large. It is easier to draw on a large scale which shows details more clearly.
+         2. Begin with the centre lines and take all necessary measurements from them.
+         3. Make the sketch in proper proportion so that it looks like the object it is supposed to repre-
+            sent.
+         4. Lines needed only for construction purposes, such as centre lines, should be drawn lightly but
+            heavier lines should be used to outline the object being drawn.
+        5. Print the name of the article (typically) drawn beneath the sketch and put the names of the
+            principal parts on the sketch.
+Do not complicate a sketch with unnecessary detail. In answering a question show no more than is asked for
+but show that on a large scale.
+Beginning a sketch by drawing the foundation or centre lines is illustrated by the in Figure 1. This sketch of
+a knuckle joint is accompanied by three preliminary steps or stages which illustrate how easily a freehand
+sketch of the right size and proportions can be made when the first half-dozen lines are placed where they
+belong.
+In making this particular sketch, first draw the horizontal centre line and then four horizontal parallel lines
+spaced so that the inner part of the joint is somewhat wider than the outer sections of the forked member.
+Next draw a vertical centre line for the pin. The sketch is now as represented in the upper left hand corner
+of the illustration.
+For the second stage, draw lines spaced to suit the pin diameter. Since these lines, excepting at the top,
+represent a part of the pin that is concealed, they may be drawn in lightly and dotted in afterwards. Draw
+vertical lines to locate the end of the fork.
+The third and fourth stages are then achieved by adding the lines as shown. The resulting sketch shows good
+proportioning and has all prominent parts clearly drawn and ready for dimensioning.
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                  Unit 4 • Chapter 21 • Sketching Fundamentals
+294
+
+
+      Figure 1          Sketch of a Knuckle Joint
+
+
+
+
+      DIMENSIONING
+      The sketch so far (Figure 1) only shows a shape. But to be a useful working tool, it must be given size. Figure 2
+      shows an example of dimensioning on a simple sketch. Note that the points at which the measurements are
+      to be taken are brought out as “extension lines”. The dimension line then extends the full distance between
+      these extension lines, with a break for the dimension number.
+
+      Figure 2          Typical Dimensions on a Working Drawing
+
+
+
+
+      In all sketching, first draw the most important lines which are the ones which establish the main proportions
+      of the sketch and enable this proportioning to be done in a most simple and direct manner. The practical
+      application of this fundamental principle in sketching will be illustrated by the diﬀerent examples of sketch-
+      ing to follow.
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 4 • Chapter 21 • Sketching Fundamentals                                                                       295
+
+
+
+  O BJECTIVE 2
+    Recognize standard views of an object.
+
+
+
+
+STANDARD OBJECT VIEWS
+Sketches Requiring One View Only
+The sketch in Figure 3(a) shows an American Standard flat-head cap-screw and in Figure 3(b), an American
+Standard button head machine bolt. The dimensions are provided in SI units.
+One view of such simple parts is suﬃcient. An end view to show that the head is round is unnecessary.
+
+Figure 3             Examples of Sketches Requiring One View Only
+
+
+
+
+Sketches Requiring Two or More Views
+The bracket shown by the sketch in Figure 4 requires three views to represent its shape. The plan view shows
+the circular form of the pad or raised part on the top of the bracket while the end view at the right shows the
+shape of the lower part and the width of the central stiﬀening rib as well as the location of the bolt holes. If
+any one of the three views is removed, the sketch is incomplete.
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                 Unit 4 • Chapter 21 • Sketching Fundamentals
+296
+
+
+      Figure 4          Sketch of a Bracket Requiring Three Views to Show Its Form
+
+
+
+
+      Standard Views
+      Figure 5 serves to illustrate the standard views used in engineering drawing practice. Six views are shown but
+      there are rarely more than three used. The most commonly used three include:
+           • Front Elevation
+           • Plan (or top view)
+           • One Side Elevation
+
+      Figure 5          Six Views of a House
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 4 • Chapter 21 • Sketching Fundamentals                                                                          297
+
+
+Figure 6 gives further illustration of the six standard views. Note that the front elevation is usually used as the
+key view. The remaining views are projected from this one.
+
+ Figure 6          Six Views
+
+
+
+
+In each case, the view named shows the object as it appears when viewed from the stated direction. For ex-
+ample, the Right Side View shows the appearance of the object when viewed from the right side and so on.
+
+
+
+
+                                            Fourth Class • Part A1
+                                                                   Unit 4 • Chapter 21 • Sketching Fundamentals
+298
+
+
+
+        O BJECTIVE 3
+          Apply simple techniques for drawing circles, ellipses and parallel lines.
+
+
+
+
+      BASIC SKETCHING TECHNIQUES
+      A few simple techniques that can be used to make sketching easier and to improve the quality of your draw-
+      ings will be discussed in the following sections.
+
+      Dividing a Line or a Space into Equal Parts
+      Lay a scale or ruler across the space so that the required number of divisions can be counted on the scale
+      between the boundary lines. In the example shown in Figure 7, 10 - 1/4 cm divisions. Mark these divisions on
+      the paper and draw horizontal lines through these points. This space is then divided into 10 equal parts.
+      Figure 7          Dividing a Space into Equal Parts
+
+
+
+
+      A similar method may be used to divide a line into equal parts when drawing gear teeth as shown in Fig. 8.
+
+      Figure 8          Dividing a Line into Equal Parts
+
+
+
+
+      Sketching Circles
+      Small circles and arcs can easily be sketched in one or two strokes; without any preliminary blocking in.
+      One method of sketching a larger circle, Figure 9(a), is to first sketch lightly the enclosing square and mark the
+      mid-points of the sides, then draw light arcs tangent to the sides of the square; finally darken in the circle.
+      Another method, Figure 9(b), is to sketch the two centre lines, add 45° radial lines, then draw light arcs across
+      the lines at the estimated radius distance from the centre; finally, sketch the required circle heavily.
+
+
+
+
+                                                  Fourth Class • Part A1
+Unit 4 • Chapter 21 • Sketching Fundamentals                                                                         299
+
+
+Figure 9          Sketching Small Circles
+
+
+
+
+Another method, particularly for large circles, Figure 10(a), is to mark the estimated radius on the edge of
+a card or scrap of paper, set oﬀ from the centre as many points as desired, and then sketch the final heavy
+circle through these points.
+Figure 10(b), (c) and (d) show further suggested methods of sketching circles without the use of drawing
+instruments.
+
+Figure 10         Sketching Large Circles
+
+
+
+
+Sketching Ellipses
+If a circle is viewed obliquely, it appears as an ellipse. With a little practice, the student can learn to sketch
+small ellipses with a free arm movement, as shown in Figure 11(a). Hold the pencil naturally, rest the weight
+on the upper part of the forearm, and move the pencil rapidly above the paper in the elliptical path desired;
+then lower the pencil so as to describe the several light ellipses.
+Referring to Figure 11(b) - I, another method is to sketch lightly the enclosing rectangle, mark the midpoints
+of the sides and sketch light tangent arcs, as shown. Then, as seen in II, complete the ellipse lightly.
+Figure 11         Sketching an Ellipse
+
+
+
+
+Finally, the method shown in Figure 12 is a practical approach using a pencil and string.
+Figure 12         Ellipse Using Pencil
+
+
+
+
+                                            Fourth Class • Part A1
+                                                                 Unit 4 • Chapter 21 • Sketching Fundamentals
+300
+
+
+      Measurement of Angles
+      In the construction of many figures, diagrams or illustrations of machinery parts, it becomes necessary to
+      measure the angle between two intersecting lines. Figure 13 illustrates the generation of an angle by a rotat-
+      ing arm. Imagine a folding ruler hinged as shown; if one section is held horizontally and the other rotated in
+      a counterclockwise direction, a circle will be traced out by the outer end of the rotating section, the hinge
+      being at the centre of the circle.
+      When the folding ruler is closed, the angle between the two parts is zero. As the ruler is opened, the angle
+      between the two parts increases. One complete rotation measures out 360° or 90° in each of four quarter
+      turns.
+
+      Figure 13         Angular Parts of a Circle
+
+
+
+
+      Typical Angle Measurements
+      Figure 14 illustrates typical angle measurements and Figure 15 shows the instrument, the protractor used to
+      measure angles and the method used to measure an angle of 75°.
+
+      Figure 14         Typical Angle Measurements
+
+
+
+
+      A protractor is used for measuring and laying out angles. To measure an angle with a protractor, set the cen-
+      tre on the vertex of the two lines forming the angle and measure oﬀ as shown in Figure 15. The vertex is the
+      point of intersection of two lines.
+      Figure 15         A Protractor
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 4 • Chapter 21 • Sketching Fundamentals                                                                          301
+
+
+Use of Triangles
+Triangles may be used to draw lines set at certain angles to each other. The two triangles in use include:
+     • 45°, 45°, 90°
+     • 30°, 60°, 90°
+Figure 16 shows these triangles set upon a horizontal line (which may be drawn by a T-square) and the angles
+which they make with that line.
+
+ Figure 16         Angles Drawn Using Triangles
+
+
+
+
+Drawing Parallel Lines
+One of the main uses of triangles is in the drawing of lines parallel to, or at right angles, to each other. Assum-
+ing the triangles are held by the fingers of the left hand, in the position shown in Figure 17 and a horizontal
+line AB is drawn along the top edge of the upper triangle, then, by holding the lower triangle firmly in the
+same position and sliding the other triangle upward or downward, lines may be drawn perpendicular to or at
+right angles to AB. Thus, by sliding the upper triangle to the position shown by the dotted lines in the sketch,
+CD may be drawn parallel to AB and line DE at right angles to AB.
+
+
+
+
+                                            Fourth Class • Part A1
+                                                         Unit 4 • Chapter 21 • Sketching Fundamentals
+302
+
+
+      Figure 17   Drawing Parallel Lines
+
+
+
+
+                                           Fourth Class • Part A1
+Unit 4 • Chapter 21 • Sketching Fundamentals                                                                      303
+
+
+
+  O BJECTIVE 4
+    Apply and recognize cross hatching methods in sectional drawings.
+
+
+
+
+SECTIONING
+In order to show all the necessary details on a sketch, the object is sometimes shown in section, or as it
+would appear if cut in halves through the centre line and the half next to the observer removed. When this
+is done, all the parts that are supposed to be cut through are cross hatched or section lined. Diﬀerent metals
+can be indicated by the method of cross hatching used.
+Figure 18         Section Lining
+
+
+
+
+Figure 19 shows the American Standard symbols for section lining to indicate various materials. Figure 18
+illustrates the method of section lining parts that are adjacent to each other. Section lining generally should
+be drawn at an angle of 45°. Two adjacent parts should be sectioned in opposite directions. A third part,
+adjacent to both, should be sectioned at 30° or 60°.
+
+Figure 19         American Standard Symbols
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                 Unit 4 • Chapter 21 • Sketching Fundamentals
+304
+
+      Figure 20 shows a sectioned sketch of a gate valve. Note that the internal details of the valve are illustrated
+      by correct sectioning and the cross hatching used indicates that the material is brass
+
+      Figure 20         Section Lining in a Valve
+
+
+
+
+      Figure 21 shows the conventional method of indicating breaks in a long rod, tube or shaft where it is not
+      inconvenient to draw the whole length, or where it is required to indicate the shape to be used.
+
+      Figure 21         Indicating Breaks
+
+
+
+
+                                                 Fourth Class • Part A1
+

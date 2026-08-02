@@ -1,0 +1,547 @@
+                                                                            4th Class • Part B2
+
+                                                       CHAPTER 121
+
+          Compression Refrigeration System
+                    Pre-Startup Procedures
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the various pre-startup procedures used on compression refrigeration systems.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe how to perform refrigeration system leak tests.
+
+    2. Describe how a refrigeration system is dried and charged prior to start-up.
+
+    3. Describe how a refrigeration system is purged of noncondensable gases prior to
+       start-up.
+
+    4. List the steps for adding oil to a refrigeration compressor when it is in service.
+
+
+
+
+                                                                                                  273
+                         Unit 25 • Chapter 121 • Compression Refrigeration System Pre-Startup Procedures
+274
+
+
+      INTRODUCTION
+      It is important for a Power Engineer to know the basic procedures involved in commissioning and setting up
+      refrigeration systems. This is particularly the case in building operations, where the cooling system may only
+      be seasonally operated. In the following sections we will outline the procedures required to prepare a system
+      for operation.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 25 • Chapter 121 • Compression Refrigeration System Pre-Startup Procedures                                    275
+
+
+
+  O BJECTIVE 1
+    Describe how to perform refrigeration system leak tests.
+
+
+
+
+SYSTEM LEAK TESTING
+After a refrigerating system is installed, the entire system must be thoroughly inspected for leaks.
+
+Positive Pressure Testing
+Inert gases, such as dry nitrogen or carbon dioxide, are used as the testing medium. Gas is supplied from
+high-pressure cylinders, connected through a pressure-reducing valve to either the high- or low-pressure
+side of the system.
+WARNING:         Do not use gases such as oxygen or any flammable gas for pressure testing, as an explosion
+ could result.
+Assuming the test medium is dry nitrogen, the following procedure is recommended:
+    1. Remove controls and relief valves which may be damaged by the test pressure.
+    2. Isolate the compressor by shutting the discharge and suction valves.
+    3. Ensure the hand expansion valve is open at the inlet to the evaporator (most expansion devices can-
+       not be opened as the system pressure will cause them to close), then open the liquid line shutoﬀ
+       valve (if one exists) at the outlet of the receiver, so that both the high- and low-pressure sides of the
+       system may be initially tested together.
+    4. Connect the nitrogen cylinder to the system charging valve. The nitrogen cylinder should be equipped
+       with a shutoﬀ valve, pressure-reducing valve or regulator, cylinder and line pressure gauges, and a
+       bleed valve.
+    5. Set the pressure-reducing valve for the required low-pressure side minimum design pressure, as
+       given in Table 6.1 of CSA-B52 Mechanical Refrigeration Code. For example, the low-pressure side will
+       be 579 kPa if the refrigerant is R-12, and will be 103 kPa for R-11. The manufacturer of the refrigerat-
+       ing system specifies the required pressure.
+    6. When the line pressure gauge reads the required low-side pressure, shut oﬀ the cylinder.
+    7. Close the hand expansion valve at the inlet to the evaporator to isolate the high- and the low-pres-
+       sure sides of the system.
+    8. Set the pressure reducing valve for the minimum design pressure of the high side, as given in Table 6.1
+       of CSA B52. For R-12 this pressure is 875kPa, if the condenser is water-cooled.
+    9. Open the cylinder shutoﬀ valve, and increase the high side pressure.
+    10. Close the cylinder shutoﬀ valve, and disconnect the nitrogen cylinder.
+Both the high- and low-pressure sides of the system are now at their required test pressures.
+If the pressure drops noticeably, then all pipe joints in the system should be tested for leaks. Small leaks
+can be detected by brushing a soap solution around each joint. Leaks will be indicated by the formation of
+bubbles. As soon as the entire system is tested, the system is depressurized by releasing the gas to atmo-
+sphere. Any leak, large or small, should now be repaired. When the system is assumed to be free of leaks, it
+is often subjected to a second pressure test, but this time a small amount of the system refrigerant is added.
+Refrigerant leak detectors are used to detect refrigerant leaks.
+
+
+
+
+                                          Fourth Class • Part B2
+                          Unit 25 • Chapter 121 • Compression Refrigeration System Pre-Startup Procedures
+276
+
+      If no further leaks are discovered during the pressure test, the system should be left pressurized for about
+      24 hours. The nitrogen or carbon dioxide bottle must be disconnected if the system is left unattended.
+      Disconnection will prevent accidental over-pressurizing of the system if any of the valves between the bottle
+      and the system should leak. If the pressure in the system has not changed after this period (allowing for
+      pressure changes due to changes in ambient temperature), the gas is bled oﬀ from the high and low sides
+      of the system. Any controls or relief devices previously removed for the pressure test are re-installed. The
+      system is now ready for drying and charging.
+
+      Sub-Atmospheric Pressure Testing
+      Detecting leaks in a system that operates below atmospheric pressure is more diﬃcult. Leakage of air into
+      the system will cause the purge unit to cycle more often than usual, resulting in a loss of refrigerant because
+      it is impossible to totally separate air from the refrigerant during purging.
+      To test a sub-atmospheric pressure refrigerant system for leaks, it is necessary to shut down the compressor
+      and break the vacuum by pressurizing the system with dry nitrogen. This is completed as follows:
+          1. Shutdown the compressor and place the purge switch on manual.
+          2. Connect the nitrogen cylinder to the charging valve.
+          3. Open the charging valve fully.
+          4. Set the pressure-reducing valve on the test unit to the pressure recommended by the manufacturer
+             and slowly open the shutoﬀ valve on the bottle.
+          5. Observe the pressures on the evaporator and condenser gauges and close the nitrogen shutoﬀ valve
+             when both gauges read an adequate positive pressure. Caution should be taken not to over pressur-
+             ize the system; otherwise, the rupture disc in the cooler will be damaged.
+          6. Test all the joints using an electronic or halide leak detector (system containing nitrogen and refrig-
+             erant mixture).
+          7. Make repairs to any leaks found. Start the purge system and allow the necessary time for the non-
+             condensable gas used to elevate the system pressure to be released.
+
+      Note: If the purge system uses chilled water in the process, the purge system will require a supply of cold
+      potable water as there will not be any chilled water available. Chillers that use water to assist in the purging
+      process will have the potable or city water readily available.
+      Most new high eﬃciency purge units use a small separate refrigeration unit and therefore chilled or city
+      water is not required.
+
+
+      LEAK DETECTORS
+      Any of the leak detecting devices discussed are also used to test for leaks during normal operation when the
+      system is filled only with refrigerant.
+      Besides the soap test described previously, two other leak detectors commonly used are the halide torch
+      and the electronic leak detector. These two detectors are more sensitive to small leaks since they will detect
+      the exact location of leaks where the presence of gas is as low as 20 parts per million. They are suitable for
+      locating leaks of a halogen refrigerant, such as: R-11, R-12 or R-22.
+
+      Halide Torch Detector
+      The halide torch detector (Figure 1) consists of a special burner connected to an acetylene or propane cyl-
+      inder. Combustion air is drawn to the burner through a search tube connected to the side of the detector.
+      To search for leaks, the burner is lit and the end of the tube is slowly moved over and around all the joints
+      or any other place where a leak can be suspected. Escaping Freon will be drawn into the tube, travel to the
+      burner and cause the flame to turn a brilliant green. This type of detector is not reliable if the air space is
+      contaminated with refrigerant.
+      WARNING:         When burned, refrigerants containing fluorine produce very toxic phosgene gas.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 121 • Compression Refrigeration System Pre-Startup Procedures                                   277
+
+
+Figure 1          Halide Torch Detector
+
+
+
+
+Electronic Leak Detector
+The electronic leak detector (Figure 2) draws vapour through a tube fitted with a sniﬀer at the end. The
+sniﬀer is moved over any area where a leak may be suspected. It measures the electrical resistance of the
+vapour sample. As long as air is drawn into the detector, it does not react. But, as soon as the sample con-
+tains refrigerant, even a minute amount, the change in resistance of the sample and the resulting change in
+current flow causes the detector to react. It indicates the presence of the refrigerant either on a meter or by
+activating a light or a buzzer.
+Electronic leak detectors are manufactured in various designs and in several price ranges. They vary from
+highly sophisticated types requiring 110 volt power supply which indicate the percentage of refrigerant
+vapour in the sample, to relatively low cost portable units which indicate only the presence of refrigerant
+vapour in the sample.
+Figure 2          Electronic Leak Detector
+
+
+
+
+           (Courtesy of the San Francisco
+          Marine Maritime Park Association)
+
+
+
+
+                                           Fourth Class • Part B2
+                          Unit 25 • Chapter 121 • Compression Refrigeration System Pre-Startup Procedures
+278
+
+
+      Litmus Paper Detector
+      Leaks in ammonia systems are detected by using strips of wetted litmus paper. When moved about a suspected
+      joint or valve spindle, any escaping ammonia vapour will change the colour of the litmus paper to a reddish
+      hue. Ammonia leaks can also be detected by using a sulphur candle which, when lit, gives oﬀ a cloud of white
+      smoke when exposed to ammonia fumes or vapour.
+
+      Soap and Water
+      Leaks in a pressurized system can be found by using a solution of soap and water. Simply brush the solution
+      on the area where the leak is suspected. If a leak is present, bubbles will appear. If this method is used, the
+      solution should be washed oﬀ after the test, or it will dry and the soap will collect dirt on the outside of the
+      system.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 121 • Compression Refrigeration System Pre-Startup Procedures                                  279
+
+
+
+  O BJECTIVE 2
+    Describe how a refrigeration system is dried and charged prior to startup.
+
+
+
+
+SYSTEM DRYING                    EVACUATING
+Any moisture or water vapour present in a refrigerating system causes serious operating problems. When
+exposed to low temperatures produced by the system, moisture entrained in the refrigerant causes icing or
+“freeze-up” at the expansion valve. In systems using Freon as the refrigerant, acid is formed that reacts with
+oil to produce a sludge which corrodes metal parts.
+In addition, the acids will remove copper from heat exchanger surfaces and redeposit it at points of high
+temperature, such as bearings and compressor exhaust valves, a process called “copper plating”.
+Quite often, during operation, large, specially designed, temporary driers are installed in the system. As the
+liquid refrigerant passes through the drying agent, any existing moisture is absorbed.
+Before charging an empty refrigerating system, the entire system is put under a very high vacuum by means
+of a special vacuum pump. The system compressor should not be used since it is not designed for this pur-
+pose and could be seriously damaged. Evacuation of the system should not be attempted unless the tem-
+perature of the surrounding air is 20°C or higher. As the air is removed from inside the system, the reduction
+in pressure will cause the moisture to evaporate and be removed with the air.
+After suﬃcient vacuum (as specified by manufacturer of the vacuum pump) has been obtained, the vacuum
+is broken by admitting dry nitrogen gas which is then evacuated from the system by the vacuum pump to
+produce a high vacuum once more. This second vacuum will remove the last traces of moisture from the sys-
+tem. Allow the system to remain under vacuum as recommended by the refrigeration system manufacturer.
+If no increase in pressure is indicated on the gauges, the system is free of leaks and moisture. The system is
+now ready to be charged with refrigerant.
+If a system is not adequately evacuated before it is charged with refrigerant, air remains as a noncondens-
+able that accumulates in the condenser during operation, causing high compressor discharge pressures and
+temperatures.
+
+
+SYSTEM CHARGING
+Before proceeding with the actual charging process, the entire system must be checked to ensure all the
+components are ready for operation. Valves are opened where necessary, controls are adjusted to the re-
+quired setting and the sequence of controls and interlocks is tested.
+The initial refrigerant charge is added to the high-pressure side of the system. The refrigerant drum is
+connected to the liquid charging valve located in the liquid line between the liquid shutoﬀ valve on the
+receiver or condenser-receiver and the expansion valve. A dehydrator should be installed in the line between
+the refrigerant drum and the liquid charging valve. Sometimes a pressure gauge is also connected in the
+charging line, although it is not absolutely necessary since the pressures in the system can also be observed
+on the compressor panel gauges.
+WARNING:         When handling refrigerants, goggles must be used for eye protection since even safe
+                 refrigerants can cause serious injury by freezing the moisture in the eyes.
+The air in the charging line should be purged by leaving the connection at the charging valve slightly loose
+and cracking open the drum valve. After the air has been forced out of the charging line, the drum valve is
+closed and the connection to the charging valve tightened. The drum is then inverted so only liquid will pass
+through the charging line. A charging arrangement is shown in Figure 3.
+
+
+
+
+                                          Fourth Class • Part B2
+                          Unit 25 • Chapter 121 • Compression Refrigeration System Pre-Startup Procedures
+280
+
+
+      Figure 3          Charging a Refrigeration System
+
+
+
+
+                               (Courtesy of Trane, a Division of American Standard)
+      In preparation for charging the system in Figure 3:
+          1. Check the liquid line shutoﬀ valve is closed at the condenser or receiver outlet.
+          2. Open the compressor suction and discharge valves.
+          3. Turn on the condenser cooling water supply or start the condenser fan if an air-cooled or evapora-
+             tive condenser is used.
+          4. Move the thermostat to its lowest setting if a thermostat controlled solenoid stop valve is used in
+             the liquid line, or manually open the valve.
+      The liquid charging valve is opened and the drum valve is then cracked open to admit liquid refrigerant slowly
+      into the system. It will take a considerable amount of refrigerant to break the existing high vacuum in the
+      system and raise the system gauge pressure to atmospheric pressure. Once the pressure starts rising above
+      atmospheric pressure and above the setting of the low-pressure cutoﬀ switch, the compressor starts. The
+      system is now in normal operation, except the liquid flowing into the evaporator is supplied from the refriger-
+      ant drum. The evaporator must have a source of heat energy during the charging operation (just as in normal
+      operation) in order to evaporate the refrigerant. The refrigerant passes through the system and is stored in
+      liquid form in the condenser or condenser-receiver. Note the liquid line shutoﬀ valve still remains closed.
+      Charging should be continued until the system has received the amount of refrigerant required by the
+      manufacturer, which can be determined by placing the refrigerant drum on a weight scale. If the receiver is
+      equipped with a sight glass, this indicator provides an additional check.
+      When the correct amount of refrigerant has been added to the system, the drum valve and the charging
+      valve are closed. The liquid shutoﬀ valve on the receiver can now be opened. Flow of refrigerant should be
+      watched through the sight glass. If bubbles appear in the flow after the system has settled down to normal,
+      additional refrigerant is required.
+      Frost formation on the suction line indicates overcharging, which causes high suction and discharge pres-
+      sures, creating high compressor power consumption. Liquid refrigerant could be forced into the compressor,
+      especially in capillary tube systems.
+      The operation of the entire system should be carefully monitored to ensure it is functioning as required. If
+      everything is normal, the charging line is disconnected. Disconnecting should be done with care since the line
+      contains some refrigerant under pressure.
+      After the system has been in operation for some time, it may be necessary periodically to add a small amount
+      of refrigerant. If necessary, the refrigerant is often added in its vapour state by connecting the drum in up-
+      right position to the suction line of the compressor. Care must be taken so no liquid refrigerant is carried over
+      from the drum to the compressor.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 121 • Compression Refrigeration System Pre-Startup Procedures                                281
+
+
+
+  O BJECTIVE 3
+    Describe how a refrigeration system is purged of noncondensable gases prior to startup.
+
+
+
+
+SYSTEM PURGING
+Effect of Noncondensable Gases
+Noncondensable gases in a refrigerating system cause the high side pressure to rise above the pressure
+corresponding to the condensing temperature of the refrigerant. For instance, when the condensing
+temperature of R-12 is 30°C, the corresponding head pressure should be 644 kPa. If the pressure gauge
+indicates 807 kPa and condenser cooling is normal, the excess pressure is caused by noncondensable gases in
+the system. That is, the condenser pressure is considerably higher than the saturation pressure correspond-
+ing to the temperature of the refrigerant in the condenser.
+Higher than normal head pressure is undesirable because it increases power consumption, reduces compres-
+sor capacity and overstresses the compressor parts. High temperatures that accompany higher pressures are
+detrimental to compressor valves and lubrication.
+Noncondensable gases consist mainly of air that may have leaked into the system by improper operating
+or maintenance procedures, such as insuﬃcient evacuation prior to charging, or when part of the system is
+operated at a pressure below atmospheric pressure. They may also be due to impurities in the refrigerant or
+from a breakdown of the lubricating oil.
+Noncondensable gases must be removed from the system either by manual or automatic purging. Since
+these gases tend to collect at the highest point of the condenser and receiver, the purge connections are
+made at these points.
+Numerous varieties of purging devices are available and use refrigeration to condense the refrigerant vapour
+and separate it from the noncondensable gases. The liquid refrigerant returns to the receiver and the non-
+condensable elements are vented to atmosphere. Some purgers are also designed to eliminate water.
+
+
+
+
+                                         Fourth Class • Part B2
+                          Unit 25 • Chapter 121 • Compression Refrigeration System Pre-Startup Procedures
+282
+
+
+      Manual Purging System
+      The purger shown in Figure 4 is a manual device and must be operated on a regular schedule.
+      Other types are designed to operate continuously and automatically, thus requiring only oc-
+      casional attention by the building operator.
+
+      Figure 4          Manual Purger
+
+
+
+
+      By operating the manual purger shown in Figure 2, noncondensable gases can be removed from the
+      system without appreciable loss of refrigerant. These gases usually accumulate at the top of the condenser and
+      receiver, therefore these two points are connected to the purger. Each unit should be purged separately. To
+      operate the purger (all valves being assumed closed originally), open suction and vapour inlet valves 1 and
+      2. Refrigerant vapour containing the noncondensable elements will then enter the purger housing. Partially
+      opening expansion valve 3 will admit liquid refrigerant into the coil. Since the coil is open to the compressor
+      suction, the liquid will evaporate and cool the surrounding gases to a temperature which corresponds to the
+      compressor suction pressure, which causes the refrigerant vapour present in the purger to condense.
+      When a liquid level appears in the upper sight glass, manual expansion valve 3 should be closed and liquid
+      drain valve 4 opened, permitting the refrigerant condensate to pass through the coil to the compressor
+      suction. When the liquid level is seen at the lower sight glass, liquid drain 4 and vapour inlet valve 2 should
+      be closed. Opening purge valve 5 will vent the gases to the atmosphere via the water beaker. Venting enables
+      escaping gas to be seen and also acts to seal atmospheric air from leaking into the system.
+      After the gases have left the purger, vapour inlet valve 2 on the receiver or condenser should be opened
+      and the process repeated until all noncondensable gases have been removed. This condition is indicated
+      by the temperature as shown on the purge vessel pressure gauge 6 (saturation temperature) falling to that
+      indicated on the thermometer 7.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 121 • Compression Refrigeration System Pre-Startup Procedures                                 283
+
+
+Automatic Purgers
+Most large refrigeration systems are equipped with an automatic purger. Although various designs are
+available, most purgers operate on the principle illustrated in Figure 5.
+
+Figure 5          Basic Design of Automatic Purger
+
+
+
+
+When the automatic purger is operated with the compressor running, the noncondensable gases which en-
+ter the purger may carry with them a considerable amount of refrigerant vapour.
+To prevent this vapour from escaping to the atmosphere with the gases, the purger is equipped with a chilling
+coil which causes the vapour to condense and separate from the gas mixture. The liquid refrigerant settles
+to the lower part of the purger where it is drained back to the receiver, usually by means of an automatic
+float trap. The noncondensable gases rise to the upper part of the purger where they are released to the
+atmosphere through an air relief valve.
+Figure 6 shows another automatic purging system.
+
+Figure 6          Automatic Purger
+
+
+
+
+                         (Courtesy of Armstrong International Inc.)
+
+
+
+
+                                           Fourth Class • Part B2
+                          Unit 25 • Chapter 121 • Compression Refrigeration System Pre-Startup Procedures
+284
+
+      The purger is primed with refrigerant by cracking open valve 4 and opening valve 3. After the rising liquid
+      level has closed the liquid supply valve, the air relief trap (valve 4) is fully opened. Open either valve 1 or 2;
+      both must not be open at the same time. The diﬀerential valve is a spring loaded check valve used to reduce
+      the pressure at the purger liquid outlet, enabling gas to enter and liquid to be discharged.
+      Entering gas is trapped in the submerged bucket, which floats the bucket and closes the liquid discharge
+      valve. If no air is present in the purge gas, it bubbles through the bucket vent and condenses due to the
+      cooling eﬀect of the coil. No gas reaches the top of the purger to actuate the vent mechanism. When air
+      contaminated purge gas reaches the purger, the refrigerant gas is condensed and the air bubbles rise to the
+      top of the purger. The air (or noncondensable gases) displaces the liquid at the top of the purger and the
+      liquid level drops, causing the air relief trap float to drop and open the air relief trap valve. The air and non-
+      condensable gases then pass out from the purger.
+      Any refrigerant vapour is condensed by the cooling action of refrigerant passing through the refrigerant
+      coil.
+      When more air and gases enter the purger, they will raise the inverted bucket, thus closing the liquid valve;
+      the process is then repeated. The actual piping and valve arrangement will vary depending on system type,
+      pressure and compressor controls.
+
+      Purging of Centrifugal Compressors
+      Figure 7 is a schematic drawing of a purge system suitable for refrigerants, such as R-11, that operate at low
+      pressures. The purging cycle can be either manually or automatically operated.
+
+      Figure 7          Automatic Purger
+
+
+
+
+                   (Courtesy of Trane, a Division of American Standard)
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 25 • Chapter 121 • Compression Refrigeration System Pre-Startup Procedures                                      285
+
+
+When the purge unit is started, the solenoid valve opens, allowing a mixture of refrigerant vapour and
+noncondensable gases to flow from the condenser to a reciprocating purge compressor. The compressed gas
+flows into the oil separator, where it is heated to prevent the refrigerant from condensing and mixing with
+the entrained oil from the purge compressor.
+Oil collects at the bottom of the oil separator, and is returned to the crankcase of the purge compressor
+through a float valve and oil return line.
+The vapour then leaves the separator and is condensed in the purge drum, causing the noncondensable
+gases to rise to the top of the drum. When the pressure in the purge drum exceeds the relief valve setting,
+the noncondensable gases are discharged to atmosphere. The condensed refrigerant passes through the
+float valve and is returned to the evaporator.
+Any accumulated water on the surface of the liquid refrigerant in the purge drum is indicated in the sight
+glass and can be removed by opening the manual blow-oﬀ valve.
+Whenever noncondensable gases are released through the relief valve, a small amount of refrigerant is al-
+ways discharged with the gases. These refrigerant losses increase with the size of the installation. If the losses
+become excessive, the system should be checked for leaks at the earliest possible time.
+Each manufacturer uses diﬀerent purging systems. Building operators should become familiar with the
+operation and maintenance requirements of the purge system in their building.
+
+
+
+
+                                            Fourth Class • Part B2
+                         Unit 25 • Chapter 121 • Compression Refrigeration System Pre-Startup Procedures
+286
+
+
+
+        O BJECTIVE 4
+          List the steps for adding oil to a refrigeration compressor when it is in service.
+
+
+
+
+      ADDING OIL TO A COMPRESSOR
+      Lubricating oil must be added when the level in the crankcase or sump becomes low. Since the crankcase
+      is usually pressurized, the conventional method of adding oil by pouring it through a fill opening cannot be
+      used. Instead, oil is added by charging it into the crankcase with a suitable pump while the compressor is in
+      operation, provided precautions are taken not to force air or moisture into the system with the oil. Prime the
+      pump discharge line and bleed oﬀ any air through the pump to the compressor connection before tightening
+      the connection.
+      Often, a special pump as outlined above may not be available. In such cases an alternate method can be used
+      which utilizes the compressor suction to draw oil into the crankcase. The procedure for the method shown
+      in Figure 8 is as follows:
+          1. While the compressor is in operation, the suction valve is throttled and the compressor is allowed to
+             continue operating in order to create a slight vacuum in the crankcase.
+          2. One end of a hose is connected to the valve on the fill opening; the other end is raised and the hose
+             is filled with oil to remove all air. The free end is then submerged in a container with fresh refrigera-
+             tion grade lubrication oil.
+            Note:     Care must be taken to ensure that the proper oil type is added to the system; proper selec-
+      tion is dependant on refrigerant type and refrigerant operating temperature.
+          3. The oil fill valve is now cracked open, slowly allowing oil to be sucked into the crankcase until the
+             proper level on the crankcase oil level indicator is reached.
+           4. The compressor suction valve is then opened fully and the system is returned to normal operation.
+            Note:       Never allow the end of the hose to come above the surface of the oil since air would be
+      pulled into the system.
+
+      Figure 8          Adding Oil to a Refrigerating Compressor Crankcase
+
+
+
+
+      Always wipe up any oil spills at the completion of the job.
+      Each manufacturer supplies detailed instructions concerning the correct procedure for adding oil. Regardless
+      of the method used, extreme care must be taken not to introduce contaminants such as air, water, nitrogen
+      or dust into the machine, and to ensure the correct quantity of oil is added.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 25 • Chapter 121 • Compression Refrigeration System Pre-Startup Procedures                                 287
+
+
+Use of an oil pump for adding oil is much easier than pulling a vacuum on the crankcase. The basic procedure
+is as follows.
+    1. While the compressor is in operation, obtain a container of the correct oil.
+    2. Attach a rubber hose to the discharge side of a hand pump and connect the other end to the oil fill
+       valve.
+    3. Before tightening the rubber hose connection to the fill valve, place the suction of the pump into the
+       oil container and prime the suction line of the pump and the discharge line of the oil pump.
+    4. When the pump is primed, tightly connect the rubber hose to the fill line. This operation will prevent
+       air entering the system.
+    5. Open the fill valve and pump in the required amount of oil.
+    6. When the oil charge is complete, close the fill valve, disconnect the rubber hose from the fill valve,
+       and remove the oil and pump back to their storage area.
+
+DRAINING OIL FROM COMPRESSOR                                     SYSTEM
+When excess oil has to be removed from the compressor crankcase, or the oil has to be changed, first pump
+down the compressor until the pressure in the crankcase approximately equals atmospheric pressure. Shut
+oﬀ and isolate the compressor. Lock out the compressor so it cannot be started until the job is finished. The
+oil can then be drained by either opening the drain valve or removing the drain plug. Exercise caution when
+removing drain plugs as any crankcase pressure will blow out oil and refrigerant vapour.
+Oil traps in the system not automatically drained to the crankcase of the compressor should be drained at
+regular intervals. Open drain valves slowly.
+
+
+
+
+                                          Fourth Class • Part B2
+

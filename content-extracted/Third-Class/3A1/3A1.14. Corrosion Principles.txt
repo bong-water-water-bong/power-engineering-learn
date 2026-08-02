@@ -1,0 +1,1407 @@
+Part A1                             CHAPTER 14
+
+        Corrosion Principles
+
+
+
+   Here is what you will be able to do when you complete each objective:
+
+      1. Define terms and explain the causes and characteristics of each of the
+         following corrosion types: galvanic, atmospheric, stray current, biological,
+         stress cracking, hydrogen induced, sulphide stress cracking and chloride
+         stress cracking.
+
+      2. Explain specifically the nature and sources of corrosion on the water side of
+         boilers, including caustic corrosion, hydrogen damage, and pitting.
+
+      3. Explain the environmental factors that affect corrosion.
+
+      4. Explain the principles of the following corrosion inhibitor mechanisms:
+         adsorbed films, passivation, cathodic precipitates, and neutralization.
+
+      5. Describe the principles and applications for the following cathodic protection
+         devices or systems: sacrificial anodes, galvanic anodes, impressed current
+         system, groundbed system.
+
+      6. Describe the principles and applications of the following corrosion monitoring
+         devices: coupons, electrical resistance probes, galvanic probes, and hydrogen
+         probes.
+
+      7. Describe corrosion inspection procedures, including ultrasonics and
+         radiography.
+
+
+
+
+                                                                          549
+                                                       Chapter 14 • Corrosion Principles         551
+
+
+
+
+OBJECTIVE 1
+Define terms and explain the causes and characteristics of each of
+the following corrosion types: galvanic, atmospheric, stray current,
+biological, stress cracking, hydrogen induced, sulphide stress
+cracking and chloride stress cracking.
+
+
+
+GALVANIC CORROSION
+
+Galvanic corrosion occurs when a metal is electrically connected to another
+metal in the same electrolyte. Without the electrical connection, galvanic
+corrosion will not occur regardless of how great the difference in their surface
+potential, since a complete electrical circuit would not exist.
+
+Three simultaneous conditions are necessary to produce galvanic corrosion:
+
+       •   There must be dissimilar materials having different surface potential
+       •   The materials must be immersed in a common electrolyte to allow a
+           flow of ions
+       •   There must be a conducting path to connect the materials to allow a
+           flow of electrons
+
+When the metals are connected electrically, the less corrosion resistant material
+becomes an anode and the more corrosion resistant material becomes a cathode.
+The driving force for corrosion is the potential difference (voltage) between the
+different metals. Since corrosion is an electrochemical process, it involves a flow
+of electrical charge. This means that Ohm’s Law applies, and the greater the
+electrical potential the greater the current. Larger current flows mean increased
+corrosion.
+
+The requirements for a galvanic corrosion process are shown in Fig. 1.
+
+                                                                                      FIGURE 1
+                                                                                      Galvanic Cell
+552   A1 •Third Class • SI Units
+
+
+
+                The rate of galvanic corrosion depends upon:
+
+                        •   The potential difference between the materials
+                        •   The nature of their environment
+                        •   The polarization behaviour of the materials
+                        •   The distance between the dissimilar materials
+
+
+                 ATMOSPHERIC CORROSION
+
+
+                Atmospheric corrosion is the corrosion or degradation of a material exposed to
+                air and its pollutants. Atmospheric corrosion has been a recognized problem for
+                a long period of time and is the leading cause of material failure around the
+                world. The costs caused by atmospheric corrosion are greater than from any
+                other type of corrosion. Atmospheric corrosion is divided into three categories:
+
+                        •   Dry
+                        •   Damp
+                        •   Wet
+
+                Dry Atmospheric Corrosion
+
+                In the absence of moisture, most materials corrode very slowly at ambient
+                temperatures. Dry atmospheric corrosion occurs when metals form a stable film
+                in the presence of oxygen. Usually the film is desirable because it provides a
+                protective barrier against further corrosion. A desirable film is free of defects
+                and is self-repairing if damaged. Some stainless steels, chromium, and titanium
+                are able to develop this type of protective film. It is often called a passivating
+                film. The following reactions occur with iron:
+
+                                   2Fe - 4e- → 2Fe2+
+
+                                   O2 +4e- → 2O2-
+
+                Overall:
+
+                                   2Fe + O2 → 2FeO
+                                              (stable film)
+
+                Porous or other unstable films that develop spontaneously on some metals such
+                as mild steel are undesirable. The tarnish on silver or copper in dry air
+                containing hydrogen sulphide is an example of undesirable film formation at
+                ambient temperatures.
+                                                       Chapter 14 • Corrosion Principles   553
+
+
+The tarnished surface only occurs when sulphur compounds are present. The
+presence of sulphur increases the possibility of defects in the protective film and
+destroys its ability to protect the base metal. Moisture is not required to cause
+tarnishing; in fact, the presence of moisture can retard the tarnishing process.
+Dry atmospheric corrosion is the least common atmospheric corrosion process.
+
+Damp Atmospheric Corrosion
+
+A very thin and invisible film of moisture forms on metal surfaces when the
+relative humidity of the atmosphere is around 70%. This film provides an
+electrolyte for the transfer of electrical current. When the electrolyte is
+established, galvanic corrosion takes place. The rate of corrosion increases with
+the increase in temperature or relative humidity. Because some salts are
+hygroscopic in which they readily take up and retain moisture, the relative
+humidity at which the corrosion process may begin also depends on which salts
+are present on the metal surface. This is partly what contributes to corrosion on
+cars when salt is used to melt ice on streets. Salts present in the moisture also
+increase the current carrying capacity of the electrolyte that is formed on the
+metal surface, increasing the rate of corrosion.
+
+Wet Atmospheric Corrosion
+
+Wet atmospheric corrosion occurs when visible pockets or layers of water are
+formed on the metal surface. Crevices or traps cause water to form into pools
+leading to wet atmospheric corrosion even when the surfaces appear to be dry.
+
+The more soluble the corrosion product is in the water on the metal surface, the
+greater the corrosion rate. This is because the dissolved ions from the corrosion
+product increase the conductivity of the electrolyte allowing a greater current
+flow, which means a greater corrosion rate.
+
+Under alternating wet and dry conditions, an insoluble corrosion product may
+form pores in the corrosion film. The corrosion product may have the ability to
+attract and absorb moisture. During the dry cycle the corrosion will continue
+because the moisture present in the corrosion product will continually wet the
+metal surface.
+
+Industrial atmospheres are far more corrosive than rural atmospheres because of
+the sulphur dioxide produced by the burning of fuel containing sulphur. The
+SO2 is absorbed on the metal surface, and under humid conditions, the metal
+oxide surface acts as a catalyst to change SO2 to SO3 as follows:
+
+               O2 + 2SO2 → 2SO3
+
+When water contacts SO3 , sulphuric acid is formed by the reaction:
+
+               H2O + SO3 → H2SO4
+554   A1 •Third Class • SI Units
+
+
+
+                The acid partially dissolves the oxide film on the surface producing a metal
+                sulphate. The sulphate can then hydrolyze back to the acid in the following
+                reaction with iron:
+
+                                   FeSO4 + 2H- → H2SO4 + Fe2+
+
+
+                 STRAY CURRENT CORROSION
+
+
+                Stray current corrosion is sometimes called stray current electrolysis. Stray
+                current corrosion is caused by an external source of current. Stray current
+                corrosion is not influenced by environmental conditions such as pH and
+                entrained oxygen.
+
+                Stray currents take paths that were not intended for them. Poor electrical
+                conductors, damaged insulation, and dirty or loose electrical connections allow
+                the electrical current to leave its intended path. The stray current may travel
+                through water, soil or any suitable electrolyte to find the path of least resistance
+                such as an underground pipe or structure.
+
+                Direct current (DC) is the most destructive source of stray current. Direct
+                current welders, large rectifiers used for traction equipment, and improperly
+                installed cathodic protection systems are sources of stray currents. Alternating
+                current (AC) is not as destructive as DC. The greatest source of stray AC is
+                from buried power lines.
+
+                If there is a nearby current path in the earth provided by a low resistance object,
+                such as a pipeline, current from an impressed-current cathodic protection system
+                will pass into the pipeline. The stray current flows along the pipeline for some
+                distance before returning to the protected structure. The site where the current
+                enters the pipeline becomes cathodic and where it leaves the pipeline becomes
+                anodic, allowing corrosion to occur at the site. A schematic of this is shown in
+                Fig. 2.
+                                                      Chapter 14 • Corrosion Principles         555
+
+
+
+                                                                                     FIGURE 2
+                                                                                     Stray Current
+                                                                                     Corrosion
+
+
+
+
+It is hard to distinguish between galvanic and stray current corrosion, because
+there is a protected cathodic site and a corroded anodic site in both cases. It is
+usually determined by laboratory analysis looking for destruction along the
+grain boundaries. A concentration of pits in an area where they are not
+normally found is an indication of stray current corrosion. Stray currents can
+be located by measuring voltage drops and current flows along the buried
+structure.
+
+
+BIOLOGICAL CORROSION
+
+Growth of Bacteria
+
+Bacteria can be a concern in industrial waters because they can grow and flourish
+at phenomenal rates. If all conditions are correct for bacterial growth, they can
+double their population in 20 minutes. In a few hours, a single bacteria organism
+can become a colony of millions. A cupful of slime may contain more bacteria
+than the number of people on earth.
+
+Bacteria are extremely hardy. They grow fastest when the pH is between 5 and
+9, and the temperature may be as low as -18°C or as high as 82°C. Fresh water
+promotes the best bacteria growth but they can thrive in brines as well.
+
+Steel tends to corrode uniformly over its entire surface when exposed to an
+aqueous environment. Corrosion rates are proportional to the dissolved oxygen
+delivered to the metal surface by the flow of the solution. Biological organisms
+556   A1 •Third Class • SI Units
+
+
+
+                can increase or decrease the oxygen content of the environment and this will
+                increase or decrease corrosion rates. Biological organisms can influence uniform
+                corrosion but are more likely to produce localized corrosion.
+
+                A heavy deposit of organisms reduces corrosion by forming a barrier which
+                prevents oxygen from contacting the metal surface. If the deposit of organisms
+                is broken, oxygen is free to reach the metal surface and localized corrosion takes
+                place.
+
+                There are three types of bacteria of interest in the discussion of corrosion:
+
+                        •   Aerobic Bacteria - require oxygen to live and grow
+                        •   Anaerobic Bacteria - thrive best in the absence of oxygen
+                        •   Facultative Bacteria - grow in the presence or absence of oxygen
+
+                Aerobic Bacteria
+
+                Iron bacteria are aerobic and can grow well in only trace amounts of oxygen.
+                Iron bacteria form a sheath of ferric hydroxide around themselves as they grow
+                using soluble iron ions found in the water. The sheath can also provide a site for
+                the formation of an oxygen concentration cell. Iron bacteria do not take part
+                directly in the corrosion process, but corrosion results from the sulphur reducing
+                bacteria in the anaerobic region under the ferric hydroxide sheath.
+
+                Anaerobic Bacteria
+
+                Sulphate reducing bacteria (SRB) are very corrosive in an anaerobic environment.
+                They can also live in an aerated environment by congregating in anaerobic places
+                created by deposits or crevices. The sulphur reducing bacteria are able to reduce
+                sulphates in the water to sulphides, resulting in the production of hydrogen
+                sulphide, which can cause four different corrosion problems:
+
+                        •   Pitting corrosion occurring directly under a colony of bacteria
+
+                        •   The generation of hydrogen sulphide (H2S) can make the water more
+                            acidic, raising the level of general corrosion
+
+                        •   Sulphide cracking, a form of stress corrosion cracking and sulphide
+                            blistering
+
+                        •   “Sour corrosion” that forms insoluble iron sulphide, which itself
+                            forms more sites for further pitting
+
+                Atomic hydrogen (H) is produced on the metal by the corrosion process. This
+                atomic hydrogen would normally cover part of the metal surface, where its
+                presence increases hydrogen over voltage and thus decreases the corrosion rate.
+                                                        Chapter 14 • Corrosion Principles   557
+
+
+The bacteria consume this hydrogen to reduce sulphate to sulphide, as shown in
+the following equation:
+
+               SO42- + 8H → 4H2O + S2-
+
+This consumption increases the corrosion rate of the metal. The iron sulphide
+formed (FeS) combines with any hydrochloric acid (HCl) present to release H2S.
+
+               FeS + 2HCl → H2S + FeCl2
+
+The characteristic odour of H2S at a failure site may indicate that bacteria are the
+cause of the failure.
+
+Facultative Bacteria
+
+Slime forming bacteria produce a dense mass of slime on a solid surface. They
+provide an environment for corrosion in much the same way as iron bacteria.
+Slime formers are usually aerobic and prefer fresh water; however, they are found
+in anaerobic conditions and in brine.
+
+
+STRESS CORROSION CRACKING (SCC)
+
+Stress corrosion cracking is one of the most serious corrosion problems in
+industry today. It is the failure of a material due to cracking produced by a
+combination of service conditions and the environment. It is the result of the
+combination of mechanical stress or tensile stress (service conditions), the
+susceptibility of the material (alloy composition), and the particular corrosive
+substances to which the metal is exposed (environmental conditions).
+
+Stress required to produce stress corrosion cracking need not be great and can be
+well below the yield point. The stress to produce stress corrosion cracking must
+be tensile stress and can be produced by an external load or it can be from
+residual stresses from the manufacturing processes.
+
+The environment necessary to cause stress corrosion cracking is usually water
+containing a corrosive substance or it may be layers of condensed moisture.
+There must be a substance in the water that will produce stress corrosion
+cracking. For example, copper and copper alloys suffer from stress corrosion
+cracking due to the presence of ammonia. Stainless steels are embrittled by the
+presence of chlorides.
+
+Stress corrosion cracking is a very complicated problem. Changing the
+temperature slightly, eliminating oxygen, and special heat treatment may
+eliminate the problem. By the same token, a slight change in temperature or the
+strength of solutions may accelerate the process. It is a delayed failure process
+      558     A1 •Third Class • SI Units
+
+
+
+                        because cracks start slowly and propagate slowly. Eventually the stresses in the
+                        remaining metal exceed the breaking strength and the metal fails suddenly. Stress
+                        corrosion cracking can be the slow formation of a nuisance crack or it can be a
+                        catastrophic failure.
+
+
+                         HYDROGEN INDUCED CORROSION
+
+
+                        Hydrogen damage, due to contact with hydrogen sulphide solutions, can be in
+                        one or more of the following forms:
+
+                                •   Hydrogen embrittlement
+                                •   Hydrogen blistering
+                                •   Hydrogen stress cracking
+
+                        Hydrogen Embrittlement
+
+                        As the concentration of hydrogen increases at the surface of steel, the hydrogen
+                        atoms diffuse into the steel. The atoms collect between the metal atoms,
+                        distorting their structure and thus their ability to deform. This causes a severe
+                        loss of ductility (embrittlement) of the steel. Losses of ductility can be as drastic
+                        as from 42% ductility to 7% ductility, causing the steel to fail in a sudden brittle
+                        fracture, with little warning.
+
+                        Hydrogen Blistering
+
+                        Atomic hydrogen (single atoms) diffuses into the steel from its surface. These
+                        atoms may diffuse into voids where there is room for more than one atom. The
+                        atoms join to form molecular hydrogen (two atoms bonded together). These
+                        molecules are now too large to move out of the steel and as more and more of
+                        them accumulate, the build up of pressure can create fissures and blisters in the
+                        steel. This process is illustrated in Fig. 3.
+
+FIGURE 3
+Schematic of
+Mechanism of
+Hydrogen Blistering
+                                                       Chapter 14 • Corrosion Principles   559
+
+
+
+Hydrogen Stress Cracking
+
+In hydrogen stress cracking, the atoms of hydrogen interact with the metal to
+induce crack growth, which may lead to fracture. This cracking is in the absence
+of active corrosion. If there were active corrosion, the cracking would more
+correctly be termed stress corrosion cracking.
+
+
+SULPHIDE STRESS CORROSION CRACKING
+
+
+Sulphide stress corrosion cracking occurs in steel and other high strength alloys
+when they are exposed to moist hydrogen sulphide environments. Although the
+mechanism for sulphide cracking is not completely understood, it is agreed that
+the following conditions must be present before the problem can occur:
+
+       •   Hydrogen sulphide must be present
+       •   Water, even a trace, must be present
+       •   High strength steel must be involved; the exact strength will vary
+           with the composition
+       •   The steel must be under tensile stress, either applied or residual
+
+The S2- ion that exists in aqueous H2S solution inhibits the recombination of
+atomic hydrogen (H + H → H2). The smaller atomic hydrogen diffuses into the
+alloy crystal structure, causing additional hydrogen induced cracking.
+Researchers have not agreed upon the nature of this inhibition of the formation
+of molecular hydrogen.
+
+The following variables are involved in sulphide cracking:
+
+       •   Types of steel - Plain carbon steels with yield strengths below 620
+           MPa are much less susceptible to sulphide cracking
+
+       •   The time required for failure to occur decreases as the tensile stress
+           increases; pressure or an applied load usually produces stress, but
+           residual stresses caused by welding, cold working, or wrench marks
+           may also contribute to failure
+
+       •   The time required for failure to occur decreases as the H2S
+           concentration increases; delayed failures can occur at concentrations
+           as low as 0.1 ppm in water
+
+       •   The tendency to crack increases as the pH decreases. If the pH is
+           maintained above 9.0, failures are reduced
+560   A1 •Third Class • SI Units
+
+
+
+                        •   There is a unique temperature range where the mechanism of
+                            Sulphide Stress Corrosion Cracking is much more aggressive. This
+                            unique temperature range depends upon the material used and the
+                            atmosphere under which the material is operating. It is important for
+                            the engineer to know the aggressive temperature ranges for the
+                            materials in his facility and ensure that the process be maintained
+                            outside that range.
+
+
+                 CHLORIDE STRESS CORROSION CRACKING
+
+
+                Stainless steels, containing less than 30% nickel, is subject to chloride stress
+                corrosion cracking in solutions containing chlorides. Factors affecting the rate of
+                chloride stress corrosion cracking are:
+
+                        •   Chloride content of the solution
+                        •   Oxygen content of the solution or exposure to oxygen
+                        •   Stress level in the metal
+                        •   Temperature of the solution or temperature to which the metal is
+                            exposed
+                        •   The pH value of the solution
+
+                There must be oxygen in the solution for chloride stress corrosion cracking to
+                occur. For cracking to occur when the chloride level is low, the oxygen level
+                must be high. The stress necessary to produce chloride stress corrosion cracking
+                is always present in the form of residual stresses from the forming or joining
+                operations, or from internal pressure. The higher the temperature, the more
+                likely chloride stress corrosion cracking will occur. Chloride stress corrosion
+                cracking does not occur where the solution is alkaline.
+
+                Most chloride stress corrosion cracking occurs from unexpected chloride
+                concentrations in the process for which the system was not designed.
+                                                        Chapter 14 • Corrosion Principles         561
+
+
+
+
+OBJECTIVE 2
+Explain specifically the nature and sources of corrosion on the
+waterside of boilers, including caustic corrosion, hydrogen damage,
+and pitting.
+
+
+
+
+WATERSIDE BOILER CORROSION
+
+
+Caustic Corrosion
+
+Caustic corrosion (caustic gouging) takes place where corrosion products are
+deposited and the concentration of NaOH increases by “wick-boiling”. Wick
+boiling is a phenomenon that occurs when water flows through a porous deposit
+to a heating surface and boils. The steam escapes through the fine channels in
+the deposit. This leaves all materials originally dissolved in the water behind near
+the heating surface. In addition to the gouging of the boiler tubes you may also
+notice a white substance (sodium carbonate) outlining the edges of the original
+deposit. Fig. 4 shows the electrochemical nature of the attack.
+
+
+                                                                                       FIGURE 4
+                                                                                       Schematic of Caustic
+                                                                                       Corrosion
+
+
+
+
+NaOH concentrations can reach 200 000 ppm and caustic gouging can take place
+below the deposits of corrosion products. The problem is usually found in high
+heat areas of the boiler. Caustic corrosion can be controlled by:
+
+       •   Minimizing the entry of deposit forming materials by closely
+           monitoring preboiler water treatment
+562   A1 •Third Class • SI Units
+
+
+
+                        •   Periodic removal of waterside deposits by chemical cleaning
+
+                        •   Rigorous monitoring and controlling of boiler water chemistry within
+                            proven guidelines
+
+                Hydrogen Damage
+                Hydrogen damage is caused by operating the boiler with low pH water
+                chemistry, and by the concentration of contaminants within deposits on the
+                internal tube walls. Increased levels of hydrogen ions (H+) produce elevated
+                amounts of atomic hydrogen.
+
+                                   H+ + e- → H
+
+                Because of its small size, atomic hydrogen penetrates or diffuses into metal
+                alloys. Two types of hydrogen corrosion occur. Hydrogen embrittlement causes
+                a severe loss of ductility. The metal becomes brittle and is subject to mechanical
+                failure. If atomic hydrogen comes near a cavity or internal flaw, it can form
+                molecular hydrogen.
+
+                                   2H → H2(g)
+
+                Molecular hydrogen is too large to migrate in the metal, so it accumulates and
+                generates very high pressure that can cause cracks, permanent damage, and
+                failure. Gas expansion near the surface can produce blisters. Following these
+                guidelines controls hydrogen damage:
+
+                        •   Operation of hydrogen zeolite softeners and demineralizers must be
+                            closely controlled and monitored
+
+                        •   After acid cleaning operations, the boiler must be flushed clean to
+                            ensure no corrosion products are left behind to provide an
+                            environment for hydrogen damage
+
+                        •   Operating guidelines must be developed from proven practices and
+                            the guidelines must be closely followed
+
+                        •   The action to take when guidelines are exceeded must be laid down
+                            and strictly followed by boiler operators. For example, chemical
+                            cleaning should be immediately considered when the boiler water pH
+                            has been below 7 for more than 1 hour
+
+                Pitting
+                Oxygen in the boiler water combines with and removes hydrogen from cathode
+                sites, which accelerates cathode reactions. Oxygen combines with iron ions to
+                form iron oxide and corrosion products that cover the crater-like perforations in
+                the tube wall. Pitting failure can occur anywhere in the boiler, particularly in
+                                                     Chapter 14 • Corrosion Principles   563
+
+
+economizers, superheaters, reheaters, and the nonheated portions of water wall
+tubes. Pitting is controlled by:
+
+       •   Ensuring the deaerator is operated to effectively remove oxygen from
+           feed water
+
+       •   Establishing guidelines for boiler water chemistry to ensure that
+           oxygen is kept at an acceptable level
+
+       •   Maintaining the residual of oxygen scavenger chemicals in the boiler
+           water within established guidelines
+
+       •   Keeping the boiler full of chemically treated water, including oxygen
+           scavengers, and blanketed with nitrogen during shutdown periods
+      564    A1 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 3
+                        Explain the environmental factors that affect corrosion.
+
+
+
+
+                        ENVIRONMENTAL FACTORS AFFECTING CORROSION
+
+                        Fluid Velocities
+                        Chemical treatment to prevent corrosion depends on forming a protective film
+                        on metal surfaces. The velocity of fluid through a process can affect corrosion.
+                        If the velocity is too great, particles in the fluid can wear away protective films
+                        and expose the bare metal to corrosion.
+                        At low flow rates there is little turbulence and entrained particles settle out of the
+                        fluid. They are deposited on the metal surface, preventing the chemical
+                        treatment from reaching the metal, and again leaving it vulnerable to corrosion.
+                        Low flow rates allow entrained material to deposit in low turbulence areas
+                        producing sites for corrosive substances to concentrate.
+                        pH Environment
+                        A low pH environment dissolves some oxides that form at the anode, exposing
+                        new metal surfaces that had previously been protected. Corrosion increases as
+                        the pH of the environment decreases. Low pH environment accelerates the
+                        reaction of electrons with oxygen and water at the cathode.
+                        Temperature
+                        Corrosion will become more aggressive within specific temperature ranges.
+                        The most aggressive temperature range will vary for each material and each
+                        type of corrosion but in general, the reactions will be more aggressive as the
+                        atmospheric temperature in which the material operates increases. Metal
+                        temperatures within a specific tank or vessel will vary across the surface of
+                        the material and the warmer areas will tend to become anodic as shown in
+                        Figure 5. This will increase the corrosive action with-in these areas. Large
+                        temperature changes across a material will also cause uneven expansion and
+                        contraction, which produces stresses within the metal that tend to promote
+                        stress corrosion cracking.
+FIGURE 5
+Corrosion Cell Caused
+by Temperature
+Difference
+                                                        Chapter 14 • Corrosion Principles         565
+
+
+
+Oxygen Content
+Metal loss is caused by the movement of electrons from the anode to the
+cathode. These electrons must combine with oxygen at the cathode before they
+can be released from the surface of the metal so the speed and the volume of
+electron movement and therefore the speed and amount of metal loss is
+dependent upon the level of oxygen in the environment around the cathode. A
+higher level oxygen will support a higher level of electron transfer and therefore
+an accelerated corrosion rate.
+
+Cathode and Anode Size
+The size of the cathode in relation to the size of the anode will affect the type of
+metal loss experienced during corrosion. If the anodic area is relatively large in
+comparison to the cathodic area, then the metal loss will be distributed fairly
+even across the entire surface of the material. If the anodic area is small in
+comparison then the number of electrons supplied will come from a smaller area
+and the metal loss will tend to be in the form of deep pits.
+
+Microorganisms
+The presence of microorganisms in the process environment can increase the
+potential for corrosion in a number of ways. The following are the two main
+examples of corrosion that are enhanced by the presence of miroorganisms.
+
+•   Under deposit corrosion as shown in Figure 6, is corrosion that occurs on
+    the surface of a material beneath a layer of foreign matter that has built up on
+    the metal. Dead microorganisms may combine with silt, clay, sand or other
+    contaminates in the process fluid and form a non-permeable or semi-
+    permeable layer on the metal surface. Anodic sites can be formed beneath
+    the deposit and a pitting type of corrosion will be experienced.
+•   Enhanced Oxygen generation, caused by the action of microorganisms
+    living in direct contact with the process environment can increase the overall
+    corrosion rates by supplying extra oxygen to the cathodic area.
+Living microorganisms can change the oxygen content of the environment often
+affecting overall corrosion rates.
+
+                                                                                       FIGURE 6
+                                                                                       Pitting Beneath Porous
+                                                                                       Deposit
+566   A1 •Third Class • SI Units
+
+
+
+                Dissolved Solids and Gases
+                Dissolved solids in water or process fluids tend to increase corrosion by:
+
+                        •   Interfering with the formation of corrosion inhibitor films, and/or
+                        •   Increasing the fluids ability to conduct an electric current which
+                            completes the corrosion cell cycle.
+
+                Dissolved gases in the water or process fluids tend to increase corrosion by:
+
+                        •   Supplying extra oxygen to combine with the electrons leaving the
+                            cathode, and
+                        •   Adding Carbon Dioxide or other gases that change the pH of the
+                            fluids making them more acidic.
+
+                Cooling Water Systems
+
+                Cooling water systems are susceptible to high corrosion rates due to their
+                construction and operation. Heat exchangers tend to be constructed from
+                dissimilar metals with tubes being brass or admiralty metal and the tube sheets,
+                baffles and pipe-work usually of mild or carbon steels which tend to set up a
+                natural cathode, anode reaction within the material of the exchanger. The cooling
+                water inside the system provides the electrolyte to complete the electric circuit
+                and produce a galvanic cell type of corrosion.
+
+                Normal operating conditions for cooling water systems tend to produce
+                environments that support or promote corrosion in the following ways:
+
+                        •   The cooling water is usually oxygen rich.
+                        •   The cooling water can be high in dissolved solids.
+                        •   The equipment will experience temperature changes across its surface
+                            producing anodic and cathodic areas.
+                        •   If not treated properly the water can drop below a neutral pH level
+                            and become acidic.
+                        •   Biological growth can become a major issue if not controlled closely.
+                                                          Chapter 14 • Corrosion Principles   567
+
+
+
+
+OBJECTIVE 4
+Explain the principles of the following corrosion inhibitor
+mechanisms: adsorbed films, passivation, cathodic precipitates,
+neutralization
+
+
+
+
+CORROSION INHIBITORS
+
+
+A corrosion inhibitor is a substance that retards corrosion when added in small
+concentrations to an environment. Inhibition is accomplished by one or more of
+the following mechanisms:
+
+        •   Adsorbed films
+        •   Passivation
+        •   Cathodic precipitates
+        •   Neutralization
+
+Adsorbed Films
+
+This class of inhibitors are cationic or mixed organic compounds which are
+adsorbed as a film onto the metal surface. Some inhibitors form a very thin film
+only a few molecules thick, while some form very thick films that may be visible
+to the naked eye. The first molecular layer formed is strongly bonded to the
+metal, while in subsequent layers the bonds will grow weaker and weaker. Some
+inhibitors incorporate themselves into the corrosion product on the metal
+surface, forming a composite film that retards any further corrosion. Inhibitors
+used in oil production facilities, or for handling fuel oil, form films that attract oil
+from the system resulting in an oily, water repellent film on the metal surface.
+
+Inhibitor films are often electrodeposited onto mechanical parts, either as a
+cathodic or anodic reaction. Two kinds of resins are used as paints to coat these
+areas as follows::
+
+        •   Anion type resin, containing a carboxyl (RCO2H) group
+        •   Cationic type resin, containing an amine (RNH2)
+568   A1 •Third Class • SI Units
+
+
+
+                For example, the anodic reaction on iron in an aqueous environment is.
+
+                          2H2O → 4H+ +                O2(g)     +   4e-
+
+                        RCOO-          +   H+ → RCOOH (where R = resin body)
+
+                        Fe         →       Fe2+   +           2e-
+
+                      2RCOO-           +   Fe2+ → Fe(RCOO)2
+
+                The cathode reaction is:
+
+                          2H2O         +   2e-    →   2OH- +        H2(g)
+
+                In this example, the carboxyl part of the resin (RCOO-) attaches to the newly
+                formed Fe2+ cations, and coats the surface as Fe(RCOO)2, preventing further
+                corrosion.
+
+                Passivation
+
+                Passivating inhibitors cause the metal to corrode, creating a protective oxide film
+                that reduces further corrosion. The film imparts a more noble, metal-like
+                character to the anodic surface. Inorganic anodic inhibitors, such as chromates
+                and nitrates, are more efficient than the cathodic inhibitors and can function in
+                the absence of oxygen.
+
+                An example of this process is the reaction of iron or steel in a zinc phosphate,
+                Zn(H2PO4)2, solution. This example is given in two parts: the dissolution of the
+                iron, and the precipitation of the passivating film, Zn2Fe(PO4)2 • 4H2O, on the
+                surface of the iron.
+
+                              Fe + 2H3PO4 → Fe(H2PO4)2 + H2
+
+                             Fe(H2PO4)2 + Zn(H2PO4) + 4H2O → Zn2Fe(PO4)2 • 4H2O + 4H3PO4
+
+                Insufficient quantities of anodic inhibitor cause pitting when the protective film
+                does not completely cover the metal surface. The passivating film formed is
+                cathodic to the underlying metal, thus the metal corrodes wherever the film is
+                incomplete.
+
+                Chlorides or sulphates interfere with the passivation process and require higher
+                inhibitor concentrations. Any material in the water that is easily oxidized
+                consumes all or part of the inhibitor.
+                                                        Chapter 14 • Corrosion Principles   569
+
+
+
+Cathodic Precipitates
+
+Inorganic inhibitors, such as calcium carbonate, polyphosphates, and zinc salts,
+form precipitates on cathodic areas that slow down the corrosion reactions.
+Cathodic inhibitors are not as effective as anodic inhibitors, because the cathodic
+area that must be protected is usually much larger. Cathodic inhibitors are much
+safer to use, because the attack will not be intensified if there is a low
+concentration of inhibitor or there are crevices and corners where local
+concentration is low.
+
+The following cathodic deposition occurs in vessels that handle hard water. In
+hard water, the presence of magnesium and calcium ions is undesirable. These
+elements appear as bicarbonates: Mg(HCO3)2 and Ca(HCO3)2.
+
+Each combines, in alkaline conditions, with OH- to form insoluble compounds
+that deposit on the surface and act as cathodic inhibitors.
+
+                Ca(HCO3)2(aq) + Ca(OH)2(aq) → 2CaCO3(s) + 2H2O
+
+    Mg(HCO3)2(aq) + 2Ca(OH)2(aq) → Mg(OH)2(s) + 2CaCO3(s) + 2H2O
+
+Neutralization
+
+Neutralizers are added to a system to neutralize acids and increase the pH,
+thereby decreasing the corrosion rate. Neutralizing amines are volatile materials
+which are used in corrosion control of systems containing gas or steam. Their
+function is to neutralize the acidity in water that condenses or is carried over with
+gas. Ammonia is an example of a volatile neutralizer that is used for corrosion
+control in inert gas systems. Ammonia is often used to raise the pH of water
+from hydrogen cation softeners. Lime and soda ash are commonly used to
+neutralize acidic water.
+
+Some inhibitors must be applied continuously, while others are batch applied. It
+is important to be consistent in feeding inhibitors. If the inhibitor film is not
+continuous over the entire metal surface, some corrosion occurs. It is also
+important that the feed rate be correct. Continuously fed inhibitors are
+ineffective if the feed rate is too small or too large.
+570   A1 •Third Class • SI Units
+
+
+
+
+                 OBJECTIVE 5
+                 Describe the principles and applications for the following cathodic
+                 protection devices or systems: sacrificial anodes, galvanic anodes,
+                 impressed current system, groundbed system.
+
+
+
+                 CATHODIC PROTECTION
+
+
+                The principle of cathodic protection is to convert the whole metal surface into a
+                cathode. This is accomplished by forcing sufficient direct current to flow to the
+                structure being protected from the electrolyte so that there is no net flow of
+                current from any point on the metal surface to the electrolyte. When external
+                current (electrons) is applied to a corroding surface, part of the current goes to
+                the anodic areas and part of it goes to the cathodic areas, causing all areas to be
+                cathodic.
+
+                The current supplied to the protected structure is provided by connecting the
+                structure to a more reactive metal (galvanic protection) or by connecting to a
+                direct current power source (impressed current system). Cathodic protection
+                does not stop corrosion. It transfers the corrosion from the structure under
+                protection to another known location where the current discharging anode(s) can
+                be designed for long life and simple replacement.
+
+                Cathodic protection can only be applied to the surface of the metal exposed to
+                the same electrolyte as the anode. Cathodic protection for the exterior bottom
+                of a storage tank has no effect on internal corrosion of the tank from corrosive
+                water.
+
+                Sacrificial Anodes
+
+                Sacrificial anodes are used to reduce galvanic corrosion. They are made of
+                materials such as zinc or magnesium, which are lower on the galvanic series than
+                the materials of construction commonly found in the system. The sacrificial
+                materials corrode instead of the metals in the system, because of their anodic
+                position. Their use is limited to very small areas. For example, to properly
+                prevent corrosion, sacrificial anodes must be placed in each pass of each head in
+                a condenser or heat exchanger.
+
+                An excellent example of the use of sacrificial anodes is the installation of a
+                magnesium rod anode in a domestic water heater, as shown in Fig. 7. The
+                average life of a household water heater has nearly doubled since it became
+                common practice to provide the unit with a magnesium rod.
+                                                      Chapter 14 • Corrosion Principles        571
+
+
+In the water heater, the electrons flow from the magnesium rod to the steel tank
+through the metal-to-metal contact. This provides electrons to the heater shell
+causing it to become the cathode. This is cathodic protection in its simplest
+form, because no part of the tank is anodic, only the magnesium rod. No
+current leaves the steel tank to the water; all the current leaving the magnesium
+rod is anodic. One drawback to this design is the fact that the corrosion
+products from the sacrificial anode may provide a deposit for localized pitting
+attack.
+
+                                                                                    FIGURE 7
+                                                                                    Sacrificial Anode
+
+
+
+
+Galvanic Anodes
+
+Galvanic anodes are made of high purity metal alloys of magnesium, aluminum,
+or zinc. These materials are at the lower end of the galvanic series and will
+corrode more readily than steel in most soils and water. If one of these active
+metals is connected to a piece of steel and both are immersed in the same
+electrolyte, the more active metal tends to corrode (becomes anodic) and the
+steel stops corroding (becomes the cathode).
+
+When zinc and copper are electrically coupled and immersed in hydrochloric acid
+(HCl), zinc goes into solution at the anode and hydrogen is generated on the
+surface of the copper, as shown in Fig. 8. The current necessary for cathodic
+protection is produced by the different metals and the electrolyte (soil)
+connecting the two metals.
+     572     A1 •Third Class • SI Units
+
+
+
+FIGURE 8
+Galvanic Anode
+
+
+
+
+                       When galvanic anodes are buried in the soil, they are surrounded with a special
+                       backfill material that provides a uniform environment around the anode, which
+                       in turn promotes uniform anode consumption. The special backfill isolates the
+                       anode from direct contact with the soil, preventing the formation of passive
+                       films on the anode surface due to reaction with chemicals in the soil. The special
+                       backfill materials have low electrical resistance, which results in greater current
+                       output. A typical backfill material for magnesium anodes is a mixture of 75%
+                       hydrated gypsum, 20% bentonite clay, and 5% sodium sulphate.
+
+                       Typical applications of galvanic anodes include:
+
+                               •   Hot spot protection, which is protection to small areas of potential
+                                   high corrosion on uncoated sections of buried pipe.
+
+                               •   Protection of short, well coated buried pipelines
+
+                               •   Internal protection of vessels, which are partly filled with water, such
+                                   as tanks, separators, treaters, and filters
+
+                       Fig. 9 shows two typical galvanic anode installations: the one on the left is a
+                       packaged installation, and the one on the right is installed in place. In these
+                       examples, the anodes are required for pipeline protection. When several anodes
+                       are buried close together and electrically connected to function as a single unit,
+                       the anode grouping is called a groundbed.
+                                                      Chapter 14 • Corrosion Principles         573
+
+
+
+                                                                                     FIGURE 9
+                                                                                     Typical Methods of
+                                                                                     Galvanic Anode
+                                                                                     Installation
+
+
+
+
+Cathodic protection current must be direct current. In some cases, sufficient
+current can be obtained from galvanic anodes connected to the structure under
+protection. Large currents are provided by transformers supplied by alternating
+current. The alternating current is then rectified to provide the necessary direct
+current.
+
+Impressed Current Systems
+
+Impressed current systems are used where large currents are required. Anodes
+used in impressed current systems are made of materials that do not corrode or
+deteriorate appreciably. Graphite or high-silicon cast iron are common choices
+for soil work. Lead alloys and platinized titanium are used in saltwater service.
+Anodes used in soils are normally installed as a groundbed. Each anode is
+surrounded by low resistance backfill, such as metallurgical coke, to increase
+current discharge efficiency.
+
+The most common source of current for an impressed current system is a
+rectifier that transforms AC into DC. Other power sources used in remote
+locations are thermoelectric generators (which burn natural gas), solar cells, and
+wind driven generators.
+
+Note: The negative terminal of the rectifier must always be connected to the
+      structure, which is to be protected, and the positive terminal must be
+      connected to the groundbed. If the terminals are inadvertently reversed,
+      severe corrosion of the structure will result.
+      574    A1 •Third Class • SI Units
+
+
+
+                       Fig. 10 is a typical impressed current cathodic protection system that utilizes a
+                       groundbed made up of many anodes connected together. Notice that the
+                       positive side of the rectifier is connected to the anodes in the groundbed and the
+                       negative side is brazed to the pipe. A brazed connection is superior to a
+                       mechanical connection, which could corrode in a very short time.
+
+FIGURE 10
+Typical Impressed
+Current Cathodic
+Protection System
+
+
+
+
+                       The anode may be one of the following:
+
+                               •   A consumable, such as scrap or cast iron
+                               •   A semi-consumable, such as silicon cast iron
+                               •   A non-consumable, such as a lead alloy
+
+                       In the case of the non-consumable electrode, the electron reaction is normally as
+                       follows:
+
+                                          2H2O → O2 + 4H+ + 4e-
+
+                       or in sea water:
+
+                                          2Cl- → Cl2 + 2e-
+
+                       Consumable electrodes are relatively inexpensive, but require regular replacement
+                       and contaminate the environment. Inert electrodes are quite expensive.
+                                                      Chapter 14 • Corrosion Principles   575
+
+
+
+Groundbed Systems
+
+Well type, or deep groundbeds are used in cathodic protection systems where the
+soil has a high electrical resistance, or when rocks on the surface make
+conventional groundbeds impossible. They are also used in congested areas
+where it is not possible to obtain sufficient right of way for a conventional
+system. The well is drilled with a conventional drilling rig to a depth of up to
+200 meters. They are more expensive to install but are not affected by seasonal
+moisture conditions. It is very important to take extra precaution when installing
+and burying the groundbed equipment to protect the electrical connections,
+wiring and insulation since once it is buried it is very difficult to repair any
+damage that may have occurred. The deep system uses the same type of anodes
+as in the impressed current system. The well must be vented to prevent the
+accumulation of chlorine gas, which could build up around the anodes. Gas
+accumulation can cause the anodes to become electrically insulated and make the
+system ineffective. This type of system is shown in Fig. 11.
+     576    A1 •Third Class • SI Units
+
+
+
+FIGURE 11
+Typical Deep
+Groundbed Cathodic
+Protection System
+                                                      Chapter 14 • Corrosion Principles   577
+
+
+
+
+OBJECTIVE 6
+Describe the principles and applications of the following corrosion
+monitoring devices: coupons, electrical resistance probes, galvanic
+probes, hydrogen probes.
+
+
+
+
+COUPONS
+
+
+Coupons are pieces of metal inserted into a system to evaluate one or more of
+the following:
+
+       •   System corrosiveness
+       •   Material performance
+       •   Inhibitor performance
+
+They are weighed before insertion into the system, and after removal from the
+system, to determine the mass of metal lost to corrosion.
+
+Coupons come in several geometric shapes:
+
+       •   Flat plates are the most common type and are usually installed in
+           pairs so duplicate measurements can be made
+
+       •   Metal rods 6.4 mm in diameter are commonly mounted in groups of
+           6 or 8, but may be installed singly
+
+       •   Banded coupons in which a rubber band is wrapped around a
+           conventional coupon to create a crevice, when oxygen is suspected;
+           the crevice creates a concentration cell and attack occurs under the
+           band
+
+       •   Spools or nipples are mounted in the system so they can be removed
+           for evaluation; they may be threaded or flanged on both ends
+
+Coupon Holders and Insulators
+
+Coupons must be installed so they are electrically insulated from the structure
+that is being tested. If the coupon and structure are electrically connected, the
+corrosion coupon corrodes faster than the structure.
+
+Holders must be designed so they can be isolated from the fluid stream by valves
+for removal. Retractable holders, which can be withdrawn while the system is
+under full operating pressure, are used.
+      578      A1 •Third Class • SI Units
+
+
+
+                         Fig. 12 is an example of a “slip-in rack” which can be inserted into and removed
+                         from equipment in operation. It requires a gate valve and a suitable sized nozzle
+                         to serve as a retraction chamber. A coupon holding rod is contained in the
+                         retraction chamber, which is flanged to the gate valve. The other end contains a
+                         packing gland through which the coupon holder passes.
+
+                         Coupons are mounted on the rod in the extended position then drawn back into
+                         the retraction chamber. After bolting the chamber to the gate valve, the valve is
+                         opened and the coupons are “slipped” into the process stream.
+FIGURE 12
+Slip-In Rack
+
+
+
+
+                         Fig. 13 is an insert rack coupon holder. It requires flanged connections that
+                         allow easy access to the system and, in this application, the process must be shut
+                         down to install the rack.
+
+FIGURE 13
+Insert Rack
+                                                        Chapter 14 • Corrosion Principles   579
+
+
+Coupons held by a threaded plug can be screwed into a coupling attached to a
+line or vessel. The coupling also has external threads over which a valve can be
+installed. A retriever mechanism attached to the valve can reach through the
+open valve, unscrew the plug, and withdraw it so that the valve can be closed
+again. This method can be used even when the system is under high pressure.
+
+
+ELECTRICAL RESISTANCE PROBES
+
+The electrical resistance (R) of any conductor is given by:
+
+                              ρL
+                    R    =
+                              A
+
+        Where:      ρ    =    the resistivity (temperature dependent)
+                    L    =    the length of the conductor
+                    A    =    the cross sectional area of the conductor
+
+The above formula indicates that as the area of a conductor decreases, the
+resistance increases. This principle is used to measure corrosion loss. A loop of
+wire is inserted into the system and allowed to corrode. As it corrodes, its
+electrical resistance increases because its cross-sectional area decreases. As long
+as the wire is intact, the length remains constant.
+
+An instrument that measures the ratio of the resistance of the wire that is
+exposed to corrosion, to the resistance of an internal reference wire that is not
+exposed to corrosion, is attached to the probe. The temperature, as well as its
+area, affects the resistance of the exposed wire so a temperature-compensating
+element must be incorporated in the probe. This type of probe is shown in Fig.
+14.
+
+The corrosion readings are plotted versus time and the slope of any portion of
+the curve is converted to corrosion rate.
+
+Since the resistance probe requires no electrolyte to carry current, it can be used
+in gas systems to measure corrosion from stack gases. Accumulation of
+corrosion products such as iron sulphide can cause a decrease in resistance that
+causes an apparent decrease in corrosion rate, hence the need to periodically
+remove the probe and clean it. Shorting of the wire probe can also occur. The
+probe does not measure pitting corrosion reliably so it also must be removed and
+checked for pitting on a regular basis.
+      580     A1 •Third Class • SI Units
+
+
+
+FIGURE 14
+
+Electrical Resistance
+Probe
+
+
+
+
+                         GALVANIC PROBES
+
+
+                        When two dissimilar metals are immersed in water and connected electrically, a
+                        current will flow because of their natural potential difference. The current flow is
+                        proportional to the corrosiveness of the system. A typical assembly contains
+                        brass and steel electrodes connected to an ammeter to measure current flow. It
+                        does not give a direct measurement of corrosion, but detects changes in the
+                        corrosiveness of the system.
+                                                        Chapter 14 • Corrosion Principles       581
+
+
+Fig. 15 is an example of a galvanic probe assembly.
+                                                                                       FIGURE 15
+                                                                                       Galvanic Probe
+                                                                                       Assembly
+
+
+
+
+HYDROGEN PROBES
+
+
+A hydrogen probe provides a means of measuring the rate at which hydrogen
+enters the steel and diffuses to the exterior surface. Many of the hydrogen atoms
+generated by the corrosion action at the cathode diffuse through the steel and are
+released at the exterior surface of the metal. It provides an indirect indication of
+the corrosion rate, especially in an environment containing H2S.
+
+The simplest form of a hydrogen probe is a hollow, thin walled, steel tube that is
+sealed on one end and equipped with a pressure gauge on the other end. The
+tube is inserted into the system and corrosion occurs on the external surface of
+the tube.
+
+Hydrogen generated by the corrosion reaction permeates through the wall of the
+tube into the hollow interior, causing the pressure to increase. The rate of
+pressure increase is proportional to the corrosion rate.
+     582     A1 •Third Class • SI Units
+
+
+
+                       Hydrogen permeation can also be measured using an electrochemical cell that is
+                       attached to the outside surface of the pipe or vessel. Fig. 16 is an example of a
+                       Palladium Foil Hydrogen Patch. Palladium is a silver-white ductile malleable
+                       metallic element of the platinum group that is used especially in electrical
+                       contacts. The Palladium Foil probe is attached to the outside of the vessel. The
+                       Palladium serves as a collector and catalyst for the oxidation of hydrogen that
+                       permeates through the vessel wall. The cell attached to the foil contains stainless
+                       steel electrodes in 90% sulphuric acid. The current required to oxidize the
+                       hydrogen is measured and is proportional to the corrosion rate inside the vessel.
+
+FIGURE 16
+Palladium Foil
+Hydrogen Patch Probe
+                                                       Chapter 14 • Corrosion Principles   583
+
+
+
+
+OBJECTIVE 7
+Describe corrosion inspection procedures, including ultrasonics and
+radiography.
+
+
+
+
+CORROSION INSPECTION PROCEDURES
+
+
+In addition to corrosion coupons and probes, the following procedures can used
+to inspect for corrosion:
+
+       •   Direct observation
+       •   Magnetic particle
+       •   Dye penetrant
+       •   Ultrasonic
+       •   Radiographic
+
+
+DIRECT OBSERVATION
+
+Whenever a plant or a piece of equipment is shut down, the opportunity should
+be taken to make an inspection for corrosion damage. Much of the value of a
+visual inspection is lost unless measurements are taken in quantitative terms, and
+the values carefully recorded. Too often, the inspection serves only to determine
+whether the equipment needs replacing, repairing, or reconditioning. Damage
+too slight to call for immediate remedial action may not even be recorded.
+
+The first item to record is a description of the general nature and appearance of
+the corrosion. Defined terms must be employed in the description so
+observations by different inspectors are comparable. The following terms are
+useful to describe the degree of attack at a given location. When inspecting and
+documenting corrosion in equipment and piping it is important that the person
+doing the inspection follow certain procedures and use standardized descriptors.
+This will allow for subjective tracking of the corrosion and give clear information
+from which critical strategic planning can be done. The corrosion must be
+evaluated in terms of localized wastage, current corrosive activity and
+aggressiveness and the overall pattern of the corrosion including total area
+involved in the attack. The following terms are useful to describe the degree of
+corrosion attack and may be used with specific data to help standardize and track
+corrosion throughout your facility.
+584   A1 •Third Class • SI Units
+
+
+
+                Active/Passive
+
+                When evaluating the corrosion it is very important to recognize whether the
+                corroded surfaces look to be in an active state or a non-active or passive state.
+                Clean metal surfaces, rough, sharp edges, and a shiny metal appearance in and
+                around the corrosion tend to indicated active corrosion just before the
+                equipment was taken out of service. Alternately smoothed dull surfaces and
+                corrosion sites coated with deposits and iron oxides tend to indicate old and
+                inactive corrosion. Therefore the inspector should document whether he/she
+                feels the corrosion was active or passive at the time of inspection.
+
+                No Corrosion
+                This term describes the metal surface when it appears to be entirely unaffected.
+
+                Definite Surface Corrosion
+                This describes the condition when the attack is deep enough to catch a knife
+                blade. It may be further described as “dulled”, “matte”, or “roughened”.
+
+                Shallow Metal Attack
+
+                This describes the removal of a perceptible, although hardly measurable, amount
+                of metal from the surface.
+
+                Pitted/Grooved
+                This term is used when metal is removed to a measurable depth. The size,
+                depth, shape, and distribution of pits and grooves must be described. The
+                direction of grooving and the configuration of pits must be noted. This
+                information is critical because grooving and grouping of pits can weaken the
+                structure more than random scattering. In addition, the grouping provides
+                valuable clues to the source of the corrosion.
+
+                Blistering/Scaling
+                This occurs when thin layers are flaked off from the metal surface and is an
+                indication of hydrogen diffusion. Blisters often indicate an earlier stage of the
+                same or similar type of attack.
+
+                 MAGNETIC PARTICLE INSPECTION
+
+
+                Magnetic particle inspection is a method of locating cracks that extend to the
+                surface of the metal part. This inspection technique can only be used with
+                materials that can be magnetized such as carbon steel.
+                                                        Chapter 14 • Corrosion Principles   585
+
+
+The part to be inspected is magnetized using an electromagnet or a large
+permanent magnet. Cracks in the metal surface break the magnetic lines of force
+and produce local leakage fields. When finely divided magnetic particles, such as
+iron powder, are sprinkled on the magnetized surface, they are attracted to the
+cracks by the localized fields making it possible to determine the size and exact
+location of cracks.
+
+
+DYE PENETRANT INSPECTION
+
+This method detects flaws or cracks that extend to the surface of a metal. A low
+viscosity, low surface tension liquid is applied to the clean metal surface. The
+liquid will be drawn into any cracks or surface discontinuities by capillary action.
+The excess fluid is wiped from the surface and a developer is applied that acts
+like a blotter and draws the liquid back out of the defect.
+
+There are two types of penetrants in general use. One contains a red dye that
+gives a good contrast with the white developer. The other contains a dissolved
+material that makes the penetrant fluorescent under ultraviolet light, and
+therefore readily visible.
+
+
+ULTRASONIC INSPECTION
+
+Ultrasonic inspection is a widely used non-destructive method of corrosion
+detection that can be utilized when the equipment is out of service or in some
+cases, when the equipment is in service if the surfaces to be tested are not too
+hot and not moving or vibrating excessively. Ultrasonic devices can identify the
+thickness of the metal “wall” being inspected as well as detect cracks, defects or
+discontinuities that continue beneath the surface of the metal.
+
+The basic principle of ultrasonic inspection is to generate high frequency sound
+waves and transmit them into the material being inspected. These waves travel
+through the object until they encounter the opposite surface or an internal
+discontinuity. Either an interface or a discontinuity reflects the sound waves
+back to their origin where they can be detected. The time interval between
+transmission of the ultrasonic wave and the arrival of the reflected wave back to
+the point of transmission is directly proportional to metal thickness or the depth
+of the flaw.
+
+Ultrasonic waves are generated by transducers that are made from piezoelectric
+materials such as quartz. These materials are capable of expanding and
+contracting when subjected to a changing electrical field and produce an
+electrical potential when the material is placed under mechanical stress.
+Therefore, an ultrasonic transducer can be placed on a metal surface and used to
+both create and detect ultrasonic energy.
+586   A1 •Third Class • SI Units
+
+
+
+
+                 RADIOGRAPHY
+
+
+                Radiography is a nondestructive tool used for corrosion detection. Radiographic
+                inspections can be carried out while equipment is in service.
+
+                Either X-rays or gamma rays can be used. Gamma radiography is the most
+                widely used method of inspecting process equipment. The process involves
+                passing gamma rays from a source, through the object being inspected, onto a
+                piece of photographic film. When developed, the film is called a radiograph.
+
+                The amount of radiation that passes through a metal in a given length of time is
+                inversely proportional to its thickness. This means that more radiation passes
+                through a thinned, corroded area than through a thicker undamaged area. The
+                photographic film becomes darker as it is exposed to increased amounts of
+                radiation. Therefore, pits or corroded areas show up as dark spots on the
+                radiograph.
+
+                Radiographs are frequently taken in the horizontal plane to give a profile of pipe
+                walls. They can also be taken in the vertical plane to establish the pattern of
+                attack on the bottom or top of piping or vessels.
+

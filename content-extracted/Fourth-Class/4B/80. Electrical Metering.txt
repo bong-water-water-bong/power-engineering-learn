@@ -1,0 +1,382 @@
+                                                                           4th Class • Part B1
+
+                                                          CHAPTER 80
+
+
+                             Electrical Metering Devices
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Discuss the designs and uses of electrical metering devices.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe how voltage, current and resistance are measured in an electric circuit.
+
+    2. Describe the construction and operation of a kilowatt hour meter.
+
+
+
+
+                                                                                                 225
+                                                              Unit 19 • Chapter 80 • Electrical Metering Devices
+226
+
+
+      INTRODUCTION
+      The student should note that electrical work is restricted to persons who have been properly trained.
+      One definition of “electrical work” is: “the installation, alteration, repair or maintenance of an electrical
+      system designed to provide heat, light or power in or on buildings or structures.”
+      Before commencing any electrical work, you should be aware of the legal responsibilities and limitations
+      on the work you can do. If you have any doubt, you should contact the local electrical inspector at the
+      Department of Labour for clarification of your situation. Should you violate the regulations, you will be liable,
+      as will your supervisor for allowing or directing your work. Certain types of electrical work can be performed
+      by building maintenance people, such as replacing light bulbs, but only in safe areas. In areas classified as
+      hazardous, such as ammonia refrigeration plants, some areas in gasoline filling stations or gas processing
+      plants, an electrical qualification is required to do any electrical work (including changing light bulbs).
+
+
+      APPLICATIONS
+      Electrical test meters come in two basic types: analog and digital. Analog meters have a moving pointer in
+      front of a scale; whereas digital meters most often display a row of numbers. There are exceptions, but most
+      meters fit this description. Both types of meter can display the same electrical values, the most common
+      being voltage, current and resistance. For basic electrical measurements they can be considered the same,
+      though further studies will show the relative advantages of one type over the other in specific applications.
+      You must also know whether the electricity you are going to measure is alternating or direct current. Batter-
+      ies produce a steady voltage, for example, 12 volts, and should be measured on the direct current (DC) scale.
+      House wiring, 120 volts, is alternating current (AC).
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 19 • Chapter 80 • Electrical Metering Devices                                                                227
+
+
+
+  O BJECTIVE 1
+    Describe how voltage, current and resistance are measured in an electric circuit.
+
+
+
+
+VOLTAGE MEASUREMENT
+Voltage measurement is probably the most common electrical measurement used to verify electricity is
+present. To measure voltage, select the highest voltage range on the meter on the alternating or direct cur-
+rent scale. Reduce the range till the reading appears at about the middle of the scale (analog), or occupies
+most of the numbers (digital). By selecting the wrong current (AC or DC), incorrect readings or no reading will
+be indicated which could lead you to assume that no voltage is present, with harmful results.
+A voltmeter is connected in parallel and used to measure the potential diﬀerence between two points in an
+electric circuit. Figure 1 shows some ways in which a voltmeter can be connected in an electrical circuit.
+
+Figure 1                  Voltmeter Connections
+
+
+
+
+                    (a)                                                   (b)
+
+To prevent the voltmeter itself from interfering with or altering the voltage in the electric circuit being
+metered, some key design issues must be addressed.
+A voltmeter must oﬀer a high resistance to current flow because:
+    1. only a very small current, suﬃcient to cause full scale movement of the moving coil and pointer, is
+       permitted when full scale voltage is applied.
+    2. the voltmeter must not cause a current drain, which would reduce the voltage being measured, on
+       a voltage source or around an electrical load.
+The terminals of portable and panel meters are marked to indicate polarity. A red color or a plus (+) sign
+indicates the positive terminal, while a black color or a minus (-) sign indicates the negative. Lead wires are
+used to connect the meter to the circuit at the desired point of voltage measurement. In the case of portable
+meters, the test leads have special connections on one end, such as a spring loaded clamp, so the leads can
+be connected across the bare terminal of a voltage source or electrical equipment.
+
+
+CURRENT MEASUREMENT
+Current measurement gives an indication of the amount of power a device is using. For example, an electric
+motor that is turned oﬀ will consume zero amperes (amps); whereas, a motor running could draw 10 amps.
+The current draw is a function of the load on the motor. If the motor drives a pump which is moving a large
+amount of liquid, it will draw a high current; whereas, the same pump moving a small amount will generally
+draw a low current. A bearing starting to seize will increase the load on the motor and increased current will
+result. High current causes fuses to blow and trips circuit breakers, so when a breaker trips for no obvious
+reason, a current or load test should be done.
+
+
+
+
+                                            Fourth Class • Part B1
+                                                              Unit 19 • Chapter 80 • Electrical Metering Devices
+228
+
+      When placed in a circuit, an ammeter must have low resistance so that reduction of the circuit current flow
+      being measured will be negligible. As all the current flow in a circuit must pass through the moving coil and
+      the shunt resistance, an ammeter must be connected in series with the equipment where the current flow
+      is being measured. Connecting the meter in parallel with the circuit will blow the fuse and possibly damage
+      the meter, or cause an injury to the operator.
+      Figure 2(a) shows an ammeter connected in a series circuit, while Figure 2(b) shows a meter connected
+      to each branch of a parallel circuit. The total current in this parallel circuit will be the sum of current flows
+      through both meters.
+      Note:   In both circuits the positive terminal of the meter is always connected to the higher potential or
+              positive terminal of the voltage source. The shunt resistance is part of the ammeter circuit in
+              Figure 2(a), not part of the series circuit.
+      Figure 2             Ammeter Connection to a Circuit
+
+
+
+
+                              (a)                                                  (b)
+
+
+      When selecting a suitable ammeter for a particular circuit, choose a range such that, at normal current flow,
+      the pointer will be somewhere near the mid-scale position. If the range is such that, at normal current flow,
+      the pointer is near maximum indication, any abnormal surge of current could drive the pointer oﬀ scale and
+      damage the meter movement. Manufacturers usually install a shunt resistance for a particular range so the
+      value of the shunt resistance does not have to be calculated unless one wishes to change the range of the
+      meter. These shunt resistors are built into the meter body.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 19 • Chapter 80 • Electrical Metering Devices                                                               229
+
+
+The Clamp-On Ammeter
+The clamp-on ammeter uses a basic transformer principle (see chapter on Transformers) to obtain a mea-
+surement of the amount of current flow through a conductor. The intensity of the magnetic flux is propor-
+tional to the magnitude of the current flow in the conductor. The wire acts as the primary of the transformer,
+the jaws as the transformer core, and a coil inside the ammeter housing as the secondary connected to the
+ammeter circuit.
+Alternating current flow passing through a conductor produces magnetic flux around the conductor. When
+the jaws of the clamp-on meter encircle the conductor, the magnetic flux passes through the jaws linking
+the primary to the secondary of the “transformer”. The alternating magnetic flux cutting the secondary
+coil induces an electromotive force in the secondary coil producing current flow through the meter circuit.
+The magnitude of the current produced in the secondary coil is directly proportional to the current flowing
+through the conductor. Figure 3 illustrates a clamp-on ammeter.
+
+Figure 3          Clamp-On Ammeter
+
+
+
+
+Using the clamp-on ammeter is a simple procedure. However, a few basic techniques are helpful to obtain
+maximum benefit from the meter.
+Clamping the jaws around the current-carrying wire creates the transformer circuit. If the jaws are dirty or
+misaligned, the reading obtained may be inaccurate.
+When taking a current reading, always start on the highest possible scale and work toward the lower
+scales to prevent damage to the meter. Driving the meter oﬀ scale with a high reading will damage it. Do
+not cycle a motor oﬀ and on with the meter clamped on to the motor line, unless the meter is set to a high
+scale first. This practice will prevent damage from motor-starting currents which are higher than the low
+scale capability of the meter.
+Never clamp the jaws of the meter around two wires at the same time. If currents are flowing in the opposite
+direction, the magnetic fields will cancel each other and the meter will read zero. On two wires of a three-
+phase voltage system, an incorrect reading will result.
+
+
+
+
+                                          Fourth Class • Part B1
+                                                              Unit 19 • Chapter 80 • Electrical Metering Devices
+230
+
+
+      RESISTANCE MEASUREMENT
+      Resistance measurement indicates the ability of a material to conduct electricity. If an insulator is being
+      tested, a megohmmeter is used for its higher voltage. For an insulation test, values in the tens of megohms
+      or higher are measured, therefore a higher voltage is required to force a small current through a high resis-
+      tance. For electronics, the resistance values are lower, so less voltage is required to push a small test current
+      through the circuit and the ohms range of a multimeter can be used. Most often with electronics we are
+      measuring the electrical resistance of a conductor. For example, is a 100 Ω resistor actually 100 Ω or some
+      other value due to a fault in the circuit?
+      Insulation testing is done to test for electrical leakage, which would indicate a fault, such as a motor with
+      water inside it or the breakdown of insulation within a cable. The megohmmeter is a combination of a high
+      voltage generator (often hand operated) and a sensitive ammeter. Care should be taken when using this type
+      of meter when voltages in excess of 500 volts are present. The shock is similar to holding onto the spark plug
+      on a car engine.
+
+      The Megohmmeter
+      The megohmmeter, or “megger”, is capable of measuring resistance of millions of ohms, as the term “mega”
+      indicates. Its purpose is to test for insulation breakdown on conductors. The megger consists of the follow-
+      ing:
+          1. A hand operated DC generator which generates the necessary voltage for taking measurements.
+             These generators usually provide a supply voltage up to 1000 volts DC, although generators are con-
+             structed for higher voltages to measure higher ranges of resistance. The hand crank has a friction
+             clutch that slips when the speed of rotation exceeds that which will produce the maximum required
+             voltage, thus keeping the output to a safe value. Although hand cranks are still used and have some
+             advantages, most megohmmeters today use batteries. Handheld units can generate 1000 volts using
+             AA batteries.
+          2. The instrument mechanism that indicates the resistance being measured. Two coils are wound on a
+             light frame around a (stationary) core. Current to the coils is supplied by the hand driven generator
+             or by battery. The measuring mechanism is connected to the external circuit, as shown in Figure 4,
+             where the resistance of the conductor insulation is equivalent to the unknown resistance Rx.
+      Figure 4          Megohmmeter
+
+
+
+
+      The following rules should be followed when doing megohmmeter tests:
+          1. As with ohmmeter tests, the circuit or equipment being tested must be de-energized.
+          2. Know exactly what components are included in the circuit being tested.
+          3. To prevent damage to the meter, and for personal safety, be sure that all capacitors in the circuit
+             are discharged before and after the test. Capacitors are devices which can store electric charge after
+             current to them has been stopped. They may take up to several minutes to discharge completely.
+          4. Do not hold the contact or bare part of the test leads when the meter is energized, as electrical
+             shock may result.
+      The measurement of ohms is diﬀerent from other electrical measurements in that it is done with no power
+      applied to the circuit. To do otherwise could result in damage to the test meter (it could blow up or melt
+      down, blow an internal fuse or trip a internal circuit breaker). A battery, within the meter, supplies a small
+      known voltage. By measuring the current flow through an external circuit, resistance is implied due to Ohm’s
+      Law.
+
+
+                                                 Fourth Class • Part B1
+Unit 19 • Chapter 80 • Electrical Metering Devices                                                                231
+
+
+To compensate for slight changes in battery voltage and internal resistance, the meter should be calibrated
+to zero before each test. This calibration is done by joining the test leads together, with no external circuit
+connected, and adjusting the zero knob so that the scale reads zero ohms. Resistance can now be correctly
+measured by adjusting to the most suitable range. In an ohm meter with a dial pointer, use the lowest scale
+for this procedure - usually Rx1. In a digital ohm meter, the meter selects the range internally.
+To measure an unknown resistance, refer to the arrangement in Figure 5. Never connect an ohmmeter to an
+energized circuit. The circuit should be open; otherwise, the internal meter movement will be damaged by
+excessive current flow if the circuit is energized connecting the test leads across the section of the circuit
+to be measured causes the current produced by the battery in the meter to flow through R1 and R2 of the
+circuit.
+The amount of current flow will depend on the total resistance in the external circuit and inside the meter.
+Since the meter resistance is fixed, the amount of current flow through the moving coil and its degree of
+movement will depend on the value of R1 and R2. As this resistance increases, current flow through the mov-
+ing coil decreases and causes further deflection of the pointer from zero on the right end of the scale. The
+pointer indicates the combined resistance of R1 and R2 in this example.
+
+Figure 5          Measurement of Resistance with an Ohmmeter
+
+
+
+
+                                           Fourth Class • Part B1
+                                                             Unit 19 • Chapter 80 • Electrical Metering Devices
+232
+
+
+
+        O BJECTIVE 2
+          Describe the construction and operation of a kilowatt hour meter.
+
+
+
+
+      KILOWATT HOUR METERS
+      Kilowatt hour (kWh) meters are used to register the amount of power used in a period of time. They consist
+      of a small motor whose speed is proportional to the power consumed by the equipment being supplied.
+      The components of the kWh meter are the same as a wattmeter:
+           • a voltage coil
+           • a current coil
+           • a compensating coil
+           • a revolving disk
+           • a registering mechanism
+      The revolving disk operates similarly to an induction motor, driven by a rotating magnetic field proportional
+      to the current used and potential applied. The revolving disk drives a registering mechanism which indicates
+      the amount of energy used.
+      The alternating current in the voltage and current coils produces an alternating magnetic flux at the poles,
+      inducing current in the disk. The torque produced on the disk is proportional to the product of the eddy cur-
+      rents in the disk and the flux from the load current coils. The torque is, therefore, proportional to the power
+      used by the load. The retarding action necessary to produce a counter torque is provided by permanent
+      magnets acting on the disk.
+      Polyphase meters may have one disk and set of coils for each phase, all driving the same register.
+
+      Demand Meters
+      A demand meter is a kWh meter with the addition of another face and two pointers, one red and one black.
+      The kWh consumption accumulates on the typical dials, while the kW or kVA being used at the particular
+      moment is indicated by the red pointer. As the red pointer moves up the scale with increasing demand for
+      power, it catches up to the black pointer and carries the black pointer with it. When the demand decreases,
+      the red pointer moves down scale, following the actual demand. However, the black pointer remains at the
+      highest position to which it was moved, indicating the highest demand during the period until it is manually
+      reset.
+      Utilities may levy a surcharge to commercial consumers based on the peak demand during each billing pe-
+      riod. The peak demand is also a function of the time of day and year which is usually defined by the utility
+      as 5-7 p.m. in the evening of certain days in late December or early January. The utility must have enough
+      capacity to meet all consumers’ peak demands at the same time, if such an occurrence comes about. A con-
+      sumer’s average use of power may be as low as 25% of the peak demand.
+      Even though the consumer’s average consumption is low, the utility has installed generating and distribut-
+      ing equipment to meet the peak requirements. The surcharge, or demand charge, is used to pay for that
+      service.
+
+      How to Read a kWh and Demand Meter
+      The following is general information on how to read an energy (kWh) and demand (kW or kVA) meter, as
+      shown in Figure 6. The utility will provide information to aid in comparing the bill to the readings.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 19 • Chapter 80 • Electrical Metering Devices                                                                    233
+
+
+Figure 6           Meter Reading
+
+
+
+
+By reading the dials at the top of the meter, the amount of energy (kWh) used can be determined. Figure 7
+is a close-up of the dials showing four of them. However, larger energy users may have five or more dials on
+their meters. Each dial rotates in the opposite direction from the one beside it. Starting on the right, the first
+dial rotates clockwise, the second one counter clockwise, the third one clockwise, and so on.
+
+Figure 7           Close-Up of kWh Meter Dials
+
+
+
+
+Note that numbers on the dial are in correct numerical sequence for the direction the dial rotates. As the first
+dial completes a full revolution, the second dial will rotate 1/10 of a revolution. As the second dial completes
+a full revolution, the third dial will rotate 1/10 of a revolution.
+The dials are read from right to left and the numbers are written down in the same order. When the pointer
+on the dial is between two numbers, it is recorded as the smaller number. For example, the meter reading
+in Figure 7 is 3641.
+Try to read the meters in Figure 8. The first dial reads 1, the second dial 3, the third dial 8 and the fourth dial
+appears to be at 8. However, as the third dial has not completed an entire revolution, (from 0 back to 0), the
+pointer of the fourth dial has not actually moved a full 1/10 of a revolution to 8. The actual reading of the
+fourth dial is 7 and the energy reading of these dials is 7831 kWh.
+Figure 8           Example Energy Reading
+
+
+
+
+                                            Fourth Class • Part B1
+                                                              Unit 19 • Chapter 80 • Electrical Metering Devices
+234
+
+
+      Demand Reading
+      The demand scale has two pointers, one red and one black. These are used to provide the reading, as shown
+      in Figure 9. The black pointer indicates the maximum demand during the billing period. When the red pointer
+      advances, it drives the black pointer forward at the same rate. However, when the red pointer retreats, the
+      black pointer remains stationary, indicating the maximum demand.
+      The black pointer is manually reset back to the red pointer after the reading is recorded. This procedure is
+      repeated during each time the utility reads the meter.
+      Figure 9              Demand Meter Scale
+
+
+
+
+      The actual voltage and current used may be too large to be registered by the meter since the meter’s regis-
+      tering ability is often only a small percentage of the actual load. Similarly, the distance between two cities
+      may be 500 km (310.5 miles), but on a map this distance might be represented by only 5 cm (1 in.)
+      The meter multiplier is similar to the map scale in that it relates the meter’s scaled down reading to the
+      actual consumption. A meter has both an internal and an external multiplier. The product of these two factors
+      provides the overall multiplier. The internal multiplier is shown on the face of the meter in Figure 6.
+      Assume 600 volts and 400 amperes are required by an operation. The maximum capacity of the meter is
+      120 volts and 5 amperes. The volts and amperes must be reduced or stepped down by transformers before
+      entering the meter. The amount by which they are reduced is known as the multiplier. In this example:
+              600 ÷ 120 = 5 the voltage multiplier
+                 400 ÷ 5 = 80 the current multiplier
+                  5 × 80 = 400 a combined multiplier known as the external multiplier
+      The external multiplier may not be indicated on the meter. The internal multiplier (shown on the face of the
+      meter) is a result of the mechanical workings of the meter.
+              Internal multiplier × external multiplier = overall multiplier
+      In this example, for the meter in Figure 10, the overall multiplier would be 2 × 400 = 800. The overall multipli-
+      er is indicated on the energy bill. These multipliers aﬀect both the kWh (energy) and demand readings. The
+      demand meter internal multiplier may be diﬀerent from the kWh multiplier.
+
+
+                                                 Fourth Class • Part B1
+

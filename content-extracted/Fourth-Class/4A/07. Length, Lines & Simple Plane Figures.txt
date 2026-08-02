@@ -1,0 +1,543 @@
+                                                                          4th Class • Part A1
+
+                                                               CHAPTER 7
+
+                                                 Length, Lines &
+                                            Simple Plane Figures
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe measurement of length, types of lines and angles, and calculate perimeters and
+    areas of simple plane figures.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe linear measurement systems and convert measurement units from one system
+       to another.
+
+    2. Define parallel and perpendicular lines and types of angles.
+
+    3. Describe types of simple plane figures, including triangles and quadrilaterals, and
+       calculate their areas.
+
+    4. Describe the components of a circle and find its circumference, area and diameter.
+
+
+
+
+                                                                                                87
+        Unit 1 • Chapter 7 • Length, Lines & Simple Plane Figures
+88
+
+
+
+
+     Fourth Class • Part A1
+Unit 1 • Chapter 7 • Length, Lines & Simple Plane Figures                                                      89
+
+
+
+  O BJECTIVE 1
+    Describe linear measurement systems and convert measurement units from one system
+    to another.
+
+
+
+LINEAR MEASUREMENT SYSTEMS                                   CONVERSIONS
+Length
+Length can be thought of in two diﬀerent ways:
+    • an object is a number of units long.
+     • the ends of an object are displaced from each other by a number of units.
+In the second case, movement of a person, vehicle or object can be considered as a displacement from one
+point to another.
+Throughout history, length has been judged by several diﬀerent standards. Many were associated with
+human body measurement. The “cubit”, length of the forearm from the elbow to the tip of the middle finger,
+ranged from about 46–53 cm depending on whose arm was being used. The “foot” finally became standard-
+ized at 12 inches or 34.48 cm to eliminate the variations in diﬀerent “foot” sizes used.
+
+Imperial Measure
+(also United States Customary System (USCS))
+        12 inches (in) = 1 foot (ft)
+                3 feet = 1 yard (yd)
+            5,5 yards = 1 rod
+             320 rods = 1 mile (mi)
+           1760 yards = 1 mile
+            5280 feet = 1 mile
+
+SI Measure
+        1000 millimetres (mm) = 1 metre (m)
+          100 centimetres (cm) = 1 metre
+           10 decimetres (dm) = 1 metre
+                     10 metres = 1 decametre (dam)
+                    100 metres = 1 hectometre (hm)
+                   1000 metres = 1 kilometre (km)
+The metric system is based on the metre as a unit of length. A platinum standard metre was prepared in 1799
+and later a platinum and iridium standard metre was used because it was more stable through temperature
+fluctuations. In 1960, light from Krypton 86, generated under specific conditions, was established as a non-
+changing standard and the metre was defined as 1 650 763.73 wave lengths. This measurement is accurate
+at 10-8 m or 1/100 of a micron.
+Other forms of measurement are now defined in terms of their comparison to SI. For a full explanation of the
+SI system, see the Chapter on S.I. Units.
+Accuracy of length measurement will depend on the precision necessary for the job. A 50 cm shoelace may
+be 49 or 51 cm and go unnoticed or have little consequence. However, a precision piece for a space vehicle,
+specified at 500.00 mm, could cause a disaster if it were manufactured at 490 or 510 mm.
+
+
+
+
+                                          Fourth Class • Part A1
+                                                    Unit 1 • Chapter 7 • Length, Lines & Simple Plane Figures
+90
+
+     Table 1 shows some common units derived from the metre.
+
+     Table 1                  Metric Units Derived from the Metre
+
+     Length in Metres                     Name and Abbreviation
+
+     1000                     103         kilometre (km)
+                                   0
+     1                        10          metre (m)
+                                   -2
+     0.01                     10          centimetre (cm)
+                                   -3
+     0.001                    10          millimetre (mm)
+                                   -6
+     0.000 001                10          micron (μ pronounced mu)
+                                   -10
+     0.000 000 000 1          10          angstrom (A°)
+
+     The unit of kilometre is applied to measurements such as distances between cities. The metre is used for
+     distance between objects such as a boiler and a wall or as the height of a stack. The centimetre is used for
+     such measurements as the neck size, sleeve length or height of a person while the millimetre measures pre-
+     cipitation.
+     The micron is used for fine machine work measurements or measuring the size of bacteria. The angstrom
+     unit is mostly employed for measuring the wavelength of light.
+     When a distance is measured in metres, it is assumed to be accurate to the nearest metre. For example, a
+     rope is 12 m long. Meaning that it is closer to 12 m than to 11 m or 13 m. If the rope is said to be 1200 cm,
+     it is closer to 1200 cm than it is to 1199 or 1201 cm. If the rope is measured at 12 000 mm, it is closer to 12
+     000 mm than to 11 999 mm or 12 001 mm. The need for measuring a rope to 12 000 mm is questionable,
+     as rope is quite flexible and a small change of tension on the rope could change its length by hundreds of
+     millimetres.
+     The units used for measurement should either be those commonly used for that type of measurement or
+     should be reasonable, depending on the precision needed.
+     Imperial units may be converted to SI units or vice versa by use of the equivalents listed in the following
+     table. These conversions may also be found in the Power Engineering Handbook of Formulae and Physical
+     Constants.
+
+     Table 2        Measurement Conversions
+             1 inch = 25.4 millimetres
+             1 foot = 30.48 centimetres
+             1 yard = 0.914 metres
+             1 mile = 1.61 kilometres1 yard = 0.914 metres
+      1 millimetre = 0.0394 inches
+      1 centimere = 0.394 inches
+          1 metre = 1.094 yards
+       1 kilometre = 0.621 miles
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 1 • Chapter 7 • Length, Lines & Simple Plane Figures           91
+
+
+The following examples illustrate the use of the above table.
+
+Example 1:
+Convert a single measurement of 5 yd, 2 ft and 6 in to metres.
+
+Solution:
+              5 yd x 36 in/yd = 180 in
+                2 ft x 12 in/ft = 24 in
+         180 in + 24 in + 6in = 210 in
+        210 in x 25.4 mm/in = 5334 mm = 5.334 metres (Ans.)
+
+
+Example 2:
+Convert a single measurement of 4 mi, 340 yd to kilometres.
+
+Solution:
+           4 mi x 1760 yd/mi = 7040 yd
+           7040 yd + 340 yd = 7380 yd
+        7380 yd x 0.914 m/yd = 6745 m
+
+               6745 m = 6.745km (Ans.)
+             __________
+             1000 m/km
+
+
+Example 3:
+Convert a single measurement of 3 m, 2 dm, 4 cm to inches.
+
+Solution:
+                 3 m x 100 cm/m = 300 cm
+                2 dm x 10 cm/dm = 20 cm
+        300 cm + 20 cm + 4 cm = 324 cm
+            324 cm x 0.394 in/cm = 127.7 in. (Ans.)
+
+Example 4:
+Convert a single measurement of 6 dam, 3 m, 7 cm to feet.
+
+Solution:
+               6 dam x 1000 cm/dam = 6000 cm
+                    3 m x 100 cm/m = 300 cm
+            6000 cm + 300 cm + 7 cm = 6307 cm
+              6307 cm x 0.394 in/cm = 2485 in
+                    2485 in/12 in/ft = 207.08 feet (Ans.)
+
+
+
+
+                                           Fourth Class • Part A1
+                                                   Unit 1 • Chapter 7 • Length, Lines & Simple Plane Figures
+92
+
+
+     Mensuration
+     Mensuration, the branch of mathematics dealing with measurement or the determination of length, area
+     and volume, has many applications in industrial plants, including:
+          • calculating of the areas of heat transfer surfaces in heat exchangers or boilers.
+          • finding the capacity of a tank or pipeline.
+          • calculating furnace volumes.
+     To be more eﬀective in controlling process changes and to have a greater understanding of the plant, the
+     plant operator should be familiar with such measurements.
+     Regardless of the shape of an object, any single dimension (height, length, depth or width) is measured in
+     units of length such as: metres, millimetres and centimetres.
+     Any measurement of area is in square units (m2, mm2, km2, etc.) while the measurements of volume are in
+     cubic units (m3, mm3, cm3, etc.). For example, the volume of material contained in a spherical tank is still
+     measured in cubic units, such as m3.
+     Even though measurement in Canada is oﬃcially based on the SI system, many industries still have equip-
+     ment built to Imperial specifications. For example, pressure gauges may be in pounds per square inch or
+     flow in gallons per minute. The nuts and bolts that hold the equipment together may still be measured in
+     fractions of an inch. Much of the new machinery and equipment is now manufactured to SI standards, but
+     most facilities have both SI and USCS measurements in their equipment. For this reason, it is still important
+     to have some understanding of the Imperial system and how to convert measurements back and forth be-
+     tween Imperial and SI.
+
+
+
+
+                                               Fourth Class • Part A1
+Unit 1 • Chapter 7 • Length, Lines & Simple Plane Figures                                                             93
+
+
+
+  O BJECTIVE 2
+    Define parallel and perpendicular lines and types of angles.
+
+
+
+
+PARALLEL              PERPENDICULAR LINES
+Measurement of the distance between two points is the same as the measurement of a straight line between
+the two points. In theory, a line has no width or depth and is made of an infinite number of points laid side
+by side. A line is often represented by a pencil line to give a visible indication of where it exists. Referring to
+Figure 1, lines which are exactly the same distance apart at all points are said to be parallel. A horizontal line
+is perfectly level and a vertical line is exactly “plumb” or straight up and down, forming a right angle with a
+horizontal surface.
+ Figure 1          Lines
+
+
+
+
+Lines at right angles (i.e. 90 degrees) to each other are said to be perpendicular to each other. Note that a
+perpendicular is not necessarily a vertical line. In each of the three sketches in Figure 2, AB is perpendicular
+to CD.
+
+ Figure 2          Perpendiculars
+
+
+
+
+ANGLES
+When straight lines meet or cross, they form an angle, the corner included between two straight lines. A
+sharp corner is called an acute angle (measuring less than 90°); a square corner is called a right angle (mea-
+suring exactly 90°); and a blunt corner is called an obtuse angle (measuring between 90° and 180°). These
+various angles are shown in Figure 3.
+
+ Figure 3          Angles
+
+
+
+
+                                            Fourth Class • Part A1
+                                                      Unit 1 • Chapter 7 • Length, Lines & Simple Plane Figures
+94
+
+
+
+       O BJECTIVE 3
+         Describe types of simple plane figures, including triangles and quadrilaterals, and
+         calculate their areas.
+
+
+
+     SIMPLE PLANE FIGURES
+     Plane figures have length and width but no thickness. This objective will focus only on those figures enclosed
+     by straight lines. Faces of objects may be in the shape of plane figures. Area and volume calculations are
+     made using measurements of these figures, but a plane figure makes no attempt to show the depth of an
+     object, only height and width.
+     Plane figures with three or more sides are collectively called polygons. Figures with a specific number of sides
+     have individual names such as hexagon, a six-sided figure.
+
+     Perimeter or Circumference
+     Perimeter or circumference is the distance measured around the outline of a plane figure. In the case of
+     figures enclosed by straight lines, the perimeter is found by adding together the lengths of the sides. The
+     perimeter of the square, rectangle, equilateral triangle, and equilateral or regular hexagon and octagon are
+     found as shown in Table 3:
+
+     Table 3              Calculation of Perimeters
+
+     Figure                                                                Perimeter
+     Square                                 Let s = length of side         4s
+                                            Let a = long side
+     Rectangle                                  b = short side             2a +2b
+     Equilateral Triangle (equal sides)     Let s = length of side         3s
+     Regular Hexagon (equal sides)          Let s = length of side         6s
+     Regular Octagon (equal sides)          Let s = length of side         8s
+
+
+
+     Measure of Area
+     The area of any figure is its surface measurement; the unit of measurement is the square metre. A square
+     metre is the area of a square having sides one metre long. The smallest unit is the square millimetre which is
+     the area of a square having sides one millimetre long. Other units are the square centimetre and the hectare,
+     which measures 10 000 square metres.
+     The following table shows the relationship between these units:
+
+     Table 4          Metric Conversions
+
+         100 mm2      =   1 cm2
+      10 000 cm2      =   1 m2
+        10 000 m2     =   1 ha
+             100 ha   =   1 km2
+
+     Note:     1 m2 = (100 x 100)cm2 = 10 000 cm2 = 104 cm2
+               1 m3 = (100 x 100 x 100)cm3 = 1 000 000 cm3 = 106 cm3
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 1 • Chapter 7 • Length, Lines & Simple Plane Figures                                                               95
+
+
+Triangles
+Triangles are three-sided figures. If the three sides are of equal length, it is called an equilateral triangle. An
+isosceles triangle has two sides of equal length and a third side that is longer or shorter. If one of the angles
+is a right angle, the result is a right triangle. The sum of the angles of a triangle equals 180°. A scalene triangle
+has no two sides or angles equal and no right angle. An obtuse triangle contains an angle greater than 90°.
+Figure 4 shows examples of common triangles.
+ Figure 4          Common Triangles
+
+
+
+
+Areas of Triangles
+The following formulae allow for calculation of triangle areas when:
+     • the perpendicular height of any triangle, plus the length of its base are known.
+     • the triangle is equilateral and the length of the side is known.
+     • the perpendicular height of the triangle is unknown, but lengths of the three sides are.
+
+ Figure 5          Any Triangle
+
+
+
+
+The area of any triangle is calculated using the following formula:
+               1 base x perpendicular height
+        Area = __
+               2
+
+ Figure 6          Equilateral Triangle
+
+
+
+
+                                             Fourth Class • Part A1
+                                                     Unit 1 • Chapter 7 • Length, Lines & Simple Plane Figures
+96
+
+     To calculate the area of an equilateral triangle, the following formula is used:
+             Area = 0.433 x S2
+
+     Figure 7            S Rule
+
+
+
+
+     If the perpendicular height of the triangle is unknown, but lengths of the three sides are, then the following
+     formula is used:
+                      _______________
+                     √
+             Area = S(S - a)(S - b)(S - c)
+     If lengths of the three sides are respectively equal to a, b and c, then:
+                  1 the sum of the three sides
+              S = __
+                  2
+
+                 a+b+c
+             S = _______
+                    2
+     Quadrilaterals
+     Quadrilaterals, shown in Figure 8, are figures that have four straight sides and include the square, rectangle,
+     rhomboid, rhombus, trapezoid and trapezium. Parallelograms are figures that have four straight sides with
+     the opposite sides parallel to each other. The square, rectangle, rhomboid and rhombus are parallelograms.
+     When all the angles of a quadrilateral are added together, their sum is 360°.
+
+     Figure 8            Quadrilaterals
+
+
+
+
+     A square is a four-sided figure with all four sides of equal length and all angles right angles. The term rect-
+     angle could also be applied to the square but it is usually given to a parallelogram in which all the angles are
+     right angles but opposite sides are equal and adjacent sides are unequal.
+     A rhomboid is a four-sided figure with the opposite sides parallel but the angles are not right angles. A rhom-
+     bus is a four-sided figure in which the four sides are of equal length but the angles are not right angles.
+     A trapezoid is a quadrilateral having only two sides parallel. A trapezium is a quadrilateral having no two sides
+     parallel.
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 1 • Chapter 7 • Length, Lines & Simple Plane Figures                                                        97
+
+
+Areas of Quadrilaterals
+Calculation of the area of quadrilaterals or four-sided figures usually involves the multiplication of two di-
+mensions, length and width. Before multiplying these together, they must be brought to the same kind of
+unit if they are not already in that form.
+Multiplying length in metres by width in metres gives square metres while multiplying length in centimetres
+by width in centimetres gives square centimetres, but multiplying length in metres by breadth in centimetres
+would give an entirely meaningless answer.
+The following are the formulae for finding the areas of these figures:
+
+Figure 9          Square
+
+
+
+
+                                  Area = Side2
+
+
+
+Figure 10         Rectangle
+
+
+
+
+                                  Area = Length × Width
+
+
+
+
+Figure 11         Rhomboid
+
+
+
+
+                                  Area = Length × Width
+
+
+
+
+                                          Fourth Class • Part A1
+                                                    Unit 1 • Chapter 7 • Length, Lines & Simple Plane Figures
+98
+
+
+
+       O BJECTIVE 4
+         Describe components of a circle and find its circumference, area and diameter.
+
+
+
+
+     CIRCLES
+     A circle (Figure 12) is a figure with one continuous boundary line, called the circumference. The circumfer-
+     ence is always at the same distance from a point called the center of the circle. The distance from the center
+     to the circumference is called the radius (radii is plural). A straight line drawn through the center and touch-
+     ing the circumference on each side is called the diameter, it is equal to twice the radius.
+     Figure 12         Circle
+
+
+
+
+     A sector, shown in Figure 13, is a part of a circle bounded by two radius lines and a part of the circumference
+     called an arc.
+                                                          Angle of Sector
+              Length of arc = Circumference of circle x _____________
+                                                               360°
+
+      Figure 13         Sector
+
+
+
+
+     A quadrant, Figure 14, is a sector comprising a quarter of a circle, the angle between the radius lines being
+     a right angle.
+     Figure 14         Quadrant
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 1 • Chapter 7 • Length, Lines & Simple Plane Figures                                                           99
+
+
+Circumference of a Circle
+To find the circumference of a circle, a special formula is used. If the diameter and1circumference of any circle
+is actually measured, it will be found that the circumference is approximately 3_7 × the diameter. The exact
+value cannot be calculated. 3_17 or 3.1416 is close enough for all practical purposes.
+As the value 3.1416 occurs very often in calculations, a special symbol has been adopted to denote it. Instead
+of having to write down the actual figures every time, the symbol “π” (the Greek letter “pi”) is used.
+The formula used to find the circumference of a circle when the diameter is given is:
+        Circumference = π x Diameter
+                       C = πD
+If radius is given instead of diameter, the radius must be multiplied by two to give the diameter; the formula
+becomes:
+        Circumference = 2 x π x Radius
+                       C = 2πR
+
+Area of a Circle
+        Area = πR2
+               π
+        Area = __ x D2
+               4
+             = 0.7854D2
+
+Finding the Diameter of a Circle from the Area
+It sometimes happens that the area of a circle is given and using this information it is required to find the
+diameter of the circle. The formula is just the reverse of the one used to find the area from the diameter.
+                                  _____________
+
+                                 √
+        Diameter of a circle = Area of a Circle
+                               _____________
+                                   0.7854
+
+
+Example 5:
+What is the diameter of a circular opening having an area of 1963.5 cm2?
+
+Solution:                         _____________
+
+                                 √
+        Diameter of a circle = Area of a Circle
+                               _____________
+                                   0.7854
+                                  ________________
+                                 √________
+                             = 1963.5 cm2/0.7854
+                             = √ 2500 cm2
+                             = 50 cm (Ans.)
+
+
+
+
+                                             Fourth Class • Part A1
+

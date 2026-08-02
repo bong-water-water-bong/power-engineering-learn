@@ -1,0 +1,1468 @@
+Part A1                              CHAPTER 8
+
+              Heat, State Change,
+                      Calorimetry
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Define and explain internal energy, heat, specific heat, heat units, temperature
+          and explain the relationship between the different scales of temperature
+          measurement.
+
+       2. Define sensible heat and use the sensible heat equation to calculate the heat
+          required to change the temperature of a substance, the mass of the
+          substance, and the temperature change, if no change of state occurs.
+
+       3. Explain the changes of state and define latent heat, latent heat of fusion, and
+          latent heat of evaporation.
+
+       4. Given start and end conditions, calculate the heat required to change the
+          states of water and other substances.
+
+       5. Determine the final temperatures and the original masses for mixtures of ice,
+          water, steam, and other substances.
+
+       6. Explain the principle of a simple calorimeter and use the calorimeter equation
+          to determine specific heat and final temperature.
+
+       7. Explain water equivalent and perform calorimeter and heat calculations
+          involving water equivalents.
+
+
+
+
+                                                                          307
+                                            Chapter 8 • Heat, State Change, Calorimetry   309
+
+
+
+
+ OBJECTIVE 1
+Define and explain internal energy, heat, specific heat, heat units,
+temperature and explain the relationship between the different
+scales of temperature measurement.
+
+
+
+
+INTERNAL ENERGY
+
+
+Any substance, whether it is solid, liquid, or gas, is comprised of atoms and
+molecules, which have very small mass and are in a state of continuous motion
+(vibration). Because they are in motion, the atoms and molecules must have a
+certain velocity and, therefore, must have kinetic energy, since kinetic energy of
+any mass is determined by KE = 1/2 m v2; (m is mass; v is velocity)
+
+These same atoms and molecules also contain a form of potential energy (not to
+be confused with gravitational potential energy). Atoms and molecules are a
+certain distance apart and there is a cohesive force that tends to hold them within
+that distance. Holding them “together” requires potential energy, with the
+amount depending on the distance between the molecules and the cohesion
+force between them. This potential energy can be shown to equal the force times
+the distance between the molecules.
+
+The sum of the kinetic and potential energies within a body or substance is
+known as the internal energy of the body or substance.
+
+
+
+HEAT
+
+
+Heat is a form of energy, which, when supplied to a body, will increase the
+internal energy of the body. Conversely, if heat is removed from the body the
+internal energy will decrease.
+
+Adding heat increases both the kinetic and potential energy within the body. The
+velocity of molecules increases, thus increasing the kinetic energy. At the same
+time, adding heat to the body (that is, heating the body) causes it to expand,
+which forces the molecules further apart against their cohesive force, thus
+increasing the potential energy.
+
+Removing heat decreases both the kinetic and potential energy within the body.
+The velocity of molecules decreases, thus decreasing the kinetic energy. At the
+310   A1 •Third Class • SI Units
+
+
+
+               same time, removing heat (that is, heating) from the body causes it to contract,
+               which moves the molecules closer together under their cohesive force, thus
+               decreasing the potential energy.
+
+               Heat can also be referred to as an energy transfer process. It is a form of
+               energy that may be transferred from one body to another, due to a difference in
+               the temperature of the bodies. Heat energy will only flow directly from a body or
+               substance of higher temperature (hotter) into a body or substance of lower
+               temperature (colder). The internal energy of the hotter body will decrease, while
+               the internal energy of the colder body will increase.
+
+
+
+               UNITS OF HEAT
+
+
+                The joule (J) is the basic unit of measurement for all forms of energy, including
+                heat. Since the joule itself is a small unit it is common to use kilojoules,
+                megajoules and gigajoules when considering large quantities.
+
+                                     1 kilojoule (kJ) = 1000 Joules = 103 J
+                                   1 megajoule (MJ) = 1 000 000 Joules = 106 J
+                                    1 gigajoule (GJ) = 1 000 000 000 Joules = 109 J
+
+
+
+               TEMPERATURE
+
+
+               We commonly think of temperature as an indication of the degree of hotness or
+               coldness in a body. A more accurate definition would be “a measure of the level,
+               or intensity of internal energy.”
+
+               For example, consider a quantity of water with a large amount of internal energy
+               (that is, the water is “hot”). As the molecules move about at high velocity, they
+               collide with each other very frequently and quite violently. If a mercury-in-glass
+               thermometer is placed in the water, the water molecules collide with the glass
+               molecules, which, in turn, begin to move more rapidly as energy is transferred to
+               them. The glass molecules collide with each other and then with the mercury
+               molecules inside the thermometer. This energy transfer to the mercury molecules
+               causes them to move more randomly and the mercury expands up into the
+               thermometer tube. Eventually, the energy levels of the water, glass, and mercury
+               molecules reach the same level and energy transfer between them ceases. At that
+               point the thermometer is indicating the temperature of the water, which is really
+               an indication of the internal energy of the water.
+                                             Chapter 8 • Heat, State Change, Calorimetry           311
+
+
+
+Temperature Scales
+
+There are four measurement scales used to define temperature. The most
+common, for everyday use, are the Fahrenheit and Celsius scales, while the
+Rankine and Kelvin scales are used largely for specific scientific, thermodynamic
+calculations. Each scale has its own importance and the relationships between
+the scales must be understood to successfully complete many calculations.
+
+Fig. 1 shows the relationship between these scales and the key temperatures of
+consideration for each. Refer to Fig. 1 during the descriptions of each scale.
+
+Note that there are three temperatures that are used as the key reference points
+for these scales. These are:
+        • Absolute zero
+        • Freezing point (temperature) of water at atmospheric pressure
+        • Boiling point (temperature) of water at atmospheric pressure
+
+                                                                                        FIGURE 1
+                                                                                        Temperature Scales
+
+
+
+
+Kelvin
+
+The kelvin scale indicates temperature in kelvins (K). It is called an absolute scale
+because it begins at absolute zero, which is the temperature at which there is
+absolutely zero molecular motion. Water, at atmospheric pressure, will freeze at
+273 K and will boil at 373 K. Widely used in metric system calculations, the
+kelvin (K) temperature of a substance is commonly referred to as its absolute
+temperature.
+312   A1 •Third Class • SI Units
+
+
+
+               Celsius
+
+               The Celsius scale indicates temperature in degrees Celsius (°C, formerly called
+               Centigrade). It is a metric scale, not starting at absolute zero, in which one °C is
+               exactly equal to one K. However, the Celsius scale specifies the freezing point of
+               water as 0°C and the boiling point as 100°C. Absolute zero is equal to –273°C.
+
+               Rankine
+
+               The Rankine scale is the absolute scale in the Imperial and US Standard systems
+               of measurement and indicates temperature in degrees Rankine (°R). It is based
+               on absolute zero, which it calls 0°R, but establishes the freezing point of water as
+               492°R and the boiling point as 672°R.
+
+               Fahrenheit
+
+               The Fahrenheit scale is used in the Imperial and US Standard systems to indicate
+               temperature in degrees Fahrenheit (°F). It parallels the Rankine scale so that an
+               increment of one °F is exactly equal to an increment of one °R. However, the
+               Fahrenheit scale specifies the freezing point of water as 32°F and the boiling
+               point as 212°F. Absolute zero is equal to -460°F.
+
+               Converting Between Scales
+
+               It will often be required to convert temperature from one unit to another, in
+               order to perform calculations. The following conversion formulae apply.
+
+                       •   Converting between Fahrenheit and Celsius, use:
+                                          °F = 9/5°C + 32
+                                          °C = 5/9 (°F - 32)
+
+                       •   Converting between Fahrenheit and Rankine, use:
+                                          °R = °F + 460
+                                          °F = °R - 460
+
+                       •   Converting between Celsius and Kelvin (absolute), use:
+                                           K = °C + 273
+                                          °C = K - 273
+                       •   Converting between Rankine and Kelvin, use:
+                                          °R = 9/5 × K
+                                           K = 5/9 × °R
+                                             Chapter 8 • Heat, State Change, Calorimetry         313
+
+
+
+SPECIFIC HEAT
+
+
+The specific heat of a substance may be defined as the “quantity of heat required
+to change the temperature of a unit mass of the substance by one degree”. We
+can think of it as heat that transfers into or out of the substance, or heat that is
+absorbed or rejected by a unit mass of the substance, to cause the temperature to
+change by one degree.
+
+The base unit for specific heat is the J/g°C (joule per gram per degree Celsius).
+Using larger units this can also be expressed as kJ/kg°C (kilojoules per kilogram
+per degree Celsius). However, since one °C is equal to one K, specific heat is
+usually expressed as kJ/kgK.
+
+For example, the specific heat of water is given as 4.2 kJ/kgK. This means that
+4.2 kJ of heat must be transferred to 1 kg of water in order to raise its
+temperature by 1 K (or by 1°C). Likewise, to cool 1 kg of water by 1 K would
+require that 1 kJ of heat be removed from the water.
+
+Specific Heat of Solids and Liquids
+
+The specific heat of a particular solid or liquid may vary slightly if temperature
+change is drastic. Most quoted specific heat values are, therefore, an average for
+that substance. Table 1 shows the specific heats of some common substances.
+
+
+                                Substance            Specific Heat                     TABLE 1
+                                                       (kJ/kg/K)
+                                                                                       Typical Specific Heats
+                                aluminum                  0.909
+                                   brass                  0.383
+                                  carbon                  0.795
+                                  copper                  0.388
+                                    gold                  0.130
+                                     ice                  2.135
+                                cast iron                 0.544
+                                   silver                 0.235
+                                mild steel                0.494
+                              ammonia (liquid)            0.473
+                                 mercury                  0.139
+                                 gasoline                 2.093
+                                   water                  4.183
+314   A1 •Third Class • SI Units
+
+
+
+               Specific Heat of Gases
+
+               Heat may be transferred into or out of a gas under an infinite number of
+               pressures and temperatures. The specific heat of a gas is very dependent on the
+               conditions under which it is operating. Therefore, the value of the specific heat
+               of a gas will vary, depending on the conditions.
+                                              Chapter 8 • Heat, State Change, Calorimetry   315
+
+
+
+
+OBJECTIVE 2
+Define sensible heat and use the sensible heat equation to calculate
+the heat required to change the temperature of a substance, the
+mass of the substance, and the temperature change, if no change of
+state occurs.
+
+
+
+SENSIBLE HEAT
+
+
+When heat is added to or removed from a substance, causing a change in
+temperature, but no change in state, then the heat is known as sensible heat.
+For example, only sensible heat is added to bring the temperature of ice from -
+10ºC up to 0ºC or the temperature of water from 0ºC up to 100ºC. Likewise,
+only sensible heat is removed to reduce the temperature of water from 100ºC to
+0ºC or to reduce the temperature of ice from 0ºC down to -10ºC.
+
+Sensible Heat Equation
+
+The amount of sensible heat that is added to or removed from any solid or
+liquid, causing a temperature change, but no state change, depends on the
+following three factors:
+
+        •     the mass of the substance
+        •    the specific heat of the substance
+        •    the temperature change of the substance
+
+Given a particular heat transfer situation, the following formula can be applied to
+determine any of the unknown factors.
+
+                       Q = m c (T2 – T1)
+
+        where:        Q    =   the heat added or removed (kJ)
+                      m    =   mass of the substance (kg)
+                       c   =   specific heat of the substance (kJ/kg°C)
+                      T1   =   initial temperature of the substance (°C)
+                      T2   =   final temperature of the substance (°C)
+
+Note:       ΔT (pronounced “delta T”) is often used to represent the change in
+            temperature (T2 − T1), in which case the formula may be written as:
+
+                       Q = m c ΔT
+316   A1 •Third Class • SI Units
+
+
+
+               Example 1:
+
+               Calculate the heat added when the temperature of 6.3 kg of silver is increased
+               from 18°C to 47°C. The specific heat of silver is 0.235 kJ/kgK.
+
+               Solution:
+                                   Q = m c (T2 – T1)
+                                       = 6.3 kg × 0.235 kJ/kgK × (47°C - 18°C)
+                                       = 6.3 kg × 0.235 kJ/kgK × 29°C
+                                       = 42.9345 kJ (Ans.)
+
+               Example 2:
+
+               How much heat is lost by 20 kg of water if its temperature drops from 100°C to
+               15°C?
+               Take the specific heat of water as 4.2 kJ/kgK.
+
+               Solution:
+
+                                   Q = m c ΔT
+
+                                       = 20 kg × 4.2 kJ/kgK × (100°C − 15°C)
+                                       = 7140 kJ (Ans.)
+
+               Example 3:
+
+               Example 2 could be asked in a different way, as follows. What is the change in
+               heat if 20 kg of water at 100°C is cooled to 15°C? Take the specific heat of
+               water as 4.2 kJ/kgK.
+
+               Solution:
+                                   Q = m c (T2 – T1)
+                                       = 20 kg × 4.2 kJ/kgK × (15°C - 100°C)
+
+                                       = −7140 kJ (Ans.) the negative sign indicates heat is lost
+
+               Example 4:
+
+               How much heat is required to raise the temperature of 3 L of water from 18°C
+               to 71°C? Assume 1 L of water has a mass of 1 kg.
+                                                    Chapter 8 • Heat, State Change, Calorimetry   317
+
+
+Solution:
+                      Q = m c Δt
+                          = (3 L × 1 kg/L) × 4.2 kJ/kgK × (71°C - 18°C)
+                          = 3 kg × 4.2 kJ/kgK × 53°C
+                          = 667.8 kJ (Ans.)
+
+Example 5:
+
+The temperature of a block of ice is increased from -18°C to -5°C when 500 kJ
+of heat are transferred to it. Calculate the mass of the ice, if specific heat for ice
+is 2.135 kJ/kgK.
+
+Solution:
+                        Q = m c (T2 – T1)
+                                         Q
+   transpose for m:     m =
+                                    c ( T2 - T1 )
+
+                                               500 kJ
+                            =
+                                    2.135 kJ/kgK × (-5°C - (18°C))
+
+                                       500 kJ
+                            =
+                                    27.755 kJ/kg
+
+                            = 18.01 kg (Ans.)
+
+Example 6:
+
+A 2 tonne slab of cast iron, at a temperature of 14°C, has 20 MJ of heat
+transferred to it. Calculate its final temperature. Specific heat for cast iron is
+0.544 kJ/kgK.
+
+Solution:
+
+                          Q = m c ΔT
+                                      Q
+    transpose:            Δt =
+                                      mc
+
+                                =             20 000 kJ
+                                      2000 kg × 0.544 kJ/kgK
+                                = 18.38°C
+318   A1 •Third Class • SI Units
+
+
+
+                        and:         T2 - T1 = ΔT
+                                   T2 - 14°C = 18.38°C
+                                         T2 = 18.38°C + 14°C
+                                             = 32.38°C (Ans.)
+
+               Example 7:
+
+               After 36.86 kJ of heat are taken from 3.8 kg of copper, its temperature has
+               decreased to 380 K. Calculate the initial temperature of the copper (to the
+               nearest degree, in °C). Specific heat for copper is 0.388 kJ/kgK.
+
+               Solution:
+
+                                     Q = m c ΔT
+
+                            -36.86 kJ = 3.8 kg × 0.388 kJ/kgK × ΔT
+               Note: the negative sign indicates heat is transferred away from the copper
+                                                  -36.86 kJ
+                                   ΔT =
+                                           3.8 kg × 0.388 kJ/kgK
+
+                                        = −25 K
+
+                               T2 − T1 = −25 K
+
+                                   − T1 = −25 K − t2
+                                    T1 = 25 K + 380 K
+
+                                        = 405 K = 405 – 273°C = 132°C (Ans.)
+                                         Chapter 8 • Heat, State Change, Calorimetry   319
+
+
+
+
+Self Test Problems
+1.   A solid, having a mass of 750 g, has 15.3 kJ of heat transferred to it,
+     causing its temperature to increase to 38°C from 14°C. Calculate the
+     specific heat of the material from which the solid is made.
+                                                             (Ans. 0.85 kJ/kgK)
+
+2.   One cubic metre of mercury has 28.356 MJ of heat transferred from it.
+     Calculate the temperature change, in °C. Mercury has a density of 13 600
+     kg/m3 and its specific heat is 0.139 kJ/kgK)
+                                                               (Ans. −15°C)
+
+3.   A material has a specific heat of 0.414 kJ/kgK. What is the mass of the
+     material if 16.5 MJ of heat, added or removed, causes the temperature to
+     change by 19°C.
+                                                               (Ans. 2098 kg)
+
+4.   An 85 kg block of ice at −25°C receives 1600 kJ of heat. A second block
+     of ice, at −1°C and 58 kg, has 2100 kJ of heat removed. Which block
+     ends up at the coldest temperature and by how much is it colder? Specific
+     heat of ice = 2.135 kJ/kgK.
+                   (Ans. the 58 kg block is 1.78°C colder than the 85 kg block)
+320   A1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 3
+                Explain the changes of state and define latent heat, latent heat of
+                fusion, and latent heat of evaporation.
+
+
+
+
+               CHANGE OF STATE
+
+
+               Many substances can exist, at any given time, in one of three possible states –
+               solid, liquid, or gas (vapour). Substances can be changed from one state to
+               another if a significant change in their internal energy occurs. The internal energy
+               is changed by the addition or removal of heat.
+
+               Note: The terms “state” and “phase” are often used interchangeably.
+                     Therefore a change of state may also be referred to as a change of phase.
+
+               There are four basic state changes that can occur.
+
+               Solid-to-Liquid
+
+               If enough heat is supplied to a solid, the internal energy of the molecules (that is,
+               their speed of vibration) will increase to such an extent that the cohesion force
+               between the molecules will be overcome, causing the molecules to move farther
+               apart. The state changes from solid to liquid and is often referred to as
+               “melting”.
+
+               Liquid-to-Gas (Vapour)
+
+               The addition of even further heat, to the liquid, will eventually increase the
+               vibration and weaken the cohesive force enough that the molecules will separate
+               and begin to escape from the surface of the liquid. Here the state changes from
+               liquid to gas (or vapour) and is often referred to as “boiling” or “evaporation”.
+
+               Gas (Vapour)-to-Liquid
+
+               If enough heat is removed from a vapour, the internal energy of the molecules
+               will decrease to such an extent that the cohesion force between the molecules
+               will be restored, and the molecules will move closer together. The state changes
+               from vapour to liquid and is often referred to as “condensing”.
+                                             Chapter 8 • Heat, State Change, Calorimetry   321
+
+
+
+Liquid-to-Solid
+
+The removal of even further heat, from the liquid, will eventually decrease the
+internal energy and strengthen the cohesive force enough that the molecules will
+again come together. The state will change from liquid to solid and is often
+referred to as “fusion”.
+
+Water as an Example
+
+A simple example of state change involves water. At atmospheric pressure,
+water is a solid (ice) at temperatures of 0°C and lower. If heat energy is supplied
+to the ice, at 0°C, the change in internal energy causes the ice to melt, which is a
+state change from solid to liquid. Between 0°C and 100°C, water is a liquid.
+However, if heat energy is supplied to the water at 100°C the cohesion force
+between molecules weakens enough that the water boils, changing from liquid to
+vapour state (steam).
+
+
+
+LATENT HEAT
+
+
+When heat is supplied to or removed from a substance, causing a change in state,
+but no change in temperature, then the heat is known as latent heat. During a
+state change there is no change in temperature until the entire substance has
+changed state.
+
+Latent Heat of Fusion
+
+The latent heat of fusion is the heat required to change a unit mass of liquid to a
+unit mass of solid (or vice versa), with no change in temperature. That is, the
+entire heat energy (kJ) supplied to each kg of the liquid is used to change it to a
+solid.
+
+For example, at atmospheric conditions, the latent heat of fusion of ice is 335
+kJ/kg, which means it requires 335 kJ of heat to change each kg of water at 0°C,
+into ice at 0°C. It also requires 335 kJ of heat to change each kg of ice at 0°C,
+into water at 0°C
+
+Table 2 shows the latent heats of fusion for some typical substances. “Melting
+point” is the temperature at which the substance will change from solid to liquid.
+This is also the temperature at which the reverse change, from liquid to solid, will
+occur. The latter is often called the “freezing point.”
+      322         A1 •Third Class • SI Units
+
+
+
+TABLE 2                                  Substance       Melting Point        Latent Heat of
+                                                              (ºC)               Fusion
+Latent Heats of Fusion                                                           (kJ/kg)
+                                           oxygen            −219                 13.8
+                                           nitrogen          −210                 25.5
+                                           mercury            −39                 11.8
+                                                ice             0                335
+                                               lead           327                 24.5
+                                          aluminum            660                 90
+                                               silver         961                 88.3
+                                               gold          1063                 65
+                                           copper            1083                134
+
+
+
+                           Latent Heat of Evaporation
+
+                           The latent heat of evaporation (or vaporization) is the heat required to change a
+                           unit mass (1 kg) of liquid to a unit mass of vapour (or gas), at the same
+                           temperature and pressure. That is, the entire heat energy (kJ) supplied to each kg
+                           of the liquid is used to change it to a vapour.
+
+                           For example, at atmospheric pressure the latent heat of evaporation of water is
+                           2257 kJ/kg, which means it requires 2257 kJ of heat to change every kg of water
+                           at 100°C, into steam at 100°C. Also, when steam at 100°C is cooled it changes
+                           back to water at 100°C. This state change, from vapour to liquid, also requires
+                           2257 kJ/kg, the latent heat of evaporation.
+
+                           Table 3 shows the latent heats of evaporation for some typical substances, at
+                           atmospheric pressure.
+
+TABLE 3                                 Substance        Boiling Point         Latent Heat of
+Latent Heats of                                               (ºC)              Evaporation
+Evaporation                                                                       (kJ/kg)
+                                         nitrogen         −195.81                201.0
+                                          oxygen          −182.97                 213.0
+                                           water           100.0                 2257
+                                         mercury           357.0                  297.0
+                                          copper          1187.0                 5065
+                                           lead           1750.0                  870.7
+                                           silver         2193.0               20335.0
+                                         aluminum         2450.0               11385.9
+                                           gold           2630.0               10578.0
+                                             Chapter 8 • Heat, State Change, Calorimetry   323
+
+
+
+
+OBJECTIVE 4
+Given start and end conditions, calculate the heat required to
+change the states of water and other substances.
+
+
+
+
+HEAT REQUIRED FOR CHANGES OF STATE
+
+
+If a substance exists in one state, and heat is either added or removed, such that a
+change of state occurs, the substance ends up at a final temperature in that new
+state. It is possible to calculate the total amount of heat that was added to, or
+removed from, the substance.
+
+The total heat will be the sum of the total sensible heat and the total latent heat
+for the state change(s). For a given mass of a substance (m), this heat
+added/removed can be shown as:
+
+             Total Heat = total sensible heat + total latent heat
+
+                          = m c ΔT + m × latent heat (of fusion or evaporation)
+
+If ‘LF’ represents the latent heat of fusion and ‘LE’ represents the latent heat of
+evaporation, then the respective state changes can be shown as:
+
+              Total sensible and latent, involving fusion = m c ΔT + m LF
+
+         Total sensible and latent, involving evaporation = m c ΔT + m LE
+
+Example 8:
+
+How much heat must be added to 4.5 kg of ice at 0°C to change it into water at
+0°C? The latent heat of fusion for ice is 335 kJ/kg.
+
+Solution:
+Note: Since the ice is already at 0°C, there is no sensible heat involved.
+
+                       Q (kJ)= m c ΔT + m LF
+                              = 0 + 4.5 kg × 335 kJ/kg
+                              = 1507.5 kJ (Ans.)
+324   A1 •Third Class • SI Units
+
+
+
+               Example 9:
+
+               How much heat must be removed from 4.5 kg of water at 0°C to change it to ice
+               at 0°C?
+
+               Solution:
+               Note: This example simply illustrates that the latent heat applies in both
+                     “directions” of a state change, resulting in exactly the same amount of
+                     heat transfer. Again, there is no sensible heat involved.
+
+                                    Q (kJ) = m c ΔT + m LF
+                                            = 0 + 4.5 kg × 335 kJ/kg
+                                            = 1507.5 kJ (Ans.)
+
+               Example 10:
+
+               A block of ice having a mass of 2.2 kg, at a temperature of –8°C, is completely
+               changed to water at 0°C. How much heat is required? Use specific heat of
+               ice = 2.135 kJ/kg°C.
+
+               Solution:
+               Note: In this case, sensible heat must first be added to the ice to increase it
+                     from –8°C to 0°C. Then latent heat must be supplied to change the ice to
+                     water at 0°C.
+
+                             Q (kJ) = sensible heat + latent heat
+
+                                    = m c ΔT + m LF
+                                    = 2.2 kg × 2.135 kJ/kg°C × (0°C - -8°C) + 2.2 kg × 335 kJ/kg
+                                    = 37.576 kJ + 737 kJ
+                                    = 774.6 kJ (Ans.)
+
+               Example 11:
+
+               Ten litres of water at 278 K are changed to ice at 0°C. How much heat has been
+               removed from the water? Assume 1 litre of water has a mass of 1 kg, and the
+               specific heat of water is 4.183 kJ/kg°C.
+                                            Chapter 8 • Heat, State Change, Calorimetry   325
+
+
+Solution:
+Note: Sensible heat must first be removed from the water to lower it to 0°C,
+      then latent heat removed to change the water to ice. Temperature must
+      be converted to °C.
+Initial temperature = 278 K = (278 – 273) °C = 5°C
+            Q (kJ) = sensible heat + latent heat of fusion
+
+                   = m c ΔT + m LF
+                   = (10 L × 1 kg/L) × 4.183 kJ/kgºC × (5ºC - 0ºC) + 10 kg × 335 kJ/kg
+                   = 209.15 kJ + 3350 kJ
+                   = 3559.15 kJ (Ans.)
+Example 12:
+Heat is supplied to 30 kg of ice at -18°C. The heat is sufficient to completely
+melt the ice and result in water at a temperature of 14°C. How much total heat
+was supplied? Use specific heat for ice = 2.135 kJ/kg°C, LF = 335 kJ/kg, and
+specific heat for water = 4.183 kJ/kg°C.
+Solution:
+Note: First we must consider the sensible heat plus latent heat required to
+      change the ice to water at 0°C, and then add the sensible heat required to
+      raise the water to 14°C.
+       Sensible heat added to the ice:
+
+                         Q = m c ΔT
+                             = 30 kg × 2.135 kJ/kg°C × 18°C
+                             = 1152.9 kJ
+       Latent heat to melt the ice:
+                         Q = m LF
+                             = 30 kg × 335 kJ/kg
+                             = 10 050 kJ
+       Sensible heat added to the water:
+
+                         Q = m c ΔT
+                             = 30 kg × 4.183 kJ/kg°C × (14°C - 0°C)
+                             = 1756.86 kJ
+326   A1 •Third Class • SI Units
+
+
+
+                   therefore:      Total heat = 1152.9 kJ + 10 050 kJ + 1756.86 kJ
+                                              = 12 959.76 kJ (Ans.)
+               Example 13:
+               How many megajoules of heat are removed in converting 12 kg of steam, at
+               100°C, into ice at −15°C? Assume atmospheric pressure and use latent heat of
+               fusion = 335 kJ/kg, latent heat of evaporation = 2257 kJ/kg, specific heat of
+               water is 4.2 kJ/kgK, and specific heat of ice is 2.135 kJ/kgK.
+               Solution:
+               Note: There are two state changes. We must consider the latent heat required to
+                     change the steam to water at 100°C, the sensible heat to lower the water
+                     temperature to 0°C, the latent heat to freeze the water at 0°C, and the
+                     sensible heat to lower the ice temperature to −15°C.
+                       Latent heat removed from the steam at 100°C:
+                                          Q = m LE
+                                              = 12 kg × 2257 kJ/kg
+                                              = 27084 kJ
+                       Sensible heat removed from the water:
+
+                                          Q = m c ΔT
+                                              = 12 kg × 4.2 kJ/kgºC × (100°C - 0°C)
+                                              = 5040 kJ
+                       Latent heat to freeze the water at 0°C:
+                                          Q = m LF
+                                              = 12 kg x 335 kJ/kg
+                                              = 4020 kJ
+                       Sensible heat removed from the ice:
+
+                                          Q = m c ΔT
+                                              = 12 kg × 2.135 kJ/kg°C × 15°C
+                                              = 384.3 kJ
+                   therefore:      Total heat = 27084 kJ + 5040 kJ + 4020 kJ + 384.3 kJ
+                                              = 36 528.3 kJ
+                                              = 36.53 MJ (Ans.)
+                                           Chapter 8 • Heat, State Change, Calorimetry   327
+
+
+Example 14:
+
+50 kg of gold, at a temperature of 70°C, is placed in a furnace and raised to its
+melting point of 1063°C. How much heat is required to totally liquefy the gold?
+Specific heat of gold is 0.130 kJ/kgK and latent heat of fusion is 65 kJ/kg.
+
+Solution:
+            Q (kJ) = sensible heat + latent heat
+
+                   = m c ΔT + m LF
+
+                   = 50 kg × 0.130 kJ/kg × (1063ºC − 70ºC) + 50 kg × 65 kJ/kgK
+                   =   6454 kJ + 3250 kJ
+                   = 9704 kJ (Ans.)
+
+
+Self Test Problems
+5.     500 kg of steam at atmospheric pressure and 100°C are condensed to a
+       final temperature of 65°C. How much heat is removed from the steam by
+       the condenser?
+                                                              (Ans. 1202 MJ)
+
+6.     150 kg of ice at −20°C is converted to water at 100°C. How much heat is
+       absorbed by each kg during this change?
+                                                                  (Ans. 796 kJ)
+
+7.     Enough heat is added to 1400 kg of ice, at −12°C, to convert 900 kg to
+       water at 75°C (at which point it is taken for process purposes) and the
+       remainder to steam at 100°C. How many gigajoules of heat are required
+       to do this?
+                                                               (Ans. 2.097 GJ)
+
+8.     Which of the following involves the greatest amount of heat and by how
+       much - melting 1100 kg of copper, originally at 60°C or vapourizing 28
+       kg of silver at the evaporation temperature? Use the tables in the module
+       for the necessary figures.
+                               (Ans. vapourizing the silver requires 1463 kJ more)
+
+9.     Steam at atmospheric pressure and 373 K, having a mass of 3.6 kg, is
+       condensed. The water is cooled to 0°C and changed to ice at 273 K. If
+       the ice is then cooled to –23°C, what is the total megajoules of heat
+       removed?
+                                                             (Ans. 11.04 MJ)
+328   A1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 5
+                Determine the final temperatures and the original masses for
+                mixtures of ice, water, steam, and other substances.
+
+
+
+
+               HEAT TRANSFER IN A MIXTURE
+
+
+               When two substances at different temperatures are mixed, heat will be
+               transferred between the substances until a final, common temperature is reached.
+               This process of establishing a common temperature is often referred to as
+               “reaching thermal equilibrium”.
+
+               Since heat will only flow directly from a hotter to a colder substance, it follows
+               that heat will be transferred from the substance at higher temperature to the
+               substance at lower temperature, until both (that is, the mixture) are at the same
+               temperature. Therefore, the temperature of the hotter substance will decrease
+               and the temperature of the colder substance will increase, until they are equal.
+
+               If we assume that no heat is lost to the surroundings, we can further conclude
+               that the amount of heat gained by the colder substance must be equal to the
+               amount of heat lost by the hotter body. The following relationship can be stated:
+
+                       Heat gained by colder substance (kJ) = Heat lost by hotter substance (kJ)
+
+               Mixtures with no Change of State
+
+               The heat gained or lost by a solid or liquid substance, provided there is no
+               change of state, is determined by the equation, Q = m c ΔT.                The heat
+               transferred in this case is sensible heat only and the simple heat transfer equation
+               becomes:
+
+                                         m c ΔT (for colder) = m c ΔT (for hotter)
+
+               Given the appropriate information, we can now calculate the final temperature of
+               the mixture, the masses of the substances, or the temperature changes.
+
+               Example 15:
+
+               Four kg of solid lead at 150°C is dropped into 8 kg of water at 30°C. Find the
+               final temperature of the lead and water, given that specific heat of lead = 0.1275
+               kJ/kgK and specific heat of water = 4.2 kJ/kgK.
+                                             Chapter 8 • Heat, State Change, Calorimetry   329
+
+
+Solution:
+Note: Since the lead is at a higher temperature, heat will be transferred from the
+      lead to the water. The water will gain heat and the lead will lose heat.
+                  Final temp of mixture = t°C
+
+                  Heat gained by water     = m c ΔT
+                                           = 8 kg × 4.2 kJ/kgK × (t – 30)°C
+                                           = (33.6 t – 1008) kJ
+
+                      Heat lost by lead    = m c Δt
+                                           = 4 kg × 0.1275 kJ/kgK × (150 – t)°C
+                                           = (76.5 – 0.51 t) kJ
+                  Heat gained by water     = Heat lost by lead
+                          33.6 t – 1008    = 76.5 – 0.51 t
+                                 34.11 t   = 1084.5
+                                       t   = 31.79°C (Ans.)
+
+Example 16:
+
+A piece of brass, at a temperature of 125°C, is placed into 4 kg of turpentine at
+7°C. Thermal equilibrium is reached at 48°C. Calculate the mass of the brass,
+given that specific heat of brass is 0.383 kJ/kgK and specific heat of turpentine is
+1.8 kJ/kgK.
+
+Solution:
+                         Heat lost by brass = Heat gained by turpentine
+
+                            m c ΔT (brass) = m c ΔT (turpentine)
+        m × 0.383 kJ/kg°C × (125 – 48)°C = 4 kg × 1.8 kJ/kg°C × (48 – 7)°C
+                m × 0.383 kJ/kg°C × 77°C = 4 kg × 1.8 kJ/kg°C × 41°C
+                          m × 29.491 kJ/kg = 295.2 kJ
+                                                    295.2 kJ
+                                           m =
+                                                  29.491 kJ/kg
+
+                                              = 10 kg (Ans.)
+330   A1 •Third Class • SI Units
+
+
+
+               Example 17:
+
+               20 kg of aluminum at 265°C and 5 kg of copper at 152°C are dropped into a
+               container, which contains 200 kg of oil at 10°C. What will the final temperature
+               of the oil be? The specific heats are: aluminum = 0.909 kJ/kgK, copper = 0.388
+               kJ/kgK, oil = 2.12 kJ/kgK.
+
+               Solution:
+
+               Note: In this case there are 3 substances. They will all end up at the final
+                     temperature, t, with the aluminum and copper losing heat and the oil
+                     gaining heat. The total heat gained by the oil will equal the total heat lost
+                     by the aluminum plus the copper.
+
+                            Heat gained by the oil = m c ΔT
+                                                     = 200 kg × 2.12 kJ/kgºC × (t – 10)°C
+                                                     = (424 t – 4240) kJ
+
+                       Heat lost by the aluminum = m c ΔT
+                                                     = 20 kg × 0.909 kJ/kg°C × (265 – t)°C
+                                                     = (4817.7 – 18.18 t) kJ
+
+                           Heat lost by the copper = m c ΔT
+                                                     = 5 kg × 0.388 kJ/kg°C × (152 – t)°C
+                                                     = (294.88 – 1.94 t) kJ
+
+                            Heat gained by the oil = heat lost by copper + heat lost by aluminum
+                                   (424 t – 4240) kJ = (294.88 – 1.94 t) kJ + (4817.7 – 18.18 t) kJ
+                           424 t + 1.94 t + 18.18 t = 294.88 + 4817.7 + 4240
+                                           444.12 t = 9352.58
+                                                  t = 21.06°C (Ans.)
+
+               Mixtures Involving Change of State
+               If the substances that are being mixed are in different states, one or both of the
+               substances will go through a state change before the final, common temperature
+               is reached. The heat gained by the colder substance will equal the heat lost by the
+               hotter substance. However, since a state change occurs, the heat will consist of
+               sensible heat plus latent heat.
+                                            Chapter 8 • Heat, State Change, Calorimetry   331
+
+
+If ‘L’ represents latent heat, which can be either latent heat of fusion (LF) or
+latent heat of evaporation (LE), the mixture equation can be stated as follows.
+
+         (sensible + latent ) gained by colder = (sensible + latent) lost by hotter
+
+                  (m c ΔT + m L), for colder = (m c ΔT + m L), for hotter
+
+The simplest examples of such mixtures involve ice, water and steam. If ice and
+water are mixed, the process will usually involve the ice changing to water, with
+the resultant mixture being water at some final temperature. The ice must gain
+latent heat of fusion (LF) as it changes state. If water and steam are mixed, the
+process will usually involve the steam changing to water, so the steam must lose
+latent heat of evaporation (LE). If steam and ice are mixed, they will both go
+through a state change, usually resulting in water at a final temperature.
+
+Example 18:
+
+Five kg of ice at -10°C are mixed with 50 kg of water at 60°C. What will be the
+final temperature of the mixture if all of the ice melts? Take the specific heat of
+ice as 2.04 kJ/kgK, the specific heat of water as 4.2 kJ/kgK, and the latent heat
+of fusion of ice as 335 kJ/kg.
+
+Solution:
+Note: The heat added to the ice consists of sensible heat to raise it to 0°C,
+      latent heat to change it to water, and sensible heat to raise the water to
+      the final temperature. Heat lost by the water consists of sensible heat to
+      lower it from 60°C to the final temperature.
+                   Final temp of mixture = t°C
+
+         Sensible heat to raise ice to 0°C = m c ΔT
+                                           = 5 kg × 2.04 kJ/kg°C × 10°C
+                                           = 102 kJ
+                  Latent heat to melt ice = m × LF
+                                           = 5 kg × 335 kJ/kg
+                                           = 1675 kJ
+
+            Heat to raise melted ice to ‘t’ = m c ΔT
+                                           = 5 kg × 4.2 kJ/kg°C × (t – 0)°C
+                                           = 21 t kJ
+332   A1 •Third Class • SI Units
+
+
+
+                                   Total heat gained by ice = 102 kJ + 1675 kJ + 21 t kJ
+                                                           = (1777 + 21 t) kJ
+
+                                        Heat lost by water = m c ΔT
+
+                                                           = 50 kg × 4.2 kJ/kg°C × (60 − t)°C
+                                                           = (12 600 – 210 t) kJ
+                                        Heat gained by ice = Heat lost by water
+                                              1777 + 21 t = 12 600 – 210 t
+                                                    231 t = 10 823
+                                                        t = 46.85°C (Ans.)
+
+               Example 19:
+
+               Two kg of steam at atmospheric pressure and 100°C are blown into 100 litres of
+               water at 20°C. If all the steam condenses, find the temperature of the final
+               mixture. Latent heat of evaporation for steam is 2257 kJ/kg and specific heat of
+               water is 4.2 kJ/kg K.
+
+               Solution:
+               Note: Since all steam condenses, we know the final mixture will be water. The
+                     steam will lose latent heat when it condenses to water, plus sensible heat
+                     when the condensate falls to the final temperature. The water will gain
+                     sensible heat. 100 litres of water = 100 kg.
+                                    Final temp of mixture = t°C
+
+                                     Heat gained by water = m c ΔT
+                                                           = 100 kg × 4.2 kJ/kg°C × (t – 20)°C
+                                                           = (420 t – 8400) kJ
+                           Heat lost by condensing steam = m × LE
+                                                           = 2 kg × 2257 kJ/kg
+                                                           = 4514 kJ
+
+                           Heat lost by steam condensate = m c Δt
+                                                           = 2 kg × 4.2 kJ/kg°C × (100 – t)°C
+                                                           = (840 – 8.4 t) kJ
+                                           Chapter 8 • Heat, State Change, Calorimetry   333
+
+
+              Total heat lost by steam = (4514 + 840 – 8.4 t) kJ
+                                          = (5354 – 8.4 t) kJ
+              Total heat gained by water = Total heat lost by steam
+                            420 t – 8400 = 5354 – 8.4 t
+                                 428.4 t = 13 754
+                                       t = 32.1°C (Ans.)
+
+Example 20:
+
+Find the final temperature when 30 kg of ice at 268 K are mixed with 5 kg of
+steam at 373 K, at atmospheric pressure.
+
+Solution:
+Note: We will assume that both the ice and the steam will change state, to
+      water, at some final temperature, ‘t’. The ice must gain sensible heat to
+      raise it to 0°C, latent heat of fusion at 0°C, and then sensible heat as
+      water to the final temp. The steam must lose latent heat of evaporation at
+      100ºC and then sensible heat as water, down to the final temp.
+      “Atmospheric pressure” tells us that evaporation occurs at 100°C.
+
+       Temp. of ice = 268K = (268 – 273)°C = – 5°C
+       Temp. of steam = 373K = (373 – 273)°C = 100°C
+       For ice, specific heat = 2.135 kJ/kgºC and latent heat of fusion = 335 kJ/kg
+       For water, use specific heat = 4.2 kJ/kg°C
+       For steam, latent heat of evaporation = 2257 kJ/kgK
+                       Final temperature = t°C
+
+         Sensible heat to raise ice to 0°C = m c ΔT
+                                          = 30 kg × 2.135 kJ/kg°C × 5°C
+                                          = 320.25 kJ
+              Latent heat to melt the ice = m × LF
+                                          = 30 kg × 335 kJ/kg
+                                          = 10 050 kJ
+
+            Heat to raise melted ice to ‘t’ = m c ΔT
+                                          = 30 kg × 4.2 kJ/kgºC× (t – 0)°C
+                                          = 126 t kJ
+334   A1 •Third Class • SI Units
+
+
+
+                                   Total heat gained by ice = (320 + 10 050 + 126 t) kJ
+                                                           = (10 370 + 126 t) kJ
+
+                               Latent heat lost by steam = m × LE
+                                                           = 5 kg × 2257 kJ/kg
+                                                           = 11 285 kJ
+
+                           Heat lost by steam condensate = m c ΔT
+                                                           = 5 kg × 4.2 kJ/kg°C × (100 – t)°C
+                                                           = (2100 – 21 t) kJ
+                                   Total heat lost by steam = (11 285 + 2100 – 21 t) kJ
+                                                           = (13 385 – 21 t) kJ
+                                        Heat gained by ice = Heat lost by steam
+                                           10 370 + 126 t = 13 385 – 21 t
+                                                     147 t = 3 015
+                                                         t = 20.5°C (Ans.)
+
+               Example 21:
+
+               What mass of ice, at -8°C, must be added to 1 tonne of water, at 60°C, to reduce
+               the water temperature to 6°C?
+
+               Solution:
+
+               Note: Let mI be the mass of the ice and mW the mass of the water.
+
+                        Sensible heat to raise ice to 0°C = mI c ΔT
+                                                           = mI kg × 2.135 kJ/kg°C × 8°C
+                                                           = 17.08 mI kJ
+                              Latent heat to melt the ice = mI × LF
+                                                           = mI kg × 335 kJ/kg
+                                                           = 335 mI kJ
+                                          Chapter 8 • Heat, State Change, Calorimetry   335
+
+
+
+        Heat to raise melted ice to 6°C = mI c ΔT
+                                         = mI kg × 4.2 kJ/kg°C × 6°C
+                                         = 25.2 mI kJ
+               Total heat gained by ice = (17.08 mI + 335 mI + 25.2 mI) kJ
+                                         = 377.28 mI kJ
+
+                    Heat lost by water = mW c ΔT
+                                         = 1000 kg × 4.2 kJ/kg°C × 54°C
+                                         = 226 800 kJ
+
+                    Heat gained by ice = Heat lost by water
+                             377.24 mI = 226 800
+                                              226 800
+                                     mI =               kg
+                                               377.24
+                                         = 601.2 kg (Ans.)
+
+
+Self Test Problems
+10.   What will the temperature of the water be, at thermal equilibrium, if 130
+      kg of copper, at 700°C is dropped into 600 litres of water at 20°C. The
+      specific heat of copper is 0.388 kJ/kgK and specific heat of water = 4.2
+      kJ/kgK.
+                                                                (Ans. 33.34°C)
+
+11.   Find the final temperature if 400 kg of ice at 0°C are mixed with 90 kg of
+      steam at 100°C, at atmospheric pressure. Use specific heat of water as
+      4.2 kJ/kgK.
+                                                                    (Ans. 52°C)
+
+12.   Assuming no heat loss to atmosphere, what is the final temperature if 15
+      tonnes of water, at 25°C, are injected with 250 kg of steam, at
+      atmospheric pressure and 100°C?
+                                                               (Ans. 35.03°C)
+
+13.   A 2 tonne block of ice, at 18°C below the freezing point, is melted and
+      totally converted to water, at 4°C, by mixing it with steam at atmospheric
+      pressure and 100°C. How much steam, in kg, is required, assuming no
+      heat losses to atmosphere and all the steam becomes water at the final
+      mixture temperature?
+                                                                 (Ans. 293.38 kg)
+336   A1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 6
+                Explain the principle of a simple calorimeter and use the calorimeter
+                equation to determine specific heat and final temperature.
+
+
+
+
+               CALORIMETRY
+
+               Calorimetry is a scientific process, which involves the determination of the
+               heating values of fuels or the specific heats of substances. The term derives
+               from “calorie”, a unit of heat measurement that is replaced in the metric system
+               by kJ. One gram-calorie was the amount of heat required to raise the
+               temperature of one gram of a substance through 1°C.
+               There are various types of calorimeters. The “bomb calorimeter”, for example,
+               burns a measured amount of fuel and determines the heating value (or calorific
+               value) of the fuel. That is, it determines the number of kilojoules of heat that will
+               be produced by the combustion of 1 kilogram of the fuel. This requires a fairly
+               complex calorimeter design.
+               The Simple Calorimeter
+               A basic calorimeter design, called the “simple calorimeter”, is primarily used to
+               determine the specific heat of a substance. The apparatus consists of a vessel, of
+               known mass, which contains a known quantity of water, at a known temperature.
+               The specific heat of the mass is found by placing the mass in the water and
+               allowing the mass, water and container to reach thermal equilibrium.
+               Fig. 2 illustrates a simple calorimeter apparatus, which consists of the following:
+
+                       •   An outer vessel, with a highly polished outer surface (to prevent heat
+                           loss by radiation) and an insulated cover
+                       •   A smaller, inner vessel made of a known material (usually copper or
+                           aluminum), which is insulated and suspended within the outer vessel
+                       •   A stirrer, which fits through the cover and extends into the inner
+                           vessel
+                       •   A thermometer, which extends into the inner vessel
+               Note: For the purpose of clarity, we will refer to the inner vessel as the
+                     “calorimeter”, since only this vessel and its contents enter into the
+                     calculation for specific heat. The entire assembly, including the outer
+                     vessel and the insulation, may be referred to as the “calorimeter
+                     apparatus”.
+                                           Chapter 8 • Heat, State Change, Calorimetry          337
+
+
+
+                                                                                     FIGURE 2
+                                                                                     Simple Calorimeter
+                                                                                     Apparatus
+
+
+
+
+Using the Calorimeter
+
+      •   The calorimeter is first weighed (to determine its mass), then partially
+          filled with water. It is weighed again, with the difference equaling the
+          mass of the water. The calorimeter is then placed into the outer
+          vessel and the cover is installed. The apparatus is allowed to stand
+          until all components reach the same temperature, which occurs when
+          a constant temperature is observed on the thermometer.
+
+      •   Meanwhile, the substance to be tested is weighed to determine its
+          mass. It is then heated to a known temperature, which is greater than
+          the calorimeter temperature. For example, it may be placed in boiling
+          water and held until it is at that temperature throughout.
+
+      •   When the apparatus and substance have reached their respective
+          temperatures, the substance is placed into the water in the
+          calorimeter. The cover plate is immediately replaced and the stirrer is
+          activated to ensure the water mixes thoroughly, maintaining a
+          consistent temperature during the test. Thermometer readings are
+          recorded at regular intervals.
+
+      •   Heat is transfers from the substance to the water (plus calorimeter),
+          due to the difference in their initial temperatures. The insulation
+          prevents heat loss beyond the inner vessel. Heat transfer from the
+          substance to the water (plus calorimeter) continues until all three
+          components are at the same temperature. This point of thermal
+          equilibrium is recorded.
+338   A1 •Third Class • SI Units
+
+
+
+               Since heat loss to the surroundings is negligible, it is assumed that all heat
+               transfer occurs only from the substance to the water (plus the calorimeter). The
+               heat transfer relationship can be stated as:
+
+                    Heat lost by substance = heat gained by water + heat gained by calorimeter
+
+               Since the heat transfer for each individual component is represented by
+               “Q = m c ΔT”, the relationship can be further stated as:
+
+                             m c ΔT(substance) = m c ΔT(water) + m c ΔT(calorimeter)
+
+               Using this equation, it is possible to calculate the specific heat of the substance.
+               Since all masses are known, the initial and final temperatures have been recorded,
+               and the specific heats of water and the calorimeter material are known, the only
+               unknown in the equation is the specific heat of the substance.
+
+               Example 22:
+
+               0.4 kg of a substance is subjected to calorimetry to determine its specific heat.
+               The calorimeter is made of 1.5 kg of copper. If the specific heats of copper and
+               water are 0.39 kJ/kgK and 4.2 kJ/kgK respectively, what is the specific heat of
+               the substance if the following measurements were noted?
+                                        initial temp. of substance   =    60°C
+                         initial temp. of calorimeter and water      =    20°C
+                                                    mass of water    =    0.5 kg
+                                 final thermal equilibrium temp.     =    27°C
+
+               Solution:
+                      Heat lost by substance = heat gained by water + heat gained by calorimeter
+
+                               m c ΔT(substance) = m c ΔT(water) + m c ΔT(calorimeter)
+
+                  0.4 kg × c × (60°C – 27°C) = 0.5 kg × 4.2 × (27°C – 20°C)
+                                               + 1.5 kg ×0.39 × (27°C – 20°C)
+
+                                        13.2 c = 14.7 + 4.095
+
+                                                       18.795
+                                     c (substance) =          kJ/kgK
+                                                        13.2
+                                                 = 1.424 kJ/kgK (Ans.)
+                                              Chapter 8 • Heat, State Change, Calorimetry     339
+
+
+Example 23:
+
+An aluminum calorimeter, with a mass of 50g and containing 60g of water, is
+heated to 18°C. 0.6 kg of copper, at 80°C, is placed in the calorimeter. At what
+temperature will thermal equilibrium be reached? Use the following specific
+heats: aluminum = 0.909 kJ/kgK, copper = 0.388 kJ/kg, water = 4.183 kJ/kg.
+
+Solution:
+Note: Let the final temperature be ‘t’.
+         Heat lost by copper = heat gained by water + heat gained by aluminum
+
+                 m c ΔT(copper) = m c ΔT(water) + m c ΔT(aluminum)
+  0.6 kg × 0.388 × (80°C – t) = 0.06 kg × 4.183 × (t – 18°C) + 0.05 kg × 0.909 × (t – 18°C)
+
+             18.624 – 0.233 t = 0.251 t – 4.518 + 0.045 t – 0.818
+
+                     –0.529 t = –23.960
+
+                             t = 45.29°C (Ans.)
+
+
+Self Test Problems
+14.    The data from a calorimeter test, involving an aluminum calorimeter, is
+       as follows: mass of tested material = 500g; mass of calorimeter = 0.95 kg;
+       mass of water = 1.2 kg; initial temp. of tested material = 80°C; initial
+       temp. of calorimeter = 10°C; temperature change of the calorimeter =
+       6.5°C. What is the specific heat of the tested material? Use 4.183
+       kJ/kgK for the specific heat of water.
+                                                             (Ans. 1.166 kJ/kgK)
+
+15.    A copper calorimeter has a mass of 0.60 kg and contains 650g of water.
+       The water and copper are heated to 30°C and 1.0 kg of a substance is
+       placed in the calorimeter. If the substance was initially at 92°C and was
+       discovered to have a specific heat of 0.337 kJ/kgK, what was the final
+       temperature of the calorimeter?
+                                                                   (Ans. 36.33°C)
+340   A1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 7
+                Explain water equivalent and perform calorimeter and heat
+                calculations involving water equivalents.
+
+
+
+
+               WATER EQUIVALENT
+
+
+               The water equivalent of a substance is “the equivalent mass of water that would
+               require the same amount of heat transfer as the substance, to produce the same
+               temperature change”.
+
+               The calculation for water equivalent can be explained as follows:
+
+               Let the heat equation, Q = m c ΔT, be rewritten to represent water, W, and a
+               certain metal, M, as follows:
+
+                                   Water:     QW = mW cW ΔTW and
+
+                              Substance:      QM = mM cM ΔTM
+
+               However, by definition of water equivalent, the heat transfers are equal. So:
+                                              QW = QM
+
+                                      mW cW ΔTW = mM cM ΔTM
+
+               Also, by definition, the water and metal have the same temperature change
+               (ΔTW = ΔTM).
+
+               So:
+                                            mW cW = mM cM
+                                                       mM × c M
+                                              mW =              kg
+                                                         cW
+                     or:
+                                                       mass of substance × specific heat of substance
+                            water equivalent (kg) =
+                                                                  specific heat of water
+                                             Chapter 8 • Heat, State Change, Calorimetry   341
+
+
+Water equivalent is often used in calorimetry and other heat transfers to simplify
+the calculations. The specific heat of the calorimeter material, since it undergoes
+the same temperature change as the water, may be replaced by its water
+equivalent. In other problems, it may be asked to simply determine the water
+equivalent of a substance.
+
+Example 24:
+The mass of a copper calorimeter is 0.5 kg and its specific heat is 0.39 kJ/kgK.
+Calculate its water equivalent. Use specific heat of water as 4.2 kJ/kgK.
+
+Solution:
+                                    mCOPPER × c COPPER
+                      mWATER =
+                                         c WATER
+
+                                    0.5 kg × 0.39 kJ/kg°C
+                               =
+                                         4.2 kJ/kg°C
+
+                               = 0.0464 kg (Ans.)
+
+Example 25:
+An aluminum calorimeter has a mass of 0.3 kg. It contains 0.5 kg of water at
+18°C. How much heat must be transferred from the tested substance if the final
+temperature of the calorimeter is 22°C? Use specific heat of water as 4.2 kJ/kgK
+and of aluminum as 0.909 kJ/kgK.
+Solution:
+Note: First find the water equivalent of the aluminum calorimeter and then use
+      the heat equation for the total equivalent mass of water.
+                                                m AL × c AL
+         Water equivalent of calorimeter =
+                                                 c WATER
+
+                                                0.3 kg × 0.909 kJ/kg°C
+                                           =
+                                                     4.2 kJ/kg°C
+
+                                           = 0.0649 kg
+            therefore, total mass of water = 0.0649 + 0.5 kg
+                                           = 0.5649 kg
+
+         Heat transferred to calorimeter = m c ΔT
+                                           = 0.5649 kg × 4.2 kJ/kg°C × 4°C
+                                           = 9.49 kJ (Ans.)
+342   A1 •Third Class • SI Units
+
+
+
+               Example 26:
+
+               A calorimeter is used to determine the specific heat of a substance. If the
+               substance has a mass of 0.45 kg, given the following measurements, what is the
+               specific heat of the substance?
+               Take specific heat of water as 4.2 kJ/kgK.
+                                       Initial temp. of substance     =   90°C
+                                water equivalent of calorimeter       =   0.028 kg
+                                                     mass of water    =   0.5 kg
+                                            initial temp. of water    =   15°C
+                                final thermal equilibrium temp.       =   29°C
+
+               Solution:
+               Note: We don’t know the material or the specific heat of the calorimeter.
+                     However, using the water equivalent, the calorimeter can be treated as if
+                     it is water.
+
+                      Heat lost by substance = heat gained by water + heat gained by calorimeter
+                                                  = heat gained by (water + water equivalent)
+
+                                m c ΔT(substance) = m c ΔT(total water)
+
+                           0.45 × c × (90 – 29) = (0.5 + 0.028) × 4.2 × (29 – 15)
+
+                                       27.45 c = 31.046
+
+                                                        31.046
+                                      c (substance) =          kJ/kgK
+                                                         27.45
+                                                  = 1.131 kJ/kg K (Ans.)
+                                          Chapter 8 • Heat, State Change, Calorimetry   343
+
+
+
+
+Self Test Problems
+16.   The material of a calorimeter has a specific heat of 0.467 kJ/kgK and a
+      mass of 0.6 kg. What is its water equivalent? Use 4.2 kJ/kgK for specific
+      heat of water.
+                                                               (Ans. 0.0667 kg)
+
+17.   What is the mass of a material that has a water equivalent of 7.45 kg and
+      a specific heat of 0.875 kJ/kgK?
+                                                                (Ans. 35.75 kg)
+
+18.   A copper calorimeter has a mass of 0.5 kg. If it contains 0.6 kg of water
+      at 22°C when a test material is placed in it, (a) what is the water
+      equivalent of the calorimeter and (b) how much total heat must the
+      calorimeter + water absorb if equilibrium temp. is 31°C? The test
+      determines the specific heat of the material to be 0.435 kJ/kgK.
+                                                (Ans. (a) 0.0462 kg (b) 24.43 kJ)
+
+19.   0.5 kg of lead, at 51°C, is placed into a calorimeter containing 0.25 kg of
+      water at 13.5°C. The final temperature of the calorimeter is 15.5°C. If the
+      test determines the specific heat of the lead to be 0.1278 kJ/kgK, what is
+      the water equivalent of the calorimeter?
+                                                                   (Ans. 0.02 kg)
+

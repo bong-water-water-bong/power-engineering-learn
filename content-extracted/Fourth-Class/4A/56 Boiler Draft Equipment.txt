@@ -1,0 +1,568 @@
+                                                                         4th Class • Part A2
+
+                                                         CHAPTER 56
+
+
+                                       Boiler Draft Equipment
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Discuss draft and describe the basic equipment used to supply combustion air to a
+    boiler furnace.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the forced, induced and balanced methods of mechanical draft.
+
+    2. Discuss the common methods of controlling combustion air flow.
+
+    3. Discuss the common methods of measuring furnace pressures.
+
+
+
+
+                                                                                               253
+                                                                    Unit 13 • Chapter 56 • Boiler Draft Equipment
+254
+
+
+      INTRODUCTION
+      The term, “draft ” refers to the process of supplying combustion air to the boiler furnace. It can be defined as
+      “a diﬀerential in pressure which will produce a flow of air”. This continuous air flow is necessary to provide
+      the oxygen required for the combustion of the boiler fuel. The movement of air into the furnace, and the
+      subsequent flow of combustion flue gases through the boiler, conducts heat to the convection sections of the
+      boiler and conveys exhaust gases out of the stack.
+      Air is supplied to the burner so that its oxygen can combine with fuel. Burners are, therefore, essentially
+      mixing devices. The air going to the burner is often separated into diﬀerent streams to facilitate mixing,
+      especially on oil and solid fuel fired systems. These diﬀerent air streams are referred to as primary air and
+      secondary air.
+      Primary air refers to the air which may be pre-mixed with the fuel before being admitted to the furnace, or
+      to the air admitted close to the burner tip or fuel bed.
+      Secondary air is the remaining air necessary for complete combustion, supplied close to the burner in the
+      combustion zone.
+      In order to promote thorough mixing of fuel and air, the primary air is often given a clockwise rotation and
+      the secondary air a counter-clockwise rotation or vice-versa.
+      In some cases an additional layer of air is introduced at the end of the combustion zone to ensure that the
+      fuel is burned completely. This is often referred to as tertiary air. With solid fuel fired systems, where the fuel
+      is burned in a bed on grates, air that is introduced under the grates may be called undergrate air or underfire
+      air and air admitted above the bed is called overfire air.
+
+
+
+
+                                                  Fourth Class • Part A2
+Unit 13 • Chapter 56 • Boiler Draft Equipment                                                                      255
+
+
+
+  O BJECTIVE 1
+    Describe the forced, induced and balanced methods of mechanical draft.
+
+
+
+
+DRAFT EQUIPMENT
+Equipment used to supply combustion air to the furnace can be classified into two groups:
+     • Natural draft equipment
+     • Mechanical draft equipment
+
+Natural Draft Equipment
+When a gas is heated, it tends to expand so that each cubic metre has less mass than it did before heating.
+Referring to Figure 1, the hot gases in the stack, or chimney, will have less mass than a column of equal height
+of the outside colder air.
+The pressure due to the column of colder air entering the furnace will be greater than the pressure due to
+the mass of the column of lighter, heated gases at the base of the chimney. The heavier, colder air displaces
+the lighter gas and, as more is heated in the furnace, the process becomes continuous.
+
+Figure 1          Chimney Producing Natural Draft
+
+
+
+
+In order to increase the pressure diﬀerential between the pressure at the furnace inlet and the pressure at
+the furnace exit, there are three alternatives:
+         1. Chill the outside air
+         2. Increase the temperature of the gases leaving the furnace
+         3. Increase the height of the chimney
+
+
+
+                                           Fourth Class • Part A2
+                                                                  Unit 13 • Chapter 56 • Boiler Draft Equipment
+256
+
+      The first method is obviously next to impossible to attain. However, during the cold weather, better draft
+      conditions can be expected compared to those during the summer months.
+      The second method, increasing the stack (chimney) temperature, is easily accomplished, but it should be
+      kept in mind that the higher the stack temperature, the greater the heat loss through the chimney.
+      The third method seems to be the only sensible solution; however, economically there are limitations to this
+      solution. In addition, increasing the height of the stack produces a proportional increase in frictional resis-
+      tance when the gases travel through the stack.
+      Another function of the stack, besides creating draft, is to disperse dust particles, and occasionally smoke,
+      over a large area. In the interest of public health, various government bodies, in order to reduce air pollu-
+      tion to a minimum, have established rules pertaining to the quantity and size of dust particles emitted from
+      a stack.
+      A taller stack will disperse the pollutants over a larger area and thus reduce the pollution problem. For coal
+      and other solid fuel-fired furnaces, dust collectors and precipitators are installed in the flue gas ductwork
+      before the flue gas enters the stack. Eﬃcient dust collectors may remove as much as 98 % of the dust from
+      the flue gases emitted from the furnace.
+      The chimney, or stack, is the only means of providing draft in natural draft systems; therefore, its design and
+      construction are important considerations.
+      Chimneys are commonly constructed of reinforced concrete, brick or steel. The reinforced concrete chimney
+      is the most durable type; Figure 2 shows the arrangement and details of this design. The brick chimney gives
+      a nice finished appearance as shown in Figure 3. Common brick is not heat resistant and the chimney, for this
+      reason, requires a firebrick or clay lining. The mortar tends to disintegrate with time and is subjected to air
+      infiltration which reduces the available draft.
+
+      Figure 2          Concrete Chimney Details
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 56 • Boiler Draft Equipment                                                                     257
+
+
+Figure 3          Masonry Chimney Details
+
+
+
+
+Steel chimneys, shown in Figure 4, are the most popular type. They are low in first cost, of light construction
+and may be erected on the same structure that carries the weight of the boiler. The disadvantages of the
+steel chimney are that it requires considerable maintenance and a refractory lining. In order to reduce cost
+and weight, the lining may extend to only one third of the total length.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                                 Unit 13 • Chapter 56 • Boiler Draft Equipment
+258
+
+
+      Figure 4          Self-Supporting Steel Chimney
+
+
+
+
+      Mechanical Draft Equipment
+      The amount of draft that can be created by chimney action alone is limited, thus the amount of fuel burnt per
+      unit of time is also limited. For this reason, some additional means must be provided to increase the amount
+      of draft to that necessary for high output boilers. There are three methods available to solve this problem:
+           • Induced draft
+           • Forced draft
+           • Balanced draft
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 13 • Chapter 56 • Boiler Draft Equipment                                                                     259
+
+
+Induced Draft
+Induced draft, where the velocity of the gases in the chimney is increased, creates a partial vacuum in the
+furnace, thereby increasing the air flow into the furnace.
+This increase may be accomplished by:
+      • Steam jet
+      • Fan
+Steam Jet
+A partial vacuum in the furnace is created by a steam jet. This method was used on steam driven locomotives
+where the exhaust steam from the engine was utilized for supplying steam to a venturi tube placed in the
+chimney. The high velocity steam escaping from the venturi imparted velocity to the surrounding flue gases.
+Consequently, the increased gas flow through the chimney induced a greater draft across the furnace.
+Fan
+A fan, consisting of a rotating wheel or impeller, sets up a centrifugal motion on the air or gas to be moved.
+The fan casing, usually a spiral type, converts a part of the velocity created by the impeller into pressure
+energy.
+Figure 5 shows a double suction induced draft fan. The gases from the boiler are drawn into the inner core,
+or eye, of the impeller from both sides. They are then accelerated by the rapidly rotating wheel, leave the tip
+of the impeller blades at a high velocity and are discharged into the surrounding casing.
+A part of the casing has been removed to give access for cleaning, inspection or repair. The chimney
+connection is at the upper section of the casing. The impeller shaft is supported by two end bearings. When
+used as an induced draft fan, this unit is located at or near the furnace outlet and may be motor or steam
+turbine driven. It draws the gases through the furnace and forces them up into the stack.
+
+Figure 5            Induced Draft Fan
+
+
+
+
+        (Courtesy of Clarage Fan Company)
+
+
+
+
+                                           Fourth Class • Part A2
+                                                                   Unit 13 • Chapter 56 • Boiler Draft Equipment
+260
+
+      Figure 6 shows the position of the induced draft fan at the lower section of the stack. For this particular
+      arrangement, the fan and drive are supported by overhead steel work.
+      Figure 6          Induced Draft Arrangement
+
+
+
+
+      Forced Draft
+      Forced draft means forcing air into the furnace. The fan in this case delivers air to the furnace by means of
+      ductwork. The quantity of air admitted is usually regulated by a damper. Figure 7 shows a typical forced draft
+      fan suitable for a large industrial boiler. The atmospheric air is drawn into the side of the casing via a set of
+      dampers which control the amount of air handled by the fan.
+      When using a forced draft system, the entire furnace casing is under positive pressure. To prevent the escape
+      of gases, the furnace and all furnace openings must be carefully sealed against outward leakage and the
+      casing must be strong enough to withstand the internal pressure. This type of furnace construction is called
+      a pressurized furnace.
+      Figure 7          Forced Draft Fan
+
+
+
+
+            (Courtesy of Clarage Fan Company)
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 56 • Boiler Draft Equipment                                                                261
+
+
+Figure 8 illustrates a reinforced furnace casing suitable for a pressurized furnace.
+
+Figure 8          Reinforced Outer Casing
+
+
+
+
+            (Courtesy of Babcock and Wilcox)
+
+Figure 9 shows a cross section of a water-cooled pressure sealed access door.
+
+Figure 9          Water-Cooled Access Door
+
+
+
+
+Figure 10 shows a combination gas-oil burner. The gas burner is attached to the boiler front and a packing
+box maintains a seal between the windbox and gas burner barrel. The gas burner is of double walled con-
+struction. The gas flows through the annular ring formed by the two tubes and issues from the gas burner
+ports.
+
+Figure 10         Gas-Oil Firing Equipment with Aspirating Air
+
+
+
+
+                                           Fourth Class • Part A2
+                                                                   Unit 13 • Chapter 56 • Boiler Draft Equipment
+262
+
+      The oil burner is inserted in the inner gas burner tube and can be removed when gas firing or oil burner
+      servicing is desired. Sealing air (aspirating air) is supplied from the forced draft fan, or other source, at a
+      suﬃciently high pressure to allow for safe removal of the oil burner or automatic gas lighter while the boiler
+      is in service.
+      A duct system is shown in Figure 11. The forced draft fan is connected to the lower duct which conveys the
+      air through an air heater to preheat the air before it is admitted to the burners. The duct passes underneath
+      the boiler floor and is connected at the front to a wind box which distributes the air to a number of burners.
+      The upper duct discharges the flue gas from the boiler via the air heater into the stack. It is common to have
+      a set of adjustable louvres (dampers) in the windbox at the point where the air is admitted to the burner.
+      Figure 11         Duct System – Forced Air
+
+
+
+
+      These louvres, as illustrated in Figure 12, perform the following functions:
+           • Give the air a swirling motion in order to obtain better mixing of fuel and air
+           • Shut oﬀ the air supply when the burner has been taken out of service, and in this way prevent the
+             other burners from being starved for air
+      When the boiler is taken oﬀ line, all the louvres are shut, allowing the boiler to cool at a slow controlled rate
+      and thereby avoiding undue stress on the tube joints and other parts.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 56 • Boiler Draft Equipment                                                                     263
+
+
+Figure 12         Boiler Front – Windbox and Louvres
+
+
+
+
+Figure 13 shows a forced draft fan including all the necessary firing equipment, mounted directly on the
+boiler front of a packaged boiler.
+
+Figure 13                Three-Drum “A” Type Packaged Boiler with Forced Draft Fan
+
+
+
+
+Figure 14 shows a fan suitable for smaller sized boilers. The air flows parallel to the motor and the propeller
+type fan forces it into the boiler furnace.
+Figure 14         Axial Flow Fan
+
+
+
+
+                                           Fourth Class • Part A2
+                                                                  Unit 13 • Chapter 56 • Boiler Draft Equipment
+264
+
+
+      Balanced Draft
+      A balanced draft system forces air into the furnace where the combustion gases are removed by natural or
+      mechanical means. These systems are regulated so that the forced draft fan supplies a suﬃcient amount of
+      air necessary for complete combustion of the fuel and the induced draft fan removes the flue gases, keeping
+      the furnace pressure slightly below atmospheric. This system is commonly employed for large steam boilers
+      where the gases travel a long distance through a number of boiler passes with a proportional increase in
+      resistance to flow.
+      The induced draft fan works in conjunction with the forced draft fan allowing the furnace pressure to be
+      maintained slightly below atmospheric. Figure 15 shows a balanced draft system. The forced draft fan forces
+      air into the windbox while the induced draft fan creates a partial vacuum at the fan suction, inducing the gas
+      to flow through the various boiler passes.
+
+      Figure 15         Balanced Draft System
+
+
+
+
+      When burning solid fuels, openings are normally provided for the fuel to be introduced into the furnace
+      and ash to be removed from the ash pit, grates and flue gas passages. For these reasons, a negative furnace
+      pressure is required to keep hot gases from being expelled through openings. Therefore, when burning solid
+      fuels an induced draft fan is normally used. Since having only an induced draft fan would cause a very low
+      furnace pressure, resulting in a lot of air being drawn in through these openings, they are usually balanced
+      draft to increase eﬃciency. If using waste fuel where combustion eﬃciency is less critical, an induced draft
+      fan alone may be used.
+      Generally speaking, when burning natural gas or liquid fuels the boiler furnace can be made air tight and
+      only a forced draft fan is required. Since induced draft fans are larger and handle hot gases they are more
+      expensive and have higher maintenance requirements.
+      Figure 16 shows a typical balanced draft system used on a large boiler (steam generator). Both fans are
+      positioned for easy access at ground level.
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 13 • Chapter 56 • Boiler Draft Equipment                                                                   265
+
+
+Figure 16         Gas or Oil-Fired Steam Generator
+
+
+
+
+Advantages of Mechanical Draft
+    1. It is independent of atmospheric air temperatures.
+    2. It is independent of chimney temperature; whereas for natural draft, this is an important factor.
+    3. Mechanical draft can be regulated more accurately than natural draft; hence, steam production can
+       be varied to suit a fluctuating demand.
+    4. Better draft regulation increases the eﬃciency of combustion.
+    5. The chimney needs only to be suﬃciently tall to adequately disperse the flue gases.
+
+Comparison of Forced Draft and Induced Draft
+The forced draft fan handles clean cool air which means longer fan life as well as a smaller size fan and fan
+drive requirement.
+An advantage of induced draft is that it maintains the furnace pressure below atmospheric preventing any
+toxic gases from entering the boiler room. Also, furnace inspection and burner openings do not require
+pressure sealing as is the case with a pressurized furnace. However, the induced draft fan impeller may be
+subjected to corrosive action of the flue gases and erosion due to flyash when coal or other solid fuels are
+used.
+
+
+                                          Fourth Class • Part A2
+                                                                  Unit 13 • Chapter 56 • Boiler Draft Equipment
+266
+
+
+
+        O BJECTIVE 2
+          Discuss the common methods of controlling combustion air flow.
+
+
+
+
+      DRAFT CONTROL
+      The combustion process in the boiler furnace must be regulated in accordance with the demand of steam
+      from the boiler. This regulation is attained by controlling fuel and air flow into the furnace. In addition to
+      making sure that suﬃcient fuel and air are admitted, the control system must maintain the proper ratio of air
+      to fuel in order to achieve safe and eﬃcient combustion.
+      When balanced draft is employed, the control system must also ensure the correct flue gas flow from the
+      furnace in order to maintain the correct furnace pressure.
+
+      Control of Air and Flue Gas Flow
+      Controlling the combustion air to the furnace and the flue gas flow from the furnace is accomplished by:
+           • Register or damper control
+           • Fan speed control
+           • Outlet damper control
+           • Inlet damper control
+           • Variable speed coupling
+      Register or Damper Control
+      When draft is produced by natural means, the flow is controlled by means of an air register, see Figure 17, at
+      the point where the air enters the furnace or by a damper at the chimney inlet.
+      Usually, the chimney damper is perforated so that when the damper is in the closed position and the boiler
+      is shut down, a slight flow of air is maintained through the furnace, thereby preventing the possibility of an
+      explosive gas mixture build up.
+      Figure 17         Natural Draft Control
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 13 • Chapter 56 • Boiler Draft Equipment                                                                       267
+
+
+Fan Speed Control
+The most eﬃcient operation of a fan demands that the speed be only suﬃcient to supply the required
+amount of air. This control can easily be accomplished when a steam turbine drives the fan and an automatic
+control system is used to regulate the steam flow to the turbine by means of a throttle valve.
+However, with constant speed electric motors, it is necessary to find other methods to control the flow of
+gases. A simple method is to place a set of dampers at the fan outlet or inlet.
+
+Outlet Damper Control
+A damper acts as a throttle valve and restricts the fan output to any desired quantity. For fan outlet damper
+control, the damper is placed in the fan outlet duct. The fan output can, in this case, be easily controlled from
+minimum to maximum output.
+Figure 18 shows a schematic of an outlet damper control while Figure 19 shows the damper control link-
+age.
+
+
+Figure 18         Outlet Damper Location
+
+
+
+
+Inlet Damper Control
+Figure 19 illustrates an induced draft fan with dual fan inlet damper control. This figure also shows the con-
+trol linkage used for outlet or inlet dampers.
+The damper for controlling the combustion air flow may be located directly at the forced draft fan inlet.
+Figure 20 shows this arrangement. This type of damper is of somewhat more complicated design. However,
+by employing it, less power is required to drive the fan at reduced loads.
+
+Figure 19         I.D. Fan Inlet Damper Control
+
+
+
+
+                                           Fourth Class • Part A2
+                                                                    Unit 13 • Chapter 56 • Boiler Draft Equipment
+268
+
+
+      Figure 20         Forced Draft Fan with Inlet Damper Control
+
+
+
+
+      Variable Speed Coupling
+      The speed of a fan driven by a constant speed motor can be varied by means of a variable speed coupling.
+      Figure 21 shows one of these units. The initial cost for this system is high, but it gives excellent fan speed
+      control; as well, it requires the least amount of energy to drive the fan at varying speeds compared to any
+      other type of control.
+
+      Figure 21         Variable Speed Coupling
+
+
+
+
+      Regardless of the method used to control the air flow into the furnace, this is a function of the combustion
+      control system. The combustion control system dictates the amount of steam produced. This is normally
+      done by sensing the steam pressure in the boiler or main steam header. If the pressure is falling, more steam
+      is required so the combustion control system must increase the fuel to the furnace. But first, the air flow
+      must be increased to ensure that the fuel is burned completely. If the steam pressure is rising above setpoint,
+      the fuel and air are cut back by the combustion control system.
+      In a balanced draft system, the control for the induced draft fan is furnace pressure. If the air and fuel are be-
+      ing increased by the combustion control system, the furnace pressure will increase and the furnace pressure
+      controller will increase output of the induced draft fan to maintain the correct furnace pressure.
+
+
+
+
+                                                  Fourth Class • Part A2
+Unit 13 • Chapter 56 • Boiler Draft Equipment                                                                        269
+
+
+
+  O BJECTIVE 3
+    Discuss the common methods of measuring furnace pressures.
+
+
+
+
+DRAFT MEASURING INSTRUMENTS
+The pressures experienced in combustion air systems are relatively low and, for this reason, the instruments
+used should be sensitive to small pressure changes. The simplest device is the “U” tube manometer shown
+in Fig. 22.
+The tube is made of glass, or any other transparent material, bent in the form of a “U”. With no pressure
+connection and both legs open to the atmosphere, the tube is filled about half full, usually with water. The
+surface of the liquid in one leg will then be at the same height as the surface in the other; the scale may be
+raised or lowered so that the zero line coincides with the liquid surfaces. If pressure is applied to one leg of
+the manometer, the liquid in that leg will be forced down and the liquid level in the other will rise. When
+the liquid comes to rest, the pressures in the two legs, measured above some common datum point, will be
+equal. That is, the force caused by the mass of the liquid in the one column will just balance the total force
+caused by the applied pressure and the mass of liquid in the other.
+Figure 22         “U” Tube Draft Gauge (Manometer)
+
+
+
+
+The inclined tube manometer operates on the same principle as the “U” tube as shown in Figure 23. The
+pressure to be measured is connected to the vertical leg while the read out is taken from the slanted or
+inclined leg.
+Any given pressure diﬀerential between the applied and atmospheric will always create the same diﬀerential
+in vertical level for a given manometer liquid. By using an inclined scale, the liquid will have a greater move-
+ment over the scale for the same vertical travel of the liquid. This type facilitates reading as there is only one
+scale to be read. Also it gives a more accurate reading for small pressure changes.
+
+
+
+
+                                            Fourth Class • Part A2
+                                                                  Unit 13 • Chapter 56 • Boiler Draft Equipment
+270
+
+
+      Figure 23         Inclined “U” Tube Manometer
+
+
+
+
+      Another type of sensing element used for pressure measurements is the diaphragm gauge. Referring to
+      Figure 24, the diaphragm is made of flexible material such as rubber and the pressure to be measured is
+      applied to the housing below the diaphragm. This causes the diaphragm to be moved upward as the pres-
+      sure increases. This movement is transferred through a push rod to the cantilever range spring linked to
+      a pointer. The movement is used to indicate the applied pressure or to vary a control signal in a pressure
+      transmitter. The gauge can be calibrated using the zero adjustment screw. Like the water filled manometer,
+      the diaphragm gauge indicates boiler draft in millimetres of water.
+
+      Figure 24         Diaphragm Draft Gauge
+
+
+
+
+                          (Courtesy of Bailey Meter Co. Ltd.)
+
+
+
+      SIZE OF AIR OPENINGS
+      The student should be aware of the importance of having adequate openings for the admission of
+      combustion air in buildings containing boilers. For an enclosed boiler room, it is important that adequate
+      openings for combustion air be provided into the boiler room from the outside. These must be in addition to
+      the boiler room doors and windows which are usually kept shut in cold weather.
+      The CSA Code B-51 specifies the size of openings required when burning a given number of heat units in a
+      given time.
+      If there are not adequate openings in the boiler room and the fan is drawing air from the room and discharg-
+      ing it up the stack, the pressure in the boiler room will be reduced and there may not be adequate air sup-
+      plied to the furnace for complete combustion. This can reduce boiler eﬃciency and may result in a furnace
+      explosion. In addition, the low pressure in the building can result in a building collapse. Remember that the
+      force on the outside of a building is the atmospheric pressure multiplied by the area, and a building has a
+      large surface area, so that if the pressure inside is below atmospheric, the force on the outside of the build-
+      ing can be extreme.
+
+
+
+
+                                                 Fourth Class • Part A2
+

@@ -1,0 +1,794 @@
+                                                                           4th Class • Part B1
+
+                                                            CHAPTER 70
+
+
+                                                            Cooling Towers
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the operation and maintenance of cooling towers.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. List the factors that determine rate of cooling in a cooling tower and the basic
+       components of a cooling tower.
+
+    2. Describe the construction and operation of a natural draft cooling tower.
+
+    3. Describe the construction and operation of a mechanical draft cooling tower.
+
+    4. Discuss cold climate operation for cooling towers.
+
+    5. Describe the water treatment necessary for cooling water.
+
+    6. Apply a cooling tower troubleshooting guide.
+
+
+
+
+                                                                                                 35
+                                                                        Unit 16 • Chapter 70 • Cooling Towers
+36
+
+
+     INTRODUCTION
+     A cooling tower is equipment that uses heat transfer to lower the temperature of the cooling water. The ac-
+     tual transfer of heat is accomplished by a sensible heat transfer (heating the air passing through the tower)
+     and the removal of latent heat as a result of the evaporation of about 5% of the water. As this small portion
+     of water evaporates, the heat required is drawn from the remaining water, therefore cooling it.
+     The water to be cooled is distributed in the tower by spray nozzles and splash bars to expose a very large wa-
+     ter surface area to atmospheric air, thus aiding evaporation. Circulation of atmospheric air is accomplished
+     by one of the following methods: fans, convection currents, natural wind currents or induction eﬀects from
+     the water sprays.
+     To cool equipment such as refrigeration condensers and bearings, the alternatives to recycling cooling water
+     through a cooling tower are
+          • use a once-through system with water from a stream or lake.
+          • use a cooling pond or natural water body to cool the heated water.
+     Cooling towers are unquestionably the most common type of heat exchanger used when cooling water is
+     scarce, expensive and a temperature within 4-6°C of the ambient wet bulb temperature is required.
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 16 • Chapter 70 • Cooling Towers                                                                         37
+
+
+
+  O BJECTIVE 1
+    List the factors that determine rate of cooling in a cooling tower and the basic
+    components of a cooling tower.
+
+
+
+PRINCIPLE OF OPERATION
+The cooling water is delivered to the top of the tower by a pump and is distributed in such a way that it
+falls through the tower in a finely divided spray. Air flows through the tower causing part of the water to
+evaporate. The latent heat of evaporation, carried away by the water vapour leaving the tower, cooling the
+remaining water resulting in a temperature drop. The air flowing through the water spray also absorbs some
+sensible heat. After dropping to the bottom of the tower, the cool water collects in a basin and is pumped
+back to the system again. The amount of water lost as water vapor leaving the tower and the blowdown rate
+determines the amount of “make up” water needed to maintain the tower basin level.
+The rate of heat transfer in any cooling tower system depends on the
+     • relative velocity of both air and water during contact.
+     • area of water surface in contact with the air.
+     • length of contact time between the air and water.
+     • diﬀerence between the inlet water temperature and the inlet air wet bulb temperature
+       (relative humidity of the air).
+The basic components of a cooling tower are
+     • inlet water distributing box or sprays.
+     • packing or fill.
+     • air moving equipment.
+     • inlet air louvers.
+     • drift eliminators.
+    • cooled water basin.
+Note: See Figures 1 - 5 for examples of the above cooling tower parts.
+Cooling towers are divided into two classes according to the method of air circulation:
+     • Natural draft
+     • Mechanical draft
+
+
+
+
+                                          Fourth Class • Part B1
+                                                                         Unit 16 • Chapter 70 • Cooling Towers
+38
+
+
+
+       O BJECTIVE 2
+         Describe the construction and operation of a natural draft cooling tower.
+
+
+
+
+     NATURAL DRAFT COOLING TOWERS
+     Natural draft cooling towers are subdivided into:
+          • Atmospheric towers
+         • Chimney towers (which are used mainly in large generating stations)
+     Atmospheric towers, shown in Figures 1 and 2, are those in which the air movement through the tower is de-
+     pendent on atmospheric conditions. The sides are louvered to direct air flow and reduce water loss by mist.
+     They operate eﬀectively only in locations where there are relatively constant winds and large open spaces.
+
+     Figure 1          Atmosphere Spray-Filled Tower
+
+
+
+
+     Figure 2          Packed Atmospheric Tower
+
+
+
+
+     Chimney towers, shown in Figure 3, are used mainly in large generating stations. This type, also known as a
+     “Hyperbolic Tower”, is built using reinforced concrete in sizes up to 25 000 m3/h water circulation rate, with
+     base diameters up to 60m and heights reaching 90 m. The air inlet, water distribution and fill are similar to a
+     mechanical draft tower, but the great majority of the tower height is purely chimney.
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 16 • Chapter 70 • Cooling Towers                                                                             39
+
+
+Figure 3          Natural Draft Chimney Tower
+
+
+
+
+Water falls from a perforated overhead distribution flume or from distribution spray nozzles, down through
+the packing or decks. It strikes the faces of the tower decking and breaks into fine particles. Air in contact
+with the hot water is warmed and rises up the chimney; in turn, cooler ambient air is drawn through the
+louvers and into the base of the tower. During this process, the fine particles of water come in close contact
+with the air currents, enhancing the process of evaporation and cooling.
+To ensure continuous, eﬀective operation of the tower, a regular inspection schedule should be implemented
+which should include:
+     • cleaning the louvers, piping and nozzles to ensure that they are free of scale, algae and dirt.
+     • cleaning the water basin and checking for leaks.
+     • cleaning the suction screen.
+     • checking that the level control valve is operating properly.
+Possible operational problems and their causes are:
+     • high discharge water temperature from the tower. Probable causes of this phenomenon can include
+       high ambient air temperature, high concentration of solids in the water, restriction of air flow through
+       the tower and poor water breakup due to worn or dirty nozzles and diﬀusers.
+     • a reduction in water flow which may be due to restrictions created by algae, scale or dirt.
+     • tower basin or sump overflowing. A clogged sump screen, a restriction in the water outlet piping or
+       an improper level control valve operation may cause this overflow.
+     • excessive wind velocity, broken or missing louvers, or excessive water pressure in the nozzles may
+       cause excessive water drift.
+
+
+
+
+                                          Fourth Class • Part B1
+                                                                           Unit 16 • Chapter 70 • Cooling Towers
+40
+
+
+
+       O BJECTIVE 3
+         Describe the construction and operation of a mechanical draft cooling tower.
+
+
+
+
+     MECHANICAL DRAFT COOLING TOWERS
+     Mechanical draft towers use one or more fans to move large quantities of air through the tower; these are
+     divided into two subclasses:
+          • Forced draft cooling towers
+          • Induced draft cooling towers
+
+     The airflow in either class may be crossflow or counterflow with respect to the falling water. Crossflow indi-
+     cates that the airflow is horizontal in the filled portion of the tower, while counterflow means the airflow is
+     in the opposite direction of the falling water.
+     The counterflow tower occupies less floor space than a crossflow tower, but is taller to accommodate a
+     given capacity. The principle advantage of the crossflow tower is the low pressure drop (due to less height
+     required) in relation to its capacity and lower fan power requirement leading to lower energy costs.
+     All mechanical towers must be located so that the discharge air diﬀuses freely without recirculating through
+     the tower and the air intakes are not restricted. Cooling towers should be located as near as possible to the
+     systems they serve, but should not be located below them as this positioning could allow the condenser wa-
+     ter to drain out of the system back through the tower basin when the system is shut down.
+
+     Forced Draft Cooling Towers
+     The forced draft tower, shown in Figure 4, has the fan, basin and piping located within the tower structure. In
+     this model, the fan is located at the base. There are no louvered exterior walls. Instead, the structural steel or
+     wood framing is covered with paneling made of aluminum, galvanized steel or asbestos cement boards.
+     During operation, the fan forces air at a low velocity horizontally through the packing and then vertically
+     against the downward flow of the water that enters on either side of the fan. Water entrained in the air is
+     removed by the drift eliminators located at the top of the tower. Vibration and noise are minimal since the
+     rotating equipment is built on a solid foundation. The fans handle mostly dry air, greatly reducing erosion
+     and water condensation problems.
+
+     Figure 4          Forced Draft Tower
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 16 • Chapter 70 • Cooling Towers                                                                                41
+
+
+Induced Draft Cooling Towers
+The induced draft tower, illustrated in Figure 5, has one or more fans, located at the top of the tower, that
+draw air upwards against the downward flow of water passing around the wooden decking or packing. Since
+the airflow is counter to the water flow, the coolest water at the bottom is in contact with the driest air, while
+the warmest water at the top is in contact with the moist air, resulting in increased heat transfer eﬃciency.
+
+Figure 5          Counterflow Induced Draft Cooling Tower
+
+
+
+
+The fans at the top discharge the hot, moisture laden air upward and away from the air entering at the bot-
+tom of the tower, thus preventing any recirculation of warm air. Warm water from the building enters the
+distribution system located just under the drift eliminators. The fans and their drive are mounted on the top
+deck.
+
+
+
+
+                                            Fourth Class • Part B1
+                                                                         Unit 16 • Chapter 70 • Cooling Towers
+42
+
+     Figure 6 illustrates the components of a counterflow induced draft tower in greater detail. This type requires
+     large electric motors due to the tortuous path the air takes.
+     Figure 6          Counterflow Induced Draft Tower
+
+
+
+
+     A schematic drawing of another type of induced draft tower, called the crossflow, is shown in Figure 7. Cross-
+     flow towers provide horizontal air flow as the water falls through the packing. Single and double air inlet
+     designs are constructed to suit the job location and operating conditions.
+
+     Figure 7          Crossflow Tower Design
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 16 • Chapter 70 • Cooling Towers                                                                              43
+
+
+The fans, located at the top, draw air through cells (or packing) that are connected to a suction chamber par-
+titioned midway beneath each fan. The water falls from the distribution system in a cascade of small drops
+over the packing and across the horizontal flow of air. The total travel path of the air is longer and there is
+less resistance to air flow than in the counterflow design.
+A newer type of induced draft cooling tower design is illustrated in Figure 8. The tower basically consists of a
+venturi-shaped chamber, a spray manifold and a sump. Neither fill nor fan are required in this tower.
+Figure 8          Venturi Tower
+
+
+
+
+The water to be cooled is injected at the narrow end of the venturi by spray nozzles, inducing a large airflow
+into the tower which mixes intimately with the fine water spray. Heat transfer by evaporation of a small part
+of the water takes place while the remaining water drops in temperature. The cooled water falls into the
+sump and, from there, flows to the suction of the cooling water circulating pump. The air containing the
+water vapor leaves the tower via the eliminators and is discharged upward through a cowl.
+The advantages of this tower are its quietness of operation due to the absence of any moving parts and their
+associated noise and vibration problems, the elimination of the need for electrical connections and starters
+the elimination of fill and the reduced maintenance requirements. A cross-sectional view of this tower is
+shown in Figure 9.
+Figure 9          Venturi-Type Cooling Tower
+
+
+
+
+     (Courtesy of Baltimore Air Coil Company)
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                       Unit 16 • Chapter 70 • Cooling Towers
+44
+
+
+     Dry Cooling Towers
+     Another type of cooling tower used in some instances where the cooling water supply is very restricted is
+     the “dry tower”. The cooling water passes through finned tubes placed in the tower in banks and cooled by
+     air currents produced by mechanical or natural means using this closed-circuit method, eliminates contact
+     between the water to be cooled and the coolant air. Water loss by evaporation and drift is eliminated and
+     there is no makeup water required. A small-scale example of this type of cooling is an automobile radiator.
+
+     Mechanical Draft Cooling Tower Maintenance
+         1. Lubricate the fan motor every three months, or as specified by the manufacturer, using the
+            recommended lubricant.
+         2. On V-belt driven fans, lubricate the fan shaft monthly and check the tension on the belt.
+         3. All tower bolts should be checked monthly.
+         4. Check the float valve monthly.
+         5. Clean and repaint corroding exterior metal surfaces annually. The interior of the tower should also
+            be inspected at this time.
+         6. Fan blades should be cleaned annually and painted if necessary.
+         7. Fans should be cleaned and balanced when high vibration levels are detected.
+         8. A water treatment specialist should be consulted if scaling or algae formation is evident.
+     Note:   Any evaporative type cooling tower must be regularly cleaned to inhibit the growth of bacteria
+             including Legionella Pneumophila (also known as a cause of Legionnaires Disease), and thus avoid
+             the risk of sickness or death. Cleaning should be done utilizing proper personal protective
+             equipment.
+
+
+
+
+                                              Fourth Class • Part B1
+Unit 16 • Chapter 70 • Cooling Towers                                                                              45
+
+
+
+  O BJECTIVE 4
+    Discuss cold climate operation for cooling towers.
+
+
+
+
+COLD CLIMATE CONSIDERATIONS
+Cooling towers do not generally need protection from freezing while operating. An acceptable thin layer of
+ice may form on the louvers or air intake structure of the tower. However, if heavy ice forms on the inside,
+jeopardizing the operation of the heat transfer surface, or if heavy ice forms in a support region threatening
+the tower structure, action must be taken.
+Control of both the water flow and the air flow can be useful. A bypass line is used to direct water flow to the
+water basin beneath the tower instead of directing it over the fill. Total bypass is used during startup in cold
+weather and a partial bypass may continue during normal operations in especially cold weather. Only when
+the water in the water basin reaches 27°C should the bypass be closed to cause total flow over the fill.
+Air flow control through the use of two-speed or variable speed fan motors can reduce the amount of cold air
+passing through the tower and hence reduce the heat loss from the cooling water. Severe ice formation on
+louvers may require that the fans be reversed for a period of time which changes the pattern of falling water,
+bringing a deluge of warm water in contact with ice formations for rapid melting.
+When the tower is shut down, the water basin must not freeze. If possible, some heat load and circulation
+of the cooling water should be maintained. When these objectives are not possible, other methods need to
+be employed. A remote sump pump for circulation is an alternative to low load operation. Thermostatically
+controlled electric heaters or steam coils are sometimes used to prevent the basin water from freezing. The
+indoor tank or dry basin method allows water to drain continuously from the tower basin to an indoor stor-
+age tank from where it is pumped to the condensers. A bypass line from the tower supply line is used to drain
+the supply line and regulate the cooling water temperature during cold weather and low loads, as in Figure
+10. During a shutdown situation, the bypass line and the main basin drain allow water to flow into the indoor
+tank, thus removing all water from the freezing environment above the roof level.
+
+Figure 10         Indoor Storage Tank for Winter Freeze Protection
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                          Unit 16 • Chapter 70 • Cooling Towers
+46
+
+
+
+       O BJECTIVE 5
+         Describe the water treatment necessary for cooling water.
+
+
+
+
+     COOLING WATER TREATMENT
+     Makeup Water and Bleed-Off
+     Cooling towers are equipped with a makeup water supply to compensate for the water lost by evaporation.
+     They are also equipped with a bleed line through which a controlled amount of water is bled oﬀ to control
+     the build up of scale-forming salts left behind by the evaporating water. Without the bleed line, the chemical
+     concentration would eventually become high enough to cause scale formation and reduce the eﬃciency of
+     operation; they amount of bleed-oﬀ will depend on the cooling temperature range, quantity of water circu-
+     lated and condition of the water supply in the locality.
+
+     Water Treatment
+     The following problems can occur in cooling towers:
+          • Deposits of airborne solid particles
+          • Scaling
+          • Corrosion
+          • Biological fouling
+          • Wood deterioration
+     Proper operating procedures and chemical water treatment can control these conditions. The following dis-
+     cussion is only a brief overview. A reputable water treatment specialist should be retained to establish and
+     monitor an eﬀective water treatment program.
+
+     Airborne Particles
+     Since most towers are open to ambient conditions, airborne dust and debris can enter the water and even-
+     tually plug up the system. Strainers or filters will remove most of this material. They must be cleaned and
+     maintained regularly.
+
+     Scaling
+     Scaling in cooling towers is not as severe as in boilers since the operating temperatures are much lower. If the
+     bleed line mentioned earlier is insuﬃcient to prevent objectionable scale buildup, then a water treatment
+     program is required.
+     In cooling towers, calcium carbonate scaling is the main scaling problem. It normally results from the break-
+     down under heat of dissolved calcium bicarbonate, a naturally occurring soluble salt.
+     The reaction is:
+             Ca (HCO3)2       +      heat       →       CaCO3       +      H2O       +      CO2
+               Calcium                                 calcium            water            carbon
+             Bicarbonate                              carbonate                            dioxide
+     The degree of scaling depends primarily on the concentration of calcium and bicarbonate ions in solution
+     and the pH of the cooling water. The rate of calcium bicarbonate breakdown and calcium carbonate scaling
+     increases with a rise in the pH and temperature of the cooling tower water.
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 16 • Chapter 70 • Cooling Towers                                                                              47
+
+
+The traditional method of treating cooling tower water to prevent scaling is to add sulphuric acid, causing
+the following reaction:
+        Ca (HCO3)2       +      H2SO4        →       CaSO4         +     2CO2        +        2H2O
+          calcium              sulphuric            calcium            carbon                 water
+        bicarbonate              acid                sulfate           dioxide
+Calcium sulfate is more soluble than calcium carbonate. Although calcium sulfate scale is harder to remove
+than that of calcium carbonate, the presence of dissolved calcium sulfate in the cooling water can be toler-
+ated as long as it is kept in solution through proper pH control and bleed-oﬀ. Calcium sulfate scaling increases
+with decreasing pH and increasing temperature.
+Under a sulphuric acid treatment program, cooling tower water is usually maintained at a pH of between 6
+and 7.5; this range necessitates additional treatment to prevent corrosion of steel components in the cooling
+system.
+Three other methods of preventing formation of calcium scale in cooling water systems are
+     • calcium hardness is removed from the water through a softening process prior to use.
+     • scale-forming salts are kept in solution.
+     • the impurity is precipitated as a removable sludge rather than as a hard scale.
+Softening is accomplished by using an ion exchange softener or by cold-lime softening which involves the ad-
+dition of lime (calcium hydroxide - Ca (OH)). Cold-lime softening causes the calcium carbonate to precipitate
+out in a settling tank before the water enters the cooling system. This method is used mostly in industrial
+situations.
+Specialty chemicals are added that are able to keep scale-forming salts in solution at high concentration lev-
+els. The most common chemicals used are polymeric organics (polyaculates) and organic phosphorus com-
+pounds. However, some of these compounds can accelerate corrosion of steel and copper. Some chemicals
+can be completely destroyed by chlorine which is added to control biological growth. Cooling towers must
+be balanced with complementary corrosion and biological controls. Operators should be aware that severe
+scaling can occur rapidly if these chemicals are not maintained in the cooling water; continuous and uniform
+feed is necessary or heavy scale can form within minutes.
+Soft sludge formation is promoted by crystal modification chemicals which attach themselves to precipitating
+solids and prevent the crystals from joining together in a hard scale. These are low molecular weight poly-
+mers such as polymaleic acids and sulfonated polystyrenes. The sludge is removed by blowdown from the
+tower basin or by side-stream filtration. When crystal modifiers are used, the cooling water should appear
+turbid indicating that they are taking eﬀect.
+The following table summarizes the applications of common scale control chemicals:
+
+Table 1                   Scale Control Agents
+                                                        Control Action
+          Agent                 Solubility               Dispersion              Crystal Modification
+      Lignin/Tannin                                            X                          X
+    Starch/Alginates                                           X                          X
+          Acids                     X
+    Polyphosphates                  X
+     Phosphonates                   X
+   Phosphate Esters                 X
+     Low Molecular
+    Weight polymers                 X                          X                          X
+
+
+
+
+                                             Fourth Class • Part B1
+                                                                            Unit 16 • Chapter 70 • Cooling Towers
+48
+
+
+     Corrosion
+     Corrosion is the loss of metal resulting from direct chemical reaction or by electrochemical action. The prin-
+     cipal cause of steel corrosion in cooling towers is dissolved oxygen in the cooling water. Under suitable condi-
+     tions, the oxygen combines with the steel to form rust (iron oxide).
+     The rate of corrosion increases with an increased concentration of dissolved oxygen in the water. Since cool-
+     ing tower systems continually aerate the water, the amount of dissolved oxygen is high.
+     The rate of corrosion increases as pH decreases. Acidity promotes corrosion by increasing both the dissolu-
+     tion rate of the base metal and the oxide formation on the metal surfaces. Surprisingly, even a neutral pH of
+     7.0 or a slightly alkaline pH of 7.5 can be corrosive.
+     High temperatures will also cause corrosion rates to double with every 15 - 30 degree Celsius rise in tempera-
+     ture up to 70°C. Further temperature increases above 70°C have relatively little eﬀect on corrosion rates in
+     cooling water systems.
+     The basic methods of corrosion control in cooling water systems, used singly or in combination:
+            • Use corrosion resistant metals and materials
+            • Apply protective coatings such as paint, metal plating or epoxy
+            • Use sacrificial metals and/or induced electric currents to direct corrosion to sites where
+              it can be tolerated or accepted
+          • Form protective films with chemical inhibitors that are fed into the cooling water and
+              transported to the metal surfaces
+     The traditional film-forming chemicals used are polyphosphates, chromates and zinc, often employed in
+     combination with each other to counterbalance severe side-eﬀects (such as the tendency of polyphosphate
+     to attack copper and aluminum while it is protecting steel). These chemicals form a thin film on the metal,
+     preventing dissolved oxygen and carbon dioxide in the water from coming in direct contact with the metal.
+     While eﬀective at corrosion control, these chemicals cause unacceptable environmental damage when they
+     are released through bleed-oﬀ or drainage of the system; therefore, combinations that include chromates
+     are now generally discontinued in any systems from which water can escape into the environment. Nontoxic
+     alternatives involve zinc, polysilicates and molybdates. However, they can be more expensive than the tra-
+     ditional treatments.
+     Tables 2 and 3 illustrate typical chromate-based and nonchromate-based corrosion prevention programs.
+
+     Table 2                          Chromate-Based Corrosion Prevention Programs
+                    Treatment Chemicals                                       Concentrations
+     Chromate/zinc                                      5–10 ppm CrO4/5–10 ppm Zn
+
+     Chromate/phosphate/zinc                            10–30 ppm CrO4/3–5 ppm PO4/3–5 ppm Zn
+
+     Chromate/polysilicate                              5–10 ppm CrO4/5–10 ppm SiO2
+
+     Chromate/molybdate                                 10–30 ppm CrO4/1–5 ppm MoO4
+
+     Chromate/phosphonate1                              5–10 ppm CrO4/3–5 ppm phosphonate
+     1
+         Phosphonate serves as a scale inhibitor
+
+
+
+
+                                                   Fourth Class • Part B1
+Unit 16 • Chapter 70 • Cooling Towers                                                                                49
+
+
+Table 3                           Nonchromate-Based Corrosion Prevention Programs
+         Treatment Chemicals                                    Concentrations
+Polyphosphate                               10–30 ppm PO4
+Ortho/polyphosphate                         10–30 ppm total phosphate1
+Polyphosphate/zinc                          10–20 ppm PO4/1–3 ppm Zn
+Zinc/phosphonate2                           3–5 ppm Zn/3–5 ppm phosphonate
+Zinc/tannin2/lignin2                        3–5 ppm Zn/50–100 ppm tannin and lignin
+Polysilicate                                10–15 ppm SiO2
+Molybdate/phosphonate2                      5–20 ppm MoO4/3–5 ppm phosphonate
+Polysilicate/molybdate                      10–20 ppm SiO2/1–3 ppm MoO4
+Phosphonate/polyacrylate2                   5–20 ppm phosphonate/10–20 ppm polyacrylate
+1
+    Usually a 50/50 mixture
+2
+    Chemical serves as deposit inhibitor
+
+The speed with which inhibitors form their protective film varies considerably. Chromate is the most rapid,
+requiring only a few days. Polyphosphate and zinc take about 5 days, while polysilicates and molybdates can
+take 2 weeks. The inhibitor must form a film on the entire metal surfaces. If the initial concentration of the
+inhibitor is too weak, there is a good possibility of severe corrosion occurring at unprotected sites since the
+entire corrosion potential will be concentrated there. Rapid and severe pitting can occur.
+Table 4 indicates the criteria for choosing a corrosion inhibitor for certain metals. The limitations indicate the
+ranges of cooling water conditions for which the inhibitor is appropriate.
+
+Table 4              Corrosion Inhibitor Criteria
+                                        Metal                                     Limitations
+                                                                   Calcium                    Total dissolved
+Inhibitor            Steel          Copper          Aluminum                        pH
+                                                                   ppm                        solids, ppm
+
+Chromate             Excellent      Excellent       Excellent      0 – 1200      5.5 – 10.0   0 – 20,000
+
+Polyphosphate        Excellent      Attacks         Attacks        100 – 600     5.5 – 7.5    0 – 20,000
+
+Zinc                 Good           None            None           0 – 1200      6.5 – 7.0    0 – 5,000
+
+Polysilicate         Excellent      Excellent       Excellent      0 – 1200      7.5 – 10.0   0 – 5,000
+
+Molybdate            Good           Fair            Fair           0 – 1200      7.5 – 10.0   0 – 5,000
+
+Copper inhibitor     Fair           Excellent       Good           0 – 1200      6.0 – 10.0   0 – 20,000
+
+
+
+
+                                                Fourth Class • Part B1
+                                                                                Unit 16 • Chapter 70 • Cooling Towers
+50
+
+
+     Biological Fouling
+     Algae, fungi and bacteria growth cause biological fouling of recirculating cooling towers. Uncontrolled growth
+     of these organisms, enhanced by warm water, abundant sunlight, and an oxygen-rich environment is a sub-
+     stantial threat found in cooling towers.
+     These organic growths, called slime, can reduce flow rates in tubes and channels, release organic acids and
+     waste products that can corrode metals, and attack and destroy the wooden portions of a tower.
+     Protection against biological fouling is of two types:
+          • Mechanical methods such as trash bars and strainers
+          • Chemical methods that kill the microorganisms
+     Chemical methods operate in several ways. Heavy metals penetrate the cell wall and destroy protein groups
+     essential to life support. Oxidizing chemicals such as chlorine irreversibly oxidize protein groups, resulting in
+     a loss of enzyme activity in the cell and hence death of the cell. Nonoxidizing chemicals such as chlorinated
+     phenols pass into the cells and cause precipitation of proteins out of solution inside the cell, causing death.
+     Table 5 indicates the eﬀectiveness, applicability and dangers of common biocides.
+
+     Table 5           Biocide Applicability and Effectiveness
+                                                          BACTERIA
+                                                        Slime-Forming
+
+                                     Spore   Non-                    Iron
+     Microbiocide                    Formers Sporeformers            Depositing      Corrosive   Fungi      Algae
+     Chlorine                        1            111                111             0           1          111
+     Oxidizing, dangerous to handle, corrosive to metals; powder, gas, or liquid; delignifies tower wood;
+     loses effectiveness at higher pH
+     Quatemary ammonium salts        111          111                111             11          1          11
+     Foams; cationic
+     Organo-tin Plus quatemaries     111          111                111             111         11         111
+     Foams; cationic
+     Methylene bisthiocyenate        111          111                11              11          1          1
+     Not effective at pH above 7.5; nonionic
+     Isothiazolones                  111          111                11              11          11         111
+     Dangerous to handle; loses effectiveness above pH 7.5; nonionic
+     Copper salts                    1            1                  1               0           1          111
+     May cause copper plating
+     Bromine organics                111          111                111             11          0          1
+     Hydrolyzes, must be fed directly from drum
+     Organo-sulphur                  11           111                11              11          11         0
+     Toxic effluent; reduces chromate; anionic
+     Key to effectiveness rating: 111-Excellent       11-Very good        1-Slight   0-None
+
+     The eﬀectiveness of biocides is determined by their types and feeding schedule. Biocides are shot-fed at
+     toxic concentrations to the cooling system usually twice a week. This method is called shock feeding; it kills
+     microbiological organisms most eﬀectively by creating a temporary high concentration of a biocide.
+     Shock feeding only one type of biocide will result in organisms becoming immune to it. To prevent this
+     occurrence, once a month an alternate biocide is shot-fed for one week so as to kill oﬀ any organisms be-
+     coming immune to the first biocide. To prevent dead microbiological growth from fouling cooling systems,
+     dispersants are added during biocide slug feedings so that dead growth will be held in suspension until it is
+     removed through bleed-oﬀ.
+     Operators should be aware that biocides are poisons and extreme caution should be employed when work-
+     ing with them; precautions include rubber gloves, protective clothing and eye protection.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 16 • Chapter 70 • Cooling Towers                                                                              51
+
+
+Wood Deterioration
+Many cooling towers may contain a lot of wood subject to biological and chemical attack, resulting in severe
+wood deterioration. Wood is composed of cellulose, lignin and natural extractives. Cellulose exists as long
+fibers giving wood its strength; lignin cements the cellulose fibers together; the extractives contain the natu-
+ral compounds that enable wood to resist decay. Unfortunately, the extractives are water soluble and leach
+away leaving wood in cooling towers vulnerable to decay.
+Chemical attack occurs mainly as delignification. Oxidizing agents such as chlorine and alkaline solutions are
+the main agents of delignification. Controlling delignification is accomplished through use of nonoxidizing
+biocides or by keeping the chemical concentration of oxidizing agents suﬃciently low.
+Biological attack on cooling tower wood occurs as a deterioration of the cellulose, a source of carbon for the
+growth and development of microorganisms. Methods of control include:
+     • Choosing woods, such as redwood, that have a natural resistance to biological attack
+     • Treatment by wood preservatives such as creosote or chromated copper arsenate, among others
+     • Very limited use of nails, screws or iron hardware which accelerates wood deterioration in
+       their vicinity
+     • Water treatment with biocides
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                           Unit 16 • Chapter 70 • Cooling Towers
+52
+
+
+
+      O BJECTIVE 6
+         Apply a cooling tower troubleshooting guide.
+
+
+
+
+     Table 6        Cooling Tower Troubleshooting Guide
+
+     TROUBLE        CAUSE                  REMEDY
+     Excessive      Faulty drift           1. Check to be sure all louvers, eliminator sections, or slats and
+     water drift    elimination               splash retainers are in place.
+                                           2. Top deck assemblies (on early models) and wood fill splashbars
+                                              must be intact and level. There must be no tendency to channel
+                                              water.
+                                              Fill packs must be intact and in place with no sagging or gaps
+                                              between them.
+                                           3. Metering orifices of hot water basins must be in place and clean of
+                                              debris.
+                                           4. There must be no leaks under hot water basin sides.
+                    Overpumping            Reduce water flow to tower to design conditions or use larger metering
+                                           orifices.
+     Motor will     Power not              1. Check power at starter. Correct any bad connections between the
+     not start      available at              control apparatus and the motor.
+                    motor terminals
+                                           2. Check starter contacts and control circuit. Reset overloads, close
+                                              contacts, reset tripped switches or replace failed control switches.
+                                           3. If power is not on all leads at starter, make sure overload and short
+                                              circuit devices are in proper condition.
+                    Wrong connections      Check motor and control connections against wiring diagrams.
+                    Low voltage            Check nameplate voltage against power supply.
+                                           Check voltage at motor terminals.
+                    Open circuit in        Check stator windings for open circuits
+                    motor winding
+                    Motor or fan           Disconnect motor from load and check motor and gear reducer for
+                    drive stuck            cause of problem
+                    Rotor defective        Look for broken bars and rings.
+                    Vibration switch       Reset switch and check for cause of vibration
+                    tripped or defective
+     Unusual        Motor running          Stop motor and attempt to start it. Motor will not start if single-phased.
+     motor          single-phase           Check wiring, controls and motor.
+     noise
+                    Motor leads            Check motor connections against wiring diagram on motor.
+                    connected
+                    incorrectly
+                    Ball bearings          Check lubrication. Replace bad bearings.
+                    Electric unbalance     Check voltage and currents of all three phases. Correct if required.
+                    Air gap not uniform    Check and correct bracket fits.
+                    Rotor unbalance        Rebalance.
+                    Cooling fan            Reinstall or replace fan.
+                    hitting guard
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 16 • Chapter 70 • Cooling Towers                                                                            53
+
+
+Table 6           Cooling Tower Troubleshooting Guide (cont’d)
+
+TROUBLE           CAUSE                         REMEDY
+Motor runs hot    Wrong voltage or              Check voltage and current of all three phases against
+                  unbalanced voltage            nameplate values.
+                  Overload                      Check fan blade pitch. See fan service manual.
+                                                Check for drag in fan drive train as from damaged bearings.
+                  Wrong motor speed             Check nameplate against power supply.
+                                                Check speed of motor and gear ratio.
+                  Bearings overgreased          Remove grease reliefs. Run motor up to speed to purge
+                                                excessive grease.
+                  Rotor rubs stator bore        Replace worn bearing.
+                  Wrong lubricant               Change to proper lubricant. See motor manufacturer’s
+                  in bearings                   instructions and electric motor manual.
+                  One phase open                Stop motor and attempt to start it. Motor will not start if
+                                                single-phased. Check wiring controls and motor.
+                  Poor Ventilation              Clean motor and check ventilation openings.
+                                                Allow ample ventilation around motor.
+                  Winding fault                 Check with ohmmeter.
+                  Bent motor shaft              Straighten or replace shaft.
+                  Insufficient grease           Remove plugs and regrease bearings.
+                  Deterioration or foreign      Flush bearings and relubricate.
+                  material in grease
+                  Bearings damaged              Replace bearings.
+                  Incorrect fan blade pitch     See fan service manual for blade pitching instructions.
+Motor does        Voltage too low at            Check transformer and setting of taps.
+not come up       motor terminals               Use higher voltage on transformer terminals or reduce loads.
+to speed          because of line drop          Increase wire size or reduce inertia.
+                  Broken motor bars             Look for cracks near the rings. A new rotor may be required.
+                                                Have motor service company check motor.
+Wrong rotation    Wrong sequence                Change any two of the three motor leads.
+(motor)           of phases
+Gear              Gear reducer                  If new, see if noise disappears after one week of operation.
+reducer           bearings                      Drain, flush and refill gear reducer. See gear reducer service
+noise                                           manual. If still noisy, replace.
+                  Gears                         Correct tooth engagement. Replace badly worn gears.
+                                                Replace gears with imperfect tooth spacing or form.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                             Unit 16 • Chapter 70 • Cooling Towers
+54
+
+
+     Table 6              Cooling Tower Troubleshooting Guide (cont’d)
+
+     TROUBLE              CAUSE                          REMEDY
+     Unusual fan          Loose bolts and                Tighten all bolts and cap screws on all mechanical equipment
+     drive vibration      cap screws                     and supports.
+                          Unbalanced drive shaft         Make sure motor and gear reducer shafts are in proper
+                          or worn couplings              alignment and “match marks” properly matched.
+                                                         Repair or replace worn couplings.
+                                                         Rebalance drive shaft by adding or removing weights from
+                                                         balancing cap screws. See drive shaft service manual.
+                          Fan                            Be sure blades are properly positioned in correct sockets.
+                                                         Check match numbers. Make certain all blades are as far
+                                                         from center of fan as safety devices permit. All blades must
+                                                         be pitched the same. See fan service manual.
+                                                         Clean off deposit buildup on blades.
+                          Worn gear                      Check fan and pinion shaft endplay.
+                          reducer bearings               Replace bearings as necessary.
+                          Motor                          Disconnect load and operate motor. If motor still vibrates,
+                                                         check for bent shaft or unbalanced rotor. Replace shaft or
+                                                         rebalance rotor.
+                          Bent gear reducer shaft        Check fan and pinion shafts with dial indicator.
+                                                         Replace if necessary.
+     Fan noise            Loose fan hub cover            Tighten hub cover fasteners.
+                          Blade rubbing inside           Adjust cylinder to provide blade tip clearance.
+                          of fan cylinder
+                          Loose bolts in                 Loose bolts in blade clamps.
+                          blade clamps
+     Scale or foreign     Lack of or insufficient        Increase bleed off or consult a water treatment specialist.
+     substance in water   blowdown
+                          Water treatment                Consult competent water treating specialist.
+     Wood                 Improper water treatment       See tower manufacturer sales representative or water
+     deterioration        or micro-biological attack     treatment specialist.
+
+
+
+
+                                                    Fourth Class • Part B1
+

@@ -1,0 +1,538 @@
+                                                                           4th Class • Part B2
+
+                                                       CHAPTER 130
+
+
+                                                              Coil Operation
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the operation of the various types of coils used in air conditioning systems.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Explain the operational and equipment sizing issues and freezing problems associated
+       with steam coils.
+
+    2. Explain the operational and equipment sizing issues and freezing problems associated
+       with water coils.
+
+    3. Explain the operational and equipment sizing issues associated with glycol coils.
+
+    4. Describe the installation recommendations for coils, piping, steam traps, control valves,
+       air vents and vacuum relief devices.
+
+
+
+
+                                                                                                   425
+                                                                         Unit 27 • Chapter 130 • Coil Operation
+426
+
+
+      INTRODUCTION
+      This chapter will explain the operational and equipment issues for the various coils used in air conditioning
+      systems situated in areas where the outside winter temperature is severe.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 27 • Chapter 130 • Coil Operation                                                                             427
+
+
+
+  O BJECTIVE 1
+    Explain the operational and equipment sizing issues and freezing problems associated
+    with steam coils.
+
+
+
+COIL FREEZE-UP
+Steam Coils
+Most freeze-up problems occur in steam coils handling 100% outside air or an incorrectly blended quantity of
+outside air and return air. These conditions result in air temperature stratification ahead of the coil.
+
+Coils with Short Tube Length
+The danger of freezing a steam coil is minimal where the coil tube length is 1.1m (42 inches) or less. With
+coils of short tube length there is little danger of freezing, regardless of how poorly the coil is selected, as
+long as the steam trap is properly chosen and the coil properly piped and sloped to ensure positive drainage
+of the condensate.
+
+Coils with Long Tube Length
+In steam coils with longer tube lengths, freezing problems do not occur when the incoming air is at an ex-
+tremely low temperature (for example -35°C (-31°F)), but rather when temperatures are about -2°C to -1°C
+(28°F to 30°F). The reason for this phenomenon is the use of modulating steam flow control valves. Most
+coils will have the control valve fully open when the incoming air temperature is quite low. However, at mild
+outside conditions the control valve will throttle; as the air temperature approaches -2°C (28°F), the control
+valve can be practically closed which results in a very sluggish flow of the condensate and valve “hunting.”
+This situation causes the condensate to freeze in the last few centimetres of a coil with long tube length.
+A two-position control valve, instead of a modulating type, would provide some advantage. However, from
+the standpoint of control, it is not desirable because overheating will occur during mild temperature condi-
+tions.
+When steam heating coils are handling subfreezing air, the limitations of the modulating steam flow con-
+trol valve and the two-position steam flow control valve present an interesting challenge. There are several
+methods used to minimize the hazard of freeze-up while controlling the output of steam heating coils.
+Figure 1 illustrates a simple control arrangement for a system which handles a large amount of low tempera-
+ture outdoor air (for example, 35% to 100% outdoor air). It will be necessary to preheat this outdoor air by
+passing it through a preheater coil, so the temperature can be kept high enough to prevent freezing in the
+downstream equipment.
+Figure 1          Preheat Coil Control by Outdoor Temperature Controller
+
+
+
+
+The control sequence for Figure 1 is as follows. In this arrangement, an outdoor air temperature controller
+modulates the opening of the steam flow control valve on the preheat coil. The temperature controller is
+usually set to start opening the valve at about 3.5°C (38°F) outdoor temperature and to have it fully open when
+the temperature drops to 1.5°C (35°F). The rise in air temperature through the preheat coil should be limited
+
+
+                                           Fourth Class • Part B2
+                                                                            Unit 27 • Chapter 130 • Coil Operation
+428
+
+      to a maximum of 18°C (32°F) to prevent the temperature of the supply air rising too high, resulting in over-
+      heating of the conditioned space.
+      When a temperature rise of more than 18°C (32°F) is required, as may be the case where severe winter
+      conditions occur, two or more preheat coils are often used in series. This arrangement is shown in Figure 2.
+       Figure 2          Preheat Coils Controlled by Outdoor Temperature Controller with Reheat Coil
+
+
+
+
+      The preheat coils are controlled by separate outdoor temperature controllers. T1 modulates the opening of
+      the steam flow control valve on the preheat coil nearest the inlet when the outdoor temperature approaches
+      the freezing point, approximately 3.5°C (38°F); it opens the valve fully when the temperature drops to 1.5°C
+      (35°F). On a further drop in outdoor temperature, T2 will modulate the opening of the valve on the second
+      preheat coil.
+      A reheat coil controls the final temperature tuning of the system by modulating its control valve in response
+      to either:
+           • Temperature controller T3, which senses the temperature of the air in the fan discharge.
+           • Thermostat T4 (not shown on diagram), sometimes installed in the occupied space or in the return
+              air duct, which will modify the signal of T3 and regulate the amount of heat to match the heat losses
+              in the space to minimize temperature fluctuations.
+      The arrangement shown in Figure 2 is used when accurate control of supply air temperature is needed for
+      comfort conditions, special process applications (e.g. laboratory makeup air) and where the danger of coil
+      freeze-up exists.
+      Provisions must be made to close the outdoor air dampers and stop the fan if the steam supply pressure at
+      the coil inlet drops below a minimum specified level (for example, 35 kPa or 5 psig). The damper motor or
+      actuator must be of the spring return type and the damper blades must be overlapping and tight fitting, pref-
+      erably with a neoprene seal at the edges. The control system must delay the opening of outdoor air dampers
+      for at least 10 minutes at the startup of the air handling unit and after the steam has been turned on.
+
+      Correct Steam Coil Selection Is Important
+      The initial selection of the steam coil is very important and it must be done with care to avoid oversizing. It is
+      good design practice to select steam coils so that at least 40% of the coil capacity is used when the air tem-
+      perature entering the coil is at -1°C (30°F). Under such conditions, the valve will throttle, but will have to sup-
+      ply a flow of steam that will still be large enough to prevent freeze-up of the condensate. This rule applies for
+      ordinary coils as well as steam distributing coils. It is important to keep the tube lengths as short as pos-
+      sible.
+
+      Steam Flow Control Valves
+      Correct control valve sizing is also very important; here again, it is best to not oversize the valve. A high
+      pressure drop across the valve is desirable for good control. However, this pressure drop may itself become a
+      source of trouble if the initial steam pressure is not suﬃciently high ahead of the valve. It is common practice
+      to select a control valve for a pressure drop corresponding to 50% of its initial steam pressure.
+      It is also recommended that, at full load conditions, the steam pressure entering the coil should not be less
+      than 34 kPa (5 psig) in order to overcome the pressure drops in the coil, steam trap and piping and still pro-
+      vide an adequate flow of condensate. On that basis, the minimum recommended steam pressure at the inlet
+      of the control valve would be 68 kPa (10 psig), as indicated in Figure 3.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 27 • Chapter 130 • Coil Operation                                                                                429
+
+
+ Figure 3          Control Valve Pressure Drop
+
+
+
+
+If the steam pressure available at the inlet of the control valve is higher than 68 kPa (10 psig), the pressure
+at the inlet of the coil will exceed 34 kPa (5 psig). For example, if the available steam pressure is 173 kPa (25
+psig) and the control valve is selected for 50% pressure drop, the steam pressure at the inlet of the coil will
+be:
+         173 kPa - (50/100)(173 kPa) = 86.5 kPa (12.5 psig).
+In such a case, it is important the coil be selected for a steam pressure of 86.5 kPa (instead of 34 kPa) to avoid
+oversizing the coil.
+If, on the other hand, the available steam pressure at the inlet of the control valve is only 34 kPa, the pressure
+at the inlet of the coil would be:
+         34 kPa - (50/100)(34 kPa) = 17 kPa (2.5 psig)
+If such a coil is installed in a system handling 100% outside air, the danger of a coil freeze-up is very real, and
+will likely occur when the air temperature entering the coil is around -2°C to -1°C (28°F to 30°F). The throttled
+position of the valve will reduce the steam pressure at the inlet of the coil to such an extent that it will be
+unable to overcome the pressure drop and flush the condensate out of the coil.
+When faced with such a dilemma, a designer may be tempted to select a modulating valve with a lower pres-
+sure drop. This would be an unwise decision, as the valve would be oversized and the possibility of freeze-up
+would increase.
+
+Effects of an Oversized Coil and Control Valve
+With an oversized coil and air entering at -1°C (30°F), the steam flow control valve is just cracked open and
+little or no steam reaches the end of the coil. Should the valve close for any length of time, which would be
+the case if the valve was oversized, it is possible a negative pressure, or vacuum, could develop in the coil.
+Since the return main is normally at atmospheric or higher pressure, this vacuum would cause the conden-
+sate to remain trapped in the coil. It is worth noting a great many freeze-ups are caused by this problem.
+Note:    The reason a vacuum develops in a coil after the closing of the steam flow control valve is the steam
+         which fills the inside volume of the coil condenses and its volume becomes approximately 1/1600 of
+         its original volume. To illustrate this point, refer to the steam tables. At 100 kPa, 1 gram of saturated
+         steam has a volume of 1694 cm3 (vg = 1694) and 1 gram of saturated water has a volume of
+         1.0432cm3(vf = 1.0432). Hence the ratio vf ÷ vg is approximately 1/1600. The shrinkage in volume will
+         result in a negative pressure inside the coil whenever the valve remains closed for an appreciable
+         length of time. This problem can be solved by installing a vacuum breaker.
+
+Vacuum Breaker
+To prevent possible freeze-ups caused by a negative pressure (or vacuum) in the coil, a vacuum breaker must
+be installed. Manufactured vacuum breakers are available, or a 12.7 mm (1/2 in.) 15 degree swing check
+valve may be used for this purpose, as indicated in Figure 3.
+For best results, the vacuum breaker must be installed after the steam flow control valve and as near as pos-
+sible to the inlet connection to the coil.
+
+
+
+                                            Fourth Class • Part B2
+                                                                           Unit 27 • Chapter 130 • Coil Operation
+430
+
+      When a check valve is used as a vacuum breaker, it may be left open to the atmosphere, or it may be con-
+      nected to the return header as indicated by the dotted line in Figure 3. This last alternative is preferred where
+      intermittent splashing of hot condensate may present a hazard; it is a must where the pressure in the return
+      main is above atmospheric pressure.
+      It should be emphasized that no matter how liberal the steam trap might be, it will not function satisfactorily
+      if there is no vacuum breaker.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 130 • Coil Operation                                                                              431
+
+
+
+  O BJECTIVE 2
+    Explain the operational and equipment sizing issues and freezing problems associated
+    with water coils.
+
+
+
+HOT WATER COILS
+There is always some apprehension about using water coils to heat air at subfreezing temperatures. How-
+ever, when there is no alternative, the following points provide a reliable guideline for the correct application
+of such a system with minimal possibility of freeze-up:
+     • A constant flow of water should be fed to the coil. It is recommended a minimum water velocity of
+       0.9 m/s (3 ft/sec) be established inside the tubes and the water temperature be maintained at a
+       reasonable level.
+     • The air velocity through the coil should not exceed 3.55 m/s(700 ft/min).
+     • Positive air venting of the coil is essential.
+     • A control system must be selected to ensure reliable operation. The greatest fears in hot water coil
+       installations handling subfreezing air:
+            » The failure of the circulating pump
+            » The failure of the heat source
+Figure 4 illustrates a control system that ensures a constant water flow with variable temperature through
+the coil. This arrangement provides good protection against freezing.
+ Figure 4          Coil With Constant Water Flow
+
+
+
+
+The control sequence of the system in Figure 4 is as follows:
+The pump circulates a constant flow of water through the coil. The temperature controller TC-3 is sometimes
+installed in the fan discharge to control the supply air temperature, or it can be installed in the return air
+duct to control the space temperature. In either case, as the air temperature drops below the setting of TC-3,
+the three-way valve will gradually open its normally open (N.O.) port to provide more hot water to the coil.
+Conversely, as the controlled air temperature rises above the TC-3 setting, the three-way mixing valve will
+throttle down the amount of hot water and allow more return water, thus lowering the water temperature
+entering the coil.
+The low limit temperature controller TC-4 overrides the action of TC-3 whenever the water temperature
+leaving the coil drops to 7.2°C (45°F), thereby forcing the three-way valve to raise the temperature of the
+water entering the coil by a few degrees. This safe water temperature is low enough that overheating of the
+space is not a problem.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                                           Unit 27 • Chapter 130 • Coil Operation
+432
+
+      “Freeze-stat” temperature controller TC-5 (set at 3.5°C or 38°F) is a safety control which will stop the fan and
+      close the outside air dampers in the event that controller TC-4 should malfunction or the heat source should
+      fail.
+      The flow switch (F.S.), sometimes called a sail switch, is another safety control. It will stop the fan and close
+      the outside air dampers if the flow of water is interrupted due to pump failure or the inadvertent closing of
+      hand valves.
+      It is preferable to use a parallel flow arrangement for hot water coils used to heat subfreezing air because it
+      oﬀers better protection against freeze-ups. In this arrangement, the cold air will be entering the coil where
+      the hottest water is flowing. Even though parallel flow is not as eﬃcient as a counterflow arrangement, this
+      is one instance where safety against freeze-up has priority over eﬃciency in heat transfer.
+      A water coil selected in the proper manner, taking the above precautions into account, can be as safe as a
+      steam coil.
+      These other types of control systems, which do not provide adequate protection against freeze-ups, should
+      be avoided; for example:
+           • Any control system that varies the flow of water through the coil is not recommended
+           • Face and bypass dampers, or a set of mixing dampers that blend outside air and return air to give a
+             mixture of 10° to 15.5°C (50° to 60°F) air are not considered safe because of the possible stratifica-
+             tion of subfreezing air impinging on the coil
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 130 • Coil Operation                                                                                433
+
+
+
+  O BJECTIVE 3
+    Explain the operational and equipment sizing issues associated with glycol coils.
+
+
+
+
+GLYCOL COILS
+Trouble-free steam or hot water coil performance is dependent upon the proper functioning of allied equip-
+ment. A failure of one component can result in coil freeze-up and expensive repairs. It is, therefore, under-
+standable that many designers, building operators and plant engineers prefer using a solution of ethylene
+glycol mixed with water for better protection against freezing.
+However, the use of ethylene glycol solution will result in the following:
+     • Lower heat transfer rate, hence lower eﬃciency
+     • Increased friction losses in the coil and piping
+     • Larger pump and higher power consumption
+Because it is slightly toxic, ethylene glycol is not recommended for use in heating and air conditioning sys-
+tems in the food industry. For these applications, a solution of propylene glycol may be used to preheat sub-
+freezing air, as it is nontoxic. It is important to remember, however, that propylene glycol has diﬀerent heat
+transfer characteristics and much higher pressure drops.
+A glycol velocity of 1.2 to 1.8 m/s (4 to 6 ft/sec) is recommended to ensure a turbulent flow and reasonable
+heat transfer eﬃciency.
+
+Steam Heat
+Figure 5 shows a typical ethylene glycol system using steam as the heat source. In this system a heat exchang-
+er (also called a steam-glycol converter) is used for heating the glycol solution. The use of a direct-fired boiler
+is not recommended for heating glycol because the heat transfer surface should not exceed 140°C (285°F).
+Temperatures exceeding this level will cause a breakdown of the inhibitor, which must be added to the glycol
+to prevent corrosion in the system.
+
+ Figure 5          Glycol System for Coils Handling Subfreezing Air (Using Steam as Heat Source)
+
+
+
+
+                                            Fourth Class • Part B2
+                                                                            Unit 27 • Chapter 130 • Coil Operation
+434
+
+      The control sequence for Figure 5 is:
+      When the outdoor temperature drops to 10°C (50°F), the outdoor temperature controller (TC-1) will start
+      the glycol pump. The flow switch (F.S.) will not allow the steam valve (V-3) to open until the glycol flow is
+      proven. A pressure diﬀerential switch connected across the pump could be used instead of the flow switch.
+      The purpose of this feature is to prevent the overheating or boiling of the glycol in the heat exchanger in the
+      event of pump failure or the inadvertent closing of a manual shutoﬀ valve in the glycol circuit.
+      Temperature controller (TC-2) will modulate the steam valve (V-3) to maintain a return glycol temperature of
+      65°C (149°F). It is preferable to control the return temperature instead of attempting to control the supply
+      glycol temperature because the steam valve would have a tendency to “hunt” in trying to maintain a steady
+      supply glycol temperature.
+      The three-way control valves, V-1 and V-2, will respond to their respective temperature controllers, TC-3 and
+      TC-4, to modulate the quantity of glycol through each coil and its bypass piping. The sensing element of TC-3
+      and TC-4 may be installed to control the temperature of the air leaving the coil, or may be installed in the
+      return air duct of each system to control the space temperature.
+      This type of system is recommended for comfort applications or special processes requiring accurate control
+      of supply air temperature.
+
+      Hot Water Heat
+      Figure
+       Figure6 shows
+               6     a glycol
+                        Glycolsystem
+                               Systemwhich
+                                      Usinguses hot water
+                                           Hot Water      as aSource
+                                                     as Heat   heat source.
+
+
+
+
+      The control sequence for Figure 6 is as follows:
+      As the outdoor temperature drops to 10°C (50°F), temperature controller (TC-1) will open control valve (V-3)
+      and feed a constant flow of hot water to the converter.
+      The flow switch (F.S.) will not allow the glycol pump to start until the hot water flow is proven. This feature is
+      to prevent the freezing of the water inside the converter during very cold weather in the event of failure of
+      the hot water pump or the inadvertent closing of a manual hot water valve.
+      The freeze-stat, TC-5, will stop the glycol pump if the leaving water temperature should drop to 4°C (40°F)
+      due to boiler failure or other causes.
+      The control valve, V-3, is a two-position valve which ensures a constant flow of water through the converter
+      to minimize possibilities of freeze-up.
+      For best results, the hot water temperature should not exceed 100°C. If the available water service is at a
+      much higher temperature, it will be necessary to provide additional controls to prevent glycol from boiling in
+      the event of a stoppage in the glycol flow.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 27 • Chapter 130 • Coil Operation                                                                            435
+
+
+
+  O BJECTIVE 4
+    Describe the installation recommendations for coils, piping, steam traps, control valves,
+    air vents and vacuum relief devices.
+
+
+
+STEAM COIL PIPING                      TRAPPING
+Steam coil piping diﬀers from other systems because it usually carries four fluids: steam, water, air and non-
+condensable gases. For this reason, satisfactory steam coil operation is dependent on proper piping, trap-
+ping, venting and vacuum relief.
+Accepted methods of piping steam coils in low, medium and high pressure systems are shown in Figures 7 to 9,
+at the end of the chapter. These piping diagrams and the following recommendations must be followed
+closely to assure satisfactory operation.
+
+Installation Recommendations
+Note:    The reference numbers shown on Figures 7, 8, and 9 correspond to the recommendation numbers
+         listed in this section.
+
+Coils
+     • Whenever possible, steam coils should be installed with tubes in a vertical position, as shown in
+       Figures 7 and 8, to ensure more positive condensate drainage out of the coils.
+     • When steam coils must be installed with tubes in a horizontal position (as in Figure 9), the pitch of
+       the coil toward the return connection must be suﬃcient to ensure the condensate will be able to
+       flow freely at all times out of the coil. This is very important in order to prevent physical damage,
+       water hammer, unequal thermal stresses, freeze-up and corrosion.
+     • Ensure the types of steam coils used to heat subfreezing air are completely drainable when the
+       steam supply is oﬀ.
+Piping
+     • Support the piping independently of the coils.
+     • Provide swing joints of flexible fittings in all piping connections adjacent to the heating coils to ab-
+       sorb expansion and contraction. Provide the necessary flanges or unions and manual shut-oﬀ valves
+       to facilitate coil removal.
+     • Pitch the condensate piping from the trap to the return header 21 mm/m (1/4 in. per ft).
+     • Do not modify or add to the coil connections. The coil connections as provided by the manufacturer
+       are sized according to the coil performance. Use the pipe size corresponding to the full size of the
+       coil connections.
+     • Use the pipe size at the inlet and outlet of the steam trap corresponding to the full tapping connec-
+       tion size on the trap.
+     • Pitch the steam supply and condensate return piping down a minimum of 10 mm/m (1/8 in. per ft).
+Steam Traps
+     • Steam trap selection must be based on the pressure diﬀerence across the trap and a minimum ca-
+       pacity corresponding to three times the coil condensate rate. Refer to the trap manufacturer’s data
+       for recommendations regarding specific applications.
+     • Locate the steam trap so its outlet is at least 305 mm (12 in.) below the coil return connection.
+       This positioning provides suﬃcient hydrostatic head to overcome trap losses and assure complete
+       condensate removal from the coil.
+
+
+
+                                          Fourth Class • Part B2
+                                                                        Unit 27 • Chapter 130 • Coil Operation
+436
+
+         • Always trap each coil separately to prevent condensate holdback in one or more coils.
+         • The float and thermostatic (F&T) trap is preferred because it oﬀers a continuous discharge of
+           condensate and air. It is really two traps in one. The float will pass condensate regardless of
+           temperature since the float handles all condensate. Air and non-condensable gases are handled by
+           the thermostatic bellows. The float is modulating in its action; for instance:
+              » If the condensate rate is low the float will rise only a small amount
+              » As the condensate rate increases the float will rise until the discharge port is wide open
+            The F&T trap is recommended for systems that have:
+              » Coils controlled by modulating control valves
+              » Condensate which flows by gravity into a return main at atmospheric pressure
+              » Coils operating with low or medium pressure steam (i.e. up to 172 kPa or 25 psig). Beyond that
+                pressure range the cost of F&T traps increases considerably
+         • The inverted bucket trap is used when the steam pressure is higher than 172 kPa (25 psig) and the
+           flow is not modulated, and because it is cheaper than the F&T high-pressure steam trap. The bucket
+           trap is also used with overhead returns, as shown in Figure 8, or with pressurized returns.
+         • Overhead returns require 7 kPa (1 psig) of available pressure at the trap discharge for each 610 mm
+           (2 ft) rise in elevation to ensure continuous condensate removal. Therefore, do not use a modulating
+           valve to control the steam coil; use a two-position control valve instead.
+                      Note: The term “available pressure” means pressure over and above the pressure in the
+                      condensate return main.
+         • Always install a strainer near the inlet of each trap.
+         • As indicated in Figure 8, use the same pipe size as the main for the drip leg. Never drip the steam
+           supply main through coils. Drip the steam supply main through a steam trap into the return
+           condensate main.
+      Control Valves
+         • Do not oversize the modulating control valve.
+         • Do not use a modulating valve to control a steam coil when the entering air temperature is below
+           1.5°C (35°F).
+         • For recommended methods to control steam coils handling subfreezing air, refer to Figures 1 and 2.
+         • Do not use a modulating valve for the steam coil where the condensate must be lifted to an over-
+           head return, as shown in Figure 8. For the arrangement shown, both V1 and V2 can be two-position
+           control valves with slow opening characteristics to prevent coil damage, or manual valves. However,
+           when the modulating feature is necessary, arrange for the steam traps to drain the condensate by
+           gravity into the receiver (vented to atmosphere) of a condensate pump which will lift the condensate
+           to the overhead return.
+         • When using a modulating control valve, select a V-port to obtain a gradual modulating action.
+         • Control each coil bank separately when installing coils for series air flow, as in Figure 8 because each
+           coil has equal loading and pressure drop.
+         • A single control valve may be used on a bank of coils connected in parallel (Figures 7 and 9) since
+           each coil has equal loading and pressure drop.
+         • Size the steam control valve for the steam load, not for the supply connection size.
+
+
+
+
+                                               Fourth Class • Part B2
+Unit 27 • Chapter 130 • Coil Operation                                                                          437
+
+
+Air Vents
+    • Provide air vents as required to eliminate non-condensable gases in the steam supply main and
+      coils.
+    • The air vent should be installed at the inlet of an inverted bucket trap, as shown in Figure 7, because
+      this type of trap has a slow venting rate which could cause the condensate to back up into the lower
+      part of the coil and result in coil freeze-up.
+    • When the steam main is adequately vented, the air vent at the coil may be omitted when the F&T
+      trap is used with atmospheric return, as shown in Figures 7 and 9, because this type of trap is con-
+      tinuously venting.
+Vacuum Relief
+    • Vacuum relief by means of a vacuum breaker fitting is particularly important when the steam coil is
+      controlled by a modulating valve or a two-position control valve. Refer to the previous discussion on
+      vacuum breakers (Figure 3) for the types available and the recommended location for the installa-
+      tion.
+
+Figure 7         Medium and Low Pressure Steam Coil Bank with Vertical Tubes
+                 and Horizontal Air Flow, Atmospheric Gravity Return
+
+
+
+
+                                         Fourth Class • Part B2
+                                                                 Unit 27 • Chapter 130 • Coil Operation
+438
+
+
+      Figure 8   Steam Coils Two Units Deep with Vertical Tubes and Overhead Return
+
+
+
+
+      Figure 9   Medium and Low Pressure Steam Coil Bank with Horizontal Tubes
+                 & Air Flow Atmospheric Gravity Return
+
+
+
+
+                                        Fourth Class • Part B2
+Unit 27 • Chapter 130 • Coil Operation                                                     439
+
+
+Note:   The manual shutoﬀ valves, unions and flanges are not shown for clarity.
+        The pressure classification as referred to in Figures 7, 8, and 9 is as follows:
+        Low pressure: up to 103.4 kPa (15 psig)
+        Medium pressure: 103.4 to 690 kPa (15 to 100 psig)
+        High pressure: above 690 kPa (above 100 psig)
+        Legend:
+                  F&T: float and thermostatic trap
+                  I.B.T.: inverted bucket trap
+                  ST: strainer
+                  CV: check valve
+                  VC or V.B.: vacuum breaker
+                  A.V.: air vent
+
+
+
+
+                                            Fourth Class • Part B2
+

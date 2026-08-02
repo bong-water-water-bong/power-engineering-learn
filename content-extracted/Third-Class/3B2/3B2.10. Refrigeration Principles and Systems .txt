@@ -1,0 +1,931 @@
+Part B2                            CHAPTER 10
+
+   Refrigeration Principles
+              and Systems
+
+
+    Here is what you will be able to do when you complete each objective:
+
+       1. Explain the required properties of a refrigerant and describe the six
+          group classifications for refrigerants. Identify the properties of common
+          refrigerants.
+
+       2. Explain the ammonia compression refrigeration cycle, explaining the
+          purpose of each major component and stating typical pressures and
+          temperatures in the system.
+
+       3. Explain direct and indirect refrigeration. Describe a centrifugal
+          compression system, using chilled water.
+
+       4. Describe and explain the operation of a two-stage, duplex compressor
+          system with a brine cooler.
+
+       5. Describe and explain the operation of a two-stage refrigeration system
+          with a rotary booster compressor.
+
+       6. Describe and explain the operation of a low-temperature multi-stage
+          refrigeration system.
+
+       7. Explain the components and operating principle of an ammonia
+          absorption system.
+
+
+
+
+                                                                     347
+                                          Chapter 10 • Refrigeration Principles and Systems   349
+
+
+
+ OBJECTIVE 1
+ Explain the required properties of a refrigerant and describe the six
+ group classifications for refrigerants. Identify the properties of
+ common refrigerants.
+
+
+
+REFRIGERANT PROPERTIES
+
+
+Fluids, used as a refrigerant, should possess certain properties:
+
+        •   They should be environmentally safe in that it should not contribute
+            to the destruction of the earth’s ozone layer or to an increase in the
+            earth’s warming potential (greenhouse effect)
+
+        •   They should be nonpoisonous
+
+        •   They should be nonexplosive
+
+        •   They must be nonflammable
+
+        •   They should be a stable gas
+
+        •   They should be nontoxic, both in the pure state and when mixed in
+            any portion with air
+
+        •   They should be noncorrosive
+
+        •   Leaks should be easy to detect
+
+        •   They should operate under low pressure (low boiling point)
+
+        •   The fluid should not react unfavourably with the lubricating oil or
+            with any material normally used in the construction of refrigerating
+            equipment
+
+        •   The fluid should be of such a nature that it will not contaminate in
+            any way foodstuffs or other stored products in the event that a leak
+            develops in the system
+350   B2 • Third Class • SI Units
+
+
+
+                        •   They should require a large amount of latent heat of vaporization to
+                            change it from a liquid to a gas, after its boiling point has been
+                            reached
+
+                        •   They should boil at a low temperature, at atmospheric pressure
+
+                        •   They should be relatively inexpensive
+
+                        •   They should have a nonoffensive odour
+
+               Refrigerant Group Classifications
+
+               Canadian Standards Association (CSA) Mechanical Refrigeration Code B52 and
+               the American Society of Heating, Refrigeration, and Air Conditioning Engineers
+               (ASHRAE) Standard 34 define the refrigerant group classifications according to
+               their toxicity and flammability. The toxicity and flammability classifications yield
+               six groups, A1, A2, A3, B1, B2 and B3, shown in Fig. 1. Toxicity refers to a
+               substance that has a poisonous characteristic and flammability is the ability to
+               support combustion.
+
+               Toxicity
+
+               The capital letters A and B are used to identify the toxicity of the refrigerant.
+               Class “A” includes refrigerants for which toxicity has not been identified at a
+               concentration less than or equal to 400 ppm. Class “B” includes refrigerants for
+               which there is evidence of toxicity at concentrations less than 400 ppm.
+
+               Flammability
+
+               The number identifies the flammability of the refrigerant.
+
+                        •   Class 1 refrigerants are not flammable in air at 18°C and 101 kPa.
+
+                        •   Class 2 refrigerants have a low flammability limit (LFL) of more than
+                            100 g/m3, at 21°C and 101 kPa, and a heat of combustion less than
+                            19 045 kJ/kg.
+
+                        •   Class 3 refrigerants are highly flammable. These refrigerants have an
+                            LFL of less than 100 g/m3, at 21°C and 101 kPa, and a heat of
+                            combustion less than 19 045 kJ/kg.
+
+               The lower flammability limit (LFL) is the lowest concentration at which the
+               refrigerant burns in air under the listed test conditions. It is an indication of
+               flammability. The heat of combustion (HOC) is an indicator of how much
+               energy the refrigerant releases when it burns in air.
+                                         Chapter 10 • Refrigeration Principles and Systems         351
+
+
+
+                                                                                        FIGURE 1
+            High Flammability            A3                    B3
+                                                                                        Refrigerants Group
+                                                                                        Classifications
+            Low Flammability             A2                    B2
+
+
+             Non-Flammable               A1                    B1
+
+
+                                   Lower Toxicity        Higher Toxicity
+
+
+
+Common Refrigerants
+
+Some of the common refrigerants, in use today, are:
+
+        •    Refrigerant R-12
+        •    Refrigerant R-22
+        •    Refrigerant R-134a
+        •    Ammonia
+
+Refrigerant R-12
+
+Refrigerant R-12 (CCl2F2) is a member of the CFC (chlorofluorocarbon) group
+of refrigerants and has been the most widely used of all of the refrigerants. It is a
+safe refrigerant in that is nontoxic, nonflammable and nonexplosive. It is a
+highly stable compound that is difficult to break down even under adverse
+operating conditions. However, when brought into contact with an open flame
+or with an electrical heating element, it will decompose into highly toxic
+products, which cause harmful effects to humans in small concentrations and on
+short exposure.
+
+This refrigerant has a boiling point of −29.8°C, at atmospheric pressure. This
+makes it a suitable refrigerant for use in high, medium and low temperature
+applications. R-12 is oil miscible, which is, the ability of the refrigerant to be
+dissolved in oil, under all operating conditions. This tends to increase the
+efficiency and capacity of the system in that the solvent action of the refrigerant
+maintains the evaporator and condenser tubes relatively free of oil films, which
+otherwise would tend to reduce the heat transfer capacity of these units.
+
+This type of refrigerant is widely used in automotive air conditioning systems,
+home freezers and refrigerators, water fountains and transport refrigerators.
+352   B2 • Third Class • SI Units
+
+
+
+               This refrigerant contains the chlorine molecule, which is the most destructive to
+               the environment. This is due to the fact that they have an exceptionally long life
+               in the atmosphere, that in some instances to be as much as 100 years, or more.
+               They have been proven to cause depletion of the earth’s stratospheric ozone
+               layer and to contribute to the greenhouse effect (global warming). These are
+               being replaced by other refrigerants, such as R-134a.
+
+               Refrigerant R-22
+
+               Refrigerant R-22 (CHClF2) is a member of the HCFC (hydro
+               chlorofluorocarbon) group of refrigerants and has a boiling point, at atmospheric
+               pressure, of −40.8°C. It was originally developed as a low temperature
+               refrigerant and has been used in the past in domestic and farm freezers and
+               commercial and industrial low temperature systems, down to temperatures as low
+               as −87oC. Its primary use today is in packaged air conditioners, where, because
+               of space limitations, the relatively small compressor displacement required is an
+               advantage.
+
+               Although R-22 is miscible with oil at temperatures found in the condensing
+               section, it will often separate from the oil in the evaporator. The use of synthetic
+               oils, with R-22, alleviates the problem of oil separation.
+
+               HCFC compounds generally have fewer chlorine atoms and a much shorter
+               atmospheric life than CFC’s. However, since the HCFC’s are not completely
+               environmentally safe, they too, are scheduled for eventual phase-out.
+
+               Refrigerant R-134a
+
+               Refrigerant R-134a (CF3CH2F) is an HFC (hydroflourocarbon) and has zero
+               ozone depletion potential. It is nonflammable and nonexplosive. This
+               refrigerant has a boiling point, at atmospheric pressure, of −26.2°C. Refrigerant
+               R-134a has a miscibility problem with mineral oils, when used as a lubricant.
+               This problem is eliminated through the use of ester-based synthetic lubricants.
+
+               HFC compounds contain no chlorine atoms and, therefore, have no ozone
+               depleting potential. Most of these have a relatively short atmospheric life and a
+               minimal greenhouse effect. R-134a is being used to replace R-12 in automotive
+               air conditioning systems.
+
+               Ammonia
+
+               Refrigerant R-717 (NH8) is the only refrigerant outside of the fluorocarbon
+               group that is being used to any great extent. Although ammonia is toxic and
+               somewhat flammable and explosive under certain conditions, its excellent
+               thermal properties makes it the most widely used refrigerant in the food industry.
+               Dairies, meatpacking plants, cold storage warehouses, are all major users of
+               ammonia refrigeration. Ammonia is an environmentally safe refrigerant.
+                                      Chapter 10 • Refrigeration Principles and Systems   353
+
+
+
+This refrigerant has a boiling point, at atmospheric pressure, of −33.3°C. Pure
+anhydrous ammonia is noncorrosive to all metals normally used in refrigeration
+systems. But, in the presence of moisture, ammonia becomes corrosive to
+nonferrous metals, such as copper and brass. Therefore, these metals should not
+be used in ammonia systems.
+
+Ammonia is not miscible in oil, therefore, will not dilute the oil in the
+compressor crankcase. Provisions must be made for the removal of oil from the
+evaporator. Ammonia is readily available and the least expensive of the
+commonly used refrigerants
+354   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 2
+                Explain the ammonia compression refrigeration cycle, explaining the
+                purpose of each major component and stating typical pressures and
+                temperatures in the system.
+
+
+
+                AMMONIA COMPRESSION CYCLE
+
+               Referring to Fig. 2, the liquid ammonia flows from the receiver, at a temperature
+               of 30°C and a pressure of 1065 kPa, and passes through the expansion valve to
+               the low-pressure side of the system, where the pressure is 135 kPa. The boiling
+               temperature for ammonia, at 135 kPa, is −15°C, therefore, when the 30°C liquid
+               enters the low-pressure section, it immediately begins to boil and vaporization of
+               a part of the liquid takes place. This vaporization absorbs heat from the
+               remaining liquid and the temperature of the mixture of vapor and liquid drops to
+               −15°C.
+
+               The mixture now enters the evaporating coils where heat is absorbed from the
+               air surrounding the coils and the remaining liquid part of the refrigerant is
+               vaporized, at a temperature of −15°C.
+
+               If not enough ammonia is passing through the expansion valve, then the
+               vaporization will be complete before the refrigerant has passed through the
+               upper sections of the evaporating coils. Therefore, as the completely vaporized
+               refrigerant passes through these upper sections, it will absorb more heat from the
+               surrounding air and its temperature will be raised above the boiling point. In
+               other words, the refrigerant vapor will be superheated. In Fig. 2, the refrigerant
+               vapor is shown leaving the evaporator at a temperature of −12°C, which is 3°
+               above its boiling temperature.
+
+               Upon leaving the evaporator, the vaporized refrigerant passes through an oil
+               separator where any entrained oil is removed. The refrigerant is then drawn into
+               the compressor and compressed to a pressure of 1065 kPa. Due to the heat of
+               compression, its temperature is 100°C.
+
+               At this pressure of 1065 kPa, the boiling point, or condensing point, of ammonia
+               is 30°C. Therefore, when the refrigerant enters the condenser and is cooled by
+               the cooling water, it will condense to a liquid, at 30°C. In the system shown in
+               Fig. 2, the liquid cools further to 28°C in the receiver after draining from the
+               condenser. The cooling water enters the condenser at 18°C and leaves, at 24°C.
+                                         Chapter 10 • Refrigeration Principles and Systems          355
+
+
+In the plant shown, there are four points from which oil can be drained from the
+system. There are oil separators on the suction and discharge lines of the
+compressor. In addition, there are drains off the bottom of the evaporator and
+the receiver. The drains, off the evaporator, receiver and the oil separators, all
+lead to an oil purifier. In the oil purifier, any ammonia present in the oil is boiled
+off and drawn into the compressor suction. The oil can then be drawn off and
+reused.                                                                                  FIGURE 2
+                                                                                         Ammonia Refrigeration
+                                                                                         System
+
+
+
+
+ AMMONIA REFRIGERATION SYSTEM
+
+
+An ammonia refrigeration system is divided into two major components, which
+are the high and low-pressure sides. The high-pressure side includes the
+discharge side of the compressor, the condenser, the liquid receiver and the
+respective piping. The low-pressure side is made up of the evaporator coil and
+the associated piping.
+
+The major components of the high pressure an ammonia refrigeration system
+are:
+
+        •   Compressor
+        •   Condenser
+        •   Liquid receiver
+        •   Expansion valve
+        •   Evaporator
+       356      B2 • Third Class • SI Units
+
+
+
+                         Compressor
+
+                         The function of the compressor is to remove the refrigerant from the evaporator
+                         where it has absorbed heat by changing from a liquid to a vapor. The
+                         compressor must then raise the pressure of the refrigerant sufficiently so that it
+                         will condense at a temperature, which can be produced by the cooling medium
+                         flowing through the condenser.
+
+                         The three types of compressors that are used in refrigerating applications are the:
+
+                                  •   Reciprocating
+                                  •   Rotary
+                                  •   Centrifugal
+
+                         1.       Reciprocating
+
+                         Reciprocating compressors used in refrigeration may be either single acting or
+                         double acting. The single acting type is arranged with vertical cylinders, while the
+                         double acting type is arranged with horizontal cylinders, although sometimes the
+                         vertical or “Y” arrangement is used.
+
+                         Two stage compressors are used for some applications but usually single stage
+                         compression is sufficient to provide the necessary pressure differential. Quite
+                         often, the single stage compressor has two or more cylinders acting in parallel.
+
+                         Fig. 3 shows a partially cutaway end view of an eight cylinder compressor and
+                         Fig. 4 shows a side view of the same compressor. This design has two cylinders
+                         at each of four radial locations around the compressor casing.
+FIGURE 3
+Single-Acting,
+Single-Stage, Eight
+Cylinder Compressor
+(Courtesy of Trane)
+                                       Chapter 10 • Refrigeration Principles and Systems       357
+
+
+As can be seen from Fig. 4, the compressor cylinders are fitted with safety heads
+to prevent damage due to slugs of liquid refrigerant entering. Other features
+include cylinder unloaders that allow the machine to start in an unloaded
+condition. The compressor also includes a magnetic plug, which will attract and
+hold any small metal particles that may be present in the oil. In addition, an oil
+foam breaker is supplied which will reduce foaming of the oil caused by
+refrigerant being present in the oil.                                              FIGURE 4
+                                                                                    Eight Cylinder
+                                                                                    Compressor
+                                                                                    (Courtesy of Trane)
+
+
+
+
+2.     Rotary Compressors
+
+Rotary compressors are frequently used in household refrigerators and for other
+low capacity installations. Two different designs of rotary compressors are used:
+
+       •   Vane type
+       •   Roller type
+
+(a)    Vane Type
+
+       The principle of operation of a vane type is shown in Fig. 5. As the rotor
+       turns, the vanes are forced out against the casing by centrifugal force.
+       The refrigerant, entering at the suction connection, is trapped between
+       the vanes and the casing and is carried around and forced out the
+       discharge connection. Compression of the refrigerant is achieved due to
+       the steadily reducing space between the rotor and the casing as the
+       refrigerant moves to the discharge.
+      358     B2 • Third Class • SI Units
+
+
+
+FIGURE 5
+Rotary Vane
+Compressor
+
+
+
+
+                       (b)      Roller Type
+
+                                In the roller type shown in Fig. 6, the roller is eccentric to the casing so
+                                that, as it revolves, one point on the roller circumference is always in
+                                contact with the casing. The suction and discharge openings are
+                                separated from each other by a spring-loaded blade, which bears against
+                                the roller. As the roller turns, the refrigerant gas that enters at the
+                                suction is forced by the roller into a continually decreasing space and is
+                                thus compressed.
+
+                                Fig. 6 shows the roller in four different positions during one revolution
+                                as it pushes the refrigerant gas toward the discharge.
+
+                                Rotary compressors produce a smooth flow, are comparatively free from
+                                vibration and are quiet in operation. They are, however, expensive to
+                                manufacture because of the precision machining required and lubrication
+                                must be supplied to prevent metal-to-metal contact between casing and
+                                vanes or rollers.
+                                        Chapter 10 • Refrigeration Principles and Systems         359
+
+
+
+                                                                                       FIGURE 6
+                                                                                       Rotary Roller
+                                                                                       Compressor
+
+
+
+
+3.     Centrifugal Compressors
+
+Centrifugal compressors are frequently used for refrigeration applications. They
+are particularly suited for cases where the volume of the refrigerant to be handled
+is large and the pressure difference required is small or moderate. They are used
+extensively in large air conditioning installations with R-11, the usual refrigerant
+used, due to its low operating pressures.
+
+The operating speed of the centrifugal compressor is high. Therefore, direct
+connected electric motors or steam turbines are often used as drivers. The
+compressor itself is usually the multistage type. Fig. 7 shows a cutaway view of a
+two stage centrifugal compressor used in a refrigeration system.
+      360     B2 • Third Class • SI Units
+
+
+
+                        This centrifugal refrigerant compressor operates the same as a centrifugal air
+                        compressor. The refrigerant gas is drawn into the eye of the first stage impeller
+                        and, due to centrifugal force, travels at high velocity to the periphery of the
+                        impeller. It then passes through a nozzle shaped section or diffuser where the
+                        velocity is converted to pressure. The refrigerant gas then enters the eye of the
+                        second stage impeller where its velocity is again increased and then converted to
+                        pressure.
+
+                        The gear type oil pump provides pressure lubrication to the shaft bearings and
+                        shaft seal. The bearings are also equipped with rings to ensure lubrication during
+                        starting up and shutting down.
+
+                        Centrifugal compressors require less maintenance than do reciprocating and
+                        rotary compressors. There is not any contamination of the refrigerant with the
+                        lubricating oil as only external lubrication is required.
+
+                        The main disadvantage of the centrifugal compressor is its lower efficiency and
+                        lower pressure range.
+
+FIGURE 7
+Two-Stage Centrifugal
+Compressor
+
+
+
+
+                        Referring to Fig. 7, the numbers shown represent the following parts:
+
+                                1. Shaft seal                     4. Inlet vanes for capacity control
+                                2. Ring-oiled bearing,            5. Oil pump drive
+                                   pressure lubricated            6. Location of gear type oil pump
+                                3. Second stage impeller             within casing
+                                       Chapter 10 • Refrigeration Principles and Systems         361
+
+
+
+Condensers
+
+The function of the condenser is to cool the hot compressed refrigerant vapor
+until it condenses to a liquid. The cooling medium used may be water or air or in
+some cases a combination of both. Three designs of condensers are used:
+
+       •   Air-cooled
+       •   Water-cooled
+       •   Air and water-cooled
+
+1.     Air-Cooled Condensers
+
+Air-cooled condensers have the advantages of simplicity and low installation
+costs and are frequently used in domestic units and some commercial plants.
+They employ finned tubes through which the refrigerant passes. Fans usually
+blow the cooling air across the outside surface of the finned tubes. Fig. 8
+illustrates a small air-cooled condenser.
+                                                                                    FIGURE 8
+                                                                                    Air-Cooled Condenser
+                                                                                    (Copeland)
+
+
+
+
+2.     Water-Cooled Condensers
+
+There are two types of water-cooled condensers:
+
+       •   Shell and tube
+       •   Double type
+      362        B2 • Third Class • SI Units
+
+
+
+                          (a)      Shell and Tube
+
+                                The shell and tube condenser, illustrated in Fig. 9, is the most commonly
+                                used type. It consists of a welded steel shell containing a number of tubes.
+                                The cooling water makes two passes in this type, flowing first through the
+                                lower set of tubes and then in a reverse direction through the upper set of
+                                tubes. The hot refrigerant gas enters at the top of the shell and condenses by
+                                coming in contact with the outer surface of the tubes. As it condenses, it
+                                drains down and collects on the bottom of the shell as a liquid.
+FIGURE 9
+Shell and Tube
+Condenser
+
+
+
+
+                          (b)      Double Pipe Condensers
+
+                                   This type, shown in Fig. 10, consists of small pipes or tubes contained
+                                   concentrically within larger tubes or pipes. The cooling water circulates
+                                   within the smaller inner tubes while the hot refrigerant gas passes
+                                   through the space between the inner and the outer tubes. Some
+                                   additional cooling is produced due to the fact that air surrounds the
+                                   outside of the outer tubes.
+
+FIGURE 10
+Double Tube
+Condenser
+                                      Chapter 10 • Refrigeration Principles and Systems    363
+
+
+3.     Air And Water-Cooled Evaporative Condenser
+
+In the evaporative condenser shown in Fig. 11, both air and water are used to
+provide the cooling effect. The refrigerant vapor flows through a set of coils
+over which water is sprayed from nozzles. A current of air is drawn in by a fan
+counter flow to the water flow. This causes evaporation of a portion of the
+water, producing a cooling effect on the remaining water. The water is
+continuously circulated by a pump from a sump at the bottom of the condenser
+back to the spray nozzles. This fan may be the induced draft type as shown in
+Fig. 11 or it may be the forced draft type which forces the air through the
+condenser.
+                                                                                   FIGURE 11
+                                                                                   Evaporative Condenser
+
+
+
+
+Liquid Receiver
+
+Due to the volume of refrigerant in the evaporator and condenser varying with
+the system load, a liquid receiver is required. In addition to accommodating
+changes in the refrigerant charge, the receiver tends to keep the condenser
+drained of liquid. This will prevent a liquid level from building up in the
+condenser and, thereby, reducing the amount of effective condenser surface area
+needed for cooling the ammonia vapours. The liquid receiver also serves as a
+draw down storage tank for the liquid refrigerant. Fig. 12 is an example of an
+ammonia system liquid receiver.
+      364     B2 • Third Class • SI Units
+
+
+
+FIGURE 12
+Liquid Receiver
+
+
+
+
+                       Expansion Valve
+
+                       The function of the expansion valve is to meter the liquid refrigerant from the
+                       liquid line into the evaporator, at a rate equal with the rate at which vaporization
+                       of the liquid is occurring, in the evaporator. It also maintains a pressure
+                       differential between the high and low pressure sides of the system in order to
+                       permit the refrigerant to vaporize under the desired low pressure in the
+                       evaporator while, at the same time, condensing at a high pressure in the
+                       condenser. Fig. 13 is a type of expansion valve used in a refrigeration system.
+FIGURE 13
+Hand Expansion Valve
+
+
+
+
+                       Evaporator
+
+                       The evaporator is the space wherein the liquid refrigerant absorbs heat and boils
+                       into a vapor.
+
+                       Three types of construction are used for evaporators:
+
+                                •   Bare tube
+                                •   Finned tube
+                                •   Plate surface
+                                       Chapter 10 • Refrigeration Principles and Systems        365
+
+
+1.     Bare Tube Evaporator
+
+The bare tube type shown in Fig. 14 is made up of pipe or tubing bent or
+connected to form a continuous coil. A number of these coils are used with inlet
+and outlet headers.
+
+                                                                                     FIGURE 14
+                                                                                     Bare Tube Coil
+                                                                                     Evaporator
+
+
+
+
+The straight tube arrangement with tube sheets is also used as a bare tube type,
+as shown in Fig 15. This evaporator is used to cool water for an air conditioning
+system. The refrigerant evaporates within the tubes by absorbing heat from the
+water to be cooled, which circulates around the outside of the tubes. This is the
+usual arrangement but in some cases the refrigerant is contained in a shell and
+the medium to be cooled flows through tubes within the shell.                     FIGURE 15
+                                                                                     Straight Bare Tube
+                                                                                     Evaporator
+                                                                                     (Courtesy of Trane)
+
+
+
+
+2.     Finned Tube Evaporator
+
+A finned-tube evaporator appears in Fig. 16. In this type, the fins serve to
+increase the heat transfer surface as they conduct heat to the tubes to which they
+are attached and through which the refrigerant passes.
+                                                                                     FIGURE 16
+                                                                                     Finned Tube
+                                                                                     Evaporator Coil
+                                                                                     (Courtesy of Peerless of
+                                                                                     America)
+      366       B2 • Third Class • SI Units
+
+
+
+                         3.       Plate Surface Evaporator
+
+                         The construction of a plate surface evaporator is illustrated in Fig. 17. This
+                         evaporator consists of a continuous coil of tubing contained between two metal
+                         plates, which are welded together at their edges. A vacuum is then produced
+                         between the plates and atmospheric pressure holds the plates tightly against the
+                         tubing.
+
+FIGURE 17
+Plate-Surface
+Evaporator
+(Courtesy of Dole
+Refrigerating Company)
+
+
+
+
+                         The lettered parts in the sketch are as follows:
+
+                                  A – outside plate                  D – vapour outlet
+                                  B – tubing                         E – vacuum fitting
+                                  C – liquid inlet                   F – vacuum space
+                                        Chapter 10 • Refrigeration Principles and Systems   367
+
+
+
+ OBJECTIVE 3
+Explain direct and indirect refrigeration. Describe a centrifugal
+compression system, using chilled water.
+
+
+
+
+DIRECT AND INDIRECT REFRIGERATION
+
+
+A refrigeration plant may use either a direct system or an indirect system.
+
+The direct system is one in which the evaporator is in direct contact with the
+material or space being refrigerated. The system shown in Fig. 2 is a direct
+system, as the evaporator is located directly within the space being refrigerated.
+
+The indirect system is one in which a liquid, such as brine or water, is cooled by
+the refrigerant. This brine or water is then circulated by means of a pump to the
+material or space being refrigerated.
+
+Fig. 18 illustrates the arrangement of an indirect system. The evaporating coils
+are located within a tank of brine and, as the refrigerant is evaporating within the
+coils, the brine is cooled. The cold brine is then pumped through coils that are
+located within the space to be refrigerated. The cold brine absorbs the heat from
+this space and then circulates back to the brine tank to be cooled, once again.
+
+This method is commonly used for skating and hockey rinks with the brine
+cooled to about −11°C, to provide the freezing effect for the ice surface. The
+brine used for this service is usually a solution of calcium chloride which can be
+subjected to temperatures as low as −51°C, without freezing. Other types of
+brines, which can be used for indirect refrigeration systems, are: alcohol,
+glycerine, and ethylene glycol, which are all suitable for low temperatures.
+Sodium chloride cannot be used below −18°C.
+
+Air conditioning systems frequently use indirect refrigeration with water as the
+brine. In this case, the water is cooled by the evaporator coils and then is
+circulated through air-cooling coils over which the air to be cooled, is passed.
+Water is suitable for this application because temperatures below 4°C are not
+required and therefore the water does not freeze.
+       368      B2 • Third Class • SI Units
+
+
+
+FIGURE 18
+Indirect Refrigeration
+
+
+
+
+                          CENTRIFUGAL COMPRESSION SYSTEM
+
+
+                         Fig. 19 is a diagrammatic representation of an air conditioning system using a
+                         centrifugal compressor. The compressed refrigerant gas is discharged from the
+                         compressor into a condenser. In the condenser, the cooling water flowing
+                         through the tubes condenses the refrigerant gas surrounding the tubes. The
+                         resulting refrigerant liquid collects in a sump at the bottom of the condenser and
+                         flows down to the evaporator float chamber.
+
+                         The evaporator float valve maintains a constant level of liquid refrigerant in the
+                         evaporator. In the evaporator (or cooler as it is called), the refrigerant evaporates
+                         by absorbing heat from water, which is flowing through the chilled water tubes.
+                         The vaporized refrigerant is withdrawn from the evaporator by the compressor
+                         and compressed, once again. The chilled water, after leaving the evaporator or
+                         cooler, is used to reduce the temperature of the air used for the building air
+                         conditioning.
+
+                         The centrifugal compressor used is a two-stage machine with a crossover pipe
+                         leading from the first stage to the second stage.
+                                       Chapter 10 • Refrigeration Principles and Systems    369
+
+
+
+                                                                                    FIGURE 19
+                                                                                    Centrifugal
+                                                                                    Compressor System
+
+
+
+
+A cutaway view of a similar centrifugal compression system is shown in Fig. 20.
+                                                                                    FIGURE 20
+                                                                                    Centrifugal
+                                                                                    Compression System
+
+
+
+
+It can be seen from Fig. 20 that the arrangement is quite compact with all
+components mounted on the same base.
+370   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 4
+                Describe and explain the operation of a two-stage, duplex
+                compressor system with a brine cooler.
+
+
+
+
+                DUPLEX COMPRESSOR SYSTEM
+
+
+               Where extremely low temperatures are desired, usually below –92°C, two or
+               more refrigerants of progressively lower boiling points are used in two or more
+               systems, in series. Using the refrigerant of the next stage, as the cooling medium,
+               condenses the refrigerant in the coldest stage. Therefore, the condenser for the
+               first stage is the evaporator for the second stage.
+
+               In this plant shown in Fig. 21, compression of refrigerant vapour is
+               accomplished in the two cylinders of a single machine, one serving as the low-
+               pressure stage and the other as the high-pressure stage. Intercooling between
+               stages is performed by vaporization of liquid refrigerant in the intercooler, which
+               is merely a tank. Excess liquid refrigerant from the intercooler is piped by gravity
+               to the liquid cooler, which is connected to the suction of the high-pressure stage.
+               In this cooler the refrigerant vaporizes and cools the main body of the liquid
+               going to the evaporator. This is called a brine cooler as it chills brine to be used
+               elsewhere in the plant. The drains from separators, traps and coils are piped to a
+               central oil-recovery drum and still. A connection to the low-pressure suction
+               permits boiling off any liquid ammonia that drains into this receiver with the oil.
+Chapter 10 • Refrigeration Principles and Systems     371
+
+
+
+                                             FIGURE 21
+                                             Two-Stage Plant With
+                                             Duplex Compressor
+      372     B2 • Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 5
+                        Describe and explain the operation of a two-stage refrigeration
+                        system with a rotary booster compressor.
+
+
+
+
+                        TWO STAGE REFRIGERATION SYSTEM
+
+                       Since low-suction pressure is required for low refrigeration temperatures, a
+                       kilogram of vapour coming from the evaporator has a very large volume. To
+                       handle the large volumes, multi-stage plants may employ a rotary compressor for
+                       the first or low-pressure stage. This type of machine operates at high speed and
+                       a relatively small unit will handle a large amount of low-density vapour. Such a
+                       compressor has a good efficiency at the low to moderate first-stage pressures.
+                       When so employed, the compressor is known as a "booster" compressor.
+
+                       The plant shown in Fig. 22 has two cold rooms, each maintained at a different
+                       temperature. Suction of the booster machine is taken from the low-temperature
+                       evaporator, while that of the reciprocating machine is connected to the booster
+                       discharge and the high-temperature evaporator. The plant also has a simple
+                       liquid and gas cooler in which the chilling effect is supplied by the vaporization
+FIGURE 22              of liquid refrigerant bypassed from the main liquid line.
+Two Stage Plant with
+Rotary Booster
+Compressor
+                                      Chapter 10 • Refrigeration Principles and Systems     373
+
+
+
+
+OBJECTIVE 6
+Describe and explain the operation of a low-temperature multi-stage
+refrigeration system.
+
+
+
+
+MULTI-STAGE REFRIGERATION SYSTEM
+
+
+The system, in Fig. 23, shows the five basic elements common to all compression
+refrigeration systems:
+
+       •   Compressor
+       •   Condenser
+       •   Receiver
+       •   Regulator or expansion valve
+       •   Evaporator
+However, because of the greater range between suction and discharge pressures,
+the necessary compression has been divided between two single-stage
+compressors. An accessory piece of equipment, a water-cooled intercooler, is
+provided between the low-pressure discharge and high-pressure suction to
+remove some of the heat added as a result of the work done on the vapour in the
+low-pressure stage. This reduces the temperature of the vapour, increases its
+density and permits a corresponding decrease in the size and power consumption
+of the high-pressure compressor.
+The pressures and temperatures indicated at various points in the system are
+typical of those that might be present when using ammonia as the refrigerant.
+                                                                                   FIGURE 23
+                                                                                   Low Temperature
+                                                                                   Multi-Stage Plant
+374   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 7
+                Explain the components and operating principle of an ammonia
+                absorption system.
+
+
+
+
+                AMMONIA ABSORPTION SYSTEM
+
+
+               Referring to Fig. 24, the solution of water and ammonia, called strong liquor or
+               strong aqua, is heated by means of steam coils. As the strong liquor is heated,
+               the ammonia vapor at a pressure of about 1200 kPa is driven off from the
+               solution together with some water vapor and passes into the analyzer. In the
+               analyzer, strong liquor pumped from the absorber through a heat exchanger
+               flows downward over trays and comes in contact with the vapors rising from the
+               generator. This causes most of the water vapor to condense and the ammonia
+               vapor, together with a small amount of water vapor, passes into the rectifier.
+               The rectifier contains tubes through which cooling water is circulating and the
+               ammonia vapor is further cooled. This cooling will condense the remaining
+               water vapor leaving dry ammonia vapor to pass on to the condenser. The
+               condensed water vapor from the rectifier flows back to the generator through
+               the analyzer.
+
+               In the condenser, the ammonia vapor is condensed to liquid ammonia by means
+               of cooling water and the liquid ammonia flows to the evaporator through a
+               control or expansion valve. As the ammonia passes through the control valve,
+               its pressure is reduced from 1200 kPa to about 240 kPa. At this low pressure,
+               the ammonia will boil at a temperature of about –15°C and it does this in the
+               evaporator by absorbing heat from the medium to be cooled.
+
+               The ammonia vapor produced by the boiling action in the evaporator now enters
+               the absorber where it is absorbed by the weak liquor flowing from the bottom of
+               the generator. The absorbing process produces a certain amount of heat that is
+               removed by cooling water coils in the absorber.
+
+               When the weak liquor absorbs the ammonia vapor it becomes strong liquor.
+               This strong liquor is drawn off by the strong liquor pump and pumped at a
+               pressure of about 1200 kPa through a heat exchanger to the analyzer and then to
+               the generator. As the strong liquor passes through the heat exchanger it is
+               heated by the weak liquor from the generator, which is flowing to the absorber.
+               The level of weak liquor in the absorber is maintained by means of the weak
+               liquor control valve.
+Chapter 10 • Refrigeration Principles and Systems    375
+
+
+
+                                             FIGURE 24
+                                             Ammonia Absorption
+                                             System
+

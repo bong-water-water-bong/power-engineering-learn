@@ -1,0 +1,1219 @@
+Part A1                             CHAPTER 10
+
+        Steam Properties and
+                Calculations
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Define and explain the following terms: saturation temperature, saturated
+          steam, dry saturated steam, wet saturated steam, dryness fraction,
+          superheated steam, enthalpy.
+
+       2. Identify, from the pressure-based and temperature-based steam tables, the
+          properties of saturated steam at specified conditions.
+
+       3. Identify, from the superheated steam tables, the properties of superheated
+          steam at specified conditions.
+
+       4. Calculate the heat required to produce dry saturated or superheated steam at
+          given conditions, from feedwater at given conditions.
+
+       5. Calculate the dryness fraction of wet steam and/or the heat required to
+          produce wet steam at a given dryness fraction.
+
+       6. Explain the properties of steam on a temperature-enthalpy diagram.
+
+       7. Define and calculate the heat rate, equivalent evaporation and factor of
+          evaporation for a boiler.
+
+
+
+
+                                                                         379
+                                         Chapter 10 • Steam Properties and Calculations   381
+
+
+
+
+ OBJECTIVE 1
+Define and explain the following terms: saturation temperature,
+saturated steam, dry saturated steam, wet saturated steam, dryness
+fraction, superheated steam, enthalpy.
+
+
+
+
+THERMODYNAMICS OF STEAM
+
+
+Steam is produced by adding heat to water and raising the temperature of the
+water until it reaches a temperature at which it will boil (that is, evaporate). The
+addition of further heat, in sufficient quantity, will cause the water to evaporate
+until it totally changes to steam. If even further heat is then applied, the
+temperature of the steam will increase.
+
+The amount of heat required and the temperatures that must be achieved at each
+stage of this process are largely dependent on the pressure under which the
+process occurs. In general, the higher the pressure, the greater will be both the
+heat required and the temperatures at each stage of the process. This basic
+explanation allows us to understand what occurs during steam production in a
+typical boiler.
+
+A more detailed understanding of the thermodynamic process for steam and the
+applicable terminology can be obtained with reference to Fig. 1 and the
+explanations that follow it.
+      382    A1 •Third Class • SI Units
+
+
+
+FIGURE 1
+Steam Production
+
+
+
+
+                       Fig. 1 represents a mass of water, at a specific pressure that does not change
+                       throughout the process. The water starts at an initial condition at point 1 (water)
+                       and progresses to a final condition at point 4 (superheated steam). The vertical
+                       axis of the diagram represents the temperature throughout the process and
+                       shows that the overall temperature increases, although not between points 2 and
+                       3. The horizontal axis represents heat absorbed by the water/steam and shows
+                       that heat is continuously absorbed from point 1 to point 4. This addition of heat
+                       is what causes the changes to occur in the water and steam.
+
+                       • Point 1-to-Point 2
+
+                       Starting at an initial temperature, at point 1, sensible heat is added to the water,
+                       increasing its temperature until it reaches the saturation temperature, at point 2.
+
+                       Saturation temperature, also called the boiling point, is the temperature at
+                       which the water is totally saturated with sensible heat. That is, no further sensible
+                       heat can be added to the water at this point and any further addition of heat will
+                       cause the water to begin to boil. The water itself, at this temperature, is referred
+                       to as saturated water.
+
+                       Sensible Heat, by definition, is heat that changes the temperature of a
+                       substance, but does not change the state of the substance.
+                                         Chapter 10 • Steam Properties and Calculations   383
+
+
+
+• Point 2-to-Point 3
+
+Starting at point 2, latent heat is continually added to the water, changing it into
+saturated steam. The entire water mass does not evaporate instantaneously, but
+progressively changes from wet steam to dry steam as more heat is added. At
+point 3, the steam is completely dry, since all the water has been evaporated. The
+temperature of the water/steam does not change between points 2 and 3, since
+all the latent heat is being used to convert the water into steam.
+
+Saturated steam is steam that exists at its saturation temperature. When
+saturated steam still contains some un-evaporated water it is called wet
+saturated steam, or simply “wet steam”. When saturated steam contains no un-
+evaporated water, such as at point 3, it is called dry saturated steam.
+
+Dryness Fraction
+
+Between points 2 and 3, the saturated steam becomes progressively dryer as heat
+is absorbed. At any given point a fraction of the steam is dry steam, while the
+remainder is wet (that is, water that hasn’t yet evaporated). The fraction of the
+steam that is dry is called the dryness fraction, which can be represented as a
+fraction, a percentage or a decimal. For example, halfway between points 1 and
+2, the steam may be described as “½ dry”, 50% dry, or as having a dryness
+fraction of 0.5.
+
+Latent Heat, by definition, is heat that changes the state of a substance, but
+does not change the temperature of the substance.
+
+• Point 3-to-Point 4
+
+Starting at point 3, sensible heat is added to the dry steam, increasing its
+temperature until it reaches a final superheat temperature.
+
+Superheated steam is steam that exists at a temperature higher than the
+saturation temperature, for the existing pressure. The sensible heat that is added
+to dry saturated steam to increase the temperature is called superheat.
+Superheat is often referred to by degrees of superheat, which is the actual
+difference, in °C, between the saturation temperature and the final steam
+temperature. For example, if the saturation temperature is 400°C, and the steam
+is superheated to 500°C, the steam has “100°C of superheat”.
+
+Enthalpy
+
+Enthalpy may be defined as the “quantity of heat, in kilojoules (kJ), contained in
+a substance”. The enthalpy at any given time depends on the conditions
+(pressure and temperature) of the substance. For water and steam, enthalpy is
+measured from a standard starting point of zero degrees Celsius (0°C). In other
+words, at 0°C water is considered to have an enthalpy of zero.
+384   A1 •Third Class • SI Units
+
+
+
+                Specific Enthalpy is the heat contained by one kilogram of a substance, at a
+                given pressure and temperature. The specific enthalpy is, therefore, stated in the
+                units “kilojoules per kilogram” (kJ/kg).
+
+                Total Enthalpy is the heat contained by the total mass of the substance, at the
+                given pressure and temperature. The total enthalpy is the “mass times the
+                specific enthalpy” and is stated in kilojoules (kJ).
+
+                Fig. 2 is a revised version of Fig.1, in this case showing the enthalpy during the
+                same process of changing from water to superheated steam. As an example, the
+                values of enthalpy are taken from Steam Tables (which will be explained in
+                Objectives 2 and 3) for a water-to-steam process that occurs at a constant
+                pressure of 500 kPa absolute.
+
+                The figure shows water being converted into superheated steam at a final
+                superheat temperature of 400°C. If we consider the figure to represent one
+                kilogram of water, the following enthalpy progression occurs:
+
+                        •   At the starting point of 0°C, the enthalpy of 1 kg = 0 kJ
+
+                        •   To raise the water to the saturation temperature (151.86°C)
+                            corresponding to a pressure of 500 kPa, 640.23 kJ of heat are
+                            absorbed by the water. The total enthalpy of 1 kg at the saturation
+                            temperature is, therefore, 640.23 kJ
+
+                        •   Next, to convert the saturated water into totally dry, saturated steam,
+                            an additional 2108.5 kJ of latent heat must be absorbed. This
+                            enthalpy is commonly called the enthalpy of evaporation, since it
+                            causes the water to totally evaporate. Notice that this enthalpy
+                            increase occurs at the constant temperature of 151.86°C. The total
+                            enthalpy of 1kg of dry saturated steam is, therefore, 2748.7 kJ (which
+                            is 640.23 + 2108.5 kJ).
+
+                        •   Finally, the dry saturated steam is heated to the superheat
+                            temperature of 400°C. That is, 349.14°C of superheat must be added
+                            to the steam. This requires the addition of 523.20 kJ of sensible heat,
+                            bringing the total enthalpy of 1 kg of superheated steam to 3271.9 kJ.
+Chapter 10 • Steam Properties and Calculations       385
+
+
+
+                                          FIGURE 2
+                                          Enthalpy vs.
+                                          Temperature
+                                          Progression
+386   A1 •Third Class • SI Units
+
+
+
+
+                 OBJECTIVE 2
+                 Identify, from the pressure-based and temperature-based steam
+                 tables, the properties of saturated steam at specified conditions.
+
+
+
+
+                 TABLES FOR SATURATED STEAM
+
+
+                The properties of saturated steam at various conditions of temperature and
+                pressure have been determined through experimentation and compiled into sets
+                of tables, which are commonly referred to as Steam Tables. An alternate title
+                for these tables is Properties of Saturated Steam. The data contained in these
+                tables is useful when performing thermodynamic calculations for steam. The data
+                also provides much insight into the changes that occur in steam properties as
+                pressures and temperatures vary.
+
+                Note: Condensed versions of steam tables are attached, in Appendices, at
+                      the end of this module. These tables should be referred to and
+                      used by the student for calculations that arise in this module.
+
+                For saturated steam, there are two primary tables of interest. The data contained
+                in these tables is very similar, but one is based on pressure and the other on
+                temperature.
+
+                Pressure-Based Steam Tables
+
+                The pressure-based steam table (see Appendix 1 at end of chapter) lists the
+                properties of saturated steam according to the pressure of the steam. Fig. 3 is an
+                excerpt from the pressure-based table, showing the column headings. Heading
+                descriptions and definitions follow Fig. 3.
+                                         Chapter 10 • Steam Properties and Calculations           387
+
+
+
+                                                                                       FIGURE 3
+                                                                                       Column Headings for
+                                                                                       Pressure-Based Steam
+                                                                                       Tables
+
+
+
+
+In order of appearance, from left to right in the table, the columns are described
+as follows:
+
+       •   Press kPa, denoted by ‘ρ’:
+           This column lists steam pressures, in kPa absolute, ascending from 1
+           kPa up to 22 090 kPa. Reading across the row adjacent to a pressure
+           will give the properties of the steam at that pressure and saturation
+           temperature.
+
+       • Temp °C, denoted by ‘t’:
+           This column shows the corresponding saturation temperature, in °C,
+           for each pressure. This is the pressure at which water will begin to
+           evaporate at that pressure. Notice that as pressure increases the
+           saturation temperature also increases.
+
+       • Specific Volume, denoted by ‘v’:
+           Specific volume is defined as the volume occupied by a unit mass of a
+           substance. The unit of mass considered in the steam tables is the gram
+           (gm) and the volume is the cubic centimetre (cm3). Therefore, the
+           specific volumes are listed in the units cm3/gm. These can easily be
+           converted to m3/kg by multiply by 10-3, since 1 kg/m3 = 10-3 gm/cm3.
+           Two specific volumes are given for each pressure. The specific
+           volume of the saturated liquid is denoted as vf and the specific volume
+           of the dry saturated vapour (that is, steam) is denoted as vg. Notice the
+           significant increase in the volume of 1 gm (or kg) when water at
+           saturation temperature completely evaporates into dry saturated steam.
+       388       A1 •Third Class • SI Units
+
+
+
+                                   • Internal Energy, denoted by ‘u’:
+                                      Internal energy is considered a measure of the internal molecular
+                                      activity of a substance. The units are kJ/kg and the table provides
+                                      three columns in which energy is represented by the letter u. The
+                                      internal energy of the saturated liquid is denoted by uf, the change in
+                                      internal energy during evaporation by ufg, and the internal energy of
+                                      the dry saturated steam by ug. Note: Internal Energy will not be given
+                                      further consideration in this module.
+                                   • Enthalpy, denoted by ‘h’:
+                                      Enthalpy is the total heat content, above the base point of °C. The
+                                      table indicates the heat content in a 1 kg mass at three stages in the
+                                      water-to-steam process. The enthalpy of the water at saturation
+                                      temperature is denoted by hf, the enthalpy of evaporation is denoted
+                                      by hfg, and the enthalpy of dry saturated steam is denoted by hg.
+                                      Enthalpy units are kJ/kg.
+                                   • Entropy, denoted by ‘s’:
+                                      In simplest terms, entropy is related to heat that is unavailable to
+                                      perform useful work. The units are kJ/kgK and the table indicates
+                                      entropy in the saturated water, sf, during evaporation, sfg, and in the
+                                      dry saturated steam, sg. Entropy will not be given further consideration in this
+                                      module, since its usefulness is restricted to more advanced calculations.
+                           Example Readings from Pressure-based Steam Tables
+                           Fig. 4 shows an excerpt from the pressure-based steam tables, for pressure from
+                           100 kPa to 400 kPa inclusive. Using the pressure 200 kPa as an example, what
+                           information does the table give us for steam at this pressure? We will ignore
+                           Internal Energy and Entropy.
+FIGURE 4
+Excerpt from
+Pressure-Based
+Steam Table
+                                        Chapter 10 • Steam Properties and Calculations   389
+
+
+At 200 kPa:
+
+     t = 120.23°C;         the saturation temperature at 200 kPa is 120.23°C
+    vf = 1.0605 cm3/gm; 1 gm of water at the saturation temperature has a
+                        volume of 1.0605 cm3, or, 1 kg has a volume of
+                        1.0605 × 10-3 m3
+    vg = 885.7 cm3/gm;     1 gm of dry saturated steam at 200 kPa has a volume
+                           of 885.7 cm3
+    hf = 504.70 kJ/kg;    each kg of water at the saturation temperature
+                          corresponding to 200 kPa contains 504.7 kJ of heat
+   hfg = 2201.9 kJ/kg;    each kg of water at the saturation temperature
+                          requires 2201.9 kJ of heat to convert it completely to
+                          dry saturated steam
+    hg = 2706.7 kJ/kg;     each kg of dry saturated steam at 200 kPa contains
+                           2706.7 kJ of heat
+
+Comparison at 325 kPa:
+
+Comparing the same values at 325 kPa, the following observations can be made.
+As pressure increases, t increases, vf increases, vg decreases, hf increases, hfg
+decreases, and hg increases.
+
+Temperature-Based Steam Tables
+
+The temperature-based steam table (see Appendix 2 at end of chapter) lists the
+properties of saturated steam (or water) according to the existing temperature.
+This table becomes useful in determining the properties of steam or water when
+the temperature is known rather than the pressure.
+Fig. 5 is an excerpt from this table. Notice that the only difference in the
+headings (compared to the pressure-based table) is in the first two columns.
+Column 1 lists the saturation temperature, in °C, and Column two shows the
+corresponding pressure, in kPa, for that saturation temperature. The remaining
+columns are read exactly as they are in the pressure-based tables.
+
+For example, from Fig. 5, if the temperature is given as 20°C, the table readings
+(ignoring internal energy and entropy) are interpreted as follows:
+
+    p = 2.339 kPa;        the corresponding pressure for a saturation
+                          temperature of 20°C is 2.339 kPa abs.; saturated
+                          steam at 20°C is at 2.339 kPa pressure
+    vf = 1.0018 cm3/gm; 1 gm of saturated water at 20°C has a volume of
+                        1.0018 cm3; 1 kg has a volume of 1.0018 × 10-3 m3
+     390    A1 •Third Class • SI Units
+
+
+
+                           vg = 57 791 cm3/gm; 1 gm of dry saturated steam at 20°C has a volume of
+                                               57 791 cm3
+                           hf = 83.96 kJ/kg;    each kg of water at a temperature of 20°C contains
+                                                83.96 kJ of heat
+                          hfg = 2454.1 kJ/kg;   each kg of water at the saturation temperature of
+                                                20°C requires 2454.1 kJ of heat to convert it
+                                                completely to dry saturated steam
+                          hg = 2538.1 kJ/kg;    each kg of dry saturated steam at 20°C contains
+                                                2538.1 kJ of heat
+FIGURE 5
+Excerpt from
+Temperature-Based
+Steam Table
+
+
+
+
+                       INTERPOLATION WITHIN THE STEAM TABLES
+
+
+                      Interpolation means to find a value that lies somewhere between two know
+                      values. When dealing with steam tables, we may be given values, such as pressure
+                      or temperature, which lie between the values listed in the steam tables. To
+                      accurately determine one or more of the properties that corresponds to the given
+                      value, a process of interpolation must be applied.
+
+                      For example, suppose it is required to determine the saturation temperature, t,
+                      and the specific volume of saturated vapour, vg, at a pressure of 1040 kPa, which
+                      is not listed in the steam tables. The closest listed pressures on either side of
+                      1040 kPa are 1000 kPa and 1100 kPa.
+                                       Chapter 10 • Steam Properties and Calculations        391
+
+
+
+                                                                                  FIGURE 6
+                                                                                  Interpolation
+
+
+
+
+The approach to interpolating is to find how far, proportionately, the given
+pressure (1040 kPa) is between the two listed pressures (1000 kPa and 1100 kPa)
+and then apply this same proportion to the difference between the unknown
+values at these listed pressures. In this case:
+           1100 kPa – 1000 kPa = 100 kPa (difference between listed pressures)
+           1040 kPa – 1000 kPa = 40 kPa (difference between listed and given pressures)
+                                       40
+        proportionate difference =        (from 1000 kPa)
+                                      100
+Now apply this proportion to the differences between the temperatures, t, and
+the specific volumes, vg, at 1000 kPa and 1100 kPa.
+                  t, at 1000 kPa = 179.91°C
+                  t, at 1100 kPa = 184.09°C
+                      difference = 4.18°C
+                   40
+                      × 4.18°C = 1.67°C
+                  100
+Adding this temperature to the value of t at 1000 kPa (since t increases from
+1000 kPa to 1100 kPa) will give the value of t at 1040 kPa. Therefore:
+                  t, at 1040 kPa = 179.91°C + 1.67°C        = 181.58°C
+392   A1 •Third Class • SI Units
+
+
+
+                Using the same approach for vg:
+                                    vg at 1000 kPa = 194.44 cm3/gm
+                                    vg at 1100 kPa = 177.53 cm3/gm
+                                          difference = 16.91 cm3/gm
+                               40
+                                  × 16.91 cm3/gm = 6.76 cm3/gm
+                              100
+
+                Subtracting this from the value of vg at 1000 kPa (since vg decreases from 1000
+                kPa to 1100 kPa) will give the value of vg at 1040 kPa. Therefore:
+                        vg, at 1040 kPa     =   194.44 cm3/gm - 6.76 cm3/gm = 187.68 cm3/gm
+
+
+                Self Test Problems
+                1.      From the tables for saturated steam, find the following properties at the
+                        stated conditions:
+                        (a) enthalpy of saturated liquid at 280°C             (Ans. 1235.99 kJ/kg)
+                        (b) boiling point at 1750 kPa                             (Ans. 205.76°C)
+                        (c) volume of 1 kg of dry saturated steam at 7000 kPa
+                                                                                  (Ans. 0.027 m3)
+                        (d) latent heat to totally evaporate 1 kg at 310°C        (Ans. 1326.0 kJ)
+                        (e) saturation temperature at 650 kPa                     (Ans. 162.01°C)
+                        (f) enthalpy of dry saturated steam at 75 kPa           (Ans. 2663 kJ/kg)
+                        (g) boiling point of saturated water at 160°C              (Ans. 160°C)
+                        (h) specific volume of water at 240°C                (Ans. 1.2291 cm3/gm)
+                        (i)   enthalpy of evaporation at 16 000 kPa             (Ans. 930.6 kJ/kg)
+
+
+                2.      Find the following properties by interpolation:
+                        (a) boiling point at 7300 kPa abs                         (Ans. 288.64°C)
+                        (b) enthalpy of saturated liquid at 337°C             (Ans. 1573.53 kJ/kg)
+                        (c) specific volume of dry saturated steam at 1235 kPa
+                                                                           (Ans. 159.1 cm3/gm)
+                                        Chapter 10 • Steam Properties and Calculations         393
+
+
+
+
+ OBJECTIVE 3
+Identify, from the superheated steam tables, the properties of
+superheated steam at specified conditions.
+
+
+
+
+TABLES FOR SUPERHEATED STEAM
+
+
+Certain properties of superheated steam can be determined directly from a set
+of experimental data in the Table of Properties for Superheated Steam (see
+Appendix 3 at end of chapter). The table indicates properties of the steam at
+specific pressures and superheat temperatures.
+
+Fig. 7 is an excerpt from the tables, showing the headings and the data for
+pressures from 10 kPa to 300 kPa, inclusive. The complete table (see Appendix 3
+at end of chapter) shows data for pressures up to 38 000 kPa, with the pressures
+listed, in the far left column, in regular increments of 100 kPa (up to 1000 kPa)
+and then in increments of 1000 kPa.
+                                                                                    FIGURE 7
+                                                                                    Excerpt from
+                                                                                    Superheat Table
+394   A1 •Third Class • SI Units
+
+
+
+                Vertical columns contain data that represent properties at specific steam
+                temperatures, ranging from 100°C to 1000°C. These temperatures are the
+                actual steam temperature, not to be confused with “degrees of superheat” (as
+                explained in Objective 1).
+
+                Each listed pressure has four properties available from the table for each steam
+                temperature:
+
+                        •   Saturation temperature, in °C, for that pressure. This is shown in
+                            parentheses below the pressure. Note: This is constant at each
+                            pressure, regardless of superheat temperature.
+
+                        •   Specific volume, v, which gives the volume, in cm3, of each gram of
+                            the steam. The units are m3/gm. This can be converted to m3/kg by
+                            multiplying by 10-3.
+
+                        •   Enthalpy, h, which is the total heat (content above 0°C), in kJ, in
+                            each kilogram of the steam. The units are kJ/kg.
+
+                        •   Entropy, s, in kJ/kgK.
+
+                Example Readings at 200 kPa
+
+                Referring to Fig. 7 and considering a pressure of 200 kPa, the following are
+                examples of data that can be obtained from the superheat tables:
+
+                            Specific volume, v, at 300°C = 1316.2 cm3/gm or 1316.2 × 10-3 m3/kg
+
+                              Specific volume at 700°C = 2244 cm3/gm or 2244 × 10-3 m3/kg
+                                       Enthalpy at 900°C = 4395.8 kJ/kg
+                                       Enthalpy at 250°C = 2971.0 kJ/kg
+                                   Saturation temperature = 120.23°C
+                        Degrees of superheat at 800°C = 800°C – 120.23°C = 679.77
+
+
+
+                 INTERPOLATION WITHIN THE SUPERHEAT TABLE
+
+                Interpolation can be more involved within the superheat table, since both the
+                pressure and the steam temperature may lie between values listed in the table.
+
+                Fig. 8 shows a revised section of the superheat table. Let’s suppose we are asked
+                to find the enthalpy of superheated steam at 240 kPa abs and 360°C. The
+                pressure is located between the listed values of 200 kPa and 300 kPa, and
+                between the listed temperatures of 300°C and 400°C.
+                                       Chapter 10 • Steam Properties and Calculations       395
+
+
+Interpolation will require two stages. First, the enthalpy at 240 kPa must be
+found, by interpolation, for both 300°C and 400°C. Then, these two enthalpy
+values must be interpolated to find the enthalpy at 360°C.
+                h, at 200 kPa and 300°C = 3071.8 kJ/kg
+                h, at 300 kPa and 300°C = 3069.3 kJ/kg
+                               difference = 2.5 kJ/kg
+                                                     240 - 200
+therefore:      h, at 240 kPa and 300°C = 3071.8 –             × 2.5 kJ/kg = 3070.8 kJ/kg
+                                                     300 - 200
+                h, at 200 kPa and 400°C = 3276.6 kJ/kg
+                h, at 300 kPa and 400°C = 3275.0 kJ/kg
+                               difference = 1.6 kJ/kg
+                                                     240 - 200
+therefore:      h, at 240 kPa and 400°C = 3276.6 –             × 1.6 kJ/kg = 3275.96 kJ/kg
+                                                     300 - 200
+
+Now, interpolate for a temperature of 360°C:
+
+                h, at 240 kPa and 300°C = 3070.8 kJ/kg (as calculated above)
+                h, at 240 kPa and 400°C = 3275.96 kJ/kg (as calculated above)
+                               difference = 205.16 kJ/kg
+                                                     360 - 300
+ therefore:     h, at 240 kPa and 360°C = 3070.8 +             × 205.16 kJ/kg
+                                                     400 - 300
+                                        = 3193.9 kJ/kg
+                                                                                 FIGURE 8
+                                                                                 Extrapolation in
+                                                                                 Superheat Table
+396   A1 •Third Class • SI Units
+
+
+
+
+                Self Test Problems
+                3.      Using the superheated steam tables, find the following properties at the
+                        stated conditions:
+                        (a) saturation temperature at 4000 kPa                    (Ans. 250.4°C)
+                        (b) specific enthalpy at 19 000 kPa and 600°C       (Ans. 3546.6 kJ/kg)
+                        (c) degrees of superheat at 8000 kPa and 800°C              (Ans. 504.95)
+                        (d) volume of 1 kg steam at 200 kPa and 600°C             (Ans. 2.013 m3)
+                        (e) enthalpy at 3600 kPa and 400°C                  (Ans. 3220.52 kJ/kg)
+                        (f) specific volume, in cm3/gm, at 700 kPa and 580°C
+                                                                          (Ans. 627.95 cm3/gm)
+                                          Chapter 10 • Steam Properties and Calculations   397
+
+
+
+
+OBJECTIVE 4
+Calculate the heat required to produce dry saturated or superheated
+steam at given conditions, from feedwater at given conditions.
+
+
+
+
+CALCULATING HEAT REQUIRED TO PRODUCE STEAM
+
+
+When saturated or superheated steam is produced in a boiler, it is possible, using
+information from the steam tables, to calculate the amount of heat that must be
+absorbed by the feedwater and the steam during the entire process, or at any
+stage in the process.
+If the initial and final conditions for the feedwater and steam are known, the heat
+absorbed (that is, added) in the process can be determined from:
+     Heat added = heat content at final condition – heat content at initial condition
+Since “enthalpy” in the steam tables is a measure of heat content, in kJ/kg, the
+heat added to each kilogram of water/steam in a process can be stated as:
+     Heat added (kJ/kg) = final enthalpy (kJ/kg) – initial enthalpy (kJ/kg)
+
+To find the total heat added, in kJ, the heat added per kg must be multiplied by
+the mass of water/steam in the process. Therefore:
+
+     Total heat (kJ) = mass (kg) × (final enthalpy – initial enthalpy (kJ/kg))
+Example 1:
+Calculate the heat required to convert 200 kg of water at 60°C into dry saturated
+steam at 1000 kPa.
+Solution:                  mass = 200 kg
+               Initial condition = water at 60°C
+                Final condition = dry saturated steam at 1000 kPa
+            Initial heat in water = 251.13 kJ/kg (hf from temperature table at 60°C)
+            Final heat in steam = 2778.1 kJ/kg (hg from pressure table at 1000 kPa)
+
+                 Heat required = mass × (final heat in steam – initial heat in water)
+
+                                = 200 kg × (2778.1 kJ/kg – 251.13 kJ/kg)
+                                = 505 394 kJ (Ans.)
+398   A1 •Third Class • SI Units
+
+
+
+                Example 2:
+
+                How much heat must be added to 50 kg of water at 40°C to convert it to
+                superheated steam at 6000 kPa and 700°C?
+
+                Solution:                  mass = 50 kg
+                               Initial condition = water at 40°C
+                                Final condition = superheated steam at 6000 kPa and 700°C
+                            Initial heat in water = 167.57 kJ/kg (hf from temperature table at 40°C)
+                            Final heat in steam = 3894.2 kJ/kg (h from s.h. table at 6000 kPa, 700°C)
+
+                                     Heat added = mass × (final heat in steam – initial heat in water)
+
+                                                  = 50 kg × (3894.2 – 167.57) kJ/kg
+                                                  = 186 331 kJ (Ans.)
+
+                Example 3:
+
+                How much heat must be added to 50 kg of dry saturated steam, at a constant
+                pressure of 1000 kPa, to raise its temperature to 600°C?
+
+                Solution:
+
+                                           mass = 50 kg
+                               Initial condition = dry saturated steam at 1000 kPa
+                                Final condition = superheated steam at 1000 kPa and 600°C
+                                Initial enthalpy = 2778.1 kJ/kg (hg from pressure table at 1000 kPa)
+                                   Final enthalpy = 3697.9 kJ/kg (h from s.h. table at 1000 kPa, 600°C)
+                                     Heat added = mass x (final enthalpy – initial enthalpy)
+
+                                                  = 50 kg × (3697.9 kJ/kg – 2778.1) kJ/kg
+                                                  = 45 990 kJ (Ans.)
+
+                Example 4:
+
+                A boiler is operating at 2000 kPa pressure and the steam outlet temperature is
+                500°C. How much heat is required, per kilogram, to convert the water in the
+                boiler from the saturation temperature to outlet steam?
+
+                Solution:
+                                           mass = 1 kg
+                               Initial condition = water at saturation temp for 2000 kPa
+                                Final condition = superheated steam at 2000 kPa and 500°C
+                                        Chapter 10 • Steam Properties and Calculations        399
+
+
+               Initial enthalpy = 908.79 kJ/kg (hf from pressure table at 2000 kPa)
+                Final enthalpy = 3252.7 kJ/kg (h from s.h. table at 2000 kPa, 500°C)
+
+                Heat required = mass × (final enthalpy – initial enthalpy)
+                               = 1 kg x (3252.7 kJ/kg – 908.79 kJ/kg)
+                               = 2343.91 kJ (Ans.)
+
+Example 5:
+
+Feedwater is taken at 50°C from a storage tank and preheated to 200°C in an
+economizer before it enters a boiler. The boiler produces 3000 kg per hour of
+dry saturated steam at 420 kPa. How much heat must be absorbed in the
+economizer and in the boiler every hour?
+
+Solution:
+              Enthalpy in storage tank = 209.33 kJ/kg (hf from temperature table at 50°C)
+            Enthalpy after economizer = 852.45 kJ/kg (hf from temperature table at 200°C)
+
+      Heat absorbed in economizer = (852.45 – 209.33) kJ/kg × 3000 kg/h
+                                       = 1 929 360 kJ/hr = 1.929 GJ/h (Ans.)
+                   Enthalpy of steam = 2740.72 kJ/kg (hg from pressure table, interpolated)
+
+              Heat absorbed in boiler = (steam enthalpy – economizer enthalpy) × 3000 kg/h
+
+                                       = (2740.72 – 852.45) kJ/kg × 3000 kg/h
+                                       = 5 664 810 kJ/h = 5.664 GJ/h (Ans.)
+400   A1 •Third Class • SI Units
+
+
+
+
+                Self Test Problems
+                4.      Determine the heat, in kJ or kJ/kg, required to make each of the
+                        following conversions:
+                        (a) 10 kg feedwater at 110°C to dry saturated steam at 4000 kPa
+                                                                                 (Ans. 23401 kJ)
+                        (b) feedwater at 45°C to steam at 900°C and 5000 kPa
+                                                                            (Ans. 4190.35 kJ/kg)
+                        (c) saturated water at 1000 kPa to steam at 1000 kPa and 500°C
+                                                                            (Ans. 2715.69 kJ/kg)
+                        (d) raise 80 kg of dry saturated steam at 9000 kPa to 600°C
+                                                                               (Ans. 71 328 kJ)
+                        (e) 0°C water to 300 kPa steam with 866.45 degrees superheat
+                                                                            (Ans. 4639.7 kJ/kg)
+                        (f) water at 75°C to dry saturated steam at 4000 kPa and 770°C
+                                                                            (Ans. 3756.88 kJ/kg)
+                        (g) 90°C feedwater to superheated steam at 1450 kPa and 660°C
+                                                                            (Ans. 3453.16 kJ/kg)
+                                          Chapter 10 • Steam Properties and Calculations   401
+
+
+
+
+ OBJECTIVE 5
+Calculate the dryness fraction of wet steam and/or the heat required
+to produce wet steam at a given dryness fraction.
+
+
+
+
+HEAT CONTENT OF WET SATURATED STEAM
+
+
+As explained in Objective 1, wet saturated steam is steam that exists at the
+saturation temperature, but some of the water producing the steam has not yet
+been evaporated. Therefore, a fraction of the steam is still water (that is, wet) and
+a fraction of the steam is vapour (that is, dry). The fraction that is dry is called
+the dryness fraction.
+
+If the steam is totally dry, then all of the latent heat of evaporation has been
+absorbed by the steam. That is the steam contains all of the heat listed as ‘hfg’
+(Enthalpy of Evaporation) in the steam tables.
+
+However, if only a fraction of the steam has been evaporated, then only a
+fraction of the latent heat of evaporation has been absorbed. Therefore, if the
+dryness fraction of the steam is represented by the letter ‘q’, the amount of latent
+heat actually in the steam is the dryness fraction times the latent heat of total
+evaporation (hfg), That is:
+
+      Latent heat in wet steam = dryness fraction × latent heat of
+                                 evaporation
+            Latent heat (kJ/kg) = q × hfg
+
+For example, if steam at 600 kPa is 85% dry (that is, has a dryness fraction of
+0.85) then the latent heat in the steam is found by:
+
+            Latent heat (kJ/kg) = 0.85 × 2086.3 = 1773.35 kJ/kg
+
+Furthermore, we know that the total enthalpy of saturated steam (wet or dry) is
+the sum of the sensible heat in the saturated liquid (hf) and the latent heat in the
+steam. For wet steam, then, the total enthalpy can be expressed as:
+
+                      Enthalpy = enthalpy of liquid + enthalpy of steam
+            or:        h (kJ/kg) = hf + q × hfg
+402   A1 •Third Class • SI Units
+
+
+
+                The quantity of heat, Q, contained in a given mass of wet steam can now be
+                stated as:
+
+                                              Q = mass × enthalpy
+
+                            or:           Q (kJ) = mass (kg) × (hf + q hfg) kJ/kg
+
+                These equations can be used to calculate the enthalpy, the total heat, and the
+                dryness fraction for wet steam.
+
+                Example 6:
+
+                What is the enthalpy per kg and what is the total heat contained in 150 kg of
+                steam, if the pressure is 250 kPa and the dryness fraction is 0.85 dry?
+
+                Solution:
+
+                                   hf at 250 kPa = 535.37 kJ/kg (from pressure table)
+                                   hfg at 250 kPa = 2181.5 kJ/kg
+
+                                     Enthalpy, h = hf + q hfg
+                                                  = 535.37 + 0.85 × 2181.5 kJ/kg
+                                                  = 2389.65 kJ/kg (Ans.)
+
+                                              Q = mass × enthalpy
+
+                                                  = 150 kg × 2389.65 kJ/kg
+                                                  = 358 447.5 kJ (Ans.)
+
+                Example 7:
+
+                Steam at 900 kPa absolute has specific enthalpy of 2600 kJ/kg. What is the
+                dryness fraction of this steam? How much saturated water is there is 1000 kg of
+                the steam?
+
+                Solution:
+
+                                   hf at 900 kPa = 742.83 kJ/kg (from pressure table)
+                                   hfg at 900 kPa = 2031.1 kJ/kg
+                                                h = 2600 kJ/kg
+
+                                              h = hf + q hfg
+
+                                                     h - hf
+                                              q =
+                                                      hf g
+                                       Chapter 10 • Steam Properties and Calculations    403
+
+
+
+                                   2600 kJ/kg - 742.83 kJ/kg
+                               =
+                                         2031.1 kJ/kg
+
+                               = 0.914 (Ans.)
+
+              Saturated water = (1.0 – 0.914) × 1000 kg
+                               = 86 kg (Ans.)
+
+Example 8:
+
+How much heat is required to convert 60 kg of water at 80°C into steam at 2000
+kPa if the steam is 92% dry.
+
+Solution:
+
+              Initial condition = water at 80°C
+               Final condition = steam at 2000 kPa and 0.92 dry
+
+Enthalpy of water at 2000 kPa = 908.79 kJ/kg (hf from temperature table at 2000 kPa)
+
+       Latent heat at 2000 kPa = 1890.7 kJ/kg (hfg from temperature table at 2000 kPa)
+
+        Enthalpy of wet steam = hf + q hfg
+                                = 908.79 + 0.92 × 1890.7 kJ/kg
+                                = 2648.23 kJ/kg
+
+
+            Total heat required = heat in wet steam – heat in water
+                                = 2648.23 – 334.91 kJ
+                                = 2313.32 kJ
+
+        Total heat in steam, Q = 60 kg × 2313.32 kJ/kg
+                                = 138 799.2 kJ (Ans.)
+404   A1 •Third Class • SI Units
+
+
+
+
+                Self Test Problems
+                5.      If 2000 kg of water at 60°C are converted to saturated steam at 265 kPa
+                        and 0.86 dry, what mass of water converts to steam?
+                                                                                  (Ans. 1720 kg)
+
+                6.      How much heat is required, per kilogram, to produce saturated steam at
+                        11 000 kPa and 91% dry from feedwater at 20°C?
+                                                                             (Ans. 2508.65 kJ)
+
+                7.      150 kg of steam at 450 kPa has a dryness fraction of 0.75 and a
+                        temperature of 147.93°C. How much heat must be added to completely
+                        dry the steam and what will the final temperature be at that point?
+                                                                    (Ans. 79 526.25 kJ; 147.93°C)
+
+                8.      Determine the dryness fraction for each of the following:
+                        (a) 7000 kPa steam with enthalpy of 2600 kJ/kg               (Ans. 0.88)
+                        (b) steam at 340°C and enthalpy of 2560 kJ/kg                (Ans. 0.94)
+                        (c) 200 kg steam at 300 kPa with total heat of 400 MJ        (Ans. 0.66)
+                                         Chapter 10 • Steam Properties and Calculations          405
+
+
+
+
+OBJECTIVE 6
+Explain the properties of steam on a temperature-enthalpy diagram.
+
+
+
+
+THE TEMPERATURE-ENTHALPY DIAGRAM
+
+
+The temperature-enthalpy (T-h) diagram for steam is a graph with the
+temperature on the vertical axis and the specific enthalpy (in kJ/kg) on the
+horizontal axis. It plots steam temperature against enthalpy for the entire range
+of data in the steam tables.
+Fig. 9 shows a partial T-h diagram. Three lines of constant pressure (100 kPa,
+361 kPa and 1000 kPa) are shown.
+The points B, B’ and B” are located at the enthalpy (hf) corresponding to the
+saturation temperature (boiling point) for the three pressures respectively. A line
+drawn through these points from point ‘A’ represents water being heated from
+0˚C. This is called the ‘water line’ or the ‘saturated liquid line’.
+                                                                                      FIGURE 9
+                                                                                      Simple T-h Diagram for
+                                                                                      Steam
+      406      A1 •Third Class • SI Units
+
+
+
+                          The horizontal lines represent the enthalpy of evaporation (hfg) for each pressure.
+                          At the end of each line is point ‘C’, which is at the enthalpy (hg) of dry saturated
+                          steam for that pressure. Beyond the points ‘C”, the rising line indicates that the
+                          steam is being superheated.
+
+                          Fig 10 shows a further developed diagram, in which the points ‘C’ have been
+                          connected by a curved line. This is called the ‘saturated vapour line’, since it
+                          connects all the points representing the enthalpy of dry saturated steam (hg).
+
+FIGURE 10
+Partial T-h Diagram for
+Steam
+
+
+
+
+                          An examination of Fig. 10 shows that the latent heat values (hfg) decrease as
+                          temperature increases and as pressure increases. In fact, this trend continues
+                          until a temperature of 374.14°C and a corresponding saturation pressure of 22
+                          090 kPa is reached. This pressure and temperature are referred to as the critical
+                          point for steam.
+
+                          Fig. 11 shows a simplification of a completed diagram, with the critical point
+                          indicated. Notice that the saturated water line and the saturated vapour line meet
+                          at the critical point, and the latent heat required to change the water to steam, at
+                          this point, is zero.
+
+                          At the critical point, the densities of saturated liquid and dry saturated vapor are
+                          equal. This cannot occur in a conventional boiler steam drum, in which there are
+                          definite water and steam spaces. Specially designed boilers that operate above
+                          critical pressure and temperature are called supercritical boilers.
+                                         Chapter 10 • Steam Properties and Calculations         407
+
+
+
+                                                                                      FIGURE 11
+                                                                                      T-h Diagram Illustrating
+                                                                                      Critical Point
+
+
+
+
+In the temperature-enthalpy diagram, any point to the left of the saturated liquid
+line is water. Any point between the saturated liquid line and the saturated
+vapour line (shaded grey in the diagram) is saturated steam. Points to the right of
+the saturated vapour line are superheated steam.
+Fig. 12 and Fig. 13 show additional lines that provide information on a
+temperature-enthalpy diagram. In general, if two properties of steam are known,
+the remaining properties can be found on the diagram.
+In Fig. 12, lines of constant pressure are drawn from the saturated steam zone
+into the superheated steam zone. By following a temperature line across to the
+pressure line and then dropping down to the enthalpy scale, one can read the
+enthalpy of the superheated steam at that pressure and superheat temperature.
+In Fig. 13, steam quality lines are added within the saturated steam zone. If the
+saturation temperature and the quality are known, the intersection of the
+temperature and quality lines will lie directly above the enthalpy of the steam at
+that condition.
+      408     A1 •Third Class • SI Units
+
+
+
+FIGURE 12
+Constant Pressure
+Lines on a T-h Diagram
+
+
+
+
+FIGURE 13
+Lines of Constant
+Dryness Fraction on a
+T-h Diagram
+                                           Chapter 10 • Steam Properties and Calculations   409
+
+
+
+
+ OBJECTIVE 7
+ Define and calculate the heat rate, equivalent evaporation and factor
+ of evaporation for a boiler.
+
+
+
+
+HEAT RATE
+
+
+The rate at which a boiler supplies heat for the production of steam in the boiler
+is called the boiler’s heat rate. In effect, it is the total amount of heat, in kJ, that
+is absorbed by the water/steam in a given period of time. The period of time
+considered is usually 1 hour or 1 second, so the heat rate is expressed in either
+kJ/h or kJ/s.
+
+We have seen that the amount of heat required to produce 1 kg of steam in a
+boiler, where h1 is the heat in each kg of feedwater and h2 is the heat in each kg
+of the steam, is given by:
+
+                    Q (kJ/kg) = h2 – h1
+
+To determine the heat rate of the boiler we need to multiply the heat required for
+1 kg by the number of kilograms that are produced every hour (kg/h) or every
+second (kg/s). Common terms for the kg of steam produced per hour (or per
+second) are steam flow, mass flow rate, and/or evaporation rate.
+
+Therefore, the equation for the heat rate of a boiler becomes:
+
+              Heat rate (kJ/h) = mass flow rate (kg/hr) × (h2 – h1) kJ/kg
+
+      or:     Heat rate (kJ/s) = mass flow rate (kg/s) × (h2 – h1) kJ/kg
+
+
+
+Example 9:
+
+A boiler produces 7200 kg/h of superheated steam at 10 000 kPa and 500°C,
+from feedwater at 80°C. Determine the heat required per kilogram and the
+required heat rate, in kJ/s, for the boiler.
+410   A1 •Third Class • SI Units
+
+
+
+                Solution:
+                                    h1 = 334.91 kJ/kg (hf from temperature table at 80°C)
+                                    h2 = 3373.7 kJ/kg (h, from s.h table at 10 000 kPa and 500°C)
+
+                                   Q (kJ/kg) = h2 – h1
+                                             = 3373.7 – 334.91 kJ/kg
+                                             = 3038.79 kJ/kg (Ans.)
+                                   Heat rate = mass flow rate × (h2 – h1)
+                                             = 7200 kg/h × 3038.79 kJ/kg
+                                             = 21 879 288 kJ/h
+                                                  21 879 288 kJ/h
+                                             =
+                                                      3600 s/h
+                                             = 6077.6 kJ/s (Ans.)
+
+                Example 10:
+
+                A boiler produces 3000 kPa steam, which is 92% dry, from feedwater at 90°C. If
+                the boiler evaporation rate is 14.5 kg/min, find the heat rate, in kJ/h.
+
+                Solution:
+                                    h1 = 376.92 kJ/kg (hf from temperature table at 90°C)
+                                    h2 = hf + q hfg (for steam at 3000 kPa, .92 dry)
+                                        = 1008.42 + 0.92 × 1795.7 kJ/kg
+                                        = 2660.46 kJ/kg
+
+                                   Q (kJ/kg) = (h2 – h1)
+                                             = 2660.46 – 376.92
+                                             = 2283.54 kJ/kg
+
+                                   Heat rate = evaporation rate × (h2 – h1)
+                                             = 14.5 kg/min × 60 min/h × 2283.54 kJ/kg
+                                             = 1 986 679.8 kJ/h (Ans.)
+                                         Chapter 10 • Steam Properties and Calculations   411
+
+
+
+EQUIVALENT EVAPORATION
+
+
+A traditional method of rating boiler capacity is to state the ‘equivalent
+evaporation’ of the boiler. Boilers of all sizes and types operate at different
+pressures, steam outlet conditions, feedwater temperatures, and mass flow rates.
+A standard method of comparing boilers is to calculate the equivalent
+evaporation for each boiler.
+Equivalent evaporation of a boiler may be defined as:
+       “the mass of water that would be evaporated in one hour, from
+       feedwater at 100°C, into dry saturated steam at 100°C, by the same
+       amount of heat that is required, per hour, to produce steam at the actual
+       boiler conditions”.
+In other words, if we take the heat rate that the boiler is producing at operating
+conditions and we apply that same heat rate to feedwater at 100°C and
+atmospheric pressure, the equivalent evaporation will be the number of kg of dry
+saturated steam produced in one hour.
+Since the amount of heat required to change water at 100°C into dry saturated
+steam at 100°C is 2257 kJ/kg (see hfg at 100°C in the temperature tables), then the
+equation for equivalent evaporation becomes:
+                                                  heat rate (kJ/h)
+            Equivalent evaporation (kg/h) =
+                                                   2257 (kJ/kg)
+
+Example 11:
+A boiler produces 10 kg/s of dry, saturated steam at 900 kPa, from water at
+90°C. Find the heat rate, in kJ/s, and the equivalent evaporation, in kg/h.
+Solution:
+
+                   h1 = 376.92 kJ/kg (hf from the temperature table at 90°C)
+                   h2 = 2773.9 kJ/kg (hg from the pressure table at 900 kPa)
+             Heat rate (kJ/s) = mass flow rate (kg/s) × (h2 – h1) kJ/kg
+                              = 10 kg/s × (2773.9 – 376.92) kJ/kg
+                              = 23 969.8 kJ/s (Ans.)
+                                  23 969.8 kJ/s
+   Equivalent evaporation =
+                                   2257 kJ/kg
+
+                              = 10.62 kg/s
+                              = 38 232.0 kg/h (Ans.)
+412   A1 •Third Class • SI Units
+
+
+
+                Example 12:
+
+                Boiler A produces 3.8 kg/s of 4000 kPa steam at 400°C, from feedwater at 78°C.
+                How does the performance of Boiler A compare to Boiler B, which produces 2.9
+                kg/s of saturated steam at 5000 kPa and 98% dry, from feedwater at 93°C?
+
+                Solution:
+                        Boiler A:        h1 = 326.52 kJ/kg (hf from temperature table at 78°C,
+                                                            interpolated)
+                                         h2 = 3213.6 kJ/kg (h from s.h. tables at 4000 kPa, 400°C)
+
+                               Heat Rate (kJ/s) = mass flow (kg/s) × (h2 – h1) kJ/kg
+                                                = 3.8 kg/s × (3213.6 – 326.52) kJ/kg
+                                                = 10 970.9 kJ/s
+                                                       10 970.9 kJ/s
+                        Equivalent evaporation =                         = 4.86 kg/s
+                                                        2257 kJ/kg
+
+                        Boiler B:        h1 = 389.56 kJ/kg (hf from temperature table at 93°C,
+                                                             interpolated)
+                                         h2 = hf + q hfg (for steam at 5000 kPa, 98% dry)
+                                            = 1154.23 + 0.98 × 1640.1
+                                            = 2761.53 kJ/kg
+
+                                   Heat rate (kJ/s) = mass flow (kg/s) × (h2 – h1) kJ/kg
+                                                    = 2.9 kg/s × (2761.53 – 389.56) kJ/kg
+                                                    = 6878.7 kJ/s
+
+                                                       6878.7 kJ/s
+                        Equivalent evaporation =                       = 3.05 kg/s
+                                                       2257 kJ/kg
+
+                Boiler A has a higher equivalent evaporation so is a higher capacity boiler.
+                (Ans.)
+
+
+
+                 FACTOR OF EVAPORATION
+
+
+                The factor of evaporation for a boiler is the ratio of the equivalent evaporation
+                of the boiler to the actual steam flow rate.
+
+                                                         equivalent evaporation (kg/h)
+                            Factor of evaporation =
+                                                           actual steam flow (kg/h)
+                                        Chapter 10 • Steam Properties and Calculations   413
+
+
+Example 13:
+
+A boiler produces 2618 kg of steam per hour at 200 kPa and 85% dry. If the
+equivalent evaporation of the boiler is 0.67 kg/s, what is its factor of
+evaporation?
+
+Solution:
+                                      equivalent evaporation (kg/h)
+            Factor of evaporation =
+                                           steam flow (kg/h)
+
+                                      0.67 kg/s × 3600 s/h
+                                  =
+                                           2618 kg/h
+
+                                  = 0.92 (Ans.)
+
+Note: When calculating the factor of evaporation, the equivalent evaporation
+      and the steam flow must be in the same units.
+
+Example 14:
+
+If a boiler has a factor of evaporation of 1.06, and its actual steam flow rate is
+208 kg/min, what is its equivalent evaporation in kg/h?
+
+Solution:
+                                      equivalent evaporation (kg/h)
+            Factor of evaporation =
+                                           steam flow (kg/h)
+
+        Equivalent evaporation = factor of evaporation x steam flow
+                                  = 1.06 × 208 kg/m × 60 m/h
+                                  = 13 228.8 kg/h (Ans.)
+
+Example 15:
+
+Calculate the factors of evaporation for Boilers A & B, described in Example 12.
+
+Solution:
+                                                   4.86 kg/s
+       Boiler A:       Factor of evaporation =                 = 1.28 (Ans.)
+                                                   3.8 kg/s
+
+                                                   3.05 kg/s
+       Boiler B:       Factor of evaporation =               = 1.05 (Ans.)
+                                                    2.9 kg/s
+414   A1 •Third Class • SI Units
+
+
+
+
+                Self Test Problems
+                 9.     Feedwater to a boiler is 70°C and the boiler output is 5000 kg/h of dry
+                        saturated steam at 400 kPa. What is the boiler heat rate, in kJ/s?
+                                                                                (Ans. 3396.7 kJ/s)
+                10.     Determine the heat rate, in kJ/s, and the equivalent evaporation, in kg/s,
+                        for a boiler that produces 3000 kg/h of saturated steam at 700 kPa and
+                        94% dry, from feedwater at 85°C.
+                                                                      (Ans. 1903 kJ/s; 0.84 kg/s)
+
+                11.     If a boiler produces 5000 kg of steam per hour at 1000 kPa and 600°C,
+                        from feedwater at 60°C, what is the factor of evaporation for the boiler?
+                                                                                       (Ans. 1.53)
+

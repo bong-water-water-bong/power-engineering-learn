@@ -1,0 +1,365 @@
+                                                                           4th Class • Part B1
+
+                                                           CHAPTER 94
+
+         Basic Fittings for Hot Water Boilers
+
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the purpose and operating principles of basic boiler fittings on hot
+    water boilers.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the code requirements for the required fittings on hot water heating boilers.
+
+    2. Discuss the types of non-required fittings that are used on hot water heating boilers.
+
+
+
+
+                                                                                                 461
+                                                      Unit 21 • Chapter 94 • Basic Fittings for Hot Water Boilers
+462
+
+
+      INTRODUCTION
+      Boiler fittings are devices directly attached to the pressure part of a boiler. They are necessary for the proper
+      operation and protection of the boiler. A good working knowledge of these fittings by the operator is impor-
+      tant for the proper, safe, and eﬃcient operation of the boiler.
+      Fittings that are required by Code (see Codes Section of this course) on every hot water boiler and other
+      optional fittings are described in this module.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 21 • Chapter 94 • Basic Fittings for Hot Water Boilers                                                        463
+
+
+
+  O BJECTIVE 1
+    Describe the code requirements for the required fittings on hot water heating boilers.
+
+
+
+
+REQUIRED HOT WATER BOILER FITTINGS
+The followings fittings are required by the ASME Boiler and Pressure Vessel Code, Section IV, on every hot
+water boiler:
+     • Pressure or altitude gauge
+     • Thermometer
+     • Safety relief valve
+     • Temperature relief device
+     • Stop valve
+     • Blow-oﬀ or drain connection
+     • Expansion tank
+
+Pressure or Altitude Gauge
+In order to indicate the working pressure in hot water boilers, each hot water boiler shall be equipped with a
+pressure or altitude gauge connected to the boiler or its flow outlet in such a manner that it cannot be shut
+oﬀ from the boiler except by a cock with a tee or lever handle placed in the pipe near the gauge. The lever of
+the cock shall be parallel to the pipe in which it is located when the cock is open.
+The basic design and operation of a pressure or altitude gauge is the same as that of the steam gauge.
+However, no siphon is required between the gauge and the boiler since hot water boilers are completely
+filled with water and generate no steam.
+The scale on the gauge dial shall be graduated to not less than 1 1/2 nor more than 3 times the maximum
+allowable boiler working pressure.
+The dial of a pressure gauge indicating SI units can be graduated either in kPa or in metres of water. When
+indicating Imperial units, the readings will be in psi or feet of water.
+In a heating system with an open type expansion tank, the pressure gauge shows the pressure existing at the
+boiler due to the head of water in the system, which is the vertical distance from the gauge on the boiler up
+to the level in the expansion tank, the highest level of the water in the system
+In a heating system with a modern closed type expansion tank, the reading on the pressure gauge varies.
+When the system is cold, the pressure gauge will show the minimum water pressure set by the automatic
+fill valve in the system. When the system heats up, the expansion of the water will cause a slight pressure
+increase.
+Pressure gauges can also be found before and after heating circulation pumps. These gauges can be filled
+with a liquid that dampens the needle movement in the gauge.
+
+Thermometer
+Each hot water boiler shall have a thermometer located at or near the boiler outlet. It shall be easily readable
+and indicate the temperature of the water in °C or in °F.
+Thermometers commonly used on hot water boilers are the glass stem mercury thermometer attached to
+a straight graduated scale (Figure 2) or the dial thermometer with a circular scale (Figure 3). These ther-
+mometers are directly threaded either into the top of the boiler or on the hot water outlet. Another style of
+thermometer is the dial with remote sensing bulb. As mercury is now classified as a hazardous material, all
+devices using mercury have changed to using other fluids. Thermometers today use a “Red Liquid” com-
+prised of alcohol or mineral spirits in place of mercury.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                      Unit 21 • Chapter 94 • Basic Fittings for Hot Water Boilers
+464
+
+
+        Figure 1         Mercury Thermometer                    Figure 2          Dial Thermometer
+
+
+
+
+      In some cases, the pressure gauge and thermometer are combined in a single instrument as shown in Figure 3.
+      The upper pointer indicates the water temperature; the lower pointer indicates the water pressure. The
+      outer arrow attached to the gauge frame is moveable and is set manually to show the total height of the
+      water in the system above the boiler. The pressure pointer indicates the water pressure in the system during
+      operation. In closed systems, the pressure pointer should always indicate a higher pressure during operation
+      than the altitude pointer. If the gauge shows a lower pressure reading, it means that the system is no longer
+      full of water.
+
+      Figure 3          Combination Gauge
+
+
+
+
+      Safety Relief Valve/Pressure Relief Valve
+      The safety relief valve protects the boiler from an overpressure condition. The valve shall have pop action
+      when tested by steam. Pictured in Figure 4, it is a spring-loaded device that opens once the pressure reaches
+      the setpoint of the device, typically 200 kPa (30 psi) on a low-pressure hot water heating boiler. Each hot
+      water heating boiler shall have at least one pressure relief valve set to relieve at or below the maximum al-
+      lowable working pressure of the boiler. A typical safety relief valve, also known as a pressure relief valve, will
+      have two ratings: one for the maximum pressure and one for the BTU/hr relief capacity.
+      The pressure relief valve opens partially when boiler pressure slightly exceeds the valve setting. On further
+      pressure rise, the valve pops wide open. The pressure relief valve closes when the pressure in the boiler
+      returns to a safe level.
+      The pressure relief valve is typically installed on the boiler or reasonably close to the boiler outlet. No valves
+      of any kind can be installed between the relief valve and the heater or tank.
+      The discharge piping from the relief valve should be piped to a safe point of disposal, typically terminated
+      above a floor drain with an air break. It must never be connected directly to any drain or vent pipe.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 21 • Chapter 94 • Basic Fittings for Hot Water Boilers                                                         465
+
+
+Frequent opening or spilling of the relief valve may be due to the following causes:
+     • Scale has accumulated on the valve seat and the valve cannot close tightly. If the water is hard, then
+       scale will form if the temperature of the heater is carried above 65°C (150°F).
+     • Pressure in the supply line varies and at times exceeds the setting of the valve.
+         » A ruptured diaphragm tank or flooded expansion tank will typically cause the pressure relief
+           valve to discharge when the boiler fires.
+     • The relief valve is defective or designed for the wrong pressure range.
+
+
+Figure 4          Pressure Relief Valve
+
+
+
+
+If the relief valve opens frequently, then the cause must be found and corrected.
+
+Note:   Never, under any condition, attempt to plug the outlet of the relief valve.
+
+Testing the Safety Relief Valve for Hot Water Heating Boilers
+The tests used to assure proper operation of a safety relief valve on a hot water boiler are similar to the tests
+used for the safety pop valve on a steam boiler.
+
+Try Lever Test
+Before testing a relief valve, ensure the surrounding area of the discharge piping is free and clear of any
+dangerous conditions.
+Pull the try lever to the open position and hold it open for 5 seconds or more until clear water is discharged.
+Release the lever and allow the spring to snap the disc to the closed position. Pressure relief valves on water
+systems above 60ºC (140°F) must be at 75% of the set pressure of the valve, before the try lever test is
+attempted. (UG-136 a3).
+If the valve leaks, operate the try lever two or three times to clear out any foreign matter that may have
+lodged between the seat and disc. If the valve continues to leak, it should be repaired or replaced.
+As a recommendation, this test should be performed at least once a month.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                      Unit 21 • Chapter 94 • Basic Fittings for Hot Water Boilers
+466
+
+
+      Pop (Pressure Relief) Test
+      Before starting the test make sure that:
+          1. Pressure gauge and thermometer are accurate.
+          2. Valves in supply and return lines on the boiler are closed.
+          3. Water inlet valve on automatic water feeder, if used, is closed.
+          4. Expansion tank has a suﬃcient air cushion and should not be isolated from the boiler during the pop
+             test.
+          5. Pressure in the boiler is not more than 50% of the relief valve set pressure. If necessary, reduce the
+             excess water pressure by opening and closing the boiler drain. Do not pull the try lever on the relief
+             valve, as this will defeat the accuracy of this test.
+          6. All personnel are clear of the relief discharge line since the escaping high-pressure water will be very
+             hot, and a considerable amount will flash into steam when released to atmosphere.
+          7. Jumper wires are connected across the terminals of the operating and high limit temperature
+             controls.
+      After these preparations are completed, the boiler can be started. Closely observe the pressure and tem-
+      perature as they are rising.
+      The relief valve should open within an acceptable range below or above the setpoint. For boilers with a
+      working pressure up to 414 kPa (60 psi) a variation of 20 kPa (3 psi) plus or minus is allowed. For boilers
+      operating above 414 kPa, a variation of 5% of the set pressure plus or minus is permissible. (HG-401k).
+      Shut the burner oﬀ as soon as the relief valve opens. Note the opening and closing pressures of the valve and
+      record them in the boiler logbook.
+      After the relief valve has closed, the remainder of the excess pressure in the boiler may be slowly dissipated
+      by opening the supply line valve slightly. The valve in the return line may be opened after the pressures in the
+      boiler and heating system have been equalized.
+      Note:   Do not forget to remove the jumper wires from the operating and high limit temperature controls
+              before putting the boiler into operation.
+
+      Stop Valves/Shut off Valves (HG-710.4)
+      To permit draining the boiler without emptying the piping system, stop valves shall be placed in the supply
+      and return pipe connections on all hot water heating boilers.
+      When the stop valves are over 51 mm (2 in) in pipe size, it is recommended that outside screw and yoke
+      type valves with rising spindles, approved butterfly or ball valves be used, which will indicate from a distance
+      whether they are open or closed.
+      The stop valves shall be properly identified by nametags made of metal or other durable material fastened
+      to them.
+      During operation, the stop valves in the supply and return pipes should be wide open and oﬀer a minimum
+      of resistance to the circulating water. A full port opening valve such as the gate valve, ball valve, or butterfly
+      is suitable for this purpose.
+
+      Blowoff or Drain Connection
+      Each hot water heating boiler shall be equipped with a ¾ in. bottom blowoﬀ or drain connection fitted with a
+      valve or cock. The same Code requirements as outlined for the blowoﬀ connection of steam heating boilers
+      apply here.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 21 • Chapter 94 • Basic Fittings for Hot Water Boilers                                                   467
+
+
+Expansion Tank
+The purpose of the expansion tank is to provide storage space for excess water (due to expansion) in the
+heating system. When the system is heated, the water expands. Excessive pressure buildup is prevented by
+allowing the excess water to flow into an expansion tank. When the water in the system cools down and
+decreases in volume, the water in the expansion tank flows back into the system again, keeping the system
+filled and under the correct pressure.
+Two types of expansion tanks are used: open and closed.
+
+Open Expansion Tanks
+No longer used today, the open expansion tank was equipped with a vent line open to atmosphere, a gauge
+glass to show the water level, and an overflow from the upper portion of the tank piped within the building
+to a suitable drain. Figure 5 shows the water levels when the system is both cold and hot.
+The tank was installed above the highest point of the piping system.
+The use of the open expansion tank was normally limited to systems with a maximum water temperature of
+80°C (175°F). Open expansion tanks were mainly used on older, small capacity residential hot water heating
+systems.
+
+Figure 5         Open Expansion Tank
+
+
+
+
+                                         Fourth Class • Part B1
+                                                       Unit 21 • Chapter 94 • Basic Fittings for Hot Water Boilers
+468
+
+
+      Closed Expansion Tanks
+      The closed tank is the most popular type of expansion tank as it can be used in systems with high operating
+      temperatures. It is usually located in the boiler room and is connected to the supply main or directly to the
+      top of the boiler. The tank is partially filled with water and trapped air in the upper part of the tank.
+      When the water in the boiler and system heats up and expands, the excess water moves into the tank and
+      the water level in the tank rises, compressing the air. In this way, the air acts as a cushion and the tank is often
+      referred to as a cushion or compression tank.
+      Figure 6 shows an arrangement of a closed expansion tank. This tank is connected to the supply main by
+      means of an air separator which separates air bubbles from the water flow and directs them into the tank.
+
+       Figure 6          Closed Expansion Tank
+
+
+
+
+      The tank is equipped with a gauge glass and a drain valve. In order to be able to drain the tank without drain-
+      ing the system, a shutoﬀ valve is placed in the connecting line between the tank and supply header.
+      Sometimes the expansion tank is also equipped with one or two inspection plugs on top and/or a small air
+      vent cock. The tank may also have an air line attachment for charging with compressed air as needed. The
+      expansion tank should be large enough to accommodate the expanding water because of the increased
+      boiler water temperature in the system when the boiler is firing. The expansion tank must also contain a
+      large enough volume of air to prevent excessive pressure. This trapped air in the closed expansion tank com-
+      presses and prevents the system water pressure from rising too high. Looking at the gauge glass attached to
+      the compression tank, the gauge should show a water level of approximately half the capacity of the tank.
+      This would leave an air space of approximately half the capacity of the tank for compression when the boiler
+      fires.
+      Many boiler manufacturers specify the size of the expansion tank based upon the total system water
+      volume.
+      ASME Code Section IV gives the minimum capacities required for expansion tanks for a number of system
+      volumes at set temperature and pressure conditions.
+      In an expansion tank having the air cushion on top of and in direct contact with the water, over time, some of
+      the air is absorbed by the water. It is then carried into the system with the water leaving the tank when the
+      temperature of the water in the heating system drops. This air will be freed again when the temperature of
+      the water is raised and it may interfere with the proper flow of water through the system; this is called an air
+      lock. It can also cause corrosion of steel piping and heating units.
+      To assure a permanent air cushion and avoid the trouble caused by the escape of air into the system, modern
+      compact diaphragm tanks are equipped with a flexible diaphragm which separates the system water from
+      the compressed air cushion.
+      Expansion tanks shall be installed in such a way that freezing is prevented under normal operating
+      conditions.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 21 • Chapter 94 • Basic Fittings for Hot Water Boilers                                                         469
+
+
+Frequently, air will slowly escape from a closed expansion tank due to small leaks in the upper water gauge
+valve packing or in the thread of the inspection plugs on top of the tank. Water will replace the air and fill up
+the tank completely. Then the water in the system will have nowhere to expand to when heated. As a result,
+the pressure in the system will increase and open the relief valve. When this occurs, the tank must be drained
+and allowed to fill with air again.
+The following procedure should be used to fill a flooded expansion tank with air:
+    1. Close the stop valve in the line connecting the tank with either the boiler or the supply line.
+    2. Open the drain valve on the tank and open the drain valve on the gauge glass, remove any inspection
+       plugs or open the vent cock on top of the tank in order to allow air to enter the tank freely.
+    3. When the tank is empty, close the drain and close oﬀ the vent.
+    4. Open the stop valve in the connecting line. The pressure of the water in the system will now
+       compress the air in the tank somewhat and some water will enter the tank again. This water/air
+       ratio will show in the gauge glass. The water level should be approximately half way up the gauge
+       glass which indicates that the compression tank is half filled with air.
+Unless the air leak is found and stopped, the tank will fill up again, so it is necessary to search for the leak
+and then to repair it. The simplest way of finding an air leak is by applying a bubbly soap solution with a
+brush to all the points where the air could possibly escape. Escaping air will blow soap bubbles, indicating
+its presence.
+
+Note:   This air refilling procedure is not to be used on a diaphragm tank installation. If an air charge
+        cannot be contained in the bladder, then the diaphragm tank must be replaced.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                     Unit 21 • Chapter 94 • Basic Fittings for Hot Water Boilers
+470
+
+
+
+        O BJECTIVE 2
+          Discuss the types of non-required fittings that are used on hot water heating boilers.
+
+
+
+
+      NON-REQUIRED BASIC FITTINGS FOR HOT WATER BOILERS
+      Figure 8 shows a diagram of a low pressure hot water boiler equipped with all the fittings considered
+      essential for the proper operation of the system. Some, discussed in the preceding sections, are
+      required by Code. The air separator in the supply line to the heating system, the circulating pump and an
+      automatic fill valve are desirable, but not required, boiler fittings. Note that a hot water boiler does not
+      require a gauge glass since the boiler is completely filled with water during normal operations. A gauge glass
+      is usually fitted on the expansion tank.
+
+      Figure 7          Low-Pressure Hot Water Boiler Fittings and Controls
+
+
+
+
+      The automatic fill valve is simply a pressure reducing valve which keeps the system filled with water and
+      maintains a set pressure in the system. If some water is lost from the system due to leakage, the system
+      pressure will drop and the automatic fill valve will open to feed the water into the system from the city main
+      or another source of water supply.
+
+
+
+
+                                                Fourth Class • Part B1
+

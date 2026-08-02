@@ -1,0 +1,1410 @@
+Part A2                              CHAPTER 15
+
+   Fire Protection Systems
+
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Explain the classifications of fires and describe the extinguishing media that
+          are appropriate for each classification.
+
+       2. Describe the components and operation of a typical fire detection and alarm
+          system in an industrial setting.
+
+       3. Describe the design and operation of a typical standpipe system.
+
+       4. Describe the wet pipe, dry pipe, pre-action and deluge designs for sprinkler
+          systems.
+
+       5. Describe the layout, components and operation of a typical firewater system
+          with fire pump and hydrants. Explain seasonal considerations for a firewater
+          system.
+
+       6. Describe the construction and operation of a typical fire hydrant.
+
+       7. Explain the purpose and describe a typical deluge water system for
+          hydrocarbon storage vessels.
+
+       8. Explain the purpose and describe a typical foam system for process buildings
+          and tanks.
+
+       9. Describe a typical fire response procedure for an industrial setting.
+
+
+
+
+                                                                           591
+                                                       Chapter 15 • Fire Protection Systems   593
+
+
+
+
+ OBJECTIVE 1
+ Explain the classifications of fires and describe the extinguishing
+ media that are appropriate for each classification.
+
+
+
+
+CLASSIFICATION OF FIRES
+
+
+The following are the four classifications of fires:
+
+Class A
+
+Class A fires occur in ordinary combustible materials such as wood, cloth and
+paper.
+
+Class B
+
+Class B fires occur in the vapor-air mixture over the surface of flammable liquids
+such as greases, gasoline and lubricating oils.
+
+Class C
+
+Class C fires occur in energized electrical equipment.
+
+Class D
+
+Class D fires occur in combustible metals such as magnesium, titanium,
+zirconium and sodium.
+
+
+FIRE EXTINGUISHING AGENTS
+
+
+The following are the most common types of fire extinguishing agents in use,
+today, and the types of fires they are used to extinguish:
+
+        •   Dry chemicals
+        •   Gaseous
+        •   Dry powders
+        •   Water
+        •   Foams
+594   A2 •Third Class • SI Units
+
+
+
+               Dry Chemicals
+               Dry chemical fire extinguishing agents stop the chemical chain reaction sequence
+               associated with fire. On a weight basis, they are probably more effective than
+               even the halons in extinguishing fires. As such, they have found their greatest
+               utilization in portable and wheeled extinguishers and also in some stationary
+               equipment.
+
+               Sodium Bicarbonate
+               The first dry chemical fire-extinguishing agent to be formulated was based on
+               sodium bicarbonate. It was compounded with certain materials to make the
+               formulation water repellant so that it could be capable of flowing from a
+               pressurized container. Sodium bicarbonate based formulations are effective on
+               Class B and C type fires, but not on Class A or D. Their effectiveness is
+               approximately 50% greater than that of water, applied to the same fire.
+
+               Potassium Bicarbonate
+               Research conducted at the U.S. Naval Research Laboratory led to the
+               development of a second-generation dry chemical fire-extinguishing agent based
+               on potassium bicarbonate, rather than sodium bicarbonate. This material is
+               commonly referred to as "Purple-K". Formulations based upon potassium
+               bicarbonate are found to be about twice as effective as those based on sodium
+               bicarbonate. Potassium bicarbonate formulations are effective on Class B and C
+               type fires, only.
+
+               Multi-Purpose
+               A third type of dry chemical evolved, which was quite unique in its effectiveness
+               on Class A fires in addition to the normal Class B & C capability. Referred to as
+               multi-purpose dry chemical, it is based upon mixtures of ammonium phosphates
+               or ammonium phosphates and sulphates.
+
+               Applications
+               Dry chemical fire extinguishing agents are most generally used where significant
+               fire extinguishment capability is required from a relatively small quantity of
+               material. This is the reason that dry chemical fire extinguishing agents are mostly
+               used in portable and wheeled extinguishers, having capacities up to 160
+               kilograms. There are also special applications involving stationary equipment up
+               to 1360 kilograms capacity.
+
+               Gaseous
+               Gaseous extinguishing agents alter the vapor phase concentration of the fuel
+               oxidizing agent so that it is either below the lower flammability limit or above the
+               upper flammability limit. There are two categories of gaseous extinguishing
+               agents, which are used on class C fires to prevent the possibility of electric shock:
+                                                   Chapter 15 • Fire Protection Systems   595
+
+
+
+        •   Inert type agents, such as nitrogen or carbon dioxide
+        •   Halons or halogenated hydrocarbon type fire extinguishing agents
+
+Dry Powder
+Dry powders are those formulations developed specifically for use on Class D
+combustibles. Class D combustibles represent reactive and combustible
+materials such as sodium, potassium, magnesium and aluminum.
+
+Water
+Water is used on Class A fires. The primary mechanism of extinguishment by
+water is its ability to cool the fuel/oxidizing agent mixture below the ignition
+temperature of the fuel. The volume of water present, as a liquid, is expanded by
+a factor of 1700 times in converting it to steam.
+
+Foams
+Foam is the result of adding certain materials to water to improve its ability to
+wet certain fuel surfaces.
+
+Foam extinguishing agents can be divided into two categories:
+
+        •   Chemical foams
+        •   Mechanical foams
+
+Chemical Foams
+Chemical foams are produced by chemical reaction between substances such as,
+sodium bicarbonate and aluminum sulphate. In this chemical reaction, carbon
+dioxide is released and is the blowing agent, which results in the formation of a
+mass of foam bubbles. Chemically foams are mostly obsolete in North America.
+
+Mechanical Foams
+Mechanical foams are produced by mechanically mixing air with a proportioned
+foam solution. The solution is a mixture of water and foam concentrate at an
+appropriate dilution, the two most common dilutions being 6% and 3%, (that is,
+6 parts foam concentrate to 94 % water or 3 parts foam concentrate to 97 parts
+water). Foam agents are most often employed in fighting fires involving Class B
+flammable and combustible liquids.
+
+Mechanical foam agents place a barrier, or effective separation, between the fuel
+and the oxidizing agent (usually air). A secondary mechanism of extinguishment
+is associated with the boiling of water to produce a cooling effect. All of the
+foam extinguishing agents can be used on Class A combustibles. The most
+commonly used foams for Class A combustibles are based on synthetic type
+concentrates using hydrocarbon surfactants (detergents).
+596   A2 •Third Class • SI Units
+
+
+
+               Types of mechanical foam concentrates are:
+
+                       •   Protein
+                       •   Fluoroprotein
+                       •   Aqueous Film-Forming (AFFF)
+                       •   Alcohol Resistant Concentrates
+                       •   Synthetic
+
+               Protein Foam
+
+               Protein Foam is derived from a naturally occurring chemical found in the hoofs
+               and horns of animals. Chemicals are added to the protein to protect it from
+               freezing, from being decomposed by natural microorganisms, and to make it less
+               corrosive. Protein foams result in a thick mass of foam bubbles that have
+               excellent burn back resistance, but are not particularly mobile on a fuel surface.
+               Protein foams also have a tendency to pick up the fuel to which it is being
+               applied.
+
+               Fluoroprotein Foam
+
+               Fluoroprotein Foam was successfully developed to overcome two of the
+               drawbacks of protein foams. The first being the ease with which the foam
+               blanket spreads across a fuel surface; and the second being a reduction in the
+               amount of fuel picked up by the foam blanket. Fluoroprotein foam differs from
+               protein foam in that a fluorocarbon surfactant is added at relatively low
+               concentrations to provide better extinguishment speed and burn back resistance.
+               Fluoroprotein foams are commonly used in both topside and subsurface
+               application for the protection of flammable and combustible liquid storage tanks.
+
+               Aqueous Film Forming Foam (AFFF)
+
+               Aqueous Film Forming Foam (AFFF) was developed at the U.S. Naval Research
+               Laboratory primarily to provide very rapid fire extinguishment, or knockdown
+               capabilities. It consists of fluorocarbon and hydrocarbon surfactants that can be
+               used in both aspirating and non-aspirating mechanical foam hardware.
+               Aspirating nozzles are specifically designed to entrain air in certain proportions
+               into the diluted foam water solution. Non-aspirating type foam hardware is
+               designed primarily for the application of water in either spray or straight-stream
+               patterns.
+
+               Alcohol-Resistant Concentrates (ARC)
+
+               Alcohol-Resistant Concentrates have been specially              formulated    for
+               extinguishment of fires involving water-soluble fuels.
+                                                       Chapter 15 • Fire Protection Systems   597
+
+
+All of the foam agents discussed up to this point are effective on non-water-
+soluble fuels such as gasoline, diesel fuel, crude oil, kerosene, toluene, etc. If any
+of these foam agents is used on a water-soluble fuel, such as methyl alcohol or
+acetone, the foam will simply dissolve because of the high solubility of the fuel in
+water.
+
+Most of the currently used alcohol-resistant concentrates (ARC) are based on
+formulating AFFF in such a way as to allow it to be used on a water-soluble fuel.
+This is accomplished by adding a chemical, which forms an insoluble membrane
+(similar to an egg white) between the fuel and the foam blanket. In this way,
+alcohol-resistant concentrates, based on AFFF, have been successfully
+formulated and are now widely used.
+
+Synthetic Foam
+
+Synthetic foams are divided into the following three categories, based on their
+expansion ratio:
+
+        •   Low expansion, having an expansion ratio of 20:1, or less
+
+        •   Medium expansion, having an expansion ratio greater than 20:1, but
+            less than 200:1
+
+        •   High expansion foam, having an expansion ratio greater than 200:1
+598   A2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 2
+               Describe the components and operation of a typical fire detection
+               and alarm system in an industrial setting.
+
+
+
+
+               FIRE DETECTION AND ALARM SYSTEMS
+
+               Fire detection provisions are needed so that automatic or manual fire
+               suppression can be initiated. Other fire protection systems should be activated
+               (for example, automatic fire doors for compartmentalization and protection of
+               escape routes), so that occupants will have time to move to safe locations,
+               typically outside the building.
+
+               One reason for concern over any rapid initial fire growth is that it can reduce the
+               time available after detection for these life-and-property-saving responses.
+               Therefore, detection provisions must be designed to reflect the building's
+               features, its occupants, and its fire safety features.
+
+               Smoke is often the first indicator of fire, so a system of automatic detectors
+               should be used. However, in certain properties or areas, detectors based on heat
+               or rate of increase in heat may be more appropriate because of the types of fires
+               likely to occur in those areas. Whatever type of detection is chosen, it is
+               important for each area of the building, that an assessment is made of the
+               implications for response time, after the fire is detected and before a lethal or
+               other high-hazard condition develops.
+
+               Alarms do not need be linked to the detection sensor locations, but should be
+               designed systematically to inform occupants. This would include the possible use
+               of central annunciator panels and monitors, or voice messages to provide
+               instructions and direct remote alarms to supervised stations or fire departments.
+               All of these options will have an impact on the time available for some type of
+               response and possibly, on the efficiency of that response.
+
+
+               HEAT DETECTORS
+
+
+               Heat detectors are the oldest type of automatic fire detection device. They begin
+               with the development of automatic sprinklers in the 1860s and have continued to
+               the present with a large number of devices. Heat detectors are generally located
+               on or near the ceiling and respond to the thermal energy released from a fire.
+               They respond either when the detecting element reaches a predetermined fixed
+                                                     Chapter 15 • Fire Protection Systems   599
+
+
+temperature or to a specified rate of temperature change. In general, heat
+detectors are designed to operate when heat causes a change in a physical or
+electrical property of a material or gas.
+
+Heat detectors that only initiate an alarm and have no extinguishing function are
+still in use. Although they have the lowest false alarm rate of all automatic fire
+detector devices, they also are the slowest in detecting fires. A heat detector is
+best suited for fire detection in a small confined space where rapidly building
+high-heat-output fires are expected, in areas where ambient conditions would not
+allow the use of other fire detection devices, or where speed of detection is not a
+prime consideration.
+
+A sprinkler can be considered a combined heat-activated fire detector and
+extinguishing device when the sprinkler system is provided with water flow
+indicators connected to the fire alarm control system. Water flow indicators
+detect either the flow of water through the pipes or the subsequent pressure
+change upon actuation of the system.
+
+Operating Principles of Fixed Temperature Heat Detectors
+
+Fixed-temperature heat detectors are designed to alarm when the temperature of
+the operating element reaches a specified point. The air temperature at the time
+of alarm is usually considerably higher than the rated temperature because it
+takes time for the air to raise the temperature of the operating element to its set
+point. This condition is called thermal lag. Fixed temperature heat detectors are
+available to cover a wide range of operating temperatures, from about 57°C and
+higher. Higher temperature detectors are also necessary so that detection can be
+provided in areas normally subjected to high ambient (non-fire) temperatures, or
+in areas zoned so that only detectors in the immediate fore area operate.
+
+Fusible Element Type
+
+Eutectic metals, alloys of bismuth, lead, tin, and cadmium that melt rapidly at a
+predetermined temperature, can be used as operating elements for heat
+detection. The most common use is the fusible element in an automatic
+sprinkler, as shown in Fig. 1. Fusing (melting) of the element allows the cover
+on the orifice to fall away, water to flow in the system, and the alarm to be
+initiated.
+      600      A2 •Third Class • SI Units
+
+
+
+FIGURE 1
+Automatic Sprinkler
+Head
+
+
+
+
+                        Eutectic metals, used as solder to secure a spring under tension, may also be used
+                        to actuate an electrical heat detector. When the element fuses, the spring action
+                        closes contacts and initiates an alarm. Detectors using eutectic metals cannot be
+                        restored; either the device or its operating element must be replaced following
+                        operation.
+
+                        Bimetallic Type
+
+                        When two metals with different coefficients of thermal expansion are bonded
+                        together and then heated, differential expansion causes bending or flexing toward
+                        the metal having the lower-expansion rate. This action closes a normally open
+                        circuit. The low expansion metal commonly used is Invar™, an alloy of 36%
+                        nickel and 64% iron. Several alloys of manganese-copper-nickel, nickel-
+                        chromium-iron, or stainless steel may also be used for the high-expansion
+                        component of a bimetal assembly. Bimetals are used for the operating elements
+                        of a variety of fixed-temperature detectors. These detectors are generally of two
+                        types: (1) the bimetal strip and (2) the bimetal snap disc.
+
+                        As it is heated, a bimetal strip deforms in the direction of the contact point.
+                        With a given bimetal, the width of the gap between the contacts determines the
+                        operating temperature; the wider the gap the higher the operating point.
+
+                        The operating element of a snap disc device is a bimetal disc formed into a
+                        concave shape in its unstressed condition, as shown in Fig. 2. Generally, a heat
+                        collector is attached to the detector frame to speed the transfer of heat from the
+                        room air to the bimetal. As the disc is heated, the stresses developed cause it to
+                        suddenly reverse curvature and become convex. This provides a rapid positive
+                        action that closes the alarm contacts. The disc itself usually is not part of the
+                        electrical circuit.
+                                                     Chapter 15 • Fire Protection Systems        601
+
+
+All heat detectors using bimetal elements are automatically self-restoring after
+operation, when the ambient temperature drops sufficiently below the operating
+point.
+                                                                                      FIGURE 2
+                                                                                      Bimetallic Snap Disc
+                                                                                      Fixed Temperature
+                                                                                      Detector
+
+
+
+
+Rate Compensation Detectors
+A rate compensation detector, shown in Fig. 3, is a device that responds when
+the temperature of the surrounding air reaches a predetermined level, regardless
+of the rate of temperature rise.
+A typical example is a spot-type detector with a tubular casing of metal that tends
+to expand lengthwise as it is heated, and an associated contact mechanism that
+will close at a certain point in the elongation. A second metallic element inside
+the tube exerts an opposing force on the contacts, tending to hold them open.
+The forces are balanced so that, with a slow rate of temperature rise, there is
+more time for heat to penetrate to the inner element. This inhibits contact
+closure until the total device has been heated to its rated temperature level.
+However, with a fast rate of temperature rise, there is less time for heat to
+penetrate to the inner element. The element therefore exerts less of an inhibiting
+effect, so contact closure is obtained when the total device has been heated to a
+lower level.
+      602        A2 •Third Class • SI Units
+
+
+
+                          Thermal detectors using expanding metal elements are automatically self-
+                          restoring after operation, when the ambient temperature drops, to some point
+                          below the operating point.
+
+FIGURE 3
+Spot-Type Rate
+Compensation
+Detector
+
+
+
+
+                          Rate Of Rise Detectors
+
+                          One effect that a flaming fire has on the surrounding area is to rapidly increase
+                          air temperature in the space above the fire. Fixed-temperature heat detectors will
+                          not initiate an alarm until the air temperature near the ceiling exceeds the design-
+                          operating point. The rate of rise detector, however, will function when the rate
+                          of temperature increase exceeds a predetermined value, typically around 7 to 8°C
+                          per minute. Rate of rise detectors are designed to compensate for the normal
+                          changes in ambient temperature, less than 6.7°C per minute, which are expected
+                          under non-fire conditions.
+
+                          In a pneumatic fire detector, air heated in a tube or chamber expands, increasing
+                          the pressure in the tube or chamber. This exerts a mechanical force on a
+                          diaphragm that closes the alarm contacts. If the tube or chamber were
+                          hermetically sealed, slow increases in ambient temperature, a drop in the
+                          barometric pressure, or both, would cause the detector to initiate an alarm
+                          regardless of the rate of temperature change. To overcome this, pneumatic
+                          detectors have a small orifice to vent the higher pressure that builds up during
+                          slow increases in temperature or during a drop in barometric pressure. The
+                          vents are sized so that when the temperature changes rapidly, as in a fire, the rate
+                          of expansion exceeds the venting rate and the pressure rises. When the
+                          temperature rise exceeds 7 to 8°C per minute, the pressure is converted to
+                          mechanical action by a flexible diaphragm. Pneumatic heat detectors are
+                          available for both line and spot-type detectors.
+
+                          Line Type
+
+                          The line type detector consists of metal tubing, in a loop configuration, attached
+                          to the ceiling or sidewall near the ceiling of the area to be protected. Lines of
+                          tubing are normally spaced not more than 9.1 m apart, not more than 4.5 m from
+                          a wall, and with no more than 305 m of tubing on each circuit. Also, a minimum
+                          of at least 5 % of each tube circuit or 7.6 m of tube, whichever is greater, must
+                          be in each protected area. Without this minimum amount of tubing exposed to a
+                          fire condition, insufficient pressure would build up to achieve proper response.
+                                                     Chapter 15 • Fire Protection Systems        603
+
+
+In small areas where the line type tube detectors might have insufficient tubing
+exposed to generate sufficient pressures to close the alarm contacts, air chambers
+or rosettes of tubing are often used. These units act like a spot-type detector by
+providing the volume of air required to meet the 5% or 7.6 m (25 ft)
+requirement. Since a line type rate of rise detector is an integrating detector, it
+will actuate either when a rapid heat rise occurs in one area of exposed tubing, or
+when a slightly less rapid heat rise takes place in several areas where tubing on
+the same loop is exposed.
+
+Referring to Fig. 4, air in a tube is heated by the fire, which causes increase in
+pressure. The pressure increase acts on two diaphragms, which causes them to
+move and complete the alarm electrical circuit. If the tube was sealed completely,
+then slow increases in ambient temperature, or a fall in barometric pressure
+would cause the alarm to initiate regardless of the rate of temperature change.
+This is overcome by using a small orifice to vent the pressure build up during
+slow increases in temperature or a fall in barometric pressure.
+
+                                                                                      FIGURE 4
+                                                                                      Line-Type Rate-of-Rise
+                                                                                      Detector
+
+
+
+
+Spot Type
+
+The pneumatic principle is also used to close contacts within spot detectors. The
+difference between the line and spot type detectors is that the spot type contains
+all of the air in a single container rather than in a tube that extends from the
+detector assembly to the protected area(s).
+
+Combination Detectors
+
+Combination detectors contain more than one element that responds to a fire.
+These detectors may be designed to respond from either element, or from the
+combined response of both elements. An example of the former is a heat
+detector that operates on both the rate of rise and fixed temperature principles.
+Its advantage is that the rate of rise element will respond quickly to a rapidly
+      604     A2 •Third Class • SI Units
+
+
+
+                        developing fire, while the fixed temperature element will respond to slowly
+                        developing fire, when the detecting element reaches its set point temperature.
+                        The most common combination detector uses a vented air chamber and a
+                        flexible diaphragm for the rate-of-rise function, while the fixed temperature
+                        element is usually a spring restrained by a eutectic metal. When the fixed-
+                        temperature element reaches its design operating temperature, the eutectic metal
+                        melts and releases the spring, which closes the contacts.
+
+                        Fig. 5 illustrates a combined rate of rise and fixed temperature device. Air
+                        supplied to chamber A slowly escapes through vent B. A high rate of
+                        temperature increase causes pressure in A to increase until diaphragm C closes
+                        contacts D and E. Fixed temperature operation occurs when fusible alloy F
+                        melts, releasing spring G which pushes on C closing D and E.
+
+FIGURE 5
+Spot Type Combination
+Rate of Rise, Fixed
+Temperature Detector
+
+
+
+
+                        Electronic Spot Type Thermal Detectors
+
+                        A thermoelectric effect detector is a device that utilizes a sensing element
+                        consisting of one or more thermistors, which produce a change in electrical
+                        resistance in response to an increase in temperature. This resistance change is
+                        monitored by associated electronic circuitry, and the detector responds when the
+                        resistance changes at an abnormal rate (rate of rise type) or when the resistance
+                        reaches a specific value (fixed temperature type).
+
+                        Rate of rise detectors use two thermistors. One is exposed to changes in
+                        atmospheric temperature. When the temperature rapidly changes as in a fire
+                        situation, the temperature of the exposed thermistor increases faster than the
+                        temperature of the unexposed reference thermistor, generating a net change in
+                        resistance causing the detector to go into alarm condition. Most rate of rise
+                        detectors are designed with a fixed temperature backup feature so that, should
+                        the temperature rise be slower than 8°C, per minute, the detector will operate
+                        when the exposed thermistor has reached a predetermined fixed temperature.
+                                                     Chapter 15 • Fire Protection Systems        605
+
+
+
+SMOKE DETECTORS
+
+
+A smoke detector will detect most fires much more rapidly than a heat detector.
+Smoke detectors are identified by their operating principle. Two of the operating
+principles are (1) ionization and (2) photoelectric. Smoke detectors using the
+ionization principle provide somewhat faster response to high energy (open
+flame) fires, since these fires produce large numbers of the smaller smoke
+particles. Smoke detectors operating on the photoelectric principle respond
+faster to the smoke generated by low energy (smoldering) fires, as these fires
+generally produce more of the larger smoke particles.
+The sensors are available as photoelectric, ionization, or combination
+photoelectric, and ionization units. As fire alarm systems technology advances,
+analog sensors will be the choice for any system application, regardless of system
+size.
+Ionization Smoke Detectors
+Smoke detectors utilizing the ionization principle are usually of the spot type, as
+shown in Fig. 6. An ionization smoke detector has a small amount of radioactive
+material that ionizes the air in the sensing chamber, rendering the air conductive
+and permitting a current flow through the air between two charged electrodes.
+This gives the sensing chamber an effective electrical conductance. When smoke
+particles enter the ionization area, they decrease the conductance of the air by
+attaching themselves to the ions, causing a reduction in ion mobility. When the
+conductance is below a predetermined level, the detector responds.
+                                                                                      FIGURE 6
+                                                                                      Ionization Smoke
+                                                                                      Detector
+     606     A2 •Third Class • SI Units
+
+
+
+                      Photoelectric Smoke Detectors
+
+                      The presence of suspended smoke particles generated during the combustion
+                      process affects the passing of a light beam through the air. This effect can be
+                      used to detect the presence of a fire in two ways:
+
+                              •   Obscuration of light intensity over the beam path
+                              •   Scattering of the light beam
+
+                      Light Obscuration Principle
+
+                      Smoke detectors that operate on the principle of light obscuration consist of a
+                      light source, a light beam gathering system, and a photosensitive device. When
+                      smoke obscures part of the light beam, the light reaching the photosensitive
+                      device is reduced, and this initiates the alarm.
+
+                      Most light obscuration smoke detectors, Fig. 7, are the beam type and are used to
+                      protect large open areas. They are installed with the light source at one end of
+                      the area to be protected and the photosensitive device at the other. Projected
+                      beam detectors are generally installed in accordance with manufacturer’s
+                      instructions.
+FIGURE 7
+Obscuration Smoke
+Detector
+
+
+
+
+                      Light Scattering Principle
+
+                      When smoke particles enter a light path, scattering results. Smoke detectors
+                      utilizing the photoelectric light-scattering principle, Fig. 8, are usually of the spot
+                      type. They contain a light source and a photosensitive device arranged so the
+                      light rays normally do not fall onto the device. When smoke particles enter the
+                      light path, light strikes the particles and is scattered onto the photosensitive
+                      device, causing the detector to responds. The photosensitive device used in
+                      scattering detectors usually is a photodiode or a phototransistor.
+Chapter 15 • Fire Protection Systems       607
+
+
+
+                                FIGURE 8
+                                Scattering Smoke
+                                Detector
+608   A2 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 3
+                Describe the design and operation of a typical standpipe system.
+
+
+
+
+               STANDPIPE SYSTEMS
+
+
+               Standpipe systems are used in buildings over 3 stories (14 metres) in height, since
+               that is the practical limit for firefighters to couple hose together from the
+               pumper truck at street level up the stairways to the fire floor. It is also close to
+               the limit from which a fire can be fought externally from ladders and snorkel
+               equipment.
+
+               A standpipe system is used to overcome the above difficulties. The standpipe
+               rises up the stairwell or wells. At each floor level, provision is made for the
+               connection of fire hoses. The firefighters need only couple hoses to one of the
+               valved outlets provided to get a water supply.
+
+               The connections used are frequently on the floor below the fire. This allows the
+               use of the connections on the fire floor as well, and the fire is approached from
+               below rather than above. If the fire were approached from above with the stair
+               doors open and the heat of the fire rising, it would be similar to approaching the
+               fire through a chimney.
+
+               There are three classes of standpipe systems:
+
+               Class I systems use NPS 63 mm hose and hose connections, and are provided
+               for use by fire departments, and those trained in firefighting techniques.
+
+               Class II systems use NPS 38 mm hose and hose connections, and are provided
+               for use by the building occupants, until the fire department arrives. Subject to
+               approval of the local authority, a minimum NPS 25 mm hose and hose
+               connections can be used in Class II service in light hazard occupancies.
+
+               Class III systems use both NPS 63 mm and NPS 38 mm hose connections. The
+               NPS 63 mm are for the use by those trained in handling heavy hose streams and
+               the NPS 38 mm for the building occupants.
+
+               The number and location of standpipes and equipment is dependent upon the
+               use, occupancy and construction of the facility.
+                                                     Chapter 15 • Fire Protection Systems   609
+
+
+Provincial and local authorities govern the Fire Acts, Codes, and Regulations. In
+general terms, the number of standpipes and hose stations is the same for each
+Class.
+
+In each building, and in each section of a building divided by fire walls, there
+shall be standpipes and hose stations such that all portions of each story of the
+building are within 9 m of a nozzle, attached to not more than 30 m of hose.
+
+Where in Class II service a NPS 25 mm hose has been approved, then all
+portions of each story of the building shall be within 6 m of a nozzle, when
+attached to not more than 30 m of hose.
+
+The standpipe risers are located in noncombustible, fire-rated stairwells. If it is
+not possible to locate all standpipes in fire-rated stairwells, then additional
+standpipes may be located in pipe shafts at the building interior column
+locations.
+
+For Class I and III service systems, at least one NPS 63 mm roof outlet
+connection shall be provided from each standpipe. Fig. 9 illustrates a typical
+roof manifold system.
+      610      A2 •Third Class • SI Units
+
+
+
+FIGURE 9
+Typical Roof Manifold
+
+
+
+
+                        The hose connections to the standpipe for Class I service should be located in
+                        the stairwell.
+
+                        For Class II service, the hose connection should be located in the corridor or
+                        space adjacent to the stairwell.
+
+                        For Class III service, the NPS 63 mm hose connection should be located in the
+                        stairwell and the NPS 38 mm hose connection in the corridor or space adjacent
+                        to the stairwell. Where the building has a large area, the connections NPS 63
+                        mm and NPS 38 mm for Class III may also be located at building interior
+                        columns.
+
+                        Standpipes for risers of less than 30 m are usually NPS 102 mm pipe, over 30 m,
+                        the pipe is usually NPS 152 mm. Where a building has a high level fire zone; that
+                        is, floors more than 85 m above street level, then the riser to these higher floors
+                        is usually NPS 203 mm. The water pressure at the topmost outlet of each
+                                                     Chapter 15 • Fire Protection Systems   611
+
+
+standpipe should not be less than 450 kPa, with a flow rate in the system of 32
+L/s. If the flowing pressure at any hose valve outlet will exceed 690 kPa, then a
+pressure reducing system shall be installed to reduce the pressure, at the required
+flow, to not more than 690 kPa.
+
+Fig. 10 is a schematic of a typical single zone system, while Fig. 11 & 12 show
+systems for buildings having two fire zones.
+
+There are two basic standpipe systems. A wet standpipe is one that is always
+filled with water. A dry standpipe is one that is normally dry and terminates at its
+base outside the building with a fire department connection. In the event of a fire
+that requires fire department participation, a pumper engine will connect to a
+nearby street hydrant and discharge water into the standpipe system through the
+fire department connection. The fire department connection is a “Y” piece so
+that two hoses can feed the standpipe system. This special “Y” piece is called a
+“Siamese connection”. A Siamese connection is also provided on a wet standpipe
+system.
+
+Class II and Class III systems must be connected to a wet standpipe system as it
+is essential that the NPS 1 ½″ (38 mm) hose system has water immediately
+available.
+      612      A2 •Third Class • SI Units
+
+
+
+FIGURE 10
+Typical Single Zone
+Standpipe System
+Chapter 15 • Fire Protection Systems    613
+
+
+
+                                FIGURE 11
+                                Typical Two Zone
+                                Standpipe System
+      614      A2 •Third Class • SI Units
+
+
+
+FIGURE 12
+Alternate Typical Two
+Zone Standpipe
+System
+                                                      Chapter 15 • Fire Protection Systems   615
+
+
+
+
+OBJECTIVE 4
+Describe the wet pipe, dry pipe, pre-action and deluge designs for
+sprinkler systems.
+
+
+
+
+TYPES OF SPRINKLER SYSTEMS
+
+
+There are five basic types of sprinkler system defined in NFPA 13, Standard for
+the Installation of Sprinkler Systems.
+
+        •   Wet Pipe
+        •   Dry Pipe
+        •   Preaction
+        •   Combination of Dry Pipe and Preaction
+        •   Deluge
+
+NFPA 13 is the fundamental document that governs the design and installation
+criteria for these specialized fire protection systems. NFPA 13 is a standard, thus
+it provides the necessary requirements and guidance with respect to the specifics
+of “how” to design, layout, and install a system. It does not tell when a system is
+needed, that is the function of NFPA 101 or a building code.
+
+Wet Pipe Systems
+
+This system, shown in Fig. 13, is the most common, easiest to design, and
+simplest to maintain. These systems contain water under pressure at all times
+and utilize a series of closed sprinklers. Once a fire occurs and produces enough
+heat to activate one of more sprinklers, the water will discharge immediately
+from any of the open sprinklers. Wet pipe should only be used when the
+temperature of the protected area is maintained at or above 4°C.
+
+This system is typically found in office buildings, stores, manufacturing facilities,
+hotels, and health care facilities.
+      616      A2 •Third Class • SI Units
+
+
+
+FIGURE 13
+Wet Pipe Sprinkler
+System
+
+
+
+
+                            1.   Main Water Supply                           6. Check Valve
+                            2.   Main Drain Connection                       7. Alarm Valve
+                            3.   Fire Department Connection                  8. Water Supply Gate Valve
+                            4.   Water Flow Alarm                            9. Automatic Sprinklers
+                            5.   Water Pressurized Distribution Piping       10. Inspectors test Connections
+
+
+                        These systems, shown in Fig. 14, are found in environments where the
+                        temperature is maintained below 4°C. The system piping contains air under
+                        pressure, 275 kPa maximum, under normal circumstances. A dry-pipe valve is
+                        used to hold back the water supply and to serve as the water/air interface. The
+                        valve acts on a pressure differential principle, the surface area of the valve face
+                        on the airside being greater than the surface area on the waterside.
+                        When a fire occurs and enough heat is generated, one or more sprinklers will
+                        operate, the system air pressure will then escape through the open sprinklers,
+                        drop to a predetermined level, and allow the dry pipe valve to open. Once the
+                        valve opens, the water supply will be admitted into the system piping, fill the pipe
+                        network, and water will discharge from any sprinklers that have operated.
+                        These systems are more complex, require a reliable air supply source and involve
+                        specific design limitations such as the volume of pipe that can be governed by
+                        one dry pipe valve, and special adjustments that are necessary for the anticipated
+                        area of operation.
+                        Dry pipe systems can be found in buildings that are not maintained at the 4°C
+                        limit, such as outside canopies and structures, and cold-storage warehouses.
+                                                    Chapter 15 • Fire Protection Systems      617
+
+
+
+                                                                                     FIGURE 14
+                                                                                     Dry Pipe Sprinkler
+                                                                                     System
+
+
+
+
+   1.   Main Water Supply                           6. Dry Pipe Valve
+   2.   Main Drain Connection                       7. Check Valve
+   3.   Fire Department Connection                  8. Water Supply Gate Valve
+   4.   Water Flow Alarm                            9. Automatic Sprinklers
+   5.   Air Pressurized Distribution Piping         10. Inspectors Test Connection
+
+
+Preaction Systems
+
+The piping for these systems, shown in Fig. 15, is typically provided with some
+minimal quantity of air pressure, thus the pipe network has no water in it under
+normal circumstances. The water is held back by means of a preaction valve.
+The system is equipped with a supplemental detection system. Operation of the
+detection system allows the preaction valve to automatically open and admit
+water into the pipe network. Water will not discharge from the system until a
+fire has generated a sufficient quantity of heat to cause operation of one or more
+sprinklers. In essence, the system appears as a wet pipe system once the
+preaction valve operates.
+
+The small amount of air, which is maintained in the pipe, is used to monitor the
+integrity of the pipe. If the pipe develops a leak, air-pressure will drop and an
+alarm will sound, indicating a low air-pressure condition exists within the pipe.
+The preaction valve stays in its normal position until the detection system is
+activated.
+
+Preaction systems are typically found in environments that house computer
+equipment or communication equipment, museums, and other facilities where
+inadvertent water discharge is of major concern to the end user. The double-
+interlock system is most common in deep-freeze facilities where accidental valve
+operation may result in freezing of the pipe in a matter of minutes.
+      618      A2 •Third Class • SI Units
+
+
+
+FIGURE 15
+Preaction Sprinkler
+System
+
+
+
+
+                            1. Main Water Supply                  8.    Low Pressure Supervisory Panel
+                            1a. Control Water Supply              9.    Solenoid Valve
+                            2. Water Supply Gate Valve           10.    Supervisory Low Pressure Alarm
+                            3. Control Valve                     11.    Heat Detectors
+                            4. Pressure Alarm Switch             12.    Deluge Release Panel
+                            5. Check Valve                       13.    Fire Alarm Bell
+                            6. Water Motor Alarm                 14.    Trouble Horn
+                            7. Manual Control Station            15.    Automatic Sprinklers
+
+
+                        Combination of Dry Pipe and Preaction
+
+                        Another type of preaction system is commonly referred to as a double-interlock
+                        preaction system. This system has characteristics as previously described for
+                        preaction systems and characteristics of a dry-pipe system. In order to admit
+                        water into this type of system, the detection system must operate and the fire
+                        must generate a sufficient quantity of heat to cause operation of one or more
+                        sprinklers, thereby allowing a loss of pressure.
+
+                        Deluge Systems
+
+                        Rapidly growing and spreading fires are most effectively protected with this type
+                        of system. Deluge systems, shown in Fig. 16, are intended to deliver large
+                        quantities of water over a large area in a relatively short period of time. The
+                        sprinklers that are used in a deluge system have their operating elements
+                        removed. These open sprinklers are attached to branch-line piping in the same
+                        manner as other types of sprinklers.
+                                                    Chapter 15 • Fire Protection Systems      619
+
+
+A deluge valve is used to control the system water supply. The sprinkler system
+pipe is at atmospheric pressure, since the open sprinklers are attached to it. The
+system water supply is maintained to the system side of the deluge valve. In a
+similar manner to the preaction system, a supplemental detection system is
+provided throughout the same area as the sprinklers. Upon activation of this
+detection system the deluge valve is electrically opened, thereby admitting water
+into the pipe network. As the water reaches each sprinkler in the system, it
+immediately discharges from the open sprinkler.
+
+The nature of this system makes it appropriate for facilities that contain
+combustible or flammable liquids. In addition, this system is used for situations
+in which thermal damage is likely to occur in a relatively short period of time.
+
+                                                                                     FIGURE 16
+                                                                                     Deluge Sprinkler
+                                                                                     System
+
+
+
+
+   1. Main Water Supply                         7. Solenoid Valve
+   1a. Control Water Supply                     8. Heat Detector
+   2. Water Supply Gate Valve                   9. Deluge Release Panel
+   3. Control Valve                             10. Fire Alarm Bell
+   4. Pressure Alarm Switch                     11. Trouble Horn
+   5. Water Motor Alarm                         12. Open Sprinklers
+   6. Manual Control Station
+
+
+There are several variations to each one of these basic systems. Antifreeze
+systems are basically wet-pipe systems with a certain percentage of antifreeze
+concentrate added in to depress the freezing point. This type of system can be
+used to protect small areas, such as may be found at outside loading docks or
+exterior canopies. NFPA 13 specifies select types of antifreeze concentrate and
+percentages.
+       620       A2 •Third Class • SI Units
+
+
+
+
+                           OBJECTIVE 5
+                           Describe the layout, components and operation of a typical firewater
+                           system with fire pump and hydrants. Explain seasonal
+                           considerations for a firewater system.
+
+
+
+
+                          FIRE PROTECTION FOR INDUSTRIAL SITES
+
+
+                          Fig. 17 shows the water piping for fire protection of an industrial site. Typical
+                          details shown are connections to public mains and supplies for a private fire
+                          pump, main water piping loops, sectional control valves, and hydrants.
+
+                          Fire pumps are discussed extensively, in the 4th Class module entitled “Plant Fire
+                          Protection”. There will not be any further reference made to them. Fire
+                          hydrants are covered in the following section.
+
+FIGURE 17
+Industrial Site Fire
+Water Protection
+System
+
+
+
+
+                          Reprinted with permission from NFPA Fire Protection Handbook Copyright 1997,
+                          National Fire Protection Association, Quincy, MA 02269. This reprinted material is not
+                          the complete and official position of the National Fire Protection Association, on the
+                          referenced subject, which is represented only by the standard in its entirety.
+                                                     Chapter 15 • Fire Protection Systems   621
+
+
+Opinions vary on how many valves should be used in a system of underground
+mains. Making sure all sectional control valves are open is probably more critical
+than avoiding the problem of too few sectional valves. Nevertheless, the modern
+tendency is to make fairly liberal use of valves. A few well-established principles
+are shown in the above figure, they include:
+
+       A city supply check valve (and meter, if required) located between
+       indicating valves so it can be repaired without affecting the city and plant
+       systems.
+
+       A pump check valve located between pump and indicating valves so that
+       the latter can be used to shut off the connection to the system when
+       making check valve and pump repairs.
+
+Three sectional valves (“G” and “H”, to take care of present loop and “J”, for a
+short branch supplying a small detached building) in addition to the main water
+supply valve. The branch will ultimately be part of a second loop. There should
+be a loop valve on each side of every valuable water supply to permit cutting off
+a part of the loop without cutting the water supply off altogether. Best practice
+requires that post indicators, which shows the valve position, either open or
+closed, be attached to valves in pits.
+
+Sectional control valves (indicator posts C, “E”, and “F”) can cut the loop into
+four sections (in conjunction with Valves “G” and “H”). In large or complicated
+underground systems, it is recommended that indicator posts controlling risers to
+sprinklers or standpipes be painted a different color from sectional control
+valves. Generally, no more than six hydrants or indicator posts should be
+located between sectional valves.
+
+Gate valves must be provided on hydrant laterals to isolate the hydrant in the
+event it malfunctions is damaged, or when repairs are necessary.
+
+Location
+
+Hydrant spacing is usually determined by the fire flow demand established on the
+basis of the type, size, occupancy, and exposure of structures.
+
+When hydrants are located on a private water system and hose lines are intended
+to be used directly from the hydrants, they should be so located as to keep hose
+lines short, preferably not over 75 m. At a minimum, there should be enough
+hydrants to make two streams available at every part of the interior of each
+building not covered by a standpipe system protection. They should also provide
+hose stream protection for exterior parts of each building using only the lengths
+of hose normally attached to the hydrants. It is desirable to have a sufficient
+number of hydrants to concentrate the required fire flow about any important
+building with no hose line length exceeding 150 m.
+622   A2 •Third Class • SI Units
+
+
+
+               For average conditions, hydrants normally are placed about 12.2 m from
+               buildings to be accessible, during a fire event. When that is impossible, they are
+               set where the chance of injury by falling walls or debris is small and where fire
+               fighters are not likely to be driven away by smoke and heat. In crowded
+               industrial yards, hydrants usually can be placed beside low buildings, near
+               substantial stair towers, or at corners, formed by masonry walls that are not likely
+               to fall.
+
+               Hydrants that must be located in areas subject to heavy traffic need protection
+               against damage from collision. The parking lots of shopping centers and mill
+               yards are good examples.
+
+               Seasonal Considerations
+
+               The depth of cover to provide protection against freezing will vary from about
+               0.76 m, in the southern United States to about 3.05 m, in northern Canada.
+               Because there is normally no circulation of water in fire protection mains, they
+               require greater depth of covering than do public mains. The minimum cover
+               should always be maintained to prevent mechanical damage. Depth of covering
+               should be measured from top of pipe to ground level, and consideration should
+               always be given to future or final grade and nature of soil. A greater depth is
+               required in a loose, gravelly soil (or in rock) than in compact or clay soil. A safe
+               rule to follow is to bury the top of the pipe not less than 0.3 m below the lowest
+               frost line for the locality.
+                                                    Chapter 15 • Fire Protection Systems       623
+
+
+
+
+OBJECTIVE 6
+Describe the construction and operation of a typical fire hydrant.
+
+
+
+
+TYPES OF FIRE HYDRANTS
+
+There are two types of fire hydrants in general use today. The most common is
+the base valve (dry barrel), shown in Fig. 18, in which the valve controlling the
+water is located below the frost line between the foot piece and the barrel of the
+hydrant.
+                                                                                     FIGURE 17
+                                                                                     Dry Barrel or Frost
+                                                                                     Proof Hydrant
+                                                                                     (Courtesy Crane Canada
+                                                                                     Inc. McAvity Division)
+       624       A2 •Third Class • SI Units
+
+
+
+                          The barrel of this type hydrant is normally dry with water being admitted only
+                          when there is a need. A drain valve at the base of the barrel is open when the
+                          main valve is closed, allowing residual water in the barrel to drain out. This type
+                          of hydrant is used whenever there is a chance the temperature will go below
+                          freezing, because the valve and water supply are installed below the frost line.
+
+                          The other type of hydrant is the wet barrel (California) type, shown in Fig. 19, is
+                          used where the temperature remains above freezing. These hydrants usually
+                          have a compression valve at each outlet, but they may have another valve in the
+                          bonnet that controls the water flow to all outlets.
+
+FIGURE 19
+Wet Barrel (California
+Type) Hydrant
+(Courtesy Mueller Co.)
+
+
+
+
+                          Hydrants
+
+                          Well-designed and properly installed hydrants present a minimum of
+                          maintenance difficulties. The dry barrel hydrant, for example, has a small drain
+                          near the base of the barrel arranged to permit water to drain out when the main
+                          valve is shut. When the main valve is opened several turns, this drain is closed.
+                          If the drain is working properly and the main valve is tight, the difficulty of water
+                          freezing in the barrel is avoided. Occasionally, situations are found where
+                          ground drainage is unsatisfactory or where ground water may stand at dangerous
+                          levels. In those cases, drains may be closed entirely and hydrant barrels pumped
+                          out periodically.
+                                                     Chapter 15 • Fire Protection Systems   625
+
+
+The use of salt or salt solutions to prevent freezing is not recommended because
+of their corrosive effect and limited usefulness. If antifreeze is used in hydrant
+barrels, its use must be confined to hydrants that are not part of a system
+supplying water for domestic consumption.
+
+Ethylene glycol is extremely toxic, with as little as 0.1 mg/L ingested for a period
+of a week being fatal. This substance should not be used. Propylene glycol is
+not as toxic and may be used to prevent freezing but with proper precautions
+and in accordance with local health regulations.
+
+Suggestions for detecting freezing in hydrants include:
+
+       •   Sound by striking the hand over an open outlet. Water or ice
+           shortens the length of the “organ tube” and raises the pitch.
+
+       •   Turning the hydrant stem. If solidly frozen, the stem will not turn.
+           If only slightly bound by ice, placing a hydrant wrench on the nut and
+           tapping smartly may release the stem. Blows should be moderate to
+           prevent breaking the valve rod.
+
+       •   Lowering a weight on a stout string into the hydrant. It may strike
+           ice or come up wet, showing water in the barrel.
+
+Probably the most satisfactory method of thawing a hydrant is by means of a
+steam hose. A thawing device in which steam may be rapidly produced should
+be standard equipment for fire departments in cold-weather climates. The steam
+hose is introduced into the hydrant through an outlet and pushed down, thawing
+as it goes.
+626   A2 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 7
+                Explain the purpose and describe a typical deluge water system for
+                hydrocarbon storage vessels.
+
+
+
+
+               HYDROCARBON STORAGE TANK DELUGE WATER SYSTEMS
+
+
+               Prevention of Fire
+
+               It is sometimes possible to use water spray to dissolve, dilute, disperse, and cool
+               flammable or combustible materials before they are ignited.
+
+               Fixed water sprays are designed specifically to provide optimum control,
+               extinguishment, or exposure protection for special fire protection problems.
+               Limitations to the use of water spray that should be recognized involve the
+               nature of the equipment to be protected and the physical and chemical properties
+               of the material(s) involved.
+
+               Fixed Water Spray Systems
+
+               A water spray system is a special pipe system connected to a reliable supply of
+               fire protection water, and equipped with water spray nozzles for specific water
+               discharge and distribution over the surface or area to be protected. The piping
+               system is connected to a water supply through a deluge valve that can be
+               actuated both automatically and manually to initiate the flow of water.
+
+               Automatic system actuation valves for spray systems can be actuated electrically
+               by the operation of automatic detection equipment, such as heat detectors, relay
+               circuits, gas detectors, or mechanically by hydraulic or pneumatic systems,
+               depending upon the operating mode of the individual valves. Generally, each
+               manufacturer of system actuation valves, most of which can do dual service in
+               deluge systems, provides its own particular combination of system actuation
+               valve, releasing mechanism, detection system, and supervisory service.
+
+               Systems Application
+
+               Fixed water spray systems are most commonly used to protect equipment from
+               exposure fires in flammable liquid and gas tankage, piping, and equipment; in
+               electrical equipment such as transformers, oil switches, rotating machinery, and
+               cable trays; in structural supports; and in conveyor systems and the openings in
+               firewalls and floors through which they pass. The type of water spray required
+               for any particular hazard will depend on the nature of the hazard and the
+               purpose for which the protection is provided.
+                                                  Chapter 15 • Fire Protection Systems   627
+
+
+A water spray system is designed to give complete surface wetting with a
+specified water density, taking into consideration the following:
+
+       a) Nozzle types, sizes, and spacing
+
+       b) Influence of wind and drafts
+
+       c) Probability of water rundown
+
+       d) Prevention of the formation of difficult-to-wet deposits of soot or
+          carbon surfaces
+
+       e) Overlap of water discharge patterns onto the surfaces
+
+       f) Ability of the water supply to furnish adequate pressure to all of the
+          nozzles
+
+In most cases, it is neither desired nor expected that a water spray be used to
+extinguish burning gases, such as LPG (Liquefied Petroleum Gas). However, the
+cooling effect of the water on the tank may reduce and control the rate of
+burning until the gas supply to the fire is exhausted or it can be isolated.
+628   A2 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 8
+                Explain the purpose and describe a typical foam system for process
+                buildings and tanks.
+
+
+
+
+               FOAM SYSTEMS
+
+
+               Where flammable liquid fire protection is required for permanently installed
+               hazards, such as fuel storage tanks or dip tanks containing flammable or
+               combustible liquids, air-foam-generating and distributing devices are installed
+               internally in the tank. These fixed devices, which are piped to a source of foam
+               solution, may be arranged for manual control or automatic activation by fire
+               detectors in the event of fire.
+
+               Foam Chambers for Large Fuel Storage Tanks
+
+               Fire protection of large outdoor fuel tanks requires that several foam chambers
+               with foam-makers be installed at equally spaced positions slightly below the top
+               rim of the tanks, as shown in Fig. 20. These chambers are connected to lines on
+               the ground that supply foam solution to each foam-maker simultaneously in case
+               of ignition of the flammable contents of the tank. Frangible seals at the
+               discharge outlet of the foam chamber prevent vapor from entering the foam
+               piping. These seals are designed to burst when foam pressure is applied. A
+               screen for the air inlet to the aspirating foam-maker prevents clogging from
+               foreign matter, such as bird nesting material. A universal or swing pipe joint is
+               installed at ground level in the foam solution inlet pipe to prevent fracturing of
+               the supply piping if an explosion precedes a tank fire.
+                                                       Chapter 15 • Fire Protection Systems       629
+
+
+
+                                                                                         FIGURE 20
+                                                                                         Air Foam At Top Of
+                                                                                         Storage Tanks
+
+
+
+
+Reprinted with permission from NFPA Fire Protection Handbook Copyright 1997,
+National Fire Protection Association, Quincy, MA 02269. This reprinted material is not
+the complete and official position of the National Fire Protection Association, on the
+referenced subject, which is represented only by the standard in its entirety.
+
+
+
+Internal Tank Foam Distributing Devices
+
+A prime requirement for efficient fuel tank extinguishment by topside foam
+devices has always been that the foam must be applied to the burning surface
+without undue plunging into the fuel, or allowing the foam to become coated
+with burning fuel. This gentle application of foam must be accomplished at any
+level of the contents of the tank. Many devices have been developed to gently
+apply foam from one point regardless of burning fuel level. These devices are
+listed as “Type I” foam-discharge outlets for tanks and are required for some
+alcohol-type foams. When foam discharge into a tank is deflected to run down
+the inside tank shell to the burning fuel surface, it is called a “Type II” outlet for
+foam application.
+
+Central Foam Distributing Systems
+
+These systems consist of an enclosure housing a foam concentrate supply tank
+and a proportioning device, as shown in Fig. 21. Foam solution is supplied
+under pressure from this foam house to the piping system, and controlled by
+appropriate valves so that the foam chambers with foam-makers on the burning
+tank, receive foam solution.
+      630     A2 •Third Class • SI Units
+
+
+
+FIGURE 21
+
+Schematic
+Arrangement Of Air
+Foam Protection For
+Storage Tanks
+
+
+
+
+                       Reprinted with permission from NFPA Fire Protection Handbook Copyright 1997,
+                       National Fire Protection Association, Quincy, MA 02269. This reprinted material is not
+                       the complete and official position of the National Fire Protection Association, on the
+                       referenced subject, which is represented only by the standard in its entirety.
+
+
+                       Semi-fixed systems of similar design are more frequently used with mobile foam
+                       concentrate supply from foam trucks. The truck proportions and pumps foam
+                       solution to the pipe laterals feeding the foam-makers from a safe location outside
+                       the dike.
+
+                       Fixed systems consisting of automatically operated combinations of foam spray
+                       systems and foam monitors are often installed to protect chemical processing
+                       plants. Alcohol-resistant foams are usually required. In these designs, where
+                       there may be a high risk, process vessels, pumps, and piping often are all
+                       included within the foam distribution pattern for overall protection. The sensing
+                       of heat by fire detectors can automatically activate the system.
+
+                       Foam-Water Sprinkler Systems
+
+                       In areas where flammable and combustible liquids are processed, stored, or
+                       handled, a water discharge may be ineffective for controlling or extinguishing
+                       fires. The foam-making sprinklers (aspirating-type) and deluge or spray nozzles
+                       using AFFF foams have successfully replaced water sprinkler nozzles for such
+                       systems so that fires in these occupancies may be controlled and property
+                       safeguarded.
+
+                       When supplied with foam solution, sprinkler system piping grids provided with
+                       foam-water nozzles generate air-foam in essentially the same water sprinkler
+                       pattern as when water is discharged from the same nozzle. This dual capability
+                       affords the system Class A and B extinguishment ability.
+                                                   Chapter 15 • Fire Protection Systems   631
+
+
+Fixed sprinkler systems using these nozzles require that foam concentrate tanks,
+proportioners, and suitable pumps be provided to supply the system with foam
+solution or water. Detection devices may also be used to activate the system, or
+the system may be activated manually. Closed-head sprinklers may also be used,
+and are now recognized in NFPA 30.
+632   A2 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 9
+                Describe a typical fire response procedure for an industrial setting.
+
+
+
+
+               FIRE RESPONSE PROCEDURE FOR AN INDUSTRIAL SETTING
+
+
+               There is always a risk of an emergency, no matter how complete the safety
+               program. Emergency preparedness means having plans in place in the event of
+               an emergency. Industrial plants are required to have an Environment, Health
+               and Safety Program in place. This program covers, among other areas, training
+               in safe work procedures as well as Emergency Response Procedures. Emergency
+               response procedures are written procedures, established to ensure the immediate
+               and competent handling of emergencies involving any unplanned occurrences,
+               such as: accidents or property threatening events such as fires.
+               In large industrial settings, workers on shift will be trained in specific
+               assignments to follow in the event of an emergency, including fire. All
+               employees must be familiar with the specific emergency procedures plan
+               appropriate to their work location. An overview of the plan is usually provided
+               as part of the safety orientation and reinforced at regularly scheduled safety
+               meetings. Employees are trained in the use of emergency equipment, including
+               the use of fire extinguishers, and practice preparedness through regularly
+               documented emergency drills and evacuations.
+               Emergency routes and response procedures are located at each worksite,
+               outlining personnel responsibilities, evacuation, medical attention, and location
+               of emergency equipment and shutdown procedures. Emergency contact
+               numbers are located by all telephones. Emergency equipment, such as fire
+               fighting, respiratory, first aid and rescue, is located on each site and regularly
+               inspected and documented.
+               Emergency response procedures are developed to instruct first responders in the
+               event of a fire. A typical procedure would consist of the following:
+                       1. Sound the fire alarm. This may be an in plant only and/or local fire
+                          department.
+                       2. Complete a risk assessment of the situation.
+                            a) Are there any other hazards?
+                            b) Can you control the fire?
+                            c) Do you need and or have help available?
+                            d) Do you have an escape route?
+                       3. Attempt to extinguish, or control the fire. If the fire escalates, back
+                          away. Never turn your back on a fire.
+

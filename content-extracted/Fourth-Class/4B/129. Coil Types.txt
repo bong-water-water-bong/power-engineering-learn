@@ -1,0 +1,323 @@
+                                                                            4th Class • Part B2
+
+                                                      CHAPTER 129
+
+
+                                                                       Coil Types
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the various types of coils used in air conditioning systems.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the general construction of finned type heat exchanger coils.
+
+    2. Describe the detailed construction and operational principles of water coils.
+
+    3. Describe the detailed construction and operational principles of steam coils.
+
+
+
+
+                                                                                                  413
+                                                                             Unit 27 • Chapter 129 • Coil Types
+414
+
+
+      INTRODUCTION
+      Atmospheric air may be heated or cooled by installing coils in the ductwork or in air handling units. Earlier,
+      such coils consisted of banks of bare tubes, which were quite ineﬃcient. This situation was corrected by
+      installing fins over the tubes to increase the contact surface area between the air stream and the tubes,
+      hence increasing the heat transfer eﬃciency. These tubes are often referred to as extended surface types.
+      The external surface of the tube is known as the primary surface while the fin surface is called the secondary
+      surface.
+      In contrast to bare tube coils of the same capacity, finned-tube coils are much more compact, lighter and
+      usually less expensive. A finned-tube coil may have a heat transfer area from 10 to 30 times or more than
+      that of bare tubes.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 27 • Chapter 129 • Coil Types                                                                               415
+
+
+
+  O BJECTIVE 1
+      Describe the general construction of finned type heat exchanger coils
+
+
+
+
+TYPES OF FINNED-TUBE SURFACES
+Practically all modern coils are of the extended surface type. The two types used almost exclusively for heat-
+ing and cooling services are the spiral-finned tube surface and the continuous-plate finned tube surface.
+Figure 1 shows a spiral-finned tube coil which consists of a ribbon of aluminum or copper tightly wound
+around each copper tube. The fin may have a smooth surface or a crimped surface, as seen in Figure 1 (b).
+
+Figure 1          Spiral Finned Tube Coil
+
+
+
+
+(a)                                         (b)
+
+
+
+Heating or cooling fluid passes through the tubes while air flows across the finned-tube surfaces.
+Figure 2 shows a continuous-plate finned-tube surface with integral spacing collars.
+
+Figure 2          Continuous Plate Finned Surface Coil
+
+
+
+
+                                            Fourth Class • Part B2
+                                                                                Unit 27 • Chapter 129 • Coil Types
+416
+      Figure 2          Continuous Plate Finned Surface Coil (continued...)
+
+
+
+
+      Fin materials are copper or aluminum with either a flat (i.e. plain) or an undulated surface as shown in Figure 2
+      (c) and (d).
+      Coils with a flat-finned surface usually have an in-line tube pattern, in lieu of a staggered tube pattern. This
+      surface is normally used for low temperature applications, such as freezer or cold storage rooms, where ice
+      will form on the fin surface. The flat fin and in-line tubes facilitate the clearing of accumulated ice during the
+      defrost cycle.
+      Coils with undulated or rippled fins usually have the staggered tube pattern seen in Figures 2 (c) and (d)
+      whose function is to create more turbulence in the airflow at the fin surface and around the tubes, thus
+      increasing the heat transfer eﬃciency by approximately 15% to 20%.
+
+
+      EFFECTIVE FIN/TUBE BOND
+      In any type of finned-tube surface, a good bond must exist between the tube and the fin to ensure eﬀective
+      heat transfer.
+      It is imperative suﬃcient pressure be used during the finning process to ensure uniform contact at the fin
+      root. Whenever copper fin is spiraled on copper tubes, the bond may be improved by solder coating the
+      tubes and fin.
+      Figure 3 shows a process used to form a permanent bond between fin and tube in a continuous-plate finned
+      surface coil.
+
+      Figure 3          Mechanical Expansion of Tube and Fin
+
+
+
+
+                    (Courtesy of Carrier Corporation)
+      A steel mandrel is forced through the copper tube by compressed air or hydraulic pressure, expanding it
+      uniformly against the continuous surface formed by the integral spacing collar of the fins.
+      The reliability of this mechanical expansion process depends greatly on the accurate sizing of the mandrel
+      and the uniform thickness of the tubing; therefore, these parameters must be carefully monitored. For in-
+      stance, a reduction of 0.1 mm (0.004 in.) in the diameter of the mandrel due to wear would result in a loose
+      fin-tubing contact; the coil capacity could be reduced by as much as 25% to 35%.
+
+
+
+                                                  Fourth Class • Part B2
+Unit 27 • Chapter 129 • Coil Types                                                                               417
+
+
+FIN SPACING
+Coil capacity increases with the number of fins per unit length of tube. However, resistance to the airflow is
+a factor limiting the number of fins that can be used. The pressure drop across the coil will determine the
+size of the fan motor. The greater the pressure drop across the coil, the more powerful the fan motor will
+have to be.
+The following ranges of fin spacing are typical:
+     • Steam and hot water heating coils: 6.35 to 1.814 mm (4 to 14 fins per in.).
+     • Chilled water and direct expansion cooling coils for air conditioning applications: 3.175 to 1.814 mm
+       (8 to 14 fins per in.).
+     • Direct expansion coils for low temperature applications, such as cold storage or freezer rooms: 8.458
+       to 3.175 mm (3 to 8 fins per in.).
+
+
+
+
+                                           Fourth Class • Part B2
+                                                                                Unit 27 • Chapter 129 • Coil Types
+418
+
+
+
+        O BJECTIVE 2
+          Describe the detailed construction and operational principles of water coils.
+
+
+
+
+      WATER COILS (HEATING                            COOLING)
+      Proper performance of water coils, as shown in Figure 4, requires that provisions be made for the follow-
+      ing:
+           • Counterflow arrangement of air and water
+           • Tube circuiting to optimize the performance of the water flow vs. the pressure drop through the
+             coil
+           • Air venting from the system and the coil
+           • Adequate air velocity over the finned surface
+
+      Figure 4          Water Coil
+
+
+
+
+      Counterflow Arrangement
+      In order to obtain the full rated capacity of water coils, it is important to connect the water supply for
+      counterflow, as illustrated in Figure 5 (a). With this arrangement, the water supply connection coincides with
+      the leaving air side of the coil; the return water connection coincides with the entering air side. If the coil is
+      inadvertently connected for parallel flow, as shown in Figure 5 (b), the rated capacity of the coil will drop by
+      approximately 10 to 15%.
+      The reason for the greater eﬃciency of the counterflow arrangement is that the mean eﬀective temperature
+      diﬀerence (MED) between the air flow and the water flow is higher than that obtained in the parallel flow
+      arrangement.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 27 • Chapter 129 • Coil Types                                                                                     419
+
+
+ Figure 5          Coil Flow Arrangements
+
+
+
+
+Water Coil Circuiting
+Water velocity in the tubes may vary from 0.3 m/s to 2.4 m/s (1 to 8 ft/sec). This is the practical range a de-
+signer will use in selecting a water coil. Velocities above 2.4 m/s (8 ft/sec) result in unacceptably high pressure
+drops. Velocities below 0.3 m/s (1 ft/sec) result in sluggish flow and ineﬃcient heat transfer performance.
+In order to permit the selection of a coil within this range, manufacturers oﬀer a choice of coil circuiting.
+Figure 6 shows the three most commonly used types of coil circuiting.
+ Figure 6          Types of Coil Circuiting
+
+
+
+
+Single Serpentine (Full Circuiting)
+With this type of circuiting, the water supply header feeds every tube in the first row of the coil, as shown in
+Figure 6(a). It may be found in coils of 2, 3, 4, 5, 6 and 8 rows. Single serpentine coils are specifically designed
+to suit most applications requiring normal water quantities and normal pressure drop.
+If calculations show the tube water velocity for a given flow rate would exceed 2.4 m/s (8 ft/sec)in a single
+serpentine coil, then double serpentine circuiting should be used. On the other hand, if the water velocity
+in the tubes is found to be less than 0.3 m/s (1 ft/sec), then a coil with a half serpentine circuiting should be
+used.
+
+
+
+
+                                              Fourth Class • Part B2
+                                                                                Unit 27 • Chapter 129 • Coil Types
+420
+
+
+      Double Serpentine (Double Circuit)
+      Coils with double serpentine circuiting are designed for use in applications requiring high water quantities
+      and low water pressure drop. The water supply header feeds every tube in the first and second rows, as
+      shown in Figure 6(b).
+      This type of circuiting is available for coils with an even number of rows (i.e. 4, 6, 8 and 10 rows).
+
+      Half Serpentine (Half Circuit)
+      Half serpentine coils are designed to produce high heat transfer capacity with a limited water quantity. The
+      water supply header feeds every other tube in the first row, as seen in Figure 6 (c). This type of circuiting is
+      available for coils of 2, 3, 4, 5, 6, 7 and 8 rows.
+
+      Air Venting
+      To ensure adequate water distribution in systems handling large quantities of water, the supply and return
+      lines, as well as the coils, must be vented at their highest points.
+      As indicated in Figure 5, it is important to supply water to the coil through the bottom connection, so that air
+      bubbles flowing along with the water will be entrained toward the vent at the top of the coil. This result will
+      be achieved only if the coil circuiting is properly engineered to serpentine the water either horizontally, as in
+      Figure 6 (b), or upward through the coil, as shown in Figures 6 (a) and (c).
+      Coil circuiting which serpentines the water in an “up and down” fashion will trap air bubbles in some of the
+      return bends and stop the flow of water in the circuits aﬀected.
+
+      Face Velocity
+      The term face velocity (FV) denotes the average velocity of the air flowing over the face area of the coil
+      finned surface. The face velocity is calculated by dividing the volume of air in m3/s (ft3/min) flowing through
+      the fins by the face area in m2 (ft2) of the coil:
+              FV = (m3/s) ÷ (m2) = m/s
+      or
+              FV = (ft3/min) ÷ (ft2) = FPM
+      For normal heating applications the required number of rows of coil seldom exceeds two or three and face
+      velocities from 2.5 m/s to 5.6 m/s (500 to 1100 FPM) are recommended for good heat-transfer eﬃciency at
+      reasonably low pressure drop. Higher velocities are used on some industrial installations. Occasionally, lower
+      velocities are employed when the allowable air friction is very low; however, these are exceptional cases.
+      Most cooling applications require from 3 to 8 rows of coil, and face velocities from 2.0 m/s to 3.0 m/s (400 to
+      600 FPM) are recommended. Moisture carryover tends to become a problem when face velocities in excess
+      of 3.0 m/s are used, unless dry cooling occurs or special arrangements are made to capture the moisture
+      before it is carried into the ductwork. This can be achieved by installing an eliminator section on the leaving
+      air side of the coil.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 27 • Chapter 129 • Coil Types                                                                                 421
+
+
+
+  O BJECTIVE 3
+    Describe the detailed construction and operational principles of steam coils.
+
+
+
+Figure 7 shows two popular types of steam coils. These are available with 1 or 2 rows and a staggered tube
+pattern. To ensure eﬃcient heat transfer, steam coils must be designed to constantly eliminate condensate,
+air and noncondensable gases (e.g. CO2) in order to provide uniform steam distribution to the individual
+tubes.
+
+Figure 7          Steam Heating Coils (Spiral Fins)
+
+
+
+
+               (Courtesy of Aerofin Corp.)
+
+These are three of the methods used to ensure uniform steam distribution:
+     • Installation of individual orifices into the supply end of each tube, as in Figure 8 (a)
+     • Installation of distributing plates within the steam header, shown in Figure 8 (b)
+     • A tube within a tube arrangement which features a 13 mm or 16 mm diameter (1/2 or 5/8 in. diam-
+        eter) inner tube, with perforations along its length, inserted into a larger tube, usually 25 mm (1 in.)
+        O.D., as shown in Figure 8 (c)
+The coils described in item 3 above are referred to as “steam distributing” coils. At one time they were also
+referred to as “non-freeze coils”, which was a misnomer. This term is no longer used because such coils are
+not immune to freeze-up problems if they are incorrectly selected and applied.
+Figure 8          Methods to Ensure Steam Distribution in Coils
+
+
+
+
+           (Courtesy of Trane, a Division of American Standard)
+
+
+                                             Fourth Class • Part B2
+                                                                              Unit 27 • Chapter 129 • Coil Types
+422
+
+      Figure 9 (a) shows a cutaway view of a steam distributing coil assembly with supply and return connections
+      on opposite ends.
+      Figure 9 (b) shows a cutaway of a similar coil with both the supply and return connections at the same end.
+      An added advantage of this arrangement is the incoming steam is used to heat the condensate flowing to
+      the return header.
+      Figure 9         Cutaway Views of Steam Distributing Coils
+
+
+
+
+                           (Courtesy of Trane, a Division of American Standard)
+
+      The idea behind the steam distributing type coil is to distribute the steam evenly over the entire coil. Such
+      coils are used where the steam must be throttled in order to obtain better control, where uniform air tem-
+      peratures are required over the entire length of the coil or where freezing air temperatures are frequently
+      encountered over the coil.
+      In other types of coils lacking this steam distributing feature, the uneven flow of condensate in the tubes
+      results in uneven air temperatures across the face of the coil, which may present quite a problem at low load
+      conditions.
+
+
+
+
+                                                Fourth Class • Part B2
+

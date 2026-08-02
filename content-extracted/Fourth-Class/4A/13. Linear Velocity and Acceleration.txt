@@ -1,0 +1,786 @@
+                                                                           4th Class • Part A1
+
+                                                          CHAPTER 13
+
+
+                      Linear Velocity & Acceleration
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Define speed, velocity, distance, displacement, and acceleration and solve simple linear
+    problems involving velocity, time, and distance.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Solve distance, displacement, speed and velocity problems.
+
+    2. Draw graphs of velocity as a function of time.
+
+    3. Define acceleration and state its units.
+
+    4. Use the mathematical formula relating acceleration, velocity, distance and time to
+       solve problems.
+
+
+
+
+                                                                                                 169
+                                                           Unit 2 • Chapter 13 • Linear Velocity & Acceleration
+170
+
+
+      INTRODUCTION
+      There are two main areas of study involving motion. They are motion in a straight line (called linear motion)
+      and motion in a circular path. This chapter will concentrate on linear motion only.
+      Acceleration, an important consideration when dealing with forces, is the relationship between change in
+      velocity and time and is a result of some force.
+      When dealing with velocity and acceleration, it is important to distinguish between scalar and vector quanti-
+      ties and to fully understand Newton’s laws of motion.
+      A scalar quantity is defined as a quantity that has magnitude only, while a vector quantity has magnitude
+      and direction.
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 2 • Chapter 13 • Linear Velocity & Acceleration                                                             171
+
+
+
+  O BJECTIVE 1
+    Solve distance, displacement, speed and velocity problems.
+
+
+
+
+DISTANCE              DISPLACEMENT
+Distance is a quantity that has magnitude only; for example, 100 km only refers to the length of the path over
+which a body travels. Therefore, it is a scalar quantity.
+Displacement refers to change in the position of a body, relative to some reference point. Displacement has
+magnitude and direction, therefore, it is a vector quantity.
+
+Example 1:
+A body moves along a path from point A to point D as shown in Figure 1.
+    a) What distance does the body travel?
+    b) What is the displacement of the body when it moves to B from A?
+    c) What is the displacement of the body when it moves to D from A?
+
+Figure 1          Body
+
+
+
+
+Solution:
+
+    a) Total distance traveled from A to D:
+                 4 m + 3 m + 4 m = 11 m (Ans.)
+    b) Displacement of B from A:
+                 4 m to the right of A, or due east (Ans.)
+    c) Displacement of D from A:
+                 3 m above A, or due north (Ans.)
+
+
+Note:   that the distance traveled does not always equal the displacement.
+
+
+
+
+                                          Fourth Class • Part A1
+                                                             Unit 2 • Chapter 13 • Linear Velocity & Acceleration
+172
+
+
+      SPEED             VELOCITY
+      Speed is the rate at which a body moves or it is the distance moved in a given time. It is a scalar quantity
+      as it is independent of direction and the magnitude component of the velocity. The units of speed may be
+      measured in metres per second, kilometres per hour, etc.
+      During a journey, it is very unlikely that speed will be a constant value. The journey may be interrupted by
+      stops or the speed may increase or decrease at various times. Thus, it is usual to calculate the average speed
+      in most cases.
+                                 Distance traveled
+               Average speed = _______________
+                                  Total time taken
+      Example 2:
+      A vehicle travels a total distance of 300 km. The journey involves a total driving time of 6 hours and various
+      stops taking up 2 hours. What is the average journey speed?
+
+      Solution:
+                         Journey time = 6 hours + 2 hours
+                                       = 8 hours
+                  Average journey time = 300 km
+                                         _______
+                                          8 hrs
+                                       = 37.5 km/h (Ans.)
+      No direction, starting point or destination was given in this problem so it would not be possible to represent
+      this journey graphically (by vectors). The term average speed is used to indicate that a scalar quantity is be-
+      ing dealt with.
+      Velocity refers to the speed of an object in a given direction, and is therefore a vector quantity, having mag-
+      nitude (speed) and direction. Velocity can be represented by a line drawn to scale.
+              Velocity = Speed + Direction
+      An advantage of vector quantities is that they can be drawn to scale, (in a diagram) and added or subtracted
+      graphically. Vector quantities contain more information than scalar quantities.
+      When considering velocities, it is normal to account for variations which may occur by considering average
+      velocity.
+                                   Displacement
+                Average velocity = ____________
+                                       Time
+
+      This formula can be rearranged as:
+                    Displacement = Average velocity x Time
+      The units of velocity are the same as the units of speed (m/s, km/h).
+      Note:   When there is no change in the direction of a body in motion, then displacement and distance will
+              be the same; average speed and average velocity will also be the same.
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 2 • Chapter 13 • Linear Velocity & Acceleration                                                 173
+
+Example 3:
+A body moves along the path shown in Figure 2 from Point A to Point B in a time of 10s. Determine:
+    a) the average speed
+    b) the average velocity
+
+Figure 2            Path of body
+
+
+
+
+Solution:
+                Distance traveled = 10 m + 8 m + 13 m
+                                   = 31 m
+            Displacement of B to A = 20 m due north
+
+
+    a) Average speed = Distance traveled
+                       _______________
+                             Time
+                     = 31 m/10 s
+                         = 3.1 m/s (Ans.)
+
+                          Displacement
+    b) Average velocity = ____________
+                              Time
+
+
+        Average velocity = 20 m
+                           _____
+                            10 s
+        Average velocity = 2 m/s north (Ans.)
+
+
+Example 4:
+A vehicle travels 60 km due east in a time of 45 minutes. What is its average velocity in km/h?
+
+Solution:
+               Displacement = 60 km east
+                      Time = 45 minutes
+                            = 45  min
+                              ________
+                              60 min/h
+                            = 0.75 h
+                              Displacement
+           Average velocity = ____________
+                                  Time
+In this case, displacement = distance (since no change in direction)
+           Average velocity = 60 km
+                              ______
+                              0.75 h
+                            = 80 km/h east (Ans.)
+
+
+
+
+                                            Fourth Class • Part A1
+                                                             Unit 2 • Chapter 13 • Linear Velocity & Acceleration
+174
+
+      Example 5:
+      A coal train travels 127 km from city A to city B which is 100 km due north of city A. If the average velocity of
+      the train is 90 km/h north, how long will it take to make the journey?
+
+      Solution:
+                                 Displacement
+              Average velocity = ____________
+                                     Time
+                                  Displacement
+                          Time = ______________
+                                 Average velocity
+
+                                = 100 km north
+                                 _____________
+                                  90 km/h north
+
+                                = 100 h
+                                  _____
+                                   90
+
+                                = 100 h x 60____
+                                  _____     min
+                                   90        h
+
+                                = 66.67 min (Ans.)
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 2 • Chapter 13 • Linear Velocity & Acceleration                                                                       175
+
+
+
+  O BJECTIVE 2
+    Draw graphs of velocity as a function of time.
+
+
+
+
+GRAPHICAL REPRESENTATION
+A velocity versus time graph can be plotted to represent the movement of a body as follows:
+Figure 3          Constant Velocity
+
+
+
+
+Area under graph = Velocity x time
+                  = Displacement
+The area under the line of a velocity-time graph represents displacement.
+Figure 4          Uniformly Increasing Velocity from Zero
+
+
+
+
+                   1 base x height
+Area under graph = __
+                   2
+                 = Average velocity x time
+                  = Displacement
+Again, the area under the velocity-time graph is equal to the displacement.
+Note:   Not withstanding the technical definitions and distinction between speed and velocity, it is often
+        common practice to use the term, “velocity” interchangeably with the term, “speed”. Where motion
+        occurs in a straight line and where consideration of direction is not important, that is, it does not
+        aﬀect the results of a calculation, the term velocity may be used in place of speed. However, if direc-
+        tion is important, then the velocity will, or should, include a direction (e.g. 50 m/sec, 45° north of
+        east) and the student must take the direction into account.
+        Also, if direction is a straight line, then the velocity-time graph could be called a speed-time graph. The area
+        under the graph would then represent distance traveled. Remember that for linear travel (straight line)
+        distance equals displacement.
+
+
+
+                                             Fourth Class • Part A1
+                                                              Unit 2 • Chapter 13 • Linear Velocity & Acceleration
+176
+
+      Example 6:
+      A train starts oﬀ from rest and reaches a velocity of 120 km/h in 10 minutes. If the velocity increased uni-
+      formly, how far will the train travel in the first 10 minutes? Check your calculation using a velocity-time
+      graph.
+
+      Solution:
+      Since the acceleration was uniform:
+                                  Initial velocity + final velocity
+               Average velocity = ________________________
+                                                  2
+
+                                   0 + 120 km/h
+                                 = ___________
+                                         2
+                                 = 60 km/h
+
+
+                       Time taken = 10 min
+                                  = 10  min
+                                    ________
+                                    60 min/h
+
+                                    10 h
+                                  = ___
+                                    60
+                                     Displacement
+                  Average velocity = ____________
+                                          Time
+                    Displacement = Average velocity x Time
+                                   = 60 km/h x 10
+                                               ___ h
+                                               60
+                                   = 600
+                                     ____ km
+                                      60
+                                   = 10 km (Ans.)
+
+
+      Drawing a velocity-time graph (Figure 5)
+               Area of graph = Displacement
+                               1 base x height
+               Area of graph = __
+                               2
+
+                                __ x 10
+                               =1    ___ h x 120 km/h
+                                2 60
+
+                                 1200 km
+                               = _____
+                                  120
+                               = 10 km (Ans.)
+      Note:    When drawing the graph, velocity and time plotted on the time scale must be the same: km/h and
+               hours, m/s and seconds.
+
+
+
+
+                                                  Fourth Class • Part A1
+Unit 2 • Chapter 13 • Linear Velocity & Acceleration                                                              177
+
+
+ Figure 5            Velocity-Time Graph
+
+
+
+
+Mathematical Formula for Linear Velocity
+A formula can be derived for bodies moving with uniform linear velocity as follows:
+Let:    Initial velocity = u (m/s)
+            Final velocity = v (m/s)
+                    Time = t (s)
+        Displacement = s (m)
+From previous work:
+        Displacement = Average velocity x Time
+      Average velocity = u +v
+                         _____
+                           2
+Therefore:
+                     s= u  +vxt
+                         _____
+                           2
+Example 7:
+A vehicle starts from rest and reaches a velocity of 60 km/h in 20 seconds. If it increases velocity uniformly,
+how far will it travel in the first 20 seconds?
+
+Solution:
+             Initial velocity, u = 0
+              Final velocity, v = 60 km/h
+                       Time, t = 20 s
+                                 60k m/h x 1000 m/km
+                      60 km/h =___________________
+                                  60 s/min x 60 min/h
+                               = 60 000 ms
+                                 ______
+                                  3600
+                                = 16.67 ms
+
+                             s = u  +vxt
+                                  _____
+                                    2
+                                 0 m/s + 16.67 m/s
+                               = _______________ x 20 s
+                                         2
+                                 16.67 m/s
+                                 _________
+                               =           x 20 s
+                                      2
+                               = 8.335 m/s x 20 s
+        Distance traveled = 166.7 m (Ans.)
+
+
+
+
+                                             Fourth Class • Part A1
+                                                         Unit 2 • Chapter 13 • Linear Velocity & Acceleration
+178
+
+      Example 8:
+      A vehicle traveling at 100 km/h decelerates uniformly to 60 km/h in 10 seconds. How far will the vehicle
+      travel in this time?
+
+      Solution:
+                             u = 100 km/h
+                                 100 km/h x 1000 m/km
+                               = ____________________
+                                   60 s/min x 60 min/h
+                               = 100 000 m/s
+                                 _______
+                                  3600
+                               = 27.78 m/s
+
+
+                             v = 60 km/h
+                                 60 km/h x 1000 m/km
+                               = ___________________
+                                  60 s/min x 60 min/h
+
+                               = 60 000 m/s
+                                 ______
+                                  3600
+                               = 16.67 m/s
+
+
+                              t = 10 s
+
+
+                             s=u +vxt
+                               _____
+                                 2
+
+                                  27.78 m/s x 16.67 m/s
+                               = ___________________ x10 s
+                                            2
+                                 44.45 m/s
+                                 _________
+                               =           x 10 s
+                                     2
+                               = 22.225 m/s x 10 s
+                               = 222.25 m (Ans.)
+
+
+
+
+                                              Fourth Class • Part A1
+Unit 2 • Chapter 13 • Linear Velocity & Acceleration                                                               179
+
+
+
+  O BJECTIVE 3
+    Define acceleration and state its units.
+
+
+
+
+ACCELERATION
+Acceleration may be defined as the rate of change of velocity or the change in velocity per unit time.
+                         Change in velocity
+        Acceleration = __________________
+                       Time taken to change
+                         m/s
+                       = ____
+                          s
+                       = m/s² (metres per second per second)
+A body is said to be accelerating if its velocity is changing with time. The change can be in speed (magnitude),
+direction or both.
+An increase in speed is usually considered positive acceleration while a decrease in speed is negative accel-
+eration or deceleration.
+
+Example 9:
+A car traveling at 20 km/h increases its velocity uniformly to 60 km/h in 10 seconds. What is the accelera-
+tion?
+
+Solution:
+             Change in velocity = 60 km/h - 20 km/h
+                                = 40 km/h
+
+                                40 km/h x 1000 m/km
+                      40 km/h = ___________________
+                                 60 s/min x 60 min/h
+
+                                = 40 000 m/s
+                                  ______
+                                   3600
+
+                                = 11.1 m/s
+
+                                Change in velocity
+                 Acceleration = _______________
+                                      Time
+                                  11.1 m/s
+                                = ________
+                                    10 s
+
+                                = 1.11 m/s² (Ans.)
+
+
+
+
+                                             Fourth Class • Part A1
+                                                            Unit 2 • Chapter 13 • Linear Velocity & Acceleration
+180
+
+
+      Mathematical Formula for Linear Acceleration
+              Initial velocity = u (m/s)
+                  Final velocity = v (m/s)
+                          Time = t (s)
+                  Acceleration = a (m/s²)
+                                  Change in velocity
+                  Acceleration = _______________
+                                         Time
+                             a=v-____
+                                   t
+                                     u
+
+
+      Using this formula to solve the problem in Example 9:
+              Change in velocity = v - u
+                                     = 60 km/h - 20 km/h
+                                     = 40 km/h
+                                    = 11.1 m/s
+                                   a=v-
+                                      ____
+                                        t
+                                          u
+
+                                      1.11 m/s
+                                    = ________
+                                         10 s
+                                     = 1.11 m/s2 (Ans.)
+      A more familiar form for the equation, a = v -
+                                                 ____u
+                                                   t , is found by transposing:
+                  axt=v-u
+              at + u = v
+      and             v = u + at
+
+
+
+      Example 10:
+      A car traveling at 60 km/h is brought to rest over a distance of 100 m. What is the acceleration?
+
+      Solution:
+              u = 60 km/h
+                  60 km/h x 1000 m/km
+                = ___________________
+                   60 s/min x 60 min/h
+
+                   = 60 000 m/s
+                     ______
+                      3600
+
+                   = 16.67 m/s
+              v = 0 m/s
+
+              s=v- uxt
+                ____
+                 2
+                 0 m/s - 16.67 m/s
+         100 m = _______________ x t
+                          2
+
+
+
+
+                                                   Fourth Class • Part A1
+Unit 2 • Chapter 13 • Linear Velocity & Acceleration                           181
+
+
+Transpose and find time, t:
+
+                0 m/s - 16.67 m/s
+        100 m = _______________ x t
+                         2
+
+              t = 100  mx2
+                 _________
+                  -16.67 m/s
+                = -12 s
+The negative value of “t” indicates that the accelerations is also negative.
+Now using the acceleration equation:
+
+        a=v    -u
+            ____
+             t
+            0 m/s - 16.67 m/s
+        a = _______________
+                   12 s
+            -16.67  m/s
+        a = _________
+                12 s
+        a = -1.39 m/s2 (Ans.)
+The minus sign indicates deceleration or a decrease in magnitude.
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                 Unit 2 • Chapter 13 • Linear Velocity & Acceleration
+182
+
+
+
+        O BJECTIVE 4
+          Use the mathematical formula relating acceleration, velocity, distance and time to
+          solve problems.
+
+
+
+      OTHER MATHEMATICAL FORMULAE
+      Various formulae for velocity and uniform acceleration calculations can be derived from the two basic for-
+      mulae:
+              s=u   +vxt
+                  _____
+                    2
+              v = u + at
+      These formulae can be used to simplify many calculations.
+
+      Derived Formulae
+                   u+vxt
+               s = _____
+                     2
+
+                     2s
+               t = _____
+                    u+v
+      Substituting this value for t in the formula v = u + at:
+                           v = u + a x u2 s
+                                       _____
+                                         +v
+
+                              = u + u2 as
+                                    _____
+                                       +v
+
+                        v - u = u2 as
+                                _____
+                                   +v
+              (v - u) (v + u) = 2 as
+                      v2 - u2 = 2 as
+
+                           v2 = u2 + 2 as
+
+      Formula for Distance
+               v = u + at         Equation (1)
+               s=u   +vxt
+                   _____          Equation (2)
+                     2
+
+      Substituting u + at for v in Equation (2):
+                  u+vxt
+              s = _____
+                    2
+
+                =u+u  + at x t
+                 ________
+                    2
+
+               s=2u + at x t
+                 _______
+                    2
+
+                       1 at} t
+                = {u + __
+                       2
+                       1 at2
+                = ut + __
+                       2
+
+
+
+
+                                                   Fourth Class • Part A1
+Unit 2 • Chapter 13 • Linear Velocity & Acceleration                               183
+
+
+Summary of Formulae for Uniform Linear Motion
+        s=u   +vxt
+            _____
+              2
+        v = u + at
+        v2 = u2 + 2 as
+                  1 at2
+         s = ut + __
+                  2
+
+
+Example 11:
+An object is dropped from a height of 30 m. What will its velocity be on impact?
+
+Solution:
+                          v2 = u2 + 2 as
+
+
+                           a = Acceleration due to gravity
+                             = 9.81 m/s2
+
+
+                           u = Initial velocity
+                             = 0 m/s
+
+
+                           s = Distance traveled
+                             = 30 m
+
+
+                          v2 = u2 + 2 as
+                             = 0 + 2 x 9.81 m/s2 x 30 m
+                             = 588.6 m2/s2
+                                    _________
+                           v = 21√ 588.6 m2s2
+       Velocity on impact = 24.26 m/s (Ans.)
+
+
+
+
+                                              Fourth Class • Part A1
+                                                             Unit 2 • Chapter 13 • Linear Velocity & Acceleration
+184
+
+      Example 12:
+      A car has an initial speed of 20 km/h; and in 1 minute and 30 seconds, it accelerates to 100 km/h. What is the
+      distance traveled during the acceleration period?
+
+      Solution:
+              s=u  +vxt
+                 _____
+                   2
+              u = 20 km/h
+
+                     20 km/h x 1000 m/km
+                   = ___________________ m/s
+                       60 s/min x 60 m/h
+                   = 20 000 m/s
+                     ______
+                      3600
+                   = 5.56 m/s
+              v = 100 km/h
+                     100 km/h x 1000 m/km
+                   = ____________________m/s
+                      60 s/min x 60 min/h
+
+                   = 100 000 m/s
+                     _______
+                      3600
+                   = 27.78 m/s
+                  t = 1 minute, 30 seconds
+                   = 90 s
+                  s=u  +vxt
+                     _____
+                       2
+                     5.56 m/s + 27.78 m/s
+                   = __________________ x 90 s
+                               2
+                     33.34 m/s
+                     _________
+                   =            x 90 s
+                         2
+                   = 16.67 m/s x 90 s
+
+                   = 1500.3 m
+      Distance traveled = 1500.3 m (Ans.)
+      Alternatively:
+              v = u + at
+      Transposing the formula:
+              v = u + at
+              a=v-____
+                    t
+                      u
+
+                  27.78 m/s - 5.56 m/s
+                = _________________
+                              90 s
+                  22.22    m/s
+                = _________
+                     90 s
+                = 0.2469 m/s2
+              s = ut +2__1at2
+                = (5.56 m/s x 90) + ( 1
+                                     __ x 0.2469 m/s2 x 902 s2)
+                                      2
+                = (500.4 m) + (999.9 m)
+                   = 1500.3 mDistance traveled = 1500.3 m (Ans.)
+
+
+
+
+                                                 Fourth Class • Part A1
+

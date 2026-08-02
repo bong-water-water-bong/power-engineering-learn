@@ -1,0 +1,1141 @@
+Part B1                               CHAPTER 13
+
+                                           Pump Head
+                                          Calculations
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Explain the relationship between the height of a liquid, the density of the liquid
+          and the pressure exerted at the bottom of the liquid. Perform simple
+          calculations involving this relationship.
+
+       2. Define equivalent head and calculate equivalent heads for water and other
+          liquids.
+
+       3. Define static suction head, static suction lift, static discharge head, total static
+          head, pressure head, and calculate each of these for a given pump
+          arrangement.
+
+       4. Define and calculate friction head and velocity head.
+
+       5. Define dynamic suction head, dynamic suction lift, dynamic discharge head,
+          total dynamic head, and calculate each of these for a given pump
+          arrangement.
+
+       6. Explain vapour pressure, cavitation, and net positive suction head. Calculate
+          the required suction pressure for a water pump, given the manufacturers
+          required NPSH.
+
+
+
+
+                                                                              459
+                                                            Chapter 13 • Pump Head Calculations       461
+
+
+
+
+ OBJECTIVE 1
+ Explain the relationship between the height of a liquid, the density of
+ the liquid and the pressure exerted at the bottom of the liquid.
+ Perform simple calculations involving this relationship.
+
+
+
+
+PRESSURE DUE TO LIQUID HEIGHT
+
+
+When a liquid exists at a certain level in a container, the liquid creates a
+downward force, due to its mass, on the bottom of the container. Because this
+force is distributed evenly over the base, a pressure results and is given by:
+
+                                Force
+                Pressure =
+                                Area
+
+The amount of force at the base, and hence the amount of pressure, is
+dependent on the height of the liquid level above the base. If the height
+increases, then the pressure also increases.
+
+In Fig. 1, a square tank is filled to a level, ‘h’ metres, with liquid. The area of the
+tank is ‘A’ square metres and a pressure gauge is connected to measure the
+pressure, ‘P’, in kilopascals (kPa), at the base of the tank.
+
+                                                                                           FIGURE 1
+                                                                                           Liquid Head and
+                                                                                           Pressure in a Tank
+
+
+
+
+Using the formula, Pressure (P) = Force (F)/Area (A), we can determine the
+pressure at the base of the tank, in relation to the height of liquid, as follows:
+462   B1 •Third Class • SI Units
+
+
+
+               Force due to gravity acting on the liquid equals the mass times the acceleration
+               due to gravity:
+
+                                   Force = mass × acceleration
+               or                      F = mg
+
+               by substitution, then:
+
+                                                  mg
+                               Pressure =
+                                                  A
+
+               The mass of the liquid can be found from its known density, where the density is
+               the mass per unit volume, or
+
+                                                   mass (m)
+                            Density (ρ) =
+                                                  volume (V)
+
+               therefore,
+                               mass (m) = volume (V) × density (ρ)
+
+               Substituting this for mass in the pressure formula gives:
+
+                                                  Aρg
+                            Pressure (P) =
+                                                   A
+
+                            But, volume = area × height, or V = Ah
+
+                                                  Ahρg
+               so:                      P =
+                                                   A
+
+               which simplifies to: P = h ρ g
+
+               The pressure at the bottom of the liquid is therefore equal to the height of the
+               liquid, times the density of the liquid, times acceleration due to gravity.
+
+
+               The units of measurement for these factors are as follows:
+
+                            Pressure (P)      -     N/m2 or Pa
+                             Height (h)       -     m
+                            Density (ρ)       -    kg/m3
+                             Gravity (g)      -     9.81 m/s2 or 9.81 N/kg (see note that follows)
+                                                        Chapter 13 • Pump Head Calculations   463
+
+
+Example 1:
+An open, cylindrical tank contains a liquid to a height of 7.5 metres. If the
+density of the liquid is 4.5 x 103 kg/m3, what is the pressure exerted by the liquid
+at the bottom of the tank?
+Solution:
+                      P = hρg
+                         = 7.5 m × 4.5 × 103 kg/m3 × 9.81 N/kg
+                         = 331 100 N/m2 = 331 100 Pa
+                         = 331.1 kPa (Ans.)
+Example 2:
+A pressure gauge is located in the side of a tank at 2 m up from the bottom,
+which is the minimum tank level to ensure suction to the pumps. If the gauge
+reads 260 kPa and the level in the tank is 8 m, what is the density of the liquid in
+the tank?
+Solution:
+                      P = hρg
+or:
+                             P
+                      ρ =
+                             hg
+
+                                260 × 10 3 N/m 2
+                         =
+                             (8 − 2)m × 9.81 N/kg
+
+                         = 4.417 × 103 kg/m3 (Ans.)
+
+
+Self Test Problem
+1.     A process solution has a density of 3.4 × 103 kg/m3 and is held in a
+       rubber-lined tank that is 9 metres high. If the tank is exactly Τ full, what
+       reading, in kPa, would the operator see on a level-indicating pressure
+       gauge, located at the base of the tank?
+                                                                   (Ans. 200 kPa)
+464   B1 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 2
+               Define ‘equivalent head’ and calculate equivalent heads for water
+               and other liquids.
+
+
+
+
+               EQUIVALENT HEAD
+
+
+               In the previous discussion we used the word ‘height’ to refer to the level of the
+               liquid. In practice, however, particularly when dealing with pumps, it is common
+               to refer to this liquid height as the head of the liquid.
+
+               In Fig. 1, the pressure, P, at the bottom of the tank is a result of the height, or
+               head, of the liquid surface above the location of the pressure gauge. While the
+               pressure gauge will normally indicate a pressure, in kPa, it would be possible, and
+               quite correct, to convert this pressure to an equivalent head measurement. The
+               equivalent head is the height of liquid that produced the indicated pressure. In a
+               simple system this can be found by rearranging the formula, P = h ρ g, as
+               follows:
+
+                                               pressure
+                              Head (h) =
+                                            density × gravity
+               or:
+                                            P
+                                     h =
+                                            ρg
+
+               Yes, this is the same equation we established in Objective 1, but here we are
+               simply changing the terminology to indicate head pressure.
+
+               Equivalent Head for Water
+
+               The density of water at 4°C is 1000 kg/m3. Therefore, a column of water 1 m.
+               high, at this temperature, would exert a pressure of:
+
+                                     P = hρg
+
+                                        = 1 m × 1000 kg/m3 × 9.81 N/kg
+
+                                        = 9810 Pa = 9.81 kPa
+                                                           Chapter 13 • Pump Head Calculations   465
+
+
+It follows that, since 9.81 kPa is equal to 1 m. of head
+
+                  1 kPa = 1/9.81 m = 0.102 m of head
+
+That is, the equivalent head of 1 kPa pressure, for water at 4°C, is 0.102 metres.
+
+Note: When considering water at any temperature other than 4°C, it is
+      necessary to realize that the density of the water will not be exactly 1000
+      kg/m3. The correct density may be found using the value of specific
+      volume, vf, listed in Table II of the Steam Tables, and the formula:
+
+                              1.0            1000
+                      ρ =         gm/cm 2 or      kg/m 3
+                              vf              vf
+
+For example, if the water temperature is 80 oC, the density will be:
+
+                              1000 kg/m 3
+                      ρ =                 971.7 kg/m3
+                                1.0291
+
+Example 3:
+
+What height of water is necessary to exert a pressure of 1 kPa at a temperature of
+150°C? (Use Steam Tables to find vf).
+
+Solution:
+                      P = h ρg
+                              P
+or:                   h =
+                              ρg
+
+we know:              P = 1 kPa or 1000 Pa = 1000 N/m2
+
+                       g = 9.81 N/kg
+                                   1.0
+and:                  ρ =
+                              v f at 150oC
+
+                                   1.0
+                          =
+                              1.0905 cm 3/g
+
+                          = 0.917 g/cm3 or 917 kg/m3
+
+                                   1000 N/m 2
+therefore:            h =
+                              917 kg/m 3 × 9.81 N/kg
+
+                          = 0.1112 m (Ans.)
+466   B1 •Third Class • SI Units
+
+
+
+               Example 4:
+
+               The pressure at the discharge of a water pump is 150 kPa and the temperature of
+               the water is 80°C. Find the equivalent head in metres.
+
+               Solution:
+                                            P
+                                     h =
+                                            ρg
+
+                                     P = 150 kPa or 150 000 Pa
+
+                                     g = 9.81 N/kg
+
+                                                   1.0
+                                    ρ =
+                                            1.0291× 10 −3 m 3/kg
+
+                                                     3
+                                        = 972 kg/m
+
+                                             150 000
+               therefore:            h =
+                                            972 × 9.81
+
+                                        = 15.73 m (Ans.)
+
+               Equivalent Head for Liquids Other Than Water
+
+               If the liquid is anything other than water, then the liquid’s relative density must
+               be known in order to determine heads and pressures. Remember that the
+               relative density of a substance is the density of the substance divided by the
+               density of water, or:
+
+                                            density (kg/m 3 )
+                       Relative density =
+                                              1000 kg/m 3
+               therefore:
+                            Density (ρ) = Relative density × 1000 kg/m3
+
+               Example 5:
+
+               If a column of mercury has an equivalent head of 50 cm., calculate the pressure
+               produced at the bottom of the column. Relative density of mercury is 13.6.
+                                                         Chapter 13 • Pump Head Calculations   467
+
+
+Solution:
+
+                      P = hρg
+
+where:                h = 0.5 m
+                      g = 9.81 N/kg
+                      ρ = 13.6 × 1000 kg/m3
+
+                   ∴ P = 0.5 m × 13 600 kg/m3 × 9.81 N/kg
+
+                          = 66 708 Pa or 66.7 kPa (Ans.)
+
+Note: It is interesting to realize that the pressures exerted by equal heights of
+      different liquids differ by a factor of their densities. The greater the
+      relative density of the liquid, then the greater will be the pressure exerted
+      by the column. For example, if the column of mercury in Example 5
+      were replaced with water, the pressure would be:
+
+         P = h ρ g = 0.5 × 1000 × 9.81 = 4905 Pa or 4.905 kPa
+
+Notice that the pressure due to the mercury is equal to 13.6 times the pressure
+due to the equal height of water.
+
+Example 6:
+
+Two open tanks are filled to the same level, but with different liquids. In tank A
+the liquid has a relative density of 4.32 and the pressure at the base of the tank is
+58 kPa. What is the pressure at the base of tank B if the liquid in it has a relative
+density of 1.45?
+
+Solution:
+
+                             relative density of B
+     Pressure at tank B =                          × pressure at tank A
+                             relative density of A
+
+                             1.45
+                      P =         × 58 kPa
+                             4.32
+
+                          = 19.47 kPa (Ans.)
+468   B1 •Third Class • SI Units
+
+
+
+
+               Self Test Problems
+               2.      Water in a treated water storage tank is at 90°C. If the pressure at the
+                       bottom of the tank is 42 kPa, what is the water level in the tank? (Given
+                       that vf at 90°C = 1.036)
+                                                                                    (Ans. 4.46 m)
+
+               3.      A raw water supply pump is sitting idle with its discharge valve open. The
+                       equivalent discharge head is known to be 35 metres and the water is at
+                       70°C. What pressure, in kPa, should be indicating on the pump discharge
+                       gauge? (Given vf at 70°C = 1.0228)
+                                                                                   (Ans. 336 kPa)
+
+               4.      A chemical in a storage tank has a relative density of 7.60. What is the
+                       equivalent head at the outlet of the tank where a pressure gauge reads
+                       250 kPa?
+                                                                                   (Ans 3.35 m)
+
+               5.      Two tanks sit side by, with equal levels in the two tanks. However,
+                       pressure gauges (assumed accurate) at the bottom of the tanks read
+                       differently. The gauge on tank A reads 120 kPa, while the gauge on tank
+                       B reads 210 kPa. Compare the densities of the liquids in the two tanks.
+
+                                     (Ans. Density of tank B = 1.7 times the density of tank A)
+                                                        Chapter 13 • Pump Head Calculations   469
+
+
+
+
+ OBJECTIVE 3
+Define static suction head, static suction lift, static discharge head,
+total static head, and pressure head, and calculate each of these for
+a given pump arrangement.
+
+
+
+
+INTRODUCTION TO PUMP HEAD
+
+
+In general, a pump is designed to move a liquid through a certain maximum
+head. That is, the size, speed and design of the pump are chosen so it is capable
+of pumping the liquid through an equivalent height of the liquid. This total
+height (or head) of liquid becomes a measure of the pump’s ability to move the
+liquid.
+
+For example, if two pumps in a system are taking a liquid from the same suction
+source, but one pump is delivering the liquid to a height of 50 feet and the other
+to a height of only 30 feet, then the pump discharging to 50 feet must be
+designed for a greater head.
+
+There are many factors that determine the equivalent head through which a
+pump must deliver a liquid and for which the pump must be designed. These
+factors include liquid levels, vessel pressures, pipe friction, and liquid velocity.
+
+
+STATIC HEADS
+
+The word “static” suggests zero motion. In a pumping system, the pump is
+required to move a liquid from a source location, on the suction side of the
+pump, to a destination location, on the discharge side of the pump. In most
+cases, both the source and the destination contain a level of liquid in some
+reservoir, or vessel. The levels of the liquid in the suction and discharge sides of
+the pump create respective head pressures that are equivalent to the height of the
+liquid above the pump. Since these heads exist, even if the pump is not in
+operation, they are referred to as static heads.
+
+Fig. 2 shows the two most common arrangements of a pump in relation to the
+suction and discharge reservoirs. In both cases we will assume that the reservoirs
+are open-top tanks, exposed only to atmospheric pressure.
+
+Explanations of static head terms follow the figure.
+      470     B1 •Third Class • SI Units
+
+
+
+FIGURE 2
+Pump Static Head
+Arrangements
+
+
+
+
+                       STATIC SUCTION HEAD
+
+
+                       In Fig. 2(a), the pump is located below the suction source and the height of the
+                       liquid creates a positive head on the suction side of the pump. This head is
+                       termed the static suction head. It is defined as the vertical distance, in metres,
+                       from the centerline of the pump UP to the surface of the liquid in the suction
+                       source above the pump. Static suction head assists the pump by forcing water
+                       down into the suction.
+
+
+                       STATIC SUCTION LIFT
+
+
+                       In Fig. 2(b), the pump is located above the suction source. In this case, the pump
+                       is required to “lift” the liquid from the source to the pump inlet before it can
+                       deliver the water into the discharge. The equivalent head required to lift the
+                       liquid is called the static suction lift. It is defined as the distance, in metres,
+                       from the centreline of the pump DOWN to the surface of the suction liquid
+                       below the pump.
+                                                        Chapter 13 • Pump Head Calculations       471
+
+
+
+STATIC DISCHARGE HEAD
+
+
+In both (a) and (b) of Fig. 2, the pump is discharging to a tank that is located
+above the pump. The pump is required to overcome the head created by the
+height of the liquid, in order to pump liquid up to the tank. This head is called
+the static discharge head. It is defined as the distance, in metres, from the
+centerline of the pump UP to the surface of the liquid in the discharge tank,
+located above the pump, or to the height of free discharge.
+
+Note: Sometimes the discharge may have a "down spout" and this will decrease
+      the Static Discharge Head due to syphon action.
+
+‘Free discharge’ refers to the open end of a pump discharge line. Fig. 3
+demonstrates this with a pump discharging into the side of a tank at a point that
+is above the liquid level in the tank. Here the static discharge head is the height,
+above the pump, at which the line enters the tank, since this is the height to
+which the liquid must be pumped.
+                                                                                       FIGURE 3
+                                                                                       Static Discharge Head
+                                                                                       Above Liquid Level
+
+
+
+
+TOTAL STATIC HEAD
+
+
+The total head effect of liquid levels on a pump is referred to as the total static
+head. By definition, the total static head is the distance, in metres, from the
+surface of the suction source to the surface of the discharge tank (or to the point
+of free discharge). Referring back to Fig. 2, one can see that:
+     472     B1 •Third Class • SI Units
+
+
+
+                          for a pump with suction lift:
+
+                              Total Static Head =         static discharge head + static suction lift
+
+                          and for a pump with suction head:
+
+                              Total Static Head =         static discharge head − static suction head
+
+                      Example 7:
+
+                      A pump sits in a sump and takes suction from an open tank, located 2 metres
+                      above it and having a water level of 3.5 metres. The pump discharges into the
+                      bottom of an open tank that is 8 metres above the pump. When the pump is
+                      shut down and its suction valve (located at the pump) is closed, the discharge
+                      pressure gauge indicates 130 kPa. Assuming the water is at 4°C, what is the level
+                      in the discharge tank and what is the total static head for the pump?
+
+                      Solution:
+
+SKETCH 7.0
+
+
+
+
+                              For water at 4°C, 1 kpa = 0.102 m of head
+
+                                    therefore: 130 kPa = 130 × 0.102 = 13.26 m
+
+                                     and the tank level = 13.26 m − 8 m = 5.26 m (Ans.)
+
+                                      Total static head = static discharge head - static suction head
+                                                            = 13.26 m − (2 + 3.5) m
+                                                            = 7.76 m (Ans.)
+                                                       Chapter 13 • Pump Head Calculations    473
+
+
+Example 8:
+
+A rotary pump draws oil from a waste collection sump and delivers it into a
+storage tank. The level in the sump is 2 m below the base of the storage tank and
+the level in the tank is 4.5 m. If the pump sits 1m above the tank base and
+discharges into the side of the tank at a height of 3 m, what is the total static
+head on the pump?
+
+Solution:
+                                                                                      SKETCH 8.0
+
+
+
+
+               Static suction lift = 2 m + 1 m = 3 m
+
+            Static discharge head = 4.5 m − 1 m = 3.5 m
+
+               Total static head   = 3 m + 3.5 m = 6.5 m (Ans.)
+
+
+
+PRESSURE HEAD
+
+
+So far we have considered suction and discharge reservoirs that are open to
+atmosphere. However, in many process situations a pump is required to take
+suction from one pressure vessel and transfer it to another. The pump must
+move a liquid against the internal pressure of the vessel into which it is
+discharging. This pressure creates an equivalent head on the discharge side of the
+pump. Also, if the suction source is pressurized, then this suction pressure
+creates an equivalent suction head on the pump.
+
+Pressure head is defined as the equivalent head, in metres of liquid, exerted on a
+pump by the internal pressure of a closed vessel into which the pump discharges
+or from which it takes suction.
+
+Fig. 4 shows a similar arrangement to Fig. 2, except that the suction and
+discharge vessels are pressurized.
+      474       B1 •Third Class • SI Units
+
+
+
+FIGURE 4 (a), (b)
+Pressure Heads on a
+Pump
+
+
+
+
+                         Notice in Fig. 4 that the static suction and discharge heads still exist, due to the
+                         levels of the liquids in the vessels. However, the total head on each side of the
+                         pump is increased by the addition of the internal pressure. In the case of suction
+                         lift in Fig. 4(b), the pressure in the suction vessel aids in the lift of the liquid. If
+                         the pressure head in the suction vessel is greater than the static suction lift, there
+                         will be a positive suction head on the pump.
+
+                         Example 9:
+
+                         A feedwater pump supplies water to a boiler, which is operating at 700 kPa. If
+                         the water enters the boiler at a height of 8 m above the pump and 30 cm below
+                         the boiler water level, what is the discharge head of the pump? Ignore the effects
+                         of water temperature.
+
+                         Solution:
+
+
+SKETCH 9.0
+                                                        Chapter 13 • Pump Head Calculations    475
+
+
+
+                            1 kPa = 0.102 m head
+
+      therefore:     pressure head = 700 × 0.102 = 71.4 m
+
+              static discharge head = 8 m + 0.30 m = 8.30 m
+
+      and: total discharge head = 71.4 m + 8.30 m = 79.7 m (Ans.)
+
+Example 10:
+
+Calculate the pressure differential across the pump in a pressurized water system
+if the liquid level in the suction vessel is 3 m below the pump and the vessel has a
+gas blanket of 45 kPa, the discharge pressure head is 150 m and the discharge
+level is 18.5 m above the pump.
+
+Solution:
+                                                                                       SKETCH 10.0
+
+
+
+
+             Suction pressure head = 45 × 0.102 m = 4.59 m
+
+               Total suction head = 4.59 − 3 m = 1.59 m
+
+       so:         suction pressure = 1.59/0.102 = 15.58 kPa
+
+              Total discharge head = 150 m + 18.5 m = 168.5 m
+
+               Discharge pressure = 158.5 × 9.81
+                                  = 1653 kPa
+
+              Pressure differential = 1653 − 15.58
+
+                                    = 1637.42 kPa (Ans.)
+476   B1 •Third Class • SI Units
+
+
+
+
+               Self Test Problems
+               6.      A pump is sitting at rest with its discharge valve open and the pressure
+                       gauge showing 210 kPa. The total static head of the pump in this
+                       situation is 11 m. If the pump takes suction from a transfer tank located
+                       4 m above it, what is the current level in the transfer tank? The liquid is
+                       water at 42°C.
+                                                                                    (Ans. 6.42 m)
+
+               7.      A pump sits in a pit at the bottom of a chemical sump, which has a level
+                       of 2.6 m. At rest, the pump discharge indicates a pressure of 30 kPa. The
+                       pump delivers to a storage tank located above it. If the relative density of
+                       the chemical is 1.73, find a) the static discharge head of the pump, and b)
+                       the total static head
+                                                                     (Ans. (a) 17.68 m, (b) 15.08 m)
+
+               8.      A deaerator has a pressure of 100 kPa and supplies feedwater to a boiler,
+                       which operates at 1200 kPa. If the standby feedwater pump is located 7m
+                       below the water level in the deaerator and 6 m below the water level in
+                       the boiler, what is the total head on the pump, ignoring water
+                       temperature?
+                                                                             (Ans. (a) 111.2 m)
+                                                        Chapter 13 • Pump Head Calculations      477
+
+
+
+
+OBJECTIVE 4
+Define and calculate friction head and velocity head.
+
+
+
+
+FRICTION HEAD
+
+
+When a liquid flows through a system it encounters resistance to flow due to
+physical contact with the surfaces of pipes, valves and fittings. This resistance is
+commonly referred to as friction. The frictional resistance causes a pressure
+drop in the liquid, in the direction of flow.
+
+The pump must overcome the pressure drop and, therefore, it creates an
+equivalent head on the pump. This friction head can be defined as the
+equivalent head, in metres of the liquid being pumped, due to the resistance to
+flow caused by pipes, valves and fittings.
+
+In general, the friction head will increase if the length of the piping (ie. the
+distance pumped) is increased, the diameter of the piping is reduced, flow
+velocity is increased, or more fittings or valves are added to the system.
+
+For design purposes, there are tables available that specify the friction losses for
+liquids in terms of the piping material and diameters. The loss is given in terms
+of head, or metres of liquid, per 25 metres of pipe length. For example, the
+following excerpt is from a table for water in a steel, schedule 40 system.
+
+
+             Diameter            Flow                 Friction loss                    TABLE 1
+               (mm)              (L/s)            (m water/25 m of pipe)
+                                                                                       Friction Losses in
+               50.8               25                       36.5                        Steel, Schedule 40 Pipe
+                                                                                       (Excerpt)
+              101.6               25                        1.22
+              101.6               75                       12.6
+              152.4               75                        1.54
+              203.2               75                        0.39
+      478       B1 •Third Class • SI Units
+
+
+
+                           Similarly, tables are available that indicate the resistance to flow for various pipe
+                           fittings. In this case the flow resistance is given in terms of the length of pipe of
+                           the same diameter that would offer the same resistance as the fitting. One can
+                           then use the piping table to convert the fitting resistance to head (in m. of the
+                           liquid).
+TABLE 2
+                                        Diameter      Standard        Tee           Open           Open
+Friction Losses In Steel                  (mm)         Elbow                     Globe Valve     Gate Valve
+Pipe Fittings (Excerpt)
+                                          50.8            1.68         3.35          17.4           0.37
+                                         101.6            3.35         6.7           33.5           0.7
+                                         152.4            4.88        10.1           48.8           1.07
+                                         203.2            6.4         13.1           67.0           1.37
+
+
+
+                           By adding up all the fittings and the length of pipe in a system and knowing the
+                           pipe diameter and flow rate, one can estimate the friction loss (or friction head).
+
+                           Example 11:
+
+                           Schedule 40, steel pipe, 50.8 mm diameter, is used to construct a piping system.
+                           The length of piping is 60 m and there are 4 standard elbows, 1 tee and 1 globe
+                           valve. If the flow is 25 L/s, what is the friction head of the system?
+
+                           Solution:
+
+                                       Equivalent resistance in elbows = 4 × 1.68 = 6.72 m of pipe
+                                             Equivalent resistance in tee = 1 × 3.35 = 3.35 m of pipe
+                                         Equivalent resistance of valve = 1 × 17.4 = 17.4 m of pipe
+                                                       Metres of piping = 60
+                                       Total equivalent metres of pipe = 87.47 m
+
+
+                                From Table 1, at 25 L/s, friction head = 36.5 m per 25 m of pipe
+                                           therefore: Friction head           = (87.47/25) × 36.5
+                                                                              = 127.7 m (Ans.)
+                                                         Chapter 13 • Pump Head Calculations   479
+
+
+
+VELOCITY HEAD
+
+
+A pump must impart motion to a liquid in order to transfer the liquid from one
+location to another. When a substance is in motion it contains energy, more
+specifically kinetic energy. Therefore, a pump must create this kinetic energy in a
+liquid. Remember that the kinetic energy of a mass is given by the formula:
+
+                    KE = ½ mv2
+
+              where: m = mass, in kg
+                     v = velocity, in m/s
+
+Also, if a substance is at a height it contains potential energy, which is given by
+the formula:
+
+                    PE = m g h
+
+              where: m = mass, in kg
+                     g = gravity or 9.81 m/s2
+                     h = height, in m
+
+In a pumping system, the kinetic energy of the liquid must equal the potential
+energy at the height of the liquid. That is:
+
+                    KE = PE
+
+              or: ½ mv2 = mgh
+
+                              v2
+and, solved for height: h =
+                              2g
+
+This formula defines the equivalent head, in metres, that a liquid exerts as a result
+of its velocity in a piping system. It is called the velocity head of a pump. In
+other words, the velocity head is the pressure (in m of liquid) required to give a
+liquid its motion through a system at a given velocity.
+
+Normally a pump has two velocity heads, one on the suction side and one on the
+discharge side. This is because the suction piping is usually larger in diameter, so
+that for a given flow the velocity is lower in the suction line than in the discharge
+line. The suction velocity head is required to move the liquid into the suction of
+the pump. The velocity head required on the discharge side is then only equal to
+the head required to increase the velocity to that of the discharge line.
+480   B1 •Third Class • SI Units
+
+
+
+               Example 12:
+
+               If a centrifugal pump is required to move 20 000 kg of water per hour at a
+               velocity of 12 m/s through a 4 cm diameter line, what velocity head must be
+               considered in the system design?
+
+               Solution:
+                                            v2
+                                     h =
+                                            2g
+
+                                              144
+                                        =
+                                            2 × 9.81
+
+                                        = 7.34 m (Ans.)
+
+               Example 13:
+
+               What is the velocity in the discharge of a centrifugal pump if the velocity head is
+               12 m?
+
+               Solution:
+                                            v2
+                                     h =
+                                            2g
+
+               therefore:            v2 = 2 g h
+
+                                      v =     2gh
+
+                                        =     2 × 9.81× 12
+
+                                        = 15.34 m/s (Ans.)
+
+
+               Self Test Problems
+               9.      A 152.4 mm diameter piping system is 50 m long and contains 3 elbows,
+                       2 gate valves, one globe valve, and 2 tees. If flow in the system is 75 L/s,
+                       calculate the friction head.
+                                                                                    (Ans. 11.37 m)
+
+               10.     A pump has a discharge velocity head of 12 m and a suction velocity
+                       head of 7.5 m. How does the suction velocity compare to the discharge
+                       velocity?
+                                      (Ans. discharge velocity is 1.26 times the suction velocity)
+                                                         Chapter 13 • Pump Head Calculations   481
+
+
+
+
+ OBJECTIVE 5
+Define dynamic suction head, dynamic suction lift, dynamic
+discharge head, total dynamic head, and calculate each of these for
+a given pump arrangement.
+
+
+
+DYNAMIC SUCTION HEAD
+
+
+“Dynamic” generally refers to a system in motion. All the pump terms so far
+discussed collectively play a role in the dynamics of a pump, when the pump is
+not in service. The following terms are specifically used to define a dynamic
+pumping system.
+When a pump is located below the suction source, the dynamic suction head is
+the numerical result, in metres, of all the equivalent heads acting on the suction
+side of the pump. Therefore:
+          Dynamic suction head = static suction head
+                                      PLUS suction pressure head
+                                      MINUS suction friction head
+                                      MINUS suction velocity head
+Notice that the static suction and pressure heads contribute to the dynamic
+suction head, while the suction friction and velocity heads reduce the dynamic
+suction head.
+
+
+DYNAMIC SUCTION LIFT
+
+When a pump is located above the suction source, the dynamic suction lift is the
+numerical result, in metres, of all the equivalent heads and lifts acting on the
+suction side of a pump.
+            Dynamic suction lift = static suction lift
+                                      PLUS suction friction head
+                                      PLUS suction velocity head
+                                      MINUS suction pressure head
+Notice that only the suction pressure head acts to reduce the dynamic suction
+lift.
+482   B1 •Third Class • SI Units
+
+
+
+
+               DYNAMIC DISCHARGE HEAD
+
+
+               The dynamic discharge head is the numerical sum, in metres, of all the equivalent
+               heads acting on the discharge side of the pump.
+                        Dynamic discharge head = static discharge head
+                                                        PLUS discharge pressure head
+                                                        PLUS discharge friction head
+                                                        PLUS discharge velocity heads
+
+
+               TOTAL HEAD (or Total Dynamic Head)
+
+
+               The total head on an operating pump (also called the total dynamic head) can be
+               calculated as follows.
+
+                   •    For a pump with suction head:
+                            Total head = dynamic discharge head - dynamic suction head
+
+                   •    For a pump with suction lift:
+                            Total head = dynamic discharge head + dynamic suction lift
+
+               Example 14:
+               A vacuum evaporator has an absolute pressure of 25 kPa. The level in the
+               evaporator is 10 m above the centerline of the pump. The pump discharges into
+               a storage tank, located 20 m above the pump. This tank has a level of 6 m and a
+               pressure blanket of 100 kPa (gage). Liquid velocities are 3 m/s in the suction
+               piping and 4 m/s in the discharge line. Friction loss in the suction line is 0.5 m
+               and in the discharge line, 1.8 m. Calculate the total dynamic head for the pump.
+
+               Solution:
+                            Total head = dynamic discharge head - dynamic suction head
+               First, find dynamic suction head:
+                       Dynamic suction head = static suction head - suction friction head
+                                              − suction velocity head + pressure head
+                           static suction head = 10 m
+                        suction friction head = 0.5 m
+                                                      Chapter 13 • Pump Head Calculations    483
+
+
+                                   2
+         suction velocity head = v
+                                   2g
+
+                                      (3 m/s)2
+                               =
+                                   2 × 9.81 m/s 2
+
+                               = 0.459
+Pressure head on the suction side of the pump is less than atmospheric:
+
+             (25 − 101.3) kPa = −76.3 kPa
+and                     1 kPa = 0.102 m
+
+             −76.3 x 0.102 m = −7.783 m = suction pressure head
+
+so, dynamic suction head = 10 m − 0.5 m − 0.459 m + (− 7.783 m) = 1.258 m
+                                                                                     SKETCH 14.0
+
+
+
+
+Then, find dynamic discharge head:
+      Dynamic discharge head = static head + friction head + discharge velocity head
+                               + pressure head
+         discharge Static head = 20 m + 6m = 26m
+       discharge Friction head = 1.8 m
+
+                                   v2
+       discharge velocity head =
+                                   2g
+
+                                    (4 m/s)2
+                               =
+                                 2 × 9.81 m/s 2
+
+                               = 0.815 m
+484   B1 •Third Class • SI Units
+
+
+
+                     discharge pressure head = 100 kPa
+
+                                               = 100 × 0.102 m
+
+                                               = 10.2 m
+
+                     Dynamic discharge head = 26 m + 1.8 m + 0.815 m + 10.2 m = 38.815 m
+
+                 therefore:        Total Head = dynamic discharge head - dynamic suction head
+
+                                               = 38.815 m − 1.258 m
+
+                                               = 37.557 m (Ans.)
+
+
+               Self Test Problems
+               11.     What is the dynamic suction head for a pump that has static suction head
+                       = 8 m, suction pressure head = 12 m, suction friction head = 2 m, and
+                       suction velocity head = 3 m?
+                                                                                    (Ans. 15 m)
+
+               12.     A water pump is located 4 m above its source, which is an open tank.
+                       The pump discharges to a level 15 m above the pump. Given the
+                       following data, calculate the total dynamic head of the pump:
+                                  suction friction head = 1.5 m
+                                  suction velocity head = 3 m
+                                  discharge pressure head = 16 m
+                                  discharge friction head = 3.7 m
+                                  discharge velocity head = 7 m
+                                                                                   (Ans. 50.2 m)
+
+               13.     A chemical pump discharges into the side of a process vessel at a point
+                       15 m above the pump. The operating level in the vessel is 12 m above the
+                       pump and operating pressure in the vessel is 220 kPa. The discharge
+                       velocity of the pump is 4.2 m/s, friction losses are negligible, and the
+                       relative density of the chemical is 1.40. If the total dynamic head is 27.0
+                       m, what is the dynamic suction head of the pump?
+                                                                                    (Ans. 2.09 m)
+                                                         Chapter 13 • Pump Head Calculations   485
+
+
+
+
+OBJECTIVE 6
+Explain vapour pressure, cavitation, and net positive suction head.
+Calculate the required suction pressure for a water pump, given the
+manufacturers required NPSH.
+
+
+
+
+VAPOUR PRESSURE
+
+
+All liquids form vapours at their free surface, creating a pressure that is known as
+vapour pressure. This pressure increases in value as the temperature of the liquid
+increases.
+
+In a closed system completely filled with liquid, no vapours will form as long as
+the liquid is subjected to a pressure that is greater than the vapour pressure of the
+liquid, at the existing temperature. However, should the pressure exerted on the
+liquid be allowed to drop below the vapour pressure, some of the liquid will flash
+into vapour.
+
+This is an important factor to consider in a pumping system where the pressure
+on the suction side of the pump could drop below the vapour pressure of the
+liquid. This drop may be caused by insufficient head, high suction lift, excessive
+friction head, or high liquid temperature. If the liquid flashes, the formed vapour
+can partially or completely stop liquid flow into the pump. The pump is then
+said to be vapour-bound or vapour-locked.
+
+
+CAVITATION
+
+When the pressure, at any point inside a centrifugal pump, drops below the
+vapour pressure of the liquid, vapour bubbles will form, creating cavities in the
+liquid flow. These bubbles are carried along with the flow until they reach a
+region of higher pressure where they collapse, producing a shock wave. This
+phenomenon is called cavitation.
+
+When the bubbles are carried onto the surface of the impeller and collapse there,
+the impact of the liquid suddenly filling the void and hitting the metal will
+damage the surface by gouging out small pieces. When this action is repeated in
+rapid succession, it produces noisy operation and vibration. Prolonged operation
+under these conditions may result in mechanical damage to the pump impeller
+and/or casing.
+486   B1 •Third Class • SI Units
+
+
+
+               Cavitation should not be confused with the possible inclusion of air bubbles in
+               the liquid flow. Although air bubbles are not desirable in liquid flow, they do not
+               have the same destructive characteristics as do vapour voids. Air bubbles
+               become smaller when they are compressed, but vapour bubbles totally collapse,
+               producing the shock wave referred to earlier.
+
+
+               NET POSITIVE SUCTION HEAD
+
+
+               To prevent cavitation and vapour-binding and to ensure maximum flow through
+               a pump, it is necessary to provide sufficient head on the pump suction so that
+               the suction pressure will always be greater than the vapour pressure of the liquid.
+
+               This available pressure, in excess of the vapour pressure, at the pump suction is
+               expressed in metres of liquid head and is called the net positive suction head
+               (NPSH).
+
+               Available NPSH is the head at the pump suction under operating conditions in
+               the system.
+
+               Required NPSH is the head necessary at the pump suction for the pump to
+               perform properly. Pump manufacturers will specify the required NPSH for their
+               pumps, as determined by testing the pump under varying conditions of speed,
+               load, and so on.
+
+               When considering the suitability of a pump to perform the duties required in a
+               system, the ‘Available NPSH’ must be calculated and checked to ensure that this
+               is at least equal to (and preferably greater than) the required NPSH specified by
+               the manufacturer.
+
+               Example 15:
+
+               A manufacturer specifies a required NPSH of 5 m for a certain pump. To satisfy
+               this requirement, what must the minimum pressure be at the suction of the
+               pump if the liquid being moved is water at 120°C?
+
+               Solution:
+               From Steam Tables, at 120°C:
+                                   Vapour Pressure = 198.53 kPa
+                                                   vf = 1.0603
+                                                         1000    1000
+                                                  ρ =         =        = 943 kg/m3
+                                                          vf    1.0603
+                                                  Chapter 13 • Pump Head Calculations   487
+
+
+
+      Pressure due to 5m of NPSH = P
+                                   = h ρg
+
+                                   = 5 × 943 × 9.81
+                                   = 46 254 Pa
+                                   = 46.254 kPa
+              ∴ Pressure required = 198.53 + 46.254
+                                   = 244.8 kPa (Ans.)
+
+
+Self Test Problems
+14.   A boiler feedwater pump is to supply water from a boiler at 110°C.
+      According to the manufacturer, this pump must have a minimum suction
+      pressure of 210 kPa to ensure the required NPSH is maintained. What
+      value of NPSH has been specified by the manufacturer?
+                                                              (Ans. 7.15 m)
+
+15.   A liquid with a vapour pressure of 110 kPa and density of 840 kg/m3 is
+      moved by a pump that has an NPSH of 6 m. How much pressure must
+      exist at the pump suction?
+                                                           (Ans. 159.44 kPa)
+

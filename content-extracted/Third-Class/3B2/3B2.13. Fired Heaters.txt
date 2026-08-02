@@ -1,0 +1,821 @@
+Part B2                           CHAPTER 13
+
+                                  Fired Heaters
+
+
+
+    Here is what you will be able to do when you complete each objective:
+
+       1. Describe the common process applications for direct-fired heaters.
+          Explain direct-fired heater designs and classifications.
+
+       2. Describe the design, identify the tube banks and explain the fluid and
+          combustion gas flows through a multi-burner, vertical fired heater.
+
+       3. Describe typical burner designs and configurations, identifying burner
+          components, including air registers, pilots, and flame scanners.
+          Describe burner operation.
+
+       4. Describe the fuel gas supply system to the burners and explain the
+          purpose of the major fittings.
+
+       5. Describe the monitoring, control, and shutdown devices on a typical
+          heater.
+
+       6. Explain heater start-up procedure, including the lighting of additional
+          burners once flame is established. Explain heater shutdown procedure.
+
+       7. Describe the design, components and operation of a typical horizontal,
+          indirect-fired heater such as a salt bath heater.
+
+       8. Explain start-up and shutdown procedures for an indirect-fired heater.
+
+
+
+                                                                    463
+                                                               Chapter 13 • Fired Heaters         465
+
+
+
+ OBJECTIVE 1
+Describe the common process applications for direct-fired heaters.
+Explain direct-fired heater designs and classifications.
+
+
+
+
+DIRECT FIRED HEATER USES
+
+
+Direct-fired heaters are common in refineries and chemical plants. They are used
+to heat fluids for different process functions. They are called direct-fired because
+the tubes carrying the fluid to be heated come in direct contact with the heat of
+the furnace. The process fluid is heated directly in the furnace. Some of the uses
+for direct-fired heaters are:
+
+       •   Fractionator reboiling. They are used to heat fluid drawn off the
+           bottom of a fractionator tower, so that the fluid can re-enter the
+           fractionator tower in a partially vaporized state. This arrangement is
+           shown in Fig. 1.
+
+                                                                                       FIGURE 1
+                                                                                       Fractionator Reboiler
+                                                                                       (Courtesy of Born
+                                                                                       Canada)
+       466          B2 • Third Class • SI Units
+
+
+
+FIGURE 2
+Fractionator Preheater
+(Courtesy of Born
+Canada)
+
+
+
+
+                                     •   Preheating the feed to a fractionator tower: The heater is used to
+                                         heat the makeup to the fractionator tower (Fig. 2).
+
+                                     •   Preheating the process feed to a reactor: The heater heats the process
+                                         flow to a reactor. The fluid must be hot enough for the reaction to
+                                         occur. Start-up heaters are used only to get the chemical reaction
+                                         started. When the reaction is self-sufficient, the heater is shutdown.
+                                         This arrangement is shown in Fig. 3.
+
+                                     •   For chemical reactions: The fired heater may be used to heat a fluid
+                                         to promote a direct chemical reaction. This reaction will occur inside
+                                         the heater tubes.
+
+FIGURE 3
+Reactor Preheater
+(Courtesy of Born
+Canada)
+                                                      Chapter 13 • Fired Heaters        467
+
+
+
+                                                                             FIGURE 4
+                                                                             Heat Transfer Fluid
+                                                                             Heating
+                                                                             (Courtesy of Born
+                                                                             Canada)
+
+
+
+
+•   To heat a heat transfer medium: The heat transfer medium, such as
+    hot oil, is used to heat various process operations throughout the
+    plant. The fired heater continuously heats the hot oil, as in Fig. 4.
+
+•   Heating viscous fluids: Some fluids are too heavy or thick to pump or
+    process. Fired heaters are often used to heat and lower the viscosity
+    of these fluids. Fig. 5 shows a heater connected to a storage tank
+    where the heavy or viscous fluids are taken from the bottom of the
+    tank, heated in the heater tubes and returned via a return distributor
+    to the tank.
+
+                                                                             FIGURE 5
+                                                                             For Fluid Heating
+                                                                             (Courtesy of Born
+                                                                             Canada)
+      468        B2 • Third Class • SI Units
+
+
+
+
+                           FIRED HEATER CLASSIFICATIONS
+
+                          In the combustion gases do not flow across the tube surfaces as heat is
+                          transferred from the burning fuel to the tubes by means of radiation across the
+                          furnace space. These heaters do not have a convection coil. The flue gases pass
+                          out of the radiant area of the furnace, and are discharged to the stack.
+                          Efficiencies for this type of furnace are quite low, 40 to 50%.
+                          With Convection Heaters the combustion gases flow across the tubes which are
+                          usually of the extended type (i.e., have fins on their outer surface), and heat then
+                          transfers by conduction through the tube metal to the process fluids flowing in
+                          the tubes. These heaters generally have an efficiency of 75 - 85%.
+                          Combination Radiant and Convection Heaters are most commonly used because
+                          of their efficiency, particularly in the larger sizes. These heaters are often of the
+                          cylindrical vertical design. The bottom section containing the burners is the
+                          radiant section. The tubes may be of the vertical or coil design. Above the
+                          radiant section is the convection section. The flue gases pass from the radiant
+                          section to the convection section and to the stack.
+
+
+                           FIRED HEATER DESIGNS
+
+                          Vertical heaters are manufactured in various forms depending upon their use.
+                          Some common forms are illustrated in Fig. 6. The vertical cylindrical heater is the
+                          most common. The cylindrical part of the heater contains the radiant tubes, with
+                          the convection section mounted on top of the radiant section. The convection
+                          section is usually rectangular in shape. The stack and the damper assembly are
+                          mounted on top of the convection section.
+
+FIGURE 6
+Process Heater
+Designs
+(CRC Press)
+                                                               Chapter 13 • Fired Heaters         469
+
+
+The vertical heaters in Fig. 6 differ mainly in their radiant tubes. The units shown
+have vertical tube coil, a horizontal tube coil and vertical tube bank.
+
+Other heater enclosure designs and coil configurations are shown in Fig. 7. The
+heaters referred to as box heaters have a rectangular shape to their radiant
+sections. The cabin designs have a rectangular radiant section and a sloping
+transition section connecting the radiant and convection sections.
+
+Heaters are also classified by their heating capability or duty. The common size
+range is from 1 to 370 million Btu/hr. Virtually every heater is custom designed
+for its particular application.
+
+                                                                                       FIGURE 7
+                                                                                       Process Heater
+                                                                                       Designs
+                                                                                       (CRC Press)
+470   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 2
+                Describe the design, identify the tube banks and explain the fluid
+                and combustion gas flows through a multi-burner, vertical fired
+                heater.
+
+
+
+
+               VERTICAL HEATER CONSTRUCTION
+
+
+               The up-draft model is typical of fired heater designs. It consists of both radiant
+               and convection tube sections. Fig. 8 illustrates a horizontal rectangular heater in
+               which the convection section is located in the breeching. This construction is
+               very common in modern direct heaters.
+
+               The process fluid enters the heater tubes located in the convection section
+               (usually arranged in two separate passes), flows along each tube in series in a
+               descending direction, and then flows into the radiant section. The radiant section
+               tubes are located along each wall of the furnace. The heated process fluid exits
+               from the lowest tube on each wall and then is delivered to the process equipment
+               in the plant. The gas burners are mounted on the floor of the furnace and extend
+               along a centerline from the front to the back of the furnace.
+
+               The inner walls and floor are lined with refractory brick and other suitable
+               insulating material to contain heat inside the furnace and prevent overheating of
+               the metal skin, which encloses the furnace. The heater is strengthened and
+               supported by structural support beams mounted on reinforced concrete piers.
+                                                              Chapter 13 • Fired Heaters         471
+
+
+
+                                                                                     FIGURE 8
+                                                                                     Arial 10 Bold
+                                                                                     (Arial 9 Bold Italics)
+
+
+
+
+Fig. 9 shows a typical process heater or furnace of vertical cylindrical design.
+These types of heaters are very common in chemical processing facilities. They
+are bottom fired and have a cylindrical radiant section. The convection section is
+rectangular and sits on top of the radiant section. The stack is mounted on top of
+the convection section. They are normally natural draft. The burners fire upward
+into the radiant furnace. Ladders and platforms allow access to the convection
+section and stack damper. Fig. 10 is a photograph of this type of heater as
+installed in a process plant.
+                                                                                     FIGURE 9
+                                                                                     Vertical Cylindrical
+                                                                                     Heater
+
+
+
+                                                                                     FIGURE 10
+                                                                                     Vertical Cylindrical
+                                                                                     Heater
+                                                                                     (Courtesy of Struthers
+                                                                                     Wells Corporation)
+472   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 3
+                Describe typical burner designs and configurations, identifying
+                burner components, including air registers, pilots, and flame
+                scanners. Describe burner operation.
+
+
+
+
+                BURNERS DESIGNS
+
+
+               Fired heaters have similar firing systems and burners to those of boilers. The
+               most common types of heaters are of the vertical type. They are vertically fired
+               from the bottom. Burners may be fired by gas, oil, or a combination of the two.
+               Other fired heaters burn fuel that is a product or byproduct of the process plant
+               in which they are installed.
+
+               Most vertical fired heaters are of the natural draft design. They do not have
+               forced draft or induced draft fans but rely on natural draft to draw air through
+               the burners. Fig. 11 illustrates a gas burner for a vertical fired heater called a
+               premix inspiriting gas burner. Primary air and gas flow through the central
+               mixing tube. The mixture is ignited as it leaves the burner tip. The secondary air
+               flows through the adjustable registers and supplies extra air to the flame. The
+               registers can be opened or closed to adjust the flame pattern and to keep the
+               excess air between 10 and 30 %. The pilot burner has a separate burner nozzle,
+               with its own gas supply line.
+
+               The burner is set into the refractory on the furnace floor. The refractory insulates
+               the burner parts from the heat of the radiant furnace.
+                                                               Chapter 13 • Fired Heaters       473
+
+
+
+                                                                                      FIGURE 11
+                                                                                      Gas Burner for Fired
+                                                                                      Heater
+                                                                                      (American Petroleum
+                                                                                      Institute)
+
+
+
+
+Fig. 12 is a photograph of a natural gas burner for a bottom fired vertical heater.
+This is a raw gas type of burner, where gas is not premixed with air. Gas is piped
+to burner tips or nozzles for injection into the flame. Airflow to each individual
+burner is controlled by an air register, which admits air to the burner. The air
+registers have the rectangular grilles or holes in this example. A small gas fired
+pilot is used to ignite the main burner. The pressure gauge indicates the gas
+supply pressure to the burner, or burner pressure.
+                                                                                      FIGURE 12
+                                                                                      Natural Gas Burner For
+                                                                                      A Vertical Heater
+                                                                                      (Courtesy of the John
+                                                                                      Zink Company, LLC)
+       474        B2 • Third Class • SI Units
+
+
+
+
+                            FLAME SCANNERS
+
+
+                           Flame scanners are essential parts of the burner safety management system. The
+                           scanners make it possible to monitor individual burner flames. They respond to
+                           the presence or absence of a flame. The stability of the individual flame can also
+                           be monitored. The scanner must be able to monitor a flame continuously and
+                           give an output within a short period of time if the condition of the flame
+                           changes. The scanner must be able to monitor an individual flame and not be
+                           affected by radiation from neighboring burners or furnace background. The
+                           scanners produce an electrical output and are connected to the overall burner
+                           management system for the furnace.
+
+                           Fig. 13 shows how an ultraviolet flame scanner is mounted in relation to a
+                           furnace burner. The scanner is aimed into the main body of the flame and may
+                           have to be adjusted periodically if firing conditions change. If the flame scanner
+                           in this example fails to observe a flame for four seconds, the burner management
+                           system shuts off the fuel to the burner.
+
+                           It ensures fuel supply to the furnace is stopped if no stable flame is present. If
+                           the flame went out and the fuel was allowed to continue to flow a serious fire or
+                           explosion could result. The hot tubes or refractory in the furnace could ignite the
+                           fuel.
+
+FIGURE 13
+Burner with Flame
+Scanner
+(Courtesy of Fireye)
+                                                             Chapter 13 • Fired Heaters        475
+
+
+
+
+OBJECTIVE 4
+Describe the fuel gas supply system to the burners and explain the
+purpose of the major fittings.
+
+
+
+
+FUEL GAS SUPPLY SYSTEM
+
+
+The fuel gas supply system consists of the piping, valves, and associated
+equipment required to deliver the fuel to the burners. It includes the main fuel
+control valve, burner safety shutoff valves and associated piping to ensure a
+stable gas supply to the burners. The burner pressure must be within stable flame
+limits. Fig. 14 illustrates such a design, supplying 4 burners.
+
+The gas flows through a strainer “O” which removes any particulates or debris.
+
+There is a manual shutoff valve and a manual vent valve V. The field operator
+can operate these valves to shutdown or isolate the downstream piping. The gas
+can be vented using the manual vent V.                                         FIGURE 14
+                                                                                    Fuel Gas System for
+                                                                                    Multi-Burner Heater
+                                                                                    (Courtesy of Fireye)
+       476          B2 • Third Class • SI Units
+
+
+
+                             The constant fuel pressure regulator “J” is a pressure letdown valve that ensures
+                             a constant gas pressure to the main fuel control valves. There is a pressure gauge
+                             “P1” downstream of the letdown regulator used to monitor the pressure of the
+                             fuel gas upstream of the main fuel control valve. The gas pressure is critical so
+                             there are high and low fuel gas pressure switches “Q” & “R”. They are typically
+                             connected to the burner management system and will trip the system off line, if
+                             the limits are exceeded. The safety valve “K” protects this section of piping from
+                             high gas pressure if the upstream regulator.
+
+                             The main fuel and bypass fuel control valves regulate the fuel pressure to the
+                             burners. They control the firing rate of the heater. Normally these control valves
+                             are controlled by a remote system, located in the control room of the plant. They
+                             can be controlled from a field control panel, when starting up or shutting down
+                             the unit. An example of a field control cabinet is shown in Fig. 15. It normally
+                             contains the burner management controls, such as purge timers, and relays.
+
+FIGURE 15
+Fuel Gas System
+Piping with Field
+Control Cabinet
+(Courtesy of Born
+Canada)
+
+
+
+
+                             The fuel gas downstream of the main fuel gas control valves is at the gas pressure
+                             that feeds the burners. The fuel shutoff valves to the burners are normally in the
+                             open position, when the heater is on line.
+
+                             The manual shutoff valves at each burner are labeled “SS”, which stands for
+                             supervisory shutoff valve. Each burner also has an individual burner safety
+                             shutoff valve, which is a stop valve controlled by the burner management system.
+                             There is another shutoff valve “A” that shuts off gas to all four burners. If the
+                             low fuel pressure switch “R” activates, it will close and cause a shutdown of the
+                             burners. A low pressure will cause unstable flames.
+                                                               Chapter 13 • Fired Heaters   477
+
+
+
+ OBJECTIVE 5
+Describe the monitoring, control, and shutdown devices on a typical
+heater.
+
+
+
+
+HEATER MONITORING
+
+
+Controlling heater operation requires knowledge of the heater temperatures.
+Most heaters have thermocouples permanently mounted in different locations.
+Normal locations for process side thermocouples are:
+
+       •   Inlet to the convection section
+       •   Between the convection section and radiant section
+       •   At the outlet of the radiant section
+
+In multiple pass heaters, there is usually a common inlet thermocouple, with each
+pass having an intermediate and outlet thermocouple.
+
+Thermocouples are also used to monitor flue gas temperatures. Normally these
+are located above and below the convection section. Metal temperatures of tubes
+in the hottest section of the furnace may also have thermocouples attached to
+them.
+
+Draft Monitoring
+
+Draft is the difference in pressure between the inside of the heater and the
+outside. In natural draft heaters, the pressure inside the heater is lower than the
+outside. Draft is created in natural draft heaters by the heating of the flue gases,
+making them lighter and less dense. The flue gases then rise up the heater and
+out the stack. Flue gas leaving the stack is replaced by ambient air drawn in
+through the air registers.
+
+The draft is very small, measured in fractions of an inch of water column or in
+millimeters of mercury. Draft measurement is done with draft gauges, special
+types of inclined manometers. An example is shown in Fig. 16.
+       478          B2 • Third Class • SI Units
+
+
+
+FIGURE 16
+Draft Manometer
+(Courtesy of Born
+Canada)
+
+
+
+
+                             The draft sampling system must be air tight because of the very small pressures
+                             being measured. Any leakage into the sampling lines or tubes will cause a false
+                             reading. Normal areas to measure draft are near the floor of the firebox, just
+                             below the convection section, and in the duct above the convection section, as
+                             shown in Fig. 17.
+FIGURE 17
+Draft Sample Points
+(Courtesy of Born
+Canada)
+
+
+
+
+                             Excess Air
+                             To efficiently burn all of the fuel flowing into a heater, the airflow must match
+                             the fuel flow. The burner registers control the amount of fuel fed into the heater.
+                             The stack damper controls the draft, or amount of flue gas exiting the heater.
+                             There is slightly more airflow fed into the heater than is actually required for
+                             complete combustion. This is called excess air.
+                             The burner flames can be observed to estimate whether there is enough air. For
+                             gas flames, the flame should be a translucent blue color, with orange tips. Long
+                             yellow or orange flames, are an indication of too little excess air. Too much air
+                             will cause the flames to have no yellow or orange tips. The flames are often
+                             shorter than normal. The air can be reduced until the flames start to turn orange,
+                             then increased slightly. This is a rough method of setting the proper excess air.
+                                                               Chapter 13 • Fired Heaters   479
+
+
+To accurately determine the excess air, an oxygen analyzer or orsat is used. An
+excess oxygen reading of 2% to 5% is typical. Heaters normally run best at
+between 10% and 30% excess air. Excess air can be determined directly from a
+chart using the percentage oxygen. For example 4% oxygen in the flue gas gives
+about 23% excess air.
+
+The gas flow and the airflow are normally fixed to one another (in a direct ratio)
+in the control system. This ratio is set by oxygen analysis and flame observation,
+when the heater controls are initially set up. An online oxygen analyzer can be
+used to “fine-tune” the air settings.
+
+The chart in Fig. 18 illustrates how the draft and airflow are adjusted on a natural
+draft heater. An oxygen analysis is used to determine the proper amount of air.
+The stack damper and the air registers are used to adjust the draft and the
+airflow.
+       480          B2 • Third Class • SI Units
+
+
+
+FIGURE 18
+Draft Adjustment Chart
+(Courtesy of Born
+Canada)
+
+
+
+
+                             Protective Devices
+
+                             As with a boiler, the fired heater requires careful operation and properly
+                             functioning safety devices. The process liquid that is running through the coils of
+                             the heater is usually flammable. An overheated tube, which fails and splits open,
+                             will spray a flammable fluid into the furnace. If the process flow and the heater
+                             burners are not immediately stopped, the fire could destroy the heater. The fire
+                             could also threaten other areas of the plant. For this reason, fired heaters are
+                             provided with a number of shutdown devices or interlocks. There are normally
+                             pre-alarms, which alarm to the control room or show on a field panel before the
+                             actual trip will be activated.
+                                                                Chapter 13 • Fired Heaters   481
+
+
+Examples of shutdowns that are built into a fired heater control system are:
+
+       •   Emergency shutdown switch: This is a manually activated switch,
+           which the operator would use in case of emergency. There is often a
+           switch in the field and in the control room.
+
+       •   High or low fuel gas pressure shutdowns: These switches are set to
+           ensure the burners are functioning within their safe limits.
+
+       •   Flame out: The burner flame scanners will shut off the fuel supply to
+           the burners if a stable flame is not maintained.
+
+       •   High stack temperature: This trip is set to guard against the
+           overheating of the heater process coils. It is a signal that the heater is
+           firing too hard, or that there is a tube leak inside the heater, adding
+           fuel to the heat of the burners.
+
+       • Low process flow: If the flow of fluid through the tubes were
+         interrupted for some reason, the tubes would quickly overheat. The
+         heater is shutdown until a normal flow is reestablished.
+482   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 6
+                Explain a heater start-up procedure, including the lighting of
+                additional burners once flame is established. Explain heater
+                shutdown procedure.
+
+
+
+               HEATER STARTUP PROCEDURE
+
+
+               A burner management system is built into each process heater to ensure that the
+               burners will be lit safely. Control is transferred to the automatic control system
+               only when safe to do so. Fig. 19 illustrates such a system. The sequence of events
+               begins with the power being turned on to the burner management system. When
+               power is turned on, the burner management system will acknowledge, and allow
+               the next step to proceed.
+               Permissives are checked before the purge can be started. Permissives include:
+
+                       •   Fuel valves to the pilots and burners are closed
+                       •   The stack damper is open
+                       •   The fuel gas supply pressure to the pilots and burners is within an
+                           acceptable operating range
+                       •   Other safety conditions specific to the heater are met
+               When all permissives are confirmed, purging of the heater is initiated. Purging
+               ensures that no combustibles are present in the heater. Completion of purging is
+               usually determined by time or by testing of the stack gases for traces of
+               combustibles. When purging is complete, the burner management system will
+               allow the pilots to be lit.
+                                                               Chapter 13 • Fired Heaters       483
+
+
+
+                                                                                      FIGURE 19
+                                                                                      Burner Management
+                                                                                      System
+                                                                                      (Courtesy of Born
+                                                                                      Canada)
+
+
+
+
+When fuel enters the pilots, they are ignited by hand or by electric spark type
+igniters. Pilot ignition has to be prompt, following the introduction of gas. This
+is to make sure a volume of gas is not built up in the heater before ignition,
+causing a puff or explosion. Normally, if the pilot burners are not detected
+within 10 seconds of gas introduction, the pilot gas is shut off. . If this happens
+the sequence must be started over. The burner management system uses a flame
+scanner to verify the existence of a pilot flame.
+
+The burner management system now allows fuel to flow to the main burners,
+when the pilots have been proven. The main burner or burners are ignited off
+the pilots. They should be viewed soon after ignition to ensure flame stability. As
+with the pilots, the main burners have to be proven within a certain period of
+time, or the main fuel gas valve will be shut off. The flame scanners verify that
+each burner is burning. Often one burner is lit off first, and as the load on the
+heater is increased (more flow through the process coils), more burners can be
+lit. It is usually advisable to run two burners in the middle of their operating
+pressure range, rather than four burners near the low gas pressure trip setting.
+
+When the main burners are proven and have a stable flame, the burner
+management system will allow the control of the heater to be switched from
+hand to automatic. The burner management system still checks continuously for
+fuel pressures and flame stability.
+484   B2 • Third Class • SI Units
+
+
+
+
+                HEATER SHUTDOWN PROCEDURE
+
+
+               As the process load is reduced, the firing rate of the heater is reduced. When the
+               burner pressure is approaching the low-level trip setting, separate burners can be
+               shut off. When only one main burner remains, and the burner pressure is low;
+               the heater is on minimum firing.
+
+               When process side conditions permit, the last burner may be turned off. The
+               individual burner shutoff valves will be closed. The fuel supply system shutoff
+               valve can now be closed. The process flow is usually shut off completely, after
+               the heater fires have been shut off.
+
+               The airflow through the heater can be left on to cool the heater. If the heater is
+               to be started in a short time the stack and air registers can be shut to keep the
+               heater warm.
+                                                               Chapter 13 • Fired Heaters       485
+
+
+
+ OBJECTIVE 7
+Describe the design, components and operation of a typical
+horizontal, indirect-fired heater such as a salt bath heater.
+
+
+
+
+Indirect fired heaters are heaters in which the flue gas never comes in contact
+with the process heating tubes. The burner firetube is immersed in a bath
+containing an intermediate fluid. A process-heating coil is also immersed in the
+bath. The firetube transfers heat to the bath, which in turn heats the fluid
+flowing in the process tubes.
+
+Indirect fired heaters are designed with three major components: the shell or
+heat media reservoir, a fire tube, and a process coil bundle. Both the process coil
+bundle and the fire tube are submerged in the heat media. The submerged fire
+tube heats the heat media, which in turn heats the process stream flowing
+through the submerged coil bundle.
+
+The shell is usually run at atmospheric pressure, although some steam bath
+heaters run at a low pressure. An expansion tank or reservoir is attached to the
+top of the shell. A heater with expansion tank and level glass is shown in Fig. 20.
+The operating liquid level in the shell is near the top, above the process tube
+bundle.
+
+                                                                                      FIGURE 20
+                                                                                      Indirect Fired Heater
+                                                                                      and Coil Assemblies
+                                                                                      (Courtesy of Natco
+                                                                                      Canada Ltd.)
+       486        B2 • Third Class • SI Units
+
+
+
+                           An indirect heater firetube is shown in Fig. 21. The firetube is immersed in the
+                           heat transfer fluid of the heater. The burner is connected to the inlet of the
+                           firetube. The end of the firetube that sticks out the top of the heater forms the
+                           stack. Note the smooth bends of the firetube, which promote a low pressure
+                           drop and help create the required natural draft.
+FIGURE 21
+Heater Firetube
+(Courtesy of Natco
+Canada Ltd.)
+
+
+
+
+                           Indirect fired heaters use different heat transfer liquids or media for different
+                           temperature applications. The most common types of media are water, glycol,
+                           oil, and salt solutions.
+
+                           Water bath heaters have a process outlet temperature range up to 90°C. In colder
+                           climates, a water glycol mixture is used instead of the water. This reduces the
+                           freezing point of the media to –40°C. The outlet temperature range is also raised
+                           slightly to 110°C. The glycol also contains corrosion inhibitors, to protect the
+                           coils from corrosion and pitting. The heater in Fig. 22 is a steam bath type.
+
+FIGURE 22
+Steam Bath Heater
+(Gas Tech Engineering)
+                                                               Chapter 13 • Fired Heaters         487
+
+
+The steam bath heater is similar to the water bath heater, but only the fire tubes
+are immersed in a water bath. The process coil is located above the water level
+and is enveloped by saturated steam, which transfers heat to the process stream.
+These systems operate safely with steam pressures up to 100 kPa and process
+outlet temperatures up to 100°C.
+
+Oil bath heaters are designed to use various liquid heat transfer media
+surrounding the firebox and process fluid coil. The oil used is special heat
+transfer oil. Oil bath heaters deliver uniform heat transfer to process fluids at
+medium temperatures. They have a process outlet temperature range up to
+260°C. The oil also does a good job of protecting the tubes from general
+corrosion and pitting.
+
+Salt bath heaters are designed to use molten salt as heat transfer media without
+causing hot spots or corrosion to the carbon steel flow coils. The salt solutions
+can be run at higher temperatures than oil. Salt bath heaters have a process outlet
+temperature range up to 400°C.
+
+The salt is a eutectic mixture of sodium nitrite and potassium nitrate. Eutectic
+is a term used for salt solutions. It refers to the concentration point at which the
+salt has its lowest freezing point. Fig. 23 shows a heater schematic using a
+eutectic salt solution. The melting point for the eutectic salt in this heater is
+140°C.
+
+                                                                                       FIGURE 23
+                                                                                       Salt Bath Indirect Fired
+                                                                                       Heater
+                                                                                       (Courtesy of Natco
+                                                                                       Canada Ltd.)
+488   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 8
+                Explain start-up and shutdown procedures for an indirect-fired
+                heater.
+
+
+
+
+               INDIRECT FIRED HEATER - FIRING SYSTEM
+
+
+               Most indirectly fired heaters have simple firing systems. These heaters are often
+               in remote locations, and are designed to run without supervision. They are most
+               often fired with natural gas or propane. There is often a preheat coil in the heater
+               in the heater solution. From the preheat coil, the fuel is fed to the pilot burner
+               and the main burner. The pilot in this type of heater runs all the time. The main
+               burner is turned off and on by a thermostat, which senses the heater solution
+               temperature. The heater bath temperature for a glycol heater is set at 80 to 90°C,
+               for example.
+
+               Heater Start-Up
+
+                       • Before starting the heater, check out the condition of the heater
+                         components. Check all piping and tubing. Be sure that all fittings and
+                         connections are tight and leak fast.
+
+                       • Check the electrical supply to the heater and make sure that the power
+                         is turned on.
+
+                       • Check that the inlet and outlet piping of the heating coil is connected
+                         to the heater.
+
+                       • Inspect the fuel pressure regulator and the burner damper. Ensure the
+                          burner damper moves freely.
+
+                       • Ensure the proper operating level of the heat transfer fluid has been
+                         established in the heater shell. This level is always above the process
+                         heating coils.
+
+                       • Close the isolation valves upstream of the main burner and pilot.
+
+                       • Open the main inlet gas valve, which supplies the fuel gas manifold.
+                         Adjust the main burner fuel pressure regulator for 35 kPa to 140 kPa
+                         gas pressure at the burner.
+                                                              Chapter 13 • Fired Heaters   489
+
+
+
+       • The pilot is usually lit using a portable igniter or small rag saturated
+         with fuel oil on the end of a wire. The rag is ignited making a small
+         torch, which is inserted through the pilot burner opening, and held in
+         front of the pilot.
+
+       • Open the pilot valve regulator to ignite the pilot. Adjust the pilot gas
+         pressure for the best possible flame.
+
+       • Open the fuel gas to the main burner, which allows the burner to
+         light. Adjust the burner flame by adjusting the gas and the secondary
+         air. Adjust the burner according to the specific instructions of the
+         burner manufacturer. Set all controls as to obtain a stable blue flame.
+         A yellow flame indicates insufficient air, and will result in sooting of
+         the burner and the fire tube.
+
+       • If there is more than one main burner, repeat the steps for the
+          remaining burners.
+
+       • The main burner will burn at full rate until the desired heat transfer
+         fluid temperature is reached. When the temperature is reached, the
+         main burner will cycle on and off to maintain this temperature.
+
+Normal Operation
+
+With the pilot and main burner in operation, start the process stream flowing
+through the heating coil. To regulate the temperature of the fluid passing
+through the coil, adjust the setting of the thermostat, which will change the bath
+(heat transfer fluid) temperature.
+
+Check the burner operation and the process outlet temperature often. The level
+of the heat transfer fluid and the overall condition of the heater should be
+observed as well.
+
+Heater Shutdown
+
+The heater can be shutdown by turning off the fuel supply valve. All residual gas
+in the burner manifold will be burnt off and the main burner and pilot flames
+will go out. The process stream to the coils can be blocked in. The air damper
+can be closed. The process flow to the coils can be blocked in.
+

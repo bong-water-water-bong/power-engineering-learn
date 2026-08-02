@@ -1,0 +1,1270 @@
+Part A1                             CHAPTER 9
+
+   Thermal Expansion and
+            Heat Transfer
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Explain the thermal conditions that cause expansion of solids and liquids and
+          describe the relationship between linear, superficial (area) and volumetric
+          expansion.
+
+       2. Given known conditions, calculate linear expansion or contraction,
+          temperatures, and/or expansion coefficients for solids.
+
+       3. Given known conditions, calculate superficial expansion or contraction,
+          temperatures, and/or expansion coefficients for solids.
+
+       4. Given known conditions, calculate volumetric expansion or contraction,
+          temperatures, and/or expansion coefficients for solids or liquids.
+
+       5. Calculate the stress produced in a pipe or its supports when thermal
+          expansion is restricted.
+
+       6. Explain the methods of heat transfer: conduction, convection, and radiation.
+
+       7. Define thermal conductivity and calculate the quantity of heat conducted, the
+          temperature difference, or the material thickness when heat is transferred
+          through flat walls and plates.
+
+
+
+
+                                                                         347
+                                       Chapter 9 • Thermal Expansion and Heat Transfer   349
+
+
+
+
+ OBJECTIVE 1
+Explain the thermal conditions that cause expansion of solids and
+liquids and describe the relationship between linear, superficial
+(area) and volumetric expansion.
+
+
+
+
+THERMAL EXPANSION
+
+
+When heat is transferred to a material, the heat is transformed into internal
+energy within the molecules of the material. As the molecules gain energy and
+vibrate more rapidly, the average space between molecules increase, resulting in
+an increase in the overall dimensions of the material. This increase in dimension,
+due to the addition of heat, is known as thermal expansion.
+
+Note: The reverse occurs when heat is removed from a material. The internal
+      energy decreases, the molecules move closer together, and the
+      dimensions of the material become smaller. This is called contraction. In
+      this module, the principles that apply to expansion can be equally applied
+      to contraction, so the term “thermal expansion” will imply both
+      expansion and contraction.
+
+In practice, thermal expansion may be detrimental or it may be beneficial. For
+example, when the temperatures of pipelines, vessels, or other equipment change
+they expand or contract, putting detrimental stresses on them, on their supports,
+or on connecting equipment. Special considerations must be made in their
+designs to allow for these stresses. In storage or transport tanks, extra space must
+be allowed, since the liquids they carry may expand due to a temperature change.
+However, thermal expansion is useful in a thermometer, in which a liquid must
+expand or contract, and in many control and safety devices that rely on the
+thermal expansion of a component for their operation.
+
+Thermal Expansion of Solids
+
+There are three ways in which a solid may expand or contract, due to
+temperature change. These are called linear, superficial (area), and volumetric
+expansion.
+
+Linear expansion refers to a change in one direction (or dimension) only.
+Generally, it occurs in a long, relatively thin object where the predominant
+dimension under consideration is length.
+350   A1 •Third Class • SI Units
+
+
+
+               Superficial (Area) expansion refers to a change in the surface area of an object.
+               This occurs when the object expands simultaneously in two dimensions, which
+               results in a change in the surface area. Generally, a relatively flat, thin material,
+               having a large surface area, will expand in both length and width, thus
+               undergoing an expansion in area.
+
+               Volumetric expansion refers to a change in the volume of an object. In actual
+               fact, any solid, when heated, will expand in all directions, resulting in a change in
+               volume.
+
+               Thermal Expansion of Liquids
+
+               A liquid must conform to the shape of its container and is not considered to
+               have dimensions of its own. However, liquids will expand or contract with
+               temperature change. Since the dimensions cannot be specified, the only valid
+               expansion parameter is volume. Therefore, thermal expansion of liquids involves
+               volumetric expansion.
+
+               Factors Affecting Thermal Expansion
+
+               There are three main factors that determine the extent to which the dimensions
+               of a solid or a liquid will change when the temperature is changed. These are:
+
+                       1. The material from which the object is made. Different materials will
+                          expand different amounts, simply due to the nature of the material.
+
+                       2. The original dimensions of the object, before the temperature
+                          change. A larger object will expand more than a smaller object of the
+                          same material.
+
+                       3. The actual temperature change that the object undergoes. In
+                          general, the greater the temperature change, the greater will be the
+                          change in dimensions of an object.
+
+
+
+               COEFFICIENTS OF EXPANSION
+
+
+               One factor that determines the amount of thermal expansion of an object is the
+               nature of the material itself. Through experimentation, each material is assigned
+               a coefficient value, which is then applied to expansion calculations involving
+               that material.
+                                       Chapter 9 • Thermal Expansion and Heat Transfer   351
+
+
+
+Coefficient of Linear Expansion for Solids
+
+For solids, the base coefficient is the coefficient of linear expansion. This may be
+defined as “a constant value, assigned to a specific material, which indicates the
+amount that a unit length of the material will change due to a temperature
+change of 1°C”. The coefficient of linear expansion is often shortened to simply
+“coefficient of expansion”, and is represented by the Greek letter, alpha (α)
+
+For example, the coefficient of linear expansion (α) for steel is given as
+12.0 × 10-6 per °C, which means that a steel rod, 1 m long, will expand in length
+by 12.0 × 10-6 m when its temperature is increased by 1°C. The rod will also
+shorten in length by 12.0 × 10-6 m when its temperature is decreased by 1°C.
+
+Coefficient of Superficial (Area) Expansion for Solids
+
+The coefficient of superficial expansion may be defined as “a constant value,
+assigned to a specific material, which indicates the amount that a unit area of the
+material will change due to a temperature change of 1°C”.
+
+The coefficient of area expansion for a material, often denoted by the Greek
+letter, gamma (γ), is derived from the basic coefficient of expansion for that
+material, as follows:
+
+      Coefficient of area expansion = 2 × Coefficient of linear expansion
+
+                                   γ = 2α
+
+For example, since the coefficient of linear expansion (α) for steel is 12.0 × 10-6
+per °C, then the coefficient of area expansion (γ) is represented by 2α. This
+means that a steel plate, with an area of 1 m2, will expand in area by
+2 × 12.0 × 10-6 m2 when its temperature is increased by 1°C.
+
+Coefficient of Volumetric Expansion for Solids
+
+The coefficient of volumetric expansion may be defined as “a constant value,
+assigned to a specific material, which indicates the amount that a unit volume of
+the material will change due to a temperature change of 1°C”.
+
+The coefficient of volumetric expansion for a material, often denoted by the
+Greek letter, beta (β), is derived from the basic coefficient of expansion for that
+material, as follows:
+
+      Coefficient of volumetric expansion = 3 × Coefficient of linear expansion
+
+                                          β = 3α
+      352      A1 •Third Class • SI Units
+
+
+
+                        Again, using steel as an example, a solid steel object with a volume of 1 m3 will
+                        expand in volume by 3 × 12.0 × 10-6 m3 when its temperature is increased by 1°C.
+
+                        Note: The term “coefficient of cubical expansion” is often used in place of
+                              “coefficient of volumetric expansion”.
+
+                        Coefficients of Expansion for Liquids
+
+                        Liquids are assigned a single coefficient of expansion, since their expansion, as
+                        stated previously, is strictly volumetric. Therefore, it is not necessary to attach a
+                        multiplier to the coefficient, such as was done with solids. The coefficient for
+                        liquids is usually represented by the Greek letter, beta (β).
+
+                        For example, the coefficient of expansion (β) for gasoline is 12.0 × 10-4/°C,
+                        which means that 1 m3 of gasoline will expand in volume by 12.0 × 10-4 m3 when
+                        its temperature is increased by 1°C.
+
+                        Typical Coefficients of Expansion
+
+                        The following tables show the coefficients of expansion for some typical solids
+                        and liquids.
+
+TABLE 1
+                                                Solid             Coefficient (/°C) (α)
+Coefficients of
+Expansion for Solids                            aluminum             23.8 x 10-6
+
+                                                brass                18.4 x 10-6
+
+                                                copper               16.5 x 10-6
+
+                                                glass                  9.0 x 10-6
+
+                                                gold                 14.2 x 10-6
+
+                                                cast iron            10.4 x 10-6
+
+                                                silver               19.5 x 10-6
+
+                                                steel                12.0 x 10-6
+             Chapter 9 • Thermal Expansion and Heat Transfer      353
+
+
+
+                                                        TABLE 2
+Liquid        Coefficient (/°C) (β)                     Coefficients of
+                                                        Expansion for Liquids
+alcohol            11.0 x 10-4
+
+mercury             1.8 x 10-4
+
+gasoline           12.0 x 10-4
+
+turpentine          9.4 x 10-4
+354   A1 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 2
+               Given known conditions, calculate linear expansion or contraction,
+               temperatures, and/or expansion coefficients for solids.
+
+
+
+
+               EQUATION FOR LINEAR EXPANSION
+
+
+               Objective 1 stated three factors that affect the amount of thermal expansion in a
+               solid object. These are the material itself, the original dimensions, and the
+               temperature change. A basic expansion equation can be stated, which shows the
+               relationship between these factors and allows a calculation of the expansion
+               and/or any of the factors. This equation for linear expansion is:
+
+                                            Δ L = L α ΔT
+
+                       where       Δ L = change in length (metres)
+                                    L = original length (metres)
+
+                                   Δ T = change in temperature (°C)
+
+                                    α = the coefficient of linear expansion for the
+                                        material (/°C)
+               Example 1:
+               Determine how much the length of a 50 metre copper wire will change if its
+               temperature changes from 10°C to 90°C. Coefficient of expansion for
+               copper = 16.5 × 10-6 /°C.
+               Solution:
+                                   Δ L = L α ΔT
+                                        = 50 m × 16.5 × 10-6/°C × (90 − 10)°C
+                                        =   66000 × 10-6 m
+                                        = 0.066 m (Ans.)
+               Example 2:
+               A steel section of pipeline is 75 m long when out of service at ambient
+               temperature of 20°C. In service, it transports steam at 203°C. Assuming the
+               pipe is free to expand, what will the length of the section be at operating
+               temperature?
+                                      Chapter 9 • Thermal Expansion and Heat Transfer   355
+
+
+Solution:
+                       ΔL = LαΔT
+
+                             = 75 m × 12.0 × 10-6/°C × (203 − 20)°C
+                             = 0.165 m
+        final length of pipe = original length + expansion
+                             = 75 m + 0.165 m
+                             = 75.165 m (Ans.)
+
+Example 3:
+
+A steel shaft is 3 m long at 320°C. When allowed to cool to ambient
+temperature, the shaft shortens by 10.8 mm. Calculate the ambient temperature.
+
+Solution:
+Note: Here the shaft length is in metres, but the change in length is in
+      millimetres. Before the expansion equation can be applied, all lengths
+      must be in the same units, either metres or millimetres. Also, °T may be
+      replaced by T2 – T1, where T2 is the final temperature and T1 is the initial
+      temperature.
+
+       Let t1 represent the ambient temperature:
+
+                        ΔL = L α (T2 – T1)
+                                 ΔL
+                    T2 - T1 =
+                                 Lα
+                                      ΔL
+                         T1 = T2 –
+                                      Lα
+                                                  10.8 mm
+                             = 320°C –
+                                           3000 mm × 12.0 × 10-6 /oC
+
+                                             10.8 mm
+                             = 320°C –
+                                           0.036 mm/oC
+                             = 320°C – 300°C
+                             = 20°C (Ans.)
+356   A1 •Third Class • SI Units
+
+
+
+               Example 4:
+
+               A solid metal bar is 250 mm long at 13°C and 250.284 mm long at 93°C. What
+               is the coefficient of linear expansion for the metal?
+
+               Solution:
+               Note: For easy comparison between materials, all coefficients of expansion are
+                     normally expressed in terms of 10-6. Our answer should be stated in this
+                     format.
+
+                                    ΔL = LαΔT
+                                               ΔL
+                                      α =
+                                              L ΔT
+                                              (250.284 - 250) mm
+                                          =
+                                              250 mm × (93 - 13)o C
+
+                                               0.284 mm
+                                          =
+                                              20 000 mm oC
+                                          = 14.2 x 10-6/°C (Ans.)
+
+               Example 5:
+
+               A cast iron, circular plate has a diameter of 3.0 m when heated in a furnace to
+               300°C. What will be the diameter of the plate if it is removed from the furnace
+               and cooled in water to 10°C? For cast iron, α = 10.4 × 10-6 /°C.
+
+               Solution:
+               Note: The diameter of a solid plate is a linear dimension. The diameter (D) will,
+                     therefore, change according to the equation for linear expansion. Let d2
+                     be the final diameter and d1 the initial diameter. Since the plate cools it
+                     will contract, so that d2 will be less than d1.
+
+                       therefore:      ΔL = L α ΔT can be written as:
+
+                                      ΔD = d 1 α ΔT
+
+                                    d1 – d2 = d1 α Δ T
+                              3.0 m – d 2 = 3.0 m × 10.4 × 10-6/°C × (300 – 10)°C
+                                      – d 2 = 0.009 m – 3.0 m
+                                      – d 2 = –2.991 m
+                                       d 2 = 2.991 m (Ans.)
+                                      Chapter 9 • Thermal Expansion and Heat Transfer   357
+
+
+Example 6:
+
+A cast iron plate is 50 mm thick at ambient temperature of 21.5°C. To what
+temperature must the plate be heated to increase its thickness to 50.15 mm?
+α = 10.4 × 10-6/°C.
+
+Solution:
+Note: Thickness is a linear dimension, so let thickness be ‘L’ in the equation.
+      Realize that the plate will expand in other directions (width and length)
+      also, but the question is only concerned with the thickness.
+
+                          ΔL = LαΔT
+
+              (50.15 – 50) mm = 50 mm × 10.4 × 10-6/°C × (T2 – 21.5)°C
+                   0.15
+                                 = T2 – 21.5 °C
+              50 × 10.4 × 10-6
+                                          0.15
+                            T2 =                      + 21.5
+                                     50 × 10.4 × 10-6
+                                 = 288.5 + 21.5
+
+                                 = 310 °C (Ans.)
+
+
+Self Test Problems
+1.     At 20°C, the diameter of a brass cylinder is 260 mm. To what
+       temperature must the cylinder be heated to increase the diameter by 1.8
+       mm?
+                                                                 (Ans. 396 °C)
+
+2.     At 0°C, the length of a metal rod is 300 mm. At 100°C, its length is 300.5
+       mm. Calculate
+       (a) the coefficient of expansion for the metal and, (b) the temperature at
+           which the rod will be 300.15 mm long.
+                                                (Ans. a) 16.67 × 10-6/°C, b) 30°C)
+
+3.     What is the initial temperature, if a copper pipe is caused to expand in
+       length from 3 m to 3.006 m when the temperature is raised to 121.2°C?
+                                                                     (Ans. 0°C)
+
+4.     Determine the new thickness of a brass plate, if the original thickness is
+       60 mm at 20°C and the final temperature is 200°C.
+                                                                 (Ans. 60.2 mm)
+358   A1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 3
+                Given known conditions, calculate superficial expansion or
+                contraction, temperatures, and/or expansion coefficients for solids.
+
+
+
+
+               EQUATION FOR SUPERFICIAL (AREA) EXPANSION
+
+
+               The equation for superficial expansion is very similar to the equation for linear
+               expansion, since the three factors affecting superficial expansion are the original
+               area (A), the change in temperature (ΔT), and the coefficient of area expansion
+               (γ). If the value of γ is actually given, the equation may be written as:
+
+                                        Δ A = A γΔT
+
+               However, it is more common for only the coefficient of linear expansion (α) to
+               be stated. Since the coefficient of area expansion = 2 x coefficient of linear
+               expansion, the equation for area expansion can be written as:
+
+                                        Δ A = A × 2α × ΔT
+
+                       where       Δ A = change in area
+                                     A = original area
+
+                                   Δ T = change in temperature (°C)
+
+                                     α = the coefficient of linear expansion for the
+                                         material (/°C)
+               Example 7:
+               A steel plate has an area of 2.09 m2 at 195°C. Calculate its area when cooled to
+               10°C. The coefficient of expansion for steel = 12.0 × 10-6/°C
+               Solution:
+
+                                    ΔA = A × 2α × ΔT
+
+                                         = 2.09 m2 × 2 × 12.0 × 10-6/°C × (195 – 10)°C
+                                         = 0.009 m2
+                               final area = 2.09 m2 – 0.009 m2
+                                         = 2.08 m2 (Ans.)
+                                      Chapter 9 • Thermal Expansion and Heat Transfer   359
+
+
+Example 8:
+A metal sphere is 52.8 mm in diameter at 14°C. How much will the surface area
+change when the sphere is heated to 215°C, if the average coefficient of linear
+expansion for the metal is 5.76 × 10-6/°C?
+Solution:
+Note: The answer may be expressed in millimetres. Therefore, the calculation
+      can be done in millimetres, rather than converting to metres. The area of
+      a sphere equals 4πr2.
+
+             Original area, A = 4πr2
+                                                            2
+                                             ⎛ 52.8 mm ⎞
+                              = 4 × 3.1416 × ⎜         ⎟
+                                             ⎝     2   ⎠
+                                         2
+                              = 8758 mm
+
+              therefore: Δ A = A × 2 α × ΔT
+
+                              = 8758 mm2 × 2 × 5.76 × 10-6/°C × (215 – 14)°C
+                              = 20.3 mm2 (Ans.)
+Example 9:
+At 200°C, the radius of a circular plate is 1.5 m. When heated to 700°C, the area
+of the plate increases by 0.02 m2. Calculate the coefficient of expansion for the
+plate material.
+Solution:
+
+             Original area, A = 4πr2
+
+                              = π × (1.5 m)2
+                              = 7.07 m2
+
+                        Δ A = A × 2α × ΔT
+                                      ΔA
+                           α =
+                                   A × 2 × ΔT
+
+                                             0.02 m 2
+                               =
+                                   7.07 m 2 × 2 × (700 - 200)°C
+
+                                    0.02 m 2
+                               =
+                                   7070 m 2 °C
+                               = 2.83 × 10-6/°C (Ans.)
+360   A1 •Third Class • SI Units
+
+
+
+               Example 10:
+
+               A cylindrical pipe is composed of an alloy metal with a coefficient of expansion
+               equal to 11.4 × 10-6/°C. At 20°C, the pipe is 5 m long and 1.2 m diameter. To
+               what temperature must the pipe be heated to increase its surface area by 0.035
+               m2?
+
+               Solution:
+
+                             Original area, A = π d h
+                                              = 3.1416 × 1.2 m × 5 m
+                                              = 18.85 m2
+
+                                        Δ A = A × 2α × ΔT
+
+                                    or: Δ A = A × 2α × (T2 – T1)
+                                                     ΔA
+                             from which: T2 =             + T1
+                                                   A × 2α
+
+                                                              0.035 m 2
+                                              =                                   + 20o C
+                                                   18.85 m 2 × 2 × 11.4 × 10-6/oC
+                                              = 101.4 °C (Ans.)
+
+
+               Self Test Problems
+               5.      When cooled from 248°C, the diameter of a metal sphere becomes 72.0
+                       mm and its surface area changes by 88.4 mm2. If the coefficient of
+                       expansion for the metal is 11.5 × 10-6/°C, what is the final temperature?
+                                                                                       (Ans. 12°C)
+
+               6.      Calculate the original area of a rectangular glass plate if its dimensions
+                       become 1.3 m by 2.6 m after being heated from 7°C to 105°C.
+                                                                                  (Ans. 3.374 m2)
+
+               7.      A cylindrical shell, minus the heads, is stress relieved in a furnace after
+                       construction. Before entering the furnace the shell dimensions are 6 m
+                       long by 2 m diameter. If the surface area of the shell increases by 0.30
+                       m2 when the temperature increases from ambient (20°C) to furnace
+                       (480°C) temperature, what is the coefficient of expansion of the shell
+                       material?
+                                                                             (Ans. 8.65 × 10-6/°C)
+                                        Chapter 9 • Thermal Expansion and Heat Transfer   361
+
+
+
+
+OBJECTIVE 4
+Given known conditions, calculate volumetric expansion or
+contraction, temperatures, and/or expansion coefficients for solids or
+liquids.
+
+
+
+
+EQUATIONS FOR VOLUMETRIC EXPANSION
+
+
+For solids, the equation for volumetric expansion is very similar to the equation
+for linear expansion, since the three factors affecting volumetric expansion are
+the original volume (V), the change in temperature (Δt), and the coefficient of
+volumetric expansion (β). If the value of β is actually given, the equation may be
+written as:
+
+                         Δ V = V β ΔT
+However, since the coefficient of volumetric expansion = 3 × coefficient of
+linear expansion, as explained in Objective 1, the equation for volumetric
+expansion can be written as:
+
+                         Δ V = V × 3α × ΔT
+
+        where      Δ V = change in volume
+                      V = original volume
+
+                     Δ t = change in temperature (°C)
+
+                      α = the coefficient of linear expansion for the
+                          material (/°C)
+
+Special Note: When a hollow object or vessel, such as a tank, expands its
+              dimensions will change as if it is a solid (that is, it is not hollow).
+              Therefore, the expansion equation(s) may be applied directly to
+              hollow objects.
+
+For liquids, the coefficient of expansion refers to volumetric expansion only, so
+the equation for liquids will always be:
+
+                         Δ V = V β ΔT
+362   A1 •Third Class • SI Units
+
+
+
+               Example 11:
+
+               If a solid brass cube measures 80 mm by 80 mm by 80 mm at 13°C, what volume
+               will it occupy when heated to 78°C? For brass, α = 18.4 × 10-6/°C.
+
+               Solution:
+                     Original volume, V = 80 mm × 80 mm × 80 mm
+                                         = 512 000 mm3
+
+                                   Δ V = V × 3 α × ΔT
+                                         = 512 000 mm3 × 3 × 18.4 × 10-6/°C × (78 - 13)°C
+                                         = 1837 mm3
+
+                           Final volume: = V + Δ V
+                                         = 512 000 mm3 + 1837 mm3
+                                         = 513 837 mm3 (Ans.)
+
+               Example 12:
+
+               At 73°C, the diameter of an aluminum sphere is 70 mm. After heating, the
+               volume of the sphere is 181 218 mm3. Calculate the final temperature of the
+               sphere. Given: α = 23.8 × 10-6/°C.
+
+               Solution:
+               Note: Let T2 represent the final temperature of the sphere.
+
+                           volume at 73°C = 4 π r3
+                                             3
+                                           = 4 × 3.1416 × (35 mm)3
+                                             3
+                                           = 179 595 mm3
+
+                                     Δ V = V2 - V1
+                                           = 181 218 mm3 - 179 595 mm3
+                                           = 1623 mm3
+
+                            but:     Δ V = V × 3 α × Δt
+
+                            or:      Δ V = V × 3 α × (T2 - T1)
+                                        Chapter 9 • Thermal Expansion and Heat Transfer   363
+
+
+
+                                     ΔV
+from which:         T2 – T1 =
+                                    V × 3α
+                                     ΔV
+                        T2 =               + T1
+                                    V × 3α
+
+                                             1623 mm 3
+                           =                                   + 73oC
+                                    179 595 mm × 23.8 × 10 / C
+                                               3          -6 o
+
+
+
+                           = 126.6°C + 73°C
+                           = 199.6°C (Ans.)
+
+Example 13:
+
+A steel tank is 15 m in circumference and 10 m high at 100°C. Calculate its
+volume at 18°C.
+
+Solution:
+                                     circumference
+            diameter at 100°C =
+                                           π
+                                      15 m
+                                =
+                                     3.1416
+                                = 4.775 m
+
+       and:          volume = 0.7854 d2 × h
+                                = 0.7854 × (4.775 m)2 × 10 m
+                                = 179.076 m3
+
+       then:           Δ V = V × 3α × ΔT
+                                = 179.076 m3 × 3 × 12.0 × 10-6/°C × (100 – 18)°C
+                                = 0.529 m3
+
+               volume at 18°C = V – Δ V
+
+                                = 179.076 m3 – 0.529 m3
+
+                                = 178.547 m3 (Ans.)
+364   A1 •Third Class • SI Units
+
+
+
+               Example 14:
+
+               A liquid occupies 100 mm3 at 10°C and 103.76 mm3 at 50°C. What is the
+               coefficient of expansion for the liquid?
+
+               Solution:
+                                         Δ V = V β ΔT
+                                                    ΔV
+                                           β =
+                                                   V × ΔT
+
+                                                     (103.76 - 100) mm 3
+                                               =
+                                                   100 mm 3 × (50 - 10)oC
+
+                                               = 9.4 × 10-4/°C (Ans.)
+
+               Example 15:
+
+               A cylindrical storage tank is 10 m high and 25 m in diameter. It is filled to a
+               depth of 9.93 m with oil, having a coefficient of volumetric expansion of
+               4.4 × 10-4/°C. To the nearest degree, how much will the temperature of the oil
+               have to change to make it completely fill the tank? Neglect the expansion of the
+               tank.
+
+               Solution:
+               Note: In reality, the tank will expand also. However, we are told to ignore the
+                     tank, thus assuming that the tank volume doesn’t change. The change in
+                     volume of the oil will be the difference between the oil volume at the
+                     start and the volume of the tank.
+
+                                   volume of tank = 0.7854 d 2 × h
+                                                   = 0.7854 × (25 m)2 × 10 m
+                                                   = 4908.75 m3
+
+                                    volume of oil = 0.7854 d 2 × h
+                                                   = 0.7854 × (25 m)2 × 9.93 m
+                                                   = 4874.39 m3
+
+                         allowable oil expansion = volume of tank – volume of oil
+                                                   = 4908.75 m3 – 4874.39 m3
+                                                   = 34.36 m3
+                                     Chapter 9 • Thermal Expansion and Heat Transfer   365
+
+
+
+                           ΔV = V×β×ΔT
+                                      ΔV
+                            Δt =
+                                     V × ΔT
+
+                                              34.36 m 3
+                                 =
+                                      4874.39 m 3 × 4.4 × 10-4 /oC
+
+                                       34.36 m 3
+                                 =
+                                      2.14 m 3/oC
+
+                                 = 16°C (Ans.)
+
+
+Self Test Problems
+8.    How much does the volume of a 100 mm diameter copper sphere
+      change when the sphere is heated from 20°C to 185°C?
+                                                         (Ans. 4276.5 mm3)
+
+9.    What is the final volume of a brass sphere if its diameter at 240°C is 72
+      mm and it is cooled to 50°C?
+                                                           (Ans. 193382.5 mm3)
+
+10.   A tank is made of a special metal for corrosion resistance. When in
+      service, a heating coil increases the tank temperature to 90°C, from
+      ambient temperature, which is 21°C. Before heating, the tank is 4.7 m
+      diameter and 6 m high. If the volume changes by 0.20 m3 when the tank
+      is fully heated, what is the coefficient of linear expansion of the tank
+      metal?
+                                                           (Ans. 9.28 × 10-6/°C)
+
+11.   A steel tank is 6 m in diameter and 9 m high at -15°C. If it is completely
+      full of gasoline at that temperature, but the temperature then increases to
+      22°C, how much gasoline will overflow the tank? Include tank
+      expansion in your calculations. Given: for steel, α = 12 × 10-6/°C and for
+      gasoline, β = 12 × 10-4/°C.
+                                                                   (Ans. 11.0 m3)
+366   A1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 5
+                Calculate the stress produced in a pipe or its supports when thermal
+                expansion is restricted.
+
+
+
+
+               STRESS AND STRAIN – A REVIEW
+
+               This objective requires a basic understanding of stress and strain. Chapter #,
+               “Strength of Materials; Bending of Beams”, explained stress and strain in
+               materials and the key concepts were described as follows:
+
+                       • Stress is created within a material when an external load (force) is
+                         applied to the material. The stress may be calculated, using the
+                         following formula.
+                                                Load (newtons, N)
+                                   Stress =                2
+                                                                  where N/m2 = pascals
+                                                   Area (m )
+
+                       • Strain occurs when tensile or compressive forces cause the
+                         deformation of a material. A tensile force will tend to increase the
+                         length of a material, while a compressive force will tend to decrease
+                         the length. Linear strain is defined as “the ratio of the change in
+                         length of an object to the original length of the object”. Strain has no
+                         units and can be calculated as follows:
+                                                         change in length (ΔL )
+                                   Linear Strain (ε) =
+                                                          original length ( L )
+
+                       • Modulus of Elasticity (or “elastic modulus”) is a constant value for
+                         any given material, which defines the relationship between stress and
+                         strain, within the elastic limit, for that material. The Modulus of
+                         Elasticity (E) relates stress to strain in the following equation:
+
+                                                   Stress (N/m 2 )
+                                           E =
+                                                       Strain
+                       •   From this equation, the units for the modulus of elasticity are shown
+                           as N/m2. However, 1 N/m2 = 1 Pa. The actual modulus is usually
+                           quoted in giga-pascals (GPa), where 1 GPa = 109 Pa. Examples of the
+                           modulus are:
+
+                                       Steel:   200 Gpa = 200 × 106 kPa
+                                        Chapter 9 • Thermal Expansion and Heat Transfer   367
+
+
+
+                   Copper:     110 Gpa = 110 × 106 kPa
+                Aluminum:       70 Gpa = 70 × 106 kPa
+
+       • The modulus equation can be rearranged to give Hooke’s Law,
+         which states that:
+
+                     Stress = E × Strain
+
+
+
+STRESS DUE TO RESTRICTED THERMAL EXPANSION
+
+
+When an object, such as a pipeline, is supported in such a way that it is prevented
+from expanding when heated or contracting when cooled, stresses will be
+established within the material. The amount of stress may be calculated, using
+Hooke’s Law, the modulus of elasticity, and the relationship between stress and
+strain, provided the following consideration is given:
+
+Although there is no actual change in length, the strain may be considered as if a
+change did occur. That is, if expansion had not been restricted the object would
+have expanded by a certain amount, Δ L. However, this same change in length
+may be created by applying a load to the object, producing stress and strain, with
+the strain being equal to Δ L / L. The strain due to restricted thermal expansion
+can, therefore, be stated as:
+
+                               change in length if expansion is not restricted
+                 Strain =
+                                                   length
+
+And stress can be stated as:
+
+                 Stress = E × Strain
+                                   change in length if expansion is not restricted
+                         = E×
+                                                       length
+
+Example 16:
+
+A steel steam line is assembled at ambient temperature of 20°C. One section of
+the line is 15 m long and is anchored solidly to vertical supports at each end.
+What is the stress in this section of the line when it is heated to operating
+temperature of 310°C? For steel, α = 12 × 10-6/°C and E = 200 × 106 kPa.
+368   A1 •Third Class • SI Units
+
+
+
+               Solution:
+
+                   If free to expand:     ΔL = LαΔT
+
+                                                 = 15 m ×12 × 10-6/°C × (310 – 20)°C
+                                                 = 0.0522 m
+
+                                                       ΔL
+                                        Strain =
+                                                       L
+                                                       0.0522 m
+                                                 =
+                                                         15 m
+                                                 = 0.00348
+
+                                        Stress = E × Strain
+
+                                                 = 200 × 106 kPa × 0.00348
+                                                 = 696 000 kPa (Ans.)
+
+               Example 17:
+
+               During construction, a section of flanged, straight, steel pipe is connected
+               between two rigid vessels, at a temperature of 21°C. The distance between
+               vessel flanges is 12 m and the compressive stress in the pipe, when heated to
+               operating temperature is 540 MPa. What is the operating temperature?
+               E = 200 ×106 kPa.
+
+               Solution:
+               Note: Let operating temperature be t 2
+                                                                  Stress
+                     at operating temperature:       Strain =
+                                                                    E
+                                                                   540 000 kPa
+                                                            =
+                                                                  200 × 106 kPa
+                                                            = 0.0027
+
+                     if free to expand from cold:     Δ L = L × Strain
+
+                                                            = 12 m × 0.0027
+                                                            = 0.0324 m
+                                      Chapter 9 • Thermal Expansion and Heat Transfer   369
+
+
+
+      due to thermal expansion:      ΔL = LαΔT
+                                               ΔL
+                                     ΔT =
+                                               Lα
+                                                    0.0324 m
+                              T2 – 21°C =
+                                               12 m × 12 × 10-6 /oC
+                                      T2 = 225°C + 21°C
+                                           = 246 °C (Ans.)
+
+
+Self Test Problems
+12.    A horizontal aluminum brace is 50 mm diameter and 4 m long. If the
+       brace is restricted from expanding due to the structure it supports and
+       the temperature increases by 150°C, how much does the stress in the
+       brace increase? For aluminum, α = 23.8 × 10-6/°C, and E = 70 GPa.
+                                                            (Ans. 250 000 kPa)
+
+13.    A straight section of steel steam pipe is installed in a boiler house,
+       without any allowance for thermal expansion. If the pipe is secured in
+       place at 15°C, with a length of 8 m, what is the stress in the pipe, in MPa,
+       when the temperature increases to 260°C?
+                                                                    (Ans. 558 MPa)
+
+14.    A steel beam, 11 m long at ambient temperature of 20°C is heated to
+       210°C and then bolted at each end to immovable supports. What is the
+       stress in the beam when it cools to 50°C?
+                                                         (Ans. 384 000 kPa)
+
+15.    What temperature change is required to cause a rigidly supported copper
+       pipe, 12 m long and stress-free, to develop a stress of 650 MPa? For
+       copper, α = 16.5 × 10-6/°C, and E = 110 × 106 kPa
+                                                                (Ans. 358.1 °C)
+370   A1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 6
+                Explain the methods of heat transfer: conduction, convection, and
+                radiation.
+
+
+
+
+               METHODS OF HEAT TRANSFER
+
+
+               Heat will flow between two bodies if they are at different temperatures, with the
+               heat flowing from the body at higher temperature to the body at lower
+               temperature. There are three methods by which the transfer of heat energy takes
+               place. These are:
+
+                       •   Conduction
+                       •   Convection
+                       •   Radiation
+
+               Conduction
+
+               This method involves the flow of heat from molecule to molecule within a single
+               solid object or from the molecules of one object to those of another object when
+               the two are in direct contact. Molecules at a high temperature are in rapid
+               vibration and this vibration is transferred, through molecular collision, to
+               adjacent molecules within the same body. This causes the adjacent molecules to
+               vibrate faster, thus increasing the temperature.
+
+               This vibration transfer, and subsequent heat transfer, will also occur between the
+               molecules of two different objects (or substances). If one object is at a higher
+               temperature its molecules will be vibrating faster than those of the second object.
+               Upon contact, the vibration energy will be passed to the second object, resulting
+               in a transfer of heat and a temperature increase in the second object.
+
+               An example of conduction is an iron bar having one end in contact with a flame.
+               The other end will soon become hot due to the conduction of heat from
+               molecule to molecule through the iron.
+
+               Convection
+
+               Heat transfer by convection involves the movement of a fluid (ie. a liquid or a
+               gas). When a fluid is in contact with a hotter surface, the fluid near that surface
+               will be heated, causing the fluid to expand and its density to decrease. Cooler,
+                                       Chapter 9 • Thermal Expansion and Heat Transfer   371
+
+
+denser fluid will displace the heated fluid and will, in turn, become heated. This
+continuing process of heat transfer establishes a circulation of fluid (called a
+convection current), which then carries heat throughout the fluid.
+
+One example involves water in a boiler, which is heated by means of convection
+currents. The part of the water in contact with the hot tube walls or shell will be
+heated and will be displaced by cooler water, which in turn is heated and
+displaced.
+
+Likewise, hot gases rising in a boiler stack, air rising from a room radiator, water
+heated in a heat exchanger and rising into a storage tank are all examples of
+convection. These are examples of natural convection, in which the fluid
+motion is created without the use of mechanical devices.
+
+If fluid movement is created by a pump or a fan, heat is being transferred by
+forced convection. Examples are a pump circulating hot water through a
+building heating system, a fan forcing air through an automobile radiator, or a
+forced draft fan pushing hot gases through a boiler.
+
+Radiation
+
+Heat transfer by radiation involves the transmission of electromagnetic waves.
+All bodies emit these waves and the higher the body's temperature the greater
+will be the emission. These waves are similar to light waves in they travel in
+straight lines and are able to pass through a vacuum. When they strike another
+body they are absorbed, reflected, or transmitted through, depending upon the
+material of the body. If the waves are absorbed by a body, the waves will increase
+the molecular activity of the body, thus creating an increase in temperature.
+
+The condition of a body's surface will determine the amount that is absorbed or
+reflected. A black, rough surface will readily absorb the radiant energy. A
+smooth, highly polished surface will reflect most of the radiant energy. Some
+substances, such as air, will absorb a small portion of the radiant energy, but will
+permit the majority of the energy to pass through.
+
+A typical example of radiation is heat reaching the earth from the sun. The
+energy waves first pass through the vacuum above the earth's atmosphere and
+then through the atmosphere itself where a portion is absorbed. Upon striking
+the earth's surface the remaining energy is absorbed and converted to heat.
+
+In a steam boiler, radiation occurs in the furnace. Any heating surfaces that are
+directly exposed to the furnace will receive heat directly by radiation from the
+flame. These include the waterwalls and some generating tubes of a watertube
+boiler, radiant superheater tubes (located at the outlet of the furnace), and the
+furnace walls of a firetube boiler.
+372   A1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 7
+                Define thermal conductivity and calculate the quantity of heat
+                conducted, the temperature difference, or the material thickness
+                when heat is transferred through flats walls and plates.
+
+
+
+
+               THERMAL CONDUCTIVITY
+
+
+               The term “thermal conductivity” refers to the ability of a material to conduct
+               heat. This ability is largely due to the very nature of the material itself. In
+               general, metals will conduct heat much more readily than will other materials,
+               such as brick, glass, asbestos, and air. The latter materials are common
+               components of insulation, due to their very low ability to conduct heat.
+
+               Most materials are assigned a coefficient of thermal conductivity, denoted by
+               the letter, k, or by the Greek letter lambda, λ.
+
+               This coefficient of thermal conductivity (often shortened to simply ‘thermal
+               conductivity’) is a property that is unique to each material. It indicates the
+               number of joules of heat that will be conducted in 1 second, through 1 metre of
+               material thickness and 1 m2 of area, when the temperature difference between
+               the points is 1°C. The units for k may be explained as follows:
+
+                                                   joule/second × metre
+                                          k =
+                                                       metre 2 × oC
+                     but:     1 joule/second = 1 watt (W)
+                                                    watts (W)         W
+                     therefore:           k =                    =
+                                                   metre × °C        m oC
+
+               For example, the thermal conductivity for steel is 45 W/m°C. This means that 45
+               joules of heat will be conducted over each square metre of area, through a distance
+               of 1 metre, if the temperature difference is 1°C. The following table shows
+               thermal conductivities of some common materials.
+                                     Chapter 9 • Thermal Expansion and Heat Transfer         373
+
+
+
+                          Material        k (W/m°C)                                TABLE 3
+                          Aluminum         206                                     Typical Coefficients of
+                          Steel             60                                     Thermal Conductivity
+                          Brass            104
+                          Copper           380
+                          Iron              70
+                          Glass              1
+                          Asbestos           0.09
+                          Brick              0.6
+                          Cork               0.043
+                          Air                0.025
+
+
+Calculating Heat Transferred by Conduction
+
+The amount of heat transferred through a layer of material by conduction will
+depend upon the following factors:
+       - the temperature difference across the layer
+       - the material through which the transfer occurs
+       - the total time of transfer
+       - the thickness of the layer
+       - the surface area of the layer
+
+The following formula will determine the heat conducted through a flat plate or
+wall:
+
+                              k A t ΔT
+                       Q =
+                                 L
+     where:
+                       Q = heat conducted, in joules (J)
+                       k = thermal conductivity of the material (W/m°C)
+                      A = area (m2)
+                        t = time (seconds)
+                     Δ T = temperature difference (°C)
+                       L = length of heat path or thickness of material (m)
+
+Example 18:
+
+How many megajoules of heat are conducted in 3 hours through a steel plate 3
+cm thick having an area of 4 m2 if the temperatures of the two sides are kept at
+800°C and 240°C respectively? For steel, k = 60 W/m°C.
+374   A1 •Third Class • SI Units
+
+
+
+               Solution:
+                                                k A t ΔT
+                                         Q =
+                                                   L
+
+                                              60 W/m oC × 4 m 2 × 10800 s × (800 - 240)o C
+                                            =
+                                                                0.03 m
+                                            = 3.628 × 1010 Joules
+                                            = 48 384 MJ (Ans.)
+
+               Example 19:
+
+               A room in a building has single-pane glass windows that cover 1/4 of the area of
+               the outside wall. The outside wall is brick, 25 mm thick, 4 m high and 9 m wide.
+               If the glass is 6.5 mm thick, outside temperature is – 10°C and inside
+               temperature is 20°C, how much heat is lost through the outside wall in one hour?
+               For glass, use k = 0.838 W/m°C and for brick, k = 0.04 W/m°C.
+
+               Solution:
+
+                           Area of glass = 4 m × 9 m × 0.25 = 9 m2
+                           Area of brick = 4 m × 9 m × 0.75 = 27 m2
+
+                                                k A t ΔT
+                     through glass:      Q =
+                                                   L
+
+                                                1.0 W/m oC × 9 m 2 × 3600 s × 30 o C
+                                            =
+                                                            0.0065 m
+                                            = 1.49 × 108 J
+
+                                                k A t ΔT
+                     through brick:      Q =
+                                                   L
+
+                                                0.6 W/m oC × 27 m 2 × 3600 s × 30o C
+                                            =
+                                                             0.025 m
+                                            = 6.998 × 107 J
+
+                                   total Q = 1.25 × 108 + 4.667 × 106 J
+
+                                            = 129.667 × 106 J
+
+                                            = 129.667 MJ (Ans.)
+                                      Chapter 9 • Thermal Expansion and Heat Transfer   375
+
+
+Example 20:
+
+A glass window in a refrigerated room has a surface area of 3.5 m2. Heat transfer
+is designed at 15 MJ/hr when a temperature difference of 20°C exists across the
+window. Assuming for this glass that k = 1.0 W/m°C, how thick must the glass
+be?
+
+Solution:
+                               k A t ΔT
+                       Q =
+                                  L
+                               k A t ΔT
+                       L   =
+                                  Q
+
+                               1.0 W/m oC × 3.5 m 2 × 3600 s × 20o C
+                       L =
+                                            15 × 106 J
+
+                           = 0.0171 m
+                           = 16.8 mm (Ans.)
+
+Example 21:
+
+The shell diameter of a large heat exchanger is 1.6 m. The flat endplate (cover) at
+one end is made of steel, 52 mm thick, and is uninsulated. If the maximum heat
+loss permitted through the cover, to avoid insulating the cover, is 120 MJ/h, what
+is the temperature difference allowed across the head?
+
+Solution:
+                               k A t ΔT
+                       Q =
+                                  L
+                                QL
+                     ΔT =
+                               k At
+
+                                     120 × 106 J × 0.052 m
+                           =
+                                60 W/m oC × 0.7854 × 1.62 × 3600 s
+
+                                6240000
+                           =              °C
+                                434294.78
+                           = 14.36°C (Ans.)
+376   A1 •Third Class • SI Units
+
+
+
+
+               Self Test Problems
+               16.     A concrete wall measures 3 m high by 6 m long by 15 cm thick. Inside
+                       the temperature is 70°C and outside is 30°C. If k for concrete = 1.688
+                       W/m°C. how much heat is lost through the wall in 8 hours?
+                                                                             (Ans. 233.35 MJ)
+
+               17.     A rectangular access opening at the base of a chimney is closed with
+                       brickwork. 7.5 MJ/h of heat are lost through the brickwork when the
+                       internal temperature is 400°C and ambient temperature is 20°C. How
+                       thick is the brickwork if its dimensions are 1.2 m by 1.5 m?
+                                                                                   (Ans. 197 mm)
+
+               18.     What is the average temperature difference across a circular copper plate,
+                       13 mm thick by 2.5 m diameter, if heat loss through the plate is 75 MJ
+                       every 2.5 hours?
+                                                                                    (Ans. 209°C)
+

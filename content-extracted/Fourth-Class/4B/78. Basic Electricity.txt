@@ -1,0 +1,956 @@
+                                                                             4th Class • Part B1
+
+                                                            CHAPTER 78
+
+
+                                                          Basic Electricity
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the concepts of basic electricity and perform simple calculations using voltage,
+    current, resistance and power.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the atomic structure of matter and its relationship to electricity.
+
+    2. Describe basic electrical circuits.
+
+    3. State Ohm’s Law and apply it to single resistor circuits.
+
+    4. Apply Ohm’s Law to series resistance circuits.
+
+    5. Apply Ohm’s Law to parallel resistance circuits.
+
+    6. List the factors affecting resistance.
+
+    7. Calculate the power developed in an electrical circuit.
+
+
+
+
+                                                                                                   185
+                                                                    Unit 19 • Chapter 78 • Basic Electricity
+186
+
+
+      INTRODUCTION
+      An understanding of basic electricity is required to understand the conversion of mechanical energy to
+      electrical energy and its transfer from the place of generation to where it will ultimately be used.
+
+
+
+
+                                             Fourth Class • Part B1
+Unit 19 • Chapter 78 • Basic Electricity                                                                            187
+
+
+
+  O BJECTIVE 1
+    Describe the atomic structure of matter and its relationship to electricity.
+
+
+
+
+ ATOMIC             MOLECULAR STRUCTURE
+The forces of electricity play an important part in the molecular structure of all substances. An understanding
+of basic atomic structure will help in understanding how electricity is produced and transmitted.
+The atom is the smallest unit of a pure substance (element) that will still exhibit the properties of that pure
+substance. Atoms combine with those of other elements to form molecules of a new substance called a
+compound. The atom is composed of a nucleus around which electrons orbit, much the same as planets do
+around the sun. The mass of the atom is concentrated in the nucleus which contains protons and neutrons.
+The mass of the electrons is small compared to that of the protons and neutrons. Electrons have a negative
+electrical charge, protons have a positive one and neutrons are neutral; having neither.
+A basic law of electricity is: unlike charges attract while like charges repel each other. In an atom, the elec-
+trons are attracted to the protons in the nucleus. This electrical attraction prevents the electrons from flying
+away from the atom due to the centrifugal force of the electrons’ circular orbit (Figure 1).
+
+Figure 1          Atomic Structure of Helium
+
+
+
+
+Each atom of an element has the same definite number of electrons, protons, and neutrons unique to that
+element, as indicated in Table 1.
+It is the diﬀerence in the structure of the atom that gives each element its own set of electrical, chemical and
+physical properties.
+The electrons form “shells” about the nucleus of the atom. The first shell may contain up to 2 electrons. The
+next may contain 8, the third shell, 18. The outermost shell may have up to 32 electrons. If the outer shell
+contains only 1 electron, as do copper and silver, the electron in the outer shell is not bound tightly to the
+nucleus; it may drift randomly from atom to atom. These materials (with one atom) are good conductors;
+that is, they conduct electricity easily. Atoms that have greater than three electrons in the outer shell are
+not good conductors. Some will not conduct electricity at all (insulators), while others fall into a class called
+semiconductors.
+
+Table 1             Atomic Composition of Some Common Elements
+
+                       Electrons           Protons              Neutrons
+Hydrogen                    1                  1                     0
+Helium                      2                  2                     2
+Carbon                      6                  6                     6
+Oxygen                      8                  8                     8
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                            Unit 19 • Chapter 78 • Basic Electricity
+188
+
+
+      D.C. ELECTRICAL CURRENT
+      If an electrical potential or voltage is placed across a conductor, such as a length of copper wire, the electrons
+      will drift from the negative end towards the positive end of the wire.
+      The flow of electrons in a uniform direction is called an electrical current flow (Figure 2). When the current
+      flow is continuous in one direction (i.e. negatively charged electrons moving to a positively charged termi-
+      nal), it is called Direct Current (DC).
+      Figure 2          Electron Flow
+
+
+
+
+      Prior to the discovery of electrons, electrical current was said to flow from a higher potential to a lower
+      potential (from positive to negative) which is called conventional current flow (Figure 3). Since the discovery
+      of electrons, it has been determined that they have a negative charge and flow from negative to positive
+      which is called electron flow. Once something is defined by convention, it stays around for a long time, so
+      throughout this course “conventional current flow” is used unless stated otherwise. The term, “electron
+      flow”, is used extensively in electronics.
+
+      Figure 3            Conventional Current Flow
+
+
+
+
+      Certain devices develop what is called an electromotive force (E) which is the electrical pressure or force
+      that causes current flow. It may be produced by a chemical process as in a battery, by a mechanically driven
+      generator or by photovoltaic cells (commonly called photocells). The magnitude of an electromotive force
+      is measured in volts (V). Placing a potential across a wire means that there is a potential diﬀerence (voltage
+      diﬀerence) from one end of the wire to the other. A standard dry cell has a potential diﬀerence, or an electro-
+      motive force, of 1.5 volts. This potential diﬀerence is the electrical pressure that causes current to flow. The
+      unit of measure for electrical current flow is the ampere (A); it is defined in terms of the quantity of electrons
+      flowing past a given point in a given time.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 19 • Chapter 78 • Basic Electricity                                                                               189
+
+
+
+  O BJECTIVE 2
+    Describe basic electrical circuits.
+
+
+
+
+BASIC ELECTRICAL CIRCUITS
+A schematic diagram of a simple circuit is shown in Figure 4. In this circuit, the battery supplies an electro-
+motive force that causes current to flow through the conductors (wires) to the load and then return to the
+battery.
+
+ Figure 4          Simple Circuit
+
+
+
+
+The electrical circuit used in a flashlight is shown in Figure 5. The circuit shown in Figure 5(a) is called an open
+circuit because the switch is open and no current flows through the circuit, even though the battery supplies
+an electromotive force. When the switch is closed (Figure 5(b)), the circuit is complete, current flows and the
+lamp lights up. In this example, the light bulb is the load, or resistance. A closed circuit has no gaps in it and
+allows a current to flow.
+
+ Figure 5          Flashlight Circuit
+
+
+
+
+                           (a)                                                     (b)
+
+
+A circuit for a small electrical motor is shown in Figure 6. When the switch is closed, an electromotive force is
+supplied to the motor causing it to produce mechanical power. A fuse has been added to protect the motor,
+wiring and supply, in case of an overload. If the motor is overloaded, excessive current will flow, causing the
+fuse to melt and open the circuit before any damage occurs to the power supply system.
+ Figure 6          Motor Circuit
+
+
+
+
+                                            Fourth Class • Part B1
+                                                                           Unit 19 • Chapter 78 • Basic Electricity
+190
+
+
+      Electrical Switches
+      A switch is a mechanical device used to open or close electrical circuits in order to stop or start current flow.
+      Many diﬀerent types of switches are used. Figure 7 provides the simplest examples along with their respec-
+      tive symbols used in electrical drawings.
+      Knife switches consist of one or more copper blades hinged at one end. Clips mounted on the opposite end
+      of a nonconductive base each accept a blade when the switch is closed; both ends of the switch are pro-
+      vided with terminals to which the circuit wires are connected. The switch may be enclosed in a metal or fire
+      resistant box and often has a handle on the outside of the enclosure so the switch may be operated without
+      opening the door. Upward movement of the switch handle is usually required to close the switch so that it
+      will not close due to the force of gravity acting on the handle.
+      The switches shown in Figure 7 are of the single throw variety where, from the open position, blade move-
+      ment is limited to one direction in order to close the switch.
+      Figure 7         Electrical Switches
+
+
+
+
+                          (a)                                                   (b)
+
+      The switch in Figure 7(a) is also a single pole because it opens only one side or one lead in a circuit as shown
+      in Figure 8(a).
+
+      Figure 8        Single and Double Pole Switches
+
+
+
+
+                                    (a)
+
+
+
+
+                                    (b)
+
+
+      A double pole switch, shown in Figures 7(b) and 8(b), is one that simultaneously opens or closes both sides
+      or leads in a circuit. It is composed of four stationary terminals, two on each side of the switch, and two mov-
+      able blades connected together by a nonconducting material so both blades can be moved together.
+      A triple pole, single throw switch is one that opens or closes three conductors of an electrical circuit.
+
+
+                                                 Fourth Class • Part B1
+Unit 19 • Chapter 78 • Basic Electricity                                                                           191
+
+
+
+  O BJECTIVE 3
+      State Ohm’s Law and apply it to single resistor circuits.
+
+
+
+
+OHM’S LAW
+Ohm’s Law shows the relationship between resistance (R), current (I) and applied voltage, or electromotive
+force (E). If the voltage applied to a circuit is increased, the pressure causing electrons to flow through the
+circuit is increased. The increase in pressure causes greater current flow. If the resistance to current flow is
+increased, current flow is decreased. Both of these statements can be represented in this formula:
+
+
+         Current = electromoti ve force
+                   _________________
+                        resistance
+
+or:
+                I= E
+                   __
+                   R
+
+where:
+                I = current flow in amperes (A)
+               E = electromotive force (applied voltage) in volts (sometimes the letter V for voltage is
+                   substituted for E)
+               R = resistance in ohms (Ω)
+This relationship is known as Ohm’s Law.
+The ohm ( symbol: Ω ) is the SI unit of electrical resistance, named after German physicist Georg Ohm.
+An ohm is defined as the amount of resistance that will allow 1 ampere of current to flow through it when an
+electromotive force of 1 volt is applied.
+When any two of the quantities of current, voltage or resistance are known, this formula can be used to
+calculate the third, or unknown quantity, by transposing. Ohm’s law may be transposed to show that:
+               E = IR
+and
+                   E
+               R = __
+                    I
+
+
+
+
+                                            Fourth Class • Part B1
+                                                                        Unit 19 • Chapter 78 • Basic Electricity
+192
+
+      Example 1:
+      Calculate the current flow in a circuit where the electromotive force (voltage) is 6 V and the resistance is
+      6 Ω.
+
+      Solution:
+      Figure 9 can represent the circuit schematically. The current flow in this circuit is determined by applying
+      Ohm’s law.
+
+      Figure 9             Circuit
+
+
+
+
+      Given:
+               E=6V
+               R=6Ω
+               I=?
+
+
+      Then:
+                   E
+               I = __
+                   R
+
+                  = 6___
+                      V
+                     6Ω
+
+                  = 1 A (Ans.)
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 19 • Chapter 78 • Basic Electricity                                                                    193
+
+
+Example 2:
+Find the voltage drop across a resistor with 10 Ω resistance when a current of 3 A is flowing through it.
+
+Solution:
+The circuit can be represented by Figure 10.
+Figure 10           Circuit
+
+
+
+
+Given:
+         R = 10 Ω
+         I=3A
+         E=?
+
+
+Solution:
+             E
+         I = __
+             R
+
+May be transposed to arrive at:
+         E=I×R
+            = 3 A × 10 Ω
+            = 30 V (Ans.)
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                           Unit 19 • Chapter 78 • Basic Electricity
+194
+
+
+
+        O BJECTIVE 4
+          Apply Ohm’s Law to series resistance circuits.
+
+
+
+
+      SERIES RESISTANCE CIRCUITS
+      If two or more resistances are placed in series in a circuit, the total series resistance will be the sum of the
+      resistances. Likewise the voltage drop will be the sum of the individual voltage drops.
+              Rs = R1+ R2 + R3 + . . .
+              Es = E1+ E2 + E3
+      When resistances are connected in series, the current must flow through each resistance in turn. This flow
+      increases the total resistance of the circuit. In Figure 11, the resistances are shown connected in series.
+
+      Figure 11          Series Circuit
+
+
+
+
+      The total resistance to current flow is equal to:
+               Rs = R1+ R2 + R3
+                   =1Ω+2Ω+3Ω
+                   =6Ω
+      However, in a series circuit, the current flow is the same in all parts of the circuit. This is because the elec-
+      trons have no choice but to flow through the conductor and it’s resistors. So, an ammeter installed anywhere
+      on the line will read the same current flow.
+              ITotal= I1= I2 = I3 (Figure 11)
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 19 • Chapter 78 • Basic Electricity                                                                          195
+
+
+The equivalent circuit can be drawn as shown in Figure 12.
+
+Figure 12            Equivalent Series Circuit
+
+
+
+
+Current flow is determined from Ohm’s Law:
+        I= E__
+            R
+        I = 6___
+               V
+             6Ω
+          =1A
+The voltage drop across R1 is determined from Ohm’s Law:
+         E = IR
+            =1A×1Ω
+
+            =1V
+Continuing on with R2 and R3, it can be determined that the voltage drop across R2 is 2 V and across R3 is 3 V.
+
+By adding the voltage drop across each resistor, it can be seen that the total voltage drop is equal to the
+supply voltage:
+         Eb = E 1 + E 2 + E 3
+         6V=1V+2V+3V
+
+Example 3:
+Find the voltage drop across each resistor in a series circuit composed of a 10 Ω and a 20 Ω resistance
+connected to a 90 V power supply.
+
+Solution:
+Given:
+         Eb = 90 V
+         R1 = 10 Ω
+         R2 = 20 Ω
+
+
+
+
+                                                 Fourth Class • Part B1
+                                                                           Unit 19 • Chapter 78 • Basic Electricity
+196
+
+      First, draw a schematic of the circuit (Figure 13).
+
+      Figure 13          Circuit
+
+
+
+
+      In order to find the voltage drop across a resistor, the formula E = IR is used. However, I is not given, but may
+      be determined from
+                   E
+               I =__
+                  Rs
+
+      where Rs is the total series resistance:
+               Rs = R1 + R2
+                  = 10 Ω + 20 Ω
+                  = 30 Ω
+      Now:
+              I= E
+                 __
+                 Rs
+
+                = 90 V
+                  ____
+                  30 Ω
+
+
+                =3A
+      The voltage drop across R1 and across R2 is now determined by:
+              E1 = IR1
+                  = 3 A × 10 Ω
+                  = 30 V (Ans.)
+              E2 = IR2
+                  = 3 A × 20 Ω
+                  = 60 V (Ans.)
+      The voltage drop across R1 equals 30 V and the voltage drop across R2 equals 60 V.
+
+
+      Summarizing, series circuits have the following characteristics:
+           • The current is the same in all parts of the circuit.
+             ITotal = I1 = I2 = I3 . . .
+           • Each resistance opposes the current and the total equivalent resistance is the sum of the individual
+             resistances.
+              Rs = R1 + R2 + R3 . . .
+           • The total voltage drop across the circuit is equal to the sum of the individual voltage drops across
+             the resistances.
+              Et = E1 + E2 + E3 . . .
+           • Any break in the circuit stops the current because there is only one path.
+
+
+
+                                                  Fourth Class • Part B1
+Unit 19 • Chapter 78 • Basic Electricity                                                                           197
+
+
+Example 4:
+Find the value of the line current in a circuit containing 3 resistors of 20 Ω each connected in series when the
+supply voltage is 120 V.
+
+Solution:
+Given:
+         R1 = 20 Ω
+         R2 = 20 Ω
+         R3 = 20 Ω
+            E = 120 V
+             I=?
+Sketch the schematic diagram (Figure 14).
+
+Figure 14             Schematic Diagram
+
+
+
+
+            R s = R1 + R2 + R3
+              = 20 Ω + 20 Ω + 20 Ω
+              = 20 Ω
+             I= E
+                __
+                R
+                120 V
+              = _____
+                 60 Ω
+             = 2 A (Ans.)
+Taking this example a step further, it can be seen that the supply voltage divides evenly over the three
+resistors since they are of the same value.
+         E1 = IR1
+             = 2 A × 20 Ω
+             = 40 V
+and
+         E1 = E2 = E3 = 40 V
+or simply
+              Et
+         E1 = __ (3 resistors of equal series)
+              3
+
+              120 V
+         E1 = _____
+                3
+            = 40 V
+
+
+
+
+                                             Fourth Class • Part B1
+                                                                           Unit 19 • Chapter 78 • Basic Electricity
+198
+
+
+
+        O BJECTIVE 5
+          Apply Ohm’s Law to parallel resistance circuits.
+
+
+
+
+      PARALLEL RESISTANCE CIRCUITS
+      A parallel circuit is the second type of DC circuit. If two or more resistors are connected in parallel, more
+      paths are available through which current can flow and the equivalent total resistance is decreased.
+
+      Figure 15             Parallel Circuit
+
+
+
+
+      From Figure 15, it is seen that the same electromotive force is applied to both resistors. The voltage drop
+      across resistors is the same for each resistor (or 6V for both R1 and R2). Since they are the same value, an
+      equal amount of current will flow through each. The total current is the sum of the current flowing through
+      the parallel paths.
+              Itotal = I1 + I2 + ...
+      For parallel resistances, the equivilant resistance is given by the formula:
+                1    1 + __
+               ___ = __   1 + ...
+               Rp R1 R 2
+
+      The equivalent circuit is shown in Figure 16.
+
+      Figure 16             Equivalent Parallel Resistance
+
+
+
+
+                                                    Fourth Class • Part B1
+Unit 19 • Chapter 78 • Basic Electricity                                                                       199
+
+
+Solving Figure 15 for the current flowing through each resistor:
+Given:
+         Eb = 6 V
+         R1 = 10 Ω
+         R2 = 10 Ω
+Then:
+              E
+         I1 = __
+              R2
+              6 V
+              ____
+            = 10 Ω
+            = 0.6 A
+and since
+         R 1 = R2
+         I 1 = I2
+             = 0.6 A (Ans.)
+
+
+         Iline= I1 + I2
+             = 0.6 A + 0.6 A
+             = 1.2 A (Ans.)
+Line current may be solved by using the equivalent parallel resistance:
+                 E
+         Iline = __b
+                 Rp
+
+               6V
+             = ___
+                5Ω
+             = 1.2 A (Ans.)
+This system of inspection used to determine the equivalent parallel resistance does not work easily when the
+parallel resistances have diﬀerent values. The formula used to determine the equivalent parallel resistance
+is:
+          1    1 + __
+          __ = __  1 + __
+                        1 + ...
+          Rp R1 R2 R3
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                           Unit 19 • Chapter 78 • Basic Electricity
+200
+
+      Example 5:
+      Apply this formula to the circuit shown in Figure 15.
+
+      Solution:
+      Given:
+               R1 = 10 Ω
+               R2 = 10 Ω
+               Rp = ?
+               1 = 1
+               __    __ + 1
+                          __
+               Rp R1 R2
+      or
+                  Rp = R1R2/R1 + R2
+                     = 10 Ω x  10 Ω
+                        __________
+                         10 Ω + 10 Ω
+                     = 100  Ω
+                        _____
+                        20 Ω
+                     = 5 Ω (Ans.)
+      Note:    The equivalent total resistance is always less than the smallest parallel resistance.
+
+
+      Parallel circuits have the following characteristics:
+           • The total electric current is equal to the sum of the currents in each branch.
+                      ITotal= I1+ I2 + I3 . . .
+
+
+           • The reciprocal of the total equivalent resistance is equal to the sum of the reciprocals of the indi-
+             vidual resistances.
+                      __    1 + __
+                       1 = __    1 + __
+                                     1 + ...
+                      Rp R 1 R 2 R 3
+
+               These resistances could be replaced by a single resistance Rp, satisfying
+                              E
+                       ILine= __
+                              Rp
+
+           • The supply voltage is applied equally to each branch of the parallel circuit.
+                     Et = E1 = E2 = E3 . . .
+
+
+           • If there is a break in any of the parallel branches, the current continues to flow through the other
+             branches.
+
+
+           • The current passing through each resistance is found using Ohm’s law:
+
+                          I1 = E1/R = __E
+                                    1
+                                        R1
+                               E      E
+                          I2 = __2 = __
+                               R2 R2
+                               E      E
+                          I3 = __3 = __
+                               R3 R3
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 19 • Chapter 78 • Basic Electricity                                                                      201
+
+
+Example 6:
+Find the applied voltage when three resistors of 40 Ω, 60 Ω and 80 Ω are connected in parallel. The current
+passing through the 40 Ω resistance is 2.5 A. Determine the line current also.
+
+Solution:
+Sketch the circuit (Figure 17) to show the three resistors connected in parallel.
+Figure 17             Circuit
+
+
+
+
+Given:
+         R1 = 40 Ω
+         R2 = 60 Ω
+         R3 = 80 Ω
+         I1 = 2.5 A
+The voltage applied to R1 is the same as that applied to R2 and R3 since they are connected in parallel.
+         E1 = I1R1
+             = 2.5 A × 40 Ω
+             = 100 V (Ans.)
+The supply voltage is 100 V. Hence E = E1 = E2 = E3 = 100 V
+Two methods may be used to determine the line current:
+    1. Find the equivalent parallel resistance; then using E1 as determined above, find Itotal.
+    2. Find the branch currents through R2 and R3, then
+         Itotal= I1+ I2 + I3
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                        Unit 19 • Chapter 78 • Basic Electricity
+202
+
+      The first method will be used. Method 2 can be used to check the results.
+      Note:   When solving equivilant resistance for 3 or more resistances in a parallel circuit such as Figure 17,
+              it is easier to treat the 3 or more resistances as if they are simple fractions. Find the lowest
+              common denominator first and then cross multiply to get Rp.
+               __ = 1
+                1  __ 1       1
+                      + __ + __
+               Rp R 1 R2 R 3
+                      1      1      1
+                   = ____ + ____ + ____
+                     40 Ω 60 Ω 80 Ω
+                     6+4+3
+                   = _______
+                      240 Ω
+
+                      13
+               1
+               ___
+                   = _____
+                Rp   240 Ω
+
+
+                      240 Ω
+                 Rp = _____
+                         13
+
+              13 Rp = 240 Ω
+                    = 18.46 Ω
+
+
+                        E
+                Iline = __
+                        Rp
+                     100 V
+                   = ______
+                     18.46 Ω
+                   = 5.42 A (Ans.)
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 19 • Chapter 78 • Basic Electricity                                                                          203
+
+
+
+  O BJECTIVE 6
+    List the factors affecting resistance.
+
+
+
+
+FACTORS AFFECTING RESISTANCE
+Through experimentation it has been observed that the resistance of a conductor is proportional to its length.
+Therefore, the longer the conductor, the greater the resistance.
+For example, if 100 m of wire has a resistance of 2 Ω, then 200 m of wire will have a resistance of 4 Ω.
+A conductor’s resistance is directly proportional to its length.
+The diameter of the wire also aﬀects a conductor’s resistance. The smaller the wire diameter, the greater
+the resistance. The smaller the diameter, the smaller the cross-sectional area; thus, fewer free electrons are
+available to move along the conductor.
+For example, if a conductor having a certain cross-sectional area has a resistance of 4 Ω per 100 m, then a
+conductor made of the same material with half that cross-sectional area will have a resistance of 8 Ω per
+100 m.
+A conductor’s resistance is inversely proportional to its cross-sectional area.
+The cross-sectional area of a wire increases in proportion to the square of its diameter. Hence, a conductor’s
+resistance is inversely proportional to the square of its diameter. Doubling the diameter of a wire will reduce
+its resistance to one quarter of its former value.
+Temperature has an eﬀect on resistance as well. Most conductors tend to increase in resistance with an
+increase in temperature. However, a few materials have a negative temperature coeﬃcient. That is, they
+decrease in resistance as temperature rises. Carbon is one of these materials.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                          Unit 19 • Chapter 78 • Basic Electricity
+204
+
+
+
+        O BJECTIVE 7
+          Calculate the power developed in an electrical circuit.
+
+
+
+
+      POWER
+      Power is defined as the rate of doing work. Electrical power also fits this definition. The basic unit of
+      mechanical or electrical power is the watt (W). Frequently, the terms kilowatt (1000 W) and megawatt
+      (1 000 000 W) are used because a watt is a small value. The symbol for kilowatt is kW and the symbol for
+      megawatt is MW.
+      Electrical power is determined by the formula:
+               P = IE
+      where P is measured in watts, I in amperes and E in volts.
+      Substituting IR for E (Ohm’s law, E = IR) gives us:
+               P = I × (IR)
+               P = I2R
+      where P is measured in watts, I in amperes and R in ohms.
+      Similarly, substituting E/R for I gives us:
+                   E xE
+               P = __
+                   R
+                     2
+               P = E /R
+      where P is measured in watts, E in volts and R in ohms.
+
+
+      Example 7:
+      Find the power dissipated by a resistor when the supply voltage is 110 V and the current is 10 A.
+
+      Solution:
+      Given:
+               I = 10 A
+               E = 110 V
+               P=?
+               P = IE
+                  = 10 A × 110 V
+                  = 1100 W (Ans.)
+      Work is done when a force moves through a distance. When a force of one newton moves through a distance
+      of one meter, it does one newton meter (Nm) of work. While the newton meter is usually used as a measure
+      of work, the energy required to exert a force of one newton for a distance of one meter is called a joule.
+      Therefore, 1 Nm work = 1 J energy.
+      Power is the rate of doing work. The unit of power is the watt, and one watt = one joule per second
+      (1 W = 1 J/s).
+      Electric power is also the rate of doing work. Consider the power equation P = IE, and recall that I represents
+      current in amperes. An ampere is the rate of current flow and is defined in terms of the quantity of electrons
+      moving past a given point per second. E represents electromotive force in volts. So IE represents a force
+      moving a certain number of electrons per second past a given point. That is, IE is the rate at which the elec-
+      tromotive force does work. In other words, IE is power in watts.
+
+
+                                                    Fourth Class • Part B1
+Unit 19 • Chapter 78 • Basic Electricity                                                                        205
+
+
+Example 8:
+A crane motor must apply a force of 10 kN to lift an object 20 meters in 30 seconds. Neglecting the motor and
+crane eﬃciency, what would the motor current be when connected to a 480 V supply?
+
+Solution:
+Given:
+         Force (F) = 10 kN
+     Distance (D) = 20 m
+            Time (t) = 30 s
+                      E = 480 V
+
+
+Mechanical power (Pm)
+              Work
+         Pm = _____
+               Time
+            = x
+              F
+              _____
+                 t
+                   D
+
+            = 10 000  x 20 m
+               ____________
+                     30 s
+               200 000 Nm
+             = __________
+                   30 s
+             = 6666.7 Nm/s
+             = 6666.7 J/s
+             = 6666.7 W
+
+
+Electrical power (Pe) = Mechanical power (Pm) and
+         Pe = IE
+                P
+            I = __e
+                E
+               666.7 W
+             = _______
+                480 V
+             = 13.9 A (Ans.)
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                       Unit 19 • Chapter 78 • Basic Electricity
+206
+
+      Example 9:
+      An electric heater produces 3000 W of heat and is connected to a 120 V line. Ignoring the heater eﬃciency,
+      what current will the heater draw? What is the resistance of the heater? How much heat energy will the
+      heater produce in an hour?
+
+      Solution:
+      Given:
+                      P = 3000 W
+                      E = 120 V
+               Time (t) = 1 h
+
+
+                      P = IE
+                          P
+                      I = __
+                          E
+                         3000 W
+                       = ______
+                          120 V
+                       = 25 A (Ans.)
+
+
+                     P = I2R
+                         P
+                     R = __
+                         I2
+                         3000 W
+                       = ______
+                          252 A2
+                       = 4.8 Ω (Ans.)
+
+
+                  Heat = Work
+                    and
+                  Work = Power x Time
+                       = 3000 W x 1 h
+
+
+                         3000 J
+                       = _____
+                            s x 1 h x 60 min/h x 60 s/min
+
+                         3000 J
+                       = _____
+                            s x 3600 s
+                       = 10 800 000 J
+                       = 10.8 MJ (Ans.)
+
+
+
+
+                                               Fourth Class • Part B1
+

@@ -1,0 +1,1391 @@
+Part A2                               CHAPTER 7
+
+         Electrical Theory and
+                 DC Machines
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Explain the production of electron flow in a circuit and define circuit voltage,
+          amperage and resistance.
+
+       2. Explain electromagnetic induction and how it produces generator action and
+          motor action.
+
+       3. Describe the design and operating principles of a DC generator or motor,
+          clearly stating the purposes of the armature, brushes, windings and poles.
+
+       4. Explain how back EMF, armature reaction, and torque are created and their
+          influence on a DC generator. Given the speed, flux, number of poles, and
+          number of conductors, calculate the back emf created in a DC generator.
+
+       5. Explain separate and self excitation and describe the voltage/load
+          characteristics of shunt, series and compound generators. State where the
+          various types would be used. Explain how excitation of a DC generator is
+          controlled.
+
+       6. Explain the speed/load characteristics of shunt, series and compound DC
+          motors; define and calculate percent speed regulation and explain how speed
+          is controlled in DC motors.
+
+       7. Explain DC motor torque characteristics and describe the starting
+          mechanisms for DC motors.
+
+
+
+
+                                                                            245
+                                          Chapter 7 • Electrical Theory and DC Machines         247
+
+
+
+
+ OBJECTIVE 1
+Explain the production of electron flow in a circuit and define circuit
+voltage, amperage and resistance.
+
+
+
+
+CURRENT
+
+
+All matter is composed of tiny particles called molecules. A molecule is the
+smallest identifiable particle of a substance. Each molecule is made up of smaller
+particles called atoms the building blocks of all matter.
+
+Electricity can be explained by the nature of atoms and the manner in which they
+behave when subjected to various forces and conditions. Fig. 1 portrays the
+structure of an atom. The center consists of an arrangement of protons carrying
+a positive charge. Arranged in circles, or shells, around the protons are negative
+charges called electrons.
+
+
+                                                                                     FIGURE 1
+                                                                                     The Atom
+
+
+
+
+In Fig. 1 the outer ring has only one electron spinning in orbit. This valence or
+free electron is loosely attracted to the mass of protons and is easily freed from
+the atom. A battery or generator can force an electron to move, allowing an
+electron from an adjacent atom to rush in and take its place. Such a movement of
+electrons along a conductor is called an electric current.
+
+The movement of electrons cannot be maintained unless there is a continuous,
+unbroken path from the current-producing device to the current-consuming
+device or load. A light bulb, an appliance, or an electric motor are examples of
+electrical loads.
+      248         A2 •Third Class • SI Units
+
+
+
+                           Not all substances possess a valence electron in the outer ring of their structure
+                           that can be made to flow. Such substances do not have electron movement or
+                           current. They are called nonconductors, or insulators and include rubber, glass,
+                           plastics, ceramics, and similar materials. Normally the valence electrons wander
+                           erratically in all directions as illustrated by the arrows in Fig. 2.
+
+
+FIGURE 2
+Random Drift of
+Electrons
+
+
+
+
+                           If an electrical supply such as a battery is connected to the ends of a metal
+                           conductor such as a copper wire, as shown in Fig. 3, the free valence electrons
+                           are attracted by the positive (+) terminal of the voltage supply and will flow out
+                           continuously from the negative terminal (−) into the circuit. The movement or
+                           drift of electrons along a conductor is known as current flow.
+
+
+FIGURE 3
+Electron and
+Conventional Current
+Flow
+
+
+
+
+                           Knowledge about electron flow in an electrical circuit is recent in origin. Before
+                           discovery of the electron theory, current was believed to be the flow of positive
+                           charges from the positive terminal of a voltage source, through the circuit and
+                           back to the negative terminal as shown in Fig. 4. This was called Conventional
+                           Current Flow.
+
+                           Note: In this course, the actual direction of current flow will not affect the
+                                 theoretical studies, so the Conventional Current Flow will be used.
+                                          Chapter 7 • Electrical Theory and DC Machines         249
+
+
+
+                                                                                     FIGURE 4
+                                                                                     Electrical Circuit
+
+
+
+
+UNIT OF CURRENT - THE AMPERE
+
+
+The number of electrons that pass a given point in one second determines the
+quantity of current flowing in a wire. A coulomb is equal to the charge on
+6.242 × 1018 electrons and this unit is used for practical measurements.
+
+Because a coulomb is a quantity of electricity, then a rate of flow of electricity
+may be specified in coulombs per second. One coulomb flowing past any section
+of a conductor per second is termed one ampere. The symbol for current is I.
+The flow of one ampere of electric current is shown graphically in Fig. 5.
+
+                                                                                     FIGURE 5
+                                                                                     Electric Current
+                                                                                     (Courtesy Prentice-Hall)
+250   A2 •Third Class • SI Units
+
+
+
+
+               POTENTIAL DIFFERENCE AND ELECTROMOTIVE FORCE
+
+
+               In order to cause an electric current to flow between two points in an electric
+               circuit there must be a difference in electric pressure or potential. The unit of
+               measurement of potential difference is the volt. The potential difference
+               required to cause a flow of one ampere through a resistance of one ohm is one
+               volt. The symbol used is E.
+
+               If two bodies have different amounts of charge a potential difference will exist
+               between them. When a conductor joins two points, which have a potential
+               difference, a current flows along the conductor. When the two charges become
+               equalized the current flow will stop. Therefore if a current flow is to be
+               maintained the potential difference between the points must be maintained.
+
+               A device that can maintain a potential difference between two points and a
+               current is flowing is said to have an electromotive force (EMF). There are several
+               ways in which an EMF may be developed. A simple wet cell develops an EMF
+               by chemical means, such as a lead acid battery. An electric generator, in which
+               conductors are moved through magnetic fields, develops an EMF by mechanical
+               means. Photovoltaic cells develop an EMF using light.
+
+
+               RESISTANCE
+
+
+               Materials, which have a low resistance to the flow of an electric current, are
+               called conductors, and those that have a high resistance are called insulators.
+               Electrical resistance then is defined as the opposition by a material to the flow of
+               an electric current.
+
+               The practical unit of measurement of resistance is the ohm. A resistance that
+               develops one joule of heat when one ampere flows through it for one second has
+               one ohm of resistance.
+
+               Resistance depends not only upon the material used for the conductor but also
+               upon its size and temperature:
+
+                       Increase in conductor cross-sectional area will reduce resistance.
+                       Increase in conductor length will increase resistance.
+                       Increase in conductor temperature will increase resistance in most cases.
+
+               There are materials whose resistance decreases with increasing temperature,
+               notably, carbon.
+
+               The symbol for resistance is R. The symbol used for the ohm is the Greek letter
+               omega, written Ω.
+                                            Chapter 7 • Electrical Theory and DC Machines   251
+
+
+Ohm's Law is used for calculations as it shows the relationship between voltage,
+current, and resistance. The law states that in a given circuit, the quantity of
+current flow is inversely proportional to the resistance for a given voltage, that is,
+an increase in resistance results in a reduction of current flow, or
+
+             E
+        I=                      I = Current flow, amperes
+             R
+                                E = Electromotive force, volts
+
+                                R = Resistance, ohms
+       252       A2 •Third Class • SI Units
+
+
+
+
+                           OBJECTIVE 2
+                           Explain electromagnetic induction and how it produces generator
+                           action and motor action.
+
+
+
+
+                           ELECTROMAGNETIC INDUCTION
+
+
+                           When an electric current flows in a conductor, a circular magnetic field is set up
+                           around the conductor. Magnetic field direction and intensity depend upon the
+                           direction and intensity of current flow. If conventional current flow is downward
+                           in a conductor, as illustrated in Fig. 6, concentric magnetic lines of force travel in
+                           a clockwise direction around the conductor.
+
+                           When the direction of current flow is reversed, the lines of force also reverse to
+                           an anticlockwise direction. The dot represents the point of an arrow pointed
+                           toward the reader to indicate the direction of current flow. An X on the tail of an
+                           arrow shows that the current is flowing away from the reader.
+
+FIGURE 6
+Magnetic Field Around
+a Conductor
+(Courtesy Prentice-Hall)
+
+
+
+
+                           The direction of the lines of force around a conductor is determined using the
+                           Right Hand Rule for conductors. Mentally grasp a current-carrying conductor
+                           with the right hand, with the thumb pointing in the direction of current flow.
+                           The direction of the lines of force in the magnetic field around the wire is in the
+                           direction the fingers are pointing. This is illustrated in Fig. 7 and Fig. 8.
+                                        Chapter 7 • Electrical Theory and DC Machines        253
+
+
+
+                                                                                  FIGURE 7
+                                                                                  Direction of Magnetic
+                                                                                  Field Around a Current
+                                                                                  Carrying Conductor
+
+
+
+
+                                                                                  FIGURE 8
+                                                                                  Right Hand Rule to
+                                                                                  Determine Direction Of
+                                                                                  the Magnetic Field
+                                                                                  About a Conductor
+
+
+
+
+Electromagnetic Induction
+
+An electromotive force can be produced in a conductor by moving the
+conductor through a magnetic field. The voltage developed in the conductor is
+called induced voltage, or induced electromotive force (EMF).
+
+This EMF is induced by moving a conductor in a stationary magnetic field, or by
+holding the conductor steady and moving the field. Both principles are used in
+electric generators.
+
+The relative directions of motion of the conductor, the magnetic field, and the
+induced EMF are determined by using Fleming’s right-hand rule (Fig. 9).
+
+                                                                                  FIGURE 9
+                                                                                  Fleming’s Right Hand
+                                                                                  Rule
+       254        A2 •Third Class • SI Units
+
+
+
+                           Extend the thumb, forefinger and middle finger of the right-hand mutually at
+                           right angles. Point the forefinger in the direction of the magnetic field and the
+                           thumb in the direction of motion of the conductor. The middle finger then
+                           points in the direction of the induced EMF.
+
+                           Generator Action
+
+                           If a conductor is moved relative to a magnetic field so it “cut’s” magnetic flux,
+                           then an EMF will be induced in the conductor. If the conductor is part of a
+                           complete circuit, then “induced currents” will flow within the conductor. The
+                           direction of the induced EMF is shown in Fig. 10 for the relative conductor
+                           movement shown. The direction of current flow is the direction the current
+                           would flow if connected to an external circuit.
+
+                           It is “relative conductor movement” that is important, and whether that relative
+                           movement is the consequence of a stationary conductor and a moving field, a
+                           stationary field and a moving conductor, or both field and conductor moving, is
+                           immaterial.
+
+FIGURE 10
+Generator Action
+(Courtesy Prentice-Hall)
+
+
+
+
+                           The direction of the induced EMF can be determined by applying Fleming's right
+                           hand rule. If the index finger, the middle finger and the thumb of the right hand
+                           are extended to be mutually perpendicular to each other, and if the index finger
+                           points in the direction of the magnetic flux, (conventional direction north to
+                           south between poles), and the thumb indicates the relative movement of the
+                           conductor, then the middle finger indicates the conventional direction of the
+                           EMF induced in the conductor.
+
+                           Motor Action
+
+                           When a current carrying conductor is placed in a magnetic field as illustrated in
+                           Fig. 11, the field produced by the conductor distorts the magnetic field between
+                           the poles. Notice the direction of the flux lines that circle the conductor. The
+                           main field flux lines tend to accumulate on one side of the conductor, so that all
+                           the flux lines are gong in the same direction.
+                                          Chapter 7 • Electrical Theory and DC Machines          255
+
+
+The conductor has more flux lines or a strong field on one side and fewer flux
+lines or a weak field on the other side. The field flux lines try to straighten, or
+take the shortest path between the poles. As there are more flux lines on the
+strong field side of the conductor, there is more force exerted towards the weak
+side field. The force exerted by the field flux lines upon the conductor is shown
+by the arrow pointing upwards.
+
+                                                                                      FIGURE 11
+                                                                                      Motor Action
+                                                                                      (Courtesy Prentice-Hall)
+
+
+
+
+Note: The direction of the current flow in diagrams such as Fig. 10 and Fig. 11
+      is shown as x (positive) or as a dot (negative). The x on a conductor
+      indicates current flow into the page. The dot means current flow out of
+      the page.
+
+A three dimensional view of motor action is shown in Fig. 12. Current flows
+through the conductor from positive to negative. Using the right hand rule (Fig.
+8), it can be seen that a counter-clockwise magnetic field is produced around the
+conductor. The field around the conductor affects the main magnetic field
+between the poles. A strong magnetic field is produced on one side of the
+conductor and a weak magnetic field is produced on the other side. The strong
+field pushes the conductor toward the weaker field. This is the direction of
+motion in Fig. 12.
+
+                                                                                      FIGURE 12
+                                                                                      Motor Action
+                                                                                      (Courtesy Prentice-Hall)
+       256       A2 •Third Class • SI Units
+
+
+
+                           Fig. 13 shows what happens when a loop of wire carrying an electric current is
+                           placed in a magnetic field. Each side or wire of the loop will have a force exerted
+                           upon it, as in Fig. 12. The direction of the current flow is different for each side
+                           of the loop. The direction of the force exerted on each wire is shown as an arrow
+                           marked torque. The sum of the forces or the turning forces is the torque on the
+                           loop. In this case, it will rotate in a counter-clockwise direction. This is the
+                           principle of operation of D.C. motors.
+
+FIGURE 13
+Motor Action
+(Courtesy Prentice-Hall)
+
+
+
+
+                           Fleming's left hand rule is used to indicate the direction the conductor will move
+                           due to motor action. It is similar to Fleming’s right hand rule as digits represent
+                           the same quantities except that the second finger becomes conventional current
+                           direction instead of the induced EMF.
+                                          Chapter 7 • Electrical Theory and DC Machines       257
+
+
+
+
+ OBJECTIVE 3
+Describe the design and operating principles of a DC generator or
+motor, clearly stating the purposes of the armature, brushes,
+windings and poles.
+
+
+
+DESIGN AND OPERATING PRINCIPLES OF DIRECT
+CURRENT MACHINES
+
+
+In an actual machine, the air-gaps or distances between the poles shown in Fig. 8
+would be completely unacceptable because air has a high magnetic reluctance.
+Reluctance is the opposition to the establishment of magnetic flux. Because of
+the large air gap, a very high force would be needed to establish the necessary
+magnetic flux.
+
+M.M.F. is magnetomotive force, and refers to the ability of a coil to produce flux.
+M.M.F. corresponds to EMF in an electric circuit, and is considered to be a
+magnetic pressure. In addition, the flux density in such an air gap would not be
+uniform. Fig. 14 shows a more practical arrangement for the magnetic circuit of
+a DC machine.
+
+
+                                                                                      FIGURE 14
+                                                                                      DC Machine
+     258      A2 •Third Class • SI Units
+
+
+
+                       Coils with many turns are laid in slots around an iron armature, which is pivoted
+                       so that it can turn between the magnetic poles. The poles are bolted to a yoke,
+                       which is also part of the magnetic circuit of the machine. In this manner, the air
+                       gaps between the poles and the armature can be kept fairly small, thus greatly
+                       reducing the M.M.F. required to establish the desired flux density around the
+                       armature conductors.
+
+                       The yoke, or frame, made of cast iron or steel, has two main functions:
+
+                           1. It gives a mechanical construction base for the machine, giving strength,
+                              and protection for the vital moving and stationary parts of the machine.
+
+                           2. It is a part of the magnetic circuit of the machine.
+
+
+                       Ventilation openings at each end of the machine remove heat by allowing airflow
+                       around the armature and field poles. A fan is mounted on the rotor shaft,
+                       providing forced air circulation. The end shields, made of cast iron or steel, hold
+                       the bearing housings into which the armature shaft bearings fit, enabling the
+                       armature to rotate between the poles. The end shields bolt onto the ends of the
+                       cylindrical yoke.
+
+                       The armature core is made of soft iron or mild steel laminations keyed to the
+                       armature shaft, the assembled core has slots around its periphery into which the
+                       armature conductors are fitted. The conductors are insulated from each other
+                       and from the core.
+
+                       The commutator is an assembly of hard-drawn copper bars or segments
+                       insulated from each other and the armature iron, assembled on the shaft at one
+                       end of the armature. The armature conductors are wound in coils, and the ends
+                       of the coils are connected to the commutator bars. The commutator feeds the
+                       current to or from the armature conductors. This is accomplished with brushes,
+                       which rest on the face of the commutator, and are shaped to fit it. The brushes
+                       are made of carbon and are held in place under spring pressure. These brushes
+                       are housed in a brush rigging which is fastened to one of the end bells.
+
+FIGURE 15
+Basic DC Machine
+                                           Chapter 7 • Electrical Theory and DC Machines          259
+
+
+There is virtually no difference in the construction of a DC motor and a DC
+generator. In fact any DC machine can be used either as a motor or a generator.
+Fig 15 shows the construction of a basic DC machine.
+
+The location of a generator is not critical. It can be placed in a clean and dry
+location, with the electrical energy it produces, transmitted to the point of
+utilization by suitably sized conductors. The generator is therefore of an open
+type construction enabling easy access to its constituent parts for observation
+and maintenance.
+
+The motor is restricted to the vicinity of the machine, which it is driving. Often a
+motor is required to operate in dusty, dirty and damp locations. In order to
+protect its vital parts from such environments, the motor has to be a more closed
+type of construction, sometimes totally enclosed. This requires a fan for forced
+cooling with a resultant loss in efficiency of the machine. This is the only
+constructional difference between motors and generators. Fig. 16 shows a
+cutaway view of a DC motor.
+
+
+                                                                                       FIGURE 16
+                                                                                       Cutaway View of DC
+                                                                                       Motor
+                                                                                       (Courtesy Prentice-Hall)
+
+
+
+
+Armature Windings
+
+The single conductor loop shown in Fig. 13 produces little torque in the case of a
+motor, and little EMF in the case of a generator. In a usable machine, the single
+loop becomes a coil of many turns, with a complete armature winding consisting
+      260     A2 •Third Class • SI Units
+
+
+
+                       of coils evenly spaced around the armature, and placed in the armature slots.
+                       Each slot has two coil sides, although other machines may have four, six, or even
+                       more coil sides per slot. The common two coil sides per slot will suffice for our
+                       explanations.
+
+                       If one side of a coil occupies the top half of one slot, the other side of the coil
+                       will occupy the bottom half of a different slot. Fig. 17 illustrates this arrangement
+                       with two coils in a partially filled armature core, at the end opposite the
+                       commutator.
+
+FIGURE 17
+Armature Windings
+
+
+
+
+                       The displacement between the centers of adjacent poles is 180 electrical degrees
+                       or one pole-pitch. Adjacent poles are always of opposite polarity. The shortest
+                       displacement between poles of like polarity is 360 electrical degrees. The four-
+                       pole machine shown in Fig. 18 indicates that in this case 360 electrical degrees
+                       are equivalent to 180 mechanical degrees.
+
+                       In general the number of electrical degrees depend upon the number of poles,
+                       and for one complete mechanical revolution of 360°, the electrical degrees are
+                       given by,
+
+                                                                360 × P
+                       Total electrical degrees/revolution =            where P is the total number of
+                                                                   2
+                       poles.
+
+                       The distance between the two sides of one coil is always approximately one pole
+                       pitch. (180° electrical) The reason for this can be explained as follows. When a
+                       DC armature revolves, whether the machine is a motor or a generator, the
+                       moving conductors cut the flux of each pole in turn and generate an EMF in
+                       each conductor. In order for the EMFs in each side of a coil to add together and
+                       not cancel each other out, one side of the coil must be passing a north pole when
+                       the other side is passing a south pole.
+
+                       The manner in which the two ends of each armature coil are connected to the
+                       bars of the commutator indicates the type of winding. There are two main types
+                       of armature winding, the lap winding and the wave winding.
+                                          Chapter 7 • Electrical Theory and DC Machines       261
+
+
+
+                                                                                     FIGURE 18
+                                                                                     Four Pole Machine
+
+
+
+
+The Lap Winding
+
+Fig. 19 illustrates a basic type of winding known as a lap winding. For simplicity
+the diagram shows part of a developed armature cut open and stretched out flat.
+Each coil is represented by a single conductor, solid lines representing
+conductors in the top of a slot, and dotted lines represent conductors in the
+bottom of a slot. The slots are the spaces between the hatched rectangles, which
+represent the outer faces of the armature core.
+
+                                                                                     FIGURE 19
+                                                                                     Lap Winding
+
+
+
+                                                                                     FIGURE 20
+                                                                                     Wave Winding
+
+
+
+
+Fig. 19 shows that the two ends of one coil are attached to adjacent bars on the
+commutator. The overall effect is that connections to the armature cause the
+coils to “overlap” each other, hence the name lap winding.
+      262      A2 •Third Class • SI Units
+
+
+
+                        The Wave Winding
+
+                        The wave winding is illustrated in Fig. 20. It is identical in every respect to the
+                        winding in Fig. 19, except for the connections to the armature. Now the two
+                        ends of one coil are connected to armature bars, which are not adjacent to each
+                        other. They are placed a distance apart.
+
+                        Fig. 21 shows two coils of a lap winding in relation to a field pole, (shaded
+                        rectangle). Even if the width of a brush is less than the width of a commutator
+                        bar, the brush will frequently connect two adjacent bars together as the
+                        commutator rotates. This means that the coil connected across the two bars is
+                        shorting out.
+
+                        If the coil is in the process of having an EMF induced within it, then a current
+                        will flow around the circuit completed by the brush. The result is heavy sparking
+                        at the brushes. In order to prevent this situation, the brushes are placed so that
+                        the coils being “shorted-out” or “commutated” are always coils whose sides are
+                        between the poles and are therefore not producing an EMF. This particular
+                        position of the brushes is called the neutral axis, and it is the position of minimum
+                        sparking at the brushes.
+
+FIGURE 21
+Lap Windings
+
+
+
+
+                        Only two brushes are necessary for a wave winding regardless of the number of
+                        poles, because there are only two paths through the armature. In practice, more
+                        than two are used in order to spread the load on the brushes, and as many
+                        brushes as there are poles can be used for a wave winding.
+
+                        With a lap winding, there is no choice. There must be as many brushes as there
+                        are poles because the number of armature paths is the same as the number of
+                        poles. After the first brush has been correctly located, the remaining brushes are
+                        spaced evenly around the commutator at intervals of 90° electrical.
+                                          Chapter 7 • Electrical Theory and DC Machines   263
+
+
+
+
+OBJECTIVE 4
+Explain how EMF (Electromotive force), armature reaction, and
+torque are created and their influence on a DC generator. Given the
+speed, flux, number of poles, and number of conductors, calculate
+the EMF created in a DC generator.
+
+
+TORQUE
+
+
+Once the armature starts to rotate, whether the machine is a generator or a
+motor, armature conductors move with respect to the main magnetic field and
+therefore have a voltage or EMF induced within them. As soon as the armature
+conductors of either a motor or generator carry current, they become current
+carrying conductors in a magnetic field and therefore produce a torque. Torque
+is a twisting or turning force exerted on the loop.
+
+The torque produced by the armature conductors in a generator opposes the
+driving torque applied to the generator shaft by the prime mover. The torque
+increases with load, requiring increased input from the prime mover in order to
+overcome this load torque.
+
+The voltage E or EMF induced in a conductor moving through a magnetic field
+is proportional to the amount of flux “cut” per unit time. If a conductor cuts one
+Weber (useful flux per pole) of flux in one second, then one volt will be induced
+in the conductor. The voltage induced in an armature conductor is therefore
+proportional to the flux per pole and inversely proportional to the time taken to
+cut that flux.
+
+       Let     N   =   rotational speed of armature in r/min
+               Φ   =   flux per pole in webers
+               P   =   total number of field poles
+               Z   =   total number of armature conductors
+               b   =   number of armature paths
+
+Then the time taken for one rotation of the armature is
+
+        1              60
+          Minute =        seconds
+        N              N
+
+Time taken to cut the flux of one pole = seconds
+264   A2 •Third Class • SI Units
+
+
+
+               Therefore the average voltage induced in each conductor is
+
+                                 ΦNP
+                       E =              volts
+                                   60
+               As there are Z conductors arranged in b paths in the armature, the average
+               voltage induced in the armature winding is given by:
+
+                              ΦZNP
+                         E=         volt
+                               b 60
+
+               This is the voltage equation for DC machines. Remember that in a wave winding
+               b = 2, and in a lap winding b = P.
+
+               Example 1:
+
+               A four-pole DC generator has 41 armature slots with 12 conductors in each slot.
+               The useful flux per pole is 50.8 mWb, and the generator is driven at 1200 r/min.
+               Calculate the EMF generated if the armature is (a) lap connected, (b) wave
+               connected.
+
+               Solution:
+
+               a. The total number of armature conductors,
+
+                       Z = 41 × 12 = 492
+
+               For lap, b = P and therefore b and P cancel out in the voltage equation. As the
+               flux is given in milliwebers, the 50.8 must be divided by 1000.
+
+                                   ΦZN
+               Hence: E =
+                                    60
+
+                                   50.8 × 492 × 1200
+                           =
+                                      1000 × 60
+
+                     E     = 500 V (Ans.)
+
+               b. For wave, b = 2
+
+                            ΦZNP
+                       E =
+                             b 60
+                            50.8 × 492 × 1200 × 4
+                         =
+                               1000 × 2 × 60
+                       E = 1000 V (Ans.)
+                                          Chapter 7 • Electrical Theory and DC Machines        265
+
+
+
+ARMATURE REACTION
+
+
+When a generator is running, but is not supplying any load current, the only
+magnetic field present in the machine is the main magnetic field produced by the
+windings on the field poles. The arrow (main magnetic field) in Fig.22 (a)
+represents this magnetic field. The lighter polarity markings in the armature
+conductors indicate the direction of the induced voltage for rotation indicated,
+but are made lightly to suggest that no current is flowing in the armature. In this
+situation, the brushes are placed as, so as to short those coils, which momentarily
+produce no voltage.
+
+When a load is connected to the armature, current flows in the armature
+conductors and each conductor produces a magnetic field. These individual
+conductor fields add together in the same manner as the turns of a coil to
+produce a field in the direction shown in Fig. 22(b), where the main field is not
+indicated. Armature currents are indicated by heavy polarity markings in the
+armature conductors.
+
+The field produced by the armature conductors distorts the main field flux
+producing a resultant field in the general direction indicated in Fig. 22 (c).
+                                                                                      FIGURE 22
+                                                                                      Armature Reaction
+
+
+
+
+This effect is referred to as armature reaction. Armature reaction causes the
+neutral plane within which the brushes have been placed to shift, so that the
+brushes are now shorting coils, which produce voltage. Heavy sparking occurs at
+the brushes as a consequence. Sparking can cause damage, and the effects of
+armature reaction must be overcome.
+      266      A2 •Third Class • SI Units
+
+
+
+                        The brushes could be moved into the new magnetic neutral plane as indicated in
+                        Fig. 22(c) and this would stop the sparking. This is not a practical solution,
+                        however, as the amount of armature reaction varies with the load. It would be
+                        necessary to move the brushes every time the load changed.
+
+                        The most effective method is to set up another magnetic field to oppose the field
+                        produced by the armature currents. This is done by inserting smaller
+                        commutating poles or interpoles midway between the main poles. These
+                        interpoles also carry armature current, and they are connected in series with the
+                        armature with a polarity, which attempts to neutralize the armature field. Fig. 23
+                        shows the generator of Fig. 22 fitted with interpoles to correct armature reaction.
+                        As load current increases, so the field flux of the interpoles increases to oppose
+                        the increasing armature flux. Hence interpoles are effective for all load
+                        conditions and enable brushes to be kept in the no-load magnetic neutral axis.
+
+FIGURE 23
+Interpole Alignment
+
+
+
+
+                        Armature reaction occurs in motors as well as generators. Interpoles are effective
+                        in both cases. Interpole polarities change automatically when the machine is used
+                        as a motor. Interpoles are also effective in helping to reverse the current in the
+                        coils passing under the brushes, a process known as commutation. This is why
+                        they are called commutating poles, or simply compoles.
+
+
+                        Self Test Problem
+                        1.      An 8-pole DC generator has 36 armature slots, with 10 conductors in
+                                each slot. The useful flux per pole is 64.5 mWb. The generator is driven
+                                at 1800 r/min. Calculate the emf generated if the armature is lap
+                                connected.
+                                                                                         (Ans. 696.6 V)
+                                          Chapter 7 • Electrical Theory and DC Machines         267
+
+
+
+
+ OBJECTIVE 5
+Explain separate and self-excitation and describe the voltage/load
+characteristics of shunt, series and compound generators. State
+where the various types would be used. Explain how excitation of a
+DC generator is controlled.
+
+
+
+TYPES OF DC GENERATORS
+
+
+There are three main types of DC generators: Shunt, Series, and Compound and
+shown in sequence in Fig. 24, Fig. 25, and Fig. 26. All of these machines are
+self-excited, meaning that their own armatures supply their field current. They
+are classified as to how their field is supplied with current from the armature.
+
+The shunt field is always excited when a generator is in operation, whether on a
+heavy or light load. The series field on the other hand is only excited when the
+machine is delivering a load current. From this we can see that a series-generator
+will have very low voltage when the machine is at no-load, whereas a shunt-
+generator will have fairly constant voltage at all loads. This influences the
+generator-operating characteristics.
+
+
+                                                                                     FIGURE 24
+                                                                                     Shunt Wound DC
+                                                                                     Generator
+                                                                                     (Courtesy Prentice-Hall)
+       268        A2 •Third Class • SI Units
+
+
+
+FIGURE 25
+Series Wound DC
+Generator
+(Courtesy Prentice-Hall)
+
+
+
+
+FIGURE 26
+Compound Wound DC
+Generator
+(Courtesy Prentice-Hall)
+
+
+
+
+                           Fig. 27 shows a machine operating with field excitation supplied from a separate
+                           source. This is referred to as a separately excited DC Generator.
+
+FIGURE 27
+Separately Excited DC
+Generator
+
+
+
+
+                           Generator Characteristics
+
+                           One of the most important characteristics of any generator is the variation in its
+                           terminal voltage with changing load. Load is the current draw. The voltage
+                           change measured between no-load and full-load is the voltage regulation, or
+                           simply regulation, and is determined by experiment, for any machine.
+                                          Chapter 7 • Electrical Theory and DC Machines        269
+
+
+The experiments are important when choosing a generator for a particular duty.
+The results are expressed as a curve of voltage plotted against load (voltage
+regulation curve). It is derived from readings taken during a test in which the
+machine is run at constant speed, with field excitation set to give the rated
+terminal voltage at full-load. No adjustments are carried out during the test.
+
+Expressed as a percentage:
+
+                         No-load volts - Full-load volts
+       % Regulation =
+                               Full-Load volts
+
+The following regulation curves show the voltage characteristic for each of the
+generator types in turn.
+
+
+SEPARATELY EXCITED GENERATOR
+
+The voltage decreases with increase of load current because:
+
+       (a) The armature voltage drop due to armature resistance (Ia Ra)
+           increases
+       (b) The armature reaction reduces the effective flux and consequently
+           the EMF
+
+Note: These curves are drawn for a fixed position of the field rheostat.
+
+
+
+                                                                                      FIGURE 28
+                                                                                      Voltage Regulation
+
+
+
+
+The separately excited generator has a decided advantage over the self-excited
+machine because it will operate in a stable condition at any level of field
+excitation. This characteristic makes it particularly suitable as an exciter for a
+central power station alternator. In this plant-arrangement the exciter (the
+separately excited generator) is driven off the main turbine shaft with a second or
+pony exciter, which supplies the field of the first.
+      270      A2 •Third Class • SI Units
+
+
+
+
+                        SHUNT-WOUND GENERATOR
+
+
+                        With a shunt-wound generator, the terminal voltage decreases with increase of
+                        load for the same reasons as the separately excited machine, but the effect is
+                        more marked. This is because in this case the shunt field is weakened by the
+                        reduction in generated EMF. The shunt-wound generator voltage curve is shown
+                        in Fig. 29.
+
+FIGURE 29
+Shunt-Wound
+Generator Voltage
+Regulation Curve
+
+
+
+
+                        A shunt generator, which is a self-excited generator, depends upon the residual
+                        magnetism in the field circuit to build up terminal voltage as the machine is run
+                        up. Failure to build up voltage may be due to the loss or the reversal of this
+                        residual magnetism. Passing current through the field coils can restore the
+                        voltage. A 6-volt storage battery is usually sufficient for the purpose.
+
+                        Before deciding to restore the residual magnetism, care should be taken to see
+                        that the field circuit is in good working order since a fault could also prevent
+                        voltage build-up. The commutator must be clean, the brushes clean and the
+                        brush-connections good. The field coils should be checked for open-circuit and
+                        for short-circuit.
+
+                        Shunt wound generators have been used for charging storage batteries. Because
+                        the voltage falls off as the current increases, shunt generator applications need to
+                        be close to the load.
+
+
+                        SERIES-WOUND GENERATOR
+
+
+                        The series-wound generator is a self-excited generator, which has armature and
+                        field connected in series. The initial EMF generated depends upon residual
+                        magnetism; the field current is also the load current so that full flux and
+                        therefore full voltage cannot be achieved until full-load current is flowing.
+                                          Chapter 7 • Electrical Theory and DC Machines        271
+
+
+
+                                                                                      FIGURE 30
+                                                                                      Voltage Regulation
+
+
+
+
+COMPOUND-WOUND GENERATOR
+
+
+The compound-wound generator combines the principles of both shunt and
+series machines, and it is the design with the most applications. The compound
+generator can be a short shunt or long shunt, as shown in Fig. 31, depending on
+how the fields are connected. The relative strength of shunt and series fields can
+be chosen so that the regulation curves show rising voltage with load
+(over-compounded machine) or falling voltage with load (under-compounded
+machine) or a constant voltage from no-load to full-load (flat-compounded
+machine).
+
+The winding may be connected so that the shunt field is in parallel with the
+armature only; this is called a “short” shunt. Alternatively the shunt field may be
+in parallel with armature and series field; this is called “long” shunt. The
+operating characteristics of both connections are very similar.
+
+Compound-wound generators are used for railroad power systems, synchronous
+motor generator units and as power for large earth-moving equipment.
+      272      A2 •Third Class • SI Units
+
+
+
+FIGURE 31
+Voltage Regulation
+Curves
+
+
+
+
+                        DC GENERATOR VOLTAGE CONTROL
+
+
+                        The three factors affecting the electromotive force developed by a generator are:
+
+                                1. The speed with which conductors cut the magnetic lines of force
+
+                                2. The strength of the magnetic field
+
+                                3. The number of conductors cutting the magnetic lines of force
+
+                        An increase in any one of these three factors causes an increase in the
+                        electromotive force generated. A constant speed driver drives most generators.
+                        The number of conductors on the armature is determined prior to construction
+                        and is a fixed quantity as far as the operator of a generator is concerned.
+
+                        Varying the strength of the field controls the output voltage of a DC generator.
+                        This is accomplished with a field regulator or rheostat, which controls the
+                        current to the field coils. A rheostat as seen in Fig. 32 is connected in series with
+                        the shunt field winding and is used to control the current flow through the shunt
+                        field, as shown in Fig. 33. A rheostat is a type of variable resistance. It is made up
+                        of a long resistance wire or coil. Adjusting the movable contact to make the
+                        resistance wire longer or shorter varies the resistance. A long resistance wire
+                        results in a small current, and a shorter length of resistance wire results in larger
+                        current flow.
+                                           Chapter 7 • Electrical Theory and DC Machines          273
+
+
+A low value of current flow through the shunt field produces a weak magnetic
+field while a high value of field current produces a strong magnetic field. By
+changing the field current (excitation current), the output voltage of the
+generator is controlled.
+
+                                                                                       FIGURE 32
+                                                                                       Rheostat
+
+
+
+
+                                                                                       FIGURE 33
+                                                                                       Shunt Generator with
+                                                                                       Field Regulator
+                                                                                       (Rheostat)
+
+
+
+
+Generator Voltage Control
+
+As far as generators are concerned the magnitude of the induced EMF depends
+mainly on the strength of the magnetic field, and the rate at which the flux lines
+are cut.
+
+An increase of load will cause a drop in terminal voltage and, to counteract this
+the field resistance must be reduced. This will allow greater field current flow and
+increase the flux density. Generated voltage is directly proportional to the rate of
+cutting lines of flux.
+
+The required movements of the field rheostat may be carried out by hand or may
+be automatically controlled. Automatic voltage regulators work on the
+fundamental principle that a terminal voltage change calls for an inverse change
+in flux.
+       274        A2 •Third Class • SI Units
+
+
+
+
+                            OBJECTIVE 6
+                            Explain the speed/load characteristics of shunt, series and
+                            compound DC motors; define and calculate percent speed
+                            regulation and explain how speed is controlled in DC motors.
+
+
+
+                           DC MOTOR SPEED AND LOAD CHARACTERISTICS
+
+
+                           The main difference between a DC motor and a generator lies in the manner in
+                           which the machines are operated. The generator converts mechanical energy to
+                           electrical energy, and the motor converts electrical energy to mechanical energy.
+
+                           There are three general types of DC motors, classified (like the DC generators)
+                           according to the method of field excitation used. The three types are Shunt,
+                           Series and Compound-wound motors. They possess certain individual
+                           characteristics, which depend upon the winding.
+
+FIGURE 34
+DC Motor
+Classifications
+(Courtesy Prentice-Hall)
+
+
+
+
+                           Speed control is easily achieved in all DC motors. Because of this, DC motor
+                           drive is preferred to alternating current (AC) for many applications.
+                                           Chapter 7 • Electrical Theory and DC Machines        275
+
+
+DC motors show characteristics regarding starting torque, overload capacity and
+speed variation with load changes. In order to measure these the motor must be
+run from a supply with constant voltage. It must be borne in mind that these
+characteristics, determined by experiment, are the inherent characteristics and do
+not include any manual adjustments.
+
+To select a correct DC motor for a particular application, it is matched with the
+load requirements of a known motor’s operating characteristics.
+
+
+SHUNT MOTOR SPEED
+
+The shunt motor is classed as a constant-speed motor, and is illustrated in Fig.
+35. Little change takes place in its speed over the whole range of load.
+Adjustment of the field rheostat controls the speed. The field circuit should not
+be opened if the motor is running unloaded. The weakening the field causes the
+motor speed to increase. The increase in motor speed can be excessive and
+dangerous.
+
+                                                                                       FIGURE 35
+                                                                                       Shunt Motor DC Field
+                                                                                       Supply
+
+
+
+
+If the field is disconnected during motor operation, field flux drops to its small
+residual value and motor speed goes dangerously high with the possibility of
+damage due to the high centrifugal forces produced.
+
+
+SERIES MOTOR SPEED
+
+
+A DC motor only takes the amount of current it requires to handle the load it is
+driving. Hence, the current is very low. In the case of the series motor, load
+current is also excitation current. Therefore, when the load is very low, and as the
+speed is inversely proportional to field flux, the speed can become dangerously
+high. For this reason the series motor must never be operated without load. The
+load is fastened to the motor so that it cannot become disconnected. Direct shaft
+coupling, chain drive or geared drives are preferred methods.
+      276      A2 •Third Class • SI Units
+
+
+
+                        The torque of series motor increases as the speed decreases so it is commonly
+                        used with equipment requiring a high starting torque such as driving electric
+                        trains. Series motors are also used for cranes and hoists, where light loads are
+                        lifted quickly and heavy loads more slowly.
+
+
+                        COMPOUND MOTOR SPEED
+
+
+                        The compound motor combines the characteristics of the series and the shunt
+                        motor, and takes into account both speed and torque characteristics. The
+                        compound motor is used where a fairly constant speed is required together with
+                        the ability to handle sudden heavy loads. Fig. 36 illustrates the speed
+                        characteristics of shunt series and compound motors of comparable full-load
+                        speed rating.
+
+
+FIGURE 36
+Speed Characteristics
+of DC Motors
+                                      Chapter 7 • Electrical Theory and DC Machines       277
+
+
+Fig. 37 is a summary of the types, operating characteristics and uses of DC
+motors.
+
+                                                                               FIGURE 37
+                                                                               DC Motor
+                                                                               Characteristics
+                                                                               (Courtesy Prentice-Hall)
+278   A2 •Third Class • SI Units
+
+
+
+               Percentage Speed Regulation
+
+               Percentage speed regulation behaves with respect to load and is determined as
+               follows:
+
+                                               (No-load Speed - Full-load Speed)
+               Percentage Speed Regulation =                                     × 100%
+                                                       Full-load speed
+
+               The smaller the variation in speed between a no-load and a full-load, the better
+               the speed characteristic and the nearer the speed regulation is to zero.
+
+               Example 2:
+
+               If a compound motor has a rated full load speed of 3500 r/min and its no-load
+               speed is 3650 r/min what is its percentage speed regulation?
+
+               Solution:
+
+                                               (No-load Speed - Full-load Speed)
+               Percentage Speed Regulation =                                     × 100%
+                                                       Full-load speed
+
+                                                ( 3650 − 3500 )
+               Percentage Speed Regulation =                      × 100%
+                                                    3500
+
+               Percentage Speed Regulation = 4.29% (Ans.)
+
+
+               SPEED CONTROL OF DC MOTORS
+
+
+               Speed control is normally restricted to shunt and compound type motors.
+               Varying the applied voltage or the field flux alters the speed of a DC motor. To
+               control field flux, a regulating rheostat is inserted in the shunt field circuit so
+               resistance can be increased, thus reducing excitation current and flux, and
+               increasing speed. Such control is called above base speed control. Speeds below
+               base speed are obtained by reducing the voltage applied to the armature. All
+               forms of speed control of DC motors involve one or both of these methods.
+
+
+               Self Test Problem
+               2.      A series motor has a rated no load speed of 4000 r/min. It has a full load
+                       speed of 3600 r/min. What is its percentage speed regulation?
+
+                                                                                    (Ans. 11.1%)
+                                          Chapter 7 • Electrical Theory and DC Machines   279
+
+
+
+
+ OBJECTIVE 7
+ Explain DC motor torque characteristics and describe the starting
+ mechanisms for DC motors.
+
+
+
+
+TORQUE CHARACTERISTICS
+
+
+Torque produced by a motor is proportional to both field flux and armature
+current. Speed does affect the value of the armature current. The torque
+equation for a DC motor can be written:
+
+   T = k ΦIa      where Φ      =   the field flux per pole in webers
+                        k      =   a constant depending on the armature winding
+                   And Ia      =   the armature current
+                        T      =   the torque in newton-metres
+
+From this equation, it appears that speed does not affect the torque of a DC
+motor. Therefore; speed has an indirect affect on motor torque. This equation
+applies to all types of DC motors.
+
+In a similar manner to the examination of the speed characteristics of DC
+motors, we can examine the torque characteristics of the three types of DC
+motors.
+
+Shunt Motor Torque
+
+Because the flux of a shunt motor remains constant unless deliberately altered, its
+torque is proportional to armature current. As load is added the current
+increases, increasing the torque, until the necessary torque to handle the load is
+available. Fig. 38 illustrates how torque increases on a linear basis versus
+armature current.
+
+Series Motor Torque
+
+In a series motor, flux is dependent upon armature current. The torque is
+proportional to the square of the armature current until the voltage no longer
+increases. Beyond this maximum voltage (voltage saturation), torque is
+proportional to armature current only. The series motor develops a torque for
+large armature currents. It also runs at low speeds with the large armature
+current. This makes it a suitable motor for starting heavy loads.
+       280     A2 •Third Class • SI Units
+
+
+
+                         Compound Motor Torque
+
+                         Again the torque characteristic of a compound motor is a mixture of the shunt
+                         and series torque characteristics. The compound motor has a definite no-load
+                         speed and may be safely operated at no load. Fig. 38 compares the three types of
+                         motors with the same full-load torque.
+
+                         Up to the full-load value the shunt motor has a superior torque characteristic to
+                         the compound motor and the compound motor has a better torque characteristic
+                         than a series motor. Compound motors can be designed so that they have some
+                         of the good starting torque capabilities of the series machine, and some of the
+                         speed characteristics of the shunt machine.
+
+ FIGURE 38
+DC Motor Torque Curves
+
+
+
+
+                         STARTING DC MOTORS
+
+
+                         The counter EMF generated in the armature limits the current of a DC motor.
+                         At the moment of starting the motor, this counter EMF is non-existent and
+                         because armature resistance is low, a very high starting current will flow. Such a
+                         current is unsuitable for many systems, and in addition the high starting torques
+                         produced could seriously damage gears, shafts, and other parts of the machinery.
+
+                         DC motors are restricted to a starting current of approximately 150% of full-load
+                         current. In practice, a series resistor is inserted in the motor armature circuit to
+                         limit the current to about 150% of full-load current. The series resistor is
+                         removed as the machine accelerates to full speed. Changing the resistance can be
+                         manual, or automatic.
+                                            Chapter 7 • Electrical Theory and DC Machines         281
+
+
+
+Manual Starters
+
+A typical DC manual starter is shown in Fig. 39. This particular model is known
+as the three-point starter, because it has three connection points for line, field,
+and armature respectively labeled L, F and A.
+
+As soon as the DC supply switch is closed, the moveable starter arm is moved to
+the first stud of the starter. This completes the field circuit via the low resistance
+of the holding coil, and supplies the armature via the starting resistance. This
+limits starting current.
+
+As the machine accelerates, the counter EMF increases and decreases armature
+current. The moveable starter arm can be slowly moved over, decreasing the
+resistance in the starter circuit, until the machine has reached full speed.
+
+If the supply is removed, with this particular starter the field becomes
+open-circuited. The holding coil becomes de-energized and the return spring
+returns the arm to the starting position.
+
+
+                                                                                         FIGURE 39
+                                                                                         Manual Three Point
+                                                                                         Starter
+
+
+
+
+Automatic Starters
+
+In an automatic starter the starting procedure is initiated by pressing a start
+button. The machine is stopped using a stop button. Automatic starting of
+motors has several advantages over hand control. The settings on the starter can
+be arranged to give uniform acceleration throughout the motor run-up, and
+chances of improper operation, which occur under hand control, are eliminated.
+      282      A2 •Third Class • SI Units
+
+
+
+                        There are three types of automatic starters, namely:
+
+                                  •   Counter EMF starters are sensitive to voltage and will act to cut out
+                                      the armature resistance in steps as the motor back EMF builds up.
+
+                                  •   Current limit starters measure the armature current flow and reduce
+                                      the resistance in the circuit as the starting current decreases.
+
+                                  •   Time limit starters operate strictly on a time basis and will cut out
+                                      armature resistance steps at definite time intervals.
+
+                        Fig. 40 shows a wiring diagram for an-automatic starter of the counter EMF type
+                        with voltage sensitive relays. Relays A, B and C are connected across the motor
+                        terminals where they measure the armature voltage. It will increase as the back
+                        EMF builds up.
+
+                        Pressing the start button starts the motor. It energizes the main contactor M,
+                        which instantly closes the main contacts MX, to start the motor, and the auxiliary
+                        contacts M1, to seal the start button.
+
+                        The motor therefore starts with resistances R1, R2, and R3 in series with the
+                        armature. As the speed increases the rising terminal voltage energizes the relays
+                        A, B, and C in sequence.
+
+FIGURE 40
+Automatic Starter
+
+
+
+
+                        Legend:
+
+                        Relays: Voltage: Sensitive -A, B and C
+                                       Overload Relay - OL
+                        Contactors:    M, A1, Bl, and C1
+                        Contacts:        Normally Open ǁ Normally Closed
+                                         Chapter 7 • Electrical Theory and DC Machines   283
+
+
+Relay A will be energized at about 40% voltage, relay B at 60% and relay C at
+80%. Each relay operates to cut out armature resistance. Relay A closes the
+contacts AX, and energizes the main relay A1. This in turn closes A1X and
+shorts out the R1 section of the resistance.
+
+When all resistance has been cut out, the motor will run until the stop button is
+pressed or the contacts OL are opened by operation of the overload relay OL.
+The motor will stop and will not restart until the starting procedure is begun
+again.
+

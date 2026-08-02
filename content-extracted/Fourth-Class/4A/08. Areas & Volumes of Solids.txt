@@ -1,0 +1,475 @@
+                                                                          4th Class • Part A1
+
+                                                              CHAPTER 8
+
+
+                              Areas & Volumes of Solids
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Calculate: the volumes of rectangular objects, cylinders, and spheres; and the surface areas
+    of cylinders and spheres.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Convert commonly used units to volume.
+
+    2. Calculate the volume of a rectangular prism.
+
+    3. Calculate the surface area and volume of a cylinder.
+
+    4. Calculate the surface area and volume of a sphere.
+
+
+
+
+                                                                                                   103
+                    Unit 1 • Chapter 8 • Areas & Volumes of Solids
+104
+
+
+
+
+      Fourth Class • Part A1
+Unit 1 • Chapter 8 • Areas & Volumes of Solids                                                                    105
+
+
+
+  O BJECTIVE 1
+    Convert commonly used units to volume.
+
+
+
+
+VOLUME
+Volume is a measure of the three dimensional (height, width and length) capacity of an object. In, SI the basic
+unit of volume is the cubic metre, abbreviated m3.
+        1 m3 = 1 m x 1 m x 1 m
+In practice, cubic metres are quite large, so to avoid always having to use decimal or fractional quantities of
+cubic metres, volume units are used which are derived from the SI submultiples of the metre. For example:
+        1 cm3 = 1 cm x 1 cm x 1 cm
+(In the past, a cm3 was also commonly referred to as a cc for cubic centimetre)
+        1 mm3 = 1 m x 1 mm x 1 mm
+Note, in converting from one set of volume units to another, the “cubic” relationship must be maintained. For
+example, to convert 1 m3 into cm3:
+        1 m3 = 1 m x 1 m x 1 m
+        1 m3 = 100 cm x 100 cm x 100 cm
+        1 m3 = 1 000 000 cm3
+It is a common error for students to employ the linear relationship and incorrectly conclude that 1 m3 =
+100 cm3 rather than the correct 1 000 000 cm3.
+
+Example 1:
+Convert 0.5 m3 into cm3.
+
+Solution:
+            1 m3 = 1 m x 1 m x 1 m
+                 = 100 cm x 100 cm x 100 cm
+                 = 1 000 000 cm3
+        0.5 m3 = 0.5 x 1 000 000 cm3
+                 = 500 000 cm3 (Ans.)
+        (Again, notice that 0.5 m3 ≠ 50 cm3)
+One commonly used unit of volume in SI is the litre.
+                   1 L = 1 dm3 (dm = decimetre or 0.1 m)
+By definition:     1 L = 1000 cm3
+                 1 m3 = 1000 L = 1 kL
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                Unit 1 • Chapter 8 • Areas & Volumes of Solids
+106
+
+
+
+        O BJECTIVE 2
+          Calculate the volume of a rectangular prism.
+
+
+
+
+      VOLUMES OF RECTANGULAR PRISMS
+      The volume of a rectangular prism equals length × width × depth, each dimension being expressed in the
+      same units. That is to say, all dimensions must be in centimetres to give volume in centimetres, all in metres
+      to give volume in metres3, and so on.
+
+      Example 2:
+      A rectangular tank, as illustrated below, is 6 m long, 4 m wide and 2 m deep. What is its capacity in m3?
+
+
+
+
+      Solution:
+              Volume = length x width x depth
+                       =6mx4mx2m
+                       = 48 m3 (Ans.)
+
+      Example 3:
+      The base of a 27.3 kL storage tank is 4 m by 4.2 m. To what height must the tank be built?
+      Solution:
+      Divide the volume in m3 by the area of the base in m2 to get the height (depth) in m.
+                     27.3 kL = 27.3 m3
+                    Volume = length x width x depth
+              Area of base = length x width
+                              Volume
+                    Height = _______
+                               Area
+
+                    Height = 27.3  m3
+                            __________
+                            4 m x 4.2 m
+                    Height = 1.625 m (Ans.)
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 1 • Chapter 8 • Areas & Volumes of Solids                                                                   107
+
+
+
+  O BJECTIVE 3
+    Calculate the surface area and volume of a cylinder.
+
+
+
+
+SURFACE AREAS OF CYLINDERS
+If the shell or lateral surface of a cylinder could be unrolled and spread out, as shown in Figure 2, it would
+form a rectangle of length equal to the circumference (πD) of the cylinder end and a width equal to the
+height (h) of the cylinder.
+The total surface area of the cylinder is the lateral surface area plus the area of the two ends or bases.
+        Lateral surface area = πDh
+            Area of two bases = 2 x (0.7854D2)
+          Total surface area = πDh + 2 x (0.7854D2)
+Note:             π
+        0.7854 = __
+                  4
+
+
+Figure 1           Surface Area
+
+
+
+
+Example 4:
+A cylindrical tank is 5 m in diameter and 22 m long. Find its lateral surface area.
+
+Solution:
+        Lateral surface area = πDh
+                              = 3.1416 x 5 m x 22 m
+                              = 345.58 m2 (Ans.)
+
+
+
+
+                                            Fourth Class • Part A1
+                                                                      Unit 1 • Chapter 8 • Areas & Volumes of Solids
+108
+
+      Example 5:
+      Calculate the total surface area of a cylindrical fuel tank with flat ends if the tank is 10 m long and 6 m in
+      diameter.
+
+      Solution:
+               Lateral (shell) surface area (AS):
+                        As = πDh
+                              = 3.1416 x 6 m x 10 m
+                              = 188.5 m2
+      Area of the two ends (AE):
+                        AE = 2 x (0.7854D2)
+                              = 2 x [0.7854 x (6 m)2]
+                              = 2 x [0.7854 x 36 m2]
+                              = 2 x [28.27 m2]
+                              = 56.54 m2
+      Total surface area (AT):
+               AT = AS + AE
+                   = 188.5 m2 + 56.54 m2
+                   = 245.04 m2 (Ans.)
+
+
+
+
+                                                        Fourth Class • Part A1
+Unit 1 • Chapter 8 • Areas & Volumes of Solids                                                                 109
+
+
+VOLUME OF CYLINDERS
+The volume (V) of a cylinder can be calculated by multiplying the area of the base (0.7854D2h) by the height
+(h) or length (l):
+        V = 0.7854D2h
+Example 6:
+Find the volume of a cylindrical tank 10 m in diameter and 30 m long.
+
+Solution:
+        V = 0.7854D2h
+            = 0.7854 x (10 m)2 x 30 m
+            = 0.7854 x 100 m2 x 30 m
+            = 0.7854 x 3000 m3
+            = 2356.2 m3 (Ans.)
+
+Example 7:
+Calculate the volume of the fuel tank in Example 5.
+
+Solution:
+        V = 0.7854D2h
+            = 0.7854 x (6 m)2 x 10 m
+            = 0.7854 x 36 m2 x 10 m
+            = 0.7854 x 360 m3
+            = 282.74 m3 (Ans.)
+
+
+
+
+                                          Fourth Class • Part A1
+                                                                Unit 1 • Chapter 8 • Areas & Volumes of Solids
+110
+
+
+
+        O BJECTIVE 4
+          Calculate the surface area and volume of a sphere.
+
+
+
+
+      SURFACE AREA OF SPHERES
+      A sphere is a solid bounded by a curved surface called the circumference in which every point is the same
+      distance from the centre point.
+      The radius (r) of a sphere is a straight line drawn from the centre point to the circumference and is equal to
+      one-half the diameter (D).
+      The surface area of a sphere can be found by multiplying the square of the radius by 4π.
+              Surface area (A) = 4πr2
+
+      Example 8:
+      Find the surface area of a sphere having a diameter of 8cm.
+
+      Solution:
+                             r=D
+                               __
+                               2
+
+                              =8  cm
+                                _____
+                                  2
+                              = 4 cm
+              Surface area (A) = 4πr2
+                                = 4 x 3.1416 x (4 cm)2
+                               = 4 x 3.1416 x 16 cm2
+                               = 4 x 3.1416 x 64 cm3
+                               = 201.06 cm2 (Ans.)
+
+      Example 9:
+      Find the amount of insulation required to completely cover a chlorine storage sphere having a diameter of 9 m.
+
+      Solution:
+                             r=D
+                               __
+                               2
+
+                                9m
+                              = __
+                                2
+                              = 4.5 m
+              Surface area (A) = 4πr2
+                                = 4 x 3.1416 x (4.5 cm)2
+                               = 4 x 3.1416 x 20.25 cm2
+                               = 4 x 3.1416 x 81 m2
+                               = 254.47 cm2 (Ans.)
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 1 • Chapter 8 • Areas & Volumes of Solids                                                                        111
+
+
+VOLUME OF SPHERES
+The volume (V) of a sphere can be found by multiplying the cube of the radius by 4     ( )
+                                                                                 __ πr .
+                                                                                 3
+        V = __ ( )
+            4 πr3
+            3
+Example 10:
+A cast iron ball has a radius of 1 m. If cast iron has a density of 7210 kg/m3, find the mass of the ball.
+
+Solution:
+        V= 4   ( )
+           __ πr3
+           3
+
+               ( )
+             = 4
+               __ π x (1 m)3
+               3
+
+             =4__ x 3.1416 x 1 m3
+               3
+             = 4.189 m3
+Therefore:
+        = 4.189 m3 x 7210 kg/m3
+        = 30 203 kg (Ans.)
+
+
+
+Example 11:
+A boiler drum is equipped with hemispherical heads (the two heads together make a sphere). The diameter
+of the drum is 80 cm including the heads; the drum is 5 m in length.
+
+
+
+
+Calculate:
+
+            a) The area of insulation required to cover the entire drum.
+            b) The total volume of the drum.
+Solution:
+
+            a) The total surface area of the boiler drum is equal to the lateral area (shell area) plus the surface
+               area of the sphere which makes up the ends. The diameter (D) of the drum is 80 cm or 0.8 m.
+                       D
+                   r = __
+                       2
+
+                     = 0.8 m
+                       _____
+                         2
+                     = 0.4 m
+
+
+The length (h) of the shell is equal to the total length of the drum minus the diameter of the two combined
+heads.
+                     h = 5 m - 0.8 m
+                       = 4.2 m
+
+
+
+                                              Fourth Class • Part A1
+                                                                     Unit 1 • Chapter 8 • Areas & Volumes of Solids
+112
+
+      Therefore:
+                   A = πDh + 4π2
+                     = (3.1416 x 0.8 m x 4.2 m) + (4 x 3.1416 x (0.4 m)2)
+                     = (3.1416 x 3.36 m2) + (4 x 3.1416 x 0.16 m2)
+                     = 10.56 m2 + (3.1416 x 0.64 m2)
+                     = 10.56 m2 + 2.01 m2
+                     = 12.57 m2 (Ans.)
+              b) The total volume of the drum is equal to the total volume of the cylinder plus the total volume
+                 of the sphere. Therefore the total volume is:
+
+
+                   V = 0.7854D2h + 4 ( )
+                                   __ πr3
+                                   3
+                                                                                   3
+                    = [0.7854 x (0.8 m)2 x 4.2 m] +   [( 4__3 ) x 3.1416 x ( _____
+                                                                             0.8 m ]
+                                                                               2 )
+                    = [0.7854 x 64 m x 4.2 m] + [( 3 ) x 3.1416 x (0.4 m) ]
+                                       2
+                                                      4
+                                                     __                        3
+
+
+
+
+                    = [0.7854 x 2.69 m ] + [( 3 ) x 3.1416 x 0.064 m ]
+                                           3
+                                              4
+                                              __                         3
+
+
+
+                    = 2.113 m3 + [3.1416 x 0.85 m3]
+
+                    = 2.113 m3 + 0.267 m3
+
+                    = 2.38 m3 (Ans.)
+
+
+
+
+                                                   Fourth Class • Part A1
+Unit 1 • Chapter 8 • Areas & Volumes of Solids                                                                  113
+
+
+ADDITIONAL EXAMPLES
+Most problems involve a combination of two or more concepts. The following examples utilize information
+from this chapter as well as other chapters.
+An eﬀort is made to show the logical steps used to solve the problem, but do not make the assumption that
+this is the only approach which can be used.
+
+Example 12:
+Calculate the stroke of a single cylinder, positive displacement pump if the cylinder is 3 cm in diameter and
+the pump delivers 3392.9 cm3/min. The pump is operating at 60 eﬀective strokes per minute.
+
+Solution:
+The first step is to find the volume delivered for each stroke of the pump:
+                     3392.9 cm3/min
+          Volume = ______________
+                      60 strokes/min
+
+                  = 56.55 cm3/stroke
+The volume of a cylinder is:
+                  V = 0.7854 d2h
+        56.55cm3 = 0.7854(3 cm)2h
+
+
+Transposing:
+        h = 56.55 cm3
+           ____________
+           0.7854(3 cm)2
+
+            = 56.55  cm3
+             _____________
+             0.7854 x 9 cm2
+                      3
+              56.55 cm
+            = _________
+              7.069 cm2
+
+            = 8 cm (Ans.)
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                  Unit 1 • Chapter 8 • Areas & Volumes of Solids
+114
+
+      Example 13:
+      Calculate the cost of painting a sphere which is 12 m in diameter. One litre of paint covers 8 m2 and costs
+      $4.50.
+
+      Solution:
+      The surface area of a sphere is:
+               A = 4πr2
+                    = 4 x 3.1416 x (6 m)2
+                    = 4 x 3.1416 x 36 m2
+                    = 4 x 3.1416 x 144 m2
+                    = 452.39 m2
+      Since each litre covers 8 m2, the total number of litres used is the total area divided by the area covered by
+      one litre.
+               Number of litres = Surface   area
+                                  ____________
+                                  Coverage/litre
+                                               2
+                                   = 452.39 m
+                                     _________
+                                       8 m2/L
+
+                                   = 56.55 L
+               Since only full litres can be purchased, 57 L are required.
+      Total cost:
+               Total cost = Number of litres x cost/litre
+                            = 57 L x $4.50/L
+                            = $256.50 (Ans.)
+
+
+
+
+                                                   Fourth Class • Part A1
+

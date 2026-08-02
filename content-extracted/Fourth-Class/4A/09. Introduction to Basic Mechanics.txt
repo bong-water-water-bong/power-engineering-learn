@@ -1,0 +1,394 @@
+                                                                     4th Class • Part A1
+
+                                                                CHAPTER 9
+
+                                                          Introduction to
+                                                         Basic Mechanics
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Define basic terms used in the study of mechanics.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Define mass, force, acceleration, velocity and weight.
+
+    2. Define force, pressure, work, power and energy.
+
+
+
+
+                                                                                           119
+                                                          Unit 2 • Chapter 9 • Introduction to Basic Mechanics
+120
+
+
+      INTRODUCTION
+      Mechanics is a branch of physics that deals with forces and their eﬀect of these forces on bodies at rest and
+      in motion. The science of mechanics is therefore used when studying the forces acting upon:
+           • a girder supporting a boiler
+           • the leverage exerted in tightening a bolt with a wrench
+           • the work done in pumping water to a supply tank
+            • the work done in raising an elevator in its shaft
+      Each of these processes involves the action or movement of forces. There are two branches of mechanics:
+      statics and dynamics. Statics deals with forces and their eﬀects on rigid bodies at rest. Dynamics deals with
+      motion and its eﬀects of forces acting upon rigid bodies in motion.
+
+      Newton’s Laws of Motion
+      Many of the problems in mechanics deal with forces and motion; therefore, it is important for the student to
+      know and understand the laws of motion. These laws were summarized by Sir Isaac Newton as follows:
+          1. Every body will continue in its state of rest, or uniform motion in a straight line, unless it is acted
+             upon by an external force.
+          2. The rate of change of motion is proportional to the force producing the change and takes place in
+             the direction in which the force acts.
+          3. To every action, there is an equal and opposite reaction. When one object exerts a force on a second
+             object, the second object exerts a reactive force of equal magnitude and opposite direction on the
+             first object.
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 2 • Chapter 9 • Introduction to Basic Mechanics                                                                 121
+
+
+
+  O BJECTIVE 1
+    Define mass, force, acceleration, velocity and weight.
+
+
+
+
+MASS
+Mass is the quantity of matter a body contains. The unit of mass in the SI system is kilogram (kg).
+
+
+FORCE
+Force may be defined as any action on a body which tends to change its size, shape or its state of rest or
+motion. In the SI system, the unit of force is newton (N).
+
+
+ACCELERATION                   VELOCITY
+To understand what acceleration is, it is useful to understand what velocity is. Velocity is the rate of change in
+position that occurs during a given time. The unit of velocity in the SI system is the metre per second (m/s).
+
+Example 1:
+If a body moves on its x-axis from the 10 m position to the 30 m position in 4 seconds, then it will change
+position by 20 m in 4 seconds. What is its velocity?
+
+
+
+
+Solution:
+                   Change in position
+        Velocity = ________________
+                          Time
+                 = 20 m
+                   _____
+                    4s
+                 = 5 m/s (Ans.)
+Now acceleration can be defined more easily.
+Acceleration is the rate of change in velocity that occurs during a given time. The unit of acceleration in the
+SI system is the metre per second squared (m/s2).
+
+Example 2:
+If a body is moving toward the right at a velocity of 10 m/s, and 4 seconds later it is found to be moving to the
+right at a velocity of 30 m/s, then it has changed velocity by 20 m/s (30 m/s - 10 m/s) during the 4 seconds.
+What is its rate of acceleration?
+        →                          →
+        v = 10 m/s                 v = 30 m/s
+        time = NOW                 time = NOW + 4 seconds
+
+
+
+
+                                            Fourth Class • Part A1
+                                                             Unit 2 • Chapter 9 • Introduction to Basic Mechanics
+122
+
+      Solution:
+                                Change in velocity
+                 Acceleration = _______________
+                                     Time
+                                 20 m/s
+                               = ______
+                                   4s
+
+                                ___ x m/s
+                              = 20    ____
+                                 4      s
+                              = 5 m/s2 (Ans.)
+      Note:      A velocity of 5 m/s means that a body’s position will change by 5 m over the duration of 1 second
+                 (that is, a rate of change of position of 5 m/s)
+                                           2
+      An acceleration of 5 m/s/s = 5 m/s means that a body’s velocity will change  2
+                                                                                         by 5 2m/s over the duration of 1
+      second (that  is, a rate of change of velocity of 5 m/s per second, or 5 m/s   ). 5 m/s is just a shorthand way of
+                __.
+      writing 5 m/s
+                 s
+
+      Relationship between Mass, Force and Acceleration
+      For all cases:
+                 Force = mass x acceleration
+      If the unit of mass in the SI system is the kg and the unit of acceleration is m/s2, then:
+                 Force = mass (kg) x acceleration (m/s2)
+                        = kgm/s2
+      In the SI system the unit of force, kgm/s2 is called a newton (N).
+      That is:
+                                    2
+                  1 N = 1 kg x 1 m/s
+      This means:
+           • If a force of 1 N is applied to a mass of 1 kg, then that mass will accelerate at 1 m/s2.
+      Or
+           • If a mass of 1 kg is observed to be accelerating at 1 m/s2, then there must be a force of 1 N acting
+             upon the mass.
+      Or
+           • If an unknown mass is found to be accelerating at 1 m/s2 under the influence of a 1 N force, then that
+             mass must be 1 kg.
+      Example 3:
+      A mass of 1000 kg is to be accelerated at 15 m/s2. What force is required?
+
+      Solution:
+                 Force = mass (kg) x acceleration (m/s2)
+                        = 1000 kg x 15 m/s2
+                       = 15 000 kgm/s2
+                       = 15 000 N
+                       = 15 kN (Ans.)
+      Since the newton is a relatively small unit, the kilonewton (kN) is often used.
+                 1 kN = 1000 N
+
+
+
+
+                                                  Fourth Class • Part A1
+Unit 2 • Chapter 9 • Introduction to Basic Mechanics                                                                   123
+
+
+Acceleration Due to Gravity
+If a body is within the earth’s field of gravity, there is an attraction to the earth’s centre due to this “pull” of
+gravity. Bodies which are allowed to fall will fall towards the earth at an increasing velocity due to the pull of
+gravity. The velocity will be found to increase by approximately 9.81m/s over the duration of each second of
+time. This principle is referred to as the acceleration due to gravity.
+                                         Change in velocity
+          Acceleration due to gravity = _______________
+                                                 Time
+                                          9.81 m/s
+                                        = ________
+                                             1s
+                                        = 9.81 m/s2
+This acceleration should be remembered as it is of great importance when dealing with mechanics prob-
+lems.
+
+Force of Gravity
+Since the acceleration due to the earth’s gravity may be taken as 9.81 m/s2, then the force of the earth’s
+gravity acting on a mass of 1 kg will be:
+                                                 2
+         Force = mass (kg) x acceleration (m/s )
+                                    2
+                = 1 kg x 9.81 m/s
+                = 9.81 N
+The direction of this force will be downward (i.e., toward the earth). Thus, a mass of 1 kg on the earth’s
+surface will be subjected to a downward force (force due to pull of gravity) of 9.81 N.
+
+Example 4:
+A body has a mass of 200 kg. What will be the magnitude of the force due to the earth’s gravity acting upon
+this mass?
+
+Solution:
+         Force = mass (kg) x 9.8 (N/kg)
+                = 200 kg x 9.81 N/kg
+                = 1962 N (Ans.)
+
+
+WEIGHT
+Weight: A Controversial Term
+The mass of a body is unchanging, and does not vary according to its location.
+The force of gravity on a body varies from location to location, depending on the value of the acceleration
+due to gravity. The value, 9.81 m/s2, is only an average value for the acceleration due to the earth’s gravity on
+the surface of the earth. It is much less at a height of 50 km above the earth’s surface.
+It is for this reason that the SI system expresses the quantity of material (e.g., meat or concrete) in terms of
+the kilogram (an unchanging mass unit) rather than the newton. The newton is a unit of measurement of
+the imprecise concept “weight” (which is an inexact word often used to denote the force of gravity on the
+material).
+In fact, the term “weight” has sometimes been used to mean “mass” and sometimes to mean “force of
+gravity.” In engineering courses, a clear distinction must be made between mass and force of gravity. There-
+fore, the Canadian Standards Association recommends that the term “weight” be avoided.
+
+
+
+
+                                              Fourth Class • Part A1
+                                                            Unit 2 • Chapter 9 • Introduction to Basic Mechanics
+124
+
+
+
+        O BJECTIVE 2
+          Define force, pressure, work, power and energy.
+
+
+
+
+      FORCE           PRESSURE
+      Force
+      Force has previously been defined as the action on a body which tends to change its size, shape, state of rest
+      or state of motion. In the SI system, the unit of force is called the newton (N).
+
+      Pressure
+      Pressure is defined as force per unit area and acts in a direction normal to or at right angles to a surface:
+                          Force
+              Pressure = _____
+                           Area
+      The unit of pressure in the SI system is defined as the pressure resulting from a force of 1 N acting uniformly
+      over an area of 1 m2. This unit is the pascal (Pa).
+                        N
+              1 Pa = 1 ___
+                       m2
+      The pascal is a very small unit; both kilopascals (1000 Pa) and megapascals (1 000 000 Pa) are often used
+      when dealing with high pressures.
+                           N
+             1 kPa = 1000 ___
+                          m2
+                                N
+             1 MPa = 1 000 000 ___
+                               m2
+      Example 5:
+      A force of 1000 N is exerted uniformly over an area of 0.25 m2. What is the pressure?
+
+      Solution:
+                          Force
+              Pressure = _____
+                           Area
+                  Force = 1000 N
+                    Area = 0.25 m2
+              Pressure = 1000  N
+                         _______
+                         0.25 m2
+                       = 4000 N
+                              ___
+                              m2
+                       = 4000 Pa or 4 kPa (Ans.)
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 2 • Chapter 9 • Introduction to Basic Mechanics                                                             125
+
+
+WORK, POWER                      ENERGY
+Work
+If a force is applied to a body and causes it to move through a distance, then work is done. Work is the prod-
+uct of the force applied (newtons) and the distance moved (metres).
+        Work done = force (N) × distance (m)
+Therefore, the work done when a force of one newton moves through a distance of 1 metre is one newton
+metre (Nm). This unit of work is called a joule (J).
+        1 joule (J) = 1 newton metre (Nm)
+
+Example 6:
+A force of 100 N acting on a body moves it a distance of 10 m. What is the work done by the force on the
+body?
+
+Solution:
+        Work done = Force x Distance
+                     = 100 N x 10 m
+                     = 1000 Nm
+                     = 1000 J
+Note:   1000 joules = 1 kilojoule
+        Work done = 1 kJ (Ans.)
+
+Power
+Power is the rate of doing work, i.e., it is the quantity of work done in a given time.
+        Power = Work     Done
+                  __________
+                      Time
+
+                Nm
+        Power = ____
+                 s
+
+                joule
+        Power = _____
+                  s
+
+
+The unit joule/s is a watt.
+        1______
+           joule
+             s = 1 watt
+
+
+The watt (W) is a small unit of power, so the units kilowatt or megawatt are used for many applications.
+              1 kilowatt (kW) = 1000 W
+            1 megawatt (MW) = 1 000 000 W
+
+
+
+
+                                           Fourth Class • Part A1
+                                                              Unit 2 • Chapter 9 • Introduction to Basic Mechanics
+126
+
+      Example 7:
+      If a force of 100 N acts on a body which is moved a distance of 10 m in 5 seconds, what power is devel-
+      oped?
+
+      Solution:
+
+              Power = Force x Distance
+                      ______________
+                           Time
+
+                        = 100 N x 10 m
+                          ___________
+                               5s
+                              Nm
+                        = 200 ____
+                               s
+
+                        = 200 __sJ
+
+                        = 200 W (Ans.)
+
+      Energy
+      Energy is defined as the capacity of a body or substance to perform work. In other words, a body possesses
+      energy when it is capable of doing work. Energy can be contained in many forms and its presence is observed
+      only by its eﬀects.
+      Some forms of energy are solar, chemical, nuclear, electrical and mechanical. The study of mechanics is
+      concerned with the two forms of mechanical energy:
+          • Potential
+           • Kinetic
+      Potential Energy
+      Potential energy is the ability of a body to do work by virtue of its position. For example, water stored behind
+      a dam contains potential energy due to its position and can be made to do work. If the water is released,
+      it will flow to a lower point due to the force of gravity. A stretched spring also has potential energy which
+      increases as it is stretched (within certain limits).
+      Potential energy due to gravity can be expressed as:
+              Potential Energy (PE) = Total Gravitational Force × Vertical Height
+                                 PE = m × g × h
+                              where g = the force of gravity = 9.81 N/kg
+                                     h = vertical height, m
+                          N ) × m, or N × m, or joules (J), which are the units of work.
+      The units are (kg × __
+                          kg
+      Kinetic Energy
+      Kinetic energy (KE) is the ability of a body to do work due to its motion.
+                                    1 × mass (kg) × velocity2 (__
+               Kinetic Energy (J) = __                         m )2
+                                    2                           s
+      and the units are:
+                      ___2
+               = kg x m 2
+                 kgm s
+               = ____
+                  s2
+               = Nxm
+              = Joule
+
+
+
+
+                                                   Fourth Class • Part A1
+

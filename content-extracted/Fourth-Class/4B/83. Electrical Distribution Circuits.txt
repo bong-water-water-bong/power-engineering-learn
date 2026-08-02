@@ -1,0 +1,596 @@
+                                                                             4th Class • Part B1
+
+                                                           CHAPTER 83
+
+
+                      Electrical Distribution Circuits
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe an electrical distribution system.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. List and describe the standard types of electrical voltage systems.
+
+    2. Interpret electrical circuit symbols as used in building systems.
+
+    3. Describe the major components of an electrical distribution system.
+
+    4. Describe the function and operation of alternate power supply system equipment.
+
+
+
+
+                                                                                                   273
+                                                           Unit 19 • Chapter 83 • Electrical Distribution Circuits
+274
+
+
+      INTRODUCTION
+      It is important that a Power Engineer understand an electrical distribution system and service. Operating
+      the equipment, deciding what maintenance work should be done, isolating the equipment for maintenance
+      work or as the first response in case of a fire or accident, are all important areas of an operator’s responsi-
+      bility. Knowledge of the location of the load centers and motor control centers is a must, so the complete
+      system, or portions of the system, can be shut oﬀ at any time.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 19 • Chapter 83 • Electrical Distribution Circuits                                                               275
+
+
+
+  O BJECTIVE 1
+    List and describe the standard types of electrical voltage systems.
+
+
+
+
+ELECTRICAL VOLTAGE SYSTEMS
+AC electrical supplies and systems may be divided into three voltage classes. Each presents a diﬀerent degree
+of hazard and requires a special class of equipment.
+
+Extra Low Voltage (Below 50 V)
+Live wires below 50 volts do not represent a serious threat of electrocution under normal conditions. But,
+caution is still advised. Extra low voltage devices, such as buzzers, doorbells and flashlights, can be handled
+with safety and little concern. The low voltage is extremely susceptible to voltage drop. Therefore, the load
+must be in close proximity to the source. Extra low voltage is neither suitable nor economical for power loads
+of any size.
+
+Low Voltage (50–600 V)
+All electrical supplies classified as low voltage will pose a serious risk to life when physically contacted. Volt-
+ages in this range are suﬃcient to supply power loads of reasonable size.
+
+High Voltage (Above 600 V)
+This voltage is suﬃcient to cause arcing through the air over small distances to a grounded body therefore
+merely approaching may result in a threat to life. This extra hazard severely restricts the use of high voltage
+supplies to utilities in industrial applications and electrical services in buildings.
+The degree of access to equipment is a prime factor in determining the voltage selected. High voltage instal-
+lations must be locked and accessible only to authorized personnel. Lighting which is normally out of reach
+and left untouched by the layman may be on a 347/600 volt supply. Where no such restriction exists, recep-
+tacles, residential occupancies and portable appliances will likely be designed for systems of 120 volts.
+Presently there are several system voltages universally accepted as standard, as shown in Table 1.
+
+
+
+
+                                            Fourth Class • Part B1
+                                                           Unit 19 • Chapter 83 • Electrical Distribution Circuits
+276
+
+
+      Table 1          Standard System Voltages
+
+         VOLTAGE             NOMINAL SYSTEM VOLTAGE
+                                                                                        USAGE
+          CLASS             Voltage     Phase      # of Wires
+      Extra low        12                                       Signal, control communication
+      voltage          24                 1Ø          1W        and emergency circuits
+
+                       30                             2W
+      Low voltage      120/240            1Ø          3W        Residential and small commercial occupancies
+
+                       120/208            1Ø          3W        Apartment feeders and small kiosks
+
+                       120/208            3Ø          4W        Common utilization voltage especially for
+                                                                receptacles in commercial occupancies
+
+                       277/480            3Ø          4W        Commercial and industrial power and lighting
+
+                       480 or 600         3Ø          4W        Industrial buildings mainly motor applications
+
+                       347/600            3Ø          4W        Common commercial and industrial
+                                                                power and lighting applications
+      High Voltage
+        5 kVA          2400/4160          3Ø          4W        Large feeders and services of large
+                       4800                                     buildings, large industrial motors
+
+
+        15 kVA         4800/8320          3Ø          4W        Services of large buildings, utility distribution
+
+                       7200                           4W        These feeds are usually stepped down low voltage
+                       7200/12 470                              distribution, unless large pumps are required to
+
+                       13 800
+                       7620/13 200
+                       14 000
+
+      The voltages listed in Table 1 are nominal, i.e. in name only. An actual voltage range of plus or minus five
+      percent can be expected due to load variances.
+      Voltages are indicated as phase/line. For example, 347/600 V, 3 Ø , four-wire would indicate a phase voltage
+      of 347 (white to red, black or blue); a line voltage of 600 V (between any two other than white), three phases
+      and four circuit conductors (red, black, blue, white) where white is the neutral or ground wire.
+
+      Low Voltage Systems
+      Equipment selection must conform to the constraints imposed by the system with respect to the number of
+      phases and the voltage. Three-phase equipment will not work on a single-phase supply. Appliances designed
+      for 240 V will not work properly on a 208 V system.
+      Before looking at the constraints, it is important that the systems and terminology are understood. To review
+      terminology, consider Figure 1.
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 19 • Chapter 83 • Electrical Distribution Circuits                                                             277
+
+
+Figure 1          Simple Two-Wire System
+
+
+
+
+In Figure 1, the system would be identified as a 120 V, 1 Ø (single-phase), two-wire circuit. There are two
+circuit conductors (black and white) and one grounding conductor (green or bare). The grounding
+conductor is never used as part of the circuit and never interconnected with the identified conductor
+other than at the service. Any other connection between the white conductor and ground will enhance the
+possibilities of exposed metallic surfaces becoming energized.
+The system in Figure 2 would be identified as a 120/240 V, 1 Ø, three-wire circuit. The red, black and white are
+the circuit conductors. There will always be zero volts between the white conductor and ground because it is
+grounded at the service. The identified conductor here is also a neutral. That is, it will carry the diﬀerence or
+unbalanced load of the other two conductors (4 A - 1 A = 3 A).
+
+Figure 2          120/240 V, 1 Ø, Three-Wire Circuit
+
+
+
+
+The system in Figure 3 would be referred to as a 120/208 V, 3 Ø (three-phase), four-wire system. In addition
+to an identified or grounded conductor, the white wire in this case may also be referred to as a neutral as it
+also carries only the unbalanced load. If each of the other conductors were loaded to 10 A, the neutral would
+carry nothing. The grounding conductor is not considered part of the four circuit conductors (four-wire).
+When any one of the live conductors is dropped, as indicated by the space heater, a 120/208 V single-phase,
+three-wire circuit remains. Only single-phase loads of 120 V and 208 V may be connected to such a system.
+
+Figure 3          120/208 V, 3 Ø, Four-Wire Circuit
+
+
+
+
+                                           Fourth Class • Part B1
+                                                            Unit 19 • Chapter 83 • Electrical Distribution Circuits
+278
+
+      Table 2 outlines the possible source and load combinations.
+
+      Table 2       Source and Load Combinations
+
+                                                                                     Utilization
+         Nominal System                 Wire Color              Possible Loads
+                                                                                      Voltage
+      120/240 V     1Ø3W       Red, Black, White              120 V       1Ø           115 V
+                                                              240 V       1Ø           230 V
+
+      120/208 V     1Ø3W       2 of Red, Black or Blue,       120 V       1Ø           115 V
+                               and White                      208 V       1Ø           200 V
+
+      120/208 V     3Ø4W       Red, Black, Blue, White        120 V       1Ø           115 V
+                                                              208 V       1Ø           200 V
+                                                              208 V       3Ø
+      277/480 V     3Ø4W       Red, Black, Blue, White        277 V       1Ø           277 V
+                                                              480 V       1Ø           460 V
+                                                              480 V       3Ø
+      480 V         3Ø4W       Red, Black, Blue               480 V       1Ø           460 V
+                                                              480 V       3Ø
+      347/600 V     3Ø4W       Red, Black, Blue, White        347 V       1Ø           347 V
+                                                              600 V       1Ø           575 V
+                                                              600 V       3Ø
+      The actual ratings on devices selected for nominal system supplies are about four percent lower, to account
+      for any voltage drop of the supply system. This accounts for the utilization voltage in Table 2 being diﬀerent
+      from the nominal voltage. Loading on any system must be as balanced as possible between all the live con-
+      ductors. Proper load distribution over all the phases not only allows optimal use of existing capacity, but also
+      reduces line losses and thus energy costs.
+
+      High Voltage Systems
+      In commercial and residential applications, if high voltage equipment is used, it will be restricted to the ser-
+      vice entrance and perhaps some feeders. High voltage is not often used as a utilization voltage due to the
+      extra problems and hazards it causes, and the safety requirements. The main exception is electric motors
+      driving large compressors or pumps. The equipment must be kept clean and dry as the system’s sensitivity to
+      arc tracking, due to accumulations of moisture or dirt, is directly proportional to the voltage.
+      Open contacts on a high voltage circuit may not necessarily mean a de-energized circuit. The downstream
+      conductors may store enough charge (capacitance) to pose a threat to life. Hence, high voltage lines must
+      be interconnected and grounded and the disconnect switches must be locked in the open position before
+      working on any equipment (working grounds). Only then can the system be treated as dead. In reality, any
+      ungrounded metal near a high voltage system may be energized through capacitance without any direct
+      electrical connection.
+      A high voltage may arc through the air if the humidity is high and the distance is small. The distance of ap-
+      proach to energized high voltage conductors should not be less than 2 meters. Most high voltage equipment,
+      however, will be completely guarded by grounded metal and interlocked to prevent inadvertent access. All
+      high voltage installations should be clearly marked, locked and accessible only to authorized personnel. A
+      warning notice reading "DANGER—HIGH VOLTAGE" should be conspicuous. Some electrical vaults are re-
+      quired to be sealed. Qualified personnel must be used when setting up appropriate maintenance schedules.
+      Be sure service contractors are experienced in high voltage work. Unqualified personnel should stay away
+      and keep everyone else out. Generally, little maintenance is required from year to year, if left alone.
+
+
+
+
+                                                   Fourth Class • Part B1
+Unit 19 • Chapter 83 • Electrical Distribution Circuits                                                           279
+
+
+
+  O BJECTIVE 2
+    Interpret electrical circuit symbols as used in building systems.
+
+
+
+
+BUILDING INFORMATION
+Each building should have a complete set of plans, diagrams and specifications. A building operator should
+study the plans and diagrams carefully to gain familiarity with all aspects of the building. Diagrams are the
+medium of communication between the equipment designers and the equipment users. The actual equip-
+ment should be correlated to the symbols on the prints and vice versa. Through constant use of the prints, an
+operator will soon be able to use them eﬀectively when required. Plans or diagrams not accurately reflecting
+the system are useless and can even be dangerous. Therefore, every time there are changes or alterations
+to any part of the system, the appropriate diagrams must be revised; only the most up-to-date versions
+should be kept. It is good practice to keep several copies of such plans and diagrams available for reference
+by maintenance and construction personnel and ensure there is an update procedure in place with sign-oﬀs
+to keep them current.
+
+Specifications
+When a building is designed, wiring methods may reflect the specific requirements of the owners, tenants
+or users of the building. Additional requirements are laid out and described in the building specifications ac-
+companying the plans. The specifications may include items pertaining to:
+     • Special circuitry
+     • Equipment quality
+     • Manufacturer
+     • Aesthetics
+     • Coding systems
+    • Terminal markings
+Whenever repairs or alterations are performed, ensure that the appropriate codes and specifications are fol-
+lowed. This procedure will ensure:
+     • Easy servicing and troubleshooting
+     • Interchangeable parts
+     • Easy circuit tracing and identification
+     • Reduced errors
+     • Compatibility
+     • Reduced inventory and purchasing problems
+
+
+
+
+                                           Fourth Class • Part B1
+                                                          Unit 19 • Chapter 83 • Electrical Distribution Circuits
+280
+
+
+      Symbols
+      Tables 3(a), 3(b) and 3(c) depict the symbols used in line diagrams. The tables are only a sample of the most
+      common items. Legends on prints and diagrams should be referred to for additional symbols and specific use
+      of the given ones.
+
+      Table 3(a)           Electrical Diagram Symbols
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 19 • Chapter 83 • Electrical Distribution Circuits           281
+
+
+Table 3(b)       Electrical Diagram
+
+
+
+
+Table 3(c)       Electrical Diagram
+
+
+
+
+                                         Fourth Class • Part B1
+                                                            Unit 19 • Chapter 83 • Electrical Distribution Circuits
+282
+
+
+      Types of Diagrams
+      There are many types of diagrams, each having its own purpose. It is important that each diagram be used
+      appropriately. The limitations of each type must be known otherwise the diagram may be misleading.
+
+      Schematic or Elementary Diagrams
+      A schematic, or elementary, diagram (Figure 4) shows by means of graphical symbols the functions, sequence
+      and electrical relationships (series, parallel, wye or delta) of a specific circuit arrangement. A schematic dia-
+      gram will not indicate any physical relationships of size, positioning, shape or location of component devices,
+      parts or terminals.
+      Figure 4          Schematic Diagram of a Combination Starter
+
+
+
+
+      Connection or Wiring Diagrams
+      A connection, or wiring, diagram (Figure 5) displays the relative physical arrangement of components, includ-
+      ing all wiring and connections. The physical relationships and positioning will obscure the actual electrical
+      operations and relationships.
+
+      Figure 5          Wiring Diagram of a Combination Starter
+
+
+
+
+      Terminal and Connection Diagrams
+      Terminal and connection diagrams illustrate the locations and markings of each terminal and the intercon-
+      nection required. Terminal diagrams are frequently used to show an isolated detail of the terminations.
+
+      Riser Diagrams
+      A riser diagram indicates, by means of single lines and simplified symbols, the distribution of electrical sys-
+      tems in a multi-storied structure. It shows the major equipment interconnections and the characteristics of
+      same. The riser diagram (Figure 6) provides a simple pictorial layout of the system distribution that is easy to
+      read; whereas, one-line diagrams do not show the physical relationships.
+
+
+
+                                                 Fourth Class • Part B1
+Unit 19 • Chapter 83 • Electrical Distribution Circuits                                                           283
+
+
+Figure 6          Riser Diagram Illustrating the Feed to Each Floor
+
+
+
+
+One-Line Diagrams
+Although each of the previous diagrams serves a specific need, a one-line diagram (Figure 7) is best for illus-
+trating supply and distribution systems. Each line represents all the conductors of the circuit. The equipment
+is illustrated by symbols in sequence along the line. The line diagram eﬀectively illustrates the sequence of
+series connected devices, taps, and the grouping of loads on feeders. The diagram presents an energy flow
+map but does not show connections, exact circuitry or complex control circuits. Also, physical characteristics
+of positioning, shape and size are not illustrated, but may be given in supplementary information.
+
+Figure 7          One-Line Diagram of a Combination Starter
+
+
+
+
+                                           Fourth Class • Part B1
+                                                  Unit 19 • Chapter 83 • Electrical Distribution Circuits
+284
+
+
+      Figure 8   Typical One-Line Diagram for a Building
+
+
+
+
+                                        Fourth Class • Part B1
+Unit 19 • Chapter 83 • Electrical Distribution Circuits                                                        285
+
+
+Figure 8 is a typical or one-line diagram, where there are many things to note. The following is a sample of
+the information retrievable from the diagram:
+    • It is possible to determine which equipment is indoors or outdoors.
+    • It is possible to identify and locate the diﬀerent voltages and systems of 13.8 kV, 480/277 V and
+      120/208 V.
+    • There are two services: each has a 1200 A capacity.
+    • Each main transformer is at least 1000 kVA and is connected step down delta to grounded wye.
+    • The main breakers are plug-in and draw-out devices.
+    • The amperage capacity is given at each distribution point.
+    • There will be metering on the supply 13.8 kV line and at the load side of the 480 V line. The metering
+      is accomplished through current and potential transformers.
+    • There are two 1600 A distribution busses interconnected by a plug-in tie-breaker that is normally
+      open.
+    • Each feeder bus has four taps at 200, 300, 600 and 400 amperes.
+    • Each supply system feeds a 400 A plug-in bus system for flexible distribution at 480/277 V, three-
+      phase, four-wire.
+    • The 480/277 V, three-phase, four-wire system is grounded at the star point of the wye.
+    • The energy path to each load.
+    • The types of loads grouped on feeders.
+    • The ratings of each component.
+
+Information not on the line diagram Figure 8:
+    • The control operation of each chiller.
+    • The terminal connections required.
+    • The locations of the connections.
+    • The locations of the equipment.
+    • The physical size, shape and layout of the equipment.
+    • How the equipment operates.
+
+
+
+
+                                          Fourth Class • Part B1
+                                                          Unit 19 • Chapter 83 • Electrical Distribution Circuits
+286
+
+
+
+        O BJECTIVE 3
+          Describe the major components of an electrical distribution system.
+
+
+
+
+      DISTRIBUTION SYSTEM
+      The distribution system is composed of the service, feeders and branch circuits.
+      Figure 9 represents a distribution system from the generating plant to the customers. The voltage is trans-
+      formed from 13 800 V to 345 000 V for the best eﬃciency when power is transmitted over large distances.
+
+      Figure 9          Overall Power Distribution System
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 19 • Chapter 83 • Electrical Distribution Circuits                                                               287
+
+
+Figure 10 shows a distribution system within a building.
+
+ Figure 10         Building Power Distribution System
+
+
+
+
+Services
+The function of the service is to act as an electrical supply or source to the building. All conductors, bus,
+switch gear and other equipment which supply the building with electrical energy are part of the service. The
+service usually consists of two distinct sections: the supply service and the consumer’s service. The former
+is the responsibility of the utility; therefore, its care and maintenance is also their responsibility. The latter,
+which is the consumer’s responsibility, extends from the supply service to the first circuit breakers. This sec-
+tion is called the consumer’s service. The division between the two parts can vary from being almost entirely
+the consumer’s to entirely the utility’s, depending on the agreement between the parties. The building prints
+and specifications should define the two sections.
+If the consumer owns the supply transformer and high voltage is brought into the building, electrical billing
+will be at a reduced rate, perhaps 5% to 10% lower. Figure 8 indicated pretransformer metering or meter-
+ing at the 13.8 kV supply. Note that on a reduced (pretransformer) rate the consumer is responsible for the
+energy losses of the transformer, which may amount to several thousand dollars a year.
+It is possible that a building may have services of diﬀerent voltages. As an example, a building may have
+several operating systems, such as a 120/208 V supply for convenience outlets and a 347/600 V supply for
+power, lighting and motor loads. Multiple services may be installed but, it is much more common to supply
+one service at the higher voltage and use transformers within the building to supply lower voltage systems,
+as illustrated in Figures 11 and 12.
+Note that the numbers in the two diagrams correspond.
+The service will often enter a main switchboard; the equipment room of the line diagram in Figure 8 would
+probably contain such a switchboard. It provides an enclosure for the distribution and control of the feeders
+as well as switching and protection of the service. As indicated in Figure 12, the switchboard will probably
+contain metering equipment including instrument transformer cabinets. Such metering can be used to moni-
+tor the operation of the system to ensure it is functioning within acceptable limits.
+
+
+
+
+                                            Fourth Class • Part B1
+                                                   Unit 19 • Chapter 83 • Electrical Distribution Circuits
+288
+
+
+      Figure 11   Electrical Equipment Layout Pictorial
+
+
+
+
+      Figure 12   Electrical Equipment Layout Line Diagram
+
+
+
+
+                                         Fourth Class • Part B1
+Unit 19 • Chapter 83 • Electrical Distribution Circuits                                                                  289
+
+
+Feeders
+Distribution is the function of the feeders. Beyond the first protective device, the feeders form the
+distribution network to the last protective devices that protect the branch circuits. The division of supply
+through multiple feeders is done on the basis of:
+     • Locale: Equipment in close proximity is often connected to one feeder to reduce installation costs.
+     • Load Type: Loads of similar operations and voltage sensitivity are grouped. Motors are often grouped
+       together and kept separate from lighting. Independent feeders may be used to supply lighting,
+       receptacles and computers.
+     • Emergency Supply: Equipment that must be switched to alternate sources of power may be grouped
+       together on one feeder.
+
+In Figure 12, the bus duct, which contains solid copper bars to conduct the electrical energy, is used to ease
+modification. It will contain all the lines of the system. Feeder #2 consists of a tap plugged into the duct and
+includes the necessary protection and disconnection for the circuit. Then a transformer is used to transform
+the supply to the voltage required for lighting. The transformer feeds a panel used to tap, feed and protect
+the branch circuits supplying the light fixtures. Feeder #3 is a special type of feeder called a riser. Risers (verti-
+cal feeder ducts) are common in multiple storey buildings. They are used to supply several floors as taps are
+taken oﬀ at each level. Risers may be at the utilization voltage or a transformer may be used at each tap to
+provide the proper voltage.
+
+Branch Circuits
+Circuits that extend beyond the final overcurrent device are termed branch circuits. Utilization is the function
+of the branch circuits. They are the last system of conductors and deliver energy to the individual loads. The
+branch circuit amperage capacity may range from 10 A to several hundred amperes. Each one may have sev-
+eral loads connected in parallel to each other. All loads on one branch circuit will have the last breaker or fuse
+in common. Therefore, each tap into the branch will have the same amperage capacity. Each branch circuit
+will contain at least two circuit conductors, but may have as many as four conductors in the case of three-
+phase supplies. All of the live conductors of the circuit will be disconnected simultaneously by a multiple pole
+switch. The branch circuits #1 and #2, illustrated in Figure 12, are the motor and lighting branch circuits.
+
+
+
+
+                                             Fourth Class • Part B1
+                                                            Unit 19 • Chapter 83 • Electrical Distribution Circuits
+290
+
+
+
+        O BJECTIVE 4
+          Describe the function and operation of alternate power supply system equipment.
+
+
+
+
+      ALTERNATE SYSTEMS
+      Transfer Switches
+      Transfer switches are double throw multiple pole devices, and may be manual or automatic. They are used to
+      select alternate circuits. Two examples of the use of transfer switches are given in Figure 13.
+      In the first circuit (source transfer), the load may be supplied from either source to provide extra reliability.
+      An automatic transfer switch will switch over when the voltage falls below 70% of rated and will return au-
+      tomatically upon a resumption of service. In the second case (load transfer), the transfer switch transfers
+      load. Such a circuit may be used to reduce energy and installation costs for seasonal loads, using the same
+      supply capacity for the loads alternately. Heating and car receptacles may be switched alternately with air
+      conditioning.
+      Figure 13         Types of Transfer Circuits
+
+
+
+
+      Where certain loads are essential, selecting appropriate combinations for alternate loads and backup supply
+      systems will provide for servicing of the loads and ensure their reliability.
+
+      Tie Circuit Breakers
+      Although most low voltage distribution systems are the simple radial type in which the switchboard is fed
+      from only one source of power, maximum service continuity and flexibility result when two sources of power
+      are available. Then, if one source becomes inoperative or needs to be removed from service, power can still
+      be maintained to the switchboard main bus and service will continue. One good way of accomplishing this
+      without paralleling normal power sources involves the use of a tie-breaker.
+      A normally open tie-breaker located between two switchboards or two power centers, or in a double-ended
+      power center, can be used to form a secondary circuit selective arrangement as illustrated in Figure 14, a
+      simplified version of Figure 12. The two transformers normally operate independently of each other with the
+      tie-breaker open. However, under emergency conditions, such as failure of one transformer, one of the main
+      breakers (No.2 in Figure 14) is opened and the tie-breaker is closed to ensure continued service to critical
+      loads with a minimum of delay. The transfer can be accomplished manually or electrically depending on the
+      job specifications. Automatic return to normal operation can be built into the transfer scheme if required.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 19 • Chapter 83 • Electrical Distribution Circuits                                                         291
+
+
+Figure 14             Alternate Power Sources and Tie Breakers
+
+
+
+
+The continuous current rating needed for a tie-breaker depends on the anticipated load on the tie circuit.
+One extreme is to make the tie-breaker the same size as the main breakers; the other extreme is to size it
+to carry emergency loads only. Unless each transformer is sized to accommodate the entire load normally
+supplied by both transformers, load-dumping schemes will need to be planned to avoid overloading the one
+remaining transformer during emergency conditions.
+Often the tie-breaker will be key interlocked with either main breaker. One of the main breakers will have to
+be oﬀ before a key is released to close the tie-breaker. Then the tie-breaker will have to be reopened before
+the key can be returned to close the main breaker. Such a system ensures that the two main services are
+never paralleled, i.e. energizing the same bus at the same time.
+
+
+
+
+                                          Fourth Class • Part B1
+

@@ -1,0 +1,411 @@
+                                                                         4th Class • Part A2
+
+                                                         CHAPTER 67
+
+                        Internal Feedwater Treatment
+                                   & Testing Methods
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Discuss the general principles, methods and equipment used for the internal treatment of
+    boiler water.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the types of problems associated with internal boiler water contamination and
+       their treatment.
+
+    2. Describe internal boiler feedwater chemical feed systems.
+
+    3. List and describe the standard boiler water tests and what they measure.
+
+
+
+
+                                                                                                429
+                                      Unit 15 • Chapter 67 • Internal Feedwater Treatment & Testing Methods
+430
+
+
+      INTRODUCTION
+      Boiler feedwater can be treated after it enters the boiler. This process is called internal treatment and is
+      achieved through the addition of chemicals to the feedwater either in the boiler or before the water enters
+      the boiler, such as in the deaerator.
+      Boiler water testing is critical to the safe and eﬃcient operation of a steam plant. Poorly treated or untreated
+      water can produce corrosion, sludge, pitting, scaling and quite possibly catastrophic failure. Six of the most
+      common boiler water tests will be described in this chapter.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 15 • Chapter 67 • Internal Feedwater Treatment & Testing Methods                                             431
+
+
+
+  O BJECTIVE 1
+    Describe the type of problems associated with internal boiler water contamination and
+    their treatment.
+
+
+
+INTERNAL TREATMENT
+Internal treatment of boiler feedwater refers to the method whereby the water is softened, deaerated, and
+conditioned by the addition of chemicals to the water after it has entered the boiler.
+For most low capacity, low-pressure heating boilers, internal treatment is the only method used to prevent
+scale, corrosion and sludge formation.
+The makeup water for larger boilers and high-pressure boilers is usually treated externally. However, this
+treatment is seldom perfect and small amounts of impurities may still enter the boiler, making it necessary
+to apply some additional internal treatment.
+When low-pressure steam heating boilers are used mainly for the generation of steam for plant or building
+heating, practically all the steam condensate is returned from the heating system to the boiler; very little
+additional water (makeup) is required after the initial filling of the boiler. The internal water treatment for
+these boilers is usually quite simple.
+When part of the steam produced in the boiler is used for purposes other than heating, resulting in a reduced
+amount of condensate returning to the boiler, the makeup requirement will increase considerably and
+internal water treatment will be more extensive.
+Low-pressure hot water boilers form part of closed circulating heating systems. In these systems, the makeup
+requirements are usually very low and internal treatment requires only proper pH control and corrosion
+prevention.
+High-pressure boilers are more subject to corrosion and overheating, and so both external and internal water
+treatments are likely to be extensive and closely monitored.
+
+Chemicals Used for Internal Treatment
+Some of the chemicals commonly used for internal boiler water treatment are listed in Table 1.
+Chemicals used for water treatment are usually not sold by their generic names. Most water treatment com-
+panies sell the chemicals by trade names and numbers. They are supplied in solid form as balls or briquettes,
+as a powder, or as a liquid. Often, several chemicals are combined to serve multipurpose treatment. For
+example, phosphate briquettes, used to prevent scale forming in the boiler, contain sludge conditioning as
+well as antifoam chemicals in proper proportions. For the operator, these combinations simplify the feeding
+of chemicals to the boiler.
+
+Table 1                    Internal Treatment Chemicals
+
+Inorganic                                      Organic
+
+Sodium carbonate (soda ash)                    Lignin sulphonate
+Sodium chromate                                Sodium alginate
+Sodium hydroxide (caustic soda)                Starch
+Sodium nitrite                                 Tannins
+Sodium phosphate                               Polymers
+Sodium sulphite
+Sodium polyacrylate
+Sodium nitrilotriacetate
+
+
+
+
+                                           Fourth Class • Part A2
+                                      Unit 15 • Chapter 67 • Internal Feedwater Treatment & Testing Methods
+432
+
+      It must be stressed that any program of water treatment should be undertaken only after the water has been
+      analyzed and the proper type of treatment has been determined by qualified water treatment consultants.
+      The results of improper water treatment include:
+           • Caustic embrittlement of boiler metal
+           • Foaming of boiler water
+           • Corrosion
+           • Scale formation causing overheating of boiler metal
+           • Loosening of old scale which collects in a heap in one location
+           • Sludge deposits
+      The use of internal treatment for pH control, scale prevention, sludge conditioning, chemical deaeration
+      and prevention of foaming, caustic embrittlement and return line corrosion is discussed in the following
+      sections.
+
+      pH Control
+      The pH value, a number between 0 and 14, indicates the degree of acidity or alkalinity of the water. A pH
+      value of 7 is neutral, with values below 7 being acid and above 7, alkaline.
+      If the boiler water is acidic or highly alkaline, then corrosion of the boiler metal will occur. To prevent this
+      corrosion, the boiler water should be kept moderately alkaline; a pH value of about 10.5 usually provides the
+      necessary alkalinity.
+      A sodium hydroxide solution is often used to maintain proper alkalinity within the boiler and may be fed
+      directly to the boiler drum or to the feedwater before it enters the drum. Phosphate compounds may also
+      be used to increase the pH value.
+
+      Scale Prevention
+      To prevent calcium and magnesium compounds from forming scale within the boiler, it is necessary to
+      precipitate these impurities in the form of a sludge, which can be removed from the boiler by means of the
+      blow-oﬀ. The chemicals added to the boiler water to cause this precipitation include:
+           • Sodium hydroxide
+           • Sodium carbonate
+           • Sodium phosphate
+           • Sodium aluminate
+
+      Sludge Conditioning
+      The sludge produced by the precipitating of the scale forming compounds in the boiler must be conditioned
+      so that it will stay fluid and well dispersed. In this state, the sludge will be easily removed from the boiler
+      through the blowoﬀ connections. The chemicals used for this purpose are usually organic compounds such
+      as: starch, tannin, lignin and alginates. Starch is produced from corn or potatoes, lignin and tannin from wood
+      and alginates from seaweed. These organic materials coat the scale precipitates, preventing them from ad-
+      hering to the boiler plates and tubes.
+
+      Chemical Deaeration
+      Although mechanical deaerators are almost always used to remove dissolved gases from the feedwater,
+      there are usually some traces of oxygen remaining in the water after mechanical deaeration. They can be
+      removed by the use of chemicals fed to the boiler feedwater line or to the storage space of the deaerator.
+      These chemicals have the ability to absorb the dissolved oxygen, a process called oxygen scavenging.
+      Two chemicals commonly used for this purpose are sodium sulphite (Na2SO3) and hydrazine (N2H4.)
+      Sodium sulphite reacts with oxygen in the water producing sodium sulphate according to the equation:
+              2Na2SO3 + O2 → 2Na2SO4
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 15 • Chapter 67 • Internal Feedwater Treatment & Testing Methods                                               433
+
+
+In this way, the oxygen is removed from the water. Sodium sulphite is commonly used in boilers operating
+below 5000 kPa. One disadvantage is that this chemical added to the water to remove oxygen results in
+increasing the dissolved solids concentration in the boiler. This is undesirable for very high pressure boilers.
+Also, at high pressures, and therefore higher temperatures, sodium sulphate can break down and form weak
+solutions of sulphuric acid resulting in corrosion.To avoid this, hydrazine is often used for high pressure boil-
+ers. When reacting with water, hydrazine forms nitrogen and water as shown in the following equation:
+        N2H4 + O2 → N2 + 2H2O
+Therefore, the dissolved solids concentration is not increased and the formation of acids is not possible with
+the addition of hydrazine. However, hydrazine is a carcinogenic substance and must be handled with extreme
+care using proper safety gear.
+
+Prevention of Foaming
+A high concentration of dissolved and suspended solids in the boiler water will tend to cause foaming within
+the boiler. Organic materials in raw water can pass through external treatment and also cause foaming within
+the boiler. This result is very undesirable, as it can make the water level in the boiler diﬃcult to determine.
+Foaming may cause the boiler to prime: carry over water with the steam leaving the boiler outlet.
+The high concentration of solids in the boiler water can be reduced by the use of the blow-oﬀ, while the ten-
+dency for the water to foam can be reduced by adding antifoam compounds to the boiler.
+
+Prevention of Caustic Embrittlement
+A disadvantage of adding sodium hydroxide (caustic soda) to the boiler for scale prevention and pH control
+is that it may cause embrittlement and cracking of the boiler metal, particularly at riveted seams and tube
+ends. This cracking occurs when metal under stress is attacked by a concentrated caustic solution. For this
+problem to occur, there must be a point where steam may escape and cause the boiler water in that location
+to become concentrated.
+It has been found that the addition of certain materials, such as sodium nitrate, lignins and tannins, to the
+boiler water is eﬀective in preventing caustic embrittlement.
+
+Prevention of Return Line Corrosion
+Corrosion of return and steam lines is caused by oxygen and/or carbon dioxide in the presence of moisture.
+If both these gases are present, the corrosion will take place much more rapidly. But both carbon dioxide
+and oxygen can be removed from the feedwater by raising the water temperature to the boiling point in a
+deaerator. However, there is a possibility that more carbon dioxide may be released within the boiler by the
+decomposition of bicarbonates contained in the water. In addition, air may leak into condensate return lines,
+particularly in vacuum and gravity systems, resulting in oxygen being absorbed by the condensate.
+Therefore, to prevent corrosion of return lines due to these gases, chemicals which pass oﬀ with the steam
+may be fed to the boiler. They either neutralize and raise the pH value of the condensate or else form a
+film over the return line surfaces and thus prevent corrosion. These chemicals, known as amines are of the
+neutralizing or filming amine types.
+
+
+
+
+                                           Fourth Class • Part A2
+                                       Unit 15 • Chapter 67 • Internal Feedwater Treatment & Testing Methods
+434
+
+
+
+        O BJECTIVE 2
+          Describe internal boiler feedwater chemical feed systems.
+
+
+
+
+      INTERNAL TREATMENT FEED SYSTEMS
+      The method used to supply the necessary chemicals to the boiler water is usually the employment of a small,
+      positive displacement, motor driven pump. This pump may be situated to pump the chemicals directly to
+      the boiler drum or, in some cases, to the feedwater line or the deaerator storage compartment. The pump, a
+      high pressure, low capacity type, is usually designed so that the volume pumped may be varied by adjusting
+      the stroke of the pump.
+      The chemical feed line to the boiler should be equipped with a shut-oﬀ valve next to the boiler, and a check
+      valve. Also, as the pump is a positive displacement type, a relief valve is installed on the pump discharge line
+      to prevent damage in case the shut-oﬀ valve is closed while the pump is running.
+      Figure 1 shows the general arrangement of a chemical pump having an adjustable crank pin by means of
+      which the pump stroke can be changed.
+      Figure 1          Adjustable Stroke Chemical Pump
+
+
+
+
+      Figure 2 illustrates the action of the pump plunger within the cylinder during the suction (a) and discharge
+      (b) strokes.
+
+      Figure 2           Chemical Pump Cylinder
+
+
+
+
+                  (a) Suction Stroke                              (b) Discharge Stroke
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 15 • Chapter 67 • Internal Feedwater Treatment & Testing Methods                                             435
+
+
+Chemical Feeders
+Chemical feeders are required to feed the water treatment chemicals into either the feedwater line, the
+supply or return line of a hot water circulating system, or directly into the boiler.
+In general, the feeders used for closed heating systems with low makeup are quite simple since, after the
+initial treatment of the water, only small quantities of chemicals have to be fed into the system periodically.
+The bypass feeder, shown in Figure 3, is used to feed chemicals, supplied in briquette or ball form, into the
+feedwater or circulating line.
+The briquettes or balls are placed in the pot and a slipstream of water flows through the pot feeder. The
+water slowly dissolves the briquette and carries the chemicals into the feedwater line.
+Figure 3          Closed Type Bypass Feeder
+
+
+
+
+The gravity drip feeder, Figure 4, is used to feed powdered or liquid chemicals into feed or circulating lines.
+The chemical solution slowly drips by gravity into the pipeline and gradually washes into the system.
+
+Figure 4          Closed Type Gravity Drip Feeder
+
+
+
+
+                                           Fourth Class • Part A2
+                                     Unit 15 • Chapter 67 • Internal Feedwater Treatment & Testing Methods
+436
+
+
+
+        O BJECTIVE 3
+          List and describe the standard boiler water tests and what they measure.
+
+
+
+
+      TESTING METHODS
+      To determine the nature and amount of the impurities present in the boiler water, or in the feedwater being
+      supplied to the boiler, it is necessary to obtain samples of this water and subject them to various tests.
+      The sample containers must be clean and should be rinsed out with water from the sampling line. Also, water
+      should be allowed to run from the sampling line for suﬃcient time to ensure that any stagnant water in the
+      line is not taken as the sample. The sample should be allowed to cool to room temperature and suspended
+      solids should be filtered or allowed to settle out. The testing of the sample should be done as soon as pos-
+      sible after obtaining it.
+      In the automatic sampling arrangement sketched in Figure 5, the sample line is connected to the continuous
+      blowdown line and the sample water is obtained from this source. The sample water passes through a cooler
+      where its temperature is reduced to about 24°C; it then flows to a sample header. From the header, the
+      individual sample lines run to automatic analyzers which continuously test the samples for dissolved solids
+      content, excess sulphite and excess phosphate.
+      Figure 5         Sampling and Cooling Arrangement
+
+
+
+
+                                               Fourth Class • Part A2
+Unit 15 • Chapter 67 • Internal Feedwater Treatment & Testing Methods                                             437
+
+
+However, in many plants, the tests are carried out manually rather than by automatic analyzers. The follow-
+ing are the most common types of tests:
+     • Hardness
+     • Alkalinity
+     • Dissolved solids
+     • pH
+     • Sodium sulphite
+     • Phosphate
+
+Hardness Test
+Hardness of the water is caused by impurities or salts, such as those of calcium and magnesium, which are
+dissolved in the water. These will cause scale in the boiler unless properly treated. There are two methods to
+determine hardness: a soap test and a titration test.
+Titration refers to a chemical test where an indicator of some type is used to show a reaction is completed
+and some material (such as hardness) has been used up. The reaction is produced by adding a reagent
+(chemical) to the solution being tested until the indicator changes colour (or some other indicating point is
+reached). The amount of reagent added is then determined and the amount of substance being tested for
+can be calculated. Generally, if the reagent is acidic, the solution tested will be basic (or vice versa).
+
+Alkalinity Test
+The alkalinity of the water may be due to hydroxides, carbonates and bicarbonates of calcium, sodium and
+magnesium. The water can be tested to determine the amounts of these alkalies by using the following
+methods:
+     • Phenolphthalein alkalinity
+     • Total alkalinity or methyl orange
+Phenolphthalein Alkalinity Test
+This test indicates alkalinity due to carbonates and hydroxides dissolved in the water. It does not indicate
+alkalinity due to bicarbonates.
+Phenolphthalein is a liquid used as an indicator of carbonate and hydroxide alkalinity. When a drop of this
+indicator is added to a sample of the water, it will cause the water to become pink in colour, providing the
+water contains carbonates or hydroxides or both.
+
+To conduct the test, a small amount of phenolphthalein (indicator) is added to a measured sample
+of the water. If a pink colour appears, sulphuric acid (reagent) is added drop by drop (titrated) to
+the water until the pink colour just disappears. While this test is being done, the sample must be
+stirred constantly. The amount of acid required to make the pink colour just disappear will indi-
+cate the amount of alkalinity, known as phenolphthalein or “P” alkalinity. The sample is then put
+aside for the following test.
+Total Alkalinity or Methyl Orange Test
+This test is used to determine the amounts of all the dissolved materials which cause alkalinity of the water.
+The indicator used for this test is methyl orange; it will give a yellow colour to alkaline water.
+To perform this test, a small amount of methyl orange is added to the same sample as used in the previous
+test. If a yellow colour is produced, the sample is still alkaline due to bicarbonates present. Sulphuric acid
+is then added drop by drop until the yellow colour turns to a salmon pink. This change indicates that all the
+alkalinity has now been neutralized by the sulphuric acid and the total amount of acid used, namely, that
+used for the methyl orange test plus that used for the phenolphthalein test, will indicate the total alkalinity
+of the sample. The methyl orange alkalinity is called “M” alkalinity.
+
+
+
+
+                                           Fourth Class • Part A2
+                                      Unit 15 • Chapter 67 • Internal Feedwater Treatment & Testing Methods
+438
+
+
+      Dissolved Solids Test
+      To determine the amount of dissolved solids in the water, the ability of the water to conduct an electric
+      current is measured. The greater the amount of dissolved solids present in the water, the greater will be the
+      conductance of the water.
+      To perform this test, a sample of water is taken and a small amount of phenolphthalein is added. If a pink
+      colour appears, sulphuric acid is added drop by drop until only a faint tinge of pink remains. This procedure
+      is done to neutralize the hydroxide alkalinity as it has a very high conductivity compared to neutral salts and,
+      if not neutralized, would render the conductance test inaccurate.
+      The conductance of the neutralized sample is now measured by means of an electrical instrument and the
+      reading, when multiplied by a conversion factor, will give the concentration of dissolved solids, which will
+      largely determine the amount of blow-oﬀ required.
+
+      pH Testing
+      The pH value of a water sample may be determined by the use of an electrical instrument known as a pH
+      meter. Two electrodes are immersed in the sample and a voltage is supplied to the electrodes by means of a
+      battery or a power pack. The voltage between the electrodes will vary according to the acidity or alkalinity in
+      the sample. This voltage is indicated on the pH meter which is calibrated to read in pH numbers.
+
+      Sodium Sulphite Test
+      In cases where sodium sulphite is fed to a boiler to prevent pitting due to dissolved oxygen, it is necessary to
+      ascertain that suﬃcient amounts of sulphite are supplied. Usually, if there is an excess of sulphite maintained
+      in the boiler water, then the complete removal of any dissolved oxygen will be assured.
+      In determining the amount of excess sulphite in the boiler water, the following procedure is used:
+      Obtain a sample of boiler water without allowing it to come in contact with the air. Cool the sample to room
+      temperature; but do not filter it. A measured amount of the sample is then put in a porcelain dish and turned
+      slightly acidic by the addition of sulphuric acid. A small amount of starch solution is added to the sample
+      and then a potassium-iodide-iodate solution is added drop by drop until a permanent light blue colour is at-
+      tained. During this procedure, the sample is stirred constantly. The amount of the potassium-iodide-iodate
+      solution necessary to produce the permanent light blue colour will indicate the excess sodium sulphite in
+      the boiler water.
+
+      Phosphate Test
+      A common form of internal treatment for the prevention of scale in a boiler is the addition of sodium
+      phosphate compounds to the boiler water. These will precipitate the scale forming materials as a sludge,
+      which may be blown oﬀ from the boiler through the blow-oﬀ line. To ensure this precipitation of the scale
+      forming materials, it is necessary to have an excess of phosphate in the boiler.
+      To determine the amount of excess phosphate present, a sample of boiler water is thoroughly filtered. A
+      measured amount is then poured into a mixing tube and molybdate reagent is added. The tube is then
+      stoppered and vigorously shaken. The next step is to add dilute stannous reagent, which has been freshly
+      prepared from concentrated stannous reagent and distilled water, to the mixture in the tube. This reagent
+      will produce a blue colour and the lightness or darkness of the blue will indicate the amount of phosphate
+      in the water. The tube is compared with standard coloured glass slides which are marked in amounts of
+      phosphate.
+      The apparatus used in all of the foregoing tests should be thoroughly cleaned after using and then rinsed
+      again with distilled water or with part of the water to be tested just before the testing is carried out. The
+      testing room or laboratory should be equipped with a sink, hot and cold running water, electrical outlets,
+      equipment cabinets and the necessary desks and tables.
+
+
+
+
+                                                 Fourth Class • Part A2
+

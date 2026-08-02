@@ -1,0 +1,1016 @@
+Part B2                              CHAPTER 3
+
+               Turbine Condenser
+                         Systems
+
+
+    Here is what you will be able to do when you complete each objective:
+
+       1. Explain the purposes of a turbine condenser in a steam plant cycle and
+          describe a typical condensing circuit, with operating temperatures and
+          pressures.
+
+       2. Explain the design, operation and applications of the jet condenser, including
+          the ejector type.
+
+       3. Explain the design, operation and applications of the surface condenser,
+          including air-cooled and water-cooled, down flow and central flow.
+
+       4. Describe construction details for surface condensers, including shells, tube
+          attachment, supports, and allowances for expansion.
+
+       5. Explain the effects of air in a condenser and describe the design and
+          operation of single and two-stage air ejectors. Explain the detection of
+          condenser air leaks.
+
+       6. Explain the devices and operating considerations used to protect a condenser
+          against high backpressure, high condensate level, and cooling water
+          contamination. Describe a cooling water leak test.
+
+       7. Describe the operating conditions and corresponding design considerations
+          for condensate extraction pumps.
+
+       8. Describe a feed water heater system in conjunction with a steam condenser
+          and explain the designs of low-pressure and high-pressure feed water
+          heaters.
+
+                                                                           79
+                                                  Chapter 3 • Turbine Condenser Systems           81
+
+
+
+ OBJECTIVE 1
+Explain the purposes of a turbine condenser in a steam plant cycle
+and describe a typical condensing circuit, with operating
+temperatures and pressures.
+
+
+
+SIMPLE STEAM PLANT
+
+
+A large percentage of the electricity generated in the world is produced in power
+stations using generators driven by steam turbines. Fig. 1 shows a diagram of a
+simple steam plant. The boiler uses fuel to generate steam and the turbine
+converts the energy in the steam into mechanical work.
+
+                                                                                       FIGURE 1
+                                                                                       Simple Steam Plant
+                                                                                       Cycle
+
+
+
+
+In a power plant, it is frequently necessary to change the temperature of some
+substances. In the case of fluids like water, steam, gas, or air this is done by the
+transfer of heat from one substance to another in a heat exchanger.
+
+In almost all cases, the heat exchanger works on the surface heat transfer
+method. The two fluids are separated by a good conducting material like brass,
+copper or cupronickel, and do not come in direct contact with each other.
+82   B2 •Third Class • SI Units
+
+
+
+              The basic principles of heat exchange are:
+
+                        •   There is a temperature difference between substances.
+
+                        •   Heat is always transferred from a warm substance to a colder
+                            substance.
+
+                        •   The rate of heat transfer depends upon the temperature difference,
+                            the area of the transferring surface, and the resistance to the heat
+                            transfer of the material separating the two substances.
+
+              This can be written as Q = k × A × ΔT where
+
+                    Q       =   heat transfer, kJ/s
+                    A       =   area, m2
+                    k       =   thermal conductivity, kJ/°C m s
+                   ΔT       =   temperature difference, °C
+
+              Consider the case of a condenser receiving the exhaust steam of a turbine. Here
+              the terms of the equation become:
+
+                    Q       = heat transfer from steam to cooling water
+                    A       = area of the condenser tubes heat passes through
+                    k       = thermal conductivity of condenser tube walls (including scale,
+                              etc.)
+                   ΔT       = temperature difference between exhaust steam and cooling water
+
+
+              CONDENSERS
+
+              The largest heat exchanger in a steam plant is the condenser. It is necessary to
+              condense the steam back to water, after completion of its work in the turbine,
+              because it can only be returned to the boiler as a liquid.
+
+              The necessity of condensing the steam is the cause of the largest single heat loss
+              in the steam power cycle. The latent heat of the steam entering the condenser is
+              transferred to the cooling water and dissipated to the atmosphere via the cooling
+              tower, river, lake or ocean.
+
+              The above statement applies to a plant using a condensing cycle. When the
+              exhaust steam can be used for heating or process work, the overall plant
+              efficiency is considerably higher. Typical figures for plant thermal efficiencies are
+              20% when exhausting to atmosphere, 30% when condensing, and 80% or better
+              when the exhaust steam is used for heating or process work.
+                                                 Chapter 3 • Turbine Condenser Systems   83
+
+
+These figures indicate that the efficiency of a turbine exhausting to the
+atmosphere may be increased by 50% with the addition of a condenser. The
+figures also show that in the turbine with a condenser, one third of the work is
+done by the low-pressure turbine, at pressures below atmospheric pressure.
+
+When the load on the turbine increases, the steam flow also increases and
+therefore the heat to be transferred (Q) increases. In order to balance the
+increase in (Q) there must be an equal increase on the other side of the equation.
+The thermal conductivity (k) of the tubes is fixed and so is the area (A); the only
+variable is the temperature difference (ΔT) and this must therefore increase.
+
+The cooling water inlet temperature will remain constant, so the necessary
+increase in the temperature difference can only be an increase in the turbine
+exhaust temperature. Increased turbine exhaust temperature is the same as saying
+that the turbine exhaust pressure in increased, or that the condenser operates at a
+reduced vacuum.
+
+Condensation of the steam in a steam plant cycle must take place at the lowest
+practicable absolute pressure to enable the prime mover to extract the maximum
+amount of work from each kg of steam before being condensed. Thus the
+condenser must be capable of maintaining a vacuum in the region of 710 mm
+mercury or 6.9 kPa abs, while handling a full load of exhaust steam flow from the
+prime mover. It will do this most efficiently if only the latent heat is removed
+and none of the sensible heat, that is, the condensate temperature should be as
+near as possible to the entering steam temperature.
+
+Further, the cooling water, which is circulated through the condenser, will be
+most efficiently used when there is a minimum difference between its leaving
+temperature and the temperature of the entering steam. The condenser, in
+addition to its function of condensing exhaust steam, can be said to conserve
+pure feed water by returning all of the condensate to the feed system and also to
+act as a very efficient deaerator in the condensate circuit.
+84   B2 •Third Class • SI Units
+
+
+
+
+              OBJECTIVE 2
+              Explain the design, operation and applications of the jet condenser,
+              including the ejector type.
+
+
+
+
+              CONDENSER TYPES
+
+
+              Condensers can be divided into two main groups “Contact” and “Surface”. The
+              first, generally called “Jet” condensers, operate by bringing exhaust steam and
+              cooling water into direct contact with each other. The steam mingles with the
+              cooling water, condenses, and the resulting condensate leaves the condenser with
+              the cooling water.
+
+              The most common is the surface condenser. The second type interposes a surface
+              between the exhaust steam and the cooling water so that they are never in
+              contact with each other. The cooling water is circulated through large numbers
+              of small diameter tubes. The exhaust steam flows over and around the tubes, and
+              the condensate is collected from the bottom of the condenser shell. Both of
+              these condenser types can be subdivided, with each type having a specific
+              application.
+
+              Jet Condensers
+
+              Jet condensers use the principle of spraying cooling water into direct contact
+              with the incoming exhaust steam in order to condense it. The combined cooling
+              water (coolant) and condensed steam (condensate) drain to the hotwell.
+                                                Chapter 3 • Turbine Condenser Systems          85
+
+
+
+                                                                                    FIGURE 2
+                                                                                    Jet Condenser
+
+
+
+
+The feed pump takes suction from the hotwell the quantity of feed required by
+the boiler. The remainder overflows into the cooling pond where it is cooled and
+returned to the condenser as cooling water. This arrangement has the definite
+disadvantage that the entire cooling water quantity must be chemically treated to
+maintain boiler feed water purity. For this reason there are very few jet
+condensers in operation today.
+
+Fig. 3 shows two different applications of jet condensers. Fig. 3a is direct
+contact condenser called a low-level jet condenser, using a pump to remove the
+water from the condenser. The air and condensate are pumped from the
+condenser. The cooling water flow is induced to flow by the condenser vacuum.
+                                                                                    FIGURE 3
+                                                                                    Jet Condenser
+                                                                                    Applications
+86   B2 •Third Class • SI Units
+
+
+
+              In Fig. 3b the condenser sits about 10.34 m above the level of the hotwell. The
+              head of water (condensate and coolant) in the discharge pipe is sufficient to
+              cause it to fall into the hotwell against the vacuum in the condenser, without
+              pumping. This is a so-called “barometric leg”. The cooling water must be
+              pumped into the condenser and the air pumped out.
+
+              Barometric Jet Condensers
+
+              Condensers operating with direct contact between steam and water (jet
+              condensers) may use a pump to remove the water from the condenser body.
+              They are called low-level jet condensers. The body may be set at sufficient height
+              above the hotwell that the water will flow out by gravity, in which case they are
+              known as barometric condensers.
+
+              The necessary length of tail pipe for a barometric condenser will depend upon
+              atmospheric conditions, and the vacuum carried in the condenser, but will be
+              about 10.5 m between body and hotwell. Fig. 3b shows the layout of a
+              barometric condenser. Cooling water flows through jets from the cooling-water
+              inlet and falls at right angles to the steam inlet.
+
+              Fig. 4 illustrates a variation of the barometric condenser. The tail pipe carries the
+              cooling water and the condensate as before; the air and non-condensable gases,
+              however, are drawn from the top of the condensing space by steam ejectors.
+                                                 Chapter 3 • Turbine Condenser Systems           87
+
+
+
+                                                                                      FIGURE 4
+                                                                                      Barometric Condenser
+
+
+
+
+Ejector Condenser
+
+Another direct contact type of condenser is called an ejector condenser, which is a
+special form of jet condenser. The cooling water flows into the condenser body
+through a series of convergent nozzles, which increase its velocity; steam exhaust
+is induced into this cooling water flow and condensed by direct mixing. The
+ejector condenser is suitable only for moderate vacuum. Fig. 5 illustrates the
+ejector condenser.
+      88      B2 •Third Class • SI Units
+
+
+
+FIGURE 5
+Ejector Condenser
+                                                Chapter 3 • Turbine Condenser Systems         89
+
+
+
+OBJECTIVE 3
+Explain the design, operation and applications of the surface
+condenser, including air-cooled and water-cooled, downflow and
+central flow.
+
+
+
+THE SURFACE CONDENSER
+
+
+The main purposes of a surface condenser are:
+
+       •   To produce and maintain a vacuum at the turbine exhaust, allowing
+           the steam to expand to a lower pressure and do more work.
+
+       •   To conserve pure water for boiler feedwater, by condensing the
+           exhaust steam to feedwater for the boiler.
+
+       •   To act as a deaerator, by removing air and other gases from the
+           condensate.
+
+Fig. 6 shows a facility with a surface condenser, using river water for cooling.
+Fig. 7 shows the layout of the condenser circulating cooling water in a plant
+using cooling towers.
+
+The condenser shown in Fig. 8 is air-cooled using finned tubes. The steam flows
+inside the tubes and air flows around the tubes. Finned air cooled tube
+construction is shown in Fig. 9.
+                                                                                   FIGURE 6
+                                                                                   River Water Cooled
+                                                                                   Condenser
+       90       B2 •Third Class • SI Units
+
+
+
+FIGURE 7
+Condenser Using
+Cooling Water from
+Cooling Tower
+
+
+
+
+FIGURE 8
+Air Cooled Condenser
+
+
+
+
+FIGURE 9
+Nest of Finned Air
+Cooled Tubes
+                                                Chapter 3 • Turbine Condenser Systems        91
+
+
+
+Down Flow Condensers
+
+The downflow condenser illustrated in Fig. 10 has the vapor inlet at one end and
+the noncondensable gas outlet at the other end. The steam flow is directed
+through the tubes by baffles. Condensate drains into the hotwell. The cooling
+water enters the top of the water box. The cooling water makes four passes
+through the exchanger before exiting at the bottom of the shell. The tubes are
+the U-tube design.
+
+                                                                                    FIGURE 10
+                                                                                    Surface Condenser
+                                                                                    (Downflow Design)
+
+
+
+
+Fig. 11 shows a downflow condenser, where the steam enters the center of the
+shell. It has vertical steam lanes supplying the hot well with steam for heating,
+and deaerating the condensate cascading into the hotwell. Note that in
+downflow condensers, the descending steam is forced into the center by the air
+extraction baffles, and the rising air and gases are forced in under the baffles.
+The heavy construction of tubes, under the air suction baffles, prevent the steam
+from entering the air removal equipment (ejectors or mechanical pumps). This
+can cause poor vacuum when starting the turbine.
+                                                                                    FIGURE 11
+                                                                                    Downflow Condenser
+      92     B2 •Third Class • SI Units
+
+
+
+                      The exhaust steam is admitted to the top of he condenser in Fig. 12, which is a
+                      shell and tube type cross flow heat exchanger. Cooling water flows through the
+                      tubes and extracts heat from the steam, which is on the shell side. The steam
+                      condenses on the surface of the water tubes. The condensate formed falls to the
+                      hotwell. A controlled water level is maintained in the hotwell. This cross-section
+                      shows the steam lanes, which allow steam to the bottom areas of the condenser.
+                      Air outlets are under baffles near the bottom of the condenser. This design has a
+                      center steam lane allowing steam to reach the hotwell and maintain the
+                      condensate temperature near the saturation temperature.
+
+FIGURE 12
+Downflow Condenser
+
+
+
+
+                      Central Flow Condensers
+
+                      Fig. 13 shows a central or radial flow condenser where the steam flow is toward
+                      the center of the condenser. Steam will always flow toward the coldest area, as it
+                      has the lowest pressure. For this reason, the central flow condenser will have the
+                      first pass of the cooling water at the center. The condenser has two passes; the
+                      first under the inverted “V” shaped baffle and the return pass outside the baffle.
+                      Air extraction is from the center of the tube nest in which case the steam flows
+                      radially through the tubes, giving the type of the name “central flow”.
+Chapter 3 • Turbine Condenser Systems      93
+
+
+
+                                 FIGURE 13
+                                 Central (Radial) Flow
+                                 Condenser
+      94       B2 •Third Class • SI Units
+
+
+
+                        Fig. 14 shows a large, single pass, radial flow condenser. The wide spacing
+                        between and around the tube banks prevents subcooling. Air extraction is from
+                        the center of each tube bank.
+
+FIGURE 14
+Tube Bank Pattern of
+Large Radial Flow
+Condenser
+                                                 Chapter 3 • Turbine Condenser Systems         95
+
+
+
+
+OBJECTIVE 4
+Describe construction details for surface condensers, including
+shells, tube attachment, supports, and allowances for expansion.
+
+
+
+
+CONDENSER CONSTRUCTION
+
+
+Fig. 15 shows a surface condenser and its components. This is a downflow
+design with steam entering at the top. The hotwell is at the bottom, with two
+condensate pump connections. Each side of the condenser has an air ejector
+connection. The cooling water enters at the top of the water box and exits the
+same end at the bottom of the water box.
+                                                                                      FIGURE 15
+                                                                                      Surface Condenser
+
+
+
+
+The Condenser Shell
+
+The shape of the shell can be cylindrical, oval, or rectangular (for large shells).
+The shell is welded steel and reinforced with external ribs. The exhaust neck and
+hot well are welded steel and reinforced with external ribs. The exhaust neck and
+       96       B2 •Third Class • SI Units
+
+
+
+                         hot well are welded to the shell. The support plates, welded to the shell, support
+                         both the shell and the tubes, and dampen the tube vibrations.
+
+                         Provision must be made for relative movement between the exhaust flange and
+                         the machine foundations. In the smaller designs, this is done by bolting the
+                         condenser feet rigidly to the foundations and fitting an expansion joint, such as a
+                         corrugated bellows piece between the exhaust flange and the condenser inlet
+                         flange. Larger designs bolt the condenser directly to the machine exhaust but
+                         support the condenser feet on springs.
+
+FIGURE 16 (a), (b)
+Condenser Expansion
+Joint and Spring
+Supports
+
+
+
+
+                                             (a)                                (b)
+
+                         The condenser shell in Fig. 16(a) sits on a solid foundation has an expansion
+                         joint between the shell and the turbine. The condenser in Fig. 16(b) is mounted
+                         on spring support feet.
+
+                         The shell may also be fitted with an expansion joint to allow longitudinal
+                         movement. This is done when the design calls for the tubes to be expanded into
+                         their tube sheets at both ends and relative movement between shell and tubes
+                         must be accommodated. Fig. 17 shows how a tube is attached to condenser tube
+                         sheets. In this case, an expansion joint in the shell is used.
+FIGURE 17
+Expanded Condenser
+Tube and Condenser
+Shell Expansion Joint
+
+
+
+
+                         Condenser Tube Plates
+
+                         Condenser tube sheets or plates are usually Admiralty brass or Muntz metal, 25
+                         to 40 mm thick. They are bolted to the shell flanges with collar bolts (Fig. 18).
+                         Rubber gaskets are used between the shell and tube plate, and between the tube
+                         plate and water box. The collar bolts fasten the tube plates, and when the tubing
+                         is finished, the water box is placed over the collar bolts and fastened. The collar
+                         bolts allow opening of the water box, without disturbing the shell and tube plate
+                         joint.
+                                                 Chapter 3 • Turbine Condenser Systems            97
+
+
+
+                                                                                    FIGURE 18
+                                                                                    Collar Bolt
+
+
+
+
+Tube plates of brass or Muntz metal, for large condensers, are very expensive
+and may not be available in the required sizes. The problem has been solved
+with the use of welded steel plates with stainless steel cladding. A welded water
+box showing the tube plate welded in position and the protective coating on the
+waterside is shown in Fig. 19. The tube plate is clad with stainless steel on the
+waterside.
+
+                                                                                    FIGURE 19
+                                                                                    Water Box
+                                                                                    Construction
+
+
+
+
+Condenser Tubes
+
+A large heating surface can most easily be obtained with small diameter tubing,
+which also gives the best heat transfer, as the required wall thickness is very
+small. The tubes may be of Stainless Steel, Admiralty brass, aluminum brass, or
+cupronickel. The tubes are available in sizes of 16, 19, 22 and 25 mm. The
+larger condensers use the larger tubes.
+      98      B2 •Third Class • SI Units
+
+
+
+                       The tubes can be installed with ferrules, metallic and fiber packings, by roll
+                       expanding, or with combinations such as inlet end expanded and belled and the
+                       outlet end packed or ferruled (Figs. 20 and 21). In some condensers, the tubes
+                       are welded into the tube plate, when plates and tubes are of essentially the same
+                       material.
+
+                       Allowance must be made for differential expansion of tubes and shell. Packed
+                       tube ends may allow the tube to move axially in the packing. For expanded or
+                       welded tubes, the shell may be equipped with an expansion joint or some other
+                       method of allowing for expansion, as shown in Fig. 17.
+
+FIGURE 20
+Tube End Fastening
+Methods
+                                                 Chapter 3 • Turbine Condenser Systems         99
+
+
+
+                                                                                      FIGURE 21
+                                                                                      Tube End Fastening
+                                                                                      Methods
+
+
+
+
+Water Boxes
+
+The classic material for water boxes is cast iron. Water boxes are usually bolted
+to the shell with the tube plate collar bolts (Fig. 18). Hinged end covers allow
+tube replacement. Large water boxes have inspection doors for inspection, tube
+cleaning and tube plugging.
+
+The water boxes of large condensers are, for both economical and practical
+reasons, of fabricated steel, and either welded to the shell or an integral part of
+the shell as shown in Fig. 19. Because seawater is used for cooling water in this
+condenser, the water box has a coating of rubber or glass-fiber reinforced epoxy
+resin as corrosion protection.
+
+The main purpose of the stay bolts, or stay rods in the water boxes (Fig. 15) is
+not, as it might seem, to support the water box cover and the tube sheet against
+the pressure of the cooling water, but to support the tube sheet against the
+condenser vacuum.
+      100         B2 •Third Class • SI Units
+
+
+
+
+                            OBJECTIVE 5
+                            Explain the effects of air in a condenser and describe the design
+                            and operation of single and two-stage air ejectors. Explain the
+                            detection of condenser air leaks.
+
+
+
+
+                           AIR EJECTORS
+
+                           The pressure within a condenser shell is well below that of the surrounding
+                           atmosphere and this induces atmospheric-air leakage through glands, joints, and
+                           flanges. Other non-condensable gases may be carried in with the steam from the
+                           boilers although modern dearators and chemical feedwater treatment has
+                           reduced these to a minimum. All gases are poor heat conductors and, if allowed
+                           to accumulate, will soon blanket the condenser tube surfaces.
+FIGURE 22
+Typical Surface
+Condenser
+
+
+
+
+                           These small air quantities accumulate in the steam space of the condenser and
+                           must be removed continuously as the absolute pressure in the condenser
+                           according to Dalton’s Law is the sum of all partial pressures or the sum of the
+                           steam pressure and the air pressure; thus the air increases the condenser pressure
+                           and may air blanket part of the cooling surface.
+                           The usual means of extracting such air is by means of an air ejector, although in
+                           some cases an air pump, either reciprocating or rotary, may be used for this
+                           purpose. The condenser in Fig. 22 shows the air extraction points. These are
+                           taken from below baffle plates specifically located to trap these gases. One of the
+                           most commonly used items of equipment for continuous removal of these gases
+                           is the steam-jet ejector. Fig. 23 shows an external view, and Fig. 24 a cross-
+                           sectional view of a single-stage ejector.
+                                                 Chapter 3 • Turbine Condenser Systems         101
+
+
+In the air ejector, high-pressure steam is allowed to expand through a nozzle,
+thus converting its heat energy into kinetic energy and producing a high velocity
+jet at the nozzle discharge. This jet is used to entrain air and other non-
+condensables and draw them from the condenser space. Most condensers have
+baffle plates to guide the air to special air coolers at the air extraction points.
+
+                                                                                      FIGURE 23
+                                                                                      Single-Stage Steam-Jet
+                                                                                      Ejector
+
+
+
+
+                                                                                      FIGURE 24
+                                                                                      Sectional View of
+                                                                                      Ejector
+
+
+
+
+Fig. 25 shows a two-stage steam-operated air ejector. High-pressure steam is
+supplied to both nozzles and allowed to expand through a small orifice. The
+resulting high velocity steam entrains gases from the condenser and carries them
+into the first stage shell-and-tube condenser. Here the steam is condensed and
+the remaining gases are drawn off again by being entrained in the steam jet from
+the second stage nozzle.
+     102     B2 •Third Class • SI Units
+
+
+
+FIGURE 25
+Two-Stage Steam
+Ejector
+
+
+
+
+                      The steam is condensed in this stage but here the pressure is slightly above
+                      atmospheric. The remaining air and other gases are vented to atmosphere.
+
+                      The water used to cool the ejector steam is often boiler feedwater. It can also be
+                      cooling water. When feedwater is used, the heat gained by condensing the ejector
+                      steam is absorbed into the feed water (or condensate) in its passage between the
+                      extraction pumps and the boiler feed pumps. Thus the ejector becomes, in
+                      effect, another feed heater; so the heat in the steam used is not wasted.
+
+                      The orifice in the ejector nozzle is small and care must be taken to see that it
+                      does not become choked with foreign matter from the steam supply pipes. A
+                      fine mesh steam strainer is usually fitted upstream of the nozzles for this reason.
+
+                      Referring to Fig. 26, high-pressure steam enters at A and passes through nozzle
+                      B. The high-pressure steam passing through C and the venturi section (E), draw
+                      the gases from the condenser into the ejector through D. The steam and
+                      condenser gases are directed over the outer tubes (F) several times by the baffles
+                      (K). The steam is condensed by the cooling water and the gases from the
+                      condenser leave the first stage and enter the second stage through G. This
+                      process is repeated in the second stage, with the gases being vented to
+                      atmosphere through L.
+                                                Chapter 3 • Turbine Condenser Systems       103
+
+
+
+                                                                                   FIGURE 26
+                                                                                   Two-Stage Steam-Jet
+                                                                                   Air Ejector
+
+
+
+
+The cooling water for the ejector cooler in Fig. 26 is condensate from the
+extraction pump. The cooling water enters at I1, and flows up through the inner
+tubes (H) to the top of the outer tubes (F). The closed top sends the water back
+down through the outer tubes (F), to the first chamber (J1), and then to the
+second chamber (J2). From J2, the water flows up the outer tubes and down the
+inner tubes, leaving the second stage at I2.
+
+The use of condensate makes the ejector coolers function as feedwater heaters
+recovering heat losses from the steam jet.
+                                                                                   FIGURE 27
+                                                                                   Flow Diagram
+      104       B2 •Third Class • SI Units
+
+
+
+                         Fig. 27 is a simplified flow diagram showing the arrangement of the various
+                         components, including extraction pump and air ejector. In this example,
+                         condensate from the extraction pump is used to cool the air ejectors. Steam is
+                         supplied from the turbine supply line. This is a simplification as steam pressure
+                         to ejectors is usually 350 kPa to 1000 kPa.
+
+                         For high vacuum, three-stage ejectors (Fig. 28) are used. Each stage has its own
+                         condenser. The condensers may be separate heat exchangers or they may be
+                         contained in a single heat exchanger, as in Fig. 28.
+
+                         Separate drains drain condensate from the three stages of the air ejector
+                         condenser to the hotwell of the main condenser. To prevent air being sucked
+                         into the hotwell, a steam trap is provided in the third stage drain line, and 6-foot
+                         U-bends are provided in the 1st and 2nd stage drain lines.
+
+FIGURE 28
+Three-Stage Steam-Jet
+Air Ejector
+
+
+
+
+                         AIR LEAKS
+
+                         Air leaks can be quite large, up to 5 mm in diameter, before they interfere with
+                         the vacuum, as the air ejector can usually handle the air from smaller leaks. Air
+                         leaks can only be detected by shutting down both turbine and condenser, and
+                         filling the low-pressure heaters and the condenser steam space with water. The
+                         size of the leaks will usually make them easy to locate.
+                                                 Chapter 3 • Turbine Condenser Systems   105
+
+
+Common locations for air leaks are:
+
+       • Flanges with vacuum on one side and atmospheric pressure on the
+          other
+       • Valves under vacuum. Their flanges or packing glands may leak
+       • Suction side shaft packing or seals on extraction pumps
+       • Turbine shafts under vacuum pressure, with low seal steam pressure
+
+Methods of identifying air leaks while the equipment is running include:
+
+       •   Taping all suspect flanges
+       •   Tightening all valve packing
+       •   Using smoke or shaving cream to detect leakage points
+       •   Using ultrasonic listening devices
+
+Air leaks will affect condenser performance as indicated by increased condenser
+pressure but little or no increase in condensate temperature. These small air
+quantities accumulate in the steam space of the condenser and thus decrease the
+plant efficiency.
+106   B2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 6
+               Explain the devices and operating considerations used to protect a
+               condenser against high backpressure, high condensate level, and
+               cooling water contamination. Describe a cooling water leak test.
+
+
+
+
+               CONDENSER SAFETY DEVICES
+
+
+               A condenser would not be complete without certain safety devices, designed to
+               protect both the condenser and the turbine exhausting into it, against possible
+               operating troubles. The main dangers to be guarded against are: an increase in
+               backpressure, a rise in condensate level, and contamination of condensate.
+
+               Atmospheric Relief Valve
+
+               The condenser is a closed vessel and therefore it would be possible for the
+               backpressure to rise until it was above atmospheric pressure if, for example, the
+               cooling water flow stopped while the condenser was on load. A condenser shell
+               is not designed to withstand a pressure from the inside and would soon fail.
+
+               The atmospheric relief valve is designed to open if the pressure in the condenser
+               rises above atmospheric and allows steam to escape from the shell. Under
+               normal operating conditions this valve is held closed by the difference in
+               pressure between the atmospheric pressure outside and the vacuum in the shell.
+               In order to ensure that air does not leak past the valve into the condenser, it is
+               usually fitted with a water seal. It usually has a test lever and should be tested at
+               frequent intervals when the machine is off load. This ensures the valve is
+               operating freely.
+
+               Since the purpose of the atmospheric relief valve is to vent the full flow of
+               exhaust steam to atmosphere, it is very large.
+
+               For large condensers the atmospheric relief valve is replaced with explosion
+               diaphragms or rupture discs on all L.P. turbine exhausts. Other protective
+               devices for condenser pressure are: vacuum pay-off relays and vacuum trip
+               relays. The vacuum pay-off relay is incorporated in the turbine governor system
+               and is usually set to operate between 10 kPa and 40 kPa absolute pressure.
+               Unloading of the turbine begins at 10 kPa and the turbine is fully unloaded at 40
+               kPa. The vacuum trip relay is set to trip the turbine at 50 kPa.
+                                                  Chapter 3 • Turbine Condenser Systems   107
+
+
+
+Condenser gauge Glass
+
+The gauge glass gives a clear indication of the level of the condensate in the
+condenser hotwell. The top and bottom of the glass are connected above and
+below the water level and the whole of the fitting operates under condenser
+vacuum.
+
+Care must be taken to see that there are no air-leaks in the fitting, particularly
+through the cocks or valves.
+
+High Water-Level Alarm
+
+The gauge glass is often supplemented by a float operated, high water-level
+alarm.
+
+A steadily rising condensate level would seal off the air outlet, fill the vacuum
+space with noncondensable gases, increase the back pressure of the exhaust
+steam, and decrease turbine output by activating the vacuum unloader relay.
+
+
+DETECTION OF COOLING WATER LEAKS
+
+If a condenser tube is damaged or a ferrule begins to leak, cooling water may leak
+into the steam space and contaminate the condensate. Leaks must be quickly
+detected and corrected. Several methods can be used to detect leaks, with the
+electrical purity method (conductivity) being the most common.
+
+Very pure water, like condensate, is a nonconductor of electricity, while impure
+water, like cooling water, is a good conductor. A conductivity meter can detect
+changes in the conductivity of the condensate and so detect leaks.
+
+Sodium chloride in water can be detected by the silver nitrate test. The addition
+of a few drops of silver nitrate to salt water immediately creates a milky-white
+silver chloride precipitate. This is a simple and sensitive test for leakage of salt
+water into a condenser and is used when the cooling water is salty.
+
+Very small leaks can be tolerated, if the condensate is cleaned up condensate
+polishers. When the leak is larger than the polishers can handle, the leak must be
+repaired.
+108   B2 •Third Class • SI Units
+
+
+
+
+               REPAIR OF COOLING WATER LEAKS
+
+
+               Single flow type condensers must be taken out of service for repairs. When the
+               turbine is shut down, the water boxes can be drained and the inspection doors
+               opened.
+
+               The steam space is filled with clean water, after the supporting or jackscrews are
+               applied to carry the weight of the condenser. When the steam space is full of
+               water, the water will leak out of the leaky tube. Since leaks detected by the
+               conductivity meter may be very small, fluorescein dye (about 10 ppm) can be
+               added to aid detection. The dye glows a fluorescent green in the light of an
+               ultraviolet ray lamp.
+
+               Large condensers are usually double flow, with tubes expanded at both ends.
+               They can be repaired at half load or less. Usually one side is drained and a
+               measurement of conductivity indicates if the leaky side is the side still in service
+               or not.
+                                                Chapter 3 • Turbine Condenser Systems        109
+
+
+
+ OBJECTIVE 7
+Describe the operating conditions and corresponding design
+considerations for condensate extraction pumps.
+
+
+
+
+EXTRACTION OR CONDENSATE PUMPS
+
+
+The extraction or condensate pump continuously pumps condensate from the
+condenser hotwell, through the air ejector coolers and low-pressure heaters, into
+the deaerator.
+
+Extraction pumps are usually centrifugal pumps with two or three stages. Fig. 29
+is a two-impeller horizontal extraction pump with opposed impellers. The
+opposed impellers work in parallel. Extraction pump suction side seals are
+usually supplied with pump discharge water to seal the shaft.
+
+Extraction pumps must operate under severe conditions, as they must maintain a
+near constant level in the hot well, while pumping nearly boiling water at near
+zero absolute suction pressure. They must also handle a large range of capacities
+due to the varying loads of the turbine, which is exhausting to the condenser.
+                                                                                    FIGURE 29
+                                                                                    Horizontal Extraction
+                                                                                    Pump
+      110       B2 •Third Class • SI Units
+
+
+
+                         The extraction pump must pump water close to boiling, a condition that requires
+                         a very low NPSH (net positive suction head), and exposes the pump to much
+                         more cavitation than other pumps. To reduce cavitation the vertical well type
+                         extraction pump (Fig. 30) is often used. The flange of the well is level with the
+                         floor to increase the suction head. The well is airtight with an air-release line to
+                         the condenser. These pumps have better performance and less cavitation than
+                         the horizontal pumps.
+
+FIGURE 30
+Vertical Multistage
+Extraction Pump
+                                                 Chapter 3 • Turbine Condenser Systems         111
+
+
+
+
+OBJECTIVE 8
+Describe a feedwater heater system in conjunction with a steam
+condenser and explain the designs of low-pressure and high-
+pressure feedwater heaters.
+
+
+
+FEEDWATER HEATERS
+
+
+As explained previously the latent heat of the turbine exhaust steam is lost to the
+condenser cooling water. The application of feedwater heaters, where the latent
+heat of bleed steam is used for heating feedwater, reduces the quantity of steam
+exhausted to the condenser and increases the efficiency. The feedwater heaters
+are divided into low-pressure and high-pressure heaters.
+
+                                                                                      FIGURE 31
+                                                                                      Low Pressure
+                                                                                      Feedwater Heater
+
+
+
+
+The low-pressure heaters (Fig. 31) have the waterside exposed to the discharge
+pressure of the extraction pump, while the high-pressure heaters have the boiler
+feedpump pressure on the waterside.
+      112     B2 •Third Class • SI Units
+
+
+
+                       Low-pressure heaters are often of the straight-tube design. Tubes and tube-
+                       sheets are constructed brass, the shell of mild steel, and the waterboxes are of
+                       steel or cast iron. The shell may have an expansion bellows or a floating
+                       waterbox as in Fig. 31, which allows for expansion and contraction.
+
+                       The boiler feed pump forces the feedwater through the tubes of the high-
+                       pressure heaters. These tubes are of carbon steel and the “U” tube design is
+                       general due to the excellent and simple solution for expansion and contraction.
+                       (Fig. 32) The tubes may be expanded or welded to the tube sheet.
+
+FIGURE 32
+High-Pressure
+Feedwater Heater
+
+
+
+
+                       Heaters vary in shell design, channel layout, and end enclosures. They may be
+                       vertical or horizontal. The shell has an expansion joint when the tubes are
+                       welded into the tube sheets, or a floating head.
+
+                       Fig. 33 illustrates a single pass heat exchanger with an internal floating head. The
+                       floating head, which is connected to the tube bundle, fits snugly against the outer
+                       pressure shell. It can however, move enough to allow for the expansion of the
+                       tubes.
+
+FIGURE 33
+Heat Exchanger with
+Floating Head
+                                                Chapter 3 • Turbine Condenser Systems       113
+
+
+Fig. 34 shows the feedwater heater system for a large steam turbine. The
+condensate passes through the air-ejector coolers, drain-cooler, low-pressure
+heaters into the deaerator heater. The boiler feed pump then pumps the
+deaerated water from the deaerator through a series of three high-pressure
+heaters to the boiler. The feedwater heaters, both high-pressure and low-
+pressure, and the deaerator are all supplied with steam bled from various stages
+of the turbine.
+                                                                                   FIGURE 34
+                                                                                   Feedwater Heater
+                                                                                   System
+      114     B2 •Third Class • SI Units
+
+
+
+                       A six-stage feedwater heating system is shown in Fig. 35. The temperature of the
+                       condensate as it makes its way through the system is shown. The bleed steam
+                       supplying the heaters is not shown. The dotted lines indicate steam that is flashed
+                       condensate from one heater to the next lowest pressure heater. The deaerating
+                       heater is the 3rd stage of feedwater heating. The water temperature is raised from
+                       38°C at the condenser hotwell to 254°C entering the steam generator
+                       economizer.
+
+FIGURE 35
+Six Stage Feedwater
+Heating System with
+Temperatures
+                                              Chapter 3 • Turbine Condenser Systems   115
+
+
+
+CHAPTER QUESTIONS
+
+
+1.   Condensers are listed under two main groups. Say what these groups are
+     and give definitions of seven different condenser types. Use single line
+     sketches to illustrate your answers.
+
+2.   What advantages can a jet condenser claim over a surface condenser?
+
+3.   List three purposes of a surface condenser and explain how each purpose
+     is achieved. Sketch and describe the operation of a two-stage steam
+     operated air ejector, including ejector coolers with condensate drains.
+
+4.   Describe the principle of operation of a direct contact condenser and
+     give a disadvantage of this type.
+
+5.   Sketch a simple steam plant cycle you have operated. State typical
+     temperatures and pressures.
+
+6.   A condenser you are operating has an air leak. How would you find this
+     air leak without shutting down the turbine and condenser?
+
+7.   How are cooling water leaks into the steam condensate detected? How
+     are they repaired?
+
+8.   Sketch a feedwater heating system with two low-pressure and two high-
+     pressure heaters.
+116   B2 •Third Class • SI Units
+

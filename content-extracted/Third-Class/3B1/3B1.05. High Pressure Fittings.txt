@@ -1,0 +1,1357 @@
+Part B1                             CHAPTER 5
+
+          High Pressure Boiler
+                      Fittings
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Describe the design, installation, operation, and setting of a high-pressure
+          safety valve. Explain the Code requirements for size, capacity and locations of
+          safety valves on a boiler.
+
+       2. Describe the code requirements for boiler pressure gauges, including
+          attachment and locations.
+
+       3. Describe common designs, connections and components of high-pressure
+          water columns and flat gauge glasses, including illumination and quick shut-off
+          devices and bulls-eye glasses. Explain testing and maintenance of a high-
+          pressure gauge glass.
+
+       4. Describe the float and probe designs for low-water level cutoffs and explain
+          how these are tested.
+
+       5. Describe boiler steam outlet arrangements and fittings including gate, angle,
+          and globe stop valves and globe, Y, angle, and spring-cushioned non-return
+          valves.
+
+       6. Describe manual blowdown piping arrangements. Describe the design and
+          operation of sliding disc, seatless sliding plunger, seat and disc, and
+          combination valves. Explain manual blowdown procedures. Describe the
+          requirements for a blowdown tank.
+
+       7. Explain the components of the steam drum internals of a watertube boiler.
+          Describe the design and operation of various steam separation devices,
+          including baffles, primary and secondary separators, and scrubbers.
+
+                                                                         141
+                                                   Chapter 5 • High Pressure Boiler Fittings       143
+
+
+
+
+ OBJECTIVE 1
+Describe the design, installation, operation, and setting of a high-
+pressure safety valve. Explain the Code requirements for size,
+capacity and locations of safety valves on a boiler.
+
+
+
+
+DESIGN
+
+
+The design of a high-pressure safety valve is shown in Fig. 1. The valve disc “D”
+is held firmly on its seat by the pressure of the heavy coil spring “J”. The point
+at which the valve will lift and relieve the pressure is adjusted by screwing the nut
+“L” up or down. This is accomplished by decreasing or increasing the
+compression of the spring “J”. The nut “L” is prevented from shifting after
+adjustment, by the lock nut “N”. When the valve has been set by the adjusting
+nuts “L” and “N”, the cap “B” is put in place and the Boiler Inspector attaches
+his seal to a wire passing through the Inspector’s seal hole “O”, thus preventing
+access to the adjusting nut “L”. This type of cast steel body valve is suitable for
+pressures up to 3450 kPa and temperatures up to 400°C.
+
+                                                                                        FIGURE 1
+                                                                                        Safety Valve Design
+      144      B1 •Third Class • SI Units
+
+
+
+
+                         INSTALLATION
+
+
+                         A safety valve must be connected to the boiler independent of any other
+                         connection and attached as close as possible to the boiler in an upright position
+                         with the spindle vertical. No valve of any type shall be placed between the safety
+                         valve and the boiler or on the discharge pipe from the safety valve if such a
+                         discharge pipe is used.
+
+                         If a discharge pipe is used, its cross sectional area shall not be less than the full
+                         area of the valve outlet and the pipe should be as short and straight, as possible.
+                         An ample gravity drain must be provided in the discharge pipe at or near each
+                         safety valve, or safety relief valve, where water or condensation may collect. In
+                         addition, each valve must have an open gravity drain through the casing below
+                         the level of the valve seat.
+
+                         The riser pipe must be supported independently of the safety valve. The
+                         combined elbow and drip pan is used in conjunction with the riser. Ample
+                         clearance must be provided between the bottom of the riser and the drip pan in
+                         order to allow for expansion when the parts are heated to operating temperature.
+                         Both the drip pan and the elbow have open gravity drains, as does the valve body
+                         itself.
+
+                         Fig. 2 shows the discharge piping arrangement and dimensions for a typical
+                         safety valve.
+
+FIGURE 2
+Safety Valve Discharge
+Piping
+(Consolidated Dresser)
+                                                   Chapter 5 • High Pressure Boiler Fittings        145
+
+
+
+OPERATION
+
+
+A safety valve is provided with a lip or skirt “E”, shown in Fig. 3, which
+becomes filled with steam when the valve starts to open, so that the effective
+area of the disc is increased. As illustrated in Fig. 3, the safety valve disc is
+slightly off its seat and steam is entering this chamber below the valve lip or skirt.
+
+As soon as the valve lifts, the pressure of the steam acts on this increased area of
+the disc, resulting in a greater force applied against the spring, causing the valve
+to pop wide open. Once open, the valve will remain open until the pressure
+drops below the popping pressure.
+
+                                                                                         FIGURE 3
+                                                                                         Safety Valve Seat
+                                                                                         Arrangement
+
+
+
+
+Fig. 4 illustrates that as the valve begins to lift, steam rushes into the pop
+chamber, acts on an increased area as indicated by the shaded ring. This causes
+the valve to suddenly lift or “pop” to its full opening.
+
+The lifting force exerted on the disc, by the boiler pressure, is dependent on the
+area of the disc exposed to the pressure and on the freedom with which the
+steam can escape from under the skirt or lip.
+      146       B1 •Third Class • SI Units
+
+
+
+FIGURE 4
+Operation Of A Safety
+Valve
+
+
+
+
+                         SAFETY VALVE SETTING
+
+
+                        The difference between the pressure at which the valve opens and the pressure at
+                        which the valve closes is called the blowdown of the safety valve. The blowdown,
+                        according to ASME Section I, PG-72.1, must be a minimum of 14 kPa, and the
+                        maximum blowdown will allow the safety valve to close at a pressure not lower
+                        than 96% of the set pressure of the safety valve.
+
+                        Referring to Fig. 3, the threaded adjustable angular ring “G” may be screwed up
+                        or down to vary the amount of port opening “F”. If the angular ring is screwed
+                        up toward the portholes, the blowdown will be longer. The raising of the
+                        adjusting ring decreases the area of the escape ports. Therefore, more steam is
+                        directed against the skirt or lip. The resulting increase in the lifting force, acting
+                        on the disc, causes the valve to stay open longer and to close at a lower steam
+                        pressure.
+
+                        Conversely, if the ring is screwed downwards, the blowdown will be shorter
+                        because the ring increases the area of the ports causing less steam to contact the
+                        lip and the valve closes sooner.
+                                                   Chapter 5 • High Pressure Boiler Fittings   147
+
+
+The adjustment of the blowdown ring can be made by removing the cap screw,
+inserting a screwdriver that will catch in notches or ribs on the outside of the
+adjusting ring, and turning the adjusting ring in the desired direction. When the
+adjusting ring is set in the desired position, it is locked in place by the setscrew,
+“H”.
+
+To prevent unauthorized persons from tampering with this adjustment, a cap
+screw is installed and held in place by a seal, which is installed by the Boiler
+Inspector to prevent any further adjustments.
+
+
+SAFETY VALVE SIZING
+
+
+The ASME Code Section I, Rules For Construction of Power Boilers, states that
+each boiler shall have at least one safety valve. There shall have two or more
+safety valves if:
+
+        •   The boiler has more than 47 m2 of water heating surface
+        •   The boiler, if electric, has a power input of more than 500 kW
+
+
+SAFETY VALVE CAPACITY
+
+The capacity of the safety valve or valves for each boiler, shall be such that they
+will discharge all the steam that can be generated by the boiler without allowing
+the pressure to rise more than 6 percent above the highest pressure at which any
+valve is set, and in no case, more than 6 percent above the maximum allowable
+working pressure.
+
+At least one safety valve on the boiler shall be set at or below the maximum
+allowable working pressure. If additional safety valves are used, their pressure
+setting shall not exceed the maximum allowable working pressure by more than 3
+percent.
+
+
+SAFETY VALVE LOCATIONS
+
+
+Every attached or integral superheater shall have at least one safety valve near the
+outlet. The superheater safety valves may be included in the total relieving
+capacity for the boiler, but at least 75 percent of this relieving capacity shall be
+provided by the drum safety valves.
+148   B1 •Third Class • SI Units
+
+
+
+              Safety valves shall be attached as close as possible to the boiler drum. They shall
+              be attached in an upright position with the spindle vertical. No valve of any
+              description shall be placed between the boiler and safety valve or in the discharge
+              line from the safety valve if such a discharge line is used.
+
+              The discharge from a safety valve shall be located or piped to be clear of
+              platforms or running boards. A gravity drain shall be installed in the discharge
+              line at or near the safety valve where condensation may collect. Each safety
+              valve shall have an open gravity drain in the valve casing below the seat.
+                                                 Chapter 5 • High Pressure Boiler Fittings   149
+
+
+
+
+OBJECTIVE 2
+Describe the code requirements for boiler pressure gauges,
+including attachment and locations.
+
+
+
+
+CODE REQUIREMENTS
+
+
+The ASME Code Section I, Rules For Construction of Power Boilers, requires
+that each boiler have a pressure gauge attached to the steam space or water
+column. The gauges will be fitted with a shut-off valve or cock. The connection
+to the gauge shall contain a siphon or other device to prevent steam from
+entering and damaging the pressure gauge. Each boiler shall be provided with a
+connection of at least 6 mm pipe size for the exclusive purpose of attaching a
+Boiler Inspector’s test gauge to check the accuracy of the boiler gauge. Fig. 5
+illustrates the arrangement for the gauge fittings.
+
+The dial of the gauge will be graduated to at least 1½ times the pressure at which
+the boiler safety valve is set. The desired pressure range is approximately twice
+the Maximum Allowable Working Pressure (MAWP).
+
+In the case of a forced flow steam generator with no fixed steam or water line,
+pressure gauges shall be fitted in the following locations:
+
+       •   At the boiler or superheater steam outlet, after the last section, which
+           absorbs heat
+
+       •   At the boiler or economizer feedwater inlet, upstream of any shut off
+           valve used between any two sections, which absorb heat
+
+In all cases, the material used for pressure gauges shall be suitable for the
+pressures, temperatures and fluids, encountered.
+      150        B1 •Third Class • SI Units
+
+
+
+FIGURE 5
+Gauge Fittings
+                                                  Chapter 5 • High Pressure Boiler Fittings       151
+
+
+
+
+ OBJECTIVE 3
+Describe common designs, connections and components of high-
+pressure water columns and flat gauge glasses, including
+illumination and quick shut-off devices and bulls-eye glasses.
+Explain testing and maintenance of a high-pressure gauge glass.
+
+
+
+WATER COLUMNS AND GAUGE GLASSES
+
+
+In order to visually determine the level of water in the boiler, at least one water
+gauge glass must be fitted to the boiler. The gauge glass, or glasses, may be fitted
+directly to the boiler shell or drum, but usually the gauge glass is attached to
+water column.
+
+The use of a water column is preferred because the column acts as a stabilizer
+and tends to dampen agitation of the water, thus making the level easier to read.
+In addition, the column collects sediment that would otherwise deposit in the
+glass. The column on some boilers provides a place for the installation of high
+and low level alarms or for the installation of control components. On boilers
+where gauge cocks are required, they are installed on the water column.
+
+All steam boilers shall have at least one gauge glass, and boilers operating above
+2750 kPa, shall have two water gauge glasses. On boilers with safety valves set
+above 6200 kPa, two remote level indicators may be used in place of one of the
+water gauge glasses. If the two remote level indicators are in reliable operation,
+the gauge glass may be shut off.
+                                                                                       FIGURE 6
+                                                                                       Water Column and Flat
+                                                                                       Gauge Glass
+                                                                                       (Jerguson Gage and
+                                                                                       Valve Co.)
+       152        B1 •Third Class • SI Units
+
+
+
+
+                           FLAT GAUGE GLASS
+
+
+                          For pressures above 2800 kPa, a flat glass type of gauge is used, consisting of
+                          glass plates bolted to a steel forged housing. The glass plates are lined with thin
+                          sheets of mica in order to protect the surface of the glass from the etching action
+                          of the steam and water. This type of gauge glass is shown attached to the water
+                          column in Fig. 6. Fig. 7 shows the constructional details of a flat glass gauge, in
+                          sectional view.
+
+                          The steel body of the gauge is slotted in the centre to provide space for the
+                          water. This slot is covered on both sides by heavy flat glasses (B). Thin sheets of
+                          mica (C) protect the inner surfaces of the flat glasses. Asbestos gaskets (A)
+                          between the bolted covers and the outside surfaces of the glasses prevent
+                          straining of the glasses when the covers are tightened down.
+FIGURE 7
+Flat Glass Gauge
+Details
+(Courtesy of Yarnall-
+Waring Company)
+
+
+
+
+                           HIGH PRESSURE GAUGE GLASS
+
+
+                          The bulls eye gauge glass assembly is a high-pressure design suitable for
+                          pressures up to 20.7 MPa. This design uses individual port assemblies rather
+                          than using single pieces of flat glass for the back and the front of the gauge.
+                          Each port assembly consists of a flat glass, washers, gaskets, cover and screws.
+                          Fig. 8 illustrates the port arrangement.
+                                                 Chapter 5 • High Pressure Boiler Fittings       153
+
+
+
+                                                                                      FIGURE 8
+                                                                                      High Pressure Gauge
+                                                                                      Glass
+                                                                                      (Courtesy of Yarway
+                                                                                      Corporation)
+
+
+
+
+       1. Stainless steel body              7. Stainless steel clip rings
+       2. Carbon steel cover                8. Stainless steel retaining rings
+       3. Pyrex round flat glass            9. Mica shields to prevent erosion
+                                                and corrosion of the round flat
+       4. Stainless steel spring cones          glasses
+       5. Stainless steel washer            10. Steel cap screws, for the cover
+       6. Asbestos gasket                   11. Asbestos sealing gaskets
+
+
+
+BULLS EYE GAUGE GLASS
+
+
+Fig. 9 is an illustration of one type of bicolour multi-port bulls eye gauge glass
+using the point level method of indication. Instead of a water column, this gauge
+is attached to a circulating tie bar that has top and bottom connector blocks with
+gauge valves plus a bottom connection for a drain line. The gauge glass consists
+of a number of sealed circular glasses or double bulls eye assemblies with
+spotlights connected at the back. The steam space is indicated in red while the
+water space is green.
+       154       B1 •Third Class • SI Units
+
+
+
+FIGURE 9
+Bulls Eye Gauge Glass
+(Courtesy of Yarway
+Corporation)
+
+
+
+
+                          BICOLOUR GAUGE GLASS
+
+                         A bicolour gauge glass is usually employed to give better visibility of the water
+                         level. The arrangement of this type is sketched in Fig. 10.
+
+                         Referring to Fig. 10, the light from the lamp shines through a vertical screen
+                         consisting of two strips of clear coloured glass, one green and one red. The gauge
+                         glass is so placed in relation to the glass strips that the green light will not pass
+                         through the gauge unless it is refracted by water, in the gauge. Similarly, the red
+                         light can only pass through that part of the gauge, which does not contain water.
+                                                   Chapter 5 • High Pressure Boiler Fittings      155
+
+
+
+                                                                                        FIGURE 10
+                                                                                        Bicolour Gauge Glass
+                                                                                        (Courtesy of Yarway
+                                                                                        Corporation)
+
+
+
+
+ILLUMINATION
+
+
+The gauge glass assemblies, shown in Fig. 9 and Fig. 10, have built-in
+illumination. The lighting has to be sufficient to shine through the filter glass
+assemblies as well as the gauge glass bulls eyes. The lighting assembly is fastened
+to the gauge glass. The light is shielded from shining anywhere but through the
+gauge glass.
+
+Flat glass sight glasses have lighting assemblies attached to them, as well. The
+light can be mounted in front of the glass to aid in viewing. If the flat sight glass
+is a see through design with two glasses, the light may also be mounted in the
+rear to shine from behind the glass.
+
+Quick Shut-off Devices
+
+Gauge glasses often have quick shut-off devices built into them. Because the
+viewing area is made of glass, the possibility exists for a crack in the glass. This
+results in steam leakage around the gauge glass area. It then becomes necessary
+to block in or isolate the gauge glass from a safe distance. Often chain valve
+arrangements are used to close the gauge glass block valves. In the assembly
+shown in Fig. 11, the chains would be attached to the top and bottom valves.
+The chains would be operated from the operating deck, below.
+
+The chain-operated valves can also be used for putting a gauge glass into service.
+The operator stands at a safe distance away as hot steam warms up the glass.
+Only after the glass is fully warmed and no leaks are visible, should the operator
+go near the glass.
+156   B1 •Third Class • SI Units
+
+
+
+
+               TESTING WATER COLUMN AND GAUGE GLASS
+
+
+              Fig. 11 is a diagram of a water column and gauge glass used for high-pressure
+              service. The connections to the column from the boiler, as well as the gauge
+              glass connections to the column, must be proven free of any obstructions, using
+              the following method:
+
+                      1. Close the gauge glass top steam valve and the gauge glass bottom
+                         water valve in order to isolate the gauge glass before checking the
+                         column connections.
+
+                      2. Close the column bottom water valve, then open the column drain
+                         valve. This permits steam to blow through the steam connection and
+                         the column, proving them free of obstruction. Close the column
+                         drain valve.
+
+                      3. Close the column top steam valve. Open the column bottom water
+                         valve, then the column drain valve. Water flows through the water
+                         connection proving that this passage is clear.
+
+                      4. Close the column drain valve and open the column top steam valve.
+                         This places the column back in operation.
+
+                      5. Open the gauge glass top steam valve, then the gauge glass drain
+                         valve. This permits steam to blow through the top gauge connection,
+                         proving it is free of obstruction. Close the gauge drain valve.
+
+                      6. Close the gauge glass steam valve. Open the gauge water valve, then
+                         the gauge drain valve. Water flow from the drain, proving that the
+                         lower connection is clear.
+
+                      7. Close the drain valve on the gauge glass and open its steam valve to
+                         put the gauge glass back in operation.
+                                                 Chapter 5 • High Pressure Boiler Fittings      157
+
+
+
+                                                                                      FIGURE 11
+                                                                                      Water Column and Flat
+                                                                                      Gauge Glass
+                                                                                      (Courtesy of Jerguson
+                                                                                      Gage and Valve
+                                                                                      Company)
+
+
+
+
+MAINTENANCE OF GAUGE GLASSES
+
+
+Gauge glasses are susceptible to corrosion caused by alkalinity and silica in the
+water, at higher temperatures. Alkalinity causes thinning of the glass above the
+water line, and its effect increases drastically, as the pH of the water rises.
+Condensate, formed due to cooling of steam in the gauge glass, dissolves some
+of the silica in the glass and weakens it. This will lead to an eventual failure of
+the glass. Misalignment of fittings also causes failure of gauge glasses.
+
+The following procedure is recommended when changing the glass in a flat gauge
+glass.
+
+       1. Close the steam and water valves on the gauge glass. Open the gauge
+          glass drain.
+
+       2. Remove the bolted covers, glass, gaskets, and the mica. At this time,
+          the threads on the studs should be coated with graphite and the nuts
+          run down to clean the threads.
+
+       3. Remove any remaining gasket material, being careful not to create
+          low spots on the surfaces of the joints. Scraping the gasket off the
+          metal surfaces may form burrs.
+158   B1 •Third Class • SI Units
+
+
+
+                      4. Clean both ends of the gauge so gasket material will not plug the
+                         valves on the gauge.
+
+                      5. Polish the gauge surfaces perfectly smooth. Check the surfaces to be
+                         sure that they are perfectly level with no high or low spots. This
+                         includes the surfaces of the gauge body and the bolted covers.
+
+                      6. Apply molybdenum disulphide on the contact surfaces of the new
+                         glass. This permits the glass to slip into place easily. Never reuse old
+                         gauge glasses. Be sure that the glass is suitable for high temperature
+                         service.
+
+                      7. Install a new asbestos gasket, new mica, and new glass on one side
+                         and install the cover. Replace the nuts on the cover.
+
+                      8. Tighten the nuts on the cover evenly. It is best to start at the centre
+                         of the glass and tighten evenly on both sides of the glass.
+
+                      9. Repeat steps 6, 7 and 8 on the other side of the glass.
+
+                      10. If the boiler is in service, allow the new glass to warm up gradually by
+                          conduction of heat. Never open the gauge valves until the new glass
+                          is heated up.
+
+                      11. With the drain valve still open, crack open the steam valve and
+                          permit steam to slowly blow through to heat the glass further.
+
+                      12. When the glass is at operating temperature, close the drain valve and
+                          crack open the water valve to allow water into the glass.
+
+              If everything appears normal, and a water level is visible in the glass, open the
+              steam and water valves fully. On high-pressure boilers, many gauge glass failures
+              occur because the new glass was not heated gradually.
+                                                 Chapter 5 • High Pressure Boiler Fittings   159
+
+
+
+
+OBJECTIVE 4
+Describe the float and probe designs for low-water level cutoffs and
+explain how these are tested.
+
+
+
+
+LOW-WATER LEVEL CUTOFFS
+
+
+The main cause of a steam boiler failure is overheating of the heating surfaces
+due to low water conditions. Normally, the water covering these surfaces keeps
+the temperature of the metal at a safe operating value. However, a low water
+level condition will allow the boiler metal temperature to increase to a point
+where it weakens and is not able to withstand the internal boiler pressure. This
+may cause boiler metal rupturing and a massive release of pressurized steam and
+hot water.
+
+CSA B51, Code For The Construction of Boilers and Pressure Vessels states,
+“Every steam boiler, not under continuous attendance by a certified operator,
+shall be equipped with a low-water fuel cut-off device which serves no other
+purpose. This device shall be installed so that it cannot be rendered, inoperative.
+The installation shall be such that it can be tested under operational conditions”.
+In this way, the boiler is protected from damage due to overheating of the tubes
+or plates, which would occur during a low water condition.
+
+There are many different types of low-water fuel cutoff devices used on boilers.
+The float and probe designs are described here.
+
+
+FLOAT OPERATED LOW-WATER LEVEL CUTOFF
+
+A float arrangement that combines a feedwater pump control switch with a low-
+water fuel cutoff and alarm is shown in Fig. 12. In this design, one mercury bulb
+contains a two-wire switch that controls the feedwater pump circuit while the
+mercury bulb with the three-wire switch contains a low-water fuel cutoff and an
+alarm. As the boiler water level drops, the float will close the two-wire switch to
+start the feedwater pump when the water is still above the lowest permissible
+level.
+
+If the pump fails to start, or some other problem causes the drum level to
+continue dropping when the feedwater pump is running, the bulb containing the
+three-wire switch acts as a boiler emergency shutdown. The electrical circuit to
+      160      B1 •Third Class • SI Units
+
+
+
+                        the solenoid valve in the fuel line is opened to shut off the burner when the
+                        water in the boiler reaches the lowest permissible level. A low drum level alarm is
+                        also activated.
+
+FIGURE 12
+Pump Control/Low-
+Water Fuel Cutoff
+
+
+
+
+                        PROBE TYPE LOW-WATER LEVEL CUTOFF
+
+
+                        This cutoff consists of two electric probes, or electrodes, immersed in the water.
+                        These probes may be mounted directly on the boiler shell, on the water column,
+                        or in a special probe housing. The schematic of one design is shown in Fig. 13.
+
+
+FIGURE 13
+Electric Probe Type
+Low-Water Fuel Cutoff
+                                                 Chapter 5 • High Pressure Boiler Fittings   161
+
+
+As long as water covers both probes, a small current will flow through the water,
+between the probes. This closes the electric circuit that energizes an electro-
+magnetic coil or solenoid switch in the power circuit to the fuel valve, keeping
+the switch in the closed position. This allows the fuel valve to be in an open
+position. When the water level drops below the upper probe, the current flow to
+the solenoid ceases, the switch opens, and the power supply to the fuel valve is
+interrupted, shutting off the fuel. The advantage of the electric probe type cutoff
+is its simplicity. It contains no moving parts so the possibility of mechanical
+failure is eliminated.
+
+
+TESTING LOW WATER LEVEL CUT-OFFS
+
+Low water level cut-offs must be inspected and tested, semi-annually. They must
+be overhauled, annually, to maintain them in a good operating condition. The
+low water fuel cut-off is tested by shutting off the water supply to the boiler.
+Then, with the burner in operation, drain water from the boiler. If the cut-off is
+working properly, the burner should shut down when the level is approximately
+one inch above the bottom of the gauge glass.
+
+To prevent sediment from collecting in the float chamber and impeding the
+action of the float, it is essential to thoroughly blow out the chamber, regularly,
+by means of the drain valve provided. The trip circuit has to be by-passed before
+the column or chamber can be blown down. A local switch or button is usually
+provided next to the column for bypassing the trip circuit.
+162   B1 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 5
+               Describe boiler steam outlet arrangements and fittings including
+               gate, angle, and globe stop valves and globe, Y, angle, and spring-
+               cushioned non-return valves.
+
+
+
+
+               STOP VALVES
+
+
+              Every steam outlet, except safety valve, reheater, and superheater connections, is
+              fitted with a stop valve, located as close as possible to the boiler. If the outlet is
+              over 50 mm pipe size, then the stop valve must be the outside-screw-and-yoke
+              rising spindle type, so as to indicate, from a distance, whether the valve is closed
+              or open. The advantage of having the threaded part of the spindle outside the
+              valve body (outside screw) is that it is not exposed to corrosion by the high
+              temperature steam and water. The valve may also be easily lubricated.
+
+
+
+               GATE STOP VALVE
+
+
+              The basic design of a gate type stop valve is shown in Fig. 14. This stop valve
+              features an outside-screw-and-yoke with rising spindle. The handwheel is carried
+              on the yoke and does not rise with the spindle. The locking lugs secure the
+              bonnet to the valve body and are engaged by lowering the bonnet into the body
+              and turning 45°. The bonnet is then seal-welded to the body. The steel ring
+              below the seal weld prevents stress at the bonnet joint due to welding.
+                                                Chapter 5 • High Pressure Boiler Fittings     163
+
+
+
+                                                                                     FIGURE 14
+                                                                                     Gate Type Outside-
+                                                                                     Screw-and-Yoke Stop
+                                                                                     Valve
+                                                                                     (Courtesy of
+                                                                                     Lukenheimer)
+
+
+
+
+ANGLE STOP VALVE
+
+
+The angle type valve, shown in Fig.15, is another type of globe valve, which is
+also of the outside-screw-and-yoke construction with rising stem. The steam
+flow is from the bottom and up past the disc, with a side outlet. This type of
+valve, often used in high-pressure applications, is a welded in type. Note the
+condensate drain valve for removing condensate, above the disc. The
+condensate is drained off before the main valve disc is opened. When the main
+disc is opened, no water is sent down the steam header.
+
+Like the valve in Fig. 14, the handwheel is carried on the yoke and does not rise
+with the stem. The valve is equipped with a drain for removing condensate from
+above the disc when the valve is closed.
+      164        B1 •Third Class • SI Units
+
+
+
+FIGURE 15
+Angle Type Outside-
+Screw-and-Yoke Stop
+Valve
+(Courtesy of Edward
+Valves Inc.)
+
+
+
+
+                          GLOBE STOP VALVE
+
+                         Fig. 16 shows the basic design of a globe type stop valve and is of the
+                         outside-screw-and-yoke type with a rising spindle. However, unlike the valves in
+                         Fig. 14 and 15, the handwheel is carried on the spindle and rises with it. It has a
+                         disc fitting into a replaceable seat. The steam flows up from the bottom, and
+                         passes between the valve disc and the seat. This design is very good for
+                         throttling, or flow control applications.
+                                                  Chapter 5 • High Pressure Boiler Fittings      165
+
+
+
+                                                                                       FIGURE 16
+                                                                                       Globe Type
+                                                                                       Outside-Screw-and-Yo
+                                                                                       ke Stop Valve
+                                                                                       (Courtesy of Schutte and
+                                                                                       Koesting Co.)
+
+
+
+
+NON-RETURN STOP VALVES
+
+
+When two or more boilers are connected to a common main, it is recommended
+that each boiler be equipped with an approved automatic stop-and-check valve,
+which shall be located closest to the boiler. This is in addition to the main boiler
+stop valve, located between the stop-and-check valve and the main steam header.
+The space between the stop-and-check valve and the boiler stop valve shall also
+be provided with an adequate drain valve.
+The automatic stop-and-check valve, also known as a non-return valve, is designed
+to prevent a back flow of steam from the header to the boiler if, for any reason,
+the boiler pressure drops below the header pressure. For example, if a boiler
+pressure part fails or ruptures, then the pressure in the damaged boiler drops
+below the steam header pressure. The non-return valve automatically closes and
+prevents steam, from other boilers connected to the header, entering the
+damaged boiler.
+
+The use of non-return valves makes it easier to bring a boiler on-line, because the
+non-return valve can be put in the open position before the boiler is up to
+pressure. Steam from the other boilers does not enter this boiler, because the
+valve is held closed by the higher line pressure. As the boiler steam drum
+pressure reaches the pressure in the main header, the valve automatically opens
+and the boiler is on-line. Non-return valves make it possible to shutdown a
+boiler and start it up again without operating the steam shutoff valve.
+      166        B1 •Third Class • SI Units
+
+
+
+
+                          GLOBE NON-RETURN VALVE
+
+                         The globe type non-return valve, shown in Fig. 17, features a rising stem with the
+                         handwheel carried on the yoke. When the handwheel is turned to raise the stem,
+                         the bottom of the stem withdraws from the disc piston and the valve is free to
+                         open when the pressure, at the inlet, is greater than that at the outlet. When the
+                         handwheel is turned to lower the stem, the stem will hold the disc piston tightly
+                         against the valve seat and the valve cannot open.
+                         The equalizer connection, shown in Fig. 17, connects the relatively high-pressure
+                         area over the disc piston to the high velocity, lower pressure area at the valve
+                         outlet. This allows the piston to be pushed up into the chamber below the
+                         bonnet when the valve opens. If the pressure at the outlet increases above that
+                         of the inlet, the equalizer connection will transmit this higher pressure to the area
+                         above the piston and the valve will close, thus preventing a reverse flow of
+                         steam.
+FIGURE 17
+Globe Non-Return
+Valve
+(Courtesy of Edward
+Valves Inc.)
+                                                  Chapter 5 • High Pressure Boiler Fittings      167
+
+
+
+Y-TYPE NON-RETURN VALVE
+
+
+Fig. 18 shows a non-return valve having a Y-type body. Like the valve shown in
+Fig. 17, this valve features an equalizing connection. This valve is of the welded
+in type.
+                                                                                       FIGURE 18
+                                                                                       Y-Type Non-Return
+                                                                                       Valve
+                                                                                       (Courtesy of Edward
+                                                                                       Valves Inc.)
+
+
+
+
+ANGLE NON-RETURN VALVE
+
+
+Fig. 19 illustrates an angle-type of non-return valve. The valve disc is attached to
+a piston, which works within a cylinder. When the valve spindle is backed off, as
+shown in Fig. 19, the disc and piston are free to move. If the boiler pressure
+beneath the disc is greater than the header pressure at the valve outlet, then the
+valve will open. If the header pressure exceeds boiler pressure then the disc will
+move to the closed position. The valve may be secured in the closed position by
+turning the spindle down against the disc. The piston serves to cushion the
+action of the valve upon opening.
+      168     B1 •Third Class • SI Units
+
+
+
+FIGURE 19
+Angle-Type Non-Return
+Valve
+
+
+
+
+                        SPRING CUSHIONED NON-RETURN VALVE
+
+
+                        In the spring cushioned type of non-return valve shown in Fig. 20, a spring is
+                        used, rather than a piston, to cushion the valve opening. The cushioning
+                        prevents the valve from chattering when the valve is opening and closing. It
+                        takes slightly more steam pressure to open a spring type non-return valve. Some
+                        extra force is needed to overcome the spring tension.
+                                                 Chapter 5 • High Pressure Boiler Fittings     169
+
+
+
+                                                                                      FIGURE 20
+                                                                                      Spring Cushioned Non-
+                                                                                      Return Valves
+
+
+
+
+STEAM OUTLET ARRANGEMENTS
+
+Various arrangements of piping from boiler to header appear in Fig. 21. Each
+arrangement features a non-return valve, closest to the boiler and a stop valve, at
+the header. Drains are provided in each case to drain the piping, between the
+two valves.
+
+When the boiler has a superheater, the non-return valve and the block valve are
+located at the superheater outlet. There are normally no valves between the
+boiler drum and the superheater inlet.
+      170     B1 •Third Class • SI Units
+
+
+
+FIGURE 21
+Non-Return and Header
+Valve Arrangements
+                                                Chapter 5 • High Pressure Boiler Fittings     171
+
+
+
+
+OBJECTIVE 6
+Describe manual blowdown piping arrangements. Describe the
+design and operation of sliding disc, seatless plunger, angle and Y
+disc, and combination valves. Explain manual blowdown
+procedures. Describe the requirements for a blowdown tank.
+
+
+
+BLOWDOWN CONNECTIONS
+
+The blowdown connection is made to the lowest point of the boiler in order to
+drain the boiler, blow out mud and sediment, and lower the concentration of
+dissolved impurities in the boiler water. When the boiler is shut down for
+cleaning and inspection, the water may be drained out by opening the valves in
+the blowdown connection.
+During the operation of the boiler, any sediment that has collected in the bottom
+of the boiler may be blown out. As steam is produced from the boiler water,
+most of the dissolved impurities do not pass off with the steam, but remain in
+the boiler water. As a result, the water becomes highly concentrated with the
+dissolved impurities and may begin to foam and carry over. The concentration
+of dissolved impurities in the boiler water may be reduced by blowing out some
+of the heavily concentrated water through the blowdown connection. The boiler
+water is replaced with feedwater of relatively low concentration, or high purity.
+The ASME Code requires that blowdown piping shall not be less than 25 mm
+and not greater than 64 mm, in size. If the blowdown pipe is exposed to the
+direct furnace heat, firebrick or other heat-resisting material shall protect it.
+These and other requirements are listed in paragraph PG-59 (c). The blowdown
+line from the mud drum of a water tube boiler is shown in Fig. 22.
+                                                                                     FIGURE 22
+                                                                                     Packaged Boiler
+                                                                                     Blowdown Line
+     172         B1 •Third Class • SI Units
+
+
+
+
+                          BLOWDOWN VALVE ARRANGEMENTS
+
+
+                         Every steam boiler with a working pressure exceeding 103 kPa shall be equipped
+                         with two approved blowdown valves, one of which must be a slow-opening type.
+                         A slow-opening valve is one requiring at least five 360° turns of the operating
+                         mechanism to change from full closed to full open, and vice versa.
+
+                         Boilers are often equipped with one slow-opening valve and one quick-opening
+                         valve or they may be equipped with two slow-opening valves. Fig. 23 illustrates
+                         these two arrangements. A quick-opening valve is one that is opened or closed
+                         by moving a lever or wrench through a small arc. If a quick-opening valve is
+                         used with a slow-opening valve, then the quick opening valve must be installed
+                         nearest the boiler.
+
+FIGURE 23
+Blowdown Valve
+Arrangements
+
+
+
+
+                         The quick-opening valve act as a sealing, or guard valve, and the slow-opening
+                         valve is the blowing-off valve. The sealing, or guard valve, should be opened
+                         first and closed last. The blowing-off valve is opened last and closed first. In
+                         this way, the blowing valve will be subjected to wear due to the flow of abrasive
+                         water through it when it is starting to open and just before it closes.
+
+                         The guard valve will not wear, as there is no flow through it at the time it is being
+                         opened or closed. This means that there will always be a tight valve next to the
+                         boiler allowing the blowing valve to be repaired, while the boiler is in operation.
+
+                         The fact that the blowing valve is slow operating reduces the possibility of water
+                         hammer and subsequent damage to pipe and fittings, when the blowdown is
+                         started or ended.
+                                                   Chapter 5 • High Pressure Boiler Fittings       173
+
+
+The proper sequence of opening and closing tandem-arranged valves is shown in
+Fig. 24.
+
+In following this procedure, the valve next to the boiler is operated in still water.
+This minimizes the possibility of damage to the sealing faces and preserves the
+valve next to the boiler as a leak tight sealing unit. This arrangement allows the
+outside, or blowing valve, to take the punishment during the initial opening and
+final closing while an erosive flow of water is passing through the valve.
+
+Operating the valves in this sequence is not only sound practice from a safety
+viewpoint, but also makes it unnecessary to empty the boiler should repairs to
+the actual blowing valve become necessary.
+                                                                                        FIGURE 24
+                                                                                        Opening and Closing
+                                                                                        Sequences
+                                                                                        (Courtesy of Everlasting
+                                                                                        Valve Co.)
+      174      B1 •Third Class • SI Units
+
+
+
+                        Two slow-opening valves, arranged in tandem, are illustrated in Fig. 25. The
+                        valve next to the boiler is an angle type and the other a straightway type. The
+                        sequence, for opening the valves, is the same as if one of the valves were a fast
+                        opening type. The valve, nearest the boiler, is opened first and closed last.
+
+FIGURE 25
+Straightway and Angle
+Valves
+
+
+
+
+                        BLOWDOWN VALVES TYPES
+
+
+                        The most commonly used types of blowdown valves are:
+
+                               •   Sliding disc
+                               •   Seatless sliding plunger
+                               •   Seat and disc
+                               •   Combination
+
+                        Sliding Disc
+
+                        The general arrangement of a sliding disc, quick opening valve is shown in Fig.
+                        26(a). The details of the sliding disc, is shown in Fig. 26(b). When the valve is in
+                        the closed position, the disc seals off the opening. With the valve in the open
+                        position, the disc moves off to one side, leaving a passage straight through the
+                        valve.
+                                                  Chapter 5 • High Pressure Boiler Fittings       175
+
+
+This valve is classed as a quick opening type and must always be used in
+conjunction with a slow-opening valve. It may, however, be converted to a slow-
+opening valve by means of a hand-wheel and gear arrangement, which can be
+used in place of the operating lever.
+
+When used as a quick opening valve, moving the lever through a short arc
+operates the valve. This lever movement acts through a simple and direct acting
+mechanism to position the disc in the closed or open position.
+
+                                                                                       FIGURE 26 (a)
+                                                                                       Quick-Opening Valve
+                                                                                       (Courtesy of Everlasting
+                                                                                       Valve Co.)
+
+
+
+
+                                                                                       FIGURE 26 (b)
+                                                                                       Sliding Disc and Seat
+                                                                                       (Courtesy of Everlasting
+                                                                                       Valve Co.)
+
+
+
+
+Seatless Sliding Plunger
+
+The seatless sliding plunger valve, illustrated in Fig. 27, is a slow-opening type,
+which requires at least five 360° turns of the hand wheel to move from
+full-closed to full-open, and vice versa.
+
+When the handwheel is turned to open the valve, the non-rising stem rotates and
+raises the plunger so that the plunger ports coincide with the body inlet ports.
+The discharge then takes place downward through the inside of the plunger and
+out through the valve outlet.
+
+When the handwheel is turned to close the valve, the plunger is lowered so that
+the body inlet ports are closed off by the upper part of the plunger.
+       176       B1 •Third Class • SI Units
+
+
+
+FIGURE 27
+Seatless Blowdown
+Valve
+(Courtesy of Yarway
+Corporation)
+
+
+
+
+                         The position of the plunger, when the valve is open and when the valve is closed,
+                         is shown in Fig. 28.
+                                                 Chapter 5 • High Pressure Boiler Fittings      177
+
+
+
+                                                                                      FIGURE 28
+                                                                                      Seatless Valve
+                                                                                      Operation
+                                                                                      (Courtesy of Yarway
+                                                                                      Corporation)
+
+
+
+
+Seat and Disc
+
+The seat and disc valve is a slow-opening type. It features a rotating rising stem
+with an attached disc, on the bottom. The disc is free to rotate and mates with
+the valve seat in the body. Both the disc and the seat have hard-faced surfaces
+of materials, such as stellite or monel. The valves may be the angle type or a
+straightway “Y” type, as shown in Fig. 29. Both of these valves have replaceable
+threaded seats.
+
+                                                                                      FIGURE 29
+                                                                                      Seat and Disc Valves
+                                                                                      (Courtesy of Yarway
+                                                                                      Corporation
+       178       B1 •Third Class • SI Units
+
+
+
+                         The valve shown in Fig. 30 has an integral welded-in stellite seat, therefore, it is a
+                         hard-seat valve.
+FIGURE 30
+Integral Seat Blow-off
+Valve
+(Courtesy of Yarway
+Corporation)
+
+
+
+
+                         Combination Valves
+
+                         Two blowdown valves may be combined within the same valve body. Some
+                         valve manufacturers use this design, as it makes a compact unit and eliminates
+                         the bolted or welded connection between the two valves.
+
+                         A combination valve is shown in Fig. 31. The inlet valve of this unit is the
+                         integral seat type, while the discharge valve is the seatless sliding plunger design.
+
+FIGURE 31
+Combination
+Blowdown Valve
+(Courtesy of Yarway
+Corporation)
+
+
+
+
+                          MANUAL BLOWDOWN PROCEDURES
+
+
+                         The ASME Code Section V11 “Recommended Rules For The Care of Power
+                         Boilers” recommends the following in regard to blowdown valve operation:
+                                                  Chapter 5 • High Pressure Boiler Fittings    179
+
+
+If a quick opening valve, such as the type in Fig. 26, and a slow-opening valve,
+such as that in Fig. 29, are installed together on a boiler, then the quick-opening
+valve would normally be opened first and closed last. The blowing down would
+be accomplished with the slow-opening valve.
+If the blowdown installation consists of a hard-seat valve, as in Fig. 30, followed
+by a seatless valve, as in Fig. 27, (or the arrangement in Fig. 31) the hard-seat
+valve shall be opened last and closed first.
+If the blowdown installation consists of two seatless valves of the type in Fig. 27,
+then the valve nearest the boiler or steam generator shall be opened last and
+closed first. If this is not done, the water trapped between the outer and inner
+valves would be placed under compression by the plunger travel after port
+closure.
+If the blowdown installation consists of two identical valves, the sequence of
+operation should provide that the same valve is always opened last and closed
+first. This is to save the other valve from erosive throttling service to assure
+tight closing of the installation.
+
+
+BLOWDOWN TANKS
+
+A typical blowdown tank is shown in Fig. 32. In addition to the intermittent
+blowdown from the bottom of the boiler, a continuous blowdown arrangement
+is usually used. This connection is made to the boiler drum and is used to
+blowdown a small amount of water, continuously, in order to lower the dissolved
+impurity concentrations. It is located somewhat below the normal water level in
+the boiler. A surface blowdown, installed at the normal water level to remove
+floating impurities, is sometimes used on a continuous basis.
+                                                                                       FIGURE 32
+
+                                              280 mm x 380 mm
+                                                                                       Blowdown Tank
+180   B1 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 7
+               Explain the components of the steam drum internals of a watertube
+               boiler. Describe the design and operation of various steam
+               separation devices, including baffles, primary and secondary
+               separators, and scrubbers.
+
+
+
+               DRUM INTERNALS
+
+
+              Drum internals are fittings located within the boiler drum. They are divided into
+              three classes, according to their purpose:
+
+                      •   First class - removal of moisture and impurities from the steam
+                      •   Second class - distribution of feedwater within the drum
+                      •   Third class - provides for the continuous blowdown of concentrated
+                          boiler water
+
+              The term "drum internals" is taken to mean all the devices installed within the
+              boiler steam drum, including the following:
+
+                      •   Steam separators
+                      •   Steam scrubbers
+                      •   Steam washers
+                      •   Chemical feed lines
+                      •   Internal feed pipe
+                      •   Continuous blowdown lines
+
+               STEAM SEPARATORS
+
+
+              The removal of impurities from the steam is extremely important. If the
+              impurities are carried over with the steam, they form deposits in the superheater
+              tubes and cause overheating of these tubes. If the steam is used to drive a
+              turbine, then deposits form on the turbine blades and in the turbine control
+              valves. The impurities are in the form of solids, which are carried by the
+              moisture in the steam. Therefore, removal of moisture will also remove the solid
+              impurities.
+
+              To remove the moisture from the steam before it leaves the drum, various types
+              of separators are used.
+                                                  Chapter 5 • High Pressure Boiler Fittings     181
+
+
+Dry Pipe Separator
+The dry pipe arrangement, shown in Fig. 33, is a simple device for removing
+moisture from steam. The steam enters the pipe through holes in the top of the
+pipe. The change in direction of the steam, as it enters and exits the pipe, causes
+water droplets to stay in the pipe. The moisture is drained off through small
+holes at the bottom of the pipe.
+                                                                                       FIGURE 33
+                                                                                       Dry Pipe Separator
+                                                                                       (Side View)
+
+
+
+
+Cyclone Steam Separators
+
+Fig. 34 shows a schematic arrangement of a cyclone steam separator with a small,
+corrugated scrubber fitted at the top. The steam-water mixture from the steam
+generating tubes (risers), initially enters the drum behind a baffle and then enters
+the cyclone separator at the side. The water, thrown out by centrifugal force,
+drains from the bottom of the cyclone below the drum water level. The steam
+leaves the top of the cyclone and passes through the corrugated scrubber to the
+drum steam outlet.
+      182        B1 •Third Class • SI Units
+
+
+
+FIGURE 34
+Cyclone Steam
+Separator
+(Courtesy of Babcock and
+Wilcox)
+
+
+
+
+                           STEAM SCRUBBERS
+
+
+                           Fig. 35 shows the inside of a steam drum, equipped with a single row of cyclone
+                           separators. In addition to the scrubbers situated at the cyclone tops, larger
+                           corrugated scrubbers are installed at the top of the drum.
+
+                           The baffle, which separates the riser tubes from the water circulating tubes
+                           (downcomers), may also be seen. An internal feedwater pipe is installed above
+                           this baffle to distribute feedwater along the length of the drum.
+
+                           The amount of equipment inside these types of steam drums makes inspection
+                           of the steam drum more difficult. Most of the baffle plates, cyclone separators,
+                           and scrubbers must be removed to gain access to the boiler drum or tubes.
+                                                Chapter 5 • High Pressure Boiler Fittings      183
+
+
+
+                                                                                     FIGURE 35
+                                                                                     Cyclone Separators
+                                                                                     and Steam Scrubbers
+                                                                                     (Courtesy of Babcock and
+                                                                                     Wilcox)
+
+
+
+
+Primary And Secondary Scrubbers
+
+The steam drum, in Fig. 36, illustrates the arrangement of the baffle plates,
+primary cyclone scrubbers and secondary separator elements (scrubbers). The
+steam-water separation takes place in two stages. The primary separation
+removes nearly all the steam from the water so that very little steam is
+recirculated from the bottom of the drum through the outlet connection
+(downcomer) towards the heated tubes.
+
+The steam leaving the primary separators in high-pressure boilers still contains
+too much liquid in the form of containment containing droplets for satisfactory
+superheater and turbine performance. Therefore, the steam is passed through a
+secondary set of separators, or scrubber elements (usually closely spaced,
+corrugated parallel plates) for final water droplet removal.
+      184       B1 •Third Class • SI Units
+
+
+
+FIGURE 36
+Cyclone Separators
+and Steam Scrubbers
+(Courtesy Babcock and
+Wilcox
+
+
+
+
+                         STEAM WASHERS
+
+
+                        A schematic diagram of a double row arrangement of cyclone separators appears
+                        in Fig. 37. Two internal feedwater pipes are installed below the cyclones. An
+                        additional feature is the steam washer. About 5% of the feedwater, instead of
+                        flowing to the internal feed pipes, is fed to the steam washer and is sprayed into
+                        the steam flowing to the steam outlet. This water spray absorbs any gaseous
+                        impurities in the steam, such as gaseous silica.
+                                                 Chapter 5 • High Pressure Boiler Fittings     185
+
+
+
+                                                                                      FIGURE 37
+                                                                                      Steam Washer and
+                                                                                      Cyclone Separators
+
+
+
+
+INTERNAL FEED PIPE
+
+
+Figs. 36 and 37, in addition to illustrating the steam scrubbers and separators,
+also show the position of the internal feed pipe, or pipes. The internal feed pipe
+serves to distribute the incoming feedwater uniformly along the length of the
+drum. This uniform distribution is necessary to avoid temperature shock to the
+drum and also to avoid turbulence.
+      186        B1 •Third Class • SI Units
+
+
+
+
+                          CONTINUOUS BLOWDOWN LINE
+
+
+                         Another type of drum internal is the continuous blowdown arrangement, which
+                         is used to control the dissolved solids concentration. It continuously removes a
+                         controlled amount of concentrated water from the drum. The amount is
+                         controlled by means of a special regulating valve equipped with an indicator,
+                         which indicates the amount that the valve is opened.
+
+                         The setting of the continuous blowdown valve is made in accordance with the
+                         results of periodic testing of the boiler water. The continuous blow-down
+                         collecting pipe is installed where it will remove the most heavily concentrated
+                         water. In most boilers, this is several centimeters below the operating water level.
+
+                         The position of the continuous blowdown collecting pipe, is shown in Fig. 38.
+                         In the sketch, the boiler drum is equipped with horizontal centrifugal separators.
+                         These are similar in design to the vertical units, except they are mounted
+                         horizontally in the drum. There is also a large secondary drier containing
+                         corrugated plates, called chevron driers, for removing moisture from the steam.
+                         Another feature is the internal chemical feed-pipe, which is used to distribute
+                         water treatment chemicals into the water in the drum.
+
+FIGURE 38
+Drum Internals
+

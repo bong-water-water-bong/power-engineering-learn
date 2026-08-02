@@ -1,0 +1,215 @@
+                                                                           4th Class • Part A2
+
+                                                            CHAPTER 54
+
+
+                                                             Electric Boilers
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe electric boilers in regard to their use and general design.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the construction and operating principle of electric boilers.
+
+
+
+
+                                                                                                 213
+                                                                           Unit 12 • Chapter 54 • Electric Boilers
+214
+
+
+      INTRODUCTION
+      The boilers described in other chapters, namely the firetube and the watertube types, obtained the heat
+      necessary for converting water to steam from the burning of fuel within the boiler furnace. The electric
+      boiler uses electricity, instead of burning fuel, to heat the water and convert it to steam.
+      Electric boilers are not usually used in large heating systems, but are sometimes found in smaller ones. They
+      are often used in hospitals, schools and hotels to provide steam for heating, sterilizing, laundry equipment
+      and kitchen equipment. Another application is in a system where electricity, produced by a gas turbine driv-
+      ing a generator, is used in an electric boiler to produce steam which supplements steam produced in a waste
+      heat boiler. The waste heat boiler uses the gas turbine exhaust as a heat source.
+      Electric boilers are also used in facilities where large amounts of electricity are available at low cost. For
+      example, aluminum smelters use large quantities of electricity for the smelting process and hydro-electric
+      facilities are nearby.
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 12 • Chapter 54 • Electric Boilers                                        215
+
+
+
+  O BJECTIVE 1
+    Describe the construction and operating principle of electric boilers.
+
+
+
+
+ELECTRIC BOILER DESIGN
+There are two general designs of electric boilers, namely the:
+     • Electrode type
+     • Immersion heater type
+
+Electrode Type
+The sketch in Figure 1 shows the general arrangement of an electrode boiler.
+
+Figure 1          Electrode Type Electric Boiler
+
+
+
+
+                                   (Courtesy of General Electric)
+
+
+                                          Fourth Class • Part A2
+                                                                           Unit 12 • Chapter 54 • Electric Boilers
+216
+
+      Referring to Figure 1, the shell of the boiler contains a separate section called the basket into which the
+      electrodes extend. The water level in the basket is varied by means of the circulating pump. It draws water
+      from the bottom of the shell and pumps it into the basket through a control valve. The water then drains back
+      into the lower portion of the shell through the basket drain valve. The water acts as a conductor and its depth
+      surrounding the electrodes in the basket determines the amount of electric current flowing between the
+      electrodes. This current flowing through the water heats it and converts it to steam.
+      If too much steam is being produced, the control valve at the pump discharge will be partially closed, thus
+      lowering the level of water in the basket and reducing the amount of current flow. If not enough steam is
+      being produced the control valve will open further; the water level in the basket will rise, allowing more
+      current to flow. Feedwater is supplied to the outer shell of the boiler through a feedwater regulator to
+      maintain the water in the shell at a constant level.
+      The boiler type shown in Figure 1 operates at voltages up to 16 000 volts and at power ratings up to 30 000
+      kilowatts.
+      The sketch in Figure 2 shows the general arrangement of another electrode type boiler. The electrodes are
+      located in a central generating chamber. In both types, power is supplied to the terminals which are
+      connected to the electrode adapters which pass through insulators to the outside of the shell.
+      Figure 2            Electrode Type Boiler
+
+
+
+
+      Pure water does not conduct electricity, but when the water contains a salt, it becomes a conductor through
+      which current can pass. The boiler water is given the proper salinity by the addition of salt. When power is
+      switched on, the current will flow through the water between the conductors. This current heats the water
+      and converts it to steam. In all electrode boilers, the amount of current passing through the water is directly
+      proportional to the length of the electrodes submerged in the water.
+      In the boiler shown in Figure 2 water is supplied from the outside regulating chamber to the generating
+      chamber. When the steam load drops, the pressure in the generating chamber will increase slightly; this ex-
+      tra pressure will force some of the water out of the generating chamber, thus lowering the level.
+      As a result of the lower level, the current flow is reduced since a shorter length of the electrodes is
+      submerged. Thus, less steam is produced.
+      An increased load will do the opposite. Pressure will drop slightly, water level rises, current increases and
+      steam production increases to meet the larger demand. The boiler is thus completely self-regulating. At
+      no-load, the pressure will increase enough to force the water out of the generating chamber and stop the
+      current flow completely, so a high pressure limit switch is not required. The boiler does not need a low-water
+      cutoﬀ either, since the current flow will stop when the level drops below the electrodes.
+      The water supply to the regulating chamber is controlled by a float valve which regulates the supply from the
+      feedwater pump.
+      The electrode boiler is also manufactured as a packaged unit. Figure 3 is a sketch showing the components
+      within the cabinet. Note that in this type, the feedwater pump and condensate tank are included in the
+      package as well as all controls.
+
+
+
+                                                  Fourth Class • Part A2
+Unit 12 • Chapter 54 • Electric Boilers                                                                         217
+
+
+Figure 3          Electrode Packaged Boiler Components
+
+
+
+
+         1. Electrode Steam Boiler                  9.    Access Panels
+         2. Condensate and Feed Water Tank          10. Power Connection Terminals
+         3. Cold Column Tank (optional)             11. Ammeter
+         4. Feed Pump                               12. Load Control Adjustment
+         5. Feed Water Float Valve                  13. Pump Starting Switch
+         6. Control Compartment                     14. Emergency Stop Switch
+         7. Load Control Solenoid Valve             15. Control Switch
+         8. Steam Pressure Gauge                    16. Bleed Solenoid Valve (optional)
+
+                                     (Courtesy of Cam Industries Inc.)
+
+Immersion Heater Type
+Figure 4 shows the external view of an immersion heater electric steam boiler and Figure 5 is a sketch label-
+ing its various parts. The boiler type shown is manufactured in sizes up to 1500 kilowatts and for pressures
+up to 2100 kPa.
+The immersion heater boiler diﬀers from the electrode boiler in that no electric current travels through the
+water. Instead, the electric current flows through a heating element which is entirely submerged beneath the
+boiler water level. This principle is the same as is employed in the ordinary electric element tea kettle.
+
+
+
+
+                                          Fourth Class • Part A2
+                                                                           Unit 12 • Chapter 54 • Electric Boilers
+218
+
+
+      Figure 4         Immersion Heater Boiler
+
+
+
+
+                           (Courtesy of General Electric)
+
+
+
+      Figure 5         Immersion Heater Boiler Parts
+
+
+
+
+                                              (Courtesy of General Electric)
+
+      Control of the immersion heater boiler is accomplished by turning on and oﬀ the power supply to one, two
+      or more elements as required.
+      The packaged boiler concept is also used for some immersion heater types. These packaged units may in-
+      clude controls, feed pumps and condensate tank all within one cabinet.
+
+
+
+                                                Fourth Class • Part A2
+Unit 12 • Chapter 54 • Electric Boilers                                                                           219
+
+
+The immersion heaters are arranged in the boiler so that they are easily accessible for maintenance or
+replacement. Figure 6 shows the arrangement of a number of elements and also illustrates the general de-
+sign of an element which has been removed from the boiler.
+Connections to the heating elements can be rearranged to provide full load operation on various voltages
+(which may vary due to plant location).
+
+Figure 6          Immersion Heater Elements
+
+
+
+
+                                    (Courtesy of Cam Industries Inc.)
+
+
+Advantages/Disadvantages of Electric Boilers
+The advantages of electric boilers over fuel fired boilers are as follows:
+     • Electric boilers are very compact as they do not require furnace space for combustion and, therefore,
+       do not require ductwork or a chimney
+     • No fuel storage space is required as in the case of oil or coal fired boilers
+     • Electric boilers are quickly and easily installed due to the fact that ductwork, chimneys and fuel lines
+       are not required
+     • A high percentage (98%) of the energy delivered by the electricity is absorbed as heat in the boiler
+     • Electric boilers produce no pollution, such as smoke, dust or ashes. However, the electricity must be
+       produced at another location using thermal, hydro-electric or other systems where some environ-
+       mental impact will result.
+     • Electric boilers are silent in operation and are safe because there is no possibility of furnace
+        explosion
+The disadvantages of the electric boiler are as follows:
+     • Usually high comparative cost of the electricity required
+     • Most designs are limited in pressure to about 2100 kPa due to the eﬀect of high temperature on the
+       electrodes or elements
+
+
+
+
+                                           Fourth Class • Part A2
+

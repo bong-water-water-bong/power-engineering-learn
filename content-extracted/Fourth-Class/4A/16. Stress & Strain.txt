@@ -1,0 +1,446 @@
+                                                                              4th Class • Part A1
+
+                                                             CHAPTER 16
+
+
+                                                              Stress & Strain
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Discuss the deformations of bodies, caused by externally applied forces, and the internal
+    forces that resist these deformations; discuss the physical properties of materials and
+    explain how these properties affect their behavior when external forces are applied.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the significant characteristics of materials, including elasticity, stiffness,
+       plasticity, ductility, toughness, brittleness and hardness.
+
+    2. Define stress and calculate tensile, compressive and shear stresses in rigid body
+       members due to external loads.
+
+    3. Calculate the strain of members under load.
+
+
+
+
+                                                                                                    215
+                                                                            Unit 2 • Chapter 16 • Stress & Strain
+216
+
+
+      INTRODUCTION
+      External forces applied to a body have a tendency to deform it. But the body develops an internal resistance
+      against the deforming forces. The external forces acting on a rigid body are termed loads, the deformation
+      is known as strain and the internal resistance to the external force is called stress. The stress increases with
+      additional external force up to a certain limit, beyond which will cause permanent deformation, or failure, of
+      the body. All materials subjected to stress will change their shape and become strained, though the amount
+      of strain may be too small to measure.
+
+
+
+
+                                                 Fourh Class • Part A1
+Unit 2 • Chapter 16 • Stress & Strain                                                                                 217
+
+
+
+  O BJECTIVE 1
+    Describe the significant characteristics of materials, including elasticity, stiffness,
+    plasticity, ductility, toughness, brittleness and hardness.
+
+
+
+MECHANICAL PROPERTIES OF MATERIALS
+When considering strength of materials, the internal eﬀects produced and the deformations of bodies
+caused by externally applied forces are studied. The ability of certain materials to withstand stress and strain
+depends on the characteristics of the materials themselves. To correctly specify a material to do a job, a de-
+signer must know these important mechanical properties of materials:
+
+Elasticity
+Elasticity is the ability of a material to return to its original shape after the force or load that caused its de-
+formation is removed.
+
+Stiffness
+Stiﬀness is the ability of a material to resist a change in shape or size when a load is applied.
+
+Plasticity
+Plasticity is the ability of a material to retain its deformed shape when the load causing deformation is re-
+moved.
+
+Ductility
+Ductility is the ability of a material to be stretched and reduced in cross section without breaking. Ductile
+materials will undergo large deformations before breaking.
+
+Toughness
+Toughness is the ability of a material to absorb energy before breaking. Tough materials will absorb and dis-
+sipate energy by bending, twisting, and changing shape considerably before they break.
+
+Brittleness
+Brittle materials break without much deformation occurring before fracture.
+
+Hardness
+Hardness is the ability of a material to resist penetration.
+
+
+
+
+                                            Fourth Class • Part A1
+                                                                            Unit 2 • Chapter 16 • Stress & Strain
+218
+
+
+
+        O BJECTIVE 2
+          Define stress and calculate tensile, compressive and shear stresses in rigid body
+          members due to external loads.
+
+
+
+      STRESS
+      Stress is defined as the internal resistance in a material developed to counteract an external force (load) be-
+      ing applied. Stress is measured as force per unit area resisting the force.
+                          Load (N)
+                Stress = ________
+                         Area (m2)
+      In SI units, stress is measured in pascals, Pa.
+              1 N/m2 = 1 pascal
+      Since pascals are very small units, larger units such as kilopascals (kPa), megapascals (MPa) and gigapascals
+      (GPa) are commonly used.
+      Theoretically, stresses act in all directions but for simplicity, the stresses are resolved into two components:
+      one having a direction perpendicular to the surface or area being considered and the other being parallel to
+      this surface.
+      Perpendicular forces are called normal stresses and can be compressive or tensile, depending on whether
+      they push or pull on the surface being considered. Parallel forces are called shear stresses.
+      Mathematically, stresses are expressed as:
+                 P
+             ρ = __
+                 A
+      Or
+                  P
+             τ = __
+                 A
+      Where: ρ = Normal stress intensity - pascals
+              τ = Parallel (shear) stress intensity - pascals
+              Ρ = Perpendicular or parallel load applied - newtons
+              A = Cross-sectional area of the section being considered - square metres
+      The ultimate stress, when the material breaks, is defined as the maximum load divided by the original cross-
+      sectional area before deformation occurs.
+
+      Tensile Stress
+      Consider a straight bar of uniform cross section (Figure 1) subjected to a pair of forces acting in opposite
+      directions and coinciding with the axis of the bar. If the forces are directed away from the bar, they tend to
+      increase the length of the bar which is said to be in tension. The internal stress developed (tensile stress) is
+      normal to the cross-section and the bar is often called a tie.
+
+      Figure 1          Tension Member
+
+
+
+
+                                                  Fourh Class • Part A1
+Unit 2 • Chapter 16 • Stress & Strain                                                                             219
+
+Example 1:
+A round tie bar in a framework is subjected to an axial load of 100 kN. If the diameter of the tie is 0.050 m,
+what will the stress be in the tie?
+
+Solution:
+
+         a) Load = 100 kN or 1000 000 N
+Calculate the area of the tie, A:
+                 A = πd__2
+                       4
+                       3.1416 x (0.05)2 m2
+                   A = ________________
+                                4
+                                         2
+                   A = 3.1416 x 0.0025 m
+                       ________________
+                                4
+                   A = 0.0079 m2/4
+                   A = 0.001 963 m2
+            b) Calculate the stress, ρ:
+                       Load
+                   ρ = _____
+                       Area
+                     = 100 000 N/0.001 963 m2
+                     = 50 942 435 Pa
+                     = 50 942.435 kPa (Ans.)
+
+
+Compressive Stress
+If the forces described in Figure 1 are directed towards the bar as in Figure 2, they will tend to compress the
+material. Then the bar is said to be in compression; the internal stress will be a compressive stress and the
+member is often called a strut.
+
+Figure 2            A Compression Member
+
+
+
+
+Example 2:
+A compressive load of 107 kN is resisted by a rectangular strut 50 mm × 75 mm. What is the stress in the
+strut?
+
+Solution:
+
+            Area, A = 0.05 x 0.075 m
+
+                    = 0.003 75 m²
+
+        Stress, ρ = Load
+                    _____
+                    Area
+                   = 107 000 N/0.003 75 m2
+
+                   = 28 533 333 Pa
+
+                   = 28 533 Pa (Ans.)
+
+
+
+
+                                             Fourth Class • Part A1
+                                                                               Unit 2 • Chapter 16 • Stress & Strain
+220
+
+
+      Shear Stress
+      If the external forces act parallel to one another, but are not in the same plane, a shear stress will result.
+      Consider two plates, A and B, (Figure 3) joined together by a rivet, C. If a tensile load, P, is applied to the
+      plates, the force or load is exactly parallel to the cross-section of the rivet (x-x) and if overloaded, the rivet
+      would shear along its cross section (x-x). If d is the diameter of the rivet, the cross-sectional area of the rivet
+      resisting the shear force P is:
+                   ___2
+               A = πd
+                     4
+
+       Figure 3            Single Shear
+
+
+
+
+      In Figure 3, the rivet C would only shear across a single cross-sectional plane, x-x, and it is said to be in single
+      shear. In Figure 4, the bolt shown could shear across two cross-sectional planes (xx and yy). Both these
+      planes resist the shearing force, P. Therefore, both areas are added together and then used in the formula
+      for stress. Because two planes resist the shear, the bolt is said to be in double shear.
+
+       Figure 4            Double Shear
+
+
+
+
+      Example 3:
+      A tie rod made up of two parts, as shown in Figure 4, is to carry a tensile load of 350 kN. Determine the mini-
+      mum diameter for the connecting bolt if the allowable working stress in shear is limited to 300 MPa.
+
+      Solution:
+      The bolt in this case is in double shear. The area resisting shear is two times the cross-sectional area of the
+      bolt.
+                   ___2
+              A = πd
+                    2
+              A = 0.5πd²
+
+               τ = Load
+                   _____
+                  Area
+               τ= 350  x 103 N
+                  __________
+                    0.50πd2
+
+
+
+
+                                                   Fourh Class • Part A1
+Unit 2 • Chapter 16 • Stress & Strain                                                                             221
+
+
+Since the allowable stress, τ, is known, it can be placed into the equation which can be solved to determine
+the diameter. This value of d will be the minimum diameter required to keep the stress below the allowable
+300 MPa.
+
+        Allowable stress (ρ) = Load
+                               _____
+                               Area
+             00 x 106 N/m² = 350 x   103 N
+                              __________
+                                 0.5πd2
+                    0.5πd² = 350 x    103 N
+                              ____________
+                              300 x 106 N/m2
+                          d² =            300 x 103 N
+                               ___________________________
+                               0.50 x 3.1416 x 300 x 106 N/m2
+                             = 350 000 N/4.7124 x 108 N/m2
+                             = 7.43 x 10-4 m²
+
+                          d = 0.0273 m
+
+                            = 27.3 mm (Ans.)
+
+
+Example 4:
+An angle bracket on a steel column (Figure 5) supports a load of 400 kN. If the bracket is bolted to the column
+with two 16 mm diameter bolts, find the shear stress in each bolt.
+
+Figure 5            Angle Bracket
+
+
+
+
+Solution:
+In this case, the bolts are in single shear, but there are two of them. The diameter of each bolt is 16 mm or
+0.016 m.
+                2
+        A = πd
+            ___
+             4
+                       2
+          = π x 0.016
+             ___________ m2
+                  4
+          = 3.1416 x 0.0162 m2
+            ________________
+                     4
+          = 3.1416 x 0.000256 m2
+            __________________
+                        4
+          = 0.000804
+            ___________m2
+                 4
+            = 0.000201 m² (Ans.)
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                                  Unit 2 • Chapter 16 • Stress & Strain
+222
+
+      The cross-sectional area of each bolt is:
+      Assume the load of 400 kN is shared equally by the two bolts. Therefore, the load carried by each bolt is:
+               P = 200 kN
+
+
+      The average shear stress in each bolt is:
+                    P
+               τ = __
+                   A
+                   =    200 N
+                     ____________
+                     0.000 201 m2
+                   = 995 025 kN/m²
+
+                   = 995 025 Pa
+
+                   = 995 MPa (Ans.)
+
+      Example 5:
+
+      A hole 10 mm square is to be punched out of a plate 9 mm thick. The shear stress of the material is 300 MPa. What
+      load is required on the punch?
+
+      Solution:
+      The area resisting the load on the punch is the perimeter of the hole times the thickness of the plate
+                  Resisting area = (10 mm x 4) x 9 mm
+                                  = 40 mm x 9 mm
+                                  = 360 mm
+                          Stress = 300 MPa
+                                  = 300 000 000 N/m²
+                                 = 300 N/mm²
+                                   Load
+                          Stress = _____
+                                   Area
+      Or
+                          Force = Stress x Area
+              Force on punch = 300 N/mm² x 360 mm²
+                                  = 108 000 N
+                                  = 108 kN (Ans.)
+
+
+      Terms Related to Stress
+      Ultimate Stress
+      The ultimate stress or strength of a material is the stress at the instant it breaks. It is based on the force
+      required to break the material and its original cross-sectional area.
+
+      Allowable Stress
+      The allowable stress or working stress is the amount of stress that a material is allowed to carry. Which stress is
+      usually well within the elastic limit for safety reasons.
+
+      Elastic Limit
+      The elastic limit of a material is the maximum stress to which it can be subjected and still return to its original size
+      and shape when the deforming load is removed.
+
+
+
+
+                                                    Fourh Class • Part A1
+Unit 2 • Chapter 16 • Stress & Strain                                                                                 223
+
+
+Maximum Allowable Load
+The maximum load is the greatest load that can be applied to a material under its design conditions; it is the load
+which corresponds to the maximum allowable stress.
+
+Factor of Safety
+The factor of safety is the ratio between the ultimate stress and the allowable stress.
+
+         Factor of safety = Ultimate stress
+                           ______________
+                            Allowable stress
+
+
+The selected value of the factor of safety depends on a number of items, including:
+
+     • Mechanical properties of the material
+     • Loading conditions (e.g. steady, shock, vibration)
+     • Possibility of corrosion or erosion
+     • Degree of safety required
+
+
+
+
+                                               Fourth Class • Part A1
+                                                                            Unit 2 • Chapter 16 • Stress & Strain
+224
+
+
+
+        O BJECTIVE 3
+          Calculate the strain of members under load.
+
+
+
+
+      STRAIN
+      Strain is a measure of the deformation produced in a member by a load. Normal stresses (tensile or compres-
+      sive) produce a change in length in the direction of the stress. If ΔΙ is the change in length of a member of
+      length Ι , then:
+                             ΔΙ
+                Strain (ε) = __
+                              Ι
+      Strain is defined as the change in length of a member in a given length and thus has no units. However, it
+      is usually expressed in units of metres per metre or millimetre per millimetre (i.e. consistent units). Tensile
+      stress will cause an increase in length, while compressive stress will decrease the length. Strain is normally
+      considered positive for an increase in length and negative for a decrease in length.
+
+      Example 1:
+      A steel bar 2 m long shortens by 4mm under a compressive load. What will be the strain?
+
+      Solution:
+                           ΔΙ
+              Strain (ε) = __
+                            Ι
+                              -4 mm
+                         = ________
+                           2000 mm
+                         = -0.002 (Ans.)
+
+
+
+
+                                                 Fourh Class • Part A1
+

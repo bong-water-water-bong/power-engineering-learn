@@ -1,0 +1,720 @@
+                                                                            4th Class • Part B2
+
+                                                       CHAPTER 126
+
+                                                 Application of the
+                                               Psychrometric Chart
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Solve problems using a psychrometric chart.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Interpret the psychrometric chart to find values of specific properties.
+
+    2. Apply the psychrometric chart to the heating and cooling of air, and calculate heat added
+       or removed.
+
+    3. Apply the psychrometric chart to the humidification and dehumidification of air and
+       calculate moisture added or removed.
+
+    4. Apply the psychrometric chart to combined heating/cooling and humidification
+       problems.
+
+    5. Discuss what is meant by “comfort conditions” with respect to the psychrometric chart.
+
+
+
+
+                                                                                                   359
+                                               Unit 27 • Chapter 126 • Application of the Psychrometric Chart
+360
+
+
+      INTRODUCTION
+      This chapter will first make the student familiar with the various properties of air-water vapour mixtures as
+      depicted on the psychrometric chart, and then look at how this chart is put to practical use.
+      In order to find the reference point of a specific air-water vapour mixture on the chart, two values of the
+      properties of this mixture must be known. Once the reference point has been plotted, all the remaining un-
+      known properties can be easily determined.
+      The following should give the student a good idea of how the chart is read.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 27 • Chapter 126 • Application of the Psychrometric Chart                                                     361
+
+
+
+  O BJECTIVE 1
+    Interpret the psychrometric chart to find values of specific properties.
+
+
+
+
+APPLICATION OF THE PSYCHROMETRIC CHART
+A sling psychrometer has been used to find that the dry-bulb temperature of the air in a certain area is 25°C
+(77°F) and the wet-bulb temperature is 18°C (64.4°F).
+The other five properties of the air can now be found on the psychrometric chart by using the method
+described below. To make it easier to follow this method, the values found are plotted on the skeleton chart
+in Figure 1. However, the student should also attempt to use this procedure on the actual psychrometric
+chart, which is located at the end of this chapter, as well as in the Academic Supplement.
+Figure 1          Skeleton Chart
+
+
+
+
+Sample Calculation
+Step 1 - Find the Reference Point
+Locate 25°C on the dry-bulb scale at the bottom of the chart. Follow the vertical line starting at this point
+upwards until it intersects with the wet-bulb line which runs diagonally downwards from 18°C on the wet-
+bulb scale. The point at which these two lines intersect is the reference point.
+
+Step 2 - Find the Relative Humidity
+The curved line slanting down to the left and passing through the reference point is the relative humidity
+line. Read the percentage. This is 50%, thus at 25°C dry-bulb and 18°C wet-bulb temperatures, the relative
+humidity is 50%.
+The same result is obtained on the Imperial chart using 77°F dry-bulb and 64.4°F wet-bulb temperatures.
+
+Step 3 - Find the Dewpoint Temperature
+Follow the horizontal line passing through the reference point and read the temperature at the point where
+this line crosses either the wet-bulb scale on the left, or the dewpoint scale on the right. This temperature is
+14°C, so at 25°C dry-bulb and 18°C wet-bulb temperatures, the dewpoint is 14°C. On the Imperial chart the
+dewpoint reads 57°F.
+
+Step 4 - Find the Specific Humidity
+Follow the same horizontal line as in Step 3 to the right and read the kg of moisture at the point where it
+crosses the specific humidity scale. The reading shows that the air contains 0.010 kg of water vapour per kg
+of dry air. On the Imperial chart the reading is 69 grains of moisture/pound of dry air.
+
+
+
+                                           Fourth Class • Part B2
+                                                 Unit 27 • Chapter 126 • Application of the Psychrometric Chart
+362
+
+
+      Step 5 - Find the Enthalpy
+      Put a ruler on the chart so that the centre of one side touches the reference point and the side is parallel to
+      the large lines of the enthalpy scale. The reading on the scale is then 50.5 kJ/kg. The total heat content of
+      the air-water vapour mixture is then 50.5 kJ/kg of dry air. On the Imperial chart it will read 29.4 Btu/lb of dry
+      air.
+
+      Step 6 - Find the Specific Volume
+      Draw a line through the reference point parallel to the nearest specific volume line. This line crosses the cu-
+      bic metre scale at about 0.859. The specific volume of the air is then 0.859 m3/kg. On the Imperial chart the
+      value is 13.75 ft3/lb. The great advantage of using the psychrometric chart is that changes in the condition
+      of the air, as it passes through a typical air conditioning process, can be easily read oﬀ the chart without the
+      need for any calculations. These changes involve heating or cooling, and adding or removing moisture.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 126 • Application of the Psychrometric Chart                                                    363
+
+
+
+  O BJECTIVE 2
+    Apply the psychrometric chart to the heating and cooling of air, and calculate heat added
+    or removed.
+
+
+
+HEATING               COOLING OF AIR
+In the process of simply raising the temperature of air without changing its moisture content, only sensible
+heat is added. On the psychrometric chart, this eﬀect is shown as a straight horizontal line starting at A and
+extending to B, as indicated by the arrow “sensible heating.” For example, in Figure 2, if air enters a heating
+coil at 10°C dry-bulb and 7°C wet-bulb temperature and it leaves the coil at 40°C dry-bulb temperature, some
+of the conditions of the air change, while others remain constant. This is shown in the first three columns of
+Table 1.
+Figure 2            Heating and Cooling of Air
+
+
+
+
+Table 1                 Sensible Heating and Cooling
+                                                  Sensible Heating
+                        Original Condition       Final Condition       Heating Changes
+Dry-bulb                10°C                     40°C                  Increase                      Decrease
+Wet-bulb                7°C                      19°C                  Increase                      Decrease
+Relative Humidity       65%                      10%                   Decrease                       Increase
+Dewpoint                4°C                      4°C                   No change                   No change
+Specific Humidity       0.0049 kg/kg             0.0049 kg/kg          No change                   No change
+Enthalpy                23 kJ/kg                 53.5 kJ/kg            Increase                      Decrease
+                               3                        3
+Specific Volume         0.809 m /kg              0.894 m /kg           Increase                      Decrease
+                        Final Condition          Original Condition                          Cooling Changes
+                                                   Sensible Cooling
+
+
+
+                                             Fourth Class • Part B2
+                                                    Unit 27 • Chapter 126 • Application of the Psychrometric Chart
+364
+
+      Notice that during sensible heating the dry-bulb temperature as well as the wet-bulb temperature is raised,
+      but the dewpoint remains unchanged since the specific humidity remains constant. The relative humidity,
+      however, drops drastically, indicating the need for humidification with sensible heating. The enthalpy is in-
+      creased since the air is heated, and due to expansion during heating, the specific volume is also increased.
+      When air is cooled without change in moisture content, only sensible heat is removed. The eﬀect is shown
+      again on the psychrometric chart as a straight line, but this time the line starts at B and extends to A, as indi-
+      cated by the arrow “sensible cooling.”
+      If the air in the previous example, leaving the heating coil at 40°C dry-bulb and 19°C wet-bulb temperatures,
+      is cooled down to 10°C dry-bulb by sending it through a cooling coil, all conditions will revert to their original
+      state. The process on the psychrometric chart will be exactly the same as that for sensible heating, as de-
+      picted in Figure 2, except that it now works in the opposite direction.
+      During sensible cooling, dry-bulb temperature, wet-bulb temperature, enthalpy and specific volume decrease,
+      but the relative humidity increases. Dewpoint and specific humidity remain constant. These changes are
+      indicated in the last column of Table 1.
+
+      Example 1:
+      A field test on a heating coil reveals that a flow rate of 4.72m3/s of air enters the coil at 10°C dry-bulb, 7°C
+      wet-bulb. The temperature of the air leaving the coil is 40°C dry-bulb. Find:
+           a. the mass of air flowing
+           b. the volume of air leaving the coil
+           c. the heat added per kg of air; that is, the change in enthalpy
+           d. the heating capacity of the coil
+
+      Solution:
+      From the IHVE Psychrometric Chart, for air entering the coil:
+                                  enthalpy = 23 kJ/kg (dry air)
+                            specific volume = 0.809 m3/kg (dry air)
+                         moisture content = 0.0049 kg/kg (dry air)
+                         relative humidity = 65%
+      for air leaving the coil:
+                         Oﬀ coil wet-bulb = 19°C wet-bulb
+                   Oﬀ coil specific volume = 0.894 m3/kg (dry air)
+                         Oﬀ coil enthalpy = 52.5 kJ/kg (dry air)
+                  Oﬀ coil relative humidity = 10%
+                                           = 5.83 kg/s (Ans.)
+                     Volume of air oﬀ coil = 5.83 kg/s × 0.894 m3/kg
+                                           = 5.2 m3/s (Ans.)
+               Heat added by coil per kg = change in enthalpy
+                                           = (52.5 - 23) kJ/kg
+                                           = 29.5 kJ/kg (Ans.)
+                        Heat output of coil = 29.5 kJ/kg x 5.83 kg/s
+                                           = 172.0 kJ/s
+                                           = 172.0 kW (Ans.)
+      Note:    1 kJ/s = 1 kilowatt
+
+
+
+
+                                                    Fourth Class • Part B2
+Unit 27 • Chapter 126 • Application of the Psychrometric Chart                                                  365
+
+
+
+  O BJECTIVE 3
+    Apply the psychrometric chart to the humidification and dehumidification of air and
+    calculate moisture added or removed.
+
+
+
+HUMIDIFICATION                     DEHUMIDIFICATION OF AIR
+In psychrometry, addition or removal of latent heat to or from the air will cause changes in moisture content
+of the air.
+To raise the relative humidity of the air, the specific humidity (water vapour content) has to be increased.
+Figure 3 shows the approximate eﬀect of a steam injection type of humidifier, although in practice there is
+usually a small temperature change. In this theoretical example there is no change in temperature, so the
+humidification line is vertical; i.e. from A to B, and parallel to the dry-bulb temperature lines.
+
+Figure 3          Humidification
+
+
+
+
+Example 2:
+A steam injection type humidifier is used in a ventilation system which handles 4.72 m3/s of air entering at
+25°C dry-bulb, 13°C wet-bulb. The desired leaving air conditions are 25°C, 50% RH. The steam is generated at
+40 kPa by an electric generator (98% eﬃcient) and the makeup water is at 10°C.
+Using the psychrometric chart, find:
+    a) The seven properties of the air flow before and after the humidifier.
+    b) The mass of air flowing.
+    c) The volume of air leaving the apparatus.
+    d) The amount of moisture added.
+    e) The amount of steam required.
+    f) The electrical power required.
+
+Solution:
+
+    a) Plot the given entering and leaving conditions on a psychrometric chart as indicated by points A &
+       B on Figure 3. Tabulate the properties as shown in Table 2. Note that enthalpy and specific volume
+       are not indicated in Figure 3, and are given here for convenience.
+
+
+
+
+                                          Fourth Class • Part B2
+                                                   Unit 27 • Chapter 126 • Application of the Psychrometric Chart
+366
+
+
+      Table 2                    Humidification Chart
+
+                                 Before                    After                  Change
+
+      Dry-Bulb                   25°C                      25°C                   No Change
+      Wet-Bulb                   13°C                      18°C                   Increase
+      Relative Humidity          20%                       50%                    Increase
+      Dewpoint                   1°C                       14°C                   Increase
+      Specific Humidity          0.004 kg/kg               0.010 kg/kg            Increase
+      Enthalpy                   36 kJ/kg                  50.5 kJ/kg             Increase
+      Specific Volume            0.85 m3/kg                0.858 m3/kg            Increase
+
+
+      From this table it can be seen that 0.010 kg - 0.004 kg = 0.006 kg of water is required to raise the relative
+      humidity of 1 kg of the air from 20% to 50%, and that the enthalpy of the air has increased by 50.5 kJ/kg - 36k
+      J/kg = 14.5 J/kg, mainly due to the latent heat required to evaporate the additional moisture. It is interesting
+      to note that six out of the seven properties are increased when using a steam injection humidifier. Only the
+      dry-bulb temperature remains constant.
+          b) Mass of air flowing
+                        4.72 m3/s
+                     = __________
+                       0.85 m3/kg
+                     = 5.55 kg/s (Ans.)
+          c) Volume of air after humidifier
+                         = 5.55 kg (air)/s x 0.858 m3/kg (air)
+                         = 4.76 m3/s (Ans.)
+          d) Moisture added
+                           kg(air)                kg (moisture)
+                    = 5.55 ______
+                              s x (0.010 - 0.004)
+                                                  ___________
+                                                     kg (air)
+
+                         = 0.33 kg (moisture)/s (Ans.)
+          e) To find the amount of steam required
+                i.   Increase the enthalpy
+                         = (550.5 - 36.0) kJ/kg (air)
+                         = 14.5 kJ/kg (air)
+                ii. By consulting the steam tables for 40 kPa, the enthalpy of evaporation
+                         = 2319.2 kJ/kg (steam)
+              iii. Amount of steam required:
+                            14.5 kJ/kg (air)
+                       = __________________
+                         2319.2 kJ/kg (steam)
+                       = 0.00625 kg (steam)/kg (air)
+      Therefore the total amount of steam required is:
+                         = 5.55 kg (air)/s × 0.00625 kg (steam)/kg (air)
+                         = 0.0347 kg (steam)/s (Ans.)
+      Note:   This answer compares favourably with the above calculated amount of moisture (0.033 kg/s)
+              required. The discrepancy (4.2%) is mainly due to the diﬃculty of reading the reduced scale
+              psychrometric chart.
+
+
+
+                                                    Fourth Class • Part B2
+Unit 27 • Chapter 126 • Application of the Psychrometric Chart                                                 367
+
+
+     f) Electrical power required:
+        i. From the steam tables it is determined that enthalpy of saturated steam at
+                 40 kPa = 2636.8 kJ/kg (steam)
+                 Enthalpy of water at 10°C = 42.0 kJ/kg (steam)
+                 Hence the energy required to change 1kg of water from 10°C into 40 kPa saturated steam
+                 = 2636.8 - 42.0 = 2594.8 kJ/kg (steam)
+        ii. Therefore the electrical energy required to generate 0.0347 kg steam/s with eﬃciency at 98%:
+                           kg(steam)              kJ
+                 = 0.0347 _________
+                                s    x 2594.8 _________ x 100/98
+                                              kg(steam)
+                 = 91.9 kJ/s
+                 = 91.9 kW (Ans.)
+From Figure 3 it is also evident that when the relative humidity has to be lowered, some of the water vapour
+must be removed. This can be done by condensing the water vapour out of the air by removal of latent
+heat.
+The type of dehumidification process illustrated in Figure 3 moves vertically down from B to A, meaning
+that the temperature of the air remains constant. This represents the theoretical performance of a chemical
+(e.g. silica gel) dehumidifier, but in actual practice small temperature variations usually occur. Chemical
+type dehumidifiers are used for special applications but are seldom used in HVAC work because of the high
+installation and operation costs. Dehumidification in HVAC systems is usually achieved by using air washers
+or cooling coils as described later.
+
+
+
+
+                                         Fourth Class • Part B2
+                                                Unit 27 • Chapter 126 • Application of the Psychrometric Chart
+368
+
+
+
+        O BJECTIVE 4
+          Apply the psychrometric chart to combined heating/cooling and humidification problems.
+
+
+
+
+      COMBINED PSYCHROMETRIC PROCESSES
+      In actual air conditioning systems, the fundamental psychrometric processes discussed above-heating
+      (adding of sensible heat), cooling (withdrawing of sensible heat), humidification (adding of latent heat), and
+      dehumidification (withdrawing of latent heat) seldom take place separately. Usually the air is subjected to
+      two processes simultaneously.
+      For example, during the winter season the dry-bulb temperature of the air in a building has to be maintained
+      at the desired comfort level. This means that sensible heat must be supplied to replace the heat lost from the
+      building, and to warm the air drawn in from outside for ventilation purposes. However, a supply of sensible
+      heat alone reduces the relative humidity, making the air drier. If comfortable conditions are to be maintained,
+      it will be necessary to add moisture to the air at the same time, and this requires adding latent heat.
+      Theoretically, this combined heating–humidification process could be plotted on the psychrometric chart as
+      a combination of the two fundamental plots for heating and humidification, as shown in Figure 4. Assume
+      here that the air is heated first to the required dry-bulb temperature by passing it through a heating coil, and
+      that the air is then humidified by passing it through water sprays. The changes are then shown on the chart
+      as straight horizontal and vertical lines.
+      Figure 4          Theoretical Heating-Humidification Diagram
+
+
+
+
+      In this example, air of 10°C dry-bulb temperature and 50% relative humidity (point A) is drawn into the
+      system. This air must be supplied to the various areas at 21°C dry-bulb and 50% relative humidity (point
+      C). In the heating coil, the dry-bulb temperature is raised from 10°C to 21°C, as indicated by the horizontal
+      dashed line A-B (sensible heat added). At point B, however, the relative humidity has dropped to 25%. Now
+      the air passes through a steam injection humidifier to raise the humidity. The dry-bulb temperature remains
+      constant but the relative humidity rises to 50% as indicated by the dashed line B-C (latent heat added).
+      In actual practice, however, when two fundamental processes are combined, the changes in conditions
+      caused by both processes will take place almost simultaneously and the psychrometric pattern on the chart
+      will not follow that of each individual process. In the above example, the change in conditions should be
+      plotted along the solid line A-C.
+      A few examples of plotting combined processes on the psychrometric chart are given below.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 126 • Application of the Psychrometric Chart                                                       369
+
+
+Heating and Humidification
+Air can be heated and humidified at the same time by passing it through water sprays. This is done in air
+washers which will be discussed in more detail in the next chapter. The basic diagram of this system is shown
+in Figure 5, together with a section of the psychrometric chart showing the change in conditions. In this case,
+the spray water is heated and re-circulated.
+
+Figure 5          Heating and Humidification
+
+
+
+
+When this air passes through the air washer (line A-B,) its dry-bulb temperature is raised as it picks up sen-
+sible heat. This means that in this process the spray water must be heated so that its temperature is higher
+than the dry-bulb temperature of the air. The water also adds latent heat to the air in the form of water va-
+pour, raising the dewpoint of the air and increasing the relative humidity. The wet-bulb temperature is also
+increased.
+Usually the dry-bulb temperature of the air, after leaving the air washer, is still too low for discharge into air
+conditioned spaces, while the relative humidity is often too high. By passing the air through a heating coil
+(line B-C), the dry-bulb temperature will be raised to the required value which, in turn, will reduce the rela-
+tive humidity to a lower, more desirable percentage. This process is shown in Figure 5.
+
+Cooling and Humidification
+Cooling and humidification are also known as evaporative cooling. The air is again passed through an air
+washer. The water for the sprays is continuously circulated without any additional cooling or heating and
+it will assume the wet-bulb temperature of the air. This system is illustrated in Figure 6. The spray water is
+recirculated with no additional heating or cooling.
+Figure 6          Cooling and Humidification
+
+
+
+
+The spray water removes sensible heat from the air, thus lowering the dry-bulb temperature. This heat is
+used to evaporate some of the water, resulting in an increase in dewpoint and a rise in relative humidity. The
+wet-bulb temperature of the air, however, remains constant. On the chart this process is plotted along the
+wet-bulb line.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                 Unit 27 • Chapter 126 • Application of the Psychrometric Chart
+370
+
+
+      Cooling and Dehumidification (Water Sprays)
+      Strange as it may sound, the air washer can be used to dehumidify air. It is done by keeping the tempera-
+      ture of the spray water below the dewpoint of the air by means of a chiller. When the air passes through
+      the washer, the cold water removes enough sensible heat from the air to drop its temperature below the
+      dewpoint. The air will not be able to hold the amount of water vapour it contained originally, and the excess
+      vapour condenses out of the air. The latent heat of condensation is carried oﬀ by the spray water.
+      Figure 7 illustrates the system and shows how this process is plotted on the chart.
+      Notice that dry-bulb, wet-bulb, and dewpoint temperatures are all lowered by the removal of sensible and
+      latent heat (line A-B). When the air leaves the washer, its relative humidity will be close to 100%, but reheat-
+      ing of the air (line B-C) will reduce this to a more comfortable percentage. The spray water is chilled and
+      recirculated in the unit shown in Figure 7.
+      Figure 7          Cooling and Dehumidification by Sprays and Reheating
+
+
+
+
+      Cooling and Dehumidification (Cooling Coils)
+      Cooling and dehumidification can also be accomplished by passing the air through cooling coils, as in Figure
+      8. The temperature of the coil should be kept well below the air’s initial dewpoint.
+
+      Figure 8          Dehumidification by Cooling Coil
+
+
+
+
+      The plotted line (A-B) on the chart shows that initially only sensible heat is removed, hence the horizontal
+      part of the line. When the water vapour begins to condense out, latent heat is removed, and the line curves
+      downward. Here again the dry-bulb, wet-bulb, and dewpoint temperatures are lowered when the air passes
+      through the coil, while the relative humidity will approach saturation.
+
+      Mixtures of Air
+      In most air conditioning systems, a certain amount of outdoor air must be introduced into the system to
+      meet the ventilation requirements to dilute fumes, odours, and contaminants. The amount of ventilation air
+      also provides a means to minimize air infiltration into the building through cracks and doors by maintaining
+      the building at a positive pressure relative to the outdoors.
+      Figure 9 shows a schematic duct layout in which a certain amount of room air “A” is recirculated and mixed
+      with outdoor air “B” and the resulting mixture “C” goes to the air conditioning equipment. Note that the
+      mixing dampers are interlocked by a linkage so that they operate together. If the recirculated damper is fully
+      open then the outside air damper is fully closed, and vice versa, over the whole range.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 126 • Application of the Psychrometric Chart                                                     371
+
+
+Figure 9          Mixtures
+
+
+
+
+As illustrated on Figure 9, the condition of the air mixture can be easily plotted on the psychrometric chart.
+Point A represents the condition of the recirculated air and point B the condition of the outdoor or ventila-
+tion air. If a line is drawn between point A and B, point C, representing the condition of the air mixture, will
+fall on this line.
+The exact position of point C depends on the proportions of the two air streams that form the mixture. For
+example, if the mixture consists of 50% recirculated air and 50% outdoor air, point C will fall halfway between
+A and B. If more than half of the mixture consists of recirculated room air, the condition of the mixture will
+fall closer to point A than to point B.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                  Unit 27 • Chapter 126 • Application of the Psychrometric Chart
+372
+
+
+
+        O BJECTIVE 5
+          Discuss what is meant by “comfort conditions” with respect to the psychrometric chart.
+
+
+
+
+      COMFORT CONDITIONS
+      The human body may be compared to a furnace using food as a fuel. For proper functioning (i.e. for comfort,)
+      it must be kept at an essentially constant internal temperature of 37°C (98.6°F) by a delicate temperature
+      regulating mechanism within the body. This mechanism allows continuous transfer of heat by conduction,
+      convection, radiation, and evaporation.
+      The comfort of human beings is therefore aﬀected by the atmospheric conditions surrounding them, such as
+      temperature, relative humidity, air movement (i.e. velocity) and air cleanliness.
+
+      Effective Temperature and Comfort Zone
+      Because of the many variables which aﬀect comfort, as well as the diﬀerences between individuals, it is
+      impossible to find exact conditions that are satisfactory to all people under all circumstances. A great deal of
+      research has been done on this subject in an attempt to relate the factors of temperature, humidity, and air
+      movement. The outcome of these experiments is the concept of eﬀective temperature (ET).
+      Eﬀective temperature can be defined as a measure of comfort which involves the combined eﬀects of the
+      dry-bulb temperature, relative humidity, and air movement.
+      Even though it is expressed in °F or °C, eﬀective temperature is not an actual temperature and cannot be
+      measured on any thermometer. It was found that, for a given air velocity, there are a number of diﬀerent
+      combinations of dry-bulb temperature and relative humidity which give the same feeling of comfort to a
+      large number of people. These combinations were said to have the same eﬀective temperature.
+      From the results of these tests, comfort charts were drawn up showing graphically the various combinations
+      of dry-bulb temperature and relative humidity which produce an eﬀective temperature. They also show the
+      percentage of people who, if equally clothed and equally active, feel comfortable at a certain eﬀective tem-
+      perature. One such chart is shown in Figure 10. This chart is based on air movement of 15 to 25 ft/min. Note
+      that even though this chart is only available with Imperial units, it is still usable for metric problems. It simply
+      necessitates solving the problem using Imperial units and converting the results to SI units.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 27 • Chapter 126 • Application of the Psychrometric Chart                                                     373
+
+
+Figure 10         Comfort Chart
+
+
+
+
+The chart is somewhat similar to the psychrometric chart, since it too shows the relationship between dry-
+bulb temperature, wet-bulb temperature, and humidity. The vertical lines represent dry-bulb temperatures;
+the horizontal lines, wet-bulb temperatures. The lines slanting from the lower left corner to the upper right
+corner show the relative humidities, and the lines slanting down from left to right the eﬀective tempera-
+tures.
+If, for example, with the use of a psychrometer it is found that the dry-bulb temperature of the air in a room
+is 21°C (70°F) and the wet-bulb temperature is 14.5°C (58°F), the relative humidity of the air can be found at
+the point on the chart where the respective temperature lines intersect. In this case it will be 50%. The eﬀec-
+tive temperature, read at the same point of the chart, will then be 19°C (66°F).
+The chart shows that the same feeling of comfort is also experienced with a dry-bulb temperature of 22°C
+(72°F) and a 30% relative humidity, or with a dry-bulb temperature of 20.5°C (69°F) and a 60% relative hu-
+midity, since in both cases the eﬀective temperature remains 19°C (66°F).
+A central zone is outlined on the chart consisting of two overlapping areas, ABCD and EFGH. It was found
+that during the winter the majority of the people felt comfortable when the eﬀective temperature fell within
+area ABCD; that is, between 17.2° and 21.7°C (63° and 71°F) ET, with 97% of the subjects preferring a 19°C
+(66°F) ET (line EH). These tests also showed that in summer, due to the need for acclimatization, the eﬀective
+temperature should be higher and should fall in area EFGH; that is, between 19° and 24°C (66° and 75°F) ET,
+with 21.7°C (71°F) ET (line BC) being the most satisfactory to 98% of the people.
+During summer as well as winter, the relative humidity should be kept between 30% and 70%. Above 70%
+the air will feel muggy regardless of the temperature; below 30% the air becomes too dry, aﬀecting nasal
+membranes.
+In summer, ideal conditions would be a 24.4°C (76°F) dry-bulb temperature and 50% relative humidity, the
+conditions at the centre of the 21.7°C (71°F) ET line. However, it will not always be possible to maintain the
+relative humidity at that percentage, especially in humid coastal or very dry desert areas.
+If it is necessary to supply air with a relative humidity higher or lower than 50%, the dry-bulb temperature
+should be adjusted in order to maintain the eﬀective temperature. Within certain limits, a rise or a drop of
+10% relative humidity can be balanced by a decrease or increase of 0.55°C (1°F) in dry-bulb temperature.
+In winter, a 21°C (70°F) dry-bulb temperature and a 50% relative humidity, 19°C (66°F) ET, will be comfort-
+able for most people. However, the relative humidity will have to be reduced considerably during very cold
+weather in order to avoid condensation problems. For example, when the outdoor temperature drops to
+-20°C (-4°F), the relative humidity will have to be reduced to 30%. In order to maintain a 19°C ET, the dry-bulb
+temperature should be raised to 22°C (72°F).
+
+                                           Fourth Class • Part B2
+                                                  Unit 27 • Chapter 126 • Application of the Psychrometric Chart
+374
+
+
+      Variations in the Use of the Comfort Chart
+      The comfort chart in Figure 10 is applicable to the northern part of the United States and the most southern
+      part of Canada. It has been proven that upward adjustments should be made for regions farther south and
+      downward adjustments may be necessary for northern latitudes. It has also been found that women, as a
+      group, prefer temperatures one degree higher than those preferred by men. People over 40 prefer tempera-
+      tures one degree above those chosen by younger people.
+      Since radiant heat cannot be plotted on the comfort chart, the figures on the chart must be lowered for
+      buildings heated by radiant heating. For the same reason, the temperature in areas containing a large num-
+      ber of people should be kept lower since a person receives a certain amount of heat radiated by the people
+      located nearby. The physical activity of the occupants also plays a big role; temperatures should be lowered
+      when activity increases.
+
+      Shock Effect
+      Another important factor to consider is the shock eﬀect. The body needs considerable time to adjust when
+      moving from one space to another when temperature and humidity conditions vary widely.
+      In summer, a 21.7°C (71°F) ET may be quite comfortable for persons staying continuously in a conditioned
+      space. However, it will definitely be too cold for a person just entering from the outside where the tempera-
+      ture may be very high. This person is rejecting body heat at a high rate and will continue to do so during the
+      adjustment period, although the rate will diminish. Even though a sense of pleasure may be felt when enter-
+      ing the cooler space, the excess loss of heat to the cooler, dryer conditioned air will chill the entire body too
+      much. This person will then feel quite uncomfortable until adjusted to the new conditions.
+      The same eﬀect, but in the opposite direction, is also experienced when a person moves from an air condi-
+      tioned space out into a hot street. The body again needs time to adjust to the warmer outside temperature.
+      A large change will cause the body temperature to rise considerably at first, resulting in much discomfort; so
+      much, in fact, that people have been known to faint under these conditions.
+      It is generally advised that the eﬀective temperature should be kept above 21.7°C ET in spaces where people
+      stay for only short periods. This should be of special consideration in department stores, theatres, restau-
+      rants, and many other commercial places. The temperature and humidity in these places should be a com-
+      promise between those necessary to ensure the comfort of the employees and those necessary to avoid too
+      great a contrast between indoor and outdoor conditions for the customers.
+      Table 3 gives some of the recommended indoor eﬀective temperatures for varying outdoor temperatures
+      when occupancy is only for short periods (temperatures in °F.)
+
+       Table 3               Recommended Indoor Effective Temperatures
+                                                               Indoor Conditions
+                                                                    Occupancy
+                                       less than 40 minutes                         40 minutes to 3 hours
+       Outdoor Dry-Bulb            Effective          Dry-Bulb Temp.             Effective          Dry-Bulb Temp.
+         Temperature             Temperature            at 50% RH              Temperature            at 50% RH
+                 80                    72                   77.5                    71                     76
+                 85                    73                    79                     72                    77.5
+                 90                    74                    80                     73                     79
+                 95                    75                    81                     74                     80
+               100                     76                   82.5                    75                     81
+               105                   76.5                    85                    75.5                    82
+
+      In oﬃces and similar places of employment where occupants stay most of the day, the temperatures given
+      on the comfort chart are satisfactory. It is, however, recommended that hall and lobby temperatures be kept
+      higher, so that gradual transition is possible for the casual visitor. It is also good practice to allow the inside
+      temperature to rise slowly to approach the conditions in Table 3 at the end of the working day, if the outside
+      temperature is still high.
+      Shock eﬀect is not as apparent in winter. Normally, a person puts on extra clothing when leaving a warm
+      building and takes this clothing oﬀ again when entering a warm space. This, of course, makes adjustment to
+      diﬀerent temperatures much easier.
+
+
+
+                                                  Fourth Class • Part B2
+Unit 27 • Chapter 126 • Application of the Psychrometric Chart                                                      375
+
+
+Effect of Air Motion
+Air motion has a considerable eﬀect on comfort. An increased air flow increases the heat loss of the body by
+conduction, convection, and evaporation. This helps the body to keep comfortable when the room tempera-
+ture is higher than normal.
+A good example of cooling by increasing the air flow is the use of an electric fan. On the other hand, a higher
+than normal air flow over the body when the room temperature is normal will make a person uncomfort-
+able.
+An air flow of 15 - 25 feet per minute as used on the comfort chart is considered to be relatively still air, but
+air moving at 65 fpm would be considered a draft by most people. The chart in Figure 11 shows how the
+eﬀective temperature, and thus the feeling of comfort, drops when the air flow is increased above 20 fpm.
+Charts are also available us m/s.
+Figure 11         Effective Temperature Chart
+
+
+
+
+This chart is applicable under the following conditions:
+     • Customary indoor clothing is being worn.
+     • Activity is sedentary or light muscular work.
+     • The heating method is either steam, hot water, or warm air.
+Also, the temperatures apply to inhabitants of the United States; for Canada some modification may be
+necessary.
+The example given on the chart shows that air with a dry-bulb temperature of 24.4°C (76°F) and a wet-bulb
+temperature of 16.6°C (62°F) would give an eﬀective temperature of 21°C (70°F) when the air velocity is 20
+fpm.
+When, however, the air velocity increases to 100 fpm, the eﬀective temperature drops to 20.6°C (69°F). If
+a line is drawn from 16.6°C (62°F) wet-bulb temperature through the point indicating 21°C (70°F) ET on the
+100 fpm velocity line, we see that it will be necessary to raise the dry-bulb temperature to 25.6°C (78°F) to
+oﬀset the eﬀect of the increased air velocity.
+In air conditioned buildings, the air is usually moved through the ducts at fairly high velocities, often up to
+500 feet per minute. When this air is introduced into the rooms, it should be thoroughly mixed with the room
+air and its velocity reduced to a low level before it reaches the occupied area of the rooms, so that drafts are
+prevented.
+
+                                           Fourth Class • Part B2
+                                                Unit 27 • Chapter 126 • Application of the Psychrometric Chart
+376
+
+
+      CONCLUSION
+      From the above discussion, the student should be aware that maintaining a comfortable atmosphere that
+      pleases the majority of the occupants in a building is no easy matter. However, a good understanding of the
+      factors that aﬀect comfort and the variations that may be required will put the building operator in a better
+      position to deal with complaints. The following points should be considered.
+          1. Know the comfort chart and how it should be varied for the geographical location of the building.
+          2. Consider the variations between temperature desired by men and women or by diﬀerent age
+             groups.
+          3. Consider the physical activities of the occupants.
+          4. Remember the eﬀects of radiant heat. Rooms on the sunny side of the building with warm walls or
+             sun shining through the windows should be kept cooler. Rooms on the north side or exposed to the
+             wind should be kept warmer in winter. A full auditorium, meeting room, theatre, or crowded depart-
+             ment store should be kept at a lower temperature than a room that is sparsely occupied.
+          5. Keep the shock eﬀect in mind for summer air conditioning. Keep the eﬀective temperature higher
+             when most occupants only spend a short time in the building.
+      It is not possible to satisfy everyone. Tests show that 2% of the people will not be satisfied no matter how the
+      conditions are changed, and that satisfaction with the comfort conditions may vary from day to day depend-
+      ing on personal, physical, or psychological changes. Do not try to satisfy one person in a group occupying a
+      space by raising or lowering the temperature. By doing this everybody else may be upset; rather try to satisfy
+      this individual by finding a warmer or cooler spot in the room, or by adjusting an air register to supply more
+      or less air to this person.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 126 • Application of the Psychrometric Chart   377
+
+
+
+
+                                      Fourth Class • Part B2
+

@@ -1,0 +1,1161 @@
+Part B1                              CHAPTER 11
+
+                                      Boiler Water
+                                      Pretreatment
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+       1. Describe the design and explain the terms, purpose and operation for a
+          clarifier, using coagulation and flocculation.
+       2. Describe the design and explain the terms, purpose and operation of gravity
+          and pressure filters.
+       3. Describe the design and explain the terms, purpose and operation, including
+          chemical reactions for a cold lime softener.
+       4. Describe the design and explain the terms, purpose and operation of a hot
+          lime softener.
+       5. Explain the principles of ion exchange softening in general, identifying the
+          common anions and cations in untreated water.
+       6. Describe the design, components, and operation of a sodium zeolite softening
+          system including chemical reactions.
+       7. Describe the design, components, and operation of a hydrogen zeolite
+          softening system including chemical reactions.
+       8. Describe the design, components, and operation of a dealkalization system
+          including chemical reactions.
+       9. Describe the design, components, and operation of a demineralizer system,
+          including mixed bed and degasification.
+       10. Explain the principle and operation of a reverse osmosis system.
+       11. Describe the design, principle, and operation controls of a typical deaerator.
+
+
+                                                                           383
+                                                       Chapter 11 • Boiler Water Pretreatment   385
+
+
+
+
+ OBJECTIVE 1
+Describe the design and explain the terms, purpose and operation
+for a clarifier, using coagulation and flocculation.
+
+
+
+
+SUBSIDENCE
+
+
+Settling, also known as subsidence, may be accomplished by using a simple tank,
+which is filled with the turbid water and allowed to stand. After the sediment has
+settled, the clarified water is drawn off the top and the settled solids are then
+removed from the bottom. The tank is then ready for another cycle. This is the
+intermittent type of settling basin.
+
+Continuous methods of subsidence are more frequently used. This is
+accomplished by passing water through a basin or tank of such design that the
+velocity of the water is reduced to a point, to permit subsidence. Clarified water
+is drawn from the tanks overflow. Mechanically operated rakes or scrapers may
+continuously remove the settled solids from the bottom of the tank. They may
+also be removed, periodically, by flushing with high-pressure jets.
+
+Suspended solids of low specific gravity, or those of fine particle size, cannot be
+removed by subsidence within a reasonable period of time. Increase in basin size
+or retention period may not be feasible. In such cases, chemical coagulation is
+necessary to increase the size of the particles to allow them to settle. Coagulants
+are chemicals, which cause the fine particles to gather together into a larger mass,
+which will settle out much more readily.
+
+Flocculation is the further increase in size and volume of the precipitating
+particles and is done by gentle agitation of the water. This is accomplished by
+changing the direction of water flow, using baffles or some other mechanical
+means. Although chemicals are used in this process, it is still a mechanical
+process. The chemicals only aid in the settling of the small particles.
+
+The coagulant, when added to the water, will produce a spongy substance known
+as floc. The floc has a very large surface area, which traps the very fine
+suspended particles in the water, thus forming larger particles.
+
+The most commonly used coagulants are aluminum sulphate (alum) A12(SO4)3,
+aluminum hydroxide Al(OH)3 and sodium aluminate Na2A12O4.
+       386        B1 •Third Class • SI Units
+
+
+
+                           Coagulation will be most successfully carried out at moderate temperatures and
+                           with a pH, controlled between 5.5 and 8.0, to prevent dissolving the floc.
+
+                           A water clarifier, as shown in Fig. 1, is an arrangement to allow the coagulation
+                           and settling of suspended solids contained in water, to take place.
+
+                           The raw water enters at the top and the coagulant is also introduced at the top,
+                           through the chemical feed pipe. The water and coagulant are mixed together by
+                           mechanical driven agitators and travel down the central zone of the clarifier. By
+                           the time the water reaches the bottom of the mixing zone, the particles will have
+                           coagulated. The coagulated particles will form a sludge blanket in the bottom
+                           portion of the upflow zone and this will act as a filter for the upflowing water.
+                           The clarified water is drawn off through a submerged collector pipe at the top of
+                           the upflow zone. As the coagulant particles or sludge collect in the conical
+                           section at the bottom, they are removed by opening the desludging valve,
+                           periodically.
+
+FIGURE 1
+Water Clarifier
+                                                       Chapter 11 • Boiler Water Pretreatment      387
+
+
+
+
+OBJECTIVE 2
+Describe the design and explain the terms, purpose and operation
+of gravity and pressure filters.
+
+
+
+
+FILTERS
+
+
+A filter consists of a bed of porous material through which the water is passed,
+either by gravity or under pressure. The porous material will trap suspended
+matter in the water and the water will be clarified.
+
+The filter medium usually used is either sand or anthracite. When filtering water,
+which will be used for boiler feedwater, anthracite is preferred as the use of sand
+may result in the water picking up silica, which could deposit as scale, in the
+boiler. After a filter has been in service for a period of time, the filter bed will
+become plugged with the suspended matter that has been removed from the
+water. When this occurs the filter must be backwashed. Backwashing consists of
+reversing the direction of flow through the filter, thus freeing the trapped
+material from the bed and washing it to waste.
+
+
+GRAVITY FILTERS
+
+
+Fig. 2 illustrates a gravity filter, which uses a bed of sand supported on a bed of
+gravel.
+
+                                                                                        FIGURE 2
+                                                                                        Gravity Filter
+      388     B1 •Third Class • SI Units
+
+
+
+                       This unit features a rectangular reinforced concrete construction for the filter
+                       shell although, in some designs, the shell is of wood or steel and may be circular
+                       in shape. The bed of sand is usually 0.4 m to 0.8 m, in depth, and the gravel bed
+                       between, 0.3 and 0. 6 m. The water enters at the top and flows downward
+                       through the filter bed to the outlet at the bottom. When backwashing is
+                       necessary, the flow is reversed with the backwash water entering at the bottom
+                       and being discharged out the top, to waste.
+
+                       The filter, shown in Fig. 3, is designed to automatically backwash itself when the
+                       filter bed becomes sufficiently plugged with dirt.
+                       In this unit, the inlet water normally passes downward through the filter bed and
+                       up the outlet pipe. As impurities accumulate in the filter bed, the level of water
+                       in the backwash pipe rises until it finally flows over the loop, at the top. The
+                       backwash pipe then begins to siphon the water from the space above the bed.
+                       This causes the backwash storage water to flow from the storage space through a
+                       pipe to the underside of the bed. It then passes upward through the bed to
+                       waste, thus backwashing the bed.
+
+                       When the storage water level drops below the end of the siphon breaker pipe,
+                       the backwashing will stop and normal flow through the filter bed will resume,
+                       first filling the backwash storage space and then passing through the outlet to
+                       service. The filling of the backwash storage space provides a rinsing period
+                       before the filter returns to service.
+FIGURE 3
+Automatic
+Backwashing Gravity
+Filter
+                                                        Chapter 11 • Boiler Water Pretreatment      389
+
+
+
+PRESSURE FILTERS
+
+
+A pressure filter is illustrated in Fig. 4. The shell is made of steel and contains a
+bed of anthracite, which is supported on a strainer plate. The water, to be
+filtered, is pumped under pressure through the filter, entering at the top and
+passing down through the filter bed and through stainless steel strainers to the
+outlet at the bottom.
+
+Pressure gauges, not shown in the figure, are installed on the inlet and outlet
+lines and when the pressure difference between them reaches a certain value,
+usually from 35 to 55 kPa, it means that backwashing is required.
+
+During the backwashing period, a rotary surface washer may be used to loosen
+material from the surface of the bed. The water leaves the nozzles of the rotary
+washer at high velocity, which causes the washer arm to revolve.
+
+Frequently, filters are used in conjunction with settling tanks and coagulation.
+The sequence is to coagulate and settle the impuritirs in a settling tank and then
+pass the water through filters, for final clarification.
+                                                                                         FIGURE 4
+                                                                                         Pressure Filter
+
+
+
+
+If filters are used alone, then a coagulant is usually fed to the filter in order that
+the finer impurities are formed into larger particles that can be trapped by the
+filter bed.
+390   B1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 3
+                Describe the design and explain the terms, purpose and operation,
+                including chemical reactions for a cold lime softener.
+
+
+
+
+               INTRODUCTION
+
+
+               In the chemical methods of water treatment, chemicals are used in one way or
+               another to react with the dissolved solids of the water. This reaction will soften
+               the water by changing the dissolved solids to highly soluble dissolved solids,
+               which do not easily form scale. The dissolved solids can also be made insoluble
+               so that they come out of solution and separate from the water in the softener.
+
+
+               COLD LIME-SODA SOFTENING
+
+
+               In the cold process of lime-soda softening, the raw water at room temperature,
+               the softening chemicals (calcium hydroxide and sodium carbonate) and a
+               coagulant, are mixed together in a central mixing zone by means of motor driven
+               agitators. As the insoluble compounds, CaCO3 and Mg(OH)2, are produced by
+               the softening chemicals reacting with the scale forming materials, namely
+               Ca(HCO3)2, Mg(HCO3)2, CaSO4, MgSO4, CaC12, and MgC12, a sludge is formed,
+               which can be discharged from the bottom of the softener. The coagulant aids in
+               the formation of this sludge. A part of the sludge, however, is kept in suspension
+               by the action of the agitators and the flow of the water. This forms a sludge
+               blanket through which the water passes as it flows upwards on its way to the
+               outlet. The sludge blanket aids in the removal of any impurities not already
+               precipitated from the water.
+
+               Chemical Processes
+
+               Hydrated lime, Ca(OH)2 , produced from unslaked lime, (CaO), and water is
+               used to chemically precipitate the carbonate (temporary) hardness in water as
+               follows:
+
+               (1)     Ca(HCO3)2      +       Ca(OH)2        →       2CaCO3          +       2H2O
+                       Calcium                Calcium                Calcium
+                       Bicarbonate    +       Hydroxide      →       Carbonate       +       Water
+                                                      Chapter 11 • Boiler Water Pretreatment      391
+
+
+and
+
+(2)    Mg(HCO3)2       +       2Ca(OH)2        →      Mg(OH)2          +        2CaCO3         + H2O
+       Magnesium               Calcium                Magnesium                 Calcium
+       Bicarbonate     +       Hydroxide       →      Hydroxide        +        Carbonate + Water
+
+The hydrated lime also reacts to precipitate the sulphate and chloride
+(permanent) hardness, in accordance with the following:
+
+(3)    MgSO4       +       Ca(OH)2         →       Mg(OH)2       +     CaSO4
+       MagnesiumCalcium                            Magnesium           Calcium
+       Sulphate +      Hydroxide           →       Hydroxide +         Sulphate
+
+and
+
+
+(4)    MgC12       +       Ca(OH)2         →       Mg(OH)2       +     CaC12
+       MagnesiumCalcium                            Magnesium           Calcium
+       Chloride +      Hydroxide           →       Hydroxide +         Chloride
+
+The calcium sulphate and calcium chloride, resulting from these reactions
+together with that naturally present in the water, then reacts with the soda ash
+(sodium carbonate), as follows:
+
+(5)    CaSO4       +       Na2CO3          →       CaCO3         +     Na2SO4
+       Calcium             Sodium                  Calcium             Sodium
+       Sulphate    +       Carbonate       →       Carbonate     +     Sulphate
+
+and
+
+
+(6)    CaC12       +       Na2CO           →       CaCO3         +     2NaC1
+       Calcium             Sodium                  Calcium             Sodium
+       Chloride    +       Carbonate       →       Carbonate     +     Chloride
+
+It will be seen, from the above reactions, that conversions have been made from
+calcium and magnesium sulphates to calcium carbonate and magnesium
+hydroxide.
+
+These conversions are aimed first, at complete precipitation of all of the calcium
+and magnesium salts and secondly, in the event some salts do enter the boiler,
+they should be calcium carbonate rather than calcium sulphate, and magnesium
+hydroxide rather than magnesium sulphate.
+     392         B1 •Third Class • SI Units
+
+
+
+                          Boiler scales are generally made up of a mixture of substances, depending upon
+                          boiler conditions and varies considerably in hardness and texture. Chemical
+                          analysis has shown that the chief constituents of hard scales are calcium sulphate
+                          and calcium and magnesium silicates. On the other hand, soft sludges are
+                          composed mainly of calcium carbonate and magnesium hydroxide.
+
+                          Calcium sulphate, in particular, is the main scale forming constituent found in
+                          boiler water and when precipitated out of solution on a hot metal surface, forms
+                          a hard dense scale, which adheres tenaciously.
+
+FIGURE 5
+Cold Lime-Soda
+Softening
+                                                      Chapter 11 • Boiler Water Pretreatment   393
+
+
+
+
+OBJECTIVE 4
+Describe the design and explain the terms, purpose and operation
+of a hot lime softener. Describe the components of a complete
+system.
+
+
+
+
+HOT LIME-SODA SOFTENING
+
+
+In this type of softener, exhaust steam is used to heat the incoming water to
+temperatures above 100°C. Chemical reactions in the hot lime-soda unit are the
+same as for the cold process, except that they are almost instantaneous and
+produce softer water. The hot process lime-soda softener can be used to
+combine, in one complete unit, the functions of softening by reducing hardness
+to 10 - 30 ppm, silica removal, deaeration and filtration. The hot process is most
+suitable for the softening of high hardness supplies.
+
+Fig. 6 shows the arrangement of a hot process softener used in conjunction with
+pressure filters, which are usually necessary to filter out any carryover of sludge
+particles from the softener. The process is continuous and carried out in a single
+tank. A chemical tank and pump, with an arrangement for proportioning the
+chemical to the raw water flow, a sludge recirculating pump and a filter backwash
+pump, complete the essential equipment.
+
+Raw water enters the top through a series of sprays, the amount being controlled
+by the level in the softener. Chemicals enter at the same point and are
+thoroughly mixed by the sprays. Entering steam heats and deaerates the
+incoming water. The steam pressure, maintained inside the tank, governs the
+temperature of the process. Chemical reactions, which form calcium carbonate
+and magnesium hydroxide, occur almost instantaneously.
+
+These compounds come out of solution and form sludge. About a one-hour
+retention time is normal, the water flowing downward and under the weir where
+the sludge is precipitated to the cone chamber below. From the inverted weir, an
+uptake carries softened water to the outlet and then to the pressure filters.
+Periodically, some of the sludge is discharged to waste, while some is continually
+recirculated which helps to reduce the amount of chemicals needed in the
+treatment. The filters are arranged to be backwashed with water from the
+softener and this water is returned to the softener, after backwashing.
+     394        B1 •Third Class • SI Units
+
+
+
+FIGURE 6
+Hot Lime-Soda
+Softener
+
+
+
+
+                         Control of lime-soda softening is somewhat more difficult than the control of
+                         ion exchange softening and frequent testing and control adjustments are
+                         generally required.
+                                                       Chapter 11 • Boiler Water Pretreatment   395
+
+
+
+
+ OBJECTIVE 5
+Explain the principles of ion exchange softening in general,
+identifying the common anions and cations in untreated water.
+
+
+
+
+ANIONS AND CATIONS IN WATER
+
+
+Natural, untreated water contains dissolved mineral salts. These minerals exist in
+the water as compounds of negatively and positively charged particles, called
+ions. The negative ions are termed anions, some common examples being
+sulphates (SO42-), nitrates (NO3-) and bicarbonates (HCO3-). The positive ions are
+termed cations and common examples of these are calcium (Ca2+), magnesium
+(Mg2+) and sodium (Na+).
+
+Mineral compounds are formed in the water when certain anions and cations
+unite, chemically. The above ions unite to form the following compounds:
+
+       CaSO4     -        Calcium sulphate
+       Ca(NO3)2  -        Calcium nitrate
+       CaH(CO3)2 -        Calcium bicarbonate
+       MgSO4     -        Magnesium sulphate
+       Mg(NO3)2 -         Magnesium nitrate
+       Mg(HCO3)2 -        Magnesium bicarbonate
+       Na2SO4    -        Sodium sulphate
+       NaNO3     -        Sodium nitrate
+       NaHCO3    -        Sodium bicarbonate
+
+The presence of these compounds in industrial water is considered harmful,
+particularly where boilers are involved, because the anions contribute to deposits
+of scale and sludge. The cations contribute to acidity/alkalinity (pH), corrosion
+and other problems. Effective water treatment often involves the removal of
+harmful anions and cations from the water before they enter the boilers or other
+critical process equipment.
+
+For example, if water contains the scale forming salt calcium sulphate CaSO4,
+then it will be in the form of calcium (Ca2+) cations and sulphate (SO4-) anions. If
+the (Ca2+) cations could be exchanged for sodium (Na+) cations, then the salt
+would now be sodium sulphate (Na2SO4) and, as this salt is extremely soluble, it
+would not produce scale in a boiler. The same would hold true if the cations of
+the other scale producing salts could be exchanged for sodium cations. If, the
+water also contains the scale forming salt magnesium bicarbonate Mg(HCO3)2,
+396   B1 •Third Class • SI Units
+
+
+
+               then this salt will be in the form of magnesium (Mg2+) cations and bicarbonate
+               (HCO3-) anions. If the Mg2+ cations are exchanged for Na+ cations, then the salt
+               will now be sodium bicarbonate (NaHCO3) and, as this salt is extremely soluble,
+               as are most of the sodium compounds, it will not produce scale in a boiler.
+                                                       Chapter 11 • Boiler Water Pretreatment   397
+
+
+
+
+OBJECTIVE 6
+Describe the design, components, and operation of a sodium zeolite
+softening system including chemical reactions.
+
+
+
+
+SODIUM ZEOLITE SOFTENING (SODIUM CATION EXCHANGE)
+
+
+The sodium zeolite softener uses the principle of ion exchange to convert scale-
+forming salts, in the water, into non-scale forming salts. The softener contains a
+granular material called zeolite, which has the ability, when water is passed
+through it, to remove the calcium and magnesium cations from the water and to
+replace them with sodium cations. The Ca2+ and Mg2+ cations are held by the
+zeolite material, which has given up Na+ cations in exchange for them.
+
+When the zeolite material has given up all its Na+ cations in exchange for the
+Ca2+ and Mg2+ cations, it has to be regenerated before it can resume the
+softening process. The regeneration is done by removing the zeolite softener
+from service and filling it with a solution of brine (sodium chloride, NaCl). The
+zeolite then absorbs the Na+ cations from the brine and discards the Ca2+ and
+Mg2+ cations to the brine. The brine, now containing the Ca2+ and Mg2+ cations,
+is then flushed to sewer and the zeolite bed is rinsed with water. The softener is
+then returned to service until regeneration is again necessary.
+
+The zeolite may be made up of any one of several materials. Examples of zeolites
+are natural greensand, synthetic gel, sulphonated coal and styrene resin. It is
+usually given the chemical formula, Na2Z.
+
+The sketch, in Fig. 7, shows the arrangement of the zeolite softener together with
+a regenerant or brine tank. The zeolite or exchange material is supported on a
+bed of gravel or anthracite and is contained in a steel pressure tank. The raw
+water, after passing through a meter, flows into the top of the softener tank and
+travels downward through the bed of zeolite and leaves the softener at the
+bottom.
+
+When the zeolite becomes exhausted, the softener is taken out of service and
+backwashed by the manipulating of valves. Raw water enters at the bottom,
+flows upward through the bed to the wash water collector and then to waste.
+The backwashing serves to separate and clean the bed. When this is completed,
+the zeolite is regenerated by passing a salt solution, or brine, through it. This is
+accomplished by admitting raw water to an ejector or eductor. The water,
+flowing through the eductor, produces a vacuum, which draws the brine up from
+      398        B1 •Third Class • SI Units
+
+
+
+                          the regenerant tank. The brine is then forced into the softener just above the
+                          surface of the bed. This is called the injection cycle of the regeneration. During
+                          the exchange cycle, the brine flows down through the bed and the sodium is
+                          exchanged for the calcium and magnesium ions. These ions leave the softener,
+                          as calcium chloride and magnesium chloride, and are then discharged to waste.
+FIGURE 7
+Sodium Zeolite
+Softener
+
+
+
+
+                          After the exchange cycle, the softener is rinsed by admitting raw water to the top
+                          of the softener. This water passes down through the bed, rinsing it free of brine
+                          and flowing through the drain, to waste. This rinse cycle is performed at a high
+                          flow rate so that the bed is re-compacted. After the bed has been completely
+                          rinsed of brine, the softener is returned to service, once more.
+
+                          Fig. 8 shows, in more detail, the piping connections for a zeolite softener.
+                          Rather than using several valves to change flow directions during backwash, rinse
+                          and regeneration, this type has a master valve that connects together the
+                          necessary piping for the various operations, when the valve lever is moved to the
+                          desired position.
+                                                       Chapter 11 • Boiler Water Pretreatment      399
+
+
+
+                                                                                        FIGURE 8
+                                                                                        Zeolite Softener Details
+
+
+
+
+The reaction, in sodium zeolite softening, is as follows:
+
+        Ca++            +       Na2Z            →       CaZ             +        2Na+
+        Calcium                 Sodium                  Calcium                  Sodium
+        Ion             +       Zeolite         →       Zeolite         +        Ion
+
+Regeneration is accomplished by washing with a strong salt solution (sodium
+chloride). The high concentration of the sodium ion in the salt solution reverses
+the reaction, as follows:
+
+        CaZ             +       2NaC1           →       Na2Z            +        CaC12
+        Calcium                 Sodium                  Sodium                   Calcium
+        Zeolite         +       Chloride        →       Zeolite         +        Chloride
+
+The Mg2+ cation can replace the Ca2+ cation, in the above reactions.
+400   B1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 7
+                Describe the design, components, and operation of a hydrogen
+                zeolite softening system including chemical reactions.
+
+
+
+
+               HYDROGEN ZEOLITE SOFTENING (HYDROGEN
+               CATION EXCHANGE)
+
+
+               In the sodium cation exchange softener, explained in the previous section, the
+               salts of calcium and magnesium were replaced with salts of sodium. While this
+               method does get rid of the scale forming calcium and magnesium, it does not
+               reduce the total amount of salts dissolved in the water as the sodium salts take
+               the place of the calcium and magnesium salts. One of these sodium salts,
+               sodium bicarbonate, will decompose in the boiler into sodium carbonate, sodium
+               hydroxide and carbon dioxide. The sodium hydroxide may cause embrittlement
+               of the boiler metal. The carbon dioxide will be carried over with the steam and
+               form carbonic acid in the return lines, which results in corrosion. Sodium
+               bicarbonate will also tend to cause the water in the boiler to foam.
+
+               A hydrogen zeolite softener is used to remove the scale forming salts, without
+               the formation of sodium bicarbonate. The material used in the hydrogen zeolite
+               softener may be lignite, sulphonated coal, coke, or synthetic resin. Hydrogen
+               zeolite has the ability to remove calcium, magnesium and sodium cations from
+               the mineral salts and replace them with hydrogen ions. As a result, the mineral
+               salts are converted to acids. These acids are subsequently neutralized by the use
+               of an alkali or base such as caustic soda (NaOH). In some cases, the acid
+               containing effluent water, from the hydrogen zeolite softener, is mixed with the
+               water from a sodium zeolite softener. This will also result in the neutralization
+               of the acids.
+
+               The chemical reactions are as follows:
+
+                     CaSO4          +       H2Z            →       H2SO4            +     CaZ
+                     Calcium                Hydrogen               Sulphuric              Calcium
+                     Sulphate       +       Zeolite        →       Acid             +     Zeolite
+
+                     Na2CL2         +       H2Z            →       2HCL             +     Na2Z
+                     Sodium                 Hydrogen               Hydrochloric           Sodium
+                     Chloride       +       Zeolite        →       Acid             +     Zeolite
+                                                     Chapter 11 • Boiler Water Pretreatment   401
+
+
+
+       Ca2HCO3         +       H2Z            →      2H2CO3              +          CaZ
+       Calcium                 Hydrogen              Carbonic                       Calcium
+       Carbonate       +       Zeolite        →      Acid                +          Zeolite
+
+       Mg2NO3          +       H2Z            →      2HNO3          +        MgZ
+       Magnesium               Hydrogen       →      Nitric                  Magnesium
+       Nitrate         +       Zeolite               Acid           +        Zeolite
+
+When the resin becomes exhausted of hydrogen ions, it is regenerated. Sulphuric
+acid is passed through the resin, where it exchanges its hydrogen ions (H) with
+the Ca, Mg and Na ions, in the resin. The sulphates formed, in the reactions, are
+rinsed to sewer. The following reactions represent this regeneration.
+
+       CaZ             +       H2SO4          →      H2Z            +        CaSO4
+       MgZ             +       H2SO4          →      H2Z            +        MgSO4
+       NaZ             +       H2SO4          →      H2Z            +        NaSO4
+
+       Calcium,                                                              Calcium,
+       Magnesium,      +       Sulphuric      →      Hydrogen       +        Magnesium,
+       Sodium                  Acid                  Zeolite                 Sodium
+       Zeolites                                                              Sulphates
+
+Fig. 9 shows a hydrogen zeolite softener used in tandem with a sodium zeolite
+softener. Before entering the degasifier, the effluent from the hydrogen zeolite
+unit is mixed with the effluent from a sodium zeolite unit in order to neutralize
+the sulphuric and hydrochloric acids, resulting from the hydrogen ion exchange.
+Also, if silicic acid is present it will also be neutralized.
+
+The effluent or discharge, from a hydrogen zeolite softener, contains various
+acids that would be corrosive to the metal in the piping and the boiler.
+Therefore, these acids must be either neutralized or removed from the effluent.
+In the case of carbonic acid (H2CO3), it quickly breaks down into water and
+carbon dioxide, as illustrated in the following equation.
+
+       Carbonic acid       →       Water      +     Carbon Dioxide
+
+       H2CO3               →       H2O        +     CO2
+
+The CO2 can be removed by passing the water through a degasifier tower in
+which the water flows down over trays and is scrubbed by upward flowing air,
+from a blower.
+     402     B1 •Third Class • SI Units
+
+
+
+FIGURE 9
+Hydrogen and Sodium
+Zeolite Softeners
+                                                        Chapter 11 • Boiler Water Pretreatment   403
+
+
+
+
+OBJECTIVE 8
+Describe the design, components, and operation of a dealkalization
+system including chemical reactions.
+
+
+
+
+DEALKALIZATION SYSTEM
+
+Boilers, or process operating conditions, require the removal of hardness and the
+reduction of alkalinity. Zeolite softening does not reduce this alkalinity.
+Dealkalization processes reduce alkalinity, principally carbonate and bicarbonate
+anions. A type of dealkalization unit, featuring a hydrogen zeolite unit containing
+weak acid cation resin, is shown in Fig. 10. A weak acid cation dealkalizer
+removes the carbonate and bicarbonate ions, associated with alkalinity, and the
+calcium and magnesium ions, associated with hardness.
+This system consists of the following:
+
+        •   A pressure tank partially filled with weak acid cation exchange resin
+        •   A concentrated acid measuring tank
+        •   A separate system for the dilution of the acid to provide the
+            hydrogen ions for regenerating the resin
+        •   A degasifier to remove the carbon dioxide generated by the ion
+            exchange process
+        •   An alkaline neutralizer system, containing an alkali, such as sodium
+            hydroxide (NaOH), neutralizes the acid effluent from the hydrogen
+            zeolite unit
+The weak acid cation dealkalizer uses cation exchange resin that is regenerated
+with either hydrochloric or sulphuric acid, leaving hydrogen ions on the
+exchange sites. When water containing alkaline anions and hardness cations
+passes through the resin, the resin's exchange sites take on the alkaline and
+hardness ions and give up their hydrogen ions. Hardness fouling is not of a
+concern because of the resin's ability to remove hardness ions, as well as alkaline
+ions.
+The regeneration process, and the associated chemical reactions of a weak acid
+cation dealkalizer, is similar to a hydrogen zeolite softener. First, a flow of water
+enters the bottom of the unit and out the top, which loosens the resin and
+flushes sediment from it. This is known as the backwash cycle. Then,
+concentrated acid is drawn from a storage tank and diluted to the proper
+concentration. As the acid passes through the resin bed, its hydrogen ions
+reoccupy the exchange sites. A slow rinse step follows to flush spent acid and
+ions from the resin, and a final fast rinse purges all remaining acid from the tank.
+      404        B1 •Third Class • SI Units
+
+
+
+                          The water coming out of the weak acid cation dealkalizer contains the residual
+                          (non-exchanged) hardness ions and carbon dioxide. This carbon dioxide, due to
+                          its potential to cause corrosion problems on the piping systems and downstream
+                          equipment, is piped to the degasifier. Here, the water is cascaded over a packed
+                          bed of plastic saddles, causing it to break up into tiny droplets. Air, supplied by
+                          the blower, is forced opposite to the water flow, causing gas to escape.
+FIGURE 10
+Hydrogen Zeolite with
+Alkaline Neutralizer
+
+
+
+
+                          The neutralization of the acid effluent by the sodium hydroxide is shown in
+                          equation form as follows:
+
+            1.       Sulphuric Acid           +    Sodium Hydroxide →            Sodium Sulphate +         Water
+
+                              H2SO4           +    2NaOH                 →       Na2SO4              +     2H2O
+
+            2.       Hydrochloric Acid        +    Sodium Hydroxide →            Sodium Chloride +         Water
+
+                              HC1             +    NaOH                  →       NaC1                +     H2O
+
+            3.       Silicic Acid             +    Sodium Hydroxide →            Sodium Silicate     +     Water
+
+                              H2SiO3          +    2NaOH                 →       Na2SiO3             +     2H2O
+
+                          The sodium sulphate and sodium chloride contained in the neutralized water are
+                          very soluble and do not tend to produce scale in the boiler. The sodium silicate,
+                          however, will produce extremely hard scale in the boiler and must be removed by
+                          some other method.
+                                                     Chapter 11 • Boiler Water Pretreatment   405
+
+
+
+
+ OBJECTIVE 9
+Describe the design, components, and operation of a demineralizer
+system, including mixed bed and degasification
+
+
+
+
+DEMINERALIZATION SYSTEMS
+
+In water treatment, demineralization refers to the removal of all mineral salts,
+using ion exchangers. A demineralization system is an arrangement of cation and
+anion exchange beds, usually in series, through which untreated water passes.
+Upon leaving the system, the water has had all cations replaced with hydrogen
+ions (H+) and all anions replaced with hydroxyl (OH-) ions. The result is water
+that is virtually free of dissolved minerals.
+
+There are many demineralization arrangements in use. Normally composed of
+multiple exchangers, they are designed according to:
+
+       •       The properties of the raw water
+       •       The desired properties of the treated water
+       •       Equipment costs
+       •       Regeneration costs
+       •       Ease of operation and control
+
+Fig.11 illustrates nine different demineralization arrangements. Descriptions of
+their application, raw water characteristics for which the arrangement is suited,
+the expected conductance of the effluent (treated) water, and their advantages
+and disadvantages, are also shown.
+
+Note: The conductance of water is directly related to the amount of dissolved
+      solids it contains. The lower the conductance, the less dissolved solids
+      contained in the water.
+      406     B1 •Third Class • SI Units
+
+
+
+FIGURE 11
+Demineralizer Systems
+
+
+
+
+                        As shown in Fig. 11, all demineralization systems consist of a minimum of one
+                        cation exchange process and one anion exchange process. Combinations of
+                        units are used to achieve the best results. In all the arrangements, anion
+                        exchangers follow cation exchangers. In larger systems, it is also common to
+                        have more than one of each type of exchanger. For example, Fig. 12 shows a
+                        simple flow diagram for a high capacity demineralization system that includes
+                        seven cation exchangers, six anion exchangers and five mixed-bed exchangers.
+                        Such an arrangement allows individual exchangers to be removed from service
+                        for regeneration, without interrupting system production.
+                                                    Chapter 11 • Boiler Water Pretreatment    407
+
+
+
+                                                                                     FIGURE 12
+                                                                                     Large Demineralization
+                                                                                     Plant
+
+
+
+
+Some systems include both weak and strong cation exchangers, which require
+more equipment, but have lower chemical costs than a single strong cation unit.
+The reason for this is that a weak cation exchanger has a higher regeneration
+efficiency and requires a lower concentration of acid regenerant. If it precedes
+the strong acid cation exchanger, it will remove most of the calcium and
+magnesium ions from the water and only the few that are left must be removed
+in the strong cation exchanger. Therefore, the strong cation exchanger requires
+less frequent regenerations, with a corresponding saving in chemical costs.
+
+This also explains the use of weak anion and strong anion exchangers, in the
+same system. Strong anion exchangers are required for silica removal, but are
+expensive to regenerate. Weak anion units remove most other anions and are
+cheaper to regenerate. Preceding the strong anion exchanger, with a weak anion
+exchanger, results in less frequent regeneration of the strong anion unit and a
+saving in chemical costs.
+
+
+DEGASIFICATION UNITS
+
+Some of the reactions in the cation exchangers produce carbonic acid. Strong
+anion exchangers will remove carbonic acid downstream of the cation units, but
+weak anion exchangers will not. If allowed to remain in the water, carbonic acid
+will break down into carbon dioxide, which causes corrosion. At reduced
+pressure, carbonic acid will be released as carbon dioxide.
+      408     B1 •Third Class • SI Units
+
+
+
+                       This principle allows for the carbon dioxide removal downstream of a cation
+                       exchanger. Refer to Fig. 12 for the location of decarbonators, or degasifiers, in a
+                       large system. Fig. 13 shows a simple degasifier, located between two exchangers.
+                       Air is blown up through the degasifier to carry released carbon dioxide to the
+                       atmosphere. The water falls into a clearwell and is then pumped to the following
+                       exchanger.
+
+FIGURE 13
+Demineralizer System
+with Degasifier
+
+
+
+
+                       Regeneration Of Demineralization Exchangers
+
+                       Each ion exchanger, in a demineralization system, must be regenerated when its
+                       resin becomes exhausted. The particular arrangement of any given installation
+                       and the established operating guidelines will determine the specific procedures
+                       and parameters that govern regenerations. The following discussion is in general
+                       terms only, to provide a broad understanding of exchanger regeneration.
+
+                       The sequence of regeneration includes the following major steps. Some common
+                       considerations for each step are included.
+
+                       Remove From Service
+
+                       In some cases, an exchanger is removed from service and regeneration is
+                       initiated, on a flow throughput basis. This is, after a preset flow, the unit is
+                       automatically regenerated, even though the resin is not fully exhausted. More
+                       often, however, regeneration is initiated after an indication of “breakthrough”
+                       occurs. Breakthrough simply means that the resin is nearing exhaustion and
+                       undesirable ions are carrying through the exchanger.
+                                                      Chapter 11 • Boiler Water Pretreatment   409
+
+
+Testing for breakthrough may be checked, continuously by automatic test
+equipment or manually by the operator. Indications of breakthrough, at the
+exchanger outlet, vary with the type of exchanger. For example, weak acid
+cations will show an increase in alkalinity and pH as the produced acid residuals
+drop. An alkalinity of 40 ppm and/or a pH of 5.5 (or similar maximums) may be
+the targets at which the unit is removed from service. Strong acid cations will
+show a sharp drop in free mineral acidity and/or a rise in hardness. Strong anion
+exchangers will show a sharp rise in conductivity and/or silica.
+
+Backwash
+Water, at a controlled rate and time, flows backward through the resin bed and
+discharges to sewer. Its purpose is to loosen and fluff the settled resin and to
+clean out any deposits. This prepares the resin for the regenerant. Backwash
+flow rate must be kept within reason, to avoid loss of resin from the exchanger.
+
+Regeneration
+Regenerant solution enters the unit to regenerate the resin. The regenerant must
+be carefully controlled for concentration, flow rate and quantity. Introducing
+dilution water into the regenerant flow before it enters the exchanger normally
+controls concentration.
+
+Demineralization units are        typically   regenerated   with   the    following
+concentrations of solutions:
+
+       •   Weak acid cations use a solution of less than 0.5% sulphuric acid
+           solution
+       •   Strong acid cations are regenerated with a <2% to 8% sulphuric acid
+           solution
+       •   Weak base anion units use a solution of less than 1% caustic soda
+       •   Strong base anion exchangers are regenerated with solutions of about
+           4% caustic soda
+
+The importance of maintaining the correct concentration and flow rate, during
+regeneration, cannot be underestimated. Damage and fouling of the resin can
+result from excessive regenerant. For example, excessive sulphuric acid can
+cause a cation resin to be irreversibly fouled with calcium sulphate.
+
+Rinsing
+Following regeneration, water is passed through the resin bed, usually in two
+stages. The first stage is a slow rinse in which a small flow gradually pushes all
+regenerant down through the bed, thus making use of all regenerant. This is
+followed by a fast rinse, in which a high flow of water displaces all regenerant
+and undesirable ions from the bed, to the sewer. The fast rinse is continued
+until, by testing, the water is proved suitable for the exchanger to be returned to
+service. Testing may include pH, alkalinity, and hardness.
+      410       B1 •Third Class • SI Units
+
+
+
+
+                         MIXED BED DEMINERALIZERS
+
+
+                         The use of a mixed bed demineralizer produces the highest quality of treated
+                         water. If the mixed bed unit is solely used, the equipment cost is low but
+                         regeneration chemical costs are high. Mixed bed demineralizers are often used
+                         downstream of all other exchangers, as a final treatment or “polisher”, for the
+                         treated water.
+
+                         The exchanger bed is a mixture of strong acid cation and strong base anion
+                         resins. As the water flows down through the bed, there is an exchange of both
+                         cations and anions. When exhausted, the two resin types must be regenerated
+                         separately.
+
+                         Fig. 14 shows a mixed bed demineralizer. It has a lower sight glass window to
+                         allow observation of the line of separation between the two resins, and an
+                         interface regenerant collector. Anion regenerant enters above the resin and
+                         leaves through the collector, while cation regenerant enters below the bed and
+                         leaves through the same collector. During normal operation, the anion and
+                         cation materials are mixed together. Fig. 14 shows the anion and cation resins
+                         reclassified and ready for regeneration.
+
+
+FIGURE 14
+Mixed Bed
+Demineralizer
+                                                      Chapter 11 • Boiler Water Pretreatment    411
+
+
+
+Regeneration of Mixed-Bed Demineralizer
+Referring to Fig. 15, the regeneration of a mixed-bed demineralizer is somewhat
+complex. Before regeneration begins, the mixed bed must be backwashed. The
+difference in the sizes of the anion and cation resin beads allows them to
+separate naturally into distinct layers, during backwash. The lower sight glass
+window allows for a check to ensure that there is a clear line of separation,
+between the layers.
+Following backwash, the cation resin is regenerated with acid, using reverse flow
+from below the bed. The regenerant rises through the cation resin and exits to
+drain, through the interface collector. The anion resin is then regenerated with
+caustic, which flows downward through the anion and out the interface collector,
+to drain. These regeneration steps may be done simultaneously or separately,
+depending on the particular unit. The resin is then rinsed briefly and drained.
+Air is injected from below the bed to remix the resins and this is followed by a
+final rinse to remove lingering regenerant and undesirable ions.
+                                                                                       FIGURE 15
+                                                                                       Mixed Bed
+                                                                                       Regeneration
+
+
+
+
+The regeneration time for a mixed bed demineralizer is approximately two to
+three hours. For this reason, some mixed bed demineralizer systems are
+designed for external regenerations. The resins are sluiced from the exchangers
+and sent to regeneration facilities. One advantage of this method is that
+regenerated standby resin can replace the spent resin immediately and the
+exchanger will be out of service for only a short time. External regeneration also
+reduces the chances of contaminating the treated water with acid or caustic soda.
+412   B1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 10
+                Explain the principle and operation of a reverse osmosis system.
+
+
+
+
+               INTRODUCTION
+
+
+               When a semi-permeable membrane separates two solutions, with different
+               concentrations of dissolved solids, the solute (water) from the dilute solution will
+               diffuse through the membrane into the concentrated solution. This is known as
+               osmosis. This process is reversible with the application of high pressure on the
+               concentrated solution and is known as reverse osmosis.
+
+               Water, with a high concentration of suspended solids, is pressurized and forced
+               through a number of membrane modules connected in parallel. The impurities
+               are left behind and the water on the low pressure side will have a high purity.
+               Fig. 16 shows a module having a tubular membrane wound onto a support spool
+               in a multiple layer helical coil.
+
+               The raw water is forced under pressure through the helical coil; the water
+               diffuses through the membrane and is collected at the bottom of the module.
+               The dissolved solids and other impurities leave the end of the coil, as a
+               concentrate.
+                                                    Chapter 11 • Boiler Water Pretreatment   413
+
+
+
+                                                                                     FIGURE 16
+                                                                                     Membrane Module
+
+
+
+
+Fig. 17 shows a typical reverse osmosis system. The raw water may be pretreated
+by filtration or settling and is then pumped through the membrane modules or
+permeators, at high pressure. Pressures, greater than 1000 kPa, are required to
+over come the high osmotic pressures and are dependant on the type of the
+membrane used.
+
+Reverse osmosis can achieve a 99% removal of dissolved salts, in water. Over
+time, suspended solids, scale, and micro organisms may build up and reduce the
+water output or will increase the salt content from the membrane. When this
+fouling occurs, the membrane may be removed from service and cleaned with
+commercially available cleaners suitable for the membrane material and the type
+of fouling.
+       414       B1 •Third Class • SI Units
+
+
+
+FIGURE 17
+Reverse Osmosis
+System
+(Courtesy of Permutit
+Sybron Corporation)
+                                                      Chapter 11 • Boiler Water Pretreatment   415
+
+
+
+
+ OBJECTIVE 11
+Describe the design, principle, and operation controls of a typical
+deaerator.
+
+
+
+
+SECTIONS OF A DEAERATOR
+
+
+A deaerator is usually made up of the following:
+
+       •   A section where the water is heated to saturation temperature
+
+       •   A section where the released gases are scrubbed from the water
+
+       •   A section for storage of the deaerated water
+
+       •   A section for condensing any steam that is being carried to the vent
+           with the released gases
+
+
+DEAERATOR TYPES
+
+
+Deaerators are generally classified into three types, according to the methods by
+which they accomplish the deaeration principles.
+
+       1. Spray type
+
+       2. Tray type
+
+       3. Bubbler type
+
+Spray Type Deaerators
+
+Fig. 18 shows a cutaway view of a spray type deaerator. In this type of deaerator,
+the entering water passes through spray nozzles, which divide it into a fine state.
+In the heater compartment, the water is heated through contact with steam. It
+then passes to the scrubber compartment, where it is scrubbed by entering
+steam, and the released gases are removed.
+       416      B1 •Third Class • SI Units
+
+
+
+                         From the scrubber, the deaerated water flows to the storage section. The steam
+                         flows to the heater compartment where it heats the incoming water spray and
+                         most of the steam, condenses. The released gases flow to the vent condensing
+                         section. Here, most of the steam present is condensed and the gases pass out the
+                         vent, to atmosphere.
+FIGURE 18
+Spray Type Deaerator
+
+
+
+
+                         Some manufacturers use sprayers that combine a valve with a nozzle. Fig. 19
+                         shows a stainless steel, spring-loaded valve that will open further for greater flow.
+                         The shape of the valve disc maintains even distribution of water spray through a
+                         wide range of flow variation.
+
+FIGURE 19
+Spray Valve
+(Ecodyne Limited)
+                                                     Chapter 11 • Boiler Water Pretreatment   417
+
+
+
+Tray Type Deaerators
+In a tray type deaerator, the overall process is similar to the spray type.
+However, instead of passing through spray nozzles, the water flow is broken up
+by trickling down over a series of trays. The entering steam scrubs the water in
+the lower trays and heats the water in the upper tray section. The released gases
+and remaining steam pass to the internal vent condenser, where most of the
+steam is condensed and the gases are vented to atmosphere.
+Some deaerators combine the spray and tray principles, with water first being
+sprayed into the upper heating section of the deaerator, then trickling over a
+series of steam-swept trays. A combination deaerator is shown in Fig. 20.
+
+                                                                                      FIGURE 20
+                                                                                      Combination Spray and
+                                                                                      Tray Deaerator
+
+
+
+
+In this combination, the released gases and remaining steam pass through the
+incoming water spray on their way to the vent opening. This causes the
+condensing of most of the steam that is being carried with the gases. This
+section of the deaerator is called the internal vent condenser. When the vent
+condenser is mounted outside the deaerator vessel, it is called an external vent
+condenser.
+Bubbling Deaerators
+In a bubbling deaerator, as shown in Fig. 21, steam is forced up through
+perforated panels as the water flows along the top surface of the panel. The
+steam bubbles up through the water, causing agitation and intimate contact
+between the steam and water, thus effecting deaeration. There may be several
+trays in a stack, and the steam rises up through each of the trays, as the water
+descends.
+      418     B1 •Third Class • SI Units
+
+
+
+FIGURE 21
+Bubbling Deaerator
+
+
+
+
+                       Regulation Of Deaerator Level And Flow
+
+                       For all types of deaerators, float-controlled inlet and overflow valves regulate the
+                       water level in the storage section. During normal operation, the level is
+                       maintained by adding water, as the demand requires. In periods of low flow,
+                       steam may condense and the level will creep up. In this case, an overflow valve
+                       will open to prevent the water from rising above the level where proper
+                       deaeration can occur. The illustration, in Fig. 18, indicates some of the normal
+                       fittings found on deaerators, such as safety valves, pressure gauges,
+                       thermometers, float controls for high and low levels, level alarms, and access
+                       openings.
+
+                       Deaerators are usually elevated several metres above the inlet to the boiler feed
+                       pumps. This is to create sufficient pressure at the pump inlet to prevent
+                       cavitation and subsequent damage to the pump housing and impeller.
+
+                       Ensuring the Effectiveness of Deaeration
+
+                       To reduce corrosion caused by oxygen, it is desirable to keep the level of
+                       dissolved oxygen in the water, at about 5-7 ppb (parts per billion). Using
+                       chemical test methods, operators are able to determine the amount of oxygen
+                       present in the water leaving he effectiveness of the deaerator operation and may
+                       lead to adjustments in operating pressures, steam flows, and so on.
+
+                       Sometimes, an oxygen scavenger chemical is added to the deaerator reservoir
+                       section by a chemical feed pump. The oxygen scavenger mixes with the
+                       deaerated water and reacts with any traces of oxygen that it encounters in the
+                       water. Chemical testing of the unreacted scavenger material will determine how
+                       much protection is available in the event of any oxygen not being scrubbed out
+                       in the deaerating process. The unreacted oxygen scavenger is carried into the
+                       boiler where it continues its action. If the residual of this chemical in the boiler
+                       water is observed to be too low, then the dosage is increased to bring the residual
+                       up to a level that will afford adequate protection.
+

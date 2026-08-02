@@ -1,0 +1,1186 @@
+Part B1                             CHAPTER 8
+
+    Boiler Control Systems
+
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Describe on-off and single element control of boiler feedwater.
+
+       2. Explain swell and shrinkage in a boiler. Describe the components and
+          operation of a two-element feedwater control system, explaining the
+          interaction of the controllers.
+
+       3. Describe the components and operation of a three-element feedwater control
+          system.
+
+       4. Describe the components and operation of a direct combustion control
+          system.
+
+       5. Describe the components and operation of a ‘steam flow – airflow’ combustion
+          control system.
+
+       6. Describe the components and operation of a ‘fuel flow – airflow’ combustion
+          control system.
+
+       7. Describe the components and operation of an ‘airflow – fuel flow’ combustion
+          control system.
+
+       8. Describe the components and operation of a multi-element combustion control
+          system.
+
+       9. Describe steam temperature control methods and equipment, including
+          attemperation (desuperheating), gas recirculation, gas bypass, and tilting
+          burners.
+
+       10. Describe the automatic, programmed start-up sequence for a gas-fired boiler.
+
+                                                                            275
+                                                       Chapter 8 • Boiler Control Systems        277
+
+
+
+
+ OBJECTIVE 1
+Describe on-off and single element control of boiler feedwater.
+
+
+
+
+ON-OFF BOILER FEEDWATER CONTROL
+
+
+In this type of control, water is supplied intermittently to the boiler, either by
+fully opening or fully closing a valve in the feedwater line, or by starting and
+stopping the feedwater pump.
+                                                                                      FIGURE 1
+                                                                                      Water Level Switch
+
+
+
+
+Fig. 1 illustrates an assembly with 2 switches. The two-wire switch is used to
+energize the boiler feedwater pump, and the three-wire switch is used for cutting
+off the fuel to the boiler in case of low drum level. When the boiler water level
+drops, the float will lower, and by means of a rod, will close the two-wire switch,
+as shown in Fig. 2(a), which will energize the boiler feedwater pump starting
+circuit.
+
+If the pump does not start and the water level continues to drop, the 3-wire
+switch will tilt and open the burner circuit. When the water level rises to a
+predetermined level in the drum, the float will open the two-wire switch, Fig.
+2(b), and shut down the pump. This type of water level control is called “on-
+off” and the level in the drum fluctuates continuously, between the minimum
+and maximum limits.
+       278          B1 •Third Class • SI Units
+
+
+
+FIGURE 2 (a), (b)
+Operation of Mercury
+Switch
+
+
+
+
+                                                 (a)                                         (b)
+
+
+
+                             SINGLE ELEMENT FEEDWATER CONTROL SYSTEM
+
+
+                            Fig. 3 illustrates a pneumatic single element feedwater control system, although
+                            electronic control systems are designed in a similar fashion.
+
+FIGURE 3
+Single Element
+Feedwater Control
+System
+
+
+
+
+                            The principle of level measurement is similar to that used for a remote level
+                            indicator, except that a differential pressure transmitter is used instead of an
+                            indicator. A constant head of water is maintained on one side of a diaphragm
+                            within a transmitter, while the other side is exposed to the varying head caused
+                            by the drum level in the boiler.
+
+                            A change in drum level causes a proportional change in output from the
+                            transmitter, which is compared with the set point signal in the level controller
+                            (LRC). If there is any deviation of level from the set point, the controller output
+                            will reposition the feedwater control valve to correct the drum level. This is
+                            known as feedback control, as it responds only to changes in boiler water level.
+                                                      Chapter 8 • Boiler Control Systems   279
+
+
+An automatic-manual transfer station is usually located at the controller to allow
+the operator to start the boiler with the level control on manual. When the
+boiler is under load and the drum level is stabilized, the operator can switch the
+control system to automatic control. A recorder can be located in the controller
+so plant personnel can have a second means of verifying the drum level in the
+boiler.
+
+This type of boiler level control is used when the boiler control panel is located
+in a remote area away from the boiler.
+280   B1 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 2
+               Explain swell and shrinkage in a boiler. Describe the components
+               and operation of a two-element feedwater control system, explaining
+               the interaction of the controllers.
+
+
+
+               SWELL AND SHRINKAGE
+
+
+              The single element level control systems described, so far, responds only to
+              changes in drum level. Such control is adequate when the boiler drums are large
+              and contain a high percentage of the total boiler water volume or when load
+              changes are slow and small. Single element systems are generally installed on
+              water tube boilers operating at pressures below 1700 kPa and capacities below 50
+              000 kilograms per hour and at a fairly constant load.
+
+              On larger watertube boilers, a greater portion of the total water content is in the
+              boiler tubes and a smaller quantity is in the drum. During normal boiler
+              operation, steam bubbles may occupy up to 25% of the total water volume.
+              Moreover, when fuels such as oil, natural gas, or pulverized coal are burned in
+              suspension, there is almost an instantaneous change in combustion heat release
+              in these boilers, which further intensifies the problem of maintaining the correct
+              drum level.
+
+              A rapid increase in boiler load causes an immediate increase in steam flow from
+              the boiler, which creates a sudden drop in the boiler steam drum pressure. This
+              drop in steam pressure causes in a corresponding drop in the boiling temperature
+              of the water and the heat energy, already in the water, will then cause a larger
+              volume of water to be converted to steam. This increased volume of steam
+              bubbles in the drum and water walls will cause a rise in the drum level.
+
+              At the same time, the combustion rate increases to bring the boiler pressure back
+              to normal. This again, increases the volume of steam in the boiler water space,
+              causing a further rise in the drum level. Such an increase in level, due to a
+              sudden increase in load, a decrease in drum pressure, and an immediate increase
+              in heat release, is called “swell”.
+
+              A swell in drum level, usually lasts for just a short period of time, usually only a
+              few seconds, before the drum level starts to decrease. Since a single element
+              feedwater control system is sensitive only to drum level, it will reduce the flow of
+              feedwater to the boiler when the boiler load increases and swell exists.
+                                                       Chapter 8 • Boiler Control Systems   281
+
+
+Conversely, a decrease in the boiler firing rate will cause an increase in drum
+pressure and a rise in the boiling point of the water, which will reduce the
+vapor-water ratio in the waterwalls. This increase in drum pressure will then
+cause the steam bubbles, in the drum and waterwalls, to begin to collapse,
+resulting in a decrease in the drum level. The single element control system will
+cause an increase in feedwater flow to the boiler drum. This reduction in the
+boiler water level is termed ”shrinkage."
+
+Note that in each case, the effect of swell and shrinkage will cause a single
+element feedwater control system to cause an opposite response or positioning
+of the feedwater control valve. It will reduce the feedwater flow to a boiler when
+there is swell caused by a sudden increase in load and open the feedwater valve
+further when there is shrinkage due to a reduced boiler load. The final result will
+cause a fluctuating or unstable drum level with changing boiler loads. To
+overcome the effect of swell and shrinkage, a two element feedwater control
+systems can be used.
+
+
+TWO-ELEMENT FEEDWATER CONTROL
+
+
+The two-element feedwater control system, illustrated in Fig. 4, is similar to the
+single element type in Fig. 3, only with a steam flow transmitter added. The two
+elements in this case are drum level and steam flow. It is effective when the
+feedwater pressure is constant and the drum then operates like a single element
+control. Variation in level due to changes in feedwater pressure or boiler
+blowdown causes the controller (computing relay) to operate the control valve in
+the feedwater line to return the level to its normal value.
+      282      B1 •Third Class • SI Units
+
+
+
+FIGURE 4
+Two Element
+Feedwater Control
+
+
+
+
+                       The steam flow transmitter immediately senses an increase in boiler load or
+                       steam flow. An output signal is generated that is proportional to the steam flow.
+                       This signal passes to the computing relay or controller, which functions as a
+                       proportional controller, whose output also changes to open the feedwater valve
+                       further in anticipation of a drop in drum level.
+
+                       Meanwhile, a swell in level takes place and the level transmitter output changes
+                       and attempts to change the relay output and reduce the feedwater flow. The
+                       steam flow signal overrides the drum level signal so the control valve remains in
+                       a more open position. Once the steam flow stabilizes and the effects of swell no
+                       longer exist, the drum level transmitter signal makes adjustments to the
+                       controller output and the drum level.
+
+                       When the boiler load decreases, the opposite action will take place. A decrease in
+                       steam flow causes a reduced output from the flow transmitter to the controller,
+                       causing its output to change and partially close the feedwater control valve,
+                       reducing the feedwater flow. At the same time, the boiler pressure is increasing
+                       and the boiler-firing rate is reducing. As this causes shrinkage or a drop in drum
+                       level due to a reduced volume of steam in the boiler water, the level transmitter
+                       output will change to the computing relay in an attempt to open the feedwater
+                       control valve. The steam flow signal will override the drum level signal and
+                       admit less water to the boiler until the shrinkage is overcome.
+                                                          Chapter 8 • Boiler Control Systems          283
+
+
+In this control system, the computing relay acts as a proportional controller,
+which allows the level to deviate from set point as the boiler load varies (offset
+occurs). This condition may not be desirable in some plants. To keep the level
+at set point, a level recording controller (LRC), is added, as shown in Fig. 5. As
+this controller is proportional plus integral, it will bring the level back to set point
+after the effects of swell or shrinkage are overcome. A two-element control
+system may be called a feed-forward system as it anticipates what will happen to
+the drum level with a change in load and acts accordingly to avoid large level
+fluctuations.
+                                                                                           FIGURE 5
+                                                                                           Two Element
+                                                                                           Feedwater Control with
+                                                                                           Level Controller
+284   B1 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 3
+               Describe the components and operation of a three-element
+               feedwater control system.
+
+
+
+
+               THREE-ELEMENT FEEDWATER CONTROL
+
+
+              The three-element feedwater control system is an improvement over the two-
+              element as it overcomes the effects of swell and shrinkage and also responds to
+              feedwater flow. Both steam and water flow may be measured, using an orifice
+              plate and a differential pressure transmitter.
+
+              A square root extractor is used to produce an output that is proportional to the
+              flow. Any change in steam flow is immediately detected and the water flow is
+              corrected in anticipation of a drop in drum level.
+
+              Figure 6 shows a three – element control system. The outputs of the steam and
+              water flow transmitters are compared in the computing relay. Any difference
+              between them cause a change in output from the relay which then becomes the
+              set point signal for the level recording controller (LRC). The relay output, or set
+              point, signal is compared with the drum level transmitter output in the controller,
+              and any deviation of drum level will cause the controller output to reposition the
+              feedwater valve opening.
+
+              An increase in boiler load or steam flow causes a proportional increase in the
+              steam flow signal and an increase in output of the computing relay which
+              becomes the set point in the controller. The controller output will change to
+              increase the water flow immediately as the effects of swell subside. If the steam
+              flow and water flow are equal, the relay output will be equal to the manually
+              adjusted set point signal. If the feedwater pressure should drop and decrease the
+              water flow, causing the steam flow signal to be larger, the output of the relay
+              would increase. This would cause the controller to respond by opening the
+              feedwater valve further.
+
+              If a second feedwater pump were started to maintain sufficient feedwater flow,
+              the feedwater pressure and flow would increase. The water flow signal would
+              now be greater than the steam. The relay output will decrease and cause the
+              controller to reduce the water flow.
+
+              Once the swell subsides, the drum level transmitter will make a correction to the
+              controller output and the feedwater flow.
+                                                      Chapter 8 • Boiler Control Systems        285
+
+
+With a decrease in load, all the signals will respond in reverse. The steam flow
+signal will now be lower than the feedwater flow signal, causing a decrease in the
+relay output and set point signal to the controller. The controller output will
+reduce the feedwater flow. Once the effect of shrinkage is overcome, the drum
+level transmitter will again make final adjustments to the controller output and
+the feedwater flow.
+                                                                                     FIGURE 6
+                                                                                     Three Element
+                                                                                     Feedwater Control
+                                                                                     System
+
+
+
+
+If the correct drum level is not maintained due to a condition such as
+intermittent boiler blowdown the relationship between the steam and the water
+flow is changed automatically by the level controller to maintain the proper drum
+level. The drum level transmitter helps make this correction.
+This system has an automatic/manual transfer station so the boiler can be put
+into service with the drum level on manual control.
+Fig. 7 is another design of a three-element feedwater control system. In this type
+of control, the drum level transmitter output is compared with the level set point
+in the level recording controller, LRC. The output of this level controller is
+compared with the steam flow transmitter output, at the summing relay. The
+output of the summing relay then becomes the set point signal of the feedwater
+flow-recording controller, FRC.
+      286      B1 •Third Class • SI Units
+
+
+
+FIGURE 7
+Three Element
+Feedwater Control
+
+
+
+
+                       An increase in steam flow will increase the set point signal to the feedwater flow-
+                       recording controller to open the feedwater control valve further. Since this is a
+                       proportional plus reset controller, it will keep increasing the water flow until the
+                       output of the water flow transmitter is equal to the set point signal. This
+                       overcomes the influence of the drum level transmitter and controller, which is
+                       under the effect of swell. As the swell subsides, the drum level transmitter and
+                       controller will bring the drum level back to set point. The opposite action will
+                       take place when the steam flow decreases.
+
+                       If there is a sudden decrease in boiler load due to a decrease in steam flow, the
+                       opposite effect will take place. There will be an immediate rise in steam pressure,
+                       which will cause a rise in the saturation temperature. Some of the steam in the
+                       drum and waterwalls will be converted back to water, so a drop in drum level will
+                       occur. When accompanied by a reduced firing rate, the drum level will drop
+                       considerably.
+                                                         Chapter 8 • Boiler Control Systems         287
+
+
+
+
+ OBJECTIVE 4
+Describe the components and operation of a direct combustion
+control system.
+
+
+
+
+DIRECT PRESSURE OR PARALLEL POSITIONING
+COMBUSTION CONTROL SYSTEM
+
+
+This type of combustion control system, as shown in Fig. 8, may be used on
+boilers where the fuel flow is difficult to measure. A master steam pressure-
+recording controller (PRC) regulates the fuel and airflow, simultaneously, during
+changes in boiler load.
+
+                                                                                         FIGURE 8
+                                                                                         Parallel Air-Fuel
+                                                                                         Combustion Control
+
+
+
+
+One controller positions both the airflow and the fuel flow at the same time, so
+therefore, the correct ratio between the two may not be obtained for all loads.
+Positioning of the airflow damper and the fuel supply takes place without
+measuring the actual quantities of air and fuel. The system measures the boiler
+pressure and compares it to a set point. An operator can adjust the biasing relay
+to obtain the necessary fuel-air ratio and excess air, at different boiler loads. This
+manual adjustment of the fuel-air ratio may not be exact.
+288   B1 •Third Class • SI Units
+
+
+
+              To supply the proper amount of excess air, the flue gas is periodically analyzed at
+              different loads, and the relay before the air damper drive, is calibrated for
+              maximum possible combustion efficiency. An oxygen analyzer can also be
+              provided to indicate the excess oxygen in the flue gas. This assists the operator
+              to control the excess air and increasing boiler efficiency.
+                                                        Chapter 8 • Boiler Control Systems   289
+
+
+
+
+ OBJECTIVE 5
+Describe the components and operation of a ‘steam flow – airflow’
+combustion control system.
+
+
+
+
+STEAM FLOW – AIRFLOW COMBUSTION CONTROL
+
+
+In any boiler combustion control system, an approximation of the amount of
+fuel required to produce steam without actually measuring the fuel quantity can
+be made. As the heat released during combustion determines the amount of
+steam generated, the fuel required to produce a kilogram of steam can be
+calculated, if the heating value of the fuel is known. Since each unit of fuel
+burned efficiently requires a certain amount of air, there is a definite ratio
+between the steam generated and the air required to burn the fuel, and to
+produce the steam. By measuring and comparing the steam and the airflow, it is
+possible to obtain fairly efficient combustion in a boiler by maintaining a proper
+steam to airflow ratio. This form of control is often known as steam-airflow or
+semi-metering control.
+
+One type of steam flow-airflow ratio control system, shown in Fig. 9, can be
+used on installations where the fuel flow is not measured. For example, it is
+quite difficult to accurately measure coal fed to the furnace. In this situation, the
+airflow is measured and maintained in a predetermined ratio with the steam flow.
+
+Referring to Fig. 9, where there is a change in steam pressure, the pressure-
+recording controller (PRC) sends a control signal simultaneously to the final
+element that adjusts the fuel flow and to the forced draft fan damper drive. The
+controller signal to the forced draft fan control first passes to a relay. This relay
+also receives the output signal from a steam flow-airflow ratio controller, which
+measures the steam flow and airflow. If the steam flow-airflow ratio is not
+correct, then this controller will modify the relay output to the forced draft
+damper drive to increase or decrease the airflow as required to correct the ratio.
+
+A pressure transmitter measures the furnace pressure. If this pressure varies
+from the desired value or set point, the furnace pressure controller will adjust the
+boiler outlet dampers to keep the pressure constant at all boiler loads.
+      290     B1 •Third Class • SI Units
+
+
+
+FIGURE 9
+Steam Flow-Airflow
+Combustion Control
+                                                       Chapter 8 • Boiler Control Systems     291
+
+
+
+
+OBJECTIVE 6
+Describe the components and operation of a ‘fuel flow – airflow’
+combustion control system.
+
+
+
+
+FUEL FLOW – AIRFLOW COMBUSTION CONTROL SYSTEM
+
+
+In this type of combustion control system, illustrated in Fig. 10, the fuel and
+airflows are measured directly and are converted to proportional signals by
+means of square root extractors (√⎯), which are used to maintain the correct fuel-
+air ratio. This control system assumes that the heating value of the fuel is always
+constant.
+                                                                                      FIGURE 10
+                                                                                      Fuel-Flow-Airflow
+                                                                                      Combustion Control
+292   B1 •Third Class • SI Units
+
+
+
+              When the steam pressure decreases due to an increase in load, the master
+              pressure recording controller (PRC) output signal increases the fuel flow and
+              airflow, immediately. The control signal to the air damper drive passes through a
+              modulating relay.
+
+              The fuel flow transmitter measures the flow of natural gas. The output then
+              becomes the input to the fuel-air ratio relay. Here, the fuel signal is multiplied or
+              increased to obtain the required excess air for complete combustion. This signal
+              becomes the set point of the airflow recording controller (FRC), where it is
+              compared with the existing airflow signal from the airflow transmitter. If the
+              initial increase in airflow is not correct to maintain the required excess air, there
+              will be a difference between the set point and the airflow signal. The airflow
+              controller output will make further adjustments to the modulating relay, which
+              adjusts the airflow to obtain the correct ratio between the airflow and fuel flow.
+
+              Once the pressure is restored back to the set point, the control system will
+              stabilize the fuel and airflows at new, increased values. The heat energy being
+              supplied to the boiler will maintain a steady boiler pressure at this particular load.
+
+              On a decrease in boiler load, the steam pressure will increase. The master
+              pressure controller will respond in the opposite direction by immediately
+              reducing the fuel flow and the input to the modulating relay. This will cause an
+              initial reduction in fuel and airflow.
+
+              A reduction in fuel flow will decrease the output signal of the ratio relay and the
+              set point of the airflow controller. The output of this controller will adjust the
+              output of the modulating relay to reduce the airflow so the fuel-air ratio is
+              restored to its proper value. After a short period of time, the boiler pressure will
+              be restored back to the set point. The fuel flow and airflow will stabilize at new,
+              lower values.
+
+              Usually a flue gas analysis is taken at various loads and the fuel-air ratio relay is
+              adjusted for best efficiency.
+
+              It should be noted that on boiler start-up, the auto-manual station for the air
+              damper drive may be placed on automatic. When the operator adjusts the fuel
+              flow manually, this signal will pass to the input of the modulating relay and the
+              airflow will be adjusted, as well. The auto-manual station after the master
+              pressure controller is placed on automatic, after the boiler has a load on it.
+
+              In this type of control, the fuel flow signal makes the final adjustment to the
+              airflow or, a change in airflow always follows a change in fuel flow.
+                                                      Chapter 8 • Boiler Control Systems     293
+
+
+
+
+ OBJECTIVE 7
+Describe the components and operation of ‘airflow – fuel flow’
+combustion control system.
+
+
+
+
+AIRFLOW – FUEL FLOW COMBUSTION CONTROL SYSTEM
+
+
+The airflow-fuel flow combustion control, shown in Fig. 11, is similar to the one
+shown in Fig. 10, except that in this system the airflow signal becomes the set
+point of the gas controller. In other words, a change in gas flow always follows a
+change in airflow.
+                                                                                     FIGURE 11
+                                                                                     Airflow-Fuel Flow
+                                                                                     Combustion Control
+294   B1 •Third Class • SI Units
+
+
+
+              This system contains a high select relay between the master controller, auto-
+              manual transfer station and the air damper drive. This is a safety device that
+              prevents the airflow from decreasing, once it reaches a minimum value. The
+              high select relay output is the higher of the two input signals; either the master
+              pressure controller output or the output from the manual loading station. The
+              output from the manual loading station represents the lowest signal permissible
+              to the damper drive that will provide the minimum safe airflow.
+
+              When operating on automatic, if the steam pressure decreases due to an increase
+              in boiler load, the master pressure controller output signal increases both the fuel
+              flow and airflow simultaneously. To increase the fuel flow, this controller causes
+              the output of the modulating relay to open the fuel control valve further.
+
+              The airflow is measured and the flow transmitter output passes to the fuel-air
+              ratio relay, where the signal is modified to obtain the necessary excess air for
+              efficient combustion. This output of the ratio relay also becomes the set point of
+              the fuel flow-recording controller, where it is compared with the output of the
+              fuel flow transmitter. If there is any deviation of the fuel flow signal from the set
+              point, the fuel flow controller output will change to correct the modulating relay
+              output, resulting in a change in the fuel valve position.
+
+              On a decrease in boiler load or an increase in pressure, the opposite response will
+              take place. An increase in the pressure transmitter output will cause the pressure
+              controller to reduce the airflow and the fuel flow. A decrease in output from the
+              airflow transmitter will pass to the ratio relay, which will reduce the set point to
+              the fuel controller. The fuel flow controller output will again modify the
+              modulating relay output, and the fuel valve position, to obtain the correct fuel
+              flow rate.
+                                                       Chapter 8 • Boiler Control Systems   295
+
+
+
+
+OBJECTIVE 8
+Describe the components and operation of a multi-element
+combustion control system.
+
+
+
+
+MULTI-ELEMENT COMBUSTION CONTROL SYSTEM
+
+
+The multi-element combustion system is shown in Fig. 12. This system has the
+following components:
+
+       •   Each controller has a hand/automatic transfer station, (H/A) so the
+           operator can start the boiler on manual control, or transfer to manual
+           operation if some problem should arise.
+
+       •   A square root extractor (√⎯) is used for gas and airflow measurement
+           to obtain an output that is proportional to the flow of each.
+
+       •   The output of the low select signal relay (<) is the lower of the two
+           input signals.
+
+       •   The output of the high select signal relay (>) is the higher of the two
+           input signals.
+
+       •   The set point of the master pressure controller (PC) is adjusted at the
+           hand/auto transfer station for this controller.
+
+During boiler operation, an increase in steam flow will cause a decrease in steam
+pressure, so the pressure transmitter output to the master controller will also
+decrease. The master controller output will increase to the low and high select
+signal relays. Since the controller output will be higher than the gas flow at the
+input to the high select signal relay, the controller output will also be the output
+of this relay. This controller output will then become the set point signal to the
+airflow controller. An increase in the set point signal will cause an increase in
+output from the airflow controller to open the air damper further and increase
+the airflow.
+
+At the low select signal relay, the airflow signal from the O2 trim will be lower
+than the output from the pressure controller, so the airflow signal will be the set
+point of the gas flow controller.
+296   B1 •Third Class • SI Units
+
+
+
+              An increase in airflow will increase the set point of the gas flow controller and
+              the boiler firing rate to restore the pressure back to the set point. On an increase
+              in boiler load, the airflow is increased first to prevent an unsafe combustion
+              condition, in the boiler. If the airflow should fail, the fuel valve will be closed
+              immediately.
+
+              The airflow signal will increase the gas flow as long as the output of the O2 trim
+              relay is lower than that of the master controller at the low select signal relay.
+
+              The output of the gas flow square root extractor also becomes the input to the
+              function generator (F(x). The function generator output becomes the set point of
+              the O2 controller. This set point signal is compared with the output of the O2
+              analyzer (AT) and the current-to-air converter (or transducer) output to this
+              controller. The current-to-air converter merely changes the electrical output
+              signal from the O2 analyzer into a proportional pneumatic signal (air signal)
+
+              The output of the O2 controller makes the adjustment to the O2 trim relay and
+              the airflow. The function generator makes a change to the O2 controller set
+              point so the excess air and the O2 is reduced slightly on an increasing boiler load
+              to increase efficiency in operation.
+
+              A decrease in boiler load will cause an opposite response. With an increase in
+              boiler pressure and pressure transmitter output, the output of the master
+              pressure controller will decrease, to the low and high select signal relays. Now
+              the master controller output will be the lower input signal to the low select signal
+              relay and the gas flow signal will be the higher input to the high select signal
+              relay. This will cause a decrease in the set point signal to the gas flow controller,
+              resulting in a reduced gas flow to the burners.
+
+              Since the output of the gas flow square root extractor becomes the set point of
+              the airflow controller, a reduction in gas flow will cause a decrease in output
+              from the airflow controller and a reduction in airflow.
+
+              A decrease in gas flow will also reduce the output of the function generator and
+              the set point of the O2 controller. This controller will now adjust the airflow so
+              the percentage of excess air, and O2 in the flue gas, is slightly higher than before.
+
+              Note that an increase in boiler load will cause the airflow to increase first and the
+              increase in gas flow will follow. On a decrease in boiler load, the gas flow is
+              reduced before the airflow. As well, the percentage of excess air will be reduced
+              at increased steam demand, and increased, at a decrease in steam demand.
+Chapter 8 • Boiler Control Systems    297
+
+
+
+                              FIGURE 12
+                              Multi-Element
+                              Combustion Control
+298   B1 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 9
+               Describe steam temperature control methods and equipment,
+               including attemperation (desuperheating), gas recirculation, gas
+               bypass, and tilting burners.
+
+
+
+
+               STEAM TEMPERATURE CONTROL METHODS
+
+
+              In order to maintain turbine efficiency and to avoid fluctuations in the turbine
+              metal temperatures, it is necessary to hold the superheated steam temperature
+              and the reheated steam temperature, at a constant value, throughout the
+              operating load range. The main variables, which affect the steam temperature,
+              are:
+
+                      •   The temperature of the furnace
+                      •   The temperature of the gases through the convection superheater
+                      •   The cleanliness of the superheaters
+                      •   The boiler feedwater temperature
+
+              The furnace temperature, gas temperature and flow rate will all increase with
+              steam load, thus causing an increase in steam temperature. The boiler feedwater
+              temperature will also increase with load if regenerative feed heating is used, but
+              this increased feedwater temperature will mean less heat release required in the
+              furnace per kg of steam generated and therefore a tendency to decrease the
+              steam temperature.
+
+              The cleanliness of superheaters and reheaters will depend upon the type of fuel
+              and can be largely controlled by the use of soot blowers. Steam temperatures
+              will increase with load as the major part of the superheater and reheater heat is
+              transferred by convection.
+
+              Common methods used for maintaining constant steam temperatures are:
+
+                      •   Attemperation (desuperheating)
+                      •   Gas recirculation
+                      •   Gas bypass
+                      •   Tilting burners
+                                                      Chapter 8 • Boiler Control Systems   299
+
+
+
+Attemperation (Desuperheating)
+
+Attemperation controls steam temperature by removing heat from the steam.
+There are two types of attemperators used: the surface type where the cooling
+medium is separated from the steam by a tube surface, and the direct contact
+type wherein the cooling medium is mixed and comes in direct contact with the
+steam.
+
+1. Surface Attemperators
+
+Three types of surface attemperators will be discussed:
+
+       •   The condenser type
+       •   The shell type
+       •   The drum type
+
+(a)    Condenser Type
+
+       The condenser type features tubes installed in the superheater inlet
+       header. A portion of the boiler feedwater, on its way to the drum, passes
+       through these looped tubes and partly condenses the steam, which is
+       passing through the superheater inlet header around the loop tubes. A
+       control valve proportions the correct amount of feedwater passing
+       through the loop tubes.
+
+(b)    Shell Type
+
+       The shell type attemperator consists of a cylindrical shell through which
+       boiler water circulates.     Superheated steam, from the primary
+       superheater, passes through a tube bundle within the shell and, has its
+       temperature lowered. A control valve determines the proper proportion
+       of superheated steam passing through the tubes to give the desired final
+       steam temperature.
+
+(c)    Drum Type
+
+       The drum type attemperator makes use of tubes, which are installed
+       within one of the boiler drums and are surrounded by boiler water.
+       Steam temperature is achieved by controlling the amount of superheated
+       steam passing through these looped tubes.
+
+       The condenser type of attemperator has a limited range of control as
+       does the shell type and the shell type is costly and difficult, to inspect.
+       The drum type is limited in capacity and takes up a good deal of space
+       within the boiler drum. Surface-type attemperators are rarely used on
+       current boiler designs.
+      300        B1 •Third Class • SI Units
+
+
+
+                           2.     Direct Contact Attemperator
+
+                           The direct contact attemperator, which is also referred to as the spray type
+                           desuperheater, introduces feedwater into the superheated steam, through a spray
+                           nozzle. The water spray vaporizes, mixes with and cools the superheated steam.
+
+                           The spray nozzle is located at the throat of a venturi section, which causes
+                           increased steam velocity and increases the vaporizing and mixing action. A
+                           thermal sleeve, incorporated with the venturi section, is located downstream
+                           from the spray nozzle. This protects the high temperature piping from thermal
+                           shock, resulting from water droplets striking the hot surface. Fig. 13 illustrates
+                           the arrangement of spray nozzle, venturi, and thermal sleeve.
+
+FIGURE 13
+Spray Desuperheater
+(Courtesy of Babcock and
+Wilcox)
+
+
+
+
+                           The spray desuperheater is generally located between stages of the superheater,
+                           as shown in Fig. 14. With this arrangement, the final stage of the desuperheater
+                           is not subjected to excessive temperatures, as would be the case, if the
+                           desuperheater were located following the final stage.
+                                                      Chapter 8 • Boiler Control Systems     301
+
+
+
+                                                                                     FIGURE 14
+                                                                                     Desuperheater
+                                                                                     Arrangement
+
+
+
+
+The water, used in the spray desuperheater, must be of the highest quality since
+any solids carried by the water will enter the steam and cause deposits in
+superheater tubes and on turbine blades. The total solids concentration, in the
+spray water, should not exceed 2.5 ppm.
+
+When a spray desuperheater is used for temperature control, the superheater is
+designed to provide the necessary temperature at lower loads. At higher loads,
+the steam temperature will tend to rise above the desired point. Desuperheating
+is then necessary with the amount of spray water, regulated to maintain the
+desired temperature.
+
+The direct contact or spray type, is fast acting, sensitive and inexpensive.
+However, it must be supplied with water of a high purity.
+
+Gas Recirculation
+
+This method is used to maintain the desired steam temperature at partial loads.
+If the superheater or reheater is designed to give the desired steam temperature
+at full load then, at lower loads, a method must be used to increase the heat to
+the superheater or reheater. This can be done by recirculating a portion of flue
+gas, usually from the economizer outlet, back to the lower part of the furnace.
+
+A recirculating fan is used to draw the gases from the economizer outlet and to
+discharge them into the furnace, so as not to interfere with the combustion of
+the fuel. The recirculated gas mixes with the combustion gas in the furnace and
+reduces the heat absorption of the furnace, by lowering the gas temperature.
+The increased total gas flow due to the addition of the recirculated gas causes an
+increased amount of heat to be carried to the convection surfaces of the unit. In
+this way, the desired steam temperature can be maintained, even at low loads.
+      302        B1 •Third Class • SI Units
+
+
+
+FIGURE 15
+Effect of Gas
+Recirculation
+(Courtesy of Babcock &
+Wilcox)
+
+
+
+
+                         Fig. 15 illustrates the effect of gas recirculation on the heat absorption, in the
+                         various sections of a boiler. It can be seen that, as the amount of gas
+                         recirculation increases, the heat absorbed in the furnace decreases, while the heat
+                         absorbed by the superheaters, reheater and economizer increases in varying
+                         degrees, depending on the location of these surfaces.
+
+                         Fig. 16 shows the arrangement of the gas recirculating ducts, fan, and control
+                         dampers in a central station boiler.
+
+                         The gas recirculation method does not affect boiler efficiency, except in the
+                         event that the recirculated gas contains an appreciable amount of unburned fuel
+                         particles, which are subsequently burned on their return to the furnace. In this
+                         case, the efficiency would be improved. Extra ductwork, dampers, controls and
+                         a recirculating fan are required for gas recirculation, but good regulation over a
+                         large load range, is obtained.
+                                                      Chapter 8 • Boiler Control Systems       303
+
+
+
+                                                                                     FIGURE 16
+                                                                                     Gas Recirculation
+                                                                                     Arrangement
+                                                                                     (Courtesy of Babcock and
+                                                                                     Wilcox)
+
+
+
+
+Gas Bypass
+
+Gas bypass involves the separation of the convection section of the boiler into
+two, or more, parallel gas passes. In this way, the proportion of gas flowing over
+all, or part of the superheater and the reheater, can be varied and so provide a
+measure of steam temperature control.
+
+An arrangement of a parallel pass design is sketched in Fig. 17. The convection
+type reheater is located in a gas pass parallel to another gas pass in which is
+located a convection superheater section. The amount of gas flowing through
+each parallel section can be varied by means of the control louvers, at the bottom
+of each pass.
+      304      B1 •Third Class • SI Units
+
+
+
+FIGURE 17
+Parallel Gas Bypass
+
+
+
+
+                       When the unit is operating at full load, both sets of louvres are fully open, giving
+                       50 percent of the total gas flow through each parallel pass. Under these
+                       conditions, the superheated steam temperature higher and spray desuperheating
+                       is used to maintain it, at the desired point. The 50 percent gas flow, through the
+                       reheater, is sufficient to maintain the desired reheat temperature.
+
+                       At lower loads, more gas is passed through the reheater section and less through
+                       the superheat section. This allows the reheat temperature to remain at a constant
+                       value. The superheated steam temperature still tends to be high even with
+                       reduced gas flow through the superheater. Spray desuperheating is used to about
+                       40 percent of full load.
+
+                       With the gas bypass method, some difficulty may be encountered in maintaining
+                       dampers in a proper operating condition, due to the high temperatures to which
+                       they are exposed. Another problem with this method is that response to
+                       temperature changes is slow.
+
+                       Tilting Burners
+
+                       Tilting burners are widely used as a method of steam temperature control. The
+                       burners are designed so that they can be adjusted to tilt the flame upward or
+                       downward, from the horizontal. At high loads when the steam temperature
+                       tends to go above the desired value, the burners are tilted downwards. This
+                       increases the heat absorption in the furnace and decreases, the temperature of
+                       the gases leaving the furnace, on their way to the superheater sections.
+                       Conversely, at low loads when the steam temperature drops, the burners are
+                       tilted upwards, reducing the heat absorption in the furnace and, thereby,
+                       increasing the temperature of the gases entering the superheater sections.
+                                                        Chapter 8 • Boiler Control Systems      305
+
+
+
+                                                                                      FIGURE 18
+                                                                                      Tilting Burners
+
+
+
+
+          (a)                              (b)                                (c)
+
+
+Fig. 18 shows the tilting burners in three positions:
+
+        a) Tilted downwards to give high heat transfer in the furnace
+        b) Tilted horizontal to give normal heat transfer in the furnace
+        c) Tilted upwards to give low heat transfer in the furnace
+
+Tilting burners provide accurate control, fast response and absence of hunting
+over a wide operating range.
+     306      B1 •Third Class • SI Units
+
+
+
+
+                       OBJECTIVE 9
+                       Describe the automatic, programmed start-up sequence for a gas-
+                       fired boiler.
+
+
+
+
+                       PROGRAMMING CONTROLS
+
+
+                      Boilers equipped with intermittent or interrupted pilot lights, or with direct spark
+                      ignition, require controls that provide correct sequencing (order of operation) of
+                      the combustion controls, during start-up and shut-down. They also have to
+                      insure that all conditions necessary for proper burner operation are satisfied.
+                      This control is called the "programming control" or "programming relay."
+
+                      Fig. 19 shows a diagram of such a programming control used on a gas-fired
+                      boiler with natural draft. Pushing the start button on the front of the control
+                      relay causes to energize, resulting in the starting of the boiler. The relay then
+                      automatically programs the ignition system, start-up of pilot and main burner,
+                      and supervises (watches) the main burner, during its operation.
+
+FIGURE 19
+Programmed Control
+
+
+
+
+                      Since most boilers are operated automatically, the programming control for these
+                      boilers is more complicated. The operation of automatic boilers is controlled by
+                      an operating control (space thermostat, pressure or temperature control), which
+                      puts the programming control into operation, when heat is required. This
+                      control starts the boiler, energizing each component of the firing equipment in
+                      the proper order.
+                                                       Chapter 8 • Boiler Control Systems      307
+
+
+
+                                                                                       FIGURE 20
+                                                                                       Programming Relay
+
+
+
+
+A programming relay, used on gas and oil fired boilers with either natural or
+forced draft, is shown in Fig. 20. When used on gas-fired boilers with natural
+draft, the operation of this control is as follows:
+
+       •   Operating control calls for heat. A switch is closed.
+
+       •   The load relay of the programming control is energized, pulls in,
+           closing its contacts. Pilot gas valve and ignition transformer are
+           energized.
+
+       •   Pilot flame is established, the flame detection device senses the flame
+           and sends a signal to the programming control
+
+       •   This signal is amplified and used to energize the flame relay. This
+           relay pulls in and closes the contacts, and the main gas valve is
+           energized.
+
+       •   The pilot flame ignites the main burner
+
+       •   Ignition transformer is de-energized. When an interrupted pilot is
+           used, the pilot gas valve is also de-energized and then closes.
+The control will now hold the main gas valve open as long as the operating
+control calls for heat. When the heat demand is satisfied, the operating control
+opens the switch, causing the load and flame relay of the programming control to
+open and the main gas valve then closes. The control is now ready again to start
+up the boiler, when heat is required.
+The pilot burner may fail to ignite during start-up or the pilot burner ignites, but
+the main burner fails to ignite. In either case, a lock-out switch will be energized
+after a short trial period (15-30 seconds from the beginning of the start-up
+depending on the type of control), which cuts off power to ignition, pilot and
+main gas valve. The boiler will not be able to start up automatically any more
+until the operator resets the control by means of a small lever or reset button.
+Some controls, however, allow a second trial after a false start before the control
+locks out. Should the main burner flame fail during operation, then the control
+will be locked out.
+308   B1 •Third Class • SI Units
+
+
+
+              When the programming control is used on oil fired boiler (burner not equipped
+              with a pilot) the operation is as follows:
+
+                      •   Operating control calls for heat. A switch is closed.
+
+                      •   The load relay of the programming control closes its contacts. This
+                          energizes the ignition transformer, fuel oil valve and burner motor
+                          driving the blower and fuel pump.
+
+                      •   Main burner flame ignites.
+
+                      •   The flame detection device (photo cell) senses the flame and its signal
+                          causes the flame relay to close.
+
+                      •   Ignition transformer is de-energized.
+
+              As described above, the control will lock out on ignition failure during start-up
+              or flame failure, during operation.
+
+              A fully-automatic, packaged boiler has a highly sophisticated programming
+              control, which includes one or more timers and several relays. This control
+              serves two primary functions:
+
+                      1. It programs the operation of the fan or blower, ignition system, fuel
+                         valves and modulator system in a proper sequence, which includes
+                         suitable purge periods before ignition and after burner shut down.
+
+                      2. It monitors both pilot and main flame and does not allow the main
+                         fuel valve to be energized unless pilot flame has been established and
+                         proved. It also de-energizes the fuel valves within 1 to 4 seconds
+                         upon loss of flame signal.
+
+              The programming control includes safe-start features. If any part of the starting
+              sequence is not properly completed, it stops the starting sequence and purges the
+              furnace.
+
+              Note: Purging a furnace means forcing a flow of air through the furnace for a
+                    set period of time. The purpose of purging is to remove any combustible
+                    gas that may have collected in the furnace, while the burner is not in
+                    operation. An accumulation of combustible gas could cause a furnace
+                    explosion, when the pilot is lit again.
+                                                       Chapter 8 • Boiler Control Systems   309
+
+
+
+Programming Control Operation Sequence
+
+A simplified schematic diagram of a burner control circuit is shown in Fig. 21.
+The various operating and limit control switches are shown arranged in series. If
+anyone of these switches opens, it will break the main burner valve circuit and
+the valve will then close. In this system the photocell, or scanner, supervises the
+pilot flame as well as the main burner flame. Referring to Fig. 21, the operational
+sequence is as follows:
+
+Position of Limit and Control Switches Before Start-Up
+
+       1. Assuming that the water level in the boiler is normal, then both of
+          the low-water cutoff (LWCO) switches will be closed.
+
+       2. Assuming that the steam pressure is below the cut out point of the
+          operating control (a pressure control), this control switch will be
+          closed.
+
+       3. Assuming that the fuel pressure in the fuel supply line is normal, then
+          the fuel pressure switch will be closed.
+
+       4. The burner valve closes, as its coil is de-energized, due to the air
+          pressure switch, the flame failure switch, and the timer-operated
+          switch (T4), are open.
+
+       5. If the boiler has been out of operation for sometime, the main switch
+          or breaker can now be closed. This will energize the electronic circuit
+          and supply power to the various control switches
+
+Start-Up Sequence
+
+       1. To start the boiler, close the starting switch. This energizes the
+          master relay, which, in turn, opens switch (B) and closes switch (A).
+          The timer motor is then energized through the switch (T5).
+       2. The timer starts, immediately closes the fan motor switch (T1) and
+          starts the fan. A few seconds later, the air pressure switch closes, as
+          the air supply to the burner is established.
+       3. A purge period is now carried out to allow the fan to blow air
+          through the furnace, which will remove any combustible gas, which
+          may have collected there.
+       4. When the purge period is over, the timer closes switch (T2), which
+          energizes the igniter transformer and causes the igniter to begin
+          sparking.
+       5. The timer next closes switch (T3), which opens the pilot valve and
+          the pilot flame lights, from the igniter spark.
+310   B1 •Third Class • SI Units
+
+
+
+                      6. The scanner sees the pilot flame. This completes the scanner
+                         electronic circuit, energizes the flame failure switch coil and then
+                         closes the flame failure switch.
+
+                      7. After a short period of time to allow the pilot flame to become well
+                         established, the timer closes switch (T4). This completes the burner
+                         circuit and energizes the main burner valve coil. The main burner
+                         valve opens and the burner lights, from the pilot flame.
+
+                      8. The timer times out. Switches (T2) and (T3) are opened, shutting off
+                         the igniter and the pilot. The scanner is now supervising the main
+                         burner flame, only.
+
+                      9. The timer changes (T5) switch to circuit (B), of the master relay.
+                         Since switch (B) of the relay is already open, power to the timer is cut
+                         off and it stops.
+
+              Shut-Down Sequence
+
+                      1. When the steam pressure rises to the cut-out point of the pressure
+                         control, it will open its switch. This will break the burner circuit, thus
+                         de-energizing the coil of the burner valve. As a result, the burner
+                         valve closes and the burner flame is extinguished.
+
+                      2. As the scanner no longer sees a flame, the electronic circuit is broken
+                         and the flame failure switch is opened.
+
+                      3. The opening of the pressure, or temperature, control switch also
+                         de-energizes the master relay. As a result, switch (A) opens and
+                         switch (B), closes. Since the switch (T5) is closed on circuit (B), the
+                         power supply to the timer is re-established and the timer starts up
+                         again. It then opens switch (T4).
+
+                      4. After a few seconds, known as the post purge, the timer will open
+                         switch (T1), thus shutting off the fan. At the same time, it switches
+                         the switch (T5), back to circuit (A). Since the master relay is
+                         de-energized and its (A) switch is open, this will cut off the power
+                         supply to the inner and it stops.
+
+              When the steam pressure drops back to the cut-in point of the operating control,
+              the control switch will close. This energizes the master relay, which starts the
+              timer, and the start-up sequence will be carried out, again. Thus, once the power
+              supply to the boiler has been established and the starting switch has been closed,
+              the operation of the boiler becomes fully automatic.
+Chapter 8 • Boiler Control Systems     311
+
+
+
+                              FIGURE 21
+                              Programmed Control
+                              Operational Sequence
+                              For A Packaged Boiler
+

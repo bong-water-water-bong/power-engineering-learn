@@ -1,0 +1,1290 @@
+Part B1                             CHAPTER 14
+
+            Welding Procedures
+                 and Inspection
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Describe the equipment, procedure and applications of shielded metal arc
+          welding (SMAW). Explain the classification of arc welding electrodes.
+
+       2. Describe the equipment, procedure and applications of submerged arc
+          welding (SAW).
+
+       3. Describe the equipment, procedure and applications of gas tungsten arc
+          welding (GTAW).
+
+       4. Describe the equipment, procedure and applications of gas metal arc welding
+          (GMAW).
+
+       5. Describe a typical weld procedure on a large pipe, including the purpose and
+          methods for preheating and for postweld heat treatment (stress-relieving)
+
+       6. Describe common defects in welds, including undercut, lack of penetration,
+          porosity, slag inclusion, and cracking; explain how each occurs and its effect
+          on the integrity of the weld.
+
+       7. Explain the equipment and procedures for dye penetrant, magnetic particle,
+          radiographic, and ultrasonic inspection of a weld; explain the potential weld
+          defects revealed by each test.
+
+       8. Explain the requirements and process for Weld Procedure and Welder
+          Performance qualification, per the ASME Code, Section 9.
+
+
+
+
+                                                                          489
+                                         Chapter 14 • Welding Procedures and Inspection   491
+
+
+
+
+ OBJECTIVE 1
+Describe the equipment, procedure and applications of shielded
+metal arc welding (SMAW). Explain the classification of arc welding
+electrodes.
+
+
+
+
+SHIELDED METAL ARC WELDING (SMAW)
+
+
+Of all of the processes in the fusion welding category, shielded metal arc welding
+(SMAW) is still the most widely used. SMAW uses a coated consumable
+electrode to carry current. When the electrode is brought close to the work
+piece, an arc is created which melts the work piece, the core wire, and the coating
+on the electrode, as seen in Fig. 1. The temperature produced by the arc ranges
+from 3000°C to 8300°C, resulting in a molten pool forming on the work at the
+arc location. The coating is of organic materials, minerals and clays to provide a
+gaseous shield over the arc. It also provides a slag to protect the molten puddle,
+while it cools. The major advantage of SMAW is its low cost and ease of
+handling, in all welding positions. Its major disadvantage is that an open arc,
+creates intense radiation. Welders must wear helmets fitted with dark lenses to
+protect their eyes from the harmful effects of ultraviolet and infrared light. It
+also produces a high level of toxic fumes, and adequate ventilation is required to
+protect the welder. SMAW is a manual process (the progress of the arc is
+controlled by hand) and in all applications, require considerable skill. It is the
+principal method used for joining structural type steels.
+
+The equipment, comprising a SMAW set up, are a constant current power source
+with current adjustment controls, welding cables consisting of an electrode lead,
+work lead and an electrode holder.
+      492      B1 •Third Class • SI Units
+
+
+
+FIGURE 1
+Shielded Metal Arc
+Welding (SMAW)
+
+
+
+
+                        Smaw Electrodes
+
+                        The Canadian Standards Association and the American Welding Society have
+                        developed specifications and classifications for covered electrodes. The major
+                        groupings of covered electrodes are those specified as low carbon steel
+                        electrodes, low alloy steel electrodes and corrosion resisting (stainless steel
+                        electrodes). Other significant electrode groupings, designed for SMAW welding,
+                        include:
+
+                                •   Nickel and nickel alloy electrodes
+                                •   Aluminum and aluminum alloy electrodes
+                                •   Copper and copper alloy electrodes
+                                •   Electrodes for cast iron
+
+                        Another large group is reserved for surfacing electrodes.
+
+                        Most welding standards and codes, reference these specifications. For example,
+                        ASME Boiler and Pressure Vessel Code, Section IX selects the AWS electrode
+                        specifications suitable for welding vessels and prefix the AWS. Specifications,
+                        with the letters SA, designate the electrode’s suitability for vessel fabrication.
+                        Another example is CSA Z 184, Gas Pipelines that references the CSA W 48
+                        series of electrodes, recommended for pipeline construction.
+                                         Chapter 14 • Welding Procedures and Inspection       493
+
+
+Table 1 is a list of CSA and ASW specifications for SMAW electrodes.
+                                                                                    TABLE 1
+                                                                                    CSA/ASW Shielded
+                                                                                    Metal Arc Welding
+                                                                                    Electrode
+
+
+
+
+Each specification contains a number of electrode classifications. For example,
+classifications for SMAW low carbon steel electrodes, use a letter number system
+to describe the electrode as to its tensile strength in the as welded condition,
+whether it is suitable for the flat, horizontal, vertical or overhead welding
+positions, the type of coating, current and polarity. Coatings provide
+information as to the arc and depth of penetration characteristics of the
+electrode.
+
+The AWS Classification system for low carbon steel electrodes, is as follows:
+
+       E -     Electrode
+
+       70 -    The first two or three digits denote tensile strength in thousands
+               of pounds per square inch in the as-welded condition, 70,000 psi.
+
+       1   -   The second to last digit denotes welding position.
+               1 - All position
+               2 - Flat and horizontal position
+               3 - Flat only
+
+       8   -   The last digit denotes type of coating, current and polarity. (See
+               Table 2).
+      494       B1 •Third Class • SI Units
+
+
+
+                         The CSA classification system for low carbon steel electrodes is, as follows:
+
+                         Consider the classification E48018:
+
+                                 E -     Electrode
+
+                               480 -     First three digits denote tensile strength in megapascals in the as-
+                                         welded condition..
+
+                                 1   -   The second to last digit denotes welding position.
+
+                                         0 - All position
+                                         1 - All position except vertical down
+                                         2 - Flat and horizontal position
+                                         3 - Flat only
+                                         4 - Vertical down only
+
+                                 8   -   The last digit denotes the type of coating, current and polarity.
+                                         (See Table 3)
+
+TABLE 2
+AWS and CSA
+Classification of Low
+Carbon Steel
+Electrodes
+Chapter 14 • Welding Procedures and Inspection      495
+
+
+
+                                          TABLE 3
+
+                                          Last Digit Designation
+                                          For CSA/AWS Low
+                                          Carbon Steel Electrode
+                                          Classifications
+     496    B1 •Third Class • SI Units
+
+
+
+
+                     OBJECTIVE 2
+                     Describe the equipment, procedure and applications of submerged
+                     arc welding.
+
+
+
+
+                     SUBMERGED ARC WELDING (SAW)
+
+
+                     The submerged arc welding process (SAW) is a high deposition, high quality
+                     welding process widely used to join thick sections in the flat, horizontal position.
+                     High deposition rates and minimal weld defects make this an extremely popular
+                     and economical process widely used in the structural steel and pressure vessel
+                     industry. Submerged arc welding is usually limited to common varieties of
+                     ferrous metals and some corrosion resisting metals. Referring to Fig. 2, the
+                     submerged arc welding process joins metal by the heat of an arc between
+                     continuous wire filler metal and the work piece. A blanket of granular fusible
+                     flux, which completely submerges the arc, provides the arc protection. The heat
+                     of the arc melts the flux, forming a molten slag covering the weld, which absorbs
+                     oxides and excludes the atmosphere from the molten weld pool.
+
+FIGURE 2
+Submerged ARC
+Welding
+                                         Chapter 14 • Welding Procedures and Inspection   497
+
+
+Submerged arc welding may be either a semi-automatic or a fully automatic
+machine arc welding process. In the semiautomatic process, a handheld welding
+gun is used to guide the arc and the flux, along the weld joint. In the automatic
+process, all of the welding parameters are set and the arc is initiated and moved
+along the weld joint, by a tracked carriage. No further interference by the
+operator is required. In the machine operation of SAW, the operator may adjust
+the welding current and voltage, as the weld progresses.
+
+The submerged arc welding process has some advantages over other processes.
+Fluxes can provide excellent protection of the arc from the atmosphere. Fluxes
+can be designed to reduce chemical reactions in the molten weld puddle and
+eliminate the formation of oxides and nitrides, in the weld deposit. The result is
+a reduction in weld defects. Current densities (the ratio of amperes to the cross-
+sectional area of the filler metal) are very high in the SAW process. The result of
+high current density is a high deposition rate (a large volume of weld metal is
+deposited, per unit of time). Mixing metal powder with the flux or adding metal
+power separately, in addition to the flux, can further improve the deposition rate.
+The process can be adapted to a multiple arc application, which further enhances
+deposition rate.
+
+Automatic submerged arc welding equipment may be stationary with the work
+brought to the welding head. In this case, the work is mounted on a positioner
+and rotated under a stationary arc. An alternative is to mount the welding head
+on a carriage and the arc moved over the weld joint. SAW is limited to the flat
+and horizontal positions, since the flux covers the arc by the force of gravity.
+Fig. 3 shows an automatic SAW setup.
+
+The major shortcoming of the process is due to the high heat inputs to the base
+metal. High heat inputs may result in some loss of impact properties in some
+alloys. This is usually offset by selecting wire flux combinations, which reduce
+the affects of oxygen in the weld deposit, or by post-heat treatment of the weld
+zone. Another problem is a tendency of the flux to absorb moisture and transfer
+the moisture to the weld deposit, resulting in hydrogen cracking after the weld
+has cooled. Heating of the flux in a flux dryer, prior to its use, is a common
+practice.
+
+The SAW process demands some operator training and skill. The most
+important aspects of SAW training are awareness of the correct selection of flux-
+wire combinations for the base materials being joined and how they react in the
+heat of the arc.
+
+The equipment, comprising an automatic SAW setup, are a high amperage power
+source and a welding head which contains the wire feeder flux hopper and
+remote voltage and amperage controls. The head is usually moved along a track
+by a motor driven side-beam carriage. Once the voltage and amperage and speed
+of travel are set, a single start button simultaneously sets the welding and side-
+beam carriage process in motion.
+     498     B1 •Third Class • SI Units
+
+
+
+                      The flux hopper directs flux to the arc by gravity, attracting the flux to the arc by
+                      the use of magnets or force feeding the flux to the arc, by compressed air. The
+                      flux may be guided to the arc through the same nozzle, which also contains the
+                      electrode wire, or may be fed through a separate tube in advance of the electrode
+                      wire.
+FIGURE 3
+Automatic Submerged
+ARC Welding Setup
+
+
+
+
+                      Since SAW applications are semi-automatic or fully automatic, welding wire is
+                      fed continuously to the arc. Constant, or variable speed wire feed motors, are
+                      both used in the SAW process.
+                                        Chapter 14 • Welding Procedures and Inspection         499
+
+
+
+
+ OBJECTIVE 3
+Describe the equipment, procedure and applications of GTAW.
+
+
+
+
+GAS TUNGSTEN ARC WELDING (GTAW)
+
+
+The gas tungsten arc welding process (GTAW) joins metal by the heat of an arc
+between a nonconsumable tungsten electrode and the work piece, with or
+without the addition of a filler metal. The arc melts the base metal and forms a
+molten puddle, as shown in Fig. 4.
+
+                                                                                    FIGURE 4
+                                                                                    Gas Tungsten ARC
+                                                                                    Welding (GTAW)
+
+
+
+
+An inert coverage gas usually shields the arc at the tip of the nonconsumable
+tungsten electrode and the molten weld puddle. However, there are some
+applications, which utilize active inert gas mixtures for shielding.
+
+Gas tungsten arc welding can join most metals, but is particularly suited to the
+welding of difficult to weld metals where high quality defect free welds, are
+required.
+
+Gas tungsten arc welding is a highly skilled, low production process. Most
+GTAW applications involve manual feeding of the filler metal to the arc. A
+semi-automatic variant involves the feeding of a preheated continuous filler wire
+to the arc. More recently with the advent of new power sources which can
+produce pulsing arcs, combined with advances in computer controlled
+servomotors, GTAW torches have been mounted on carriages and travel on
+orbital tracks to produce precision tube to sheet and thin walled pipe welds.
+However, from a production standpoint, GTAW cannot match the deposition
+rates of semi-automatic welding processes such as gas metal arc welding
+(GMAW), flux-cored arc welding (FCAW) and submerged arc welding (SAW).
+     500     B1 •Third Class • SI Units
+
+
+
+                      Fig. 5 shows the equipment used in a GTAW system.
+
+FIGURE 5
+Gas Tungsten System
+
+
+
+
+                      Gas tungsten arc welding has some advantages over other processes. It is well
+                      suited to the welding of difficult to weld nonferrous and highly alloyed steels.
+                      Stainless steels, coppers, aluminums and magnesiums and some refractory type
+                      metals such as titanium, are readily joined using GTAW. GTAW is particularly
+                      suited to the welding of dissimilar metals. When correctly applied, it is the
+                      preferred process for welding thin materials in all positions.
+
+                      The GTAW process is extremely clean. There is no spatter and flux is not
+                      required. Fume rate is low. GTAW is a relatively low cost process, requiring
+                      conventional power sources and gas coverage equipment.
+
+                      The GTAW process has some disadvantages. The process demands high
+                      operator skills. The utmost cleanliness, in the preparation and handling of the
+                      base material and the filler metal, is required. Contaminants, on the base metal
+                      or dirty filler metal, can introduce porosity into the weld pool. Loss of coverage
+                      gas can result in overheating of the tungsten, causing particles of tungsten to
+                      enter the weld pool. Touching of the tungsten electrode into the deposited weld
+                      metals, in addition to gas coverage of the tungsten tip and weld pool, makes it
+                      necessary to devise back purging of the exposed root face, which adds cost by
+                      increasing set up time.
+                                        Chapter 14 • Welding Procedures and Inspection        501
+
+
+
+
+OBJECTIVE 4
+Describe the equipment, procedure and applications of GMAW.
+
+
+
+
+GAS METAL ARC WELDING (GMAW)
+
+
+Gas Metal-Arc Welding (GMAW) is an arc-welding process, which produces the
+fusion of metals by heating them with an arc between a continuous filler metal
+(consumable) electrode and the work. The process is used with shielding from
+an externally supplied gas, such as carbon dioxide, without the application of
+pressure. Gas metal arc welding process is shown in Fig. 6.
+
+                                                                                   FIGURE 6
+                                                                                   Gas Metal ARC
+                                                                                   Welding (GMAW)
+
+
+
+
+The Gas Metal Arc Welding process (GMAW) is a continuous wire electrode
+process, capable of achieving high deposition rates and quality welds. The
+GMAW process is well suited to both production and quality welding. GMAW
+is the only arc welding process capable of welding all commercial ferrous and
+non-ferrous alloys. This process is widely used in the construction of pressure
+vessels and process piping.
+
+The process utilizes a constant potential power source and direct current with
+the electrode, positive. The continuous filler metal is pushed or pulled by a
+constant speed motor to the arc through a gun and cable assembly. The gun
+trigger activates the motor, which drives the wire to the arc at a predetermined
+speed set by the operator. The speed of the wire determines the current. The
+faster the speed, the higher the current, the lower the speed, the lower the
+current.
+     502     B1 •Third Class • SI Units
+
+
+
+                      The arc and molten weld metal is protected, from the atmosphere, by a flow of
+                      inert or reactive gas or combination, thereof, through a nozzle at the end of the
+                      welding gun. Depending on the level of current and the type of coverage gases
+                      chosen, three types of metal arc transfer are available for welding various metal
+                      thicknesses.
+                      At the lower current range, GMAW welding can be adapted to all position
+                      welding. At the higher current range, it is better suited to flat and horizontal
+                      welding.
+                      In production applications, the techniques of operating the GMAW process are
+                      readily learned. Out of position welding, requires more skill and training.
+                      The GMAW process is well suited to the root passes, on pipe welding. Through
+                      the use of pulsing arcs, the process can be used on very thin sections. With the
+                      high current, spray transfer mode, the process can be used to weld thick sections.
+                      In Europe and Japan, GMAW welding has surpassed shielded metal arc (stick
+                      welding) due to its high deposition and high quality welding. In North America,
+                      a gradual shift away from stick to GMAW is underway. GMAW is the process
+                      most often chosen for robotic arc welding.
+                      The GMAW process is available in both semi-automatic and fully automatic
+                      modes. In the semi-automatic mode, the operator presets the voltage and wire
+                      speed (current) and flow rate of the coverage gas, but manipulates the welding
+                      gun manually. In the fully automatic mode, all parameters are preset and the
+                      process set in motion, without further interference by the operator. Fig. 7 shows
+                      the GMAW setup.
+
+FIGURE 7
+GMAW Setup
+                                          Chapter 14 • Welding Procedures and Inspection         503
+
+
+
+
+ OBJECTIVE 5
+Describe a typical weld procedure on a large pipe, including the
+purpose and methods for preheating and for postweld heat
+treatment (stress-relieving).
+
+
+
+WELD PROCEDURE
+
+
+On pipe, larger than 51 mm, the ends are normally butt welded together or butt
+welded to valves or fittings. Butt welding requires the preparation of the pipe
+ends by beveling them, so as to form a groove for depositing of the weld metal.
+
+The process, thickness of material, and the joint type, determine the geometry of
+the edge of the parent metal, to be joined by welding. The pipe edge
+preparation, as shown in Fig. 8a and 8b, determines the included angle of the
+groove or bevel, the size of the land or root face, the root radius, and the size of
+root opening. Improperly designed, or prepared weld joint geometry, may
+prevent access to the joint by the welding arc, resulting in structural defects in
+the weld.
+                                                                                       FIGURE 8 (a)
+                                                                                       Standard Edge
+                                                                                       Preparation for Pipe
+      504       B1 •Third Class • SI Units
+
+
+
+FIGURE 8 (b)
+Standard Edge
+Preparation for Pipe
+
+
+
+
+                         Machining, grinding, or flame cutting is used to bevel the pipe ends.
+
+                         Frequently, backing or back up rings, which straddle the joint and fit against the
+                         pipe wall, are used to prevent the weld metal from protruding down inside the
+                         pipe. Fig. 9 shows a butt weld groove with a backing ring.
+
+FIGURE 9
+Butt Weld with Backing
+Ring
+                                          Chapter 14 • Welding Procedures and Inspection       505
+
+
+
+HEAT TREATMENT OF WELDS
+
+
+During the process of welding, stresses are set up in both the weld metal and in
+the base metal, adjacent to the weld. These stresses are due to temperature
+differences existing in the weld zone. The temperature of the fused metal may
+be around 1480°C, or more, while only a few millimeters away, the temperature
+is just above room temperature. The stresses produced as a result of this may be
+minimized by heat treatment of the metal both before and after welding.
+This is accomplished though the preheating and postweld heating, of the metals.
+
+Preheating
+
+One of the ways to minimize stresses in the welded joint is to preheat the parts
+to be welded. The temperature, to which the parts should be preheated, depends
+largely upon the material and thickness of the parts. Recommended preheat
+temperatures are shown in Table 4, as specified in the Pressure Piping Code,
+B31.
+                                                                                     TABLE 4
+                                                                                     Metals
+                                             Minimum or         Range of Post        Preheat/Postweld
+                                              Preheating             heat            Temperatures
+   P-Number           Material Group            Range             Treatment
+                                             Temperature       Temperature (°C)
+                                                 (°C)
+P–1                Carbon Steel                  15.5              593 – 649
+P–2                Wrought Iron                  15.5             Not required
+P–3                Alloy steels –              149 – 316           690 – 732
+                   Cr ¾ % max
+                   Total Alloy 2% max
+P–4                Alloy Steels –              204 – 371           704 – 760
+                   Cr ¾ % to 2 %
+                   Total Alloy 2 ¾ %
+                   max
+P–5                Alloy Steels –              204 – 371           704 – 774
+                   Total Alloy 10 % max
+P–6                High Alloy Steels           204 – 371           760 – 816
+                   Martensitic
+P–7                High-Alloys Steels            15.5             Not required
+                   Ferritic
+P–8                High-Alloy Steels             15.5             Not required
+                   Austenitic
+P–9                Nickel Alloy Steels         149 - 260            593 - 649
+P – 10             Other Alloy Steels                            As required for
+                                                               special composition
+506   B1 •Third Class • SI Units
+
+
+
+               Notes: (Table 4)
+
+               1)      a. Heating rate for furnace, gas electric resistance, and other surface
+                          heating methods:
+
+                           For thickness over 50 mm, heating rate shall be 316°C per hour
+                           divided by ½ the thickness, in millimetres. For thickness of 50 mm
+                           and under, the maximum heating rate shall be 316°C, per hour.
+
+                       b. Heating rate for industrial heating:
+
+                           For thickness, less than 38.1 mm at 60 Hz and 400 Hz, the maximum
+                           heating rate shall be 316°C per hour.
+
+                           For thickness 38.1 mm and over, maximum heating rate, at 60 Hz,
+                           shall be 260°C per hour, and at 400 Hz, shall be 204°C per hour.
+
+               2)      Holding Time at Temperature
+
+                       For a thickness over 50 mm, the minimum holding time at temperature
+                       shall be 2 hours. For a thickness 50 mm and under, holding time at
+                       temperature shall be 1 hour per 25 mm thickness, but not less than 1
+                       hour.
+
+               Postweld Heat Treatment (Stress-Relieving)
+
+               Postweld heat treatment, often called stress relieving, consists of uniformly
+               heating the welded parts to a temperature sufficient to relieve most of the
+               stresses created by the welding process. The parts are then cooled at a constant
+               rate.
+
+               In the field, the heating of welded pipe joints may be accomplished by means of
+               electrical induction, electrical resistance or gas burners. Recommended postweld
+               temperatures are given in Table 4, while the notes below the table give the
+               heating rates and holding times.
+
+               When postweld heating a pipe joint by means of induction heating coils, the
+               general procedure is as follows:
+
+                       •   Thermocouples are welded to the joint, at several points.
+
+                       •   The joint is then wrapped with thick asbestos cloths.
+
+                       •   Hollow copper induction coils are then wrapped around the joint.
+                           During the induction heating process, cooling water is pumped
+                           through the hollow coils by means of a small pump.
+                                  Chapter 14 • Welding Procedures and Inspection   507
+
+
+
+•   The joint is finally wrapped with additional layers of asbestos.
+
+•   The induction coil transformer is then put into operation. The
+    output from this transformer is controlled automatically, to raise the
+    temperature slowly and evenly. It is held for the required time, and
+    the temperature is then lowered, slowly and evenly. In addition, the
+    temperature at the joint is recorded on a time-temperature chart.
+     508    B1 •Third Class • SI Units
+
+
+
+
+                      OBJECTIVE 6
+                      Describe common defects in welds, including undercut, lack of
+                      penetration, porosity, slag inclusion, and cracking; explain how each
+                      occurs and its effect on the integrity of the weld.
+
+
+
+
+                     UNDERCUT
+
+
+                     Undercut is a melting away of the parent metal which can alter reduce the
+                     thickness of the welded joint. (Fig. 10)
+
+FIGURE 10
+Undercut
+
+
+
+
+                     An external undercut can result from gouging out of the piece to be welded,
+                     alongside the edge of the top or “external” surface of the weld.
+
+
+                     LACK OF PENETRATION OR (LACK OF FUSION)
+
+
+                     The butting of one piece of metal to another which results in either misalignment
+                     of the root and or an unacceptable transition from a thicker to a thinner material,
+                     may lead to defects associated with uneven cooling rates, lack of fusion, lack of
+                     penetration, or excessive stresses. Welding codes provide standards to be
+                     followed that keep these discontinuities within acceptable limits.
+
+                     Lack of fusion, as shown in Fig. 11, or more precisely, incomplete joint
+                     penetration, is a group of weld discontinuities where fusion did not occur
+                     between weld metal and the base metal or between overlapping weld beads.
+                     Lack of fusion also occurs when the metal has not fully penetrated the root.
+                     This is called insufficient root penetration.
+                                         Chapter 14 • Welding Procedures and Inspection          509
+
+
+
+                                                                                     FIGURE 11
+                                                                                     Incomplete Fusion
+
+
+
+
+Overlap
+
+Fig. 12 shows overlap, which is also a lack of fusion defect. Overlap is an excess
+of deposit metal, which is not fused to the base metal. It is both wasteful and a
+site for acute entrant angles and potential fatigue failure.
+                                                                                     FIGURE 12
+                                                                                     Overlap
+
+
+
+
+Underfill
+
+Fig. 13 shows an example of underfill, which is insufficient weld deposit,
+resulting in a reduction in the thickness of the groove.
+                                                                                     FIGURE 13
+                                                                                     Underfill
+      510         B1 •Third Class • SI Units
+
+
+
+
+                           POROSITY
+
+
+                           Porosity is spherical or tube like defects, cavities, or voids caused by gases
+                           trapped inside the weld or gases that have evolved to the surface. Surface
+                           porosity, shown in Fig. 14, appears as tiny cavities on the surface. Internal
+                           porosity, as shown in Fig. 15, forms linear, cluster, spherical, or wormlike voids.
+
+FIGURE 14
+Surface Porosity
+
+
+
+
+FIGURE 15
+Internal Porosity
+
+
+
+
+                           SLAG INCLUSIONS
+
+
+                           Slag inclusions, shown in Fig.16, are solid non-metallic inclusions entrapped
+                           below the surface in the weld metal or more often, between deposited weld metal
+                           and the base metal. Internal solid inclusions can occur randomly, continuously,
+                           or intermittently.
+
+FIGURE 16
+Slag Inclusions
+                                          Chapter 14 • Welding Procedures and Inspection   511
+
+
+
+CRACKS
+
+
+Structural discontinuities are flaws in the weld deposit, or heat affected zone.
+The potential for failure is directly related to its shape and location in the weld.
+Planar type defects, such as cracks and lack of fusion, are sharp and pointed in
+shape and create severe notching and high potential for failure. Pores and non-
+metallic inclusions are usually rounded and pose less of a potential for failure.
+
+Cracks are the first and most serous category of structural defects. Cracks are
+rarely defined as discontinuities. By definition, a crack is a fracture-type
+discontinuity characterized by a sharp tip and high ratio of length and width to
+opening displacement. Cracks occur when localized stresses exceed the ultimate
+strength of the metal.
+
+There are several ways to categorize cracks. They can be identified as being
+either surface or subsurface, weld and heat affected zone cracks, or hot and cold
+cracks. Surface cracks are visible while subsurface or internal cracks can only be
+detected and measured by special inspection techniques. Surface cracks may only
+be the visible portion of a much larger and extensive subsurface crack. Cracks
+in the weld relate to the fusion zone where there is a mixture of filler and base
+metal or melted base metal.
+
+The heat affected zone refers to the area adjacent to the weld zone where the
+metal has been affected by heat but, has not been melted. Hot cracks are caused
+by shrinkage stresses while cold cracking results from slow evolution of gasses,
+usually hydrogen, or stresses that occur after the cooling of highly restrained
+joints.
+
+Hydrogen cracking deserves special mention because it is a prime cause of
+cracking in the welding of steels. Hydrogen cracking is a cold cracking
+phenomenon. It is called hydrogen cracking because hydrogen is always present.
+However, hydrogen is not the only culprit in cold cracking. For cracking to
+occur after the weld has cooled down, there must be at least three factors:
+
+       1. The presence of hydrogen in the weld
+       2. Stress where the crack initiates
+       3. A temperature of below 100°C
+
+The control of hydrogen cracking involves procedures to prevent these factors
+from converging to create the conditions, for cracking.
+
+To guard against hydrogen cracking, steps are taken to keep base metals and
+electrodes free of hydrogen producing moisture. Electrodes are designed with
+basic coatings, which produce carbon dioxide in the arc. This has the affect of
+lowering the amount of hydrogen in the weld deposit.
+      512      B1 •Third Class • SI Units
+
+
+
+                        To ensure the electrodes function as designed, they must be kept in baking ovens
+                        to remove any moisture content. Hydrogen will not initiate cracking unless there
+                        is a high degree of stress in the weld joint. Weld joints should be designed to
+                        avoid high restraint. Preheating the base metal, to reduce the cooling rate of the
+                        weld deposit, provides time for the evolution of the hydrogen gas. All of these
+                        techniques should be used to prevent cold cracking.
+
+                        Cracks, in the weld, are usually in a direction parallel to the axis of the weld or
+                        transverse to the axis of the weld. Several types of cracks are shown in Figs.17
+                        and 18.
+
+FIGURE 17
+Cold Cracks in Butt
+and Fillet Welds
+                                        Chapter 14 • Welding Procedures and Inspection      513
+
+
+
+                                                                                   FIGURE 18
+                                                                                   Cold Cracks in Butt
+                                                                                   and Fillet Welds
+
+
+
+
+Weld cracking, which occurs in the throat of the weld, usually extends to the
+root. Weld cracks occur in the root running longitudinally to the axis of the
+weld.
+
+Crater cracks occur at the completion of the weld and when the arc is pulled
+from the crater, too quickly. A shallow crater remains and the rapid quench
+effect results in many hairline cracks radiating from the arc termination point.
+      514        B1 •Third Class • SI Units
+
+
+
+                          Toe cracks occur where the face of the weld terminates at the surface of the
+                          parent metal. At this point, thermal stresses are very high and cracking often
+                          occurs in a direction normal to the parent. These surface cracks are shown in
+                          Fig. 19.
+
+FIGURE 19
+Surface Cracks
+
+
+
+
+                          Underbead cracking is a cold cracking phenomenon that occurs where there is
+                          hydrogen in the presence of highly restrained joints and at temperatures, below
+                          100°C. Underbead cracking may occur in either the weld or the heat affected
+                          zone. Lamellar tears are cracks that occur due to high restraint and resulting high
+                          residual stress. They appear at the interface of the weld and the base metal or
+                          completely in the base metal. Examples of these types of cracks are shown in
+                          Figs. 20 and 21.
+
+FIGURE 20
+Underbead Cracking
+
+
+
+
+FIGURE 21
+Lamellar Tears
+                                        Chapter 14 • Welding Procedures and Inspection   515
+
+
+
+
+OBJECTIVE 7
+Explain the equipment and procedures for dye penetrant, magnetic
+particle, radiographic, and ultrasonic inspection of a weld; explain
+the potential weld defects revealed by each test.
+
+
+
+
+INTRODUCTION
+
+
+Nondestructive examination (NDE) is the testing of materials without destroying
+the integrity of the material or lowering its ability to perform its primary
+function. The pressure equipment industry uses a wide variety of NDE
+techniques that test the properties of materials. The most common NDE
+techniques are:
+
+       •   Liquid Penetrate Testing (PT)
+       •   Magnetic Particle Testing (MT)
+       •   Radiographic Testing (RT)
+       •   Ultrasonic Testing (UT)
+
+This module will briefly discuss these methods and introduce the student to the
+subject of nondestructive examination. The standards and requirements for
+examination of pressure components are in Section V Article 6 ASME Boiler and
+Pressure Vessel Code.
+
+In the pressure equipment industry, NDE techniques are used for testing
+materials for three types of defects:
+
+       1. Inherent defects are defects created during the initial production of
+          the material.
+
+       2. Processing defects are defects created during the
+          processing/manufacturing of the pressure equipment.
+
+       3. Service defects are defects created in the equipment, during service.
+516   B1 •Third Class • SI Units
+
+
+
+
+               LIQUID PENETRANT TESTING
+
+
+               Liquid penetrant testing (PT) is an NDE technique for detecting flaws that are
+               open to the surface. The surface, being inspected, cannot be rough or porous as
+               these conditions will produce excessive background and interfere with the PT
+               inspection.
+
+               PT is based upon the principle of capillary action. To understand capillary
+               action, think about what takes place when a drinking straw is placed in a liquid.
+               What is the liquid level in the straw? Is it lower than the liquid in the glass, is it
+               the same, or is it higher than the liquid in the glass? The liquid is actually higher
+               in the straw than the liquid in the glass. This phenomenon is called capillary
+               action.
+
+               Another principle that affects PT is the liquid penetrant’s ability to wet the
+               surface of the component, being inspected. Wetting is essentially the liquid
+               flowing over the surface of the component, providing it with a uniform liquid
+               coating. The liquid must be capable of migrating. For a liquid to have these
+               desired properties, it all depends upon surface tension and contact angle.
+               Going back to the example of the straw, the height to which the liquid rises in
+               the straw is directly proportional to the surface tension and the contact angle;
+               whereas it is inversely proportional to the density of the liquid and the radius of
+               the straw or capillary tube.
+               The liquid must not only be able to penetrate the material being tested, but the
+               liquid must also be retained in the flaw and be drawn out of the flaw. This does
+               not pose a problem as the same principle that allowed the liquid to penetrate the
+               flaw, also allows the liquid to emerge from the flaw. When the surface is cleaned
+               of excess penetrant, the entrapped liquid penetrant can be coaxed out of the
+               flaw.
+               Liquid penetrant testing can be used to examine pressure components that are
+               welded, cast, rolled or forged. Typical discontinuities that can be detected are:
+                                   Stress Cracks                Laminations
+                                   Cracks                       Bursts
+                                   Seams                        Shrinkage
+                                   Laps                         Undercut
+                                   Hot Tears                    Overlap
+                                   Porosity                     Lack of Fusion
+                                   Blow Holes                   Lack of Penetration
+                                   Center Cracks
+                                          Chapter 14 • Welding Procedures and Inspection     517
+
+
+Keep in mind that for PT to be useful, the discontinuity has to be open to the
+surface. When completing a PT, there are six essential steps required:
+       1.   Pre-cleaning
+       2.   Penetrant application
+       3.   Excess penetrant removal
+       4.   Developer application
+       5.   Inspection/interpretation
+       6.   Post-cleaning
+There are two types of penetrants, visible and fluorescent. There are also four
+PT methods, water-washable, postemulsifiable - oil based, postemulsifiable -
+water based, and solvent - removable. These methods will be detailed in another
+module.
+When selecting a PT technique, the following points should be considered:
+
+       •    Size of component being tested
+       •    Surface condition of the component being tested
+       •    Location
+       •    Sensitivity of test required
+       •    Typical characteristics of the flaws to be detected
+
+Fig. 22(a) shows the liquid penetrant entering the discontinuity by capillary
+action. In Fig. 22(b), the discontinuity is revealed when the developer draws out
+the penetrant.                                                                      FIGURE 22
+                                                                                    Schematic of Liquid
+                                                                                    Penetrant Inspection
+
+
+
+
+MAGNETIC PARTICLE TESTING
+
+
+Magnetic particle testing (MT) is an NDE technique for detecting flaws that are
+either surface, or subsurface. The MT technique can only be applied on
+ferromagnetic materials.
+      518     B1 •Third Class • SI Units
+
+
+
+                        The principle behind MT techniques is that in the presence of discontinuities, the
+                        magnetic flux in a material is distorted. The distortion is a function of the
+                        orientation of the discontinuity to the magnetic field (flux lines). The distortion
+                        is greatest when the discontinuity is perpendicular to the magnetic field. When
+                        distortion of the magnetic field is great enough, a pair of magnetic poles, which
+                        act as small magnets, are established at the discontinuity. By applying magnetic
+                        particles, the particles are attracted to the poles and will gather at the
+                        discontinuity, indicating a surface or sub-surface flaw.
+
+                        Magnetic particles can be applied as wet or dry particles; both dry and wet
+                        particles are available in various colors (silver-grey, black, red, yellow and green)
+                        and as fluorescent particles. The availability of various colors is necessary to
+                        obtain the maximum contrast between the surface of the component and the
+                        discontinuity. Fluorescent particles are extremely visible when viewed under
+                        ultraviolet light and have a high contrast with the surface being examined.
+
+                        MT examination of welds in piping, as shown in Fig.23, is carried out in
+                        accordance with the requirements of Section V. Article 7 ASME. Code.
+FIGURE 23
+Schematic of Magnetic
+Particle Inspection
+
+
+
+
+                        Magnetic particle testing can be used to examine ferromagnetic pressure
+                        components that are welded, cast rolled or forged. Some of the typical
+                        discontinuities that can be detected are:
+
+                                •   Cracks from quenching
+                                •   Cracks from grinding
+                                •   Cracks from fatigue
+                                •   Cracks from stress corrosion
+                                •   Lack of penetration
+                                •   Cracks from welding
+                                          Chapter 14 • Welding Procedures and Inspection   519
+
+
+When completing MT, there are essentially seven steps that are followed:
+
+       1.   Pre-cleaning the component
+       2.   Pre-demagnetization of the component
+       3.   Magnetizing the component
+       4.   Application of magnetic particles
+       5.   Interpretation
+       6.   Post-demagnetization of the component
+       7.   Post-cleaning
+
+Pre-demagnetization is important as the component being tested may have been
+magnetized previously for testing, during service. Post-demagnetization is
+required to prevent damage to moving parts, arc deflection during welding,
+interference with machining and interference with coating or painting. When
+selecting an MT technique, the following points must be considered:
+
+       •    The type of material being tested (must be ferromagnetic)
+       •    The size and geometry of the component
+       •    The most suitable type of MT method, (dry or wet)
+       •    The most suitable type of particles (visible or fluorescent)
+       •    Will it be a shop or site test?
+       •    Typical defects expected (that is, size, location and orientation)
+
+
+RADIOGRAPHIC TESTING
+
+
+Radiographic testing (RT) is an NDE technique used for detecting flaws that are
+internal or on the inside surface. It is one of the oldest NDE techniques used in
+the pressure equipment industry.
+
+The principle behind RT techniques is that in the presence of flaws, there will be
+a differential absorption of penetrating radiation. The unabsorbed radiation
+passes through the test component and exposes a film. The exposed film
+indicates the varying amounts of radiation passing through the component and
+gives a permanent record of the test.
+
+Penetrating radiation can be x-rays or gamma rays. These sources of radiation
+differ only in the manner in which they are produced. X-rays are produced by
+high-speed electrons striking a metal target, causing a transfer of energy. An x-
+ray tub, in an x-ray machine, produces these high-speed electrons.
+
+Gamma rays are emitted from radioisotopes, such as Cobalt 60 and Iridium 192,
+as they decay (disintegrate). The ability for x-rays and gamma rays to penetrate
+materials varies. The maximum penetration, in steel, for the various sources is
+shown in Table 5.
+      520      B1 •Third Class • SI Units
+
+
+
+TABLE 5
+                                            Source                          Max. Thickness (mm)
+Radiation Penetration
+                                            X-ray                                 76.2
+                                            Cobalt-60                            177.8 – 203.2
+                                            Iridium-19                           276.2
+
+
+                        Radiography can be used on all materials. RT is best suited for detecting three-
+                        dimensional internal flaws. RT is also useful for determining if something is
+                        inside a pressure component, an object could be stuck in a pipe or elbow, or
+                        liquid maybe trapped between double walled expansion joints. Material thickness
+                        measurements can also be made, which can help to determine corrosion rates.
+                        Another typical application, in the pressure equipment industry, is the NDE
+                        testing of welds.
+
+                        Typical discontinuities that can be detected are:
+
+                                •   Porosity
+                                •   Incomplete Penetration
+                                •   Incomplete Fusion
+                                •   Thickness Variations
+                                •   Corrosion
+                                •   Pitting
+                                •   Slag Inclusions
+
+                        Radiography can only detect cracking when cracking is oriented, parallel to the
+                        radiation beam.
+
+                        When completing an RT, there are four essential steps:
+
+                                •   Source selection
+                                •   Set up
+                                •   Exposure of test component to the radiation source
+                                •   Film development
+
+                        It is interesting that approximately sixty percent of the time is spent, on set-up.
+                        Of all the NDE techniques, RT requires constant attention to safety. Large
+                        doses of x-rays, or gamma rays, kill human cells and massive doss can cause
+                        severe disability or death. Safety is not only a concern for the operator of the
+                        RT equipment but for any individual in areas where RT is being completed. The
+                        plant inspector should review the company, completing the NDE, safety
+                        program and also review dosages RT workers have received.
+                                         Chapter 14 • Welding Procedures and Inspection   521
+
+
+When selecting an RT technique, the following points are considered:
+
+       •   The size and geometry of the component being tested
+       •   Typical defect type, size location and orientation
+       •   Shop of field testing
+       •   Personnel safety
+       •   Generally flaws must be at least as large as 2% of the penetration
+           thickness, to be detected.
+       •   Access to both sides of the component is required to place the film
+
+
+ULTRASONIC TESTING
+
+
+The use of ultrasonics was started during World War I, in an effort to detect
+submarines. At that time, echo ranging ideas were being tested. Major
+developments in ultrasonics were made during World War II.
+
+Ultrasonic testing (UT) uses high frequency sound waves for the detection of
+both surface and sub-surface flaws. There are a number of principles that can be
+used for flaw detection:
+
+       1. Reflection, in which sound reflects from flaws, boundaries or
+          interfaces
+
+       2. Time, as sound travels at different velocities through different
+          materials
+
+       3. Attenuation, as sound is absorbed and scattered by material
+
+In the pressure equipment industry, ultrasonics is primarily used for establishing
+part thickness, detection of internal flaws and sizing of cracks that intersect the
+surface. Ultrasonic testing is used on pressure equipment during manufacture,
+and in service.
+
+UT techniques can be used to examine pressure equipment and components that
+are cast, forged, rolled and welded. Lined pressure vessels can be tested, as well.
+Typical discontinuities that can be detected are:
+
+                Laminations                            Lack of Fusion
+                Voids                                  Seams
+                Cracks                                 Forging Laps
+                Inclusions                             Rolling Laps
+                Bursts                                 Incomplete Penetration
+                Flakes                                 Corrosion
+                Lack of Bonding
+522   B1 •Third Class • SI Units
+
+
+
+               Ultrasonic testing is often used for thickness measurement, with accuracies of
+               better than 1%. This makes UT suitable for corrosion measurements and is often
+               the method used for corrosion surveys.
+
+               UT examination of welds, in piping, is carried out in accordance with the
+               requirements of Section V, Article 5, of the ASME Code.
+
+               UT makes use of high frequency sound waves emitting from a vibrating wafer of
+               material, having the ability to convert mechanical to electrical energy. Fig. 24
+               shows how the process works. The sound waves penetrate materials at some
+               known velocity, depending on the composition and density of the material.
+               Providing there is a good coupling medium between the vibrating wafer
+               (transducer) and the material to be inspected, the sound waves penetrate the
+               material and reflect back through the couplant (usually water, glycerine, or oil), to
+               the transducer. The couplant is the material that is used to make the connection
+               between the probe and the material being tested. This, in turn, converts the
+               signal to an electrical impulse, which is then revealed as an indication on an
+               oscilloscope. The height and width of the indication can be related to the
+               thickness of the material, being examined. The exact depth, location and profile
+               of the flaws can be determined by UT.
+
+               The acceptance standards for UT are similar to those provided for RT.
+Chapter 14 • Welding Procedures and Inspection     523
+
+
+
+                                          FIGURE 24
+                                          Schematic of
+                                          Ultrasonic Inspection
+      524      B1 •Third Class • SI Units
+
+
+
+                        The section of an NDE process, to reveal weld imperfections in pipe
+                        components, will be determined by the engineering requirements of the
+                        weldments. Engineers specify particular NDE methods. Fig. 25 illustrates weld
+                        defects detected by various inspection methods previously described.
+
+FIGURE 25
+Weld Defects
+                                         Chapter 14 • Welding Procedures and Inspection   525
+
+
+
+
+OBJECTIVE 8
+Explain the requirements and process for Weld Procedure and
+Welder Performance qualification, per the ASME Code, Section 9.
+
+
+
+
+INTRODUCTION
+
+
+The Alberta Boilers Safety Association has adopted, as part of the Safety Codes
+Act, the American Society of Mechanical Engineers (ASME) Boiler and Pressure
+Vessel Codes. The following is taken from the Design, Construction and
+Installation of Boilers and Pressure Vessels Regulation, page 13:
+“13(1) - Where a person intends to construct, alter or repair any boiler, pressure
+vessel, fitting or pressure piping system by welding, he shall comply with the
+requirements of the ASME Boiler and Pressure Vessel Code, Section IX Welding
+and Brazing Qualifications, as adopted in section 5(1)(d) of this Regulation.”
+ASME Section IX is divided into two parts:
+       1. QW – Requirements for Welding
+       2. QB – Requirements for Brazing
+This module will introduce the student to ASME Section IX Part QW,
+Requirements for Welding. It is recommended that the student have available
+ASME Section IX, for reference.
+There are two reasons for establishing Section IX:
+
+       •   Procedure qualification
+       •   Performance qualification
+
+
+PROCEDURE QUALIFICATION
+
+Procedure qualification determines if the material to be welded has the required
+properties for the intended application. Tests evaluate the metallurgical and
+mechanical properties of the material, but not the skill of the individual
+performing the weld.
+Before a manufacturer can build ASME Code boilers and other pressure vessels,
+he must show that this method of welding or procedure complies with the Code.
+In other words, the welding procedure must be qualified under Code provisions.
+      526      B1 •Third Class • SI Units
+
+
+
+                        To qualify a welding procedure, the manufacturer must supply a detailed written
+                        description of the procedure, listing such information as:
+
+                                •   Type of welding process
+                                •   Type and thickness of material to be welded
+                                •   Welding electrode specifications
+                                •   Method of material preparation
+                                •   Type of heat treatment to be used
+                        In addition, he must supply test plates that have been welded according to this
+                        procedure. These test plates are then subjected to tension and bend tests, in
+                        order to prove their soundness.
+                        Fig.26 shows a welded test plate, with sections or coupons marked, according to
+                        the type of test to be used.
+
+FIGURE 26
+Welded Test Plate
+
+
+
+
+                        PERFORMANCE QUALIFICATION
+
+
+                        A pressure welder must hold a Pressure Welder’s Certificate of Competency.
+                        Qualifying for a Pressure Welder’s Certificate of Competency requires a welder
+                        to hold a First Class Certificate of Proficiency or a journeyman welder’s red seal
+                        certificate of competency from a jurisdiction, outside Alberta.
+                        To receive the Grade B Pressure Welder’s Certificate of Competency, a welder
+                        must first pass a performance qualification test conducted by an ABSA
+                        Inspector. A welder failing to pass this performance qualification test cannot be
+                        retested for a period of one month, unless permitted to do so by an inspector.
+                        The certificate expires two years after the testing date. A welder must apply to
+                        an accredited organization for retesting, before the expiry of the card.
+                                         Chapter 14 • Welding Procedures and Inspection   527
+
+
+In addition to the two-year rule of expiration, the welder’s performance
+qualification can expire for the following reasons:
+
+       •   The welder has not welded with the process for six months, or more
+
+       •   When specific reasons exist to question the welders’ ability
+
+Each corporation, engaged in pressure welding, is responsible for the welding
+done by its personnel. Welders are not permitted to perform any welding
+process on a boiler, pressure vessel, pressure piping system, or pressure fitting
+unless they have proven qualifications to properly perform that specific welding
+process.
+
+Performance qualification testing of welders must be in accordance with:
+
+       •   Safety Codes Act “Pressure Welders Regulations”
+
+       •   ASME Section IX–“Welding and Brazing Qualifications”
+
+The following two components have to be completed, when conducting
+performance qualifications:
+
+       1. Testing
+       2. Documentation
+
+Testing
+
+The welder must present a Pressure Welder’s Certificate of Competency, as
+proof of eligibility to take the performance qualification test. Welding on any
+boiler and pressure vessel equipment, in the province of Alberta, requires writing
+and qualifying the Welding Procedure Specifications (WPS). ASME Section IX,
+Article III, Welding Performance Qualification, sets the standards for the
+performance qualification of the welder and welding operator.
+
+The welder completes this test in accordance with a welding procedure
+specification, which is registered to the accredited organization, by ABSA.
+Successful completion of the test verifies to the manufacturer, contractor, or
+owner of the pressure equipment that the welder has the ability to produce
+sound welds.
+
+Documentation
+
+An Inspector administers the performance qualification test. Upon successful
+completion of a test, the candidate is issued a performance qualification card by
+the presiding examiner.
+

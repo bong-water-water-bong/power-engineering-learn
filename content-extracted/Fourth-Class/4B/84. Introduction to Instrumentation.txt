@@ -1,0 +1,431 @@
+                                                                          4th Class • Part B1
+
+                                                          CHAPTER 84
+
+
+                   Introduction to Instrumentation
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the overall purpose and function of plant instrumentation systems.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the concept and basic components of a control loop.
+
+    2. Describe the various means by which control signals are transmitted.
+
+    3. Describe the function of transducers.
+
+    4. List and describe the types of instrumentation which are not necessarily part of a
+       control loop.
+
+
+
+
+                                                                                                297
+                                                        Unit 20 • Chapter 84 • Introduction to Instrumentation
+298
+
+
+      INTRODUCTION
+      A plant operator is required to become familiar with the general plant layout, and have a basic knowledge
+      of plant equipment and of the instrumentation involved in the automation of the plant. A Fourth Class can-
+      didate should be able to recognize and identify various instrumentation components involved in plant pro-
+      cesses.
+      There are many ways of categorizing instrumentation. At an introductory level, the purposes of instruments
+      can be broadly organized into two groups: those which control a process and those which simply give us
+      information and/or safeguard the condition of the process. The first includes the components of a control
+      loop; the second includes indicators, alarms and shutdown devices. In this chapter, we will survey these two
+      groups.
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 20 • Chapter 84 • Introduction to Instrumentation                                                           299
+
+
+
+  O BJECTIVE 1
+    Describe the concept and basic components of a control loop.
+
+
+
+
+CONTROL LOOPS
+Open and Closed Loops
+There are many ways to implement control of a process using mechanical, pneumatic, electrical, analog and
+digital techniques. Regardless of the method used, the basic theory is similar.
+A simple example of manual control is illustrated in Figure 1, where steam is used to maintain the tempera-
+ture of water close to the desired value.
+Figure 1          Manual Control Water Heating System
+
+
+
+
+Cold water enters at the left end of the heat exchanger and warm water is discharged at the right. A manually
+operated valve is used to control the steam flow into the heater. If variables such as: water flow, steam flow
+and steam quality are constant, the outlet temperature of the water could be maintained at the desired value
+simply by opening the steam valve the correct amount and leaving it there. However, if the temperature of
+the incoming cold water changes, or if the quantity of heated water required varies, the outlet temperature
+would deviate from the desired value unless the opening of the steam valve is manually readjusted.
+If the flow of cold water increased due to an increase in pump discharge pressure, or if the pressure of the
+steam decreased, the result would be a decrease in the temperature of the water at the outlet. To compen-
+sate for such disturbances in the water heating process and maintain the desired water temperature, the
+operator must open the steam valve further to supply the correct energy input to the heat exchanger.
+This type of control system is called manual, or open loop. There is no other way to change the control valve
+opening except manually because no intelligence about the process variable (the variable being controlled)
+ever automatically reaches the control valve to change its position. The operator must check the thermom-
+eter frequently to see if there is any error or deviation (the diﬀerence between desired and actual values of
+the process variable) and verify whether the error is moving in an increasing or decreasing direction.
+An open loop process control system similar to this one needs constant attention. The desired value of the
+process variable is diﬃcult to maintain.
+To overcome many control problems, automatic, or closed loop, control systems are used. An example of an
+elementary automatic control system is shown in Figure 2.
+
+
+
+
+                                          Fourth Class • Part B1
+                                                          Unit 20 • Chapter 84 • Introduction to Instrumentation
+300
+
+
+      Figure 2          Automatic Control System
+
+
+
+
+      Components and Definitions
+      Process
+      A process may be defined as an operation that uses energy to produce a change in a material, or an energy
+      conversion. The process may take many forms. It may be the maintenance of water level in a boiler or tank,
+      the control of the flow rate of various liquids and gases or the maintenance of pressure in a vessel.
+
+      Controlled or Process Variable
+      The process variable may be a quantity of energy or material which is to be adjusted to a definite value. Ex-
+      amples of process variables are pressure, level, flow, temperature and composition.
+
+      Set Point
+      The set point is the desired value of the process variable. In Figure 2, the desired temperature of water from
+      the heater may possibly be 80°C. In another example, a boiler operator will want to maintain boiler pressure
+      as close as possible to a desired value or “set point”.
+
+      Error
+      Error, often referred to as deviation, is the diﬀerence between the actual value of the controlled variable and
+      the set point. It is the margin by which an automatic controller misses the desired value.
+
+      Sensing or Measuring Element
+      This name refers to the device that measures the value of a controlled variable. Sensing elements, also called
+      detectors or sensors, are used to convert a measurement, such as pressure, temperature or flow, to a move-
+      ment or signal that can be used for transmission to a controller, recorder or indicator.
+
+      Disturbance
+      The process may be subjected to a disturbance or upset of some sort; otherwise, there would be no need for
+      a control system. A disturbance in a process may take the form of changing flow rate, a variation in tempera-
+      ture or pressure or a number of other factors. Basically a disturbance is any change in the process, be it large
+      or small, that cannot be predicted.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 20 • Chapter 84 • Introduction to Instrumentation                                                              301
+
+
+Manipulated Variable
+This is the variable which is adjusted to bring the process variable back to the desired value or set point. In
+most cases, the manipulated variable is some form of flow. In the situation shown in Figure 1, an operator
+must adjust the control valve manually to permit adequate steam flow (the manipulated variable) to the heat
+exchanger, so the water will be as close as possible to the desired temperature.
+
+Transmitter
+In some control systems, the sensing element may be located in a controller close to the process. However, in
+many larger installations, the controller may be in a control room far from the process, so it is not feasible to
+locate the sensing element with the controller. The sensing element will be located at the process measure-
+ment site, and its output will be converted to a longer range signal by a transmitter. The sensing element and
+transmitter are always located together.
+The signal may be transmitted over fairly long distances; in a large plant the sensing element and trans-
+mitter in Figure 2 could be separated from the controller by a substantial distance.
+
+Indicators and Recorders
+Indicators, such as thermometers and pressure gauges, can usually be located close to their respective pro-
+cesses as well as in the control room, to instantly show the values of diﬀerent variables to the operators and
+maintenance personnel.
+Recorders normally consist of one or more pen mechanisms, whose instantaneous position indicates the
+value of the variable (pressure, temperature, level or flow) being monitored or recorded on a chart for future
+reference. When a recorder is placed near the process or point of measurement, the sensing element may
+be located directly in the recorder. If the recorder is in a remote location, the respective transmitter output
+signal is used to position the pen on a recorder, as shown in Figure 2.
+A recorder pen continuously marks the value of a monitored variable on a chart moving at a constant speed.
+Since the time is printed on the chart, an operator can see the instantaneous value of the variable and how it
+changed with time. An indicator and/or recorder may also be built directly into a controller for simultaneous
+observation and control.
+Newer systems will input digital data signals into computer systems where the values can be charted, graphed
+and printed in a variety of diﬀerent ways.
+
+Controller
+The controller is a very important component of an automatic control system, as it is the instrument that
+responds to the value of the process variable (in Figure 2, it is temperature) and positions the final control
+element. It continuously compares the value of the process variable (usually a transmitter output signal) with
+the set point.
+The set point signal may be adjusted manually by an operator, by a computer or by another instrument. If
+the process variable deviates from the set point, the controller output will take corrective action by changing
+the magnitude of its output signal to the final control element, such as a control valve. Repositioning of the
+control valve in Figure 2 will alter the rate of flow of the manipulated variable (steam flow) to bring the pro-
+cess variable (temperature) back toward the set point. Controllers are normally equipped with an automatic/
+manual transfer station, which allows an operator to switch the process from automatic to manual or vice
+versa, with little delay and minimum process upset.
+
+Final Control Element
+This is the component of a control system that adjusts the value of the manipulated variable. The control
+valve in Figure 2 is the final control element in that controller loop, while a damper may be used to provide
+the correct air supply in a boiler combustion control loop.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                          Unit 20 • Chapter 84 • Introduction to Instrumentation
+302
+
+
+      Automatic Process Control Principles
+      The manually controlled water heating system, shown in Figure 1, has been converted into one automati-
+      cally controlled in Figure 2. A sensing element, transmitter and controller are placed in the form of a control
+      loop between the product outlet (hot water) and the final control element (control valve). The opening of
+      this control valve can be varied by a change in air pressure, called a pneumatic signal, from the controller.
+      Similarly, a pneumatic signal is sent to the controller from the transmitter.
+      During normal operation, the control valve permits the required amount of steam flow into the heat ex-
+      changer to raise the water temperature to the final desired value. If the final, or discharge, temperature of
+      the water should drop, the temperature sensing element will sense this change and produce a proportional
+      change in output from the transmitter. The transmitter output, representing the value of the process variable
+      (temperature), is compared with the set point signal in the controller. Since the temperature of the water has
+      dropped, there will be an increased diﬀerence between the two signals.
+      The controller will respond to this deviation by generating an increased output signal, which opens the con-
+      trol valve further to increase the steam flow and, thus, the water temperature. Alternately, if the tempera-
+      ture of the water from the heater should increase, the sensing element will sense this change and cause a
+      proportional change in the transmitter output; this will cause the controller output to close the control valve
+      further and reduce the heat energy input to the heat exchanger.
+      Comparing the open loop (or manual) control system in Figure 1 with the automatic (or closed loop system)
+      in Figure 2, it can be seen that the open loop system has no way of changing the position of the control valve
+      because no intelligence about the process variable (temperature in this example) ever automatically reaches
+      the control valve to change its position. An operator must notice changes in temperature on the thermome-
+      ter and adjust the flow of steam to the heater. In the closed loop system, in Figure 2, the value of the process
+      variable is fed back to the controller constantly, so corrective action can be made more accurately and quickly
+      to keep the process closer to the desired value.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 20 • Chapter 84 • Introduction to Instrumentation                                                             303
+
+
+
+  O BJECTIVE 2
+    Describe the various means by which control signals are transmitted.
+
+
+
+
+SIGNAL TRANSMISSION
+Signals, or information related to measurement and control of diﬀerent processes, must often be transmit-
+ted from one location to another. Some of the most common types of signal transmission follow.
+
+Mechanical
+This type of signal transmission may be in the form of a mechanical link between two points quite close
+together. Common examples are linkages between a damper and a damper drive on a boiler combustion
+airflow control, or between a pressure sensing element and the pointer on a pressure gauge.
+
+Hydraulic
+Hydraulic pistons, often actuated by oil, are used where an extremely large output force is required. Com-
+mon examples are found on gas and steam turbine governors
+
+Pneumatic Signals
+Pneumatic instruments use compressed air as a means of signal transmission. The most common signal
+range is 20 to 100 kPa, which means that the minimum value of the signal is 20 kPa and the maximum is 100
+kPa.
+The main advantages of pneumatic signals include:
+     • The instruments are quite simple and provide trouble-free operation.
+     • These instruments may be less expensive than the corresponding electronic instruments.
+     • They are safer to operate as there is no risk of electric shock, fire or explosion.
+Their disadvantages are:
+     • The pneumatic signal may not be satisfactory when it must be transmitted over long distances. There
+       is always a lag or delay between the time a change in signal takes place at the transmitting location,
+       and the time that the change in signal is sensed at the receiving end. This lag or delay is the result of
+       pressure taking a while to build up at the other end of the line when the controller output increases.
+       But, after a time, the pressure will equalize.
+     • The cost of tubing for pneumatic signals is greater than for electrical wiring.
+     • Ensuring a clean, dry air supply may be costly. Also, dirty, wet air will produce freezing in the lines
+       and plugging.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                           Unit 20 • Chapter 84 • Introduction to Instrumentation
+304
+
+
+      Electrical Signals
+      Electrical signals may be classified into groups as follows:
+
+      Voltage Signal
+      A very common voltage signal is one that operates electrical motor drives. Voltage signals from diﬀerent
+      sources are applied to sequential control of boilers. If a flame scanner senses a burner flame, it will gener-
+      ate a voltage signal to maintain a fuel valve in an open position. Another example on a boiler is a low-water
+      fuel cutoﬀ. If the water level drops below a preset minimum, a float will close a switch to start a feedwater
+      pump, but if the pump should fail to start, a further drop in level will open the electrical circuit to close the
+      fuel valve.
+      Certain temperature sensing elements, which will be studied in a later chapter, generate a voltage when
+      exposed to hot substances.
+      As with pneumatic signals, transmission of voltage signals over long distances creates problems due to the
+      resistance of the conducting wires.
+
+      Current Signal
+      Direct currents have been widely accepted in industry as a means of signal transmission.
+      A series circuit formed by a signal loop will have the same current at the transmitting and receiving ends,
+      even if it is transmitted over long distances. The most common signal range is 4 to 20 milliamperes. When
+      required, DC current signals can easily be converted to voltage signals by placing a known resistance in the
+      series circuit and measuring the voltage drop across this resistance.
+      The voltage variation across the resistance will be proportional to the current flow, according to Ohm’s Law.
+      In most applications, AC signals are not suitable for remote transmission.
+
+      Analog Signals
+      The signals described so far are continuous in nature, as they always have some value between minimum and
+      maximum. For instance, the common pneumatic signal range is 20 to 100 kPa, which means that the usual
+      signal always varies between a minimum of 20 kPa and a maximum of 100 kPa. Under no normal circum-
+      stance does the signal decrease to zero kPa. These types of signals are called analog signals.
+
+      Digital Signals
+      The opposite of an analog signal is one that is digital, as the value of this signal is either at the minimum or
+      maximum. Digital signals are mostly electrical in nature and can be compared to an electrical relay or switch.
+      When the relay or switch is closed, the output will be at maximum; when the switch is open, output will be
+      zero. This occurrence results in a series of pulses. More time and space will be devoted to this form of control
+      in a future chapter dealing with computer control.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 20 • Chapter 84 • Introduction to Instrumentation                                                             305
+
+
+
+  O BJECTIVE 3
+    Describe the function of transducers.
+
+
+
+
+TRANSDUCERS
+A transducer is an instrument, or device, that receives one form of energy and converts it to another. It is-
+sometimes called a converter.
+Some common types of transducers are:
+
+Current-to-Pneumatic
+In many control systems the transmitters, recorders and controllers may have electrical input and output
+signals, yet the control valve requires a pneumatic signal to open or close. A current-to-air (I/P) converter or
+transducer is used to change the electrical signal into one that is pneumatic.
+
+Pneumatic-to-Current
+This type is the opposite to the previous transducer. It accepts a pneumatic signal at the input to the instru-
+ment and produces an electrical signal at the output (P/I).
+
+Photoelectric Transducer
+This transducer accepts light from some source at the input to the instrument, and converts it to an analog
+or digital signal that can then be used for indication or control purposes.
+A flame scanner on a boiler is a common example. The burner circuit of a boiler remains energized as long as
+the flame scanner senses the light from the fire. If the flame should go out, the scanner will generate a signal
+causing the fuel valve to close immediately.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                           Unit 20 • Chapter 84 • Introduction to Instrumentation
+306
+
+
+
+        O BJECTIVE 4
+          List and describe the types of instrumentation which are not necessarily part of a
+          control loop.
+
+
+
+      NON-CONTROL LOOP INSTRUMENTATION
+      In addition to the types of devices already described in this chapter, there are many other uses for
+      instrumentation. Sometimes these instruments are also called “controls”, but, strictly speaking, a control is a
+      special device that maintains a set point, as previously discussed. A process may be equipped with numerous
+      instruments not performing control functions at all. Instead, they are used to provide:
+           • Monitoring of process conditions.
+           • Alarms, indicating improper or hazardous operating conditions.
+           • Methods of shutting down equipment, especially when operating in unsafe conditions.
+           • Remote operation of isolation valves.
+          • Logic systems for the proper start up of equipment.
+      Devices in these types of services have special names, depending on their function. The following is a brief
+      overview of these functions.
+
+      Indicators
+      Typical indicators include the familiar temperature, pressure, flow and level gauges. There are, however,
+      many other measurements the operator may need to know in order to properly operate a process. These
+      include valve position, density, composition, dew point, stress, weight, vibration, rotating shaft position,
+      smoke, heat, fire and flame detection, presence of toxic gases, viscosity, pH, conductivity, turbidity, rotational
+      speed and radiation levels.
+      Indicators may be used to provide a single local or remote reading, or they may be connected to other de-
+      vices. In many cases, they serve as the sensing element of a control loop.
+
+      Switches
+      Like indicators, switches may be used in special applications or incorporated into control systems. They often
+      act like indicators. There are, for example, high pressure switches and low level switches. In either capacity,
+      a switch will sense a process condition and then initiate a signal to an alarm, shutdown system or startup/
+      shutdown logic system. Another example would be the low-water level fuel cut-oﬀ switch on an automati-
+      cally fired boiler.
+      Switches are often connected into systems where information is passed from one device to another. The
+      term “relay” is used in this context. A shutdown relay, for example, is a switch that transfers the shutdown
+      signal between two devices, often converting the signal in the process. An example would be a solenoid valve
+      that receives an electric signal and passes it on as a pneumatic signal.
+      Switches come in many diﬀerent designs, from actual mechanical devices to computer “bits”; they can turn
+      pneumatic, hydraulic, electrical, electronic or digital signals on or oﬀ. Instrumentation specialists often use
+      the general term “contact closures” to identify this whole range of devices.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 20 • Chapter 84 • Introduction to Instrumentation                                                                307
+
+
+Alarms
+Alarms use indicators, or switches, as sensing elements. They give us a visual and/or audible indication of
+unsafe or improper operating conditions. They can be displayed on specially lit panels, called annunciators,
+or on computer terminal screens.
+Alarms connected on dedicated circuits to specific switches on the equipment are often called “hard wired”
+alarms. Their alarm points can only be changed by changing the limit points of the switch. Computer based
+alarms often use process indicators as their source; the alarm points can be changed on the computer screen.
+These are referred to as “soft ” alarms and give the operator the flexibility, in special circumstances like start-
+ups, to assign the alarms as close to a particular operating point as desired, providing a quick audible indica-
+tion of problems.
+Alarms are sometimes confused with trips (or shutdown) switches. Although alarms and trips are often con-
+nected in shutdown systems, they are separate devices. The alarm itself does not shutdown equipment.
+
+Logic Devices
+Switches, relays and indicators can be incorporated into automatic “decision making” systems such as Pro-
+grammable Logic Controllers (PLC). These systems may shut down or start up equipment in a very specific
+sequence. An example is the startup system of an automatic boiler, in which the burner ignition equipment
+(igniter and fuel valves) is operated in accordance with a sequence timer and various interlocks, or “permis-
+sives”, such as air and fuel pressure switches.
+Logic systems are also used in batch processing, such as pumping operations, where the tanks are filled
+in sequence. Logic systems can have dedicated wiring, similar to hard wired alarms, or may operate from
+computer software using a device such as a PLC. In processes such as air compression, where pressure, cur-
+rent and other conditions must be satisfied during the starting sequence, logic systems are often used for
+sequencing motor starts and stops.
+
+
+
+
+                                            Fourth Class • Part B1
+

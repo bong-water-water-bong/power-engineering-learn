@@ -1,0 +1,1858 @@
+Part A2                              CHAPTER 8
+
+                               AC Theory and
+                                   Machines
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Explain the creation of single phase and three-phase alternating power; define
+          cycle, frequency and phase relationships (voltage/current) for AC sine waves.
+
+       2. Define the following terms and explain their relationships in an ac circuit:
+          capacitance, inductance, reactance, impedance, power factor, alternator
+          ratings (kVA and kW).
+
+       3. Describe the stator and rotor designs, operation, and applications for salient
+          pole and cylindrical rotor alternators.
+
+       4. Describe water, air and hydrogen cooling systems for large generators.
+
+       5. Explain parallel operation of alternators and state the requirements for
+          synchronization. Describe manual and automatic synchronization.
+
+       6. Describe the design, applications and operating principles for large three-
+          phase squirrel cage and wound rotor induction motors.
+
+       7. Describe the design and operating principle of synchronous motors.
+
+       8. Explain variable speed control, variable speed starting, and step starting for
+          large induction motors.
+
+       9. Explain the principles and applications of power transformation. Perform
+          transformer calculations.
+
+       10. Describe the designs and components of typical core and shell type
+           transformers, including cooling components.
+                                                                           285
+                                                      Chapter 8 • AC Theory and Machines           287
+
+
+
+
+ OBJECTIVE 1
+Explain the creation of single phase and three-phase alternating
+power; define cycle, frequency and phase relationships
+(voltage/current) for AC sine waves.
+
+
+
+
+ALTERNATING CURRENT
+
+
+Almost all of the electrical power supplied at the present day is in the form of
+alternating current. It has two major advantages over direct current. Firstly, it can
+be generated without the limits imposed by commutators, and secondly, after
+generation its voltage can be very easily transformed up or down for
+transmission and distribution. Alternating current power may be generated and
+distributed at a higher voltage and then reduced in voltage closer to the location
+of the load (user).
+
+Simple AC Generator
+
+Fig. 1 shows a simple AC generator composed of a simple loop, a pair of slip
+rings, and an electromagnet supplying the magnetic field. The slip rings and
+brushes provide the connections from the loop to the external circuit. Through
+the use of slip rings, one side of the loop is always connected to the same side of
+the external circuit rather than having the connections reversed every half turn as
+with the simple commutator used with the DC generator.
+
+                                                                                        FIGURE 1
+                                                                                        Simple AC Generator
+      288     A2 •Third Class • SI Units
+
+
+
+                       Fig. 2 shows the rotation of a conductor through a magnetic field. The rotation is
+                       marked in 12 positions. Each of the 12 conductor positions is shown on the
+                       graph, with the emf (electromotive force) that is being generated at that point.
+                       The conductor starts at the 0 position, with no lines of flux being cut in the
+                       magnetic field and no emf being generated. At position 1, lines of flux in the
+                       magnetic field are being cut, and a positive emf is being generated, as shown on
+                       the sine wave graph at position 1. The emf increases until the conductor reaches
+                       position 3 or 90°, where the maximum lines of flux are being cut. The emf
+                       decreases as the conductor passes through positions 4, 5, and is back at 0 when it
+                       passes position 6 or 180°.
+
+                       As the conductor moves past position 7, it is again cutting lines of flux in the
+                       magnetic field. The conductor is moving in the opposite direction, in relation to
+                       the lines of flux of the magnetic field, and the emf generated is now in the
+                       opposite direction (negative). At position 9, the conductor is cutting the
+                       maximum number of flux lines creating the maximum negative emf. When the
+                       conductor again reaches position 0, no lines of flux are being cut, and no emf is
+                       being generated. One revolution of 360° has been completed.
+
+                       The emf values corresponding to the 360° rotation takes the form of a sinusoidal
+                       (sine) wave. As the conductor continues to rotate, the alternating voltage and
+                       current induced in the loop is transferred directly to the external circuit.
+
+
+FIGURE 2
+Sine Wave Generation
+
+
+
+
+                       CYCLE AND FREQUENCY
+
+
+                       Passage of the conductor across two poles produces one cycle. On the sine wave
+                       diagram this means from zero through positive maximum, negative maximum
+                       and back to zero. The number of times that this occurs in one second determines
+                       the frequency in cycles per second (or Hertz) of the generator output.
+                                                     Chapter 8 • AC Theory and Machines   289
+
+
+The generator shown in Fig.1 and Fig. 2 is a two-pole machine. One revolution
+of the armature conductors results in one cycle of the generated emf. The cycles
+per second occurring in the circuit would then be equal to the number of
+revolutions per second.
+
+A two-pole alternator has two field poles on the rotor (rotating field
+construction). Each time the rotor makes one revolution; one complete cycle is
+produced at the alternator terminals. In order to produce 60 Hz power, the rotor
+must turn 60 r/s, or 3600 r/min.
+
+A four-pole alternator has four field poles so each time the rotor makes one
+revolution; two complete cycles are produced at the alternator terminals. Using
+the same logic as before, the rotor would have to turn at 1800 r/min to produce
+60 Hz power.
+
+The relationship between the number of poles in the machine and its speed gives
+the frequency of the supply, that is:
+
+                                 Poles r/min
+       Frequency (cycles/s) =         ×      = Frequency (Hertz)
+                                  2      60
+
+The power frequency used in North America is 60 Hz. In Europe and most of
+Asia and Africa it is 50 Hz.
+
+
+PHASE RELATIONSHIP
+
+If an AC voltage is applied to a circuit it will produce an AC current flow. If the
+voltage and the current reach their maximum values at the same time they are
+said to be “in phase.” This would be the case in a circuit having only resistance.
+A sine wave with voltage and current in phase is shown in Fig. 3 (a).
+
+
+When the current reaches its maximum later than the voltage it is said to be a
+lagging current. This would occur in a circuit having an inductive load. An
+inductive load is usually one containing a coil or coils, very often around a
+magnetic core. A sine wave with a lagging current is shown in Fig. 3 (b).
+
+If the current reaches its maximum earlier than the voltage it is said to be a
+leading current. This would occur in a circuit having a capacitance load. A
+capacitive load is the opposite of a capacitor or any capacitive circuit to the flow
+of current. Capacitors consist of two conductors separated by an insulating
+material. They are used in telephone and radio circuits.
+A sine wave with a leading current is shown in Fig. 3 (c).
+      290      A2 •Third Class • SI Units
+
+
+
+FIGURE 3
+Phase Relationships
+
+
+
+
+                        THREE-PHASE ALTERNATING POWER
+
+
+                        A balanced three-phase circuit can be looked upon as a combination of three
+                        single-phase circuits as far as the relationships of current, voltage, and power are
+                        concerned.
+
+                        In the case of the three-phase alternator, the coil windings are connected in three
+                        different groups, one for each phase. In this manner, three different voltages,
+                        identical in magnitude but displaced from each other by 120° are produced. If
+                        the coil outputs were connected to separate circuits, each circuit would carry
+                        single-phase power. When the three coil connections are connected to the same
+                        circuit, it carries all three phases, or three-phase power.
+                                                    Chapter 8 • AC Theory and Machines          291
+
+
+The three-phase alternator in Fig. 4 is similar to the simple loop machine, having
+a stationary field and rotating conductors. It has three rotor windings spaced
+120° apart. Fig. 5 shows the three separate voltage sine waves generated by the
+alternator in Fig. 4. Each of the sine waves E1, E2, and E3 are separated or
+displaced by 120 electrical degrees. If the alternator output is connected to a
+single circuit the result is three-phase power.
+
+                                                                                     FIGURE 4
+                                                                                     Three-Phase Alternator
+                                                                                     (Courtesy of Prentice
+                                                                                     Hall)
+
+
+
+
+                                                                                     FIGURE 5
+                                                                                     Three-Phase Power
+                                                                                     Sine Waves
+
+
+
+
+Fig. 5 shows three identical single-phase sine waves, each displaced by 120
+electrical degrees. A conductor passing across the faces of one N and one S pole
+in turn completes one cycle, and this is termed 360 electrical degrees.
+
+If the amount of rotation required to accomplish this were divided into thirds
+and three conductors were placed on the armature so that one conductor was in
+each of these thirds, then these conductors would be spaced 120 electrical
+degrees. When rotated, each of the conductors would produce a voltage, which
+would vary as a sine wave, and the combined voltages would appear as in Fig. 5.
+292   A2 •Third Class • SI Units
+
+
+
+               In a single-phase circuit the flow of power is pulsating. Where the current and
+               voltage are in phase the power will be zero twice during each cycle. Although the
+               power to each of the three phases of the three-phase circuit is pulsating, the total
+               three-phase power supplied to a three-phase circuit is constant. Because of this
+               the operating characteristics of three phase machines in general are superior to
+               those of similar single-phase machines. Three phase machines are smaller, lighter
+               in weight and more efficient than single-phase machines of the same rated
+               capacity.
+
+
+               ALTERNATORS
+
+
+               Alternators are generators that produce alternating current. Alternators may be
+               built the same way as the simple loop machine, having a stationary field and
+               rotating conductors. However, it is more practical to build them with a rotating
+               field and stationary conductors (Fig. 6). The rotating field is obtained by exciting
+               windings on the rotor with DC power supplied through a pair of slip rings. Small
+               portable alternators use a permanent magnet on the rotor. The stationary
+               conductors are called the stator.
+
+               The advantages of an alternator with a rotating field are:
+
+                       1. Brushes and slip rings carry only the excitation current, which has a
+                          much smaller voltage and amperage than the current supplied by the
+                          stator to the output terminals.
+
+                       2. The size of the rotating mass is reduced.
+
+                       3. Only one pair of slip rings is required for a three-phase rotating field
+                          alternator versus a minimum of three rings for a three-phase
+                          stationary field alternator.
+
+                       4. It is easier to insulate the output leads, especially important when
+                          operating at high voltages.
+Chapter 8 • AC Theory and Machines       293
+
+
+
+                              FIGURE 6
+                              Two-Pole Alternator
+                              (Single-Phase)
+294   A2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 2
+               Define the following terms and explain their relationships in an ac
+               circuit: capacitance, inductance, reactance, impedance, power
+               factor, alternator ratings (kVA and kW).
+
+
+
+
+               CAPACITANCE
+
+
+               A capacitor consists of two conductors separated by an insulating material. They
+               are used in telephone and radio circuits. Power companies also use capacitors to
+               correct the effects of inductive loads. The amount of charge that a capacitor
+               receives for each volt of applied potential is called the capacitance of the
+               capacitor. The unit of capacitance is the Farad (F), and the symbol is C.
+
+               Capacitive resistance is the opposition of a capacitor or any capacitive circuit to
+               the flow of current. In a capacitive circuit, the current flowing is directly
+               proportional to the capacitance and to the rate at which the applied voltage is
+               changing (frequency). Therefore if either the frequency increases or the
+               capacitance increases, the current flow increases.
+
+               The vector representation of voltages and currents given in Fig. 3(a) showed that
+               current and voltage in a purely resistance circuit are in phase with each other, the
+               voltage required to overcome the resistance is calculated by V = IR. This is
+               often referred to as the IR Voltage drop.
+
+
+               INDUCTANCE
+
+
+               When a conductor moves relative to a magnetic field so as to pass through or
+               “cut” the magnetic flux, a voltage or emf is induced in the conductor. Whether
+               the conductor is stationary and the field moves, the field is stationary and the
+               conductor moves, or if both move, is immaterial as long as relative movement
+               between field and conductor occurs. When relative movement ceases, production
+               of induced emf ceases. This process is called electromagnetic induction.
+
+               When a current is passed through a conductor, a magnetic field consisting of
+               concentric lines of flux is set up around the conductor. When the current is an
+               alternating current, the field also alternates, building up in one direction, then
+               collapsing into the conductor and building up in the opposite direction.
+                                                     Chapter 8 • AC Theory and Machines   295
+
+
+Lenz's Law is a law of electro-magnetic induction. It states: the direction of an
+induced emf is always such that any current it produces opposes, through its
+magnetic effects, the charge inducing the emf.
+
+Hence, if a current is passed through a coil of wire, the magnetic field in building
+up around each turn of the coil, cuts adjacent turns of the coil and induces an
+emf within them. The total voltage induced in the coil by Lenz's law is a counter
+emf that opposes the voltage applied to the coil. This counter emf produces an
+opposition to current flow within the coil, which is known as self-inductance.
+
+Self-inductance is an opposition additional to that provided by the resistance of
+the coil.      In DC circuits, self-inductance delays the build up of current to its
+maximum value determined by the value of the applied voltage and the coil
+resistance. Once the current reaches its steady maximum value, no further
+induction takes place and self-inductance is no longer a factor. When the circuit
+is opened self-inductance again becomes a factor, this time trying to delay the
+current collapse.
+
+In AC circuits, because of the continually changing current, self-inductance is
+continually a factor in limiting the current through a coil.
+
+Any circuit capable of producing magnetic flux has inductance. A circuit with
+inductive load is usually one containing a coil or coils, very often around a
+magnetic core. Examples are motor, generator and transformer windings. A very
+long conductor can also have some inductance. An example is a transformer
+wire.
+
+Inductance affects the current flow only when the current is changing in value.
+In an AC circuit the current is continuously changing in value. Therefore a
+continuous emf (electromotive force) is also generated. The opposition to the
+current by the inductance is called the inductive reactance, which is measured in
+measured in ohms
+
+
+REACTANCE
+
+Reactance is the combined effect of inductive reactance and capacitive reactance.
+In an inductive circuit the voltage drop IXL, due to the inductive reactance XL,
+leads the current by 90° (the current is said to be lagging) as shown in Fig. 3 (b).
+
+In a capacitive circuit the voltage drop IXC, due to the capacitive reactance XC,
+lags the current by 90° (here the current is termed a leading current). See Fig. 3
+(c)
+      296     A2 •Third Class • SI Units
+
+
+
+                       Inductive reactance causes the current to lag the voltage. Capacitive reactance
+                       causes the current to lead the voltage. When inductive reactance and capacitive
+                       reactance are connected in series, the combined effect is their difference. The
+                       equation for reactance is:
+
+                                            X = XL − XC
+
+                       Where:               X = Reactance (ohms)
+                                           XL = Inductive Reactance (ohms)
+                                           XC = Capacitive Reactance (ohms)
+
+
+                       IMPEDANCE
+
+
+                       When the effects of inductive reactance and capacitive reactance are combined in
+                       one circuit they cannot be added arithmetically because of the phase
+                       relationships. The impedance triangle, Fig. 7, illustrates the method used.
+
+
+FIGURE 7
+Phase Relationships
+
+
+
+
+                                                            Figure 7
+
+                       Impedance is the total opposition in a circuit to the flow of current. It combines
+                       the effect of the resistance and reactance of a circuit. The formula for impedance
+                       is:
+
+                                                  E
+                                            Z =
+                                                  IR
+
+                       Where:               Z = Impedance (ohms)
+                                            E = Effective Applied Voltage (volts)
+                                            IR = Effective Current (amps)
+                                                     Chapter 8 • AC Theory and Machines   297
+
+
+Inductive reactance and capacitive reactance act in direct opposition to one
+another and tend to cancel one another out. The complete expression for the
+impedance of an ac circuit having resistance, inductive and capacitive loads
+connected in series, is:
+
+                    Z =      R 2 + ( X L − X C )2 ohms
+
+Where              Z   = Impedance (ohms)
+                  XL   = Inductive Reactance (ohms)
+                  XC   = Capacitive Reactance (ohms)
+                   R   = Resistance (ohms)
+
+
+POWER FACTOR
+
+
+The power in an AC circuit is equal to the effective current I times the effective
+voltage E at that instant. This is only really true when the current and voltage are
+in phase. When reactance is present, the voltage and current are out of phase. In
+this case the value of power produced is less than E x I. The value of E x I in a
+circuit is also called voltamperes (VA) or kilovoltamperes (kVA). This is called
+the apparent power of a system. The real power in watts is the apparent power
+multiplied by the power factor.
+
+            P (watts) = EI × power factor
+
+                           P
+or      Power factor =
+                           EI
+
+or                kW = kVA × p.f. (power factor)
+
+Relation between different powers is:
+
+APPARENT POWER (VA) =             (ACTIVE POWER)2 + (REACTIVE POWER)2
+      298      A2 •Third Class • SI Units
+
+
+
+FIGURE 8
+Power Phase
+Relationship
+
+
+
+
+                        The relationship of the real power EI cos θ, apparent power EI, and reactive
+                        power EI sin is shown in the phase diagram Fig. 8. The angle between the
+                        apparent and reactive power is θ, and the power factor is cos θ.
+
+                        The term cos θ is known as the power factor and has some value between one and
+                        zero (100% and zero). Because of the large number of induction motors and
+                        other inductive devices the power factor of many such systems is low (75%),
+                        resulting in line losses and substantial voltage drops. To improve power factor a
+                        corrective capacitor can be used. Power factor can be expressed as a percentage
+                        or as decimal value. (75% or 0.75 for example)
+
+                        If the current and voltage are in phase, the power factor is 1. If the current and
+                        the voltage were out of phase by 90 degrees as in a purely reactive or purely
+                        inductive circuit, the power factor would be zero. Then the actual power would
+                        be zero. Normally a circuit contains both resistive and reactive loads. This results
+                        in a power factor between zero and one. The power factors of some common
+                        loads are:
+
+                                Small induction motors -     60 to 80 percent
+                                Incandescent lighting -      95 to 100 percent
+                                Large induction motors -     80 to 90 percent
+
+                        Static capacitors like the pole mounted ones in Fig. 9 can be used to increase the
+                        power factor at a facility such as an industrial plant. They are connected in
+                        parallel with the power lines. The capacitor plates are inside the metal tanks,
+                        immersed in insulating oil for operating at high voltages.
+                                                     Chapter 8 • AC Theory and Machines           299
+
+
+
+                                                                                       FIGURE 9
+                                                                                       Capacitors Used to
+                                                                                       Adjust Power Factor
+                                                                                       (Cooper Industries)
+
+
+
+
+ALTERNATOR RATINGS
+
+
+Alternator capacity is rated in (kilovoltamperes) kVA or (megavoltamperes)
+MVA and also kilowatts (kW) or megawatts (MW) at a specified power factor.
+For example, a generator may be rated at 125 MVA and 100MW at 0.8 lagging
+power factor. The maximum continuous rating (MCR) expressed in MVA is
+based on the nominal values of the stator and rotor currents. Neither of these
+should be exceeded, as the additional losses may damage their respective
+insulating materials.
+
+Alternator nameplates also carry voltage, current, frequency, number of phases,
+and speed ratings. Maximum temperature rise is also stated, along with the type
+of measurement used. Excitation data is also included. It is stated as field voltage
+and field amperes.
+       300         A2 •Third Class • SI Units
+
+
+
+
+                            OBJECTIVE 3
+                            Describe the stator and rotor designs, operation, and applications
+                            for salient pole and cylindrical rotor alternators.
+
+
+
+
+                            ALTERNATORS
+
+
+                            AC generators are usually referred to as alternators. Both single-phase and
+                            three-phase alternators are manufactured, but the three-phase alternator is far
+                            more common in industry. Modern alternators consist of a stator on which the
+                            AC voltage producing windings are placed, and a rotating armature or rotor on
+                            which a DC excitation winding is placed. The rotor’s DC winding is supplied via
+                            slip-rings and produces a magnetic field which when rotated cuts the stator
+                            conductors inducing an AC voltage within them. The AC winding is a distributed
+                            winding. The windings are distributed in slots around the stator very much like
+                            the armature winding of a DC machine.
+
+                            There are two different kinds of rotor, salient pole rotors and cylindrical type
+                            rotors. Cylindrical rotors are used on alternators exceeding 1800 r/min. Steam
+                            and gas turbine-driven alternators will have cylindrical-type rotors, as shown in
+                            Fig. 10 (a).
+
+FIGURE 10 (a), (b)
+Alternator Rotor
+Designs
+(Courtesy of Electrical
+Machinery Mfg.Co.)
+                                                     Chapter 8 • AC Theory and Machines         301
+
+
+The stator consists of a magnetic steel core, built up in laminated sheets. The
+winding is placed in slots in the core in the same manner as the armature winding
+of the DC generator. The rotor carries the field windings, supplied through
+brush gear and slip-rings.
+
+Slow-speed generators not exceeding 1800 r/min such as those driven by diesel
+engines or water turbines have rotors with projecting, or salient, field poles. A
+salient pole rotor is shown in Fig. 10(b). Fig. 11 shows a multi-pole, 240 r/min,
+2140 kW, 60 hertz Allis-Chalmers generator.
+
+Fig. 12 shows a two-pole, 100 MW, 3000 r/min, 50-hertz machine. This figure
+shows the complete turbo generator set including turbines, alternator and exciter.
+
+                                                                                       FIGURE 11
+                                                                                       Salient Pole Generator
+
+
+
+
+Unlike DC generators alternators must be driven at very definite constant speed.
+This is the speed that produces the required frequency of power. For example, if
+60-hertz is required by the power grid, a two-pole machine would have to be run
+at 3600 r/min.
+
+Where a single alternator is supplying a circuit load, the frequency of that circuit
+or system will depend entirely upon that alternator speed. If however, there are a
+number of alternators running in parallel to supply the system, the speed of each
+machine will be locked into the system frequency. The system frequency will not
+vary unless the speed of all the machines changes.
+
+Again, if an additional alternator is to be switched into the system supply it must
+be run up to an exact speed first to correspond with the others. This is termed
+the Synchronous speed. For a 60-hertz frequency system a two-pole machine has
+a synchronous speed of 3600 r/min; a four-pole machine, 1800 r/min;
+twelve-pole, 600 r/min, and so on.
+      302      A2 •Third Class • SI Units
+
+
+
+                        Standard frequency on the North American continent is 60 hertz (Europe 50
+                        hertz) and alternators normally run at 3600 r/min when two-pole, and 1800
+                        r/min when four-pole. The modern turbo-alternator is almost without exception
+                        of two-pole design. The lower operating speed with the four-pole machine is not
+                        generally favorable to a high-pressure turbine design and the unit as a whole is
+                        bulkier and more expensive than a two-pole machine of similar rating. Most
+                        development has therefore been concentrated on the two-pole generator design.
+
+                        The common types of prime movers used to drive alternators are steam turbines,
+                        gas turbines, steam and diesel engines. The types of alternator employed will be
+                        chosen to match the prime mover, and both will be influenced by the required
+                        output, voltage, and so on.
+
+                        The alternator illustrated in Fig. 12 is a multi-pole engine-type generator typical
+                        for use at speeds below 500 r/min. The machine shown has 28 field poles on the
+                        revolving rotor and will run at 257 r/min to generate 60 hertz. Typical output
+                        will be up to 5000 kVA. Alternators for hydro-electric or diesel engine generating
+                        stations are of the slow-speed multi-pole type; in most cases the hydro-station
+                        type will have the alternator shaft disposed vertically. Those for steam or gas
+                        turbine drive are always of the horizontal, cylindrical rotor-type shown in
+                        Fig. 10 (a).
+
+
+FIGURE 12
+Stator and Rotor
+Assemblies for Large
+Engine-Type
+Synchronous
+Generator
+
+
+
+
+                         ROTOR DESIGN
+
+                        The rotor of such machines is forged of solid steel, which may in the largest sizes
+                        have a diameter of some 1070 mm, a body length of 6 m and, with the shaft ends
+                        an overall length of 10.5 m or more. The mass of such a forging may be 50 or 60
+                        tonnes and requires considerable care in testing after manufacture to ensure that
+                        it contains no internal defect.
+                                                  Chapter 8 • AC Theory and Machines        303
+
+
+
+                                                                                  FIGURE 13 (a), (b), (c)
+                                                                                  Rotor Construction
+
+
+
+
+The body of the rotor is slotted to receive the windings. Steel retaining rings
+referred to as end caps or end bells, are shrunk on to hold the end windings in
+position against heavy centrifugal force.
+304   A2 •Third Class • SI Units
+
+
+
+               The rotor is wound as in Fig.13 (b) first. Note that it forms a concentric winding
+               on each of the two rotor poles. Then the slot wedges are fitted and finally the
+               end bells are shrunk over the end turns so that they butt against the slotted rotor
+               body and lock the wedges in position.
+
+               These end caps may be made of non-magnetic steel alloy in order to reduce the
+               stray losses. British and European practice appears to favor magnetic steel
+               because of its higher tensile strength.
+
+               The rotor windings are of copper strip insulated with micanite and held into the
+               rotor slots against centrifugal force by steel wedges. Fig. 13 gives a view of the
+               rotor:
+
+                       (a) Before winding
+                       (b) After winding and before fitting slot wedges and end bells
+                       (c) Complete with end bells, fans and couplings
+
+
+               STATOR DESIGN
+
+
+               The basic features of the stator are the core, built up from segmental steel sheets
+               and the windings of copper insulated with micanite and carried in slots in the
+               inner periphery of the core. A stator frame is necessary to support the core and
+               windings and provide an enclosure for circulation of the gaseous coolant.
+
+               The stator core is built up of slotted segments made of special silicon alloy steel
+               sheets 0.35 to 4 mm thick. These are keyed into the stator frame and clamped
+               longitudinally. Radial ducts are provided for cooling purposes at intervals along
+               the length of the core, these being formed by I-section spacers spot-welded to
+               adjacent segments.
+
+               Stator windings for large turbo-alternators are of the bar type usually formed
+               from rectangular section copper conductors, the number of conductors per slot
+               being chosen to suit the winding arrangement. This will always be of the three-
+               phase type, the conductors being circumferentially arranged in six groups. Long
+               end windings are necessary to connect the winding groups and special
+               precautions must be taken to support these. They are secured firmly to brackets
+               and numerous support blocks are provided to ensure that the windings will not
+               deform in the event of fault conditions producing surge currents.
+
+               It is, in fact, quite common for a customer to call for a machine on the test bed
+               to be subjected to a sudden three-phase short circuit at its terminals while
+               running on open circuit at normal voltage and frequency. Stator winding
+               insulation is generally micanite although a number of different bonding materials
+               are in use.
+                                                    Chapter 8 • AC Theory and Machines   305
+
+
+
+
+OBJECTIVE 4
+Describe water, air and hydrogen cooling systems for large
+generators.
+
+
+
+
+GENERATOR COOLING
+
+
+The general trend in modern design is to ever-increase output from an individual
+machine. In all cases a single machine will cost less than two smaller machines
+giving the same total output, both in construction and in running costs. Despite
+the more expensive raw materials required and the increasing complexity of
+design, efforts are being made to increase the size of alternators.
+The main limitation on the output which can be obtained from any given
+turbo-alternator frame is the amount of heat which can be dissipated from the
+rotor without the temperature rise of the windings exceeding the permissible
+limits. Effective cooling must be carried out in the stator windings too, but since
+these windings are stationary the problem is not so acute.
+Liquid-Cooled Alternators
+Direct cooling of the conductors in the stator windings of alternators has been
+carried out by circulation of liquid through hollow conductors. The advantages
+to be gained through more effective cooling of the stator windings are: increased
+current densities in the stator copper, and consequent reduction in overall mass
+of the machine for any given output.
+The liquid chosen as most suitable for this method of cooling was water. The
+generators being installed employ water-cooling in the stator windings. Stainless
+steel manifolds carry the cooling-water supply to and from the ends of the
+hollow copper conductors. Plastic insulating hoses are used for the connections.
+Water of high purity is used to ensure low electrical conductivity and so
+minimize the losses due to leakage current flow. Leakage current flow refers to
+current flowing through the water.
+Direct Air Cooling
+The first alternator designs used a straight through air-cooling arrangement for
+stator and rotor cooling. Fans mounted on the rotor shaft drew in atmospheric
+air and discharged it through the core and windings. The disadvantages were that
+the ventilating ducts gathered dust and grit and became choked. The fire hazard
+was considerable as the hot coils of the generator could ignite the dust and grit.
+      306       A2 •Third Class • SI Units
+
+
+
+                         Enclosed Air System
+
+                         The next design enclosed the alternator air system so that the same air re-
+                         circulates through the windings after passing through an air cooler. Most of these
+                         designs use a separate ventilating air fan. Fig. 14 shows a typical arrangement.
+                         The advantages are that the windings are kept very much cleaner, the fire hazard
+                         is reduced since the quantity of oxygen in the system is limited, and the generator
+                         area can be kept quieter and cooler. The alternator design is made more compact
+                         because the fan and air cooler can be located in the alternator foundation block.
+
+                         The cooling medium for the air-cooler is circulating water. Care has to be taken
+                         that no leakages occur at the tubes. Water could leak into the generator causing
+                         shorting or arcing. The water used is not ultra pure and will conduct electricity.
+                         Means are provided for emergency access to atmospheric air in the event of loss
+                         of cooling water supply. The atmospheric air is then used to cool the circulating
+                         water. The load on the generator would have to be reduced, when using air as a
+                         cooling medium.
+FIGURE 14
+Alternator Ventilating
+Arrangement
+                                                      Chapter 8 • AC Theory and Machines   307
+
+
+
+HYDROGEN COOLING
+
+
+The use of a closed circuit system of alternator ventilation and cooling suggested
+the possibility of some other gas in place of air being used as the cooling
+medium. Air has the disadvantages of a poor thermal capacity, high density and
+the fact that it will support combustion. The gas, which was universally chosen in
+place of air for alternator cooling, was hydrogen.
+
+Hydrogen has outstanding advantages as a cooling medium. It as a high heat
+transfer coefficient and will therefore absorb and reject heat rapidly. It has a high
+thermal conductivity and will transmit the heat rapidly. It has a low density. This
+requires little power to force it through a fan and offers very little braking effect
+(windage) to the rotating parts of the alternator. The low density gives reduced
+windage loss and this results in a direct increase in the alternator efficiency of
+approximately 1%. The specific heat of hydrogen is high enough to compensate
+for the low density so that it will carry off about the same amount of heat as air
+for a given quantity of gas.
+
+Compared directly with air, its specific heat is fourteen times as great, and its
+density is about one-fourteenth. Its heat transfer coefficient is about one and one
+half times that of air and its thermal conductivity six times.
+
+The higher thermal conductivity and greater heat transfer coefficient of hydrogen
+both reduce the temperature gradient in an alternator, or conversely permit a
+greater output to be obtained from the same frame.
+
+The increase in output obtained with hydrogen cooling in place of air- cooling on
+any particular machine has been shown to be 20 to 30%, based on a hydrogen
+pressure of 3.5 kPa. A further increase in output may be obtained by raising the
+pressure of hydrogen in the alternator, each 7-kPa increase above atmosphere
+giving about 1% gain in output. Experiments have been carried out with
+pressures up to 170 kPa and alternators are regularly operated up to 100 kPa.
+
+In addition to the above, the use of hydrogen for cooling brings the following
+advantages: reduced maintenance because of the gas-tight and hence dirt and
+moisture-proof casing; quieter operation due to the virtual elimination of
+windage losses; simplified foundations since external fans and coolers are not
+required.
+
+The disadvantages are the added complications of a gas control system and shaft
+sealing devices, and the necessity for a gas-tight and explosion-safe casing.
+     308     A2 •Third Class • SI Units
+
+
+
+FIGURE 15
+Arrangement of
+Hydrogen-Cooled
+Alternator
+
+
+
+
+                      In order to avoid having an explosive mixture of air and hydrogen in the stator at
+                      times of charging or purging, carbon dioxide is used as a buffer gas, that is, when
+                      replacing the air in the stator with hydrogen, carbon dioxide is used to expel the
+                      air and then hydrogen in turn displaces the carbon dioxide. In the case of
+                      purging the hydrogen from the stator prior to opening up for overhaul and
+                      repair, CO2 is used to expel the hydrogen and then air to displace the CO2.
+
+                      Hydrogen and air form an explosive mixture between the limits of 4% and 74%
+                      hydrogen in air by volume. During normal running it is not difficult to maintain
+                      the purity of the hydrogen in the stator at 95% or above. A hydrogen cooled
+                      alternator arrangement is shown in Fig. 15.
+
+                      With regard to the risk of explosion, which is attendant upon the use of
+                      hydrogen, experience has shown that if ordinary precautions are taken there is no
+                      danger. Nevertheless, hydrogen-cooled alternators are enclosed in a casing,
+                      which is designed to withstand the highest pressure, which could occur in the
+                      event of an explosion.
+
+                      The complete system of piping and auxiliaries for a hydrogen-cooled alternator is
+                      illustrated in Fig. 18. The layout shows lubricating (seal) oil lines, carbon dioxide,
+                      hydrogen, distilled water (for hydrogen coolers) and river water (for distilled
+                      water coolers) piping.
+
+                      Increasing the hydrogen gas pressure in the stator can increase the effectiveness
+                      of hydrogen cooling of alternators. Allowing the gas direct access to the copper
+                      conductors on the rotor winding can also increase cooling. This method is
+                      known as Direct Rotor Cooling and together with increased gas pressure has
+                      been responsible for a major advance in the design of turbo-alternators. The
+                      rotor winding design is arranged to allow cooling gas to flow in contact with the
+                      copper by the use of slotted, grooved or hollow conductors.
+                                                      Chapter 8 • AC Theory and Machines          309
+
+
+The gas flow paths vary with manufacturer’s designs. In some cases the gas
+enters at each end of the rotor and leaves at the center. In others it flows from
+end to end. Still other designs allow the gas to enter special rotor ventilation slots
+and then escape radially through slotted conductors.
+
+                                                                                         FIGURE 16
+                                                                                         Complete System of
+                                                                                         Pipework and
+                                                                                         Auxiliaries for
+                                                                                         Hydrogen-Cooled
+                                                                                         Alternator
+      310      A2 •Third Class • SI Units
+
+
+
+                        Shaft Seals
+
+                        The shafts must be sealed at the point where they pass through the stator casing.
+                        Various types of shaft seals have been designed and are in use. Fig. 17 (a) and (b)
+                        illustrates a radial clearance and an axial clearance type.
+
+
+
+
+FIGURE 17
+Shaft Seal Used in
+Hydrogen-Cooled
+Alternators
+
+
+
+
+                        In each case the basic idea is to prevent the hydrogen from escaping outwards by
+                        forcing seal oil inwards. The present day seals are extremely effective and the
+                        quantity of oil required to maintain tightness is relatively small. The oil is
+                        supplied from the main machine lubricating oil system and is returned after
+                        passing through a hydrogen detraining tank where the oil is delayed long enough
+                        to allow any entrained hydrogen to be given off.
+                                                   Chapter 8 • AC Theory and Machines   311
+
+
+
+
+OBJECTIVE 5
+Explain parallel operation of alternators and state the requirements
+for synchronization. Describe manual and automatic
+synchronization.
+
+
+
+
+PARALLELING ALTERNATORS
+
+
+The process of connecting an alternator in parallel with other operating
+alternators is referred to as synchronizing. The alternator that is being
+synchronized must meet the following conditions before it can be put into the
+operating system:
+
+       1. The incoming alternator must be the same voltage as the system.
+          Adjust the alternator-field rheostat until the terminal voltage matches
+          the system voltage.
+
+       2. Alternator frequency and system frequency must be the same.
+          Adjusting the speed of the prime mover controls the alternator
+          frequency. In most cases this means control of steam supply to the
+          turbine.
+
+       3. Its phase sequence must be the same as the system. If the system bus
+          bars are designated Red, White and Blue and the maximum of the
+          voltage waves of these three phases occur in the sequence Red,
+          White, Blue, then the incoming machine (which is to be connected
+          Red to Red, Blue to Blue, etc.) must also have voltage maximums
+          occurring in the phase sequence Red, White, Blue. Phase sequence is
+          also referred to as phase rotation. Lamps or a phase rotation meter
+          can check phase sequence.
+
+       4. It must be in phase with the system. This means that the phase
+          voltage of the alternator must reach its maximum at the same time as
+          the system voltage reaches its maximum.
+
+          The phase relationship of incoming machine and system requires the
+          use of a synchronizing device such as an indicator; this may be in the
+          form of a bank of lamps or a synchroscope. Modern large machines
+          will always use a synchroscope because indication by lamps is not
+          accurate enough.
+      312      A2 •Third Class • SI Units
+
+
+
+                        There are two common manual methods of synchronization, the lamp method
+                        and the synchroscope method. The synchroscope method is the best, but lamps
+                        are cheaper and may need to be used in an emergency, and also have definite
+                        advantages in checking phase rotation.
+
+                        Lamp Method of Synchronization
+
+                        There are two ways of connecting lamps for synchronizing, but the procedure
+                        prior to synchronization is the same for both. We will therefore deal with one
+                        method and point out the difference with the other method.
+
+                        One Dark, Two Bright Synchronization (rotating lamps)
+
+                        Fig. 18 shows how the lamps are connected across the synchronizing switch for
+                        this method. The procedure is as follows:
+
+FIGURE 18
+One Dark, Two Bright
+Synchronization
+
+
+
+
+                                i) The prime-mover of the incoming alternator is started and brought
+                                   up to speed.
+                                ii) The DC field excitation switch of the incoming alternator is closed
+                                    and by means of the field rheostat the voltage is adjusted to
+                                    approximately the same voltage as the system.
+                                iii) The synchronizing lamps should go bright and dark one after the
+                                     other giving a kind of rotating effect. If they all go bright and dark in
+                                     unison, then the phase sequence of the incoming alternator is
+                                     incorrect and should be corrected by changing any two of its three
+                                     output leads.
+                                    When they are rotating correctly the speed of the incoming alternator
+                                    should be adjusted so that the rotation is slow.
+                                                    Chapter 8 • AC Theory and Machines         313
+
+
+       iv) After finally checking that the voltages are the same, and adjusting if
+           not, the synchronizing switch should be closed at the moment when
+           lamp a and c are equally bright and lamp b is dark. Be sure that it is b
+           lamp that is dark
+       v) Once the alternator is paralleled, it can be made to share load by
+          increasing the driving torque of its prime mover.
+All Dark Synchronization
+Fig. 19 shows how the lamps should be connected for this method of
+synchronization. When the phase sequence is correct all three lamps should go
+dark and bright together. If they rotate in brightness, then the phase sequence of
+the incoming alternator is incorrect and should be corrected.
+The procedure is then the same as before, except the synchronizing switch
+should be closed when all three lamps are dark. The main disadvantage of this
+method is that a considerable voltage can exist across the lamps even when they
+are dark, and closing the switch in these circumstances can cause disturbance in
+the system. All lamps should have a voltage rating at least as high as 1.15 × line
+voltage of the system. Otherwise, two or more lamps connected in series, or
+potential transformers should be used.
+                                                                                      FIGURE 19
+                                                                                      All Dark
+                                                                                      Synchronization
+
+
+
+
+Synchroscope Synchronization
+
+The synchroscope is a single-phase device used to synchronize three-phase and
+single-phase alternators. When using a synchroscope, the phase rotation should
+be checked by lamps, or by some other method, as it cannot be detected by the
+synchroscope. The face of the synchroscope appears as illustrated in Fig. 20. The
+procedure is as before, but the alternator speed should be adjusted so that the
+rotating pointer is rotating slowly in the “fast” direction. The synchronizing
+switch is then closed when the pointer is vertical and pointing upwards.
+     314       A2 •Third Class • SI Units
+
+
+
+FIGURE 20
+Synchroscope
+
+
+
+
+                        AUTOMATIC SYNCHRONIZATION
+
+
+                        It is becoming common for each generator in a power plant to have its own
+                        equipment for automatically synchronizing the generator to the power grid. The
+                        manual equipment as described above is only used as a backup. The automatic
+                        synchronizing equipment includes a speed matching relay, a voltage-matching
+                        relay, a synchronizing relay, auxiliary relays, and transformer relays or switches.
+                        The automatic synchronizing equipment is turned on as part of the generating
+                        unit start-up. As the generator unit reaches its rated speed, the speed-matching
+                        relay provides raise or lower impulses to the prime mover. This is done to match
+                        the generator frequency to the bus or grid frequency. The voltage-matching relay
+                        matches the generator and bus voltages by sending more or less excitation to the
+                        generator. When the generator and bus voltages and frequencies are matched, as
+                        determined by the synchronizing relay, the closing impulse is given to the
+                        generator breaker to close its contacts.
+
+                        Disconnecting an Alternator
+
+                        To take an alternator off the line in a system involving two or more alternators,
+                        the driving torque of the prime mover of the alternator to be removed should be
+                        reduced until it is supplying zero current to the busbars. At this point its main
+                        disconnect switch can be opened disconnecting the machine from the busbars.
+                        The output voltage is then reduced to a minimum by means of the field rheostat,
+                        and the DC field excitation switch is opened. The prime mover can now be
+                        stopped.
+                                                     Chapter 8 • AC Theory and Machines          315
+
+
+
+
+OBJECTIVE 6
+Describe the design, applications and operating principles for large
+three-phase squirrel cage and wound rotor induction motors.
+
+
+
+
+THREE-PHASE INDUCTION MOTORS
+
+
+Three-phase induction motors are superior to single-phase motors in a number
+of respects. They are self-starting, smaller in dimensions for a given power rating
+with better power factor and higher efficiency.
+
+Principle of Operation
+
+The stator of the induction motor is identical to that of the three-phase
+alternator. In the alternator, a magnetic field, produced by supplying the rotor
+with DC current, rotates with the rotor and produces three-phase voltages in the
+stator winding. As in many other electrical devices, this effect is reversible.
+Supplying a three-phase stator from a three-phase supply causes a rotating field
+of constant magnitude and constant speed to be produced inside the stator.
+
+                                                                                       FIGURE 21
+                                                                                       Rotating Field
+
+
+
+
+As the magnetic field rotates, it cuts the conductors of the squirrel cage rotor
+inducing currents in the rotor bars as indicated in Fig. 21. These currents in turn
+produce magnetic fields, which distort the main field. The main field, in
+attempting to straighten out, tries to push the bars away from the field in the
+same direction as the field is traveling. Thus torque is produced, the rotor rotates
+and tries to attain the same speed as the magnetic field. It can never do this
+however, because if it did rotate at the same speed, there would be no relative
+       316        A2 •Third Class • SI Units
+
+
+
+                           movement between the rotating field and the rotor bars, hence induction of
+                           voltage would cease, rotor current and therefore torque would cease. The rotor
+                           would slow down and relative movement between field and rotor would again
+                           exist producing torque.
+
+                           In practice, the rotor always rotates at a slower speed than the field, and the
+                           difference in speed between the two is called the slip speed. The slip speed is
+                           always just enough to produce the necessary voltage, and therefore current and
+                           torque to satisfy the load on the motor.
+
+FIGURE 22
+Squirrel Cage Motor
+Construction
+(Courtesy of Prentice
+Hall)
+
+
+
+
+                           The most common type of rotor used in induction motors is the squirrel cage
+                           rotor. This rotor consists of heavy copper or aluminum bars, as seen in Fig. 22,
+                           fitted into slots in the rotor iron. Shorting rings, of the same material as the bars,
+                           connect all the bars together at each end of the rotor. All the iron of the
+                           magnetic circuit is laminated to minimize eddy currents. Fig. 23 shows a squirrel
+                           cage rotor and Fig. 24 illustrates a three-phase stator.
+
+FIGURE 23
+Squirrel Cage Rotor
+(Courtesy of Electric
+Machinery Mfg. Co.)
+                                                  Chapter 8 • AC Theory and Machines         317
+
+
+
+                                                                                  FIGURE 24
+                                                                                  Three Phase Stator
+                                                                                  (Courtesy of Canadian
+                                                                                  General Electric)
+
+
+
+
+                                                                                  FIGURE 25
+                                                                                  Squirrel Cage
+                                                                                  Induction Motor
+                                                                                  (A.O. Smith Electrical
+                                                                                  Products Company)
+
+
+
+
+The squirrel cage induction motor, as seen in Fig. 25 has separate starter
+windings, and normal running windings. The start windings are the small set. It
+also has a capacitor also used in the starting circuit.
+       318       A2 •Third Class • SI Units
+
+
+
+
+                          THE WOUND-ROTOR (SLIP-RING) INDUCTION MOTOR
+
+
+                          The stator of a wound-rotor motor is identical to that of a normal induction
+                          motor. It is constructed of poles and windings. It may be a two-pole, four-pole,
+                          etc. stator. Most induction motors have distributed windings. If you looked at
+                          the stator windings of an induction motor, you could not count the poles, with
+                          the compact coils of wire.
+
+                          The rotor consists of coils of many turns instead of the heavy bars of the squirrel
+                          cage rotor. The ends of the wound-rotor winding are connected to slip-rings
+                          mounted on the rotor shaft. The principle of operation is identical to that of the
+                          ordinary induction motor with an emf (electromotive force) being induced in the
+                          rotor by the rotating field produced by the stator winding. The basic
+                          construction of a wound rotor induction motor is shown in Fig. 26.
+
+                          In any induction motor, in order to develop high starting torque with low
+                          starting current, the rotor resistance needs to be high. As the machine speeds up,
+                          the resistance of the rotor needs to be reduced in order to maintain a high level
+                          of torque. The resistance of a squirrel cage rotor is fixed. A high resistance rotor,
+                          which produces a high starting torque, also produces a high slip when fully
+                          accelerated. The wound-rotor enables external resistance to be inserted into the
+                          rotor circuit during starting and gradually taken out as the motor accelerates. This
+                          enables a high torque to be maintained during the starting period.
+
+                          Wound-rotor motors are also used for speed control, with a higher rotor circuit
+                          resistance causing higher slip and therefore a lower motor speed. It is a very
+                          inefficient method of speed control due to the heating losses within the rotor
+                          circuit resistors, although inexpensive in terms of capital cost of equipment.
+
+FIGURE 26
+Wound Rotor Induction
+Motor
+(Courtesy of Prentice
+Hall)
+                                                   Chapter 8 • AC Theory and Machines   319
+
+
+
+Applications
+
+The induction motor is the most commonly used type of AC motor. This is
+because the design is simple, and it is very rugged. It also has very good
+operating characteristics.    Common uses include driving fans, pumps,
+compressors, or any machine that requires a steady and reliable power source.
+The wound rotor induction motor is usually used if speed control is needed. It is
+more expensive to construct, but allows for varying the resistance in the rotor
+circuit. Induction motors are available in power sizes from small to over 1000
+horsepower.
+       320       A2 •Third Class • SI Units
+
+
+
+
+                          OBJECTIVE 7
+                          Describe the design and operating principle of synchronous motors.
+
+
+
+
+                          SYNCHRONOUS MOTORS
+
+
+                          The synchronous motor is identical in construction to the alternator. Any
+                          synchronous machine can be run as an alternator or a motor. Both require a DC
+                          supply to the rotor. The difference is that the alternator is driven by a prime
+                          mover and generates an alternating current in the stator windings. The
+                          synchronous motor on the other hand has an AC supply connected to the stator
+                          windings, as shown in Fig. 27.
+
+FIGURE 27
+Synchronous Motor
+(Courtesy of Prentice
+Hall)
+
+
+
+
+                          In the case of the three-phase synchronous motor a rotating field of constant
+                          speed and constant magnitude is produced by the stator windings. Unlike the
+                          induction motor rotor, which depends on slip for its torque, the DC rotor field
+                          “locks in” to the rotating field of the stator causing the rotor to rotate at
+                          synchronous speed from no-load to full-load. The rotor field created by the
+                          rotor windings locks in to the rotating field of the stator windings. The speed of
+                          rotation of the field windings is controlled by the frequency of the AC power
+                          supply and the number of main stator poles.
+                                                      Chapter 8 • AC Theory and Machines           321
+
+
+
+                                                                                        FIGURE 28
+                                                                                        Basic Synchronous
+                                                                                        Motor
+                                                                                        (Courtesy of Prentice
+                                                                                        Hall)
+
+
+
+
+Fig. 28 shows how the rotor is locked in position by the attractive force of the
+stator field. This motor has a permanent magnet, instead of the dc-induced field.
+This type of synchronous motor is used only for light loads, such as clock
+motors. Larger synchronous motors used for heavy loads have the powerful
+magnetic poles produced by dc power.
+
+If the synchronous motor is too heavily overloaded, it will not run at reduced
+speed as will the induction motor, it simply drops out of synchronism producing
+heavy stator currents, which cause the circuit protective devices to “trip” it out of
+the circuit.
+
+One of the main advantages of the synchronous motor is that it can be run at a
+leading power factor, unlike other motors, which run at a lagging power factor. If
+an industrial plant has a poor power factor which is often the case due to the
+number of motor loads with lagging power factors, a penalty is levied by the
+electrical supply company causing the electrical energy used by the plant to be
+more expensive.
+
+If the DC supply to the synchronous motors in the plant is increased, causing
+over-excitation and a leading power factor for such motors, this will help to
+improve the overall power factor thus decreasing the cost of energy. The
+construction of a basic synchronous motor is shown in the exploded view Fig.
+29. A picture of a synchronous motor rotor is shown in Fig. 30.
+       322        A2 •Third Class • SI Units
+
+
+
+FIGURE 29
+Synchronous Motor
+Parts
+(Courtesy of Prentice
+Hall)
+
+
+
+
+FIGURE 30
+Synchronous Motor
+Rotor
+(Courtesy of Electric
+Machinery Mfg. Co.)
+
+
+
+
+                           Starting Synchronous Motors
+
+                           Unlike the induction motor, the synchronous motor is not self-starting. It cannot
+                           be started with both normal AC and DC supplies connected to the stator and
+                           rotor windings respectively. Any attempt to do so would produce heavy stator
+                           currents, which would trip the machine off the line.
+
+                           Synchronous machines are supplied with a special squirrel cage winding called an
+                           amortisseur winding or damper winding (Fig. 29) which is fitted into slots in the
+                           rotor pole faces. In the synchronous motor, this winding allows the machine to
+                           be started as an induction motor either directly across the line. This is done
+                           without the DC excitation applied to the rotor, and with the rotor winding short-
+                           circuited. As the motor accelerates as an induction motor and nears minimum
+                           slip, the rotor short circuit is removed and the rotor DC excitation is applied
+                           causing the rotor to “pull in” to synchronism.
+                                                    Chapter 8 • AC Theory and Machines   323
+
+
+The amortisseur winding has another advantage whether the synchronous
+machine is run as an alternator or a motor. When the rotor is running at
+synchronous speed there is no relative movement between rotor bars and the
+flux of the rotating field so the amortisseur winding has no effect. During sudden
+changes of load however when the rotor tends to slow down or speed up, the
+amortisseur winding becomes effective and supplies a torque, which counteracts
+the tendency to change speed.
+      324      A2 •Third Class • SI Units
+
+
+
+
+                         OBJECTIVE 8
+                         Explain variable speed control, variable speed starting, and step
+                         starting for large induction motors.
+
+
+
+
+                         INDUCTION MOTOR SPEED CONTROL
+
+
+                         The speed of a squirrel-cage induction motor, if the frequency of supply is fixed,
+                         can only be changed by changing the number of poles. This can be accomplished
+                         by using separate windings for each speed, or by re-connecting the windings so
+                         that all poles become the same polarity. By these means a squirrel-cage motor
+                         can be made to operate at any one of several fixed speeds. Pole arrangements of
+                         2, 4, 6, 8 poles will give synchronous speeds of 3600, 1800, 1200, and 900 r/min
+                         from a 60-hertz supply system. The actual operating speeds will be slightly less,
+                         about 3500, 1750, 1150, and 875 r/min. Motor design will allow this speed range
+                         to be made available with either constant power or with constant torque.
+
+
+                         VARIABLE SPEED STARTING
+
+                         Induction motors with wound rotors are classed as adjustable speed motors. The
+                         winding connections are as shown in Fig. 31. The variables starting resistances or
+                         rheostats are used for speed control. Maximum resistance will give the lowest
+                         speed. The result is a constant torque, variable speed motor with high starting
+                         torque. Prolonged operation at low speeds must be avoided however, because of
+                         danger of overheating and since the rheostat involves a power loss, this method
+                         of motor speed control is inefficient. It is normally used as a type of variable
+                         speed starter.
+
+FIGURE 31
+Wiring Diagram for
+Wound Rotor Induction
+Motor Speed Controller
+                                                  Chapter 8 • AC Theory and Machines   325
+
+
+
+Variable Frequency Drives (VFD)
+
+Many applications that required adjustable or variable speed control used to be
+limited to DC motor drives. This is no longer true. Modern variable frequency
+drives are available for AC induction motors from one horsepower to over 1000
+horsepower.
+
+VFDs (Variable Frequency Drives) are also called AC Drives and also Inverters.
+VFDs are static solid-state devices that have low power conversion losses. As
+VFDs can control standard induction motors, they can be easily added to an
+existing system. Modern electronics has reduced the cost of frequency-changing
+equipment to the point where it has become economical to supply a motor with
+a variable frequency power supply so that the motor speed can be smoothly
+increased or decreased. An important application of this equipment is the use of
+variable speed pumps and fans to control flows rather than constant speed
+pumps and fans in combination with control valves and dampers. The motor
+drive speed is controlled just fast enough to provide the required flows, rather
+than wasting power by throttling across valves or dampers.
+
+In general, the percentage drop in frequency is proportional to the percentage
+drop in motor speed. For example, an induction motor that rotates at
+1725 r/min when supplied with ac power at 60 Hz, will operate at 1581 r/min (a
+reduction of 8.33%) when supplied with ac power at 55 Hz (a frequency
+reduction of 8.33%).
+
+VFDs are often installed in the motor control center (MCC) for AC motors. The
+speed control adjustment can be in the control room, in the MCC or at the
+location of the motor. As Fig. 32 illustrates, VFDs take incoming 60 hertz power
+and convert it to direct current. The DC is then inverted back to AC at a
+different or required frequency. The inverter can be continuously adjusted to
+produce the desired frequency output. The AC frequency sets the speed of the
+AC induction motor. In this way, the motor speed can be continuously adjusted.
+      326     A2 •Third Class • SI Units
+
+
+
+FIGURE 32
+Variable Frequency
+Drive
+
+
+
+
+                       STARTING METHODS (STEP STARTING)
+
+
+                       An induction motor will take a starting current up to about six times its normal
+                       full-load current when it is started by connecting directly to the source of supply.
+                       Such a starting surge can have a number of undesirable effects, causing lights to
+                       flicker as a minimum effect, with the possibility of damage to belts, shafts and
+                       gears in more serious cases. To minimize these effects, reduced voltage starting is
+                       used in many industrial situations. There are a number of reduced voltage
+                       starting methods in use. Some of the more common ones are: Line Impedance
+                       Starters, Star-Delta Starters, and Autotransformer Starters.
+
+                       Line Impedance Starters
+
+                       These are starters, which place resistors or inductors in series with each phase in
+                       order to reduce the starting current. The impedances are removed in steps as the
+                       motor accelerates to full speed. Fig. 33 (a) and (b) indicate the arrangement for
+                       line resistor and line reactor starting respectively. The relay coils, which operate
+                       the electric relay contacts, are not shown.
+                                                     Chapter 8 • AC Theory and Machines         327
+
+
+
+                                                                                       FIGURE 33 (a), (b)
+                                                                                       Line Impedance
+                                                                                       Starting
+
+
+
+
+This method of starting is relatively inexpensive but gives a lower starting torque
+than some other methods.
+Star-Delta Starting
+This method can only be used on motors designed to run as delta connected
+machines. All six ends of the winding must be brought out to terminals on the
+motor. On starting, a special switch is used which first connects the windings in
+star, reducing the starting current to a third of what it would otherwise be. As the
+motor accelerates the switch is moved to the run position connecting the
+winding in delta. See Fig. 34 (a).
+Star-delta starting is inexpensive but gives rise to an undesirable current surge
+during the transition from star to delta.                                         FIGURE 34(a), (b)
+                                                                                       Induction Motor
+                                                                                       Starters
+
+
+
+
+Auto-Transformer Starting is an expensive method but capable of giving one of
+the best starting torque to starting kVA ratios of the starting methods. The
+procedure is to start the motor by connecting to a lower voltage tap, on the
+autotransformer, and then switching to full voltage as the machine accelerates
+towards full speed. See Fig. 34 (b).
+       328       A2 •Third Class • SI Units
+
+
+
+
+                          OBJECTIVE 9
+                          Explain the principles and applications of power transformation.
+                          Perform transformer calculations.
+
+
+
+
+                          TRANSFORMERS
+
+
+                          One of the reasons for the popularity of alternating current systems is the ease
+                          with which AC voltage and current levels can be transformed. Large amounts of
+                          power can be transmitted at high voltage and comparatively low current levels, to
+                          be changed to lower voltages and higher currents in the locality where the power
+                          is to be used. The size of the conductor is proportional to the size of the current,
+                          thus such transmission methods affect large savings in copper costs. The device
+                          that makes this transformation possible is called a transformer.
+
+                          Principle of Operation
+
+                          When magnetic flux produced by one coil cuts the conductors of a second coil, a
+                          voltage is induced in the second coil. This process is known as mutual
+                          inductance, and is the principle upon which the transformer operates. Fig. 35
+                          illustrates how mutual induction makes it possible to transfer energy from one
+                          circuit to another.
+
+FIGURE 35
+Mutual Inductance in
+Transformer
+(Courtesy of Prentice
+Hall)
+
+
+
+
+                          Referring to Fig. 35, an ac source emf is applied to the primary coil. The varying
+                          magnetic field causes a magnetic field to pass through the coils of the primary
+                          and secondary coils. An induced emf is produced in the secondary coil. The
+                          magnetic field in the secondary cuts the primary and secondary coils. This
+                                                     Chapter 8 • AC Theory and Machines   329
+
+
+produces a back emf in the primary coil. In this way power from one circuit can
+be transferred to another circuit. The coil in which the flux originates is called
+the primary and the coil in which the emf is induced is called the secondary. The
+amount of emf generated depends upon the relative position of the two coils,
+and the number of turns of each coil. Mutual inductance is the amount of mutual
+induction that exits between the coils.
+
+
+TRANSFORMER APPLICATIONS
+
+Transformers have two basic uses. One is to increase AC voltage. This is called a
+step-up transformer. The other application is to decrease voltage. This is called
+the step-down transformer. A transformer is designed to deliver the voltage that
+is required by a transmission system or that is required by electrically powered
+equipment. Distribution systems commonly use single-phase transformers for
+light industrial and residential applications. They convert 220V AC to 110V AC.
+They are common in industrial plants for supplying 110 volts AC to MCC
+(motor control) panels, which distribute power to 110V applications, such as
+small AC motors.
+
+Three phase transformers are used for power transmission. They are seen in
+industrial plants in substations and switchyards, supplying the required voltages
+for large AC machines. Common voltages used by 3 phase motors are 600 volts,
+and 460 volts. Sometimes even higher voltages, such as 4160 volts are used.
+Transmission line voltages are much higher such as 138,000 V (138 kV) or
+240,000 V (240 kV).
+
+Instrument transformers are used to connect meters or instruments to high
+voltages circuits. They reduce the current and voltage to levels, which are safe for
+the instruments. An example would be for instrumentation around power
+generators and transformers.
+
+Single-Phase Transformers
+
+Fig. 36 illustrates the arrangement of a simple transformer with two electrically
+isolated coils wound on a laminated soft-iron core. When an alternating emf (VP)
+is applied to one coil, which is called the primary, winding, an alternating flux is
+produced in the core, which induces an emf, (EP) in the primary winding by
+self-induction, and also induces an emf (ES) in the other coil, the secondary
+winding, by mutual induction.
+
+With the secondary open-circuited, EP is almost equal to VP, and the primary
+current IP is just enough to produce the magnetic flux and supply the iron-losses
+in the transformer, and very small heating losses.
+      330     A2 •Third Class • SI Units
+
+
+
+FIGURE 36
+Simple Transformer
+
+
+
+
+                       In a transformer, it can be assumed that all the flux produced by the primary cuts
+                       every turn of both the primary and secondary winding, thereby inducing the
+                       same voltage in every turn. If the number of secondary turns is greater than the
+                       number of primary turns, then the voltage induced in the secondary will be larger
+                       than that induced in the primary. This transformer is called a step-up
+                       transformer. If the number of secondary turns is such that secondary voltage is
+                       smaller than primary voltage, then the transformer is a step-down transformer.
+
+                       As the voltage in each winding is proportional to the number of turns in each
+                       winding, it can be expressed mathematically as,
+
+                                            EP N P
+                                              =
+                                            ES N S
+
+                       Where NP and NS are the number of turns in primary and secondary respectively.
+                       Ep and ES are the transformer primary and secondary voltages respectively.
+
+                                                        NS
+                       Hence,              ES = EP ×
+                                                        NP
+
+                       Example 1:
+
+                       A transformer has a primary winding with 500 turns and a secondary with 1000
+                       turns. A voltage of 250 V is applied to the primary. Find the secondary voltage?
+
+                       Solution:
+
+                                                        NS
+                                           E S = EP ×
+                                                        NP
+
+                                           EP = 250, NS = 1000, NP = 500
+                                                        1000
+                                           ES = 250 ×
+                                                         500
+                                              = 500 V (Ans.)
+                                                     Chapter 8 • AC Theory and Machines         331
+
+
+When a load is connected to the secondary winding of a transformer, secondary
+current flows and produces a magnetic flux, which opposes and tends to reduce
+the primary flux. This tends to reduce the counter emf E in the primary allowing
+more primary current to flow re-establishing the main flux to its former value.
+For this reason the flux of a transformer is virtually constant through all normal
+load conditions.
+
+Modern transformers are very efficient devices with large industrial transformers
+often better than 95% efficient. Because primary and secondary power factor are
+almost the same, and ignoring losses, this becomes:
+
+                 EPIP = ESIS
+
+The transformer output voltamperes equal input voltamperes. In industrial
+transformers it is usually far more convenient to talk in terms of kilovoltamperes
+or kVA.
+
+Three-Phase Transformers
+
+In industry three-phase systems are used extensively, and three-phase
+transformers are common. A three-phase transformer is similar in construction
+to the single-phase shell-type transformer except that primary and secondary
+windings are wound on each of the three legs as shown schematically in Fig. 37.
+In practice low voltage coils are closer to the iron and high voltage coils are over
+the low voltage coils, as illustrated in Fig. 38 (a). Fig. 38 (b) shows one of the
+alternative methods sometimes used, “pancake” or “concentric” windings.
+
+                                                                                       FIGURE 37
+                                                                                       Three-Phase
+                                                                                       Transformer
+
+
+
+
+High Voltage Coils
+
+Three-phase systems often use banks of single-phase transformers to replace
+three-phase transformers. The efficiency and cost of such single-phase banks do
+not compare favorably with the three-phase transformer, but on the other hand,
+they can be much more convenient. For example, if one coil of a three-phase
+     332       A2 •Third Class • SI Units
+
+
+
+                        transformer breaks down, the transformer must be taken out of the system and
+                        replaced. If the same thing happens in a three-phase bank of three single-phase
+                        transformers, the damaged transformer can often be disconnected leaving the
+                        remaining two transformers to supply three-phase loads at 58% of normal
+                        capacity, until a replacement can be obtained.
+
+FIGURE 38
+Three-Phase
+Transformers
+
+
+
+
+                        Instrument Transformers
+                        The use of voltage and current transformers reduce the hazards of dealing with
+                        direct measurement of high voltages, and in addition enable voltmeters to be
+                        standardized at 125 V and ammeters to be standardized at 5A. Voltage or
+                        potential transformers are simply low power versions of the normal single-phase
+                        transformer.
+                        Current transformers are quite unique, and special care must be taken when
+                        working on circuits using them. Current transformers convert large primary
+                        currents into small secondary currents, and are voltage step-up transformers. The
+                        secondary is permanently short circuited by the very low resistance of a 5A
+                        ammeter. The primary voltage consisting of the voltage drop across one or at
+                        least a few primary turns is very low. If the secondary is open-circuited the
+                        voltage across the primary will suddenly increase producing a much higher
+                        voltage in the secondary, which can be dangerous to life. For this reason,
+                        secondary windings of current transformers should never be opened in active
+                        circuits.
+                        The Auto-Transformer
+                        An auto-transformer has a part of its winding common to both primary and
+                        secondary. The transformation ratios are calculated in a similar way to the normal
+                        two winding or double-wound transformer. When an autotransformer is used to
+                        step up the voltage, as in Fig. 39, part of the winding acts as the primary, and the
+                        entire winding acts as the secondary. When the autotransformer is used to step
+                        down the voltage, the entire winding acts as the primary and part of the winding
+                        acts as the secondary. The action of the autotransformer is similar to the two
+                        winding transformer. Power is transferred from the primary to the secondary
+                        winding by the changing magnetic field. The amount of the step up or down
+                        depends upon the turns ratio of the primary and secondary coils. Each coil is
+                        considered separate although some of the turns of coil are common to both the
+                        primary and the secondary.
+                                                    Chapter 8 • AC Theory and Machines           333
+
+
+
+                                                                                      FIGURE 39
+                                                                                      Autotransformer
+                                                                                      (Courtesy of Prentice
+                                                                                      Hall)
+
+
+
+
+Auto-transformers lead to savings in copper, but they are limited to small ratios
+of transformation. This is because an open circuit occurring in that part of the
+winding common to both primary and secondary can cause a large primary
+voltage to be impressed across a lower voltage secondary load. A double-wound
+transformer (Fig. 40 a) can also be connected as an auto-transformers (Fig. 40 b).
+
+
+                                                                                      FIGURE 40 (a), (b)
+                                                                                      Double-Wound and
+                                                                                      Auto-Transformer
+
+
+
+
+Power Transmission
+
+Although the transformer is a simple device, it makes it possible to transmit large
+amounts of power over large distances with minimal losses. In power
+transmission lines the power delivered is the line voltage times the current,
+P = E × I. Therefore for a large voltage the current is smaller. For example, to
+transmit 200 kW over 100 miles, with a line voltage of 1000 V and an amperage
+200,000/1000 or 200 A, would require a large diameter conductor.
+      334     A2 •Third Class • SI Units
+
+
+
+                       If the voltage were raised to 14,400 V, the amperage would be 200,000/14,400 or
+                       13.8 A, and a much smaller diameter conductor could now be used. The
+                       conductor size can now be reduced while still running with acceptable power
+                       losses. The cost of the transmission line would be much lower.
+
+                       The power loss through the conductor is calculated by P=I2R. For the 13.8A
+                       conductor the power loss is 0.0048 times the power loss for the 200A conductor.
+                       This means that the conductor size can be reduced and still operate with
+                       acceptable power losses.
+
+                       Fig. 41 shows a simple transmission system. There are applications for
+                       transformers at both ends of the system. The voltage is increased or stepped-up
+                       to 69 kV for transmission, and then stepped-down to 480 V for distribution to
+                       the consumer.
+FIGURE 41
+Simple Transmission
+System
+
+
+
+
+                       Self Test Problem
+                       1.      A transformer has a primary winding with 800 turns, and a secondary
+                               winding with 200 turns. The secondary voltage is 110 V. Find the voltage
+                               applied to the primary windings?
+
+                                                                                          (Ans. 440 V)
+                                                    Chapter 8 • AC Theory and Machines        335
+
+
+
+
+OBJECTIVE 10
+Describe the designs and components of typical core and shell type
+transformers, including cooling components.
+
+
+
+
+CORE AND SHELL TRANSFORMERS
+
+
+Single-phase transformers use two common forms of construction, and are
+known as the core type and the shell type. Fig. 42 illustrates both. An air-cooled
+core type transformer is seen in Fig. 43.
+
+In each case the low voltage coil is wound nearest the iron core, with the high
+voltage coil wound over the low voltage coil. In the core type transformer
+primary and secondary windings are split into two equal parts, with one half of
+the primary and one half of the secondary wound on each of the two “legs” of
+the transformer. In the shell type, all of the primary and secondary is wound on
+the center leg. The complete winding is then surrounded by a “shell” of iron,
+hence the name.
+
+                                                                                     FIGURE 42
+                                                                                     Core and Shell Type
+                                                                                     Transformers
+       336       A2 •Third Class • SI Units
+
+
+
+FIGURE 43
+Core Type Transformer
+(Courtesy of General
+Electric Company)
+
+
+
+
+                          Transformer Cooling
+
+                          The kVA rating of a transformer is set primarily by the working temperature of
+                          the insulating materials used. If the heat produced within the transformer due to
+                          copper losses and iron-core losses can be carried away at a faster rate lowering
+                          the temperature rise, the transformer is able to work at a higher kVA rating. The
+                          maximum temperature rating must not be exceeded. Transformers below 50
+                          kVA are usually air cooled by natural circulation. They have no cooling fans. Fins
+                          may be added to increase the surface area and help dissipate the heat. Dry type
+                          transformers use air or an inert gas as a cooling medium. Using forced cooling
+                          such as a fan may increase their kVA ratings.
+
+                          Placing the core in an oil-filled tank further increases the rating because of the
+                          much larger specific heat of the coil compared with air. Above 200 kVA this
+                          construction is normally used. Oil also is a much better electrical insulator than
+                          air. Unfortunately oil is combustible and building and electrical codes require
+                          special precautions thus increasing installation costs. Some of the hazards of oil
+                          cooling can be removed by adding synthetic liquid additives such as chlorinated
+                          hydrocarbons, to the mineral oil. PCBs (polychlorinated biphenyls) were such oil
+                          additives that were found to be toxic. All transformers containing PCBs (over 50
+                          ppm) had to have the PCB containing oils removed and replaced with less toxic
+                          materials.
+                                                   Chapter 8 • AC Theory and Machines        337
+
+
+Selecting a method of transformer cooling involves a procedure of compromise
+in which cost is only one of a number of factors. Figs. 44 shows an air-cooled
+transformer and Fig. 45 illustrates the construction details of large transformer
+with oil cooling.
+
+                                                                                    FIGURE 44
+                                                                                    Air-Cooled 5000 kVA 48
+                                                                                    kV Transformer
+
+
+
+
+                                                                                    FIGURE 45
+                                                                                    Three-Phase Oil-
+                                                                                    Immersed Transformer
+       338       A2 •Third Class • SI Units
+
+
+
+                          For extra transformer cooling, the shell may have radiators or fins to add to the
+                          surface area. The transformer in Fig. 46 has both cooling fins and cooling fans.
+                          These large transformers usually have instrumentation for monitoring the
+                          condition of the transformer.
+
+
+FIGURE 46
+Air- Cooled
+Transformer with Fins
+and Fans
+(Courtesy of Kuhlman
+Electric Corporation)
+
+
+
+
+                          Oil temperature gauges and pressure gauges are common and signals can be fed
+                          back to a central control system for remote alarming and monitoring. Some
+                          transformers have three power ratings depending on the cooling method chosen.
+                          For example a transformer could have a rating of 18/24/32 MVA. The cooling
+                          methods for the different ratings are:
+
+                                  •   Natural air circulation 18 MVA
+                                  •   Forced air cooling with fans 24 MVA
+                                  •   Forced oil circulation plus forced air-cooling 32 MVA
+

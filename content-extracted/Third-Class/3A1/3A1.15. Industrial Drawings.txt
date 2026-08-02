@@ -1,0 +1,641 @@
+Part A1                            CHAPTER 15
+
+            Industrial Drawings
+
+
+
+   Here is what you will be able to do when you complete each objective:
+
+      1. State the purpose of a Process Flow Drawing (PFD), and identify the major
+         information available on a typical PFD.
+
+      2. State the purpose of a Process & Instrument Drawing (P&ID), and identify the
+         major information available on a typical P&ID. Explain the naming and symbol
+         conventions for items found on a P&ID.
+
+      3. State the purpose and interpret information provided on a Material Balance
+         Drawing.
+
+      4. Interpret information provided on a typical, approved Construction Drawing for
+         a pressure vessel and other equipment.
+
+      5. State the purpose and identify the components of a typical Equipment Layout
+         Drawing.
+
+
+
+
+                                                                       589
+                                                       Chapter 15 • Industrial Drawings   591
+
+
+
+
+OBJECTIVE 1
+State the purpose of a Process Flow Drawing (PFD), and identify
+the major information available on a typical PFD.
+
+
+
+
+PROCESS FLOW DRAWING
+
+
+The process flow diagram is a simplified schematic of a plant, or portion of a
+plant, which shows only the major equipment items and the major process flow
+streams. A process flow diagram lists the prime function of the major equipment
+and the reference numbers of the material balance table. The material balance
+table provides the pressure, temperature, composition, and flow rates of the
+streams shown. Process flow diagrams are not to scale, and only show the
+equipment order in the process, not the equipment orientation.
+
+Purpose of Process Flow Drawings
+
+Process Flow Drawings (PFDs) are an invaluable reference for plant operating
+and engineering staff. They assist in understanding the details of the process and
+its instrumentation control system, and they provide an invaluable source of
+information for training of plant personnel. The typical PFD visually
+summarizes all the system and process calculations that are based on flow rates,
+pressures, and temperatures. It shows the major pieces of process equipment, the
+main process fluid flow paths and the main control points.
+
+Layout of the Flow Diagram
+
+A separate flow diagram is prepared for each plant process. If a single sheet is
+too crowded, more sheets may be used. For simple processes, more than one
+process may be shown on a sheet. Process lines should have the rate and
+direction of flow and other required data such as pressures and temperatures
+noted. Main process flows should preferably go from the left of the sheet to the
+right. Line sizes are not shown on a flow diagram.
+
+Equipment titles are generally written near the top or the bottom of the sheet,
+directly above or below the equipment symbol. With flow diagrams, simplicity in
+presentation is important.
+
+A PFD is not drawn to scale and does not show the exact orientation of
+equipment, except for “order of occurrence”. Typical details shown on process
+flow diagrams include:
+      592    A1 •Third Class • SI Units
+
+
+
+                               •   Major equipment with process line orientation
+
+                               •   Main piping and direction of flow
+
+                               •   Process Equipment proper name and numbering. (Optional items are
+                                   dimensions, and normal capacity)
+
+                               •   Operating pressure and temperature values (at the major vessels or
+                                   control points)
+
+                               •   Heat exchanger duties, number of passes, process orientation (shell
+                                   or tube side), and general configuration
+
+                               •   Pump and or compressor flows and rates (often at major control
+                                   points)
+
+                               •   Major instrumentation such as major control valve locations, and
+                                   basic instrumentation orientation
+                       A typical process flow diagram is shown in Fig. 1. It shows the main process
+                       flows for a section of a process plant. The temperatures of the feed and main
+                       control points are shown. The names of the major pieces of equipment are
+                       shown at the top of the drawing. The pumps are identified at the bottom of the
+                       drawing.
+
+FIGURE 1
+
+Process Flow Diagram
+
+
+
+
+                       Reprinted from “Pipe Drafting and Design” by Parisher/Rhea 2002, with permission
+                       from Elsevier Science.
+                                                   Chapter 15 • Industrial Drawings       593
+
+
+The PFD in Fig. 2 shows the main flows in a steam plant. The steam flow,
+condensate flow, and major pieces of equipment are also shown. More detailed
+information is shown in the Mechanical Flow Diagrams (P&IDs).
+                                                                               FIGURE 2
+                                                                               Steam System Process
+                                                                               Flow Diagram
+594   A1 •Third Class • SI Units
+
+
+
+
+                 OBJECTIVE 2
+                 State the purpose of a Mechanical Flow Diagram (commonly
+                 referred to as P&ID), and identify the major information available on
+                 a typical P&ID. Explain the naming and symbol conventions for
+                 items found on a P&ID.
+
+
+
+                 THE MECHANICAL FLOW DIAGRAM
+
+
+                In most plants the mechanical flow diagram is called a Process and Instrument
+                Diagram or for short P&ID. Unlike the simplified process flow diagram, the
+                mechanical flow diagram (P&ID) includes details. The P&ID expands upon the
+                basic information from the PFD to show details of each major piece of
+                equipment, the general piping orientation, the basic control and instrumentation
+                devices and their orientation. As well it identifies the main parameters of
+                pressure, temperature and flow rate for each piece of equipment. The P&ID is
+                not drawn to scale and does not show the exact orientation of equipment, except
+                for “order of occurrence” The typical detail shown on mechanical flow diagrams
+                includes:
+
+                        •   Vessel size, design pressure and temperature rating, insulation
+                            requirements, and all connections
+
+                        •   Heat exchanger duties, number of passes, nozzle types and sizes,
+                            insulation requirements, and general configuration
+
+                        •   Pump and compressor details, including power, and external
+                            mechanical details, controls, instrumentation, and utilities
+
+                        •   Flow lines complete with line identification, and specifications
+                            including: size, insulation requirements, valve sizes and types, and
+                            connections (threaded, flanged, and so on)
+
+                        •   Instrumentation including the monitoring, indicating, transmitting,
+                            recording and controlling devices for pressure, temperature, level and
+                            flow rates will be identified. As well the safety, relief and shutdown
+                            instrumentation and end devices will be shown.
+                                                        Chapter 15 • Industrial Drawings   595
+
+
+
+Purpose of the Mechanical Flow Diagram
+
+Mechanical flow diagrams are used for the following purposes:
+
+       1. During the design and pre-construction phases, the engineering
+          contractor will use the P&ID’s to develop detailed lists of parts
+          equipment and instrumentation and electrical devices from which
+          cost estimates and bid proposals can be generated. The P&IDs show
+          graphically the results of the mechanical design engineer’s work. They
+          include all that is incorporated in the completed construction project.
+          The mechanical flow diagram and the process flow diagram are
+          usually sufficient to define the scope of a project.
+
+
+       2. During construction, P&IDs provide the field construction and
+          inspection personnel with a reference to ensure that all equipment,
+          instrumentation, piping, valves, insulation, are properly located and
+          interrelated.
+
+       3. After construction, P&IDs are an invaluable operational and training
+          reference for plant operating and engineering staff. They assist in
+          understanding the details of the process, its instrumentation control
+          system, the relationship between process, utility, and electrical
+          systems. They provide an index to detailed piping, isometric
+          drawings, and equipment or instrument data sheets.
+
+P&ID Details
+
+The pressure and temperature values listed on the Process Flow Diagram are not
+shown on the mechanical P&ID. An example of a P&ID drawing is shown in
+Fig. 3 indicating the same section of a process plant shown on the drawing in
+Fig. 1. The P&ID shows:
+
+       •   Piping identification numbers
+
+       •   Piping Sizes
+
+       •   All instrumentation
+
+       •   Piping details (including vent and drain valves)
+
+Often a P&ID details only several major pieces of equipment. The P&ID in Fig.
+4 has only one major piece of equipment, the pressure vessel V-2 and its piping
+and instrumentation details. The following information is found on this P&ID:
+
+       •   In the diagram title, vessel V-2, the Sales Gas Scrubber, is identified.
+           Its design limitations are 8275 kPa (1200psi) at 38°C (100°F). Since
+           the vessel will operate normally at -12°C (10°F) cold insulation for
+596   A1 •Third Class • SI Units
+
+
+
+                            that condition is specified. Note that the normal operating pressure
+                            of this vessel is 6485 kPa well below the specified design pressure.
+
+                        •   The three-phase (natural gas, hydrocarbon liquid, and glycol-water
+                            phase) inlet enters the vessel through an 8-inch (203.2 mm) line and
+                            flanged connection. The inlet line carries 2 ½ inches (63.5 mm) of
+                            cold insulation (note the symbol) versus the vessel insulation of 4
+                            inches (101.6 mm), shown with a different symbol.
+
+                        •   The vapour stream leaves the top of the vessel, through an 8-inch
+                            flanged connection, into an 8-inch line. Hydrocarbon liquid leaves
+                            the bottom of the vessel through a 2-inch (50.8 mm) flanged
+                            connection into a 2-inch line, BA-G-10.
+
+                        •   The glycol-water mixture leaves through a 1 ½-inch (38.1 mm)
+                            flanged connection into 1 ½-inch BA-G-9 Also provided is a 1- inch
+                            (25.4 mm) flanged drain connection having a 1-inch socket weld gate
+                            valve in series with a 1-inch screwed globe valve.
+                                                      Chapter 15 • Industrial Drawings        597
+
+
+
+                                                                                   FIGURE 3
+                                                                                   P&ID Drawing
+
+
+
+
+Reprinted from “Pipe Drafting and Design” by Parisher/Rhea 2002, with permission
+from Elsevier Science.
+      598    A1 •Third Class • SI Units
+
+
+
+FIGURE 4
+Mechanical Flow
+Diagram
+                                                         Chapter 15 • Industrial Drawings   599
+
+
+Instrumentation details on the vessel and shown on the P&ID include:
+
+        •   One level gauge (LG-2) isolated from the vessel by angle valves and
+            capable of being drained through ½-inch (12.7 mm) gate valves
+
+        •   Two level controllers (LC-2 and LC-3): LC-2 controls the
+            hydrocarbon liquid level through 1 inch (25.4 mm) LCV-2; LC-3 is
+            isolated from the vessel by two 1 ½-inch socket weld gate valves
+
+        •   One high level shutdown controller, LSH-2, which is capable of
+            shutting down the whole plant by stopping the refrigerant
+            compressors through a magneto ground, and by shutting off flow to
+            the plant by closing the inlet emergency valve, ESV-1
+
+        •   One pressure gauge, PI-3, isolated by a ½-inch (12.7 mm) gate valve
+            and one temperature gauge, TI-4
+
+        •   One safety relief valve, 2 inch x 3 inch (50.8 mm x 76.2 mm) PSV-2,
+            with a flanged inlet and outlet
+
+As shown in figure 4, mechanical flow diagrams will contain details such as; the
+level control valve stations, which include the block valves, bypass valves and
+vent valves. As well it identifies ancillary equipment such as vents, drains, locally
+mounted gauges and some vessel internals.
+
+P&ID Symbols
+
+Mechanical drawings come in sets for a particular plant or section of a larger
+plant. The set of drawings includes a legend showing all the symbols used in the
+drawing. Fig. 5 shows a sample of a list of piping symbols. It includes:
+
+        •   Valve Symbols - these symbols identify different types of valves such
+            as globe valves, plug valves, control valves, and ball valves; each type
+            of valve has its own symbol
+
+        •   Line Symbols - these symbols identify different types of process
+            piping as well as utilities and instrument piping. The instrument line
+            symbols are detailed to show if their mode of operation is via
+            pneumatic, hydraulic, or electrical energy.
+
+        •   Flow Diagram Abbreviations - these abbreviations stand for standard
+            terms that are used on P&ID drawings; some examples are NO for
+            normally open for valves, SO for steam out, and CO for car seal
+            open
+     600       A1 •Third Class • SI Units
+
+
+
+                                 •   Specialty Symbols - they are used for specific items that are not
+                                     common on all P&ID drawings; examples are spectacle blinds and
+                                     specialty piping items
+FIGURE 5
+P&ID Symbols
+
+
+
+
+                         Reprinted from “Pipe Drafting and Design” by Parisher/Rhea 2002, with permission
+                         from Elsevier Science.
+
+
+                         Because P&ID drawings contain instrumentation data, a list of instrumentation
+                         symbols is also included with the piping symbols. Fig. 6 shows a list of P&ID
+                         instrumentation symbols. It includes symbols for Flow, Temperature, Level and
+                         Pressure Instruments. There are also symbols for miscellaneous items such as
+                         transmitters and hand control valves. Symbols for board mounted and locally
+                         mounted instruments are also shown. The board mounted (control room)
+                         instruments appear as circles with horizontal lines through them. The locally or
+                         field mounted instruments have no line.
+                                                      Chapter 15 • Industrial Drawings        601
+
+
+
+                                                                                   FIGURE 6
+                                                                                   P&ID Drawing
+                                                                                   Instrumentation
+                                                                                   Symbols
+
+
+
+
+Reprinted from “Pipe Drafting and Design” by Parisher/Rhea 2002, with permission
+from Elsevier Science.
+602   A1 •Third Class • SI Units
+
+
+
+
+                 OBJECTIVE 3
+                 State the purpose and interpret information provided on a Material
+                 Balance Drawing.
+
+
+
+
+                 THE MATERIAL BALANCE
+
+
+                Under steady state conditions, material balance means that the sum of the matter
+                leaving the plant equals the sum of the matter entering the plant. Material
+                balances are usually shown in terms of moles per unit of time, since one mole of
+                a component is always one mole, regardless of phase, pressure, or temperature.
+                Each stream identified in a material balance is divided into its components
+                (methane, ethane, hydrogen sulphide, and so on). The balance around any
+                process unit must exist for each component as well as the total quantity,
+                provided no chemical reaction takes place. If process sections involving chemical
+                reactions are considered, such as sulphur plants, each element must be included
+                in the material balance (hydrogen, sulphur, oxygen, carbon, and so on). The
+                material balance serves two basic and valuable purposes:
+                        •   It provides essentially all the information necessary for sizing
+                            equipment items including vessels, exchangers, pipe, valves,
+                            controllers, and meter runs
+                        •   It summarizes, with a minimum of extraneous and confusing
+                            information, the plant design basis to enable operating personnel to
+                            compare plant performance against the design; that is, flow rates,
+                            vessel and exchanger efficiencies, and product recovery efficiencies
+                Material Balance Drawings
+                The material balance table (Fig. 8) for a plant generally accompanies a process
+                flow diagram, as shown in the example, Fig. 7. Note that each stream on the
+                balance is numbered to correspond with the given stream on the process flow
+                diagram. The normal operating pressure and temperature are below the stream
+                identification numbers on the material balance table.
+                The composition of each stream in mole percent is included in the material
+                balance table to clearly identify the design criteria for the equipment and its
+                various systems. This allows the operator to compare current operating sample
+                analysis to the original design data to evaluate plant performance. Additional
+                product design data is included such as, flow volumes verses time, specific
+                gravities and molecular weights of the process fluids and the normal operating
+                parameters.
+                                                       Chapter 15 • Industrial Drawings         603
+
+
+Vessels and other major equipment are also identified for a quick overview of the
+process. By following the gas flow through the plant using the process flow
+diagram and the material balance, much can be learned, as seen in the following
+example. The process flow diagram (Fig. 7) refers to the material balance table of
+Fig. 8.
+                                                                                     FIGURE 7
+                                                                                     Process Flow Diagram
+      604     A1 •Third Class • SI Units
+
+
+
+FIGURE 8
+Material Balance
+                                                       Chapter 15 • Industrial Drawings   605
+
+
+The feed stream, or stream 1, of 1.145 106 m3 (1.145 million cubic metres) per
+day enters the plant and flows into vessel V-1, the inlet separator. The gas is
+made up of 0.96 mol % nitrogen, 0.35 mol% carbon dioxide, and 95.77 mol%
+methane and ethane. The remaining 2.86 mol% are heavier hydrocarbons, like
+propane and butane.
+
+Normally, all compounds of the feedstream flow through the flow recorder and
+line 3, through the heat exchangers E-1 and E-2, into the sales gas scrubber V-2.
+The gas is cooled in the heat exchangers from 24 to -12°C. Since a portion of the
+feedstream condenses upon cooling, the composition of the gas in stream 4 is
+somewhat leaner, depleted of some of its heavier hydrocarbon components, as
+seen in the material balance. The gas now flows through the E-1 exchanger as a
+coolant to exchange heat with the incoming gas. It then flows through the E-3
+exchanger to condense refrigerant propane, and finally through the flow recorder
+to sales.
+
+The temperature difference of 8°C between stream 6 and stream 7 (-12 to -20°C)
+is also found on the material balance table. This information indicates that
+through a pressure drop of 3030 kPa (6480 kPa on stream 6 to 3450 kPa on
+stream 7) auto-refrigeration accomplished an 8°C temperature drop.
+
+Close study of other streams in the enclosed material balance or in the one in the
+plant operating manual will provide similar information.
+       606         A1 •Third Class • SI Units
+
+
+
+
+                              OBJECTIVE 4
+                              Interpret information provided on a typical, approved Construction
+                              Drawing for a pressure vessel and other mechanical equipment.
+
+
+
+
+                              CONSTRUCTION DRAWING
+
+                             The drawings in Figure 9 are examples of the data that would normally be shown
+                             on an approved for construction drawing. Many training details can be learned from
+                             knowing how to read this type of drawing correctly. In the case of a pump or
+                             compressor (Fig. 9), three different views are shown: plan, front and side
+                             elevations.
+
+FIGURE 9
+Pump Drawings
+(Courtesy Fluor)
+                                                       Chapter 15 • Industrial Drawings   607
+
+
+Exact measurements are indicated showing orientation of nozzles and flanges.
+The drawing is to scale, with details shown in the information boxes along the
+bottom of the drawing. (not shown) The information boxes give exact details
+about the mechanical seal, coupling, driver, and all the connections to the piece
+of equipment, as well as any auxiliary piping requirements.
+
+Pressure vessel and tower detail drawings are slightly different showing 2 or 3
+views as shown in Fig. 10. They are a plan, an elevation and sometimes an end
+view. All dimensions shown are exact and to scale, indicating the orientation of
+manways and vessel connections. Also any internals, nozzles, trays, vortex
+breakers, or demister pads are shown.
+      608    A1 •Third Class • SI Units
+
+
+
+FIGURE 10
+Pressure Vessel
+Construction Drawing
+
+
+
+
+                       Reprinted from “Pipe Drafting and Design” by Parisher/Rhea 2002, with permission
+                       from Elsevier Science.
+
+
+
+                       General Notes Table
+
+                       A “General Notes” table is included along the side of the drawing. This table
+                       contains various details that are not shown on the construction drawing, but are
+                       needed by the vessel manufacturer. An example of details shown on the general
+                       notes table is shown in Fig. 11.
+                                                        Chapter 15 • Industrial Drawings       609
+
+
+
+                                                                                      FIGURE 11
+                                                                                      General Notes from
+                                                                                      Pressure Vessel
+                                                                                      Construction Drawing
+
+
+
+
+Reprinted from “Pipe Drafting and Design” by Parisher/Rhea 2002, with permission
+from Elsevier Science.
+
+
+The General Notes section of a design drawing contains added details about the
+vessel that are related to the basic design and operating philosophies that drive
+the specific design criteria. The sample in Fig. 11 states that one vessel of this
+design is to be constructed. Section 8 states that the vessel is to be designed to
+run full of liquid during normal operation. Section 9 describes the materials used
+for the external flange gaskets. Section 10 states that the vessel will be designed
+for a full hydrostatic test in the field while in the vertical position.
+
+Design Data Table
+
+A Design Data Table is also included on the pressure vessel “approved for
+construction” drawing. This Design Data Table details all types and grades of
+materials that will be used in the making of the pressure vessel shown. Figure 12
+gives an example of the layout and specific information that would be contained
+in a Design Data Table.
+
+The Design Data Table lists the code to which the vessel was manufactured as
+well as the specifications of all the materials used. Design pressures and
+temperatures, maximum allowable working pressures and temperatures, and
+normal operating pressures are all shown. Section 11 identifies that this vessel is
+designed to be operated in sour service conditions. Section 19 details the Material
+Specifications for all components of the vessel.
+      610    A1 •Third Class • SI Units
+
+
+
+FIGURE 12
+Design Data for
+Pressure Vessel
+
+
+
+
+                       Reprinted from “Pipe Drafting and Design” by Parisher/Rhea 2002, with permission
+                       from Elsevier Science.
+
+
+                       With the information from the construction drawing, including the General
+                       Notes, and Design Data, a manufacturer should have enough information to
+                       construct the vessel.
+                                                         Chapter 15 • Industrial Drawings   611
+
+
+
+
+OBJECTIVE 5
+State the purpose and identify the components of a typical
+Equipment Layout Drawing.
+
+
+
+
+EQUIPMENT LAYOUT DRAWINGS
+
+
+Equipment layout drawings are produced when designing a plant layout. They
+are called plot plans and are used for an area or section of the plant. A site plot
+plan locates the equipment on the plant site. A plot plan like the one in Fig. 13
+shows the equipment in one unit or section of the plant. These drawings are to
+scale, with the scale listed at the bottom right hand corner. Imaginary lines called
+Battery Limits usually show the perimeter of plan areas. The technician can use
+these drawings to become familiar with the layout of the equipment, and its
+location in the process block.
+
+An Equipment list is included with the drawing, indicating tag number, proper
+name and description. Equipment numbers are also shown on the drawing
+adjacent to the particular piece of equipment. Elevated structures and sub
+structures are shown in detail, with reference to where they are located on the
+drawing. Buildings are also shown on the plot plan.
+
+Pipe rack details are also shown, with elevations and layout of process lines on
+the various levels. Cable trays, process lines, and utility lines are located on
+different elevations of the rack.
+
+The drawing also indicates the orientation of the unit. An example is shown in
+Fig. 13. An arrow in the top corner indicates the direction of North relating to
+the drawing. Dotted lines on the outside of the drawing, define the area limits
+commonly called battery limits. Dimensions for the battery limits are shown.
+The plot plan also shows the position of all the pieces of equipment in this plant
+area.
+     612     A1 •Third Class • SI Units
+
+
+
+FIGURE 13
+Equipment Layout
+Drawing
+
+
+
+
+                       Reprinted from “Pipe Drafting and Design” by Parisher/Rhea 2002, with permission
+                       from Elsevier Science.
+                                                       Chapter 15 • Industrial Drawings    613
+
+
+
+Computer Generated Drawings
+
+Most piping drawings are created using computer software called CAD
+(computer aided drafting). Using CAD software to generate plant drawings has
+the following advantages:
+
+       •   Piping can be shown in 3D or 3 dimensions which is similar to an
+           isometric drawing; the plant layout or piping can then be viewed
+           from any direction
+
+       •   It is possible to zoom in on any selected area of the drawing
+
+       •   Once a 3D model has been created, a virtual tour or “walkthrough”
+           can be created giving the construction and operation people
+           improved visualization of the plant (plant operations personnel often
+           use the 3D models for training)
+
+       •   The 3D model can be used to check for interferences before the unit
+           is constructed, for example, a pipe may run through the rungs of a
+           ladder, or a support beam may touch a pressure vessel
+
+An example of 3D model of a plant unit is shown in Fig. 14. It contains a tower;
+three pressure vessels and two pumps with the associated piping. The piping
+supports, foundations and ladders are also shown in the 3D model.
+
+                                                                                   FIGURE 14
+                                                                                   3-D CAD Drawing
+
+
+
+
+Reprinted from “Pipe Drafting and Design” by Parisher/Rhea 2002, with permission
+from Elsevier Science.
+614   A1 •Third Class • SI Units
+

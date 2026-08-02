@@ -1,0 +1,1513 @@
+Part A1                             CHAPTER 5
+
+      Work, Power, Energy:
+   Linear & Angular Motion
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Define force, force due to gravity, and work. Calculate the work done in
+          moving objects horizontally and vertically.
+
+       2. Define power and mechanical efficiency. Calculate the power expended when
+          work is done, plus the power developed and mechanical efficiency of a
+          reciprocating engine.
+
+       3. Define potential and kinetic energy. Calculate the energies of stationary and
+          moving objects.
+
+       4. Define, and show the relationships between, distance, displacement, speed,
+          linear velocity, and linear acceleration.
+
+       5. Using linear motion relationships, calculate the displacements, velocities and
+          accelerations of bodies moving in a straight line.
+
+       6. Define and calculate angular displacement, angular velocity and angular
+          acceleration.
+
+
+
+
+                                                                        175
+                                  Chapter 5 • Work, Power, Energy: Linear & Angular Motion   177
+
+
+
+
+ OBJECTIVE 1
+Define force, force due to gravity, and work. Calculate the work
+done in moving objects horizontally and vertically.
+
+
+
+
+ FORCE
+
+
+Force may be defined as any action on a body that tends to change the body’s
+state of rest or state of motion.
+
+If a body is at rest, but free to move, the application of a large enough force to
+that body (generally in the form of a push or a pull) will cause the body to move.
+If a body is already in motion and an additional force is applied to it, that force
+will cause the body’s motion to change in some way. It could be a change in
+direction, a change in velocity, or both.
+
+The Units of Force
+
+As stated above, if a force is applied to a body of certain mass, it tends to cause
+the body to move. If movement is unrestricted, the velocity of the body will
+change, that is the body will tend to accelerate or decelerate.
+
+A mathematical relationship between the applied force, the mass, and the
+acceleration of a moving body can be stated as follows:
+
+       Force       =       mass x acceleration
+
+In the SI system the unit of force is the newton (N), the unit of mass is the
+kilogram (kg), and acceleration is expressed in metres per second squared (m/s2).
+The equation can therefore be expressed as:
+
+       Force (N)       =    mass (kg) × acceleration (m/s2) or F = m a
+
+From this we can see that:
+
+                                  kg m
+     one newton =           one
+                                   s2
+178   A1 •Third Class • SI Units
+
+
+
+                Force Due to Gravity
+
+                Often, in the SI system, a vertical load will be stated in terms of kilograms, which
+                is actually a mass unit. However, every mass applies a downward force, due to
+                gravity, and it is this downward force that must be overcome when lifting or
+                moving a load vertically. The relationship between mass and force is an
+                important concept that must be understood and applied when solving most
+                vertical force problems.
+
+                The relationship between mass and force relies on the fact that when any mass
+                falls freely, under the action of gravity, it will accelerate at 9.81 m/s2, which is
+                called acceleration due to gravity. Using this factor and the above equation, F
+                = m a, it is possible to determine the downward force created by any mass, as
+                follows.
+
+                        Force (N)     =       mass (kg) × 9.81 m/s2
+
+                For example, a mass of 200 kg will exert a downward force (load) of 1962 N
+                (that is 200 x 9.81).
+
+                Note: In many cases, it may be necessary to determine the mass of an object,
+                      given the force (or after calculating the force) exerted by the object. This
+                      is done by manipulating the above equation, as follows:
+
+                                              force (N)
+                        Mass (kg)    =
+                                             9.81 (m/s2 )
+
+                Weight
+
+                The student should be aware that the term “weight” is often used to represent
+                the force of a body acting downwards due to gravity. However, this is only true if
+                the weight is stated in Newtons, in which case it can be represented by the
+                equation:
+
+                        Weight (N)       =    mass (kg) × 9.81 m/s2
+
+
+                 WORK
+
+                Work is done when a force is applied to a body over a distance, causing the body
+                to move through that distance. In order for work to occur, there must be
+                movement of the object. Therefore, simply pushing against an object, even if an
+                immense effort is being applied, does not result in work being done unless the
+                object moves.
+                              Chapter 5 • Work, Power, Energy: Linear & Angular Motion   179
+
+
+The amount of work done can be calculated as the product of the force applied
+(Newtons) and the distance through which the force moved (metres).
+
+   Work       = force (N) × distance (m) or W = F d
+
+As the right side of the equation shows, the unit of work is Nm, or the newton
+metre. This unit is also called the joule (J). Therefore, we can say that one joule
+of work is done when a force of one newton moves through a distance of 1
+metre.
+
+   1 joule (J) = 1 newton metre (Nm)
+
+Note: Work calculations are often expressed in much larger units, such as:
+
+   1 kilojoule (kJ) = 1 000 J = 1000 Nm = 1 kilonewton metre (kNm)
+   1 megajoule (MJ) =1 000 000 J = 1 000 000 Nm = 1 meganewton metre
+   (MNm)
+
+Example 1:
+
+An average force of 300 newtons pushes a mass of 500 kg along a warehouse
+floor. How much work is done, in kilojoules, if the force is applied for 22
+metres?
+
+Solution:
+
+Note: In this case we can ignore the mass, since only the force and distance
+      determine the work done.
+
+                  Work done = force (N) × distance (m)
+                               = 300 N × 22 m
+                               = 6600 Nm
+                               = 6600 joules
+                               = 6.6 kilojoules (Ans.)
+
+Example 2:
+
+The 500 kg mass in Example 1 is attached to a pulley system and is lifted to a
+platform that is 6 m above the warehouse floor. How much work is done in
+raising the mass to the platform?
+180   A1 •Third Class • SI Units
+
+
+
+                Solution:
+
+                Note: In this case the mass is being moved vertically, so the required force is
+                      equal to the force of gravity due to the mass.
+
+                                    Force (N) = mass (kg) × 9.81 m/s2
+
+                                                = 500 kg × 9.81 m/s2
+
+                                                    4905 N
+
+                                   Work done = force (N) × distance (m)
+
+                                                = 4905 N × 6 m
+
+                                                = 29 430 joules
+
+                                                = 29.43 kilojoules (Ans.)
+
+                Example 3:
+
+                Two barrels of chemical arrive at site and are unloaded from a truck. The barrels
+                are laid on their side and then each is rolled up an incline to a landing that is 2 m
+                above the floor. If each full barrel has a mass of 320 kg and the ramp is 15 m
+                long, how much work must be done to get both barrels up the ramp?
+
+                Solution:
+
+                Note: The actual force used to roll the barrels is not given in the problem.
+                      However, in ramp problems like this we can apply the principle that the
+                      ideal (or theoretical) work required to move the barrels up the ramp is
+                      the same as that required to lift them vertically from the floor to the
+                      landing (ie. the ramp reduces the force required, but not the work). Since
+                      there are two barrels, the total mass moved is 640 kg, and the distance
+                      moved is the vertical height of 2 m.
+
+                                    Force (N) = mass (kg) × 9.81 m/s2
+                                                = 640 kg × 9.81 m/s2
+                                                    6278 N
+                                   Work done = force (N) × distance (m)
+                                                = 6278 N × 2 m
+                                                = 12 556 joules
+                                                = 12.56 kilojoules (Ans.)
+                              Chapter 5 • Work, Power, Energy: Linear & Angular Motion   181
+
+
+If this problem had stated a specific force being applied to the barrels, then that
+force and the length of the ramp could have been used in the calculation.
+
+Example 4:
+
+A pump transfers 30 tonnes of water from the bottom of a sump into the top of
+an above-ground tank. If the pipe discharge is located 25 m above the pump,
+what is the minimum amount of work (neglecting pump losses) the pump must
+do to transfer the water to the tank?
+
+Solution:
+
+Note: The total force applied is equal to the force, due to gravity, of the 30
+      tonnes of water. We know that 1 tonne = 1000 kg.
+
+                   Force (N) = mass (kg) × 9.81 m/s2
+                             = (30 × 1000) kg × 9.81 m/s2
+                             = 294 300 N
+
+            Work done   =    force (N) x distance (m)
+
+                               = 294 300 N × 25 m
+                               = 7 357 500 joules
+                               = 7 357.5 kilojoules or 7.36 MJ (Ans.)
+
+
+Self Test Problems
+1.   How much work is required to pump 500 litres of fresh water to a height of
+     100 m?
+     (Note: 1 litre of water has a mass of 1 kg)
+                                                               (Ans. 490.5 kJ)
+
+2.   It requires 18.3 kJ of work to lift a certain mass to a height of 5 metres.
+     Calculate the mass.
+                                                                 (Ans. 373.1 kg)
+
+3.   An average force of 4.2 kN is applied in the direction of movement to slide
+     a 600 kg crate up a 10 m ramp to a loading dock. The floor of the loading
+     dock is 2.7 metres above the bottom of the ramp. How much more, or less,
+     work would be required to simply lift the crate up to the dock?
+                                                           (Ans. 26.1 kJ less work)
+
+4.   17 bags of refractory powder are carried up a vertical ladder to a landing
+     beside a process vessel. The bags are each 25 kg and the landing is 15 m
+     above the ground. How much work is required to deliver the bags to the
+     landing?
+                                                                (Ans. 62.54 kJ)
+182   A1 •Third Class • SI Units
+
+
+
+
+                 OBJECTIVE 2
+                 Define power and mechanical efficiency. Calculate the power
+                 expended when work is done, plus the power developed and
+                 mechanical efficiency of a reciprocating engine.
+
+
+
+                 POWER
+
+
+                Power is defined as the rate of doing work. Expressed another way, power is the
+                amount of work that is done in a unit of time. Power can therefore be
+                calculated, using the following formula.
+
+                                          work done (joules)        W
+                        Power      =                         or P =
+                                           time (seconds)           t
+
+                The common unit of power is called the watt (W), where
+
+                        1 watt     =   1 joule/second
+
+                Since the watt is a very small unit of power, it is more common to express power
+                in terms of kilowatts or megawatts, where.
+
+                        1 kilowatt (kW)     =   1000 watts
+
+                        1 megawatt (MW) =         1 000 000 watts or 1000 kW
+
+                Example 5:
+
+                A force of 1000 N is required to pull an object over a distance of 10 m. If it takes
+                5 seconds to move the object, how much power, in kilowatts, is expended?
+
+                Solution:
+
+                                   Work done = force × distance
+
+                                                = 1000 N × 10 m
+
+                                                = 10 000 joules
+                              Chapter 5 • Work, Power, Energy: Linear & Angular Motion    183
+
+
+
+                                work done
+                      Power =
+                                   time
+                                10 000 joules
+                              =
+                                 5 seconds
+                              = 2000 J/s = 2000 watts
+                              = 2.0 kW (Ans.)
+Example 6:
+If a pump is required to lift 40 tonnes/hour of water through an effective height
+of 35 metres, what must the output power of the pump be, in kilowatts?
+Solution:
+Note:    Here again the total force applied is equal to the force, due to gravity,
+         of the 40 tonnes of water. We first find the total force required, then
+         the work done, and finally the power expended by the pump.
+                   Force (N) = mass (kg) × 9.81 m/s2
+                              = (40 × 1000) kg × 9.81 m/s2
+                              = 392 400 N
+              Work done (J) = force (N) × distance (m)
+                              = 392 400 N × 35 m
+                              = 13 734 000 joules
+                                   work done (joules)
+                  Power (W) =
+                                    time (seconds)
+
+                                   13 734 000 joules
+                              =                      (given that 1 hour = 3600 seconds)
+                                     3600 seconds
+                              = 3 815 joules/s or 3 815 watts
+                              = 3.815 kilowatts (Ans.)
+Mechanical Efficiency
+In any machine, such as a pump, there are losses within the machine, which
+reduce the amount of output power it is capable of producing. Friction, for
+example, within the machine requires extra input power to overcome. Therefore,
+the driver of the machine (such as the electric motor driving a pump) must put
+184   A1 •Third Class • SI Units
+
+
+
+                more power into the machine than the machine itself is able to deliver. The ratio
+                of the amount of output power that a machine actually produces to the amount
+                of power that is put into the machine is called the mechanical efficiency of the
+                machine. This is expressed in the following formula.
+
+                                                         output power (in W or kW)
+                             Mechanical Efficiency =
+                                                          input power (in W or kW)
+
+                In this formula, the efficiency is stated as a number (such as 0.8) in which case
+                we say “the machine has an efficiency of 0.8”. The efficiency may also be
+                expressed as a percentage (such as 80%) in which case we say, “The machine is
+                80% efficient”. This is represented by the following formula:
+
+                                                     output power
+                                   % Efficiency =                 × 100
+                                                      input power
+
+                Example 7:
+
+                The pump in Example 6 above is driven by an electric motor, which uses 4.7 kW
+                of power. Neglecting any losses within the motor itself, what is the percent
+                efficiency of the pump ?
+
+                Solution:
+
+                Note: Ignoring motor losses implies the entire 4.7 kW of power is delivered to
+                      the pump.
+
+                                                     output power
+                                   % Efficiency =                 × 100
+                                                      input power
+
+                                                     3.815 kW
+                                                =             × 100
+                                                      4.7 kW
+
+                                                = 81.17 % (Ans.)
+
+                Example 8:
+
+                An electric winch on the roof of an 80 metre high building raises a 0.7 tonne air
+                conditioning component from the ground to the roof. The lift is accomplished
+                in 3 minutes and the efficiency of the lift arrangement is 78 %. How much
+                power, in kilowatts, must be supplied by the winch?
+
+                Solution:
+
+                Note: First find the total force required, then the work done, then the power
+                      required to lift the load, and then the power output of the winch
+                      considering the system efficiency.
+                               Chapter 5 • Work, Power, Energy: Linear & Angular Motion   185
+
+
+
+                        Force (N) = mass (kg) × 9.81 m/s2
+
+                                   = (0.7 × 1000) kg × 9.81 m/s2
+
+                                   = 6867 N
+
+             Work done (J) on load = force (N) × distance (m)
+
+                                   = 6867 N × 80 m
+
+                                   = 549 360 joules
+
+                                   = 549.36 kilojoules
+
+                                        work done (kilojoules)
+         Power (kW) to lift load =
+                                           time (seconds)
+
+                                        549.36 kilojoules
+                                   =
+                                         3 × 60 seconds
+
+                                   = 3.05 kJ/s
+
+                                   = 3.05 kW
+
+                                        output power
+                     % Efficiency =                  × 100
+                                         input power
+
+                                        3.05 kW × 100
+therefore:            input power =
+                                              78
+
+                                   = 3.91 kW (Ans.)
+
+
+Self Test Problems
+5.   A pump lifts 9600 tonnes of water in 24 hours. The average distance of lift
+     is 9 m. Calculate the power expended, in kW.
+                                                               (Ans. 9.81 kW)
+
+6.   A force of 20.4 kN is required to retract a tube bundle from an exchanger.
+     The length of the pull is 12 m and it takes 4 minutes to complete the pull. If
+     the winch system, which is electric driven, has an efficiency of 75 %, how
+     much power must be delivered to the system by the electric motor.
+                                                                   (Ans. 1.36kW)
+186   A1 •Third Class • SI Units
+
+
+
+                Power in a Reciprocating Engine
+
+                A reciprocating engine, such as a diesel engine or a steam engine, produces
+                power by the action of pressure against a piston within a closed cylinder. This
+                pressure creates a force against the piston, causing it to move within the cylinder.
+                Multiplying the pressure times the area of the piston gives the force acting on the
+                piston.
+
+                          Review:
+                                                             force (N)
+                                     Pressure (N/m2) =
+                                                             area (m 2 )
+
+                                   and       Force (N) = pressure (N/m2) × area (m2)
+
+                          Pressure is usually expressed in Pascals (Pa) or kilo-Pascals
+                          (kPa), where:
+
+                                                   1 Pa = 1 N/m2
+
+                                                  1 kPa = 1000 Pa or 1000 N/m2
+
+                          Also note that 1000 N/m2 may be expressed as 1 kN/m2,
+                          and therefore:
+
+                                                  1 kPa = 1 kN/m2
+
+
+                The total distance (in one direction) traveled by the piston within the cylinder is
+                called the stroke. If pressure is being applied to the piston during a stroke, this is
+                called a power stroke.
+
+                In most engines the pressure is not constant throughout a power stroke, but
+                decreases as the gas or steam expands. To account for such conditions, the term
+                mean (or average) effective pressure is used to indicate the pressure that should
+                be used when calculating the power of the engine.
+
+                The power developed by an engine can be calculated if the following parameters
+                are known, or can be determined:
+
+                                         PM = mean effective pressure (Pa or N/m2) in the cylinder
+
+                                         A = area of the piston (m2)
+
+                                          L = length of the stroke (m) or “distance piston moves”
+
+                                         N = number of power strokes per second
+                              Chapter 5 • Work, Power, Energy: Linear & Angular Motion   187
+
+
+Once these parameters are known, the power developed in the cylinder can be
+calculated as follows:
+              Force on piston (N) = PM (Pa) × A (m2)
+
+      Work per power stroke (J) = force on piston (N) × distance piston
+                                                        moves (m)
+                                  = PM × A × L (Nm or J)
+Therefore:
+Work per second (that is, Power) = work per stroke × strokes per second
+                                  = PM × A × L × N (watts)
+Example 9:
+Find the power developed, in kilowatts, by an engine that has a piston area of
+300 cm2 and a stroke of 50 cm. The average pressure on the piston is 400 kPa
+and the engine makes 220 power strokes per minute.
+Solution:
+Note: First ensure that all the parameters are in their proper, consistent units
+      for the calculation. The appropriate units are N/m2, m, m2, and seconds.
+      Therefore:
+                PM = 400 kPa = 400 kN/m2 = 400 000 N/m2
+                 A = 300 cm2 = 0.03 m2
+                 L = 50 cm = 0.5 m
+                                          220
+                 N = 220 strokes/min =        strokes/s = 3.667 strokes/s
+                                          60
+Using first principles:
+                  Force on piston = pressure × area
+                                  =   400 000 N/m2 × 0.03 m2
+                                  = 12 000 N
+             Work done per stroke = force × distance
+                                  = 12 000 N × 0.5 m
+                                  = 6000 Nm
+                                  = 6000 J
+            Work done per second = 6000 J/stroke × 3.667 strokes/second
+                                  = 22 000 J/sec
+                                  = 22 000 watts
+                                  = 22 kW (Ans.)
+188   A1 •Third Class • SI Units
+
+
+
+                Alternatively, simply use the formula:
+
+                                           Power = PM × A × L × N
+
+                                                   =     400 000 N/m2 × 0.03 m2 × 0.5 m × 3.667/s
+
+                                                   = 22 000 Nm/s
+
+                                                   = 22 000 J/s
+
+                                                   = 22 000 watts
+
+                                                   = 22.0 kW (Ans.)
+
+                Example 10:
+
+                The engine in Example 9 has a mechanical efficiency of 82%. What output
+                power can be delivered by the engine?
+
+                Solution:
+
+                Note: The power calculated in Example 9 was the power that is developed
+                      inside the cylinder. Losses within the engine itself will absorb some of
+                      that power, resulting in less power being available at the engine’s output
+                      shaft.
+
+                                                   output power
+                                    % Efficiency =                 × 100
+                                                    input power
+                                                   input power (kW) × % efficiency
+                              output power (kW) =
+                                                                 100
+                                                   22.0 kW × 82
+                                                =
+                                                        100
+                                                = 18.04 kW (Ans.)
+
+
+                Self Test Problems
+                7.   A hydraulic ram is 60 cm diameter and its stroke is 3m. If the pressure is
+                     800 kPa and the stroke takes 6 seconds, calculate the power, in kW,
+                     developed during one stroke.
+                                                                              (Ans. 113.1 kW)
+
+                8.   A diesel engine has a piston area of 200 cm2 and a stroke of 0.4 m. The
+                     effective pressure is 600 kPa and the number of working strokes per minute
+                     is 360. If the engine has an efficiency of 81% how much power is delivered
+                     at the engine shaft?
+                                                                                (Ans. 23.33 kW)
+                               Chapter 5 • Work, Power, Energy: Linear & Angular Motion   189
+
+
+
+
+ OBJECTIVE 3
+Define potential and kinetic energy. Calculate the energies of
+stationary and moving objects.
+
+
+
+
+ENERGY
+
+Energy is commonly defined as the ability to do work. It can also be thought of
+as a quantity of work that is stored up in a body, available for use at some point
+given the right conditions. Because of its relationship to “work”, the unit used to
+describe and measure energy is the same unit that is used for work, namely the
+joule.
+
+Mechanical energy is generally considered to be of two types, called potential
+energy and kinetic energy.
+
+Potential Energy (Ep)
+
+Potential energy is the energy that is stored, or available, in a body due to its
+position or condition. A body with potential energy is at rest, but if released
+from its position it will perform work. It is solely due to the body’s position that
+the potential for work exists.
+
+A boulder, perched on a high ledge, has potential energy, as does a vehicle
+parked on a steep hill. The potential energy of an object is always measured
+relative to some other reference point, or height, such as the valley floor below
+the ledge or the bottom of the hill.
+
+When a body of known mass is located at some height above the reference point
+(usually the ground), it has the potential to do work and this potential energy can
+be calculated using:
+
+             Potential energy (Ep) = m g h
+
+            where:                m = mass of the object (kg)
+                                  g = acceleration due to gravity (9.81 m/s2)
+                                  h = height of the object above the ground (m)
+190   A1 •Third Class • SI Units
+
+
+
+                Example 11:
+
+                A 10 kg box sits on a shelf that is 5 m above the ground. How much potential
+                energy does the box possess, relative to the ground?
+
+                Solution:                   Ep = m g h
+
+                                                 = 10 kg × 9.81 m/s2 × 5 m
+
+                                                 = 490.5 J (Ans.)
+
+                Note: The amount of potential energy possessed by an elevated body is equal to
+                      the work required to place the body in its position of potential. Using the
+                      body in Example 11, we can calculate the work required to raise it to an
+                      elevation of 5 m, as follows:
+
+                                   Work (Nm) = force (N) × distance (m)
+
+                                                 = (10 kg × 9.81 N/kg) × 5 m
+
+                                                 = 490.5 Nm (or J)
+
+                                                 = the potential energy calculated in Example 11
+
+                Examples of potential energy due to condition are steam under pressure in a
+                boiler or compressed air under pressure in an air receiver. Both have potential
+                energy because, if released and appropriately controlled, they are able to perform
+                work in a steam engine, a steam turbine, a pneumatic tool, an air cylinder, etc.
+                Other examples are a slingshot that has been pulled back but not yet released, or
+                a wound-up spring. Calculations of potential energy in these cases are much
+                more complicated and are beyond the scope of this study.
+
+                Kinetic Energy (Ek)
+
+                Kinetic energy may be defined as the energy stored in a body due to its motion.
+                In other words, it is the energy stored in a moving body. By virtue of its motion,
+                such a body has available energy stored up in the event that the force causing
+                motion is removed.
+
+                An example of kinetic energy is a flywheel. The wheel has a relatively large mass
+                and has the ability to sustain steady motion for periods of time when the driving
+                power is reduced. The energy stored in the wheel allows it to perform work, by
+                turning the engine after power is lost.
+                               Chapter 5 • Work, Power, Energy: Linear & Angular Motion   191
+
+
+The kinetic energy of a body is a function of its mass and its velocity and can be
+calculated using the following formula:
+
+                                           1 2
+               Kinetic energy (Ek) =         mv
+                                           2
+
+where:                            m = mass of the object (kg)
+                                  v = velocity (m/s)
+
+Explanation of units for energy: Notice that the units from ½ mv2 are kg·(m/s)2
+or kg·m2/s2. This can also be expressed as kg·m/s2 × m. However, 1 kg·m/s2 =
+1 N, so the units for ½ mv2 can be stated as Nm. Since 1 Nm = 1 joule, the unit
+of energy is the joule (J).
+
+Example 12:
+
+A blind flange has a mass of 40 kg and falls from a scaffold that has been erected
+beside a pressure vessel. If the velocity at impact with the ground is 12.2 m/s,
+what is the kinetic energy of the flange at impact?
+
+Solution:
+                                         1 2
+                   Kinetic energy =        mv
+                                         2
+
+                                    = ½ × 40 kg × (12.2 m/s)2
+
+                                    = 2976.8 J (Ans.)
+
+Example 13:
+
+What is the kinetic energy, in kilojoules, of a 3300 kg truck that is traveling at 70
+km/h?
+
+Solution
+
+Note: The truck’s velocity first must be converted to m/s.
+
+                                         70 000 m
+                         70 km/h =                = 19.44 m/s
+                                          3600 s
+                                         1 2
+                   Kinetic energy =        mv
+                                         2
+                                    = ½ × 3300 kg × (19.44 m/s)2
+                                    = 623 557.4 J
+                                    = 623.58 kJ (Ans.)
+192   A1 •Third Class • SI Units
+
+
+
+                Transfer of Potential and Kinetic Energy
+                In certain situations a body has the ability to transfer kinetic energy into potential
+                energy and vice versa. The amount of energy gained (or lost) in the original form
+                is equal to the amount of energy lost (or gained) in the new form.
+                An example of this is when a mass is dropped from a height. At its resting place
+                before being dropped, the mass has a maximum, measurable potential energy by
+                virtue of its height above the ground and its mass. When it strikes the ground the
+                potential energy becomes zero; that is, all the potential energy (relative to the
+                ground) has been lost. Similarly, before it begins to fall the mass has zero kinetic
+                energy. However, during the fall it attains kinetic energy, which is a maximum
+                just before it strikes the ground. The kinetic energy is measurable by virtue of the
+                velocity attained during the fall. In such a situation it can be shown that:
+                             Loss of potential energy (Ep) = gain in kinetic energy (Ek)
+                                                                 1 2
+                or:                                 mgh =          mv
+                                                                 2
+                This energy transfer concept is useful in solving certain mechanical energy
+                problems.
+                Example 14:
+                A mass of 100 kg falls from a height of 20 m. What will be its velocity on
+                impact?
+                Solution:
+                Note: We have enough information to find the potential energy before the fall
+                      and we know that all the Ep will be converted to kinetic energy.
+                      Therefore we can equate that loss to the kinetic energy on impact, then
+                      use the Ek equation to find the velocity.
+                               Potential energy (Ep) lost = m g h
+                                                           = 100 kg x 9.81 m/s2 x 20 m
+                                                           = 19 620 J
+                          Kinetic energy gained (EK) = potential energy lost (Ep)
+                                                 ½ m v2 = 19 620 J
+
+                                                               19 620 × 2 m 2
+                                                      v2 =
+                                                                   100    s2
+
+                                                       v =        392.4 m/s
+
+                                                           = 19.81 m/s (Ans.)
+                              Chapter 5 • Work, Power, Energy: Linear & Angular Motion   193
+
+
+
+
+Self Test Problems
+9.   From what height must a mass of 45 kg fall in order to have the same
+     amount of kinetic energy as a truck having a mass of 2700 kg and traveling
+     at 13.33 m/s.
+                                                               (Ans. 543.39 m)
+
+10. An automobile has a mass of 1500 kg. If it slows from 96 km/h to 48
+    km/h, what is the change in its kinetic energy?
+                                                           (Ans. 400.2 kJ)
+
+11. Find the mass of an object if it losses 23.5 kJ of potential energy when
+    falling from a height of 50 m to a height of 20 m.
+                                                                  (Ans. 80 kg)
+
+12. How much kinetic energy is lost by a 30 kg object if it slows from 100 km/h
+    to 25 km h?
+                                                                   (Ans. 10.85 kJ)
+      194      A1 •Third Class • SI Units
+
+
+
+
+                          OBJECTIVE 4
+                          Define, and show the relationships between, distance,
+                          displacement, speed, linear velocity, and linear acceleration.
+
+
+
+
+                          DISTANCE VERSUS DISPLACEMENT
+
+                         Distance refers to the length of the actual path over which a body travels. It is
+                                  not concerned with the direction(s) the body travels, only how far it
+                                  actually moves. Distance has magnitude only and is, therefore, a
+                                  scalar quantity. The base unit for distance is metres (m).
+
+                         Displacement refers to the change in the position of a body, relative to some
+                                      reference point. which is usually the starting point. It is not
+                                      concerned with the actual distance traveled, but with how far the
+                                      object is, in a straight line, from its starting point or from some
+                                      previous point of reference. Displacement is a vector quantity,
+                                      having magnitude and direction. The base unit for displacement
+                                      is metres (m).
+
+                         Fig.1 illustrates distance vs displacement. If a body actually moves along the
+                         semi-circular path, with radius 10 m, we could show by calculation that it has
+                         travelled a distance of 31.4 m from point A to point B. However, the final
+                         position of point B is only 20 m from point A. So, the displacement can be
+                         described as 20 m, east.
+
+Figure 2
+Distance vs.
+Displacement
+                              Chapter 5 • Work, Power, Energy: Linear & Angular Motion   195
+
+
+
+SPEED VERSUS VELOCITY
+
+
+Speed is the rate at which a body moves. In other words, it is the distance
+      moved in a given time. Speed is not concerned with direction and,
+      therefore, is a scalar quantity.
+In most calculations, the base unit for speed is metres per second (m/s).
+                                       distance (m)
+                    Speed (m/s) =
+                                          time (s)
+
+For vehicles, speed is usually expressed as kilometres per hour (km/h), but in
+calculations this must be converted to m/s. The conversion occurs as follows:
+                                       1000 m
+                         1 km/h =              = 0.2778 m/s
+                                        3600 s
+Note: During a journey it is very unlikely that speed will be constant. There may
+      be stops, plus the speed may increase or decrease during the journey.
+      When calculations are performed for a trip, unless stated otherwise, it
+      should be assumed that the speed given represents the average speed
+      for the entire journey. Also note that the time and/or distance of a trip
+      may be calculated by rearranging the above equation, as follows:
+                                       speed (m/s)
+                        Time (s) =
+                                       distance (m)
+
+                    Distance (m) = speed (m/s) × time (s)
+Velocity is the rate at which a body moves in a specified direction. It differs
+         from speed only in the fact that a direction must be specified. Since
+         velocity is concerned with direction, it is a vector quantity. The base
+         units for velocity are metres/second (m/sec) in a specified direction.
+         Since displacement is also concerned with direction, a formula for
+         velocity can be given, as follows:
+                                       displacement (m)
+                  Velocity (m/s) =
+                                            time (s)
+
+Linear Velocity
+When motion occurs in one direction only, in a straight line, it is referred to as
+linear motion. In this case, the direction of motion is not a factor and does not
+enter into any calculations. Therefore, when dealing with motion that is purely
+linear, the terms speed and displacement become interchangeable, as do the
+terms speed and velocity.
+196   A1 •Third Class • SI Units
+
+
+
+                Note: The term linear velocity is often used to suggest velocity in a straight
+                line. In most cases, the word “linear” is dropped and the word “velocity” is used
+                to represent speed. Another way of saying this is that, for linear motion, the
+                term “speed” is replaced with “velocity”. Therefore, linear velocity may be
+                expressed as:
+
+                                                         distance (m)
+                                   Velocity (m/s) =
+                                                            time (s)
+
+                Since the velocity may not be constant during a trip, it is common in calculations
+                to express the above equation in terms of the average velocity, as follows:
+
+                                                         distance (m)
+                           Average velocity (m/s) =
+                                                            time (s)
+
+                Acceleration
+
+                Acceleration is defined as the rate of change of velocity. In other words, it is an
+                indication of how much the velocity of a body changes in a certain period of
+                time. When acceleration occurs in one direction only, we call it linear
+                acceleration.
+
+                A simple example is a car accelerating from rest up to 100 km/h in a certain
+                time, say 10 seconds. Starting with a velocity of zero, after each second has
+                passed the velocity of the car has increased until it reaches the final velocity of
+                100 km/h. This increase in velocity is commonly referred to as acceleration.
+
+                Change in velocity may be positive or it may be negative. When the velocity is
+                increasing we say it is positive and we call this acceleration. When the velocity is
+                decreasing we say it is negative and we call this deceleration, or retardation.
+
+                The units for acceleration are metres per second2 (m/s2), which it can be
+                expressed in the following formula:
+                                                         change in velocity (m/s)
+                              Acceleration (m/s2) =
+                                                                 time (s)
+
+                Review: Acceleration Due to Gravity
+
+                When an object falls freely from a height, it will accelerate downwards due to the
+                force of gravity acting on it. Regardless of the mass of the object, its acceleration,
+                called the acceleration due to gravity, will always be equal to 9.81 m/s2. Also, if
+                the body is traveling vertically upwards it will decelerate due to the force of
+                gravity acting on it. The rate of deceleration will be 9.81 m/s2. Often this
+                deceleration is referred to as a negative acceleration of −9.81 m/s2.
+                              Chapter 5 • Work, Power, Energy: Linear & Angular Motion   197
+
+
+
+Linear Motion Relationships
+
+There are a number of mathematical relationships (equations) between velocity,
+distance, acceleration, and time, which are useful in performing uniform, linear
+motion calculations.
+
+The symbols that are used in the equations are as follows:
+
+       u   = initial velocity (m/s)
+
+       v   = final velocity (m/s)
+
+       t   = time (s)
+
+       s   = distance (m)
+
+       a   = acceleration (m/s2)
+
+       g   = acceleration due to gravity (m/s2)
+
+Constant Velocity Relationships
+
+When velocity is constant (that is, there is no acceleration), the relationships
+between velocity, distance and time, using the above symbols, are relatively
+simple and may be stated as follows:
+
+                               s
+       Velocity:        v =      (metres/second)
+                               t
+
+       Distance:        s = v t (metres)
+
+                               s
+       Time:            t =      (seconds)
+                               v
+
+Constant (Uniform) Acceleration Relationships
+
+When uniform acceleration is involved, the relationships become somewhat
+more involved. Since velocity is not constant, it becomes necessary to consider
+the average velocity. Equations may be developed to determine initial and final
+velocities, average velocity, acceleration, distance, and time.
+198   A1 •Third Class • SI Units
+
+
+
+                Average Velocity: If velocity changes uniformly, starting at an initial velocity of
+                ‘u’ and ending at a final velocity of ‘v’, the average velocity during the change will
+                be:
+
+                                                       initial velocity + final velocity
+                                Average velocity =
+                                                                       2
+
+                                                       u + v
+                                                  =
+                                                         2
+                Distance:
+
+                                       Distance = average velocity x time
+
+                                                       u +v
+                                               s =          ×t
+                                                         2
+
+                Acceleration:
+
+                                                       change in velocity
+                                   Acceleration =
+                                                             time
+
+                                                       v       u
+                                               a =
+                                                           t
+
+                Final Velocity: Rearranging the above equation for acceleration will give an
+                equation for the final velocity, as follows:
+
+                                               v = u+at
+
+                Other Useful Formula
+
+                By manipulation of the above distance, acceleration, and velocity relationships,
+                other equations can be developed for use in motion calculations. These are:
+
+                                               v2 = u2 + 2 a s
+
+                                                               1 2
+                                               s = ut+           at
+                                                               2
+                            Chapter 5 • Work, Power, Energy: Linear & Angular Motion   199
+
+
+
+Summary of Equations
+
+In summary, the equations that describe the motion of an object with constant
+acceleration (or deceleration) are:
+
+                            v = u+at
+                                ⎛u + v ⎞
+                            s = ⎜      ⎟t
+                                ⎝ 2 ⎠
+
+                           v2 = u2 + 2 a s
+
+                                        1 2
+                            s = ut+       at
+                                        2
+200   A1 •Third Class • SI Units
+
+
+
+
+                 OBJECTIVE 5
+                 Using linear motion relationships, calculate the displacements,
+                 velocities and accelerations of bodies moving in a straight line.
+
+
+
+
+                 INTRODUCTION TO LINEAR MOTION PROBLEMS
+
+
+                Solving problems in linear motion can be quite straight forward if the basic
+                equations are kept in mind. In general, If any three (3) of the properties (u, v, a,
+                s, or t) are known, we can find the remaining two, using the equations. The key is
+                to determine which equation(s) to apply, based on the information that has been
+                given. It is often necessary to use more than one equation in a problem, by first
+                finding one unknown and then applying that to a second formula.
+
+                The other key is to ensure that the units are consistent throughout the problem.
+                Unless specifically requested to present the answer in other units, time
+                should always be in seconds, distance in metres, velocity in m/s, and
+                acceleration in m/s2.
+
+                Example 15:
+
+                A train travels 80 km due east in 50 minutes. What is its average velocity in m/s?
+
+                Solution:
+                                         Distance = 80 km = 80 000 m
+
+                                             time = 50 minutes = 3 000 s
+
+                                                        distance
+                                   Average velocity =
+                                                          time
+
+                                                        80 000 m
+                                                    =
+                                                         3 000 s
+
+                                                    = 26.67 m/s (Ans.)
+
+                Example 16:
+
+                A train starts from rest and uniformly accelerates to a velocity of 100 km/h in 10
+                minutes, how far does the train travel during the first 10 minutes?
+                                Chapter 5 • Work, Power, Energy: Linear & Angular Motion   201
+
+
+Solution:
+Note: The three known properties are initial velocity, final velocity and time.
+      We must find distance.
+
+                                 u = 0 (since it starts from rest)
+                                 v = 100 km/h = 27.78 m/s
+                                  t = 10 min = 600 s
+
+The equation that relates these properties to each other is:
+
+                                      ⎛u + v ⎞
+                                  s = ⎜      ⎟t
+                                      ⎝ 2 ⎠
+therefore:
+                                      ⎛ 0 + 27.78 m/s ⎞
+                                  s = ⎜               ⎟ × 600 s
+                                      ⎝       2       ⎠
+
+                                    = 8334 m or 8.33 km (Ans.)
+
+Example 17:
+A car, traveling at 20 km/h, increases its velocity uniformly to 60 km/h in 10
+seconds. What is the acceleration?
+
+Solution:
+The known properties are:
+
+                                 u = 20 km/h = 5.56 m/s
+                                 v = 60 km/h = 16.67 m/s
+                                  t = 10 s
+
+The equation that relates these to acceleration (our unknown) is:
+
+                                 v = u+at
+
+The equation can be rearranged for ‘a’, so that:
+                                         v - u
+                                 a =
+                                           t
+                                         16.67 - 5.56 m/s
+                                    =
+                                               10 s
+                                    = 1.11 m/s2 (Ans.)
+202   A1 •Third Class • SI Units
+
+
+
+                Example 18:
+                A car is traveling at 80 km/h when the brakes are applied, bringing it to a stop in
+                a distance of 120 m. What will be the retardation?
+                Solution:
+                Note: We are given the initial velocity, u, the distance travelled, s, and the final
+                      velocity, v (= zero). Since retardation involves time, find an equation that
+                      will first determine the time, then use an equation that involves
+                      acceleration.
+                                            80 km/h = 80 000/3600 m/s = 22.22 m/s
+                given:                            u = 22.22 m/s
+                                                  s = 100 m
+                                                  v = 0
+
+                                                        v + u
+                to find time, use:                s =         t
+                                                          2
+                                                        0 + 22.22 m/s
+                                              100 m =                 × t
+                                                              2
+                                                        2 × 100 m
+                                                  t =             = 9.0 s
+                                                        22.22 m/s
+
+                                                        v - u
+                now find ‘a’, using:              a =
+                                                          t
+                                                        0 - 22.22 m/s
+                                                    =
+                                                             9.0 s
+                                                    = − 2.47 m/s2 (Ans.)
+                The minus sign indicates retardation or deceleration.
+                Example 19:
+                A mass falls freely from rest for 5 seconds under the influence of gravity alone.
+                Calculate the velocity after 5 seconds and the distance traveled.
+                Solution:
+                Note: Here the acceleration is due to gravity, so a = 9.81 m/s2
+                                   given:       u = 0 m/s
+                                                 t = 5s
+                                                a = 9.81 m/s2
+                              Chapter 5 • Work, Power, Energy: Linear & Angular Motion   203
+
+
+                final velocity, v = u + a t
+                                = 0 m/s + 9.81 m/s2 x 5 s
+                                = 49.05 m/s (Ans.)
+                                     u + v
+                    distance, s =          t
+                                       2
+                                     0 + 49.05
+                                =              ×5
+                                         2
+                                = 122.62 m (Ans.)
+
+Example 20:
+
+An object is projected vertically upwards with an initial velocity of 128 m/s.
+How long will it take to reach its maximum height and what will that height be?
+
+Solution:
+
+Note: Since the object is traveling upwards, gravity will oppose its motion,
+      causing the body to slow down (decelerate) at the rate of 9.81 m/s2. In
+      the equations, this deceleration must be shown as a negative acceleration
+      of – 9.81 m/s2, since it acts in the opposite direction to the motion. Also
+      note, at maximum height the final velocity, v, of the object will be zero.
+
+given:                       u = 128 m/s
+
+                             a = -9.81m/s2
+
+                             v = 0 m/s
+
+                             v = u+at
+
+                                     v - u
+                        time, t =
+                                       a
+
+                                     0 - 128 m/s
+                                =
+                                     -9.81 m/s 2
+
+                                = 13.05 s (Ans.)
+
+                                     u + v
+                    distance, s =          t
+                                       2
+
+                                     128 + 0
+                                =            × 13.05
+                                        2
+                                = 835.2 m (Ans.)
+204   A1 •Third Class • SI Units
+
+
+
+                Example 21:
+                An object is dropped from a height of 40 m. What will its velocity be when it hits
+                the ground? How long will it take to reach the ground?
+
+                Solution:
+                Note: Here we need to use an equation that considers distance, velocity, and
+                      acceleration, since those are the only parameters known. That equation is:
+                                             v2 = u2 + 2 a s
+                given:                        u = 0 m/s
+                                              a = 9.81 m/s2
+                                              s = 40 m
+                then:                        v2 = 02 + 2 × 9.81 m/s2 × 40 m
+                                                 = 784.8 m2/s2
+
+                                              v =      784.8 m 2/s 2
+
+                                                 = 28.01 m/s (Ans.)
+                                                     v - u m/s
+                                        time, t =
+                                                       a m/s 2
+
+                                                     28.01 - 0 m/s
+                                                 =
+                                                       9.81 m/s 2
+
+                                                 =     2.86 s (Ans.)
+                Example 22:
+                A car, traveling at 50 km/h, suddenly accelerates at 20 m/s2 for 12 seconds.
+                What distance does the car cover during the 12 seconds?
+                Solution:
+                Note: We could solve this problem by finding the final velocity, then the
+                      average velocity, and multiplying by the time. However one equation will
+                      take us straight to our answer. That equation is:
+                                                           1 2
+                                              s = ut+        at
+                                                           2
+                given:                        u = 50 km/h = 50 000/3600 m/s = 13.89 m/s
+                                              t = 12 s
+                                              a = 20 m/s2
+                              Chapter 5 • Work, Power, Energy: Linear & Angular Motion   205
+
+
+
+                                                          1
+                     distance, s = (13.89 m/s) (12 s) +     (20 m/s2) (12 s)2
+                                                          2
+                                 = 166.68 m + 1440.0 m
+                                 = 1606.68 m (Ans.)
+
+
+Self Test Problems
+13. A vehicle traveling at 100 km/h slows uniformly to 60 km/h in 10 seconds.
+    How far will the vehicle travel in this time?
+                                                              (Ans. 222.2 m)
+
+14. A body moving at 30 m/s is decelerated uniformly so that after 12 seconds
+    its velocity is 15 m/s. Calculate: (a) the deceleration (b) the distance
+    traveled in the 12 seconds (c) the average velocity during the 12 seconds.
+                                       (Ans. (a) 1.25 m/s2 (b) 270 m (c) 22.5 m/s)
+
+15. A body starting from rest has an acceleration of 2.0 m/s2. Find: (a) velocity
+    after 8 seconds, (b) distance traveled in 8 seconds, (c) average velocity
+    during the 8 seconds.
+                                           (Ans. (a) 16 m/s (b) 64 m (c) 8 m/s)
+
+16. A projectile is fired vertically upwards with an initial velocity of 300 m/s.
+    Find (a) the velocity after 20 seconds, (b) the maximum height attained, (c)
+    the time elapsed before it again reaches the ground.
+                                       (Ans. (a) 103.8 m/s (b) 4587 m (c) 61.16 s)
+     206   A1 •Third Class • SI Units
+
+
+
+
+                      OBJECTIVE 6
+                      Define and calculate angular displacement, angular velocity and
+                      angular acceleration.
+
+
+
+
+                     Angular Motion
+
+                     Angular motion is motion that occurs in a circular path. For example, the shaft
+                     of a turbine has angular motion because it is turning around a center point and
+                     any point on the shaft is thus following a circular path. Similarly, the flywheel of
+                     an engine has angular motion.
+
+                     The name “angular motion” comes from the fact that the base unit for
+                     measuring this type of motion is an angle, called the radian.
+
+                     The Radian
+
+                     A radian is the angle that is subtended at the center of a circle by two radii and
+                     an arc that is equal in length to the radius. Fig. 2 illustrates a radian.
+
+
+FIGURE 3
+Radian
+
+
+
+
+                     Each complete circle contains 2π radians. That is, there are 2 x 3.1416 = 6.283
+                     radians in a circle. Since there are 360 degrees in a circle, it follows that one
+                     radian is equal to 360/6.283 = 57.29 degrees.
+                              Chapter 5 • Work, Power, Energy: Linear & Angular Motion   207
+
+
+
+Angular Displacement
+
+Angular displacement is the number of radians that are turned through and the
+unit is simply radians. For example, if Fig. 2 represents part of a shaft and the
+shaft turns so that point A moves to point B, the angular displacement would be
+equal to 1 radian.
+
+One way to visualize this is the radius joining point A to the center of the shaft
+will sweep through an angle of 1 radian when point A moves to point B. It is
+not the distance that the point moves, but the angle that the radius moves
+through that determines angular displacement.
+
+If the shaft were to rotate completely around until point A is back to the starting
+location, then the displacement would be 2π radians. Therefore, we can say that
+one revolution of the shaft causes a displacement of 2π radians.
+
+In calculations, the symbol used to represent angular displacement is θ (Greek
+letter, theta).
+
+Angular Velocity
+
+The rate at which angular displacement occurs is called angular velocity. The
+unit for expressing angular velocity is radians/second. The symbol used to
+represent angular velocity is ω (Greek letter, omega).
+
+In Fig. 2, if point A moved to point B in one second, the angular velocity would
+be one radian per second. If the shaft made one complete revolution in one
+second, then the angular velocity would be 2π radians/second.
+
+                                        angular displacement (radians)
+       Angular velocity (rad/s) =
+                                                time (seconds)
+
+ Converting Rotational Speed to Angular Velocity
+
+ Rotational speeds of most engines are expressed in r/min (revolutions per
+ minute) or, occasionally in r/s (revolutions per second). Before an angular
+ motion calculation can be performed, the r/min or the r/s must be converted
+ to angular velocity. This can be done as follows:
+
+       Angular velocity, ω (rad/s) =2 π n, where ‘n’ = speed in r/s
+
+or:
+
+                                        2π N
+       Angular velocity, ω (rad/s) =         , where ‘N’ = speed in r/min
+                                         60
+208   A1 •Third Class • SI Units
+
+
+
+                Example 23:
+
+                A flywheel is rotating at 250 r/min. What is its angular velocity?
+
+                Solution:
+                                                        2πN
+                                        ω (rad/s) =
+                                                         60
+
+                                                        2 × 3.1416 × 250
+                                                    =
+                                                               60
+
+                                                    = 26.18 rad/s (Ans.)
+
+                Average Angular Velocity
+
+                If angular velocity changes from one value to another, it is common to represent
+                the initial and final velocities as:
+                                           ω1 = initial angular velocity
+                                           ω2 = final angular velocity
+                After a change in angular velocity, the average angular velocity can be calculated
+                using the following formula:
+                                                                    ω1 + ω 2
+                             Average angular velocity (rad/s) =
+                                                                       2
+                Example 24:
+                A flywheel starts rotating from rest and reaches a speed of 200 r/min. What is
+                the average angular velocity of the wheel, in rad/s?
+
+                Solution:
+                                               ω1 = 0 rad/s
+                                                        2π N   2 × 3.1416 × 200
+                                               ω2 =          =                  rad/s
+                                                         60           60
+                                                    = 20.94 rad/s
+                                                        ω1 + ω 2
+                                       Average ω =
+                                                           2
+                                                        0 + 20.94
+                                                    =             rad/s
+                                                            2
+                                                    = 10.47 rad/s (Ans.)
+                              Chapter 5 • Work, Power, Energy: Linear & Angular Motion   209
+
+
+
+Angular Acceleration
+
+Angular acceleration is the rate of change of angular velocity. For example,
+when a turbine starts up from rest its rpm increases until it reaches operating
+speed. The angular velocity of the turbine shaft also increases from zero to the
+final operating velocity and the rate at which that velocity change occurs is the
+angular acceleration.
+
+The units of angular acceleration are radians/second2 and the symbol is α
+(Greek letter, alpha). The formula for angular acceleration is:
+
+                                           change in angular velocity (rad/s)
+        Angular acceleration (rad/s2) =
+                                                       time (s)
+
+                                           ω 2 - ω1
+                                   α =              rad/s2
+                                               t
+
+Example 25:
+
+If the flywheel in Example 24 reaches its final speed of 200 r/min in 70 seconds,
+what is its angular acceleration from rest?
+
+Solution:
+                                       ω 2 - ω1
+                               α =              rad/s2
+                                           t
+
+                                       20.94 - 0 rad/s
+                                  =
+                                            70 s
+
+                                  = 0.299 rad/s2 (Ans.)
+210   A1 •Third Class • SI Units
+
+
+
+
+                Self Test Problems
+                17. A flywheel changes speed uniformly from 150 rpm to 350 rpm in 30
+                    seconds. What is the angular acceleration of the flywheel?
+                                                                               (Ans. 0.698 rad/s2)
+
+                18. The load is removed from a turbine and it is tripped. If the turbine slows
+                    from 90 r/s to zero r/s in 3.5 minutes, what are (a) the average angular
+                    velocity during stoppage and (b) the angular deceleration?
+                                                          (Ans. (a) 282.74 rad/s. (b) 2.69 rad/s2)
+
+                19. If a shaft is rotating at warm-up speed and is then accelerated at 1.3 rad/s2
+                    to a final speed of 500 r/min in 20 seconds, what was (a) the warm-up
+                    speed, in r/min, and (b) the average angular velocity between warm up
+                    speed and final speed?
+                                                          (Ans. (a) 251.7 r/min, (b) 39.36 rad/s)
+

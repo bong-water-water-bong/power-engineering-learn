@@ -1,0 +1,266 @@
+                                                                         4th Class • Part A2
+
+                                                          CHAPTER 61
+
+
+                                                            Drum Internals
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the operating principles of compression refrigeration systems. Describe the
+    operating principles of compression refrigeration systems.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the purposes of and the general principles and equipment used to separate
+       steam and water in a steam drum.
+
+    2. Describe steam drum internal feedwater, continuous blowdown and chemical feed pipes.
+
+
+
+
+                                                                                               347
+                                                                        Unit 13 • Chapter 61 • Drum Internals
+348
+
+
+      INTRODUCTION
+      The steam drum in a modern water tube boiler is a complex piece of equipment with several mechanical
+      stages that help separate steam from water during the boiling process.
+      It can consist of primary and secondary separators as well as a section for dryers. Steam drums must have
+      internal feed lines for make up feedwater and continuous blowdown pipes to maintain good water quality.
+      Also, there has to be provision for chemical feedlines to maintain ongoing water treatment to help prevent
+      corrosion and keep impurities under control.
+
+
+
+
+                                               Fourth Class • Part A2
+Unit 13 • Chapter 61 • Drum Internals                                                                         349
+
+
+
+  O BJECTIVE 1
+    Describe the purposes of and the general principles and equipment used to separate
+    steam and water in a steam drum.
+
+
+
+PURPOSES OF THE BOILER STEAM DRUM
+In a modern boiler, the steam drum can serve several purposes. It provides a place:
+    1. for the storage of steam, so that load increases can be accomplished quickly and smoothly.
+    2. in which to install equipment that will separate water out of the steam before the steam goes to
+       superheaters, turbines or other processes.
+    3. in which equipment can be installed that will remove impurities from the steam, thus preventing
+       these impurities from depositing on other surfaces, such as turbine blades.
+    4. from which heavy concentrations of impurities in the water can be removed via the blowdown
+       line.
+    5. for the distribution of feedwater into the water circuits of the boiler.
+    6. for the introduction of water treatment chemicals into the boiler.
+The term “drum internals” means all the devices installed within the boiler steam drum, including various
+types of steam separators, chemical feed lines, boiler feedwater lines and continuous blowoﬀ lines.
+
+
+SEPARATION OF STEAM                          WATER
+At low pressures, the lower density steam has a strong natural tendency to rise to, and disengage from, the
+water surface in the steam drum. The separation of the water and steam in low pressure systems can be
+accomplished without the aid of mechanical separators, as shown in Figure 1.
+As the pressure rises, mechanical equipment becomes necessary. The dry pipe, shown in Figure 2, changes
+the direction of flow of the steam and water mixture and causes most of the water to drop back into the
+drum, allowing the relatively dry steam to leave the drum. The dry pipe is an early form of separator still
+found on some low pressure boilers.
+
+Figure 1         Steam Separation in Boiler Drum without Baffles
+
+
+
+
+                                          Fourth Class • Part A2
+                                                                          Unit 13 • Chapter 61 • Drum Internals
+350
+
+
+      Figure 2           Dry Pipe
+
+
+
+
+      In a modern boiler drum, the separation of steam from the mixture delivered by the riser portions of the
+      circuit usually takes place in three steps. The primary and secondary separations remove nearly all the water
+      from the mixture, as shown in Figure 3, so that in eﬀect no steam is circulated back through the circuit. The
+      third separation, or steam scrubbing, removes or reduces the amount of contaminants in the steam that
+      leaves the drum.
+      Figure 3           Simple Circuit Showing Primary Steam Separation
+
+
+
+
+      Hd = Enthalpy of Downcomer
+
+      Hr = Enthalpy of Riser
+
+
+
+      Primary Separators
+      At higher pressures, the steam becomes denser and its tendency to separate from water is not as strong,
+      thus steam will be carried through the steam drum and back into the downcomers unless means are taken
+      to prevent such action.
+      The cyclone steam separator was developed to remove the steam from the mixture of steam and water in
+      the steam drum, and thereby provide the downcomers with steam-free water. These mechanical separators
+      are installed in single or double rows in the steam drum, as shown in Figure 4.
+      All of the steam and circulating water from the risers is collected behind a manifold baﬄe and then discharged
+      into the cyclones. The water in the mixture will have a mass of between two (2) and twenty-five (25) times
+      the mass of steam in the mixture. The circulation ratio depends on the boiler design and the firing rate.
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 13 • Chapter 61 • Drum Internals                                                                            351
+
+
+Figure 4          Cyclone Separators and Steam Scrubbers
+
+
+
+
+                       (Courtesy of Babcock and Wilcox)
+
+The steam and water mixture swirls within the cyclones at high velocity, producing a centrifugal force many
+times greater than the gravity separating force. This centrifugal action forces the water toward the periphery
+of the cyclones. The less dense steam flows up the central portion of the cyclones and passes through a small
+corrugated scrubber at the top of the cyclone cylinder, as illustrated in Figure 5.
+Figure 5          Cyclone Steam Separators
+
+
+
+
+                             (Courtesy of Babcock and Wilcox)
+
+
+                                          Fourth Class • Part A2
+                                                                          Unit 13 • Chapter 61 • Drum Internals
+352
+
+      The steam leaves the top of the cyclone at a velocity low enough to prevent entrainment of water by the
+      steam, which ensures that the steam quality is not aﬀected by large variations in the water to steam ratio.
+      Directional vanes at the bottom of the cyclone guide the water into the separator drum, utilizing the velocity
+      energy in the water to overcome the head of water outside the cyclone. This process prevents flooding of the
+      cyclones, even when the water level in the steam drum is close to the top. It also permits a reasonably wide
+      variation in the drum water level without aﬀecting circulation or steam quality.
+      The cyclone steam separator has no moving parts; it simply transforms a small portion of the circulating force
+      into the centrifugal force required to separate the steam and water.
+      A second type of separator is the turbo separator. Referring to Figure 6, the steam and water mixture enters
+      near the top of the drum, and is directed by a baﬄe down the inside wall of the drum to the turbo separator.
+      The mixture enters the turbo separator at the bottom through a set of angle baﬄes called spinner blades.
+      A separating force is created when the high velocity steam and water mixture passes through the spinner
+      blades. They impart a spin to the mixture, causing the water to flow down the outside of the separator and
+      the steam to pass upwards into the secondary separator. The velocity of the steam is reduced by the time
+      it reaches the secondary separator, preventing water from becoming entrained by the steam. The turbo
+      separator does not have a water seal, as is the case with the cyclone separator. This type of separator has
+      no capacity limit and is not aﬀected by water level changes. It is also arranged in rows which run the entire
+      length of the steam drum.
+
+      Figure 6          Turbo Separators
+
+
+
+
+      Secondary Separators
+      Once the relatively slow moving steam leaves the primary separators, it passes into the secondary
+      separators, which are generally rows of closely fitted corrugated metal plates located directly above the
+      primary separators.
+      These plates cause the steam to change direction many times: the water deposited on the plates drains from
+      the bottom of the assembly to the water in the drum. The secondary separator also runs the length of the
+      boiler drum. Figure 7 (b) shows the secondary separators above the turbo separators and Figure 5 shows the
+      corrugated plates above a cyclone separator.
+
+      Dryers
+      The dryers, or steam scrubbers, are located at the top of the drum and are the last stage of moisture and
+      contaminant removal before the steam leaves the boiler drum. The dryer or scrubber is a wire mesh, or
+      screen, that will pick up any droplets of water and allow them to drop back to the water in the drum, as
+      shown in figures 7 and 8. Figures 4 and 9 show corrugated metal plate dryers with the drain pots, or pipes,
+      to return the removed water to the water below. A more complicated type of scrubber is shown in Figure 7
+      (a) where perforated trays, stainless wire mesh and wash water are used for the removal of silica from the
+      steam.
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 13 • Chapter 61 • Drum Internals                            353
+
+
+Figure 7         Drum Internals
+
+
+
+
+                        (Courtesy of Babcock and Wilcox)
+
+
+
+
+                                        Fourth Class • Part A2
+                                                                           Unit 13 • Chapter 61 • Drum Internals
+354
+
+
+
+        O BJECTIVE 2
+          Describe steam drum internal feedwater, continuous blowdown and chemical feed pipes.
+
+
+
+
+      INTERNAL FEED PIPE
+      An internal feedwater pipe is used on most boilers. Figure 8 shows one entering the boiler through the drum
+      head and Figure 4 shows another that extends nearly the entire length of the steam drum. The internal
+      feedwater pipe is arranged so that it reduces the risk of thermal shock and excessive turbulence by controlling
+      the point at which the feedwater mixes with the water in the drum. On smaller boilers, this control may be
+      accomplished by a short feed pipe which discharges against a baﬄe. Larger boilers use a feedwater pipe
+      which runs nearly the full length of the steam drum and is perforated over its entire length. The water is
+      introduced directly above the downcomers. This cooler, denser water enters the downcomers and helps to
+      ensure good boiler circulation.
+      Figure 8          Internal Feed Pipe
+
+
+
+
+      CONTINUOUS BLOWDOWN PIPE
+      The continuous blowdown, or blowoﬀ, is located several centimetres below the normal water level in the
+      steam drum. This location is where the water having the greatest concentration of dissolved solids is found.
+      Figure 9 shows the location of the continuous blowdown pipe.
+      As the name implies, this pipe continuously removes a controlled amount of concentrated water from the
+      drum. The amount of blowdown is controlled by a special regulating or metering valve equipped with an indi-
+      cator that shows how much the valve is opened; this depends on the results of periodic boiler water tests.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 61 • Drum Internals                                                                       355
+
+
+Figure 9         Continuous Blowdown Pipe
+
+
+
+
+                                 (Courtesy of Babcock and Wilcox)
+
+
+CHEMICAL FEED PIPE
+Chemicals used for the control of scale, corrosion and sludge within the boiler are fed into the drum by
+means of an internal pipe, as shown in Figure 10. The perforated chemical feed pipe extends into the drum
+and is positioned to ensure rapid mixing of the chemicals with the entering feedwater.
+
+Figure 10        Drum Internals, Including Internal Chemical Feed Pipe
+
+
+
+
+                                        Fourth Class • Part A2
+

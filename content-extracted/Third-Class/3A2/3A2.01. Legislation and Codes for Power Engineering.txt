@@ -1,0 +1,1293 @@
+Part A2                              CHAPTER 1
+
+     Legislation and Codes
+       for Power Engineers
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Explain the purpose and the legislated authority of the “Boilers Branch”
+          jurisdictions in Canada. Recognize the naming conventions of the various
+          jurisdictions and explain how power engineers interact with their own
+          jurisdiction.
+
+       2. Describe the general content of a typical “Boiler and Pressure Vessel Act” and
+          its associated “Regulations”.
+
+       3. Explain the adoption of codes and standards by jurisdictions in Canada and
+          identify the main standards that have been adopted with respect to boilers and
+          pressure equipment.
+
+       4. Explain the purpose and scope of the National Board of Boiler Inspectors
+          (NBBI).
+
+       5. Describe the general procedure and regulations that must be followed in order
+          to construct, or install, and place into service a new boiler or pressure vessel
+          in Canada.
+
+       6. Describe the scope and general content of the CSA B51 Code for the
+          construction and inspection of boiler and pressure vessels.
+
+       7. Describe the scope and general content of the CSA B52 Mechanical
+          Refrigeration Code.
+
+       8. Explain the scope of the ASME and state the purpose and general content of
+          the following sections of the ASME Codes: Section I, IV, V, VI, VII, VIII, IX.
+
+                                                                           1
+                                   Chapter 1 • Legislation and Codes for Power Engineers   3
+
+
+
+
+ OBJECTIVE 1
+Explain the purpose and the legislated authority of the “Boilers
+Branch” jurisdictions in Canada. Recognize the naming conventions
+of the various jurisdictions and explain how power engineers interact
+with their own jurisdiction.
+
+
+BOILER AND PRESSURE VESSELS LEGISLATION IN CANADA
+
+
+Safety of life and property are the primary purposes behind legislation for the
+design, manufacture, installation, construction, maintenance, repair, inspection,
+and operation of boilers and pressure vessels. All Canadian provinces and
+territories have passed laws, rules, and regulations to achieve these.
+
+Power Engineers require a working knowledge of the legislation that is directed
+at the equipment that they are responsible for and for their own level of
+certification in the province or territory that they work in. They should also be
+familiar with the codes that have been adopted by their jurisdiction, namely:
+
+   •   The Canadian Standards Association (CSA).
+   •   The American Society of Mechanical Engineers (ASME).
+   •   The National Board of Boiler and Pressure Vessel Inspectors (NBBI).
+
+The legislation responsible for boilers and pressure vessels in the different
+provinces and territories may vary, but all have the same intent and objective,
+that is, the safety of life and property. Through the use of adopted codes such as
+the CSA B51, CSA B52, and sections of the ASME codes, there is much
+common ground between the provinces and territories in the design,
+construction, installation, operation, inspection, testing, and repair of boilers,
+pressure vessels, and related equipment such as pressure piping systems and
+fittings.
+
+Governments are responsible for passing legislation and a minister will have the
+responsibility for this legislation, but the actual day to day duties of seeing that
+the legislation is carried out will be delegated to some specific government or
+independent not-for-profit body. Regulations under the acts are more specific
+and it is the regulations that are directed at boilers and pressure vessels that the
+power engineer must be familiar with. Rules and standards that have been
+adopted by provincial and territorial legislation also become part of the law.
+Therefore, the power engineer must also be familiar with these adopted rules and
+standards.
+4   A2 •Third Class • SI Units
+
+
+
+             For additional information on titles, levels of certification, classification of plants,
+             and the relationship between these levels of certification and plant classifications,
+             refer to the respective acts and regulations, for your jurisdiction. Most
+             jurisdictions have a syllabus that prospective candidates, for certification at each
+             level, may obtain for guidance when studying for examinations. In addition to
+             the theory, there is also a practical component that must be met in order to write
+             examination papers, at each level of certification.
+
+             Provinces and territories have made revisions in their regulations for the
+             certification of Power Engineers, from other Canadian provinces and territories.
+             This is to allow them to obtain an equivalent certification, without examination,
+             as long as the eligibility requirements for the original class of certification is equal
+             to the certification requirements in the new province or territory. The
+             information, in the following section, will identify the naming convention of each
+             province and territory.
+
+
+             BRITISH COLUMBIA
+
+
+             The British Columbia Safety Authority is a not-for-profit corporation responsible
+             for Boiler and Pressure Vessel safety inspection and examination in the province
+             of British Columbia. http://www.safetyauthority.ca/
+
+
+             ALBERTA
+
+             The Alberta Boilers Safety Association (ABSA) is one of ten Technical Councils,
+             within the Safety Codes Council, and is responsible for the administration of the
+             legislation for boilers and pressure vessels. ABSA is a not-for-profit corporation
+             responsible for the administration and delivery of safety programs related to
+             boilers, pressure vessels and pressure piping systems in Alberta
+
+
+             SASKATCHEWAN
+
+
+             The Department of Municipal Affairs and Housing, Safety Division, is mandated
+             to provide public protection and administers boiler and pressure vessel safety.
+                                   Chapter 1 • Legislation and Codes for Power Engineers   5
+
+
+
+MANITOBA
+
+
+The Mechanical & Engineering Branch, part of the Manitoba Department of
+Labour and the Workplace Safety and Health Division, is responsible for steam
+and pressure plants.
+
+
+
+ONTARIO
+
+
+The Technical Standards and Safety Authority (TSSA), an independent, not-for-
+profit organization, is responsible for Boilers and Pressure Vessels and Operating
+Engineers, under the Technical Standards & Safety Act.
+
+
+QUEBEC
+
+
+The Minister of Labour is responsible for the application of the Acts and
+Regulations respecting boilers and pressure vessels.
+
+
+NEW BRUNSWICK
+
+The New Brunswick Safety Code Services is the responsibility of the Department
+of Public Safety and is responsible for the administration and enforcement of
+legislation, affecting boilers and pressure vessels.
+
+
+NOVA SCOTIA
+
+The Public Safety Division, of the Environment and Labour Department, is
+responsible for administering acts and regulations regarding boilers and pressure
+vessels.
+6   A2 •Third Class • SI Units
+
+
+
+
+             PRINCE EDWARD ISLAND
+
+
+             The Planning and Inspection Services Division of the Department of
+             Community Services and Attorney General, is responsible for boiler and pressure
+             vessel systems.
+
+
+             NEWFOUNDLAND
+
+
+             The Department of Government Services and Lands is responsible for the
+             administration of the Public Safety Act and Boiler, Pressure Vessel and
+             Compressed Gas Regulations.
+
+
+             YUKON TERRITORIES
+
+
+             The Public Safety Branch of the Department of Community and Transportation
+             Services is responsible for the administration of the legislation, for boilers and
+             pressure vessels.
+
+
+             NORTHWEST TERRITORIES
+
+
+             Boilers and pressure vessels are the responsibility of the Electrical/Mechanical
+             Inspections section of the Public Works and Services Department of the
+             Government of the Northwest Territories.
+
+
+             NUNAVUT
+
+
+             The Safety Division, of the Department of Public Works and Services,
+             administers boiler and pressure vessel legislation.
+                                   Chapter 1 • Legislation and Codes for Power Engineers   7
+
+
+
+POWER ENGINEERS
+
+
+
+Chief Power Engineer
+The chief power engineer is the person who holds a certificate of competency,
+allowing him/her to perform the duties of a chief power engineer. The
+classification of the certificate of competency, required for this role of chief
+power engineer, is dependent on the kilowatt rating of the power plant. The
+chief power engineer is the person responsible for the supervision of the other
+power engineers and the safe, and efficient, operation of the plant.
+
+Shift Engineer
+
+The shift engineer is a person who holds a certificate of competency, allowing
+him/her to perform the duties of the shift engineer. The classification of the
+certificate of competency, required for this role of shift engineer, is dependent on
+the kilowatt rating of the power plant. The shift engineer has charge of a shift in
+a power plant, under the supervision of the chief power engineer.
+
+Assistant Shift Engineer
+
+The assistant shift engineer is a person who holds a certificate of competency,
+allowing him/her to perform the duties of the assistant shift engineer. The
+classification of the certificate of competency, required for this role of assistant
+shift engineer, is dependent on the kilowatt rating of the power plant. The role
+of this position is to assist the shift engineer in supervising all aspects of the
+operation of a power plant.
+
+Assistant Engineer
+
+The assistant engineer is a person who holds a certificate of competency,
+allowing him/her to perform the duties of the assistant engineer. The
+classification of the certificate of competency, required for this role of assistant
+engineer, is dependent on the kilowatt rating of the power plant. The role of this
+position is to take charge of a section of a power plant, under the supervision of
+a shift engineer.
+8   A2 •Third Class • SI Units
+
+
+
+
+             OBJECTIVE 2
+             Describe the general content of a typical “Boiler and Pressure
+             Vessel Act” and its associated “Regulations”.
+
+
+
+
+             INTRODUCTION
+
+
+             Every power engineer should obtain copies of the relevant acts and regulations
+             for boilers, pressure vessels, and operators for his or her respective province or
+             territory. By having a working knowledge of this legislation, they will be able to
+             ensure their plant meets the legal requirements, for the jurisdiction.
+
+             The Boiler and Pressure Vessel Act may have different names:
+
+                     •   Public Safety Act
+                     •   Steam Boiler and Pressure Vessel Act
+                     •   Technical Standards & Safety Act
+                     •   The Steam and Pressure Plants Act
+                     •   Safety Codes Act
+                     •   Power Engineers and Boiler and Pressure Vessels Act
+
+             The intent is the preservation of life and property by ensuring the best in design,
+             construction, installation, inspection, operation, repairs, alteration, and
+             supervision of boilers, pressure vessels, and pressure piping systems. Acts are
+             often more general, in nature, and are written to cover more than boilers,
+             pressure vessels and their operators. Often the names of the regulations under
+             the Act will be more descriptive as to what or whom they apply to, such as
+             Design, Construction and Installation of Boilers and Pressure Vessels, Engineers’
+             Regulations, and Pressure Welders’ Regulations.
+
+             The following information provides an insight to the contents that may be found
+             in a typical Boiler and Pressure Vessels Act and its associated regulations.
+                                   Chapter 1 • Legislation and Codes for Power Engineers   9
+
+
+
+BOILER AND PRESSURE VESSELS ACT
+
+
+Definitions
+
+The Act begins by defining various terms that are used in the Act, and
+Regulations, under the Act. Some of the terms defined are: boiler, certificate of
+competency, certificate of inspection, fittings, inspector, power plant, pressure
+plant and pressure vessel.
+
+Exceptions
+
+Equipment, to which the Act and the regulations do not apply, is listed.
+Examples include:
+
+       •   Boilers below a minimum power rating.
+       •   Pressure vessels of less than a certain internal diameter and operating
+           below a given pressure.
+       •   Refrigeration systems of less than a minimum capacity.
+       •   Any boiler, pressure vessel, or pressure piping system that does not
+           constitute a sufficient hazard to require it to be subjected to the Act.
+
+Design and Construction
+
+This section deals with the approval and registration of designs of boilers and
+pressure vessels to be constructed within the jurisdiction or brought into the
+jurisdiction. It also covers the need for approval for changes in design and also
+deals with unsafe and obsolete designs.
+
+Fittings
+
+All fittings constructed and used within the jurisdiction, must be registered in
+accordance with the regulations. Registrations of fittings brought into the
+jurisdiction and changes to fittings are dealt with as well as unsafe or obsolete
+fittings.
+
+Boiler and Pressure Vessel Identification
+
+This section states that before an inspector issues the first certificate of
+inspection for any boiler and pressure vessel, he or she must make sure that the
+boiler or pressure vessel is stamped with the jurisdiction's identification number.
+10   A2 •Third Class • SI Units
+
+
+
+              Construction, Installation and Sale of Boilers, Pressure Vessels
+              and Fittings
+
+              This section covers the restrictions in regard to the construction, sale or disposal,
+              and installation of boilers, pressure vessels, fittings and pressure piping systems.
+
+              Inspections
+
+              This section lists the rules regarding inspections, orders issued by an inspector,
+              the powers of an inspector and the responsibilities of the owner or person in
+              charge of the equipment in regard to assisting an inspector. The certificate of
+              inspection is described in this section, as well as the responsibilities of the owner
+              or person in charge, for the retaining and displaying of this certificate.
+
+              Accidents and Investigations
+
+              The procedure to be followed by the owner or person in charge, in the event of
+              an accident concerning the boiler, pressure vessel or power plant, is detailed here.
+              It is also noted that such an accident may be investigated by the chief inspector
+              or other persons directed by him or her, to do so.
+
+              Regulations and Offences
+
+              This part of the Act states that the governing body of the jurisdiction may make
+              regulations in regard to boilers, pressure vessels, power plants and fittings
+              concerning the registration of design, construction, testing, installation,
+              inspection, operation and repair. Many other types of regulations, which the
+              governing body may make, are also listed in this section including rules
+              concerning certificates of competency. This section states that contravening any
+              provision of the Act is an offence and the penalty for doing so, may be a fine or
+              imprisonment.
+
+
+              DESIGN, CONSTRUCTION AND INSTALLATION REGULATION
+
+
+              The following information will give an insight to a regulation that may be a part
+              of a typical Boiler and Pressure Vessels Act.
+
+              Exemptions
+
+              The various types of equipment, which are exempted from the provisions of the
+              Act, are listed.
+                                    Chapter 1 • Legislation and Codes for Power Engineers   11
+
+
+
+Adoption of Codes
+
+To save duplication, it is simpler and more economical for each province, or
+territory, to adopt existing codes. Representatives, from each province and
+territory, are part of the committees that develop and modify these codes.
+Examples are the CSA and ASME Codes.
+
+Registration and Approval of Designs and Welding Procedures
+
+The details of the drawings and specifications, required for approval of a design
+of a boiler or pressure vessel, are listed. These must be submitted to the chief
+inspector, in triplicate, and bear the signature of the owner of the design or the
+manufacturer of the boiler.
+
+A similar listing is given for the requirements for the approval of a pressure
+piping system. The method of approving and registering a design of a boiler,
+pressure vessel or pressure piping system, by an inspector, is described. In order
+to obtain approval for changes to a design, it is likewise necessary to submit
+drawings and specifications, to the chief inspector.
+
+Similarly, when a boiler, pressure vessel, fitting or pressure piping system is to be
+constructed, altered or repaired by welding, the welding procedure specifications
+and procedure qualification records must be submitted, in triplicate, for approval
+and registration.
+
+Registration of Fittings
+
+If a fitting is to be constructed for use in the jurisdiction, or purchased elsewhere,
+application must be made to the chief inspector, for registration. The drawings,
+information and procedure necessary to obtain this registration, are listed.
+
+Boiler and Pressure Vessel Fees
+
+The fees necessary to register a design, welding procedure or fitting are discussed
+here. Also, shop inspection fees, initial inspection fees and annual fees for
+boilers and pressure vessels, are identified.
+
+Construction and Inspections
+
+The requirements relating to the construction of a boiler or pressure vessel,
+within the jurisdiction, are discussed. These deal with submission of drawings
+and specifications, quality control programs during construction and
+manufacturers data reports.
+12   A2 •Third Class • SI Units
+
+
+
+              Inspection
+
+              This section deals with the inspection of boilers, pressure vessels and pressure
+              piping systems.
+
+              Fees
+
+              This section lists the fees for operating boilers, pressure vessels, pressure piping
+              systems, and heat exchangers.
+
+
+              ENGINEERS REGULATIONS
+
+
+              These regulations state the minimum qualifications necessary to obtain each class
+              of power engineer certification.
+
+              Definitions
+
+              The roles of chief steam engineer, shift engineer, assistant engineer, assistant
+              shift engineer, fireman and building operator are defined.
+
+              Certificates of Competency
+
+              Rules regarding the issuing and posting of Certificates of Competency, by the
+              chief inspector are defined.
+
+              The issuance of temporary certificates of competency is discussed in regard to
+              conditions requiring a temporary certificate and how it is applied for, as well as,
+              the duration of such certificates.
+
+              Qualifications and Examinations
+
+              In order to obtain a certificate of competency, a person must pass an
+              examination set by the jurisdiction issuing the certificate. In order to qualify to
+              take this examination, the candidate must fulfill certain conditions, with regard to
+              previous working experience and educational requirements. The candidate must
+              be the holder of a certificate of competency one grade lower than that which he
+              or she is applying for.
+
+              Other information given in this section deal with examination pass marks, credits
+              which may be granted in lieu of operating experience, credits which may be
+              granted to a holder of a Power Engineering Diploma issued by an educational
+              institute, as well as credits for other technical courses. Another part of this
+              section deals with the issuing of equivalent certificates of competency to persons
+              from other jurisdictions.
+                                   Chapter 1 • Legislation and Codes for Power Engineers   13
+
+
+
+Application and Conduct of Examinations
+
+The procedure for submitting applications for examinations is documented as
+well as the type of references required certifying a candidate's experience, ability
+and conduct.
+
+Examination and Certificate Fees
+
+The fees for writing the various certificates of competency examinations are
+listed, as well as the fees for remarking examination papers. Other fees listed
+include those for temporary and duplicate certificates.
+
+
+PRESSURE WELDERS' REGULATIONS
+
+
+The regulations define terms such as performance qualification card, pressure
+welder, and pressure welding.
+
+Classification of Certificates
+
+The various certificates for pressure welders are listed, as well as what each
+certification allows the holder to perform.
+
+Qualifications and Examinations
+
+In order to obtain a Pressure Welder's Certificate of Competency, a person must
+pass an examination set by the jurisdiction issuing the certificate. In order to
+qualify to take this examination, the candidate must fulfill certain conditions, in
+regard to previous experience as a welder.
+
+Conduct of Examinations
+
+The use of codebooks and calculators during an examination is noted and also
+the penalty if there is a misconduct of the rules.
+
+Performance Qualification Tests
+
+In a performance qualification test, the candidate is required to weld test
+coupons. The inspector will supervise this.
+
+Miscellaneous
+
+Among the topics covered in this section are rules regarding identification of
+pressure welds and duplicate certificates of competency.
+14   A2 •Third Class • SI Units
+
+
+
+              Fees
+
+              The fees for certificate of competency examinations are listed. Fees for duplicate
+              certificates of competency, duplicate performance qualification cards and special
+              examination fees are also listed.
+                                   Chapter 1 • Legislation and Codes for Power Engineers   15
+
+
+
+
+ OBJECTIVE 3
+Explain the adoption of codes and standards by jurisdictions in
+Canada and identify the main standards that have been adopted
+with respect to boilers and pressure equipment.
+
+
+
+
+ADOPTION OF CODES AND STANDARDS
+
+
+All of the provinces and territories of Canada have established laws, rules and
+regulations relating to the construction, installation, inspection and operation of
+boilers and pressure vessels, to ensure public safety. Various codes and
+standards, covered in the next section, have been used in the development of
+these laws, rules and regulations.
+
+The following is a list of Codes, Rules, and Standards that have been adopted by
+the provinces and territories of Canada. Though most of these have been
+adopted by each Canadian jurisdiction, there are some differences and it will be
+necessary for you to consult the exact list of adoptions, for your specific
+jurisdiction. It will state whether all, or a part of the code, has been adopted and
+if the appendix is to be considered mandatory. Your jurisdictional regulations
+will also inform you as to the edition of adopted code.
+
+Canadian Standards Association (CSA) Standards
+
+       •   CSA B51 – Boiler, Pressure Vessel, and Pressure Piping Code
+       •   CSA B52 – Mechanical Refrigeration Code
+
+American Society of Mechanical Engineers (ASME) Codes
+
+       •   Section I – Rules For Construction of Power Boilers
+       •   Section II - Materials
+       •   Section IV – Rules For Construction of Heating Boilers
+       •   Section V – Nondestructive Examination
+       •   Section VI – Recommended Rules for the Care and Operation of
+                        Heating Boilers
+       •   Section VII – Recommended Guidelines For The Care of Power
+                         Boilers
+       •   Section VIII – Rules for Construction of Pressure Vessels
+       •   Section IX – Welding and Brazing Qualifications Procedures
+16   A2 •Third Class • SI Units
+
+
+
+              American National Standards Institute (ANSI)/ ASME Codes
+
+                      •   B31.1 – Power Piping Systems
+                      •   B31.3 – Chemical Plant and Petroleum Refinery Piping
+                      •   B31.5 – Refrigeration Piping
+
+              American Petroleum Institute
+
+                      •   API 510 – Pressure Vessel Inspection Code
+                      •   API 570 – Piping Inspection Code, Inspection, Repair, Alteration
+                                    and Rerating of In-Service Piping Systems
+                      •   API RP 572 – Inspection of Pressure Vessels
+                                   Chapter 1 • Legislation and Codes for Power Engineers   17
+
+
+
+
+OBJECTIVE 4
+Explain the purpose and scope of the National Board of Boiler
+Inspectors (NBBI).
+
+
+
+
+INTRODUCTION
+
+
+Boiler explosions, in the late 1800s and the early 1900s, were common. In the
+five-year period, 1898 to 1903, 1,299 people were killed in the United States by
+1,600 boiler explosions. A catastrophic boiler explosion in a shoe factory in
+Brockton, Massachusetts, in 1905, killed 58 people, injured 117, and caused
+property damage of a quarter of a million dollars. This accident, together with
+another half-million dollar accident, resulted in enactment of the first legal code
+of rules for the construction of steam boilers by the Commonwealth of
+Massachusetts.
+
+Other states and a number of cities, where boiler explosions had occurred, also
+recognized that many explosions could have been prevented by the safe and
+proper design, construction, installation, and inspection of boilers. As a result,
+safety rules and regulations for boilers were formulated by many states and cities.
+Often the rules of one regulatory body conflicted with those of other states or
+cities.
+
+This lack of uniformity of laws resulted in an unmanageable situation. Materials
+and methods of construction considered safe in one jurisdiction were not
+permitted in another. It was difficult for both the user, who may have wanted to
+move a boiler from a facility in one jurisdiction to another, and the boiler
+manufacturer, who had to build boilers complying to several different
+specifications, making it difficult to keep stock. The problem of inspection for
+use of a boiler out of the state or city of manufacture presented serious
+difficulties. Therefore, in 1919, several chief inspectors of various jurisdictions
+organized the National Board of Boiler and Pressure Vessel Inspectors to
+establish uniform qualifications for inspectors and acceptance of standard code
+requirements.
+18   A2 •Third Class • SI Units
+
+
+
+
+              THE NATIONAL BOARD OF BOILER AND PRESSURE
+              VESSEL INSPECTORS (NBBI)
+
+              The National Board of Boiler and Pressure Vessel Inspectors (NBBI) was
+              created, in 1919, as an organization to promote uniformity in the qualifications of
+              those named by the jurisdictions, as authorized inspectors. This board is a
+              nonpolitical, nonprofit technical body that promotes boiler and pressure vessel
+              safety through the encouraging the uniform application of codes and standards
+              developed by the American Society of Mechanical Engineers (ASME). By
+              setting standards for qualifications, experience and knowledge of inspectors, the
+              NBBI helps ensure uniformity of compliance to the ASME codes.
+
+              Its membership is composed of the Chief Inspectors of all the jurisdictions in the
+              United States and Canada that have adopted at least one section of the ASME
+              Boiler and Pressure Vessel Code.
+
+              The NBBI also sets guidelines and standards for which the Authorized
+              Inspectors can qualify as a commissioned National Board Inspector.
+              Commissioned National Board Inspectors are qualified in the fabrication,
+              installation and maintenance of boilers and pressure vessels. They are required
+              to possess qualifications as set by the NBBI and to pass an exam, prepared and
+              administrated by the NBBI.
+
+              Some of the main objectives of this National Board are to:
+
+                      •   Promote uniform application of boiler and pressure vessels laws and
+                          rules.
+                      •   Secure uniform approval of specific design and structural details of
+                          boilers and pressure vessels, as well as accessories and devices
+                          instrumental to the safe operation of such vessels.
+                      •   Code numbers are “stamped” into the vessel constructed in
+                          accordance with the requirements of said code.
+                      •   Code and registration numbers are metal “stamped” into the vessel
+                          proper.
+                      •   Provide one standard of qualification and examinations for inspectors
+                          who are to enforce the requirements of said code.
+                      •   Administer the uniform rules and regulations that affect safety for the
+                          public and property.
+                      •   Make information and statistics available to members, inspectors and
+                          other interested parties.
+                      •   Promote testing facilities for safety relief valves or other boiler and
+                          pressure vessel components and dissemination of such test results.
+                                    Chapter 1 • Legislation and Codes for Power Engineers   19
+
+
+Today, all Canadian provinces and most of the states in the United States, require
+boilers and pressure vessels to be inspected during fabrication by an inspector
+holding a National Board commission. The boilers or vessels are “stamped”
+with a National Board standard number. Equipment fabricated under a NBBI
+qualified inspector, and stamped accordingly, is accepted by all jurisdictions as
+being constructed in compliance with the ASME code. This allows free
+movement of boilers and pressure vessels across jurisdictions, without the need
+for additional testing or inspection.
+
+Qualified and authorized boiler and pressure vessel manufacturers must be
+registered with the National Board. In addition, two data sheets on each vessel
+must be filed with the National Board. The board retains one copy and the other
+is sent to the administrative authority of the province, territory, state or city in
+which the vessel is to be used. As a result, it is possible for an authorized shop to
+build a boiler or pressure vessel that will be accepted anywhere in North
+America, after it has been inspected by a National Board Commission inspector.
+
+The National Board of Boiler and Pressure Vessel Inspectors have set out three
+requirements that must be met to permit a boiler/pressure vessel to be
+registered:
+
+        1. It must be constructed using an acceptable code.
+        2. The manufacturer must have a quality assurance program.
+        3. A third party must inspect the boiler.
+
+All three of these requirements must be completed to standards satisfactory to
+the National Board of Boiler and Pressure Vessel Inspectors.
+20   A2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 5
+               Describe the general procedure and regulations that must be
+               followed in order to construct, install, and place a new boiler or
+               pressure vessel into service, in Canada.
+
+
+
+              NEW BOILER OR PRESSURE VESSEL CONSTRUCTION
+
+
+              The initial step in the construction, installation, or placement of a new boiler or
+              pressure vessel into service is to contact the regulating authority for that
+              province, or territory. Legislation from each of these jurisdictions sets out the
+              specific requirements. CSA Code, B51, which has been adopted by the
+              jurisdictions in Canada, lays out the procedure to be followed in the construction
+              of a new boiler. Information on the construction of a boiler, or pressure vessel,
+              is identified in the following sections of CSA B51.
+
+              Registration of Design
+
+              The drawings, specifications and calculations of designs for all boilers, pressure
+              vessels, piping and fittings, must be submitted to the regulatory authority. If the
+              boiler or pressure vessel is to be manufactured outside of Canada, then the name
+              of the authorized inspection agency that will be used to inspect the boiler or
+              pressure vessel must also be submitted to the regulatory authority. The designs
+              must be accepted, and registered, before construction can be started.
+
+              Once a design has been registered, other boilers can be built using the same
+              design, as long as there are not any changes in construction and there have been
+              no changes in any of the applicable regulations, codes, or standards that apply to
+              the registered design.
+
+              Canadian Registration Number (CRN)
+
+              When a province or territory registers a boiler or pressure vessel design, the
+              design will be given a Canadian Registration Number. To identify this province
+              or territory that first registered the design, a number or letter will be placed after
+              a decimal point. If the boiler or pressure vessel design is registered in other
+              provinces, then a number or letter representing that province or territory will
+              follow the number or letter where it was first registered. The numbering of the
+              provinces for the CRN starts with British Columbia, which is given the number
+              one, and the numbers increase for each province as they move eastward. Letters
+              are used to show registration in each of the territories.
+                                   Chapter 1 • Legislation and Codes for Power Engineers   21
+
+
+
+
+The following identifications are used:
+        1 British Columbia              7   New Brunswick
+        2 Alberta                       8   Nova Scotia
+        3 Saskatchewan                  9   Prince Edward Island
+        4 Manitoba                      0   Newfoundland
+        5 Ontario                       T   Northwest Territories
+        6 Quebec                        Y   Yukon
+
+An example of a Canadian Registration Number would be CRN 290.469Y. The
+design, first registered in Manitoba, was given the registration number 290 and
+registered as CRN 290.4. Then it was registered in Quebec and given the
+number CRN 290.46. It was subsequently registered in Prince Edward Island,
+and given the number CRN 290.469. The last registration was in the Yukon
+Territory, so it was given the number 290.469Y.
+
+Registration of Welding and Brazing Procedures
+
+All the welding and brazing procedures are to be registered with the regulatory
+authority of the province, or territory, where the welding or brazing will be
+performed.
+
+Submission of Manufacturer’s Data Report
+
+Upon completion of the construction of a boiler or pressure vessel, a
+manufacturer’s data report, signed by the manufacturer and countersigned by an
+authorized inspector, must be sent to the province or territory where it is to be
+installed.
+
+Fabrication Inspection
+
+A provincial boiler inspector carries out shop inspections, during the fabrication
+of boilers or pressure vessels. If the boiler or pressure vessel has been
+constructed outside of Canada, an authorized inspection agency may carry out
+the inspection.
+
+Quality Control Program
+
+Manufacturers must present a satisfactory quality control system to the
+regulatory authority, where the boiler is registered. Quality control programs
+must be submitted every five years. A manufacturer who has a Certificate of
+Authorization issued by the ASME is considered to have a satisfactory quality
+control system.
+22   A2 •Third Class • SI Units
+
+
+
+              Stamping
+              All boilers and pressure vessels must be stamped with an ASME code symbol, or
+              other acceptable stamping, by the jurisdiction where the boiler or pressure vessel
+              is to be installed.
+
+              Nameplates
+              The stamping on the nameplate of a boiler or pressure vessel must be according
+              to the ASME Code. Before any boiler or pressure vessel can be placed into
+              service it must be stamped with a provincial identification number and have an
+              inspection/certification permit issued. In Alberta, the letter “A”, in a circle,
+              precedes the provincial identification number.
+
+
+              NEW BOILER OR PRESSURE VESSEL INSTALLATION
+              AND STARTUP
+
+              The installation and startup of a new boiler is explained in the ASME Section
+              VII, Boiler & Pressure Vessel Code, Subsection C2 “Boiler Operation”. This
+              section deals with the following topics:
+
+              Operator Training
+              The safe and reliable operation of any boiler or pressure vessel is dependent
+              upon the skill and knowledge of the operator. Good operating skill implies that
+              he/she must be familiar with the equipment and have sufficient training and
+              experience.
+
+              Preparation For Operation
+              This section deals with the development of checklists for the water side, fire side
+              and the external components of the boiler. Chemical cleaning of the boiler
+              internals and hydrostatic testing of the pressure components are in this section.
+
+              Starting Up
+              This section explains the practices that should be followed in establishing a safe
+              operating steam drum water level. It explains the initial light off of the boiler
+              and the recommended warm up period to allow for the heat up of the boiler and
+              refractory. It also identifies precautions that should be followed in bringing the
+              boiler on line with other units.
+
+              On Line Operation
+              This section deals with the topics of feedwater treatment; the results of high and
+              low water conditions and boiler water blowdown.
+                                   Chapter 1 • Legislation and Codes for Power Engineers   23
+
+
+
+
+OBJECTIVE 6
+Describe the scope and general content of the CSA B51 Code for
+the construction and inspection of boiler and pressure vessels.
+
+
+
+
+INTRODUCTION
+
+
+The Canadian Standards Association is a not-for-profit, independent, private
+sector organization that serves the public, business, and governments by
+developing standards.
+
+A CSA committee for boilers and pressure vessels produces the B-51, Boiler,
+Pressure Vessel, and Pressure Piping Code. This committee works closely with
+the National Board of Boiler and Pressure Vessel Inspectors and the ASME
+Boiler and Pressure Vessel Code Committees. This code is a recommended
+standard.
+
+The committee consists of representatives from the following:
+
+        •   Provincial and territorial government departments.
+        •   Boiler and pressure vessel manufacturers.
+        •   Boiler insurance companies.
+
+The purpose of the Boiler, Pressure Vessel, and Pressure Piping Code, CSA B-
+51, is to promote safety and uniformity in the design, construction, installation,
+operation, testing, and repair of boilers, pressure vessels, and related equipment.
+This code is made up of the following sections:
+
+Sections of the Code
+
+Scope
+
+The type of equipment to which the code applies is listed, as well as the
+exceptions.
+
+Definitions
+
+This section lists and defines the various terms and abbreviations, as used in the
+Code.
+24   A2 •Third Class • SI Units
+
+
+
+              Reference Publications
+
+              This section outlines the other CSA Standards, and standards from the American
+              National Standards Institute, American Society of Mechanical Engineers,
+              American Petroleum Institute, American Society for Testing and Materials,
+              Canadian Gas Association, Compressed Gas Association, Canadian General
+              Standards Board, Underwriters’ Laboratory of Canada and the International
+              Organization for Standardization, that are used and made reference to, in this
+              Code.
+
+              General Administrative Requirements
+
+              This section deals with the registration of designs, registration of fittings,
+              Canadian Registration Numbers, registration of welding and brazing procedures,
+              welding and brazing qualifications, submission of the manufacturer’s data report,
+              quality control program, manufacturing in Canada, and in other countries,
+              nondestructive examination, and piping and fittings.
+
+              Identification
+
+              This section identifies information that must appear on the nameplates of every
+              boiler, pressure vessel, safety valve, relief valve and rupture disc. It also makes
+              reference to any alteration that is made to a boiler or pressure vessel, and an
+              additional nameplate is to be attached next to the original nameplate.
+
+              Boilers and Related Components
+
+              This section identifies the standards used in the design, construction, installation,
+              inspection, testing, and repair, along with water gauges, low water cut off, fusible
+              plugs, boiler installation, inspection openings, outlet dampers, blowoff tanks, and
+              cast iron steam and hot water boilers.
+
+              Pressure Vessels
+
+              This section identifies pressure vessels and their installation, including pressure
+              vessel inspection openings. This section also shows the design of cushion tanks,
+              blow-off vessels, and the installation of air receivers.
+
+              Piping and Fittings
+
+              This section identifies piping and fittings and lists the codes and standards that
+              must be used. These standards include ANSI/ASME standards B31.1, for
+              Power Piping and the B31.3, for Process Piping.
+                                    Chapter 1 • Legislation and Codes for Power Engineers   25
+
+
+
+Refrigeration Equipment
+
+This section explains refrigeration equipment and refers to CSA B52 for the
+standard to be met in the design, construction, installation, inspection, testing,
+and repair of refrigeration equipment.
+
+Pressure Coils
+
+This section identifies the requirements for the designing of pressure coils in
+petroleum and chemical plant fired heaters.
+
+Repairs and Alterations
+
+This section outlines the standards that must be followed when completing
+repairs to existing pieces of pressure equipment.
+
+Tables
+
+This section consists of tables, which identify the following:
+
+        •   Categories of fittings.
+        •   Minimum dimensions of blowoff vessels.
+        •   Minimum dimensions of blowoff vessels for coil-tube boilers.
+
+Appendices
+
+This section consists of various appendices indicating the following:
+
+        •   Development of quality assurance programs for defect prevention
+            and in-service reliability.
+        •   Guidelines for safety/relief valve repair organizations.
+        •   Samples of manufacturer’s data report forms for miniature pressure
+            vessels, pressure vessels, water tube boilers, fired process heaters,
+            piping systems; statutory declaration for the registration of fittings;
+            installation report for cast-iron sectional boilers, and repair/alteration
+            report for boilers and pressure vessels.
+26   A2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 7
+               Describe the scope and general content of the CSA B52 Mechanical
+               Refrigeration Code.
+
+
+
+
+              INTRODUCTION
+
+
+              The Technical Committee on Mechanical Refrigeration produced the CSA B-52,
+              Mechanical Refrigeration Code. This committee is made up of representatives
+              from the following:
+
+                      •   Provincial and territorial government departments
+                      •   Professional engineers associations.
+                      •   Refrigerating and air conditioning institutes.
+
+              This code has two main purposes:
+
+                      •   To provide for the safe design, construction, installation, operation
+                          and repair of refrigerating and air conditioning equipment and
+                          systems, and related equipment.
+                      •   To promote uniform requirements among the provinces and
+                          territories.
+
+              The B-52, Mechanical Refrigeration Code, is not law in any province or territory
+              until it has been officially adopted by a jurisdiction.
+
+              Sections Of The Code
+
+              Scope
+
+              The equipment to which this code applies and the equipment to which this code
+              does not apply, are generally described.
+
+              Definitions
+
+              Terms and equipment relating to refrigeration and air conditioning equipment
+              are defined.
+                                   Chapter 1 • Legislation and Codes for Power Engineers   27
+
+
+
+Occupancy Classification
+
+The various classifications of buildings and occupancies are listed and described
+with examples of each classification given.
+
+Refrigerating System Classification
+
+Refrigerating systems are classified according to the method used for extracting
+heat. Each classification is described and sketches are given to assist in these
+descriptions.
+
+Refrigerant Classification
+
+The various refrigerants used are listed and divided into three groups according
+to their toxicity or flammability. Group 1 refrigerants are the least toxic, or
+flammable, while Group 3 refrigerants are the most toxic, or flammable.
+
+Requirements for Occupancies Other Than Industrial
+
+Rules regarding the type or group of refrigerant permitted in the various types of
+occupancies are given. Maximum permissible quantities of the refrigerant
+groups, for the different types of refrigeration systems are listed.
+
+Requirements for Industrial Occupancies
+
+Restrictions regarding the quantity and kind of refrigerant used are given and
+rules regarding ignition sources when flammable refrigerants are used are listed.
+Requirements related to machinery rooms are noted.
+
+Design and Construction of Equipment
+
+The following topics are covered in this section:
+
+       •   Drawings and specifications.
+       •   Materials.
+       •   Design pressures.
+       •   Refrigerant pressure vessels.
+       •   Piping, valves, fittings and related parts.
+       •   Other components, service provisions, factory tests and test
+           pressures.
+
+Pressure Limiting Devices
+
+This section shows where these devices are required and their setting.
+28   A2 •Third Class • SI Units
+
+
+
+              Pressure Relief Protection
+
+              Pressure relief devices and rupture members are covered in this section with
+              rules given regarding method of connection, materials used, setting, marking, and
+              types of vessels to be protected. Other rules cover: required capacity, discharge
+              from pressure relief devices, and devices for positive displacement compressors.
+              Tables are given for the length of discharge piping required.
+
+              Installation Requirements
+
+              Included in this section are: water supply and discharge connections, electrical
+              wiring, gas devices, air duct systems, location of refrigerant piping and machinery
+              room requirements. Part of this section relates to emergency discharge of the
+              refrigerant with detailed rules given regarding emergency valves, piping, location
+              and installation.
+
+              Field Tests
+
+              Rules regarding the testing of refrigerant systems after install before operation
+              are listed.
+
+              General Requirements
+
+              Listed here are rules regarding signs, charging and discharging of refrigerant
+              systems, storage of refrigerants, breathing masks or helmets, maintenance,
+              posting of instructions and exits from cold storage rooms.
+
+              Drawings
+
+              Rules relating to the submission of drawings, use of standard draw details
+              required in drawings is discussed.
+                                   Chapter 1 • Legislation and Codes for Power Engineers   29
+
+
+
+
+OBJECTIVE 8
+Explain the scope of the ASME and state the purpose and general
+content of the following sections of the ASME Codes: Section I, IV,
+V, VI, VII, VIII, IX
+
+
+
+
+SCOPE
+
+
+The American Society of Mechanical Engineers, (ASME), founded in 1880, is a
+professional-technical society with a membership of over 115,000 practicing
+engineers and associated scientists. Its purpose is to develop and disseminate
+technical information, promote high standards of engineering design and
+education, encourage personal and professional development, foster high ethical
+conduct, and provide creative solutions for technical problems.
+
+In 1911, ASME set up the Boiler and Pressure Vessel Committee to formulate
+standard rules for the construction of steam boilers and other pressure vessels.
+Prior to 1911, other organizations had attempted to write rules but did not have
+the broad membership and support, which the ASME had. This broad
+membership was necessary to develop rules suitable for acceptance by
+manufacturers, users, regulatory authorities and the public. The ASME had the
+knowledge and diversity of interest needed for the task.
+
+The function of the Boiler and Pressure Vessel Committee is to establish rules of
+safety covering the design, fabrication, and inspection during construction of
+boilers and pressure vessels, and to interpret these rules when questions arise. In
+formulating the rules, the committee considers the needs of the users,
+manufacturers, and inspectors of pressure vessels.
+
+The objective of the rules is to provide reasonably certain protection of life and
+property and to provide a margin for deterioration in service, which will allow
+this protection to continue for an acceptable period of time. Advancements in
+design of materials and the evidence of experience are recognized. These rules
+have been adopted or accepted in varying degrees by all the Canadian provinces
+and territories.
+
+Note that the ASME does not approve, certify, rate, or endorse any item,
+construction, proprietary device, or activity. The ASME does not act as a
+consultant on engineering problems or general application of the Code.
+30   A2 •Third Class • SI Units
+
+
+
+
+              ASME CODES
+
+
+              Section I – Rules for Construction of Power Boilers
+
+              This section includes the rules and general requirements for all methods of
+              construction of power, electric and miniature boilers and high temperature water
+              boilers used in stationary service. It also includes power boilers used in
+              locomotive, portable and traction service. The rules of this Section are
+              applicable to boilers in which steam or other vapor is generated at a pressure,
+              more than 103 kPa, and high temperature water boilers intended for operation
+              pressures, exceeding 120°C.
+
+              Superheaters, economizers, and other pressure parts connected directly to the
+              boiler, without intervening valves, are considered as part of the scope of this
+              section.
+
+              Section II - Materials
+
+              This section includes the Maximum Allowable Stress Values for ferrous and
+              nonferruos materials.
+
+              Section IV - Rules for Construction of Heating Boilers
+
+              The rules of this section of the code covers minimum safety requirements for the
+              design, fabrication, installation and inspection of steam generating boilers and,
+              hot water boilers intended for low pressure service that are directly fired by oil,
+              gas, electricity, or coal.
+
+              It also contains appendices, which cover approval of new material, methods of
+              checking safety valve and safety relief valve capacity, definitions relating to boiler
+              design and welding, and quality control systems.
+
+              Section V - Nondestructive Examination
+
+              This section contains requirements and methods for nondestructive examination,
+              which are referenced and required by other code sections. This also includes
+              manufacturer's examination responsibilities, duties of authorized inspectors and
+              requirements for qualification of personnel, inspection and examination.
+
+              Examination methods are intended to detect surface and internal imperfections
+              in materials welds and fabricated parts and components. A glossary of related
+              terms is also included.
+                                   Chapter 1 • Legislation and Codes for Power Engineers   31
+
+
+
+Section VI - Recommended Rules for the Care and Operation of
+Heating Boilers
+
+This section covers the latest specifications, terminology, and basic fundamentals
+related to steel and cast iron boilers and limited to the operating ranges of
+Section IV, Heating Boilers. It also includes guidelines for associated controls
+and automatic fuel burning equipment.
+
+Various illustrations show typical examples of available equipment. This section
+also includes a glossary of terms commonly associated with boilers, controls, and
+fuel burning equipment.
+
+Section VII - Recommended Guidelines for the Care of Power
+Boilers
+
+
+This code contains rules, which have been compiled to assist operators of power
+boilers in maintaining their plants in a safe condition. These rules apply to the
+boiler proper and to the pipe connections up to and including the valve, or
+valves, required by the ASME code. Rules are also given covering auxiliary
+equipment.
+
+Section VIII - Rules for Construction of Pressure Vessels
+
+Division I
+
+This division covers the minimum safety requirements applicable to the
+construction, design, fabrication and certification of pressure vessels under either
+internal or external pressure for operation to pressures exceeding 103kPa, and to
+vessels having an inside diameter, width, height, or cross section diagonal,
+exceeding 152mm. Such pressure vessels may be fired or unfired.
+
+Specific requirements apply to several classes of material used in pressure vessel
+construction and fabrication, methods such as welded, forged and brazed
+construction. This also covers the stamping and coding and contains both
+mandatory and non-mandatory appendices detailing examination and inspection.
+
+Division 2 – Alternative Rules
+
+This division covers the minimum safety requirements applicable to
+construction, design, fabrication and certification of pressure vessels, which are
+used to operate at either internal or external pressures greater than 103kPa. This
+pressure may be obtained from an external source or by the application of heat
+from a direct or indirect source, or any combination thereof.
+
+These rules provide an alternative to the minimum construction requirements for
+the design, fabrication, inspection and certification of pressure vessels within the
+scope of Division 1.
+32   A2 •Third Class • SI Units
+
+
+
+
+              Division 2 rules cover only vessels to be installed in a fixed location for a specific
+              service where operation and maintenance control is retained during the useful life
+              of the vessel by the user who prepares, the design specifications.
+
+              Division 3 – Alternative Rules For Construction of High Pressure Vessels
+
+              The rules of this division constitute requirements for the design, construction,
+              inspection and overpressure protection of pressure vessels with design pressures
+              generally above 69MPa.
+
+              Section IX - Welding and Brazing Qualifications Procedures
+
+              This section covers the rules relating to the qualification of welding and brazing
+              procedures, as required by other code sections. This section also covers rules
+              relating to the qualification and re-qualification of welders, brazers, and welding
+              and brazing operators in order that they may perform welding, or brazing, as
+              required by other code sections, in the manufacture of boiler components. It
+              includes a special section of welding and brazing data covering variables, p-
+              numbers, specimens, forms and definitions.
+

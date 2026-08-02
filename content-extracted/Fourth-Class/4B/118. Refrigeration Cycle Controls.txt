@@ -1,0 +1,489 @@
+                                                                          4th Class • Part B2
+
+                                                      C H A P T E R 11 8
+
+
+                          Refrigeration Cycle Controls
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the purposes and operating principles of the operational and safety controls on a
+    refrigeration system.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the operation of temperature, pressure and humidity controls for refrigeration
+       systems.
+
+    2. Describe the actuators used in refrigeration control systems.
+
+    3. List and describe the typical refrigeration system safety shutdown devices.
+
+
+
+
+                                                                                                 223
+                                                            Unit 25 • Chapter 118 • Refrigeration Cycle Controls
+224
+
+
+      INTRODUCTION
+      Since the load on a refrigeration system may vary from practically no load to the full design load, it is neces-
+      sary to equip the system with a number of automatic controls to ensure that it operates within the desired
+      limits.
+      Refrigeration controls can be divided into three distinct classes:
+           • Operating or primary controls - These controls start or stop the compressor or regulate its output
+             when the desired conditions temperature, pressure or humidity, change and approach the upper or
+             lower limit.
+           • Actuating or secondary controls - These controls either indirectly control the changes in operation
+             called for by the primary controls, or they regulate the cycle during operation.
+           • Limiting and safety controls - This group of controls protects the system against operation beyond
+              the limits for which it was designed.
+      Many of the controls used in refrigerating systems are quite similar in design and operation to those used on
+      heating boilers and in heating systems.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 118 • Refrigeration Cycle Controls                                                                 225
+
+
+
+  O BJECTIVE 1
+    Describe the operation of temperature, pressure and humidity controls for
+    refrigeration systems.
+
+
+
+OPERATING CONTROLS
+The operation of the compressor (starting, stopping, and unloading) is usually accomplished by the following
+types of actuated controls:
+     • Temperature
+     • Pressure
+     • Humidity
+
+Temperature-Actuated Control (Thermostat)
+Temperature actuated controls may be the direct or indirect type. In the former, the thermostat is located
+directly in the space to be cooled. The latter has a fluid filled bulb connected to a bellows or diaphragm by
+means of a tube or capillary. The bulb is installed in the refrigerated space while the remainder of the control
+is located outside in a convenient location.
+Thermostats may be operated by:
+     • Movement of a bimetallic element
+     • Expansion of a fluid (liquid or gas)
+     • Vapour pressure of a volatile fluid
+     • Electrical resistance
+     • Electronic signals
+The first three types produce a mechanical eﬀect which can be used to operate an electrical switch or vary
+the air pressure in pneumatic instruments.
+The last two types can be used to produce an electrical signal which can be amplified for control purposes.
+
+Bimetal Thermostat
+A bimetal element consists of two dissimilar metals bonded together, each with a diﬀerent coeﬃcient of
+expansion. The bimetal strip bends when subjected to temperature changes. This bending action can be
+used to close or open an electrical circuit that starts or stops a compressor. In other control applications, this
+thermostat can open or close solenoid valves.
+Figure 1 illustrates its principle of operation. In Figure 1 (a) the bimetal temperature sensor is in the vertical
+position and the electrical contacts are open. When the temperature in the refrigerated space increases,
+the bimetal strip bends. Then, at a preset temperature, the sensor bends suﬃciently to close the electrical
+contacts (Figure 1 (b)) and start a compressor.
+
+
+
+
+                                             Fourth Class • Part B2
+                                                            Unit 25 • Chapter 118 • Refrigeration Cycle Controls
+226
+
+
+      Figure 1          Bimetal Thermostat Principle
+
+
+
+
+      A thermostat directly controls the power supply to small compressor motors. Larger motors with a high
+      current draw are indirectly controlled by a thermostat that actuates a magnetic motor starter switch
+      (contactor). When the compressor is equipped with an unloader, the thermostat controls the operation of
+      the unloader actuator.
+
+      Expansion of a Fluid (Liquid or Gas)
+      Figure 2 is a schematic diagram of a thermostatic controller filled with a fluid that responds to temperature
+      fluctuations in the cooled medium.
+
+      Figure 2          Thermostatic Controller
+
+
+
+
+      It contains a bulb, a tube and a bellows filled with a liquid, a gas or a saturated mixture of the two. When the
+      temperature of the bulb increases, the pressure of the confined fluid increases, causing the bellows to ex-
+      pand and move the primary beam to the left. As the secondary beam rotates in a counterclockwise direction,
+      the moving electrical contact approaches the stationary contact. At a certain point, the armature is attracted
+      to the permanent magnet and the electrical contacts close with a snap action. The temperature at which this
+      closing happens is known as the cut-in point.
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 118 • Refrigeration Cycle Controls                                                                 227
+
+
+If the temperature decreases, the bellows contracts, so the spring force, now being greater than the
+permanent magnet, moves the main beam to the right. The contacts will remain closed until the force of
+the spring overcomes the force of the magnet. At this point, often called the cutout point, the contacts snap
+apart and open the circuit. The cutout point always occurs at a lower temperature than the cut-in. The diﬀer-
+ence in temperature between these two points is known as the temperature diﬀerential.
+The diﬀerential adjustment (Figure 2) is used to adjust the diﬀerence between the cut-in and cutout tem-
+peratures. The range adjustment sets the temperature level at which cut-in and cutout occur, but it is not the
+same as the diﬀerential. If the temperature diﬀerential is 5°C, the range could be from 8°C to 3°C, or it could
+be increased to cut in the compressor when the temperature is 10°C and cut out the compressor at 5°C. In
+both cases the diﬀerential is the same, but the range is diﬀerent.
+Figure 3 illustrates the location of a thermostat in the compressor electrical control circuit.
+
+Figure 3          Thermostatic Control of Compressor
+
+
+
+
+Temperature actuating devices controlling the operation of the compressor are used in conjunction with the
+refrigerant flow controls previously described.
+
+Pressure-Actuated Control (Pressurestat)
+Since the suction pressure of the refrigeration compressor is directly related to the boiling temperature of
+the liquid refrigerant in the evaporator, a change in evaporator temperature is reflected by changes in the
+suction pressure. For example, when using the refrigerant R-12, if the boiling temperature of the refrigerant
+in the evaporator is -18°C, then the evaporator pressure will be about 163 kPa. If the temperature increases
+to -16°C, then the evaporator pressure will be about 191 kPa. A pressure-actuated control connected to the
+suction line of the compressor is used to start and stop it. It is possible to maintain the evaporator temperature
+within close limits over varying load conditions using this system. This arrangement is illustrated in Figure 4.
+Figure 4          Suction-Pressure Controlled Compressor
+
+
+
+
+                                            Fourth Class • Part B2
+                                                            Unit 25 • Chapter 118 • Refrigeration Cycle Controls
+228
+
+      The pressure-actuated control used for this purpose consists of a switch actuated through a linkage arrange-
+      ment connected to a bellows or diaphragm subject to the suction pressure of the compressor. The control
+      is similar to the thermostat in design, except it acts in reverse, that is, it opens the switch when the suction
+      pressure drops to the cutout setting and closes it when the pressure rises to a preset diﬀerential.
+      A pressure-actuated control cannot be used in conjunction with an automatic expansion valve for liquid
+      refrigerant control because this valve maintains a constant evaporator pressure. It also cannot be used with
+      a capillary tube since the tube does not provide a tight seal between the high- and low-pressure sides of the
+      system when the compressor shuts down. The pressures on both sides would equalize and the rising evapo-
+      rator pressure would then restart the compressor almost immediately.
+
+      Humidity-Actuated Control (Humidistat)
+      In some air conditioning systems, refrigeration is used to lower the humidity of the air by condensing the
+      moisture on the cold surfaces of the evaporator or dehumidifier. The refrigerant flow to the evaporator is
+      then controlled by a humidistat similar to that shown in Figure 5. When used to control dehumidification, the
+      control is often referred to as a dehumidistat.
+
+      Figure 5          Electrolytic Hygrometer Cell
+
+
+
+
+      The sensing device of a humidistat may consist of a hygroscopic (moisture absorbing) element. Controllers of
+      this type may use multiple strands of human hair for this purpose. Hair increases in length when the humid-
+      ity of the air increases and decreases in length when the humidity drops. Synthetic materials are now used
+      in place of human hair.
+      The change in length is used to activate the control mechanism, which may be a switch for on-oﬀ control or
+      a potentiometer (which measures voltage changes) for modulating control of the rate of refrigerant flow to
+      the evaporator coils in the dehumidifier.
+      Another type of humidistat uses the electrolytic hygrometer cell shown in Figure 5, consisting of a chamber
+      containing two electrodes supporting a thin layer of desiccant (drying agent), such as a hygroscopic salt. This
+      salt absorbs moisture in the air. When a constant low power dc electric current is applied, the salt dissolved
+      in the moisture breaks down into charged ions allowing the moisture to conduct an electric current. The
+      reduced resistance to current flow results in a reduced voltage drop across the electrodes. This measured
+      voltage, proportional to the moisture content, is then amplified for control purposes.
+      When used to control a humidifier, the humidistat opens the contacts of the switch, stopping the operation
+      of the humidifier when the required relative humidity has been reached. This cutout point is changed by
+      adjusting the dial to the desired relative humidity setting. When the humidity drops below this setting, the
+      hygroscopic element becomes shorter, closes the contacts and puts the humidifier back into operation.
+      Humidistats should be kept dust free and their covers must permit free air circulation over the element.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 118 • Refrigeration Cycle Controls                                                               229
+
+
+
+  O BJECTIVE 2
+    Describe the actuators used in refrigeration control systems.
+
+
+
+
+ACTUATING CONTROLS
+The main actuating controls of refrigerant systems and their purposes are discussed in the following
+sections.
+
+Refrigerant Flow Control (Expansion Valve)
+One of the most important secondary controls in a refrigerating system is the refrigerant flow control used
+to regulate the amount of liquid refrigerant flowing into the evaporator.
+
+Solenoid Valves
+The electromagnetically operated solenoid valve is used in refrigeration systems to stop the flow of liquid
+refrigerant to evaporators as well as the flow of cooling water to compressors and condensers. See Figure 6.
+
+Figure 6          Solenoid Valve
+
+
+
+
+A separate solenoid valve is often used to control the flow of liquid refrigerant to each evaporator in a multi-
+evaporator system. The temperature of the section or zone served by each evaporator is controlled indepen-
+dently. A thermostat placed in that particular zone shuts oﬀ the solenoid valve and thus the flow of liquid
+refrigerant to the zone evaporator when refrigerating requirements are satisfied.
+Solenoid valves are also used in conjunction with electric low-pressure float switches to maintain the level
+in flooded evaporators.
+Most condensers and compressors in larger refrigerating systems are water-cooled rather than air-cooled
+because of the greater cooling eﬃciency of water. When city water is used for cooling, the flow of cooling
+water to the system is often controlled by a solenoid valve in order to avoid water wastage. When the com-
+pressor starts, the solenoid valve is energized simultaneously and this coil acts as a magnet, drawing the
+valve plunger up into the coil center. This opens the valve and admits cooling water to the condenser. When
+the compressor stops, the power supply to the solenoid is also cut oﬀ and the coil no longer acts as a mag-
+net. Therefore, the valve plunger will drop, thus shutting the valve and cutting oﬀ the cooling water flow. In a
+multicompressor system, the cooling water flow to each compressor is controlled by separate solenoid
+valves.
+
+
+
+                                           Fourth Class • Part B2
+                                                            Unit 25 • Chapter 118 • Refrigeration Cycle Controls
+230
+
+
+      Condenser Cooling Water Regulating Valve
+      This valve is used to automatically regulate the flow of cooling water to the condenser when the compressor
+      is in operation and shut oﬀ the flow when the compressor stops. The valve, illustrated in Figure 7, is operated
+      by the vapour pressure on the discharge side of the compressor. This pressure acts on the bellows and tends
+      to open the valve against the spring force trying to close the valve.
+
+      Figure 7          Water Regulating Valve
+
+
+
+
+      The bellows is connected by means of tubing to the high-pressure side of the system. When the compressor
+      is not in operation, the spring will keep the valve in the closed position. As soon as the compressor is started,
+      the high side pressure will begin to build up, and this pressure acting upon the bellows will open the valve
+      opens, allowing cooling water to flow into the condenser.
+      When the heat absorbed by the cooling water balances the heat rejected by the condensing vapour, the
+      pressure in the condenser and thus the amount the water valve is opened will remain constant.
+      When the condenser cooling load is increased, the high side pressure will rise, causing the valve to open
+      wider to supply the increased amount of cooling water required.
+      Conversely, a reduction in load will cause the high side pressure to drop and the valve will automatically
+      reduce the water flow. When the compressor stops, the condenser pressure will drop, and the spring will
+      close the valve, thus shutting oﬀ the cooling water supply. The pressure at which the condenser is main-
+      tained is set by adjustment of the spring tension.
+
+      Evaporator Pressure Regulating Valve
+      In many cases the evaporator pressure must not be allowed to drop below a certain level. Very low pressure
+      results in a correspondingly low evaporator temperature, which causes frosting of coils or freeze-ups in wa-
+      ter chillers during periods of minimum loading.
+      An evaporator pressure regulator prevents an overly low pressure and low temperature condition from
+      occurring in the evaporator while the compressor is running. The regulating valve is installed at the evapora-
+      tor outlet.
+      Figure 8 shows a direct-acting evaporator pressure regulator. If the pressure in the evaporator increases,
+      the pressure under the seat disk increases also and acts indirectly on the bellows through the valve stem to
+      overcome the spring force and increase the valve opening. When the pressure in the evaporator decreases,
+      the spring force throttles the valve and reduces the flow of refrigerant.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 118 • Refrigeration Cycle Controls                                                                231
+
+
+ Figure 8          Direct-Acting Evaporator                Figure 9          Suction Pressure Regulator
+                   Pressure Regulator
+
+
+
+
+In the case of direct expansion evaporators, when the temperature or humidity of the cooled space is
+suﬃciently lowered, the thermostat or humidistat will signal for the closure of the solenoid valve upstream
+from the expansion valve. However, before the compressor can shut down, it must pump out the remaining
+refrigerant in the evaporator. Failure to pump out could result in liquid slugging or a high suction pressure
+when the compressor is eventually restarted. However, the evaporator pressure regulator will automatically
+limit the degree of pumpdown. In order to circumvent this situation, a bypass valve is installed around the
+evaporator pressure regulator. When the solenoid valve closes, the bypass valve opens and remains open
+until the pump out is complete and the compressor shuts oﬀ. Then the bypass valve closes.
+Evaporator pressure regulator valves are also used in refrigerating systems having several evaporators, each
+held at a diﬀerent temperature (such as in cold storage applications). Pressure regulators are installed in the
+outlet of each of the evaporators except for the one with the lowest operating temperature, and will permit a
+diﬀerent evaporator temperature to be maintained in each these coils; the compressor suction pressure is
+set to maintain the pressure of the evaporator with the lowest temperature.
+Sometimes a suction pressure-regulating valve is installed before the compressor to limit the suction pres-
+sure at the compressor inlet to a preset maximum when the pressure in the evaporator may rise to a high
+value (Figure 9.) This regulator protects the compressor from overload when the evaporator pressure rises
+above normal pressure.
+Figure 9 illustrates a suction pressure regulator. Note the diﬀerent valve assembly, designed to throttle refrig-
+erant flow when the suction pressure becomes too high, whereas the evaporator pressure regulator throttles
+refrigerant flow when the evaporator pressure becomes too low.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                           Unit 25 • Chapter 118 • Refrigeration Cycle Controls
+232
+
+
+
+        O BJECTIVE 3
+          List and describe the typical refrigeration system safety shutdown devices.
+
+
+
+
+      LIMITING             SAFETY CONTROLS
+      The refrigeration system must be equipped with certain safety devices to provide protection from damage,
+      which might occur due to malfunction of the system equipment.
+
+      High-Pressure Safety Cutout
+      It is possible during operation for the condenser pressure of the refrigerating system to become higher than
+      normal due to insuﬃcient cooling of the high-pressure vapour in the condenser, or to the presence of non-
+      condensables in the system.
+      To prevent the pressure from building up to a dangerous level, the CSA B52 Code requires that all refrigera-
+      tion systems containing more than 9 kg of refrigerant and operating above atmospheric pressure, and all wa-
+      ter cooled systems so constructed that the compressor (or generator in absorption refrigeration systems) is
+      capable of producing a pressure in excess of the high side design pressure, shall be equipped with a pressure
+      limiting device designed to stop the action of the compressor or generator at a pressure not more than 90%
+      of the system high side design pressure. The Code also requires this device to be connected between the
+      compressor and the first stop valve in the discharge line.
+      The device used for this purpose is similar in operation to a pressure operated control, except the device has
+      a nonadjustable diﬀerential. When the operation of the compressor motor is controlled by a suction pressure
+      control, the high-pressure cutout is often combined in the same housing with this control. An internal view
+      of one type is shown in Figure 10.
+
+      Figure 10         Low-Pressure Control and High-Pressure Safety Cutout Combined
+
+
+
+
+      Low-Pressure Cut-off
+      This pressure operated safety switch is used to protect the system against a lower than normal suction pres-
+      sure which could occur when the pressure actuated operating control fails to stop the compressor at its
+      cutout pressure (a low suction pressure). It could also occur in a system with a temperature actuated motor
+      control if the evaporator ices up excessively, preventing proper heat transfer and consequently causing a
+      warm condition in the cooled space. This situation would cause the thermostat to signal for continued opera-
+      tion of the compressor.
+      This cutoﬀ control operates on the same principle as the high-pressure safety cutout control. When a low-
+      pressure cutoﬀ is used, it is usually combined with the high-pressure cutout.
+      This combination control is provided with a manual reset, so the operator will become aware of the cause of
+      the trouble when the compressor shuts down before temperature conditions are satisfied.
+
+
+
+                                                Fourth Class • Part B2
+Unit 25 • Chapter 118 • Refrigeration Cycle Controls                                                                233
+
+
+Low Limit Thermostat
+Except for its application, the low limit thermostat is identical to a compressor control thermostat. The low
+limit thermostat is used in those systems where a drop in temperature below the minimum setting of the
+operating thermostat could result in damage to the equipment. For example, it is important that the water in
+water chilling systems is never allowed to freeze, as freezing could cause extensive damage to the chiller. To
+prevent freezing, the sensing element of a low limit thermostat is immersed in the water at the coldest point
+in the chiller; the thermostat is set to open the control circuit of the compressor at a temperature several
+degrees above the freezing point.
+
+Oil Pressure Failure Switch
+Failure of a forced lubrication system could cause extensive damage to a refrigeration compressor. Therefore,
+it is necessary to equip the compressor with an oil pressure failure switch which shuts down the compressor
+when the oil pressure drops below the safe minimum limit for longer than a predetermined period. Such a
+device is illustrated in Figure 11.
+Since the crankcase or housing of a compressor is subjected to suction pressure, the oil pressure should be
+related to this pressure and be measured as the pressure diﬀerence between the oil pump discharge pres-
+sure and the suction pressure.
+The oil pressure failure switch is equipped with two opposed-acting pressure bellows, which operate a timed
+switch controlling the power supply to the compressor motor. The pressure of the oil pump discharge is
+exerted on one bellows, while the suction pressure is exerted on the other. As long as the oil pressure is a
+specific amount higher than the suction pressure, the timed switch is kept in the closed position, allowing
+operation of the compressor.
+Figure 11 identifies the main parts of the switch. When the compressor is started, the diﬀerential pressure
+switch and the timer switch are closed. The time delay allows the compressor to operate for about two
+minutes to establish the required oil pressure diﬀerential. If this pressure diﬀerential is not established with-
+in the preset time, the compressor motor shuts oﬀ. Also, when the oil pump discharge pressure drops below
+the diﬀerential pressure switch cut-in point, the diﬀerential pressure switch closes and the time delay relay
+shuts down the compressor in a given time.
+In Figure 11, the contacts of the diﬀerential pressure switch (A) and timer switch (B) are both closed when
+the compressor is started. After the pressure diﬀerential increases to the cut-in point within the required
+time, the diﬀerential pressure switch will open and de-energize the heater circuit of the time delay before
+the bimetal strip can open the timer switch contacts. The compressor continues to operate normally.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                            Unit 25 • Chapter 118 • Refrigeration Cycle Controls
+234
+
+
+      Figure 11         Oil Pressure Failure Switch
+
+
+
+
+      If the oil pressure diﬀerential does not build to the cut-in point within a preset time, the energized heater
+      causes the bimetal strip to bend. The timer switch contacts open and the compressor stops. The compressor
+      cannot be started again until the heater and the bimetal strip have cooled and the timer switch is manually
+      reset.
+      If the oil pump discharge pressure should drop below the cut-in point during compressor operation, the
+      crankcase or suction pressure closes the diﬀerential pressure switch. The heater circuit is energized, causing
+      the timer switch to stop the compressor when the bimetal strip is heated suﬃciently to bend and open the
+      timer switch contacts.
+
+      Flow Switch
+      Flow switches are used on chilled water and cooling water lines, and air ducts. They are used as safety lock-
+      out switches for the refrigerating system should the flow in these lines or ducts slow to an insuﬃcient level
+      or cease altogether. They can also be used to close flow indicator circuits. The switch is operated by the force
+      exerted on a flexible vane immersed in the liquid flowing through the line. Air flow switches operate on a
+      similar principle.
+
+      High Oil Temperature Cutout
+      This safety control shuts down a compressor when the lubricating oil temperature becomes too high due to
+      loss of water in the oil cooler, or if a bearing failure causes excessive heat generation.
+      This cutout usually consists of a bimetallic thermostat, or a thermistor that is part of a bridge circuit con-
+      nected to an electronic amplifier. A thermistor is an electronic component whose electrical resistance varies
+      quickly and substantially in response to changes in temperature. It reacts faster than a thermostat, it so is
+      used when speed of reaction is important. These temperature-sensing devices open a relay in the motor
+      starting circuit, stopping the motor when the oil temperature exceeds safe limits.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 25 • Chapter 118 • Refrigeration Cycle Controls                                                                  235
+
+
+High Motor Temperature Cutout
+The high motor temperature cutout stops the compressor if there is a loss of motor cooling or a motor over-
+load due to malfunction of the operating controls. The temperature sensing devices are similar to those in
+the high oil temperature cutout.
+
+Motor Overload Protection
+One type of motor overload uses a current transformer with a resistor in the motor circuit. An increase in
+current flow causes a greater voltage drop across the resistor in the electrical circuit. This change in voltage
+is amplified by an electronic circuit to operate relays controlling the refrigeration system, or to close the inlet
+vanes at the centrifugal compressor inlet. If vane control should fail, the relay will operate solenoid valves to
+force the hydraulic motor on the vanes to the closed position by applying oil or air pressure to one side of the
+piston and bleeding the other side.
+
+Low Oil Sump Temperature Protection
+This switch prevents compressor start up if the oil heater fails to heat the lubricating oil to a preset tempera-
+ture, so refrigerant dissolved in the oil is separated from the lubricant.
+
+
+
+
+                                            Fourth Class • Part B2
+

@@ -1,0 +1,563 @@
+                                                                          4th Class • Part A2
+
+                                                          CHAPTER 41
+
+
+                           Gaseous & Noise Pollutants
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Name gaseous pollutants related to power plants, describe their effect upon the
+    environment, and discuss some methods used for their control as well as describe noise
+    pollution related to power plants.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the adverse effects of, and the associated control systems for, various
+       gaseous pollutants.
+
+    2. Describe how noise pollution is measured and controlled.
+
+    3. Describe typical devices and systems for monitoring gaseous and noise pollutants.
+
+
+
+
+                                                                                                13
+                Unit 9 • Chapter 41 • Gaseous & Noise Pollutants
+14
+
+
+
+
+     Fourth Class • Part A2
+Unit 9 • Chapter 41 • Gaseous & Noise Pollutants                                                                  15
+
+
+
+  O BJECTIVE 1
+    Describe the adverse effects of and the associated control systems for various
+    gaseous pollutants.
+
+
+
+GASEOUS POLLUTANTS
+Gaseous pollutants from a power plant result from the burning of common fuels. The gaseous pollutants of
+which a Power Engineer has to be aware are carbon monoxide (CO), carbon dioxide (CO2), sulphur oxides
+(SO2, SO3, SOx) and nitrogen oxides (NO, NO2, NOX).
+The production of these gaseous pollutants is detrimental to the operation and life of a power plant, as well
+as to the environment. For these reasons, a Power Engineer must be fully aware of the eﬀects of these pol-
+lutants, how to detect them and, most of all, how to control their emission into the atmosphere.
+
+Carbon Monoxide (CO)
+Carbon monoxide is a product of incomplete combustion in the boiler furnace. When fuel is burned, carbon
+reacts with oxygen. If there is enough oxygen, the carbon and the oxygen form carbon dioxide (CO2). If there
+is a shortage of oxygen, the carbon combines with the oxygen to form carbon monoxide (CO).
+Carbon monoxide is a serious pollutant as it is a deadly, toxic gas. Its presence in the stack emissions also
+represents a loss for the operation. Heat energy is lost when the carbon element of fuel burns to carbon
+monoxide rather than carbon dioxide because the oxidation process that releases heat is not completed.
+As well, carbon monoxide is very explosive. Should it collect somewhere in the boiler passes and form a
+stagnant pocket, then it would only take a spark or some source of ignition to cause a furnace explosion.
+Diﬀerent conditions in a furnace can create a shortage of oxygen. The most obvious case is that there is not
+enough air being supplied to the furnace. Another reason is, due to insuﬃcient turbulence, the air and the
+fuel do not mix well enough for the carbon from the fuel to react completely with the oxygen in the air. Lo-
+calized shortages of oxygen result in the production of carbon monoxide. Also, overloading of the boiler can
+cause quick combustion, depriving the fuel of the time needed to be completely burned in the hot enclosure
+of the furnace.
+The three causes of incomplete combustion mentioned above can all be controlled by the Power Engineer.
+Most plants are equipped with automatic flue gas analyzers which continuously monitor the composition of
+the flue gas leaving the furnace. Even where there are no flue gas analyzers, a Power Engineer should, by
+experience, know how to determine proper combustion from the appearance of the flame, the temperature
+of the gas at various points in its path and the appearance of the stack emissions. If necessary, the Power
+Engineer should be able to perform an analysis of the flue gas.
+
+Carbon Dioxide (CO2)
+Carbon Dioxide (CO2), unlike carbon monoxide, has not historically been classified as a gaseous pollutant.
+Growing concern over the possible or potential eﬀects of increased levels of atmospheric carbon dioxide has
+prompted new interest in removing the gas from the smokestacks of such large-scale sources as coal-fired
+electric power plants. A number of jurisdictions across North America have been active in legislating limits
+or controls of production of CO2 from industrial sources, and CO2 is now also a common component of stack
+gases which is measured.
+The economic key to reducing or removing CO2 emissions from stacks is identifying and using a cost-eﬀective
+way to capture large quantities of carbon dioxide from coal and other fossil fuel burning facilities and then
+binding it up or sequestering it into another form. Existing CO2 capture techniques involve the use of solid or
+liquid adsorbents that are expensive and require significant amounts of energy to minimize their economic
+impact. In power generating facilities, the cost of adding such controls must be minimized so they don’t raise
+the price of electricity significantly. Once removed from the stack gases, the CO2 might be sequestered in the
+deep ocean, in mined-out coal seams or in depleted reservoirs.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                             Unit 9 • Chapter 41 • Gaseous & Noise Pollutants
+16
+
+
+     Sulphur Oxides (SO2, SO3 and SOx)
+     Sulphur oxides are produced by the burning of sulphur, an element contained in almost all industrial coals
+     and most fuel oils. During the combustion process in a furnace, the sulphur in the fuel is oxidized into sulphur
+     dioxide (SO2) and sulphur trioxide (SO3), with the sulphur dioxide usually equal to at least 95% of the total
+     volume of sulphur oxides.
+     These products are not as toxic as carbon monoxide, but can be injurious to humans and animals as well as
+     vegetation. In the presence of moisture, they form a weak sulphurous or sulphuric acid which irritates skin,
+     corrodes most metals and disfigures the exterior appearance of most painted surfaces. The acid will become
+     entrained in raindrops, producing acid rain responsible for poisoning of lakes and destruction of trees. As
+     part of industrial smog, acids cause itchy skin, watering eyes, coughing and fatigue.
+     Since most of the oxides are SO2, processes concentrate on its removal from the flue gas. Studies have shown
+     that systems designed to reduce the concentration of SO2 usually remove around 50% of it.
+     Many economical systems designed to remove sulphur oxides from flue gas omissions do not produce a
+     useful product. Sulphur dioxide can be eﬀectively eliminated from the stack emissions by wet lime or
+     limestone scrubbing, double alkali or dilute sulphuric acid systems. Scrubbers produce a gypsum byproduct
+     which may be marketable for wall board manufacture.
+     Regenerable systems are not used just for cleaning up flue gas to meet emission standards. The amount of
+     sulphur in the flue gas is usually too small for economical recovery because the regenerable processes are
+     complex and expensive to build and operate. Another major disadvantage is that all regenerable systems use
+     large volumes of toxic or gases such as: hydrogen sulphide, carbon monoxide and hydrogen. They are usually
+     only used for flue gas clean-up if there is a waste disposal problem.
+     Some of these processes are magnesium oxide, catalytic oxidation and aqueous carbonation. Because the
+     regenerable systems are not very common and relatively complex, they will not be discussed any further at
+     this level. The following three nonregenerable processes mentioned will be described in more detail:
+          • Lime/limestone scrubbing
+          • Double alkali systems
+          • Dilute sulphuric acid
+     Lime/Limestone Scrubbing
+     In the past, lime/limestone systems have been used to remove sulphur at the combustion stage in the
+     furnace or from the flue gas with a wet scrubber. In the late sixties and early seventies, some systems used the
+     method at the combustion stage where pulverized limestone was injected into the furnace with the
+     pulverized coal to react with the sulphur in the combustion chamber. Because of problems with scaling and
+     plugging of boiler convection surfaces, most of these combustion stage type systems are no longer built.
+     They have been changed to some sort of wet flue gas scrubbing system.
+     The wet scrubbing process has several advantages over the dry process, including higher eﬃciency of SO2
+     removal, less boiler operation interference and usually a lower operating cost for large power plants. The wet
+     process also requires less limestone for a much higher percentage of SO2 removal. Because less limestone is
+     required, less material handling facilities and less solid waste disposal is required.
+     Figure 1 shows a flow diagram for a lime/limestone wet scrubbing process. The flue gas enters the scrubber
+     where it comes in contact with limestone slurry. The slurry absorbs the sulphur dioxide which reacts with
+     the limestone and precipitates out as calcium salts in the eﬄuent hold tank. Fresh limestone is added to
+     replace the spent absorbent and the slurry is recirculated through the scrubber. The absorbent slurry usually
+     contains about 15% dissolved solids. To control the build up of solids, there is a bleed line from the scrubber
+     hold tank which feeds a clarification tank.
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 9 • Chapter 41 • Gaseous & Noise Pollutants                                                                 17
+
+
+Figure 1          Lime/Limestone Scrubbing Process
+
+
+
+
+                            (Courtesy of Combustion Engineering)
+
+Double Alkali Systems
+Double alkali systems are similar to the lime/limestone systems in that limestone is consumed and a waste
+product of calcium sulphite or calcium sulphate is produced.
+Figure 2 shows a process diagram for a double alkali system. In this method, an alkali solution such as sodium
+sulphite is circulated through the scrubber to absorb the SO2. It leaves the scrubber and goes to a reactor
+where it is combined with a lime or limestone solution. The reaction with the lime produces a precipitate of
+calcium solids.
+The calcium solids are separated from the liquid in conventional separation equipment such as the thickener.
+The solids are disposed of and the clear liquid is replenished with sodium and recirculated through the sys-
+tem.
+
+Figure 2          Double Alkali System Process
+
+
+
+
+                            (Courtesy of Combustion Engineering)
+
+
+
+
+                                          Fourth Class • Part A2
+                                                              Unit 9 • Chapter 41 • Gaseous & Noise Pollutants
+18
+
+     This system has a major advantage over the lime/limestone method because the absorbent sodium solution
+     contains no suspended solids which tend to create scaling and plugging of interior scrubber parts.
+
+     Dilute Sulphuric Acid
+     The dilute sulphuric acid method uses a dilute solution of sulphuric acid in water to absorb the SO2. The
+     absorbed SO2 is then oxidized to sulphuric acid using an iron oxidization catalyst. Some of the sulphuric acid is
+     recirculated through the absorber and some of it goes to a crystallizer where limestone is added and gypsum
+     is formed. Figure 3 shows a dilute sulphuric acid process diagram. The disadvantages of this system are a high
+     initial cost and corrosion of system parts due to the acidity of the absorbent solution.
+
+     Figure 3          Dilute Sulphuric Acid Process
+
+
+
+
+                                          (Courtesy of Combustion Engineering)
+
+
+     Nitrogen Oxides (NO, NO2 and NOx)
+     In recent years, nitrogen monoxide and nitrogen dioxide have been shown to react with sunlight in a
+     complicated fashion to form a photochemical smog. As well, in the presence of other hydrocarbons, they
+     may form cyanides - lethal poisons. Their presence in industrial emissions is now closely regulated and power
+     plants must ensure that emissions do not exceed the permitted level.
+     The nitrogen from these oxides originates from both atmospheric nitrogen and that contained in all fossil
+     fuels. The reactions that create nitrogen oxides (NOx) during the burning process are hard to prevent.
+     There are two practical means of controlling emissions of nitrogen oxides from power plants. Control may be
+     accomplished either by minimizing their formation, which is mostly dependent on high temperature and the
+     availability of oxygen or removing the oxides from the flue gas.
+     It is diﬃcult to control NOx production in power plants because the conditions favourable for high NOx
+     production are created by combustion practices developed to increase power plant operating eﬃciency and
+     control other air pollutants. Boilers are ideally designed to have high flame temperature and use excess air to
+     ensure complete combustion. This design controls the amount of the undesirable by-products such as smoke
+     and carbon monoxide, but the high temperature and increased oxygen encourage high NOx formation.
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 9 • Chapter 41 • Gaseous & Noise Pollutants                                                                 19
+
+
+Large coal-fired power plants can use firing system modifications to reduce the initial excess air in the com-
+bustion process. The reduction in air decreases the amount of oxygen available to form NOx. These modifica-
+tions include:
+     • Reduced excess air percentages
+     • Staged combustion
+     • The use of overfire air
+     • Tangential firing
+      • Gas recirculation
+If formation of NOx is not suﬃciently controlled during firing, some form of flue gas scrubbing must be
+used to bring its concentration down to an acceptable level. Dry processes, using a reduction reaction with
+ammonia, are most common. However, at the present time, modifications in combustion techniques and
+furnace design appear to be the most eﬀective means for reduction of nitrogen oxide emissions from power
+plant operations.
+
+Other Pollutants Commonly Monitored
+A number of other gaseous pollutants are also commonly monitored either through regulatory or plant
+eﬃciency requirements. Compounds can include:
+     • Arsenic
+     • Chlorine
+     • Hydrogen chloride
+     • Mercury
+      • Selenium
+Mercury has been a particularly regulated eﬄuent for a number of years. Both Canada and the US federally
+regulate emissions of mercury due to its potential for permanent neurological damage at low levels. Particu-
+lar controls for the eﬄuent include:
+     • Coal washing to remove sulphur and ash before combustion can reduce mercury levels by up to
+       60%
+     • Electrostatic precipitators capture particulates and have been shown to reduce mercury by up to
+       25%
+     • Fabric filters, have historically been used and reduce particulate mercury levels by over 50%
+     • New technologies utilizing custom absorbents may see removal levels up to 90%
+
+
+
+
+                                          Fourth Class • Part A2
+                                                              Unit 9 • Chapter 41 • Gaseous & Noise Pollutants
+20
+
+
+
+       O BJECTIVE 2
+         Describe how noise pollution is measured and controlled.
+
+
+
+
+     NOISE POLLUTION
+     The eﬀects of industrial noise on workers and the surrounding community have been the subject of much
+     research over the past twenty years. This research has shown that excessive noise can cause irreversible
+     hearing loss, and some studies even suggest that noise may also be the cause of other health problems.
+     Research is continuing in this area.
+     The eﬀects of noise on the communities near the source are mostly sleep interference and annoyance,
+     depending on the frequency, intensity and duration of the sound. For example, high frequency tones are per-
+     ceived as louder than lower frequency tones at the same volume. Intermittent or impulse noises are often
+     more annoying than a constant noise.
+     Public awareness is increasing and the requirements for noise limitation by commercial operations have also
+     become greater.
+     Power plants can be very noisy. In the past, some hearing loss suﬀered by plant workers was mostly taken for
+     granted. Now employers can be liable for compensation for hearing loss and occupational health regulations
+     on noise have become more specific and demanding.
+
+     Sound Waves
+     Sound travels as waves through the air in the same way that waves travel through water. The waves are
+     formed by vibrating bodies or air turbulence which causes a variation in air pressure. This variation is passed
+     via the air molecules through the air and represents an energy transfer or flow through the medium (air).
+     Because it is a form of energy, sound can be expressed as having specific power and intensity levels.
+     Sound waves have varying frequencies and wavelengths; they can be reflected, deflected and absorbed.
+     Absorption of sound occurs when a sound wave strikes a nonrigid barrier. The energy of the wave moves the
+     fibres on the barrier’s surface. Internal friction in the barrier opposes this movement and the energy of the
+     air is converted to heat energy within the barrier.
+     Reflection and deflection of waves occur when the sound strikes a rigid barrier. Very little of the energy of the
+     wave is absorbed by the barrier; only the direction of the wave is changed.
+
+     Sound Measurement
+     Variations in sound are caused by the diﬀerent pressures and frequencies of the sound waves. A human ear is
+     usually capable of hearing sounds which represent pressures from 2 x 10-5 Pa to 200 Pa. Because of this large
+     range, the concept of a decibel was created to compress this range of sound levels into a more meaningful
+     scale.
+     A decibel (dB), in mathematical terms, is:
+     Decibel = 10 log(A/Ao)
+     Where A is the measured quantity and Ao is a fixed reference quantity. A decibel can represent a sound power
+     level, a sound intensity level or a sound pressure level. For example, the sound power level, (Lw) can be
+     expressed as:
+             Lw = 10 log(W/Wo)
+
+
+     Where W is the sound power, in watts (W), of the measured sound and Wo is a reference sound power,
+     generally 10 -12 W.
+     Table 1 gives sound pressure levels (SPL) in decibels for some common noises and their corresponding sound
+     pressure.
+     The most important thing to realize from these definitions is that because decibels represent a logarithmic
+     scale, sound levels given in decibels do not add directly together.
+
+                                                  Fourth Class • Part A2
+Unit 9 • Chapter 41 • Gaseous & Noise Pollutants                                                                21
+
+
+Table 1                        Sound Pressures and Sound Pressure Levels
+        Sound                           SPL                          Source           Distance
+     Pressure (Pa)              (dB ref 0.00002 Pa)           (long time average)        (m)
+            200                        140                 threshold of pain
+                                       130                 pneumatic clipper              2
+             20                        120                 threshold of discomfort
+                                       110                 automobile horn                6
+             2                         100                 New York subway train        inside
+                                        90                 motor bus                    inside
+            0.2                         60                 typical business office      inside
+                                        50                 quiet residence              inside
+           0.002                        40                 library                      inside
+                                        30
+          0.0002                        20                 whisper                       1.5
+                                        10
+         0.00002                        0                  threshold of hearing
+
+Example 1:
+A man stands at a point and hears noise from two distinct sources, S1 and S2. The level of sound power from
+each source Ls, equals 80 decibels. This does not mean that the total level of sound power, LT, received by
+the man is 160 decibels. In fact the sound power level at his point is 83 decibels, which can be shown by the
+following calculations:
+Let the reference level, Wo equal 10-12 watts (W).
+              Ls = 10 log (Ws/Wo)
+Then:     80 dB = 10 log (Ws/10-12)
+                 8 = log (Ws/10-12)
+        log -1(8) = Ws/10-12
+            108 = Ws/10-12
+Solving for Ws:
+             Ws = 108 x 10-12
+                  = 10-4 W (watts)
+Because there are two sources, Ws, the level of the power intensity at the point is 2Ws then:
+              Ls = 10 log (2 x 10-4/10-12)
+                  = 10 log (2 x 108)
+                  = 10 x 8.3
+                  = 83 dB
+From this calculation, it is easily seen that doubling the sound intensity at point A is represented as only
+a shift of 3 decibels. Therefore, it is important to remember that decibel levels from multiple sources
+cannot be simply added together. Decibels from two or more sources require a conversion of each level
+back to its antilogarithm before addition can occur.
+
+Sources of Noise
+There are numerous sources of noise in a plant. These sources include:
+     • machinery
+     • furnaces
+     • air movement (fans and compressors)
+     • structural vibrations transferred from moving parts
+
+                                               Fourth Class • Part A2
+                                                           Unit 9 • Chapter 41 • Gaseous & Noise Pollutants
+22
+
+     Figure 4 shows some common sources of noise, their levels and their eﬀects on people.
+     Furnaces, fans, reciprocating compressors and coal pulverizers generally produce low frequency noise while
+     gas or steam passing through vents and valves produce high frequency noise.
+
+     Figure 4           Noise Pollution Graph
+
+
+
+
+     Exposure Limits
+     Noise levels in industrial environments are both variable and continuous and so criteria have been estab-
+     lished to determine exposure limits based on both SPL over a specific time as well as maximum time at a set
+     SPL.
+     Table 2 provides maximum exposure limits over an eight hour continuous timeframe for various jurisdictions
+     in Canada.
+     Table 2               2007 Canadian Exposure Limits over 8 hours
+
+                                                  Maximum Permitted Exposure Level
+                   Jurisdiction
+                                                     for 8 hours continuous (dB)
+     Canada (Federal)                                             87
+     British Columbia, Alberta, Saskatchewan,
+     Manitoba, Ontario, New Brunswick,
+     Nova Scotia, Prince Edward Island,                           85
+     Newfoundland, Northwest Territories,
+     Nunavut, Yukon Territories
+     Québec                                                       90
+
+
+
+                                                Fourth Class • Part A2
+Unit 9 • Chapter 41 • Gaseous & Noise Pollutants                                                                 23
+
+
+These maximum exposure levels, often called criterion and abbreviated Lc are used as the basis to determine
+maximum daily exposure limits in varying industrial environments. For example, a criterion level of 85 dB
+such as is seen in Saskatchewan allows only a two hour exposure to 91 dB each day. Table 3 provides diﬀerent
+maximum durations for the two typical criterion levels seen in Canada as jurisdictions (non-federal).
+
+Table 3       Noise Exposure Limits with Different Criterion
+      Noise exposure limits when Lc equals 85 dB               Noise exposure limits when Lc equals 90 dB
+ Allowable Level decibel       Maximum permitted          Allowable Level decibel      Maximum permitted
+  (3 dB Exchange Rate)        daily duration (hours)       (5 dB Exchange Rate)       daily duration (hours)
+            85                           8                           90                         8
+            88                           4                           95                         4
+            91                           2                          100                         2
+            94                           1                          105                         1
+            97                          0.5                         110                         0.5
+           100                         0.25                         115                        0.25
+(Canadian Center for Occupational Health and Safety -
+http://www.ccohs.ca/oshanswers/phys_agents/exposure_can.html#anchor2)
+
+
+Noise Control
+Eﬀorts to control noise are generally aimed at lowering the sound intensity at a given location. The minimum
+noticeable noise reduction is approximately ten percent on the decibel scale which means a reduction in
+noise of 5 to 10 fold is necessary to be worthwhile and noticeable.
+There are three ways to reduce noise at a given location:
+    1. reduce the sound at the source.
+    2. modify the sound wave path to the location.
+    3. protect hearing with a barrier device, such as: ear plugs or ear muﬀ-type protections (most eﬀective
+       and preferred method).
+Noises are often controlled by a combination of these methods.
+Reducing the sound at the source can be achieved by installing vibration isolation mounts and damping
+equipment for machinery as well as by reducing speed of operation and blade tip velocities in fans. To be cost
+eﬀective, most of these modifications must be considered and included at the design phase.
+After the design stage, modification of the sound path to the receiver is often used. Enclosures are a form of
+sound path modification. They are designed using special materials which reflect sound back to the source,
+and in some cases absorb it as well.
+All materials have some sound absorbing properties. The energy of a sound wave striking a material surface
+is either reflected, absorbed or transmitted. The relative amounts will depend on the sound absorbing qual-
+ity of the material. Soundproof materials absorb sound waves by trapping them in the material; as a result,
+only very small sound waves are reflected back or transmitted through the materials. The best materials for
+sound absorption are generally porous and are relatively easy to be found. Lead, loose sand, brick and almost
+all heat insulators (fiberglass, mineral wool, polyurethane and cork) are good sound absorbers.
+
+
+
+
+                                             Fourth Class • Part A2
+                                                            Unit 9 • Chapter 41 • Gaseous & Noise Pollutants
+24
+
+     Figure 5 illustrates how sound wave paths are changed by a mainly reflective barrier and an absorbent
+     barrier.
+
+     Figure 5          Sound Reflectors and Absorbers
+
+
+
+
+     Figure 6 shows two types of noise enclosures that absorb and reflect sound: muﬄers and lined ducts. Inlet
+     silencers on forced draft fans are also a form of enclosure.
+
+     Figure 6          Sound Path Modifiers
+
+
+
+
+     Sometimes, it is necessary to enclose an entire piece of equipment. If such an enclosure is necessary, it must
+     be completely free of leaks. A hole as small as 1/1000 of the total wall area of the enclosure would leak
+     enough sound to make the enclosure non-eﬀective.
+     For high frequency noises, the best results are obtained using a double structure with a sound absorbing
+     material between the two structures.
+     Another more obvious form of sound path modification is creating a buﬀer zone around the source. By
+     doubling the receiver’s distance from the source, the sound pressure can be halved.
+     In many situations in a plant, it is very diﬃcult to use sound absorption or path modification techniques. If
+     they cannot be employed, personal protection, such as earplugs or muﬀs, must be used to reduce noise to
+     the receiver and prevent damage to hearing.
+
+
+
+
+                                               Fourth Class • Part A2
+Unit 9 • Chapter 41 • Gaseous & Noise Pollutants                                                                  25
+
+
+
+  O BJECTIVE 3
+    Describe typical devices and systems for monitoring gaseous and noise pollutants.
+
+
+
+
+POLLUTION MONITORING
+In this chapter, pollutants from power plants and their adverse eﬀects are discussed. As the government and
+public demand stricter measures on pollution, the challenge of environmental control will continue to grow.
+Many pollutants cannot be totally eliminated; only their concentration can be controlled. In order to eﬀec-
+tively fight environmental pollution in any form, plant outputs must be continually monitored. This monitor-
+ing also serves as an indicator of how well the existing equipment is functioning.
+
+Gaseous Emission Monitoring
+For the power plant, the boiler stack is usually the main source of atmospheric pollution. Ventilation and
+exhaust stacks also contribute. Whatever the case, a clear picture of what is going out from the stacks is of
+vital importance for eﬀective pollution control.
+Continuous emission monitoring systems (CEMS) involve the installation of equipment which sample, ana-
+lyze and report data at predetermined times in a stack or duct. Regulatory agencies may require the inclusion
+of a CEMS to ensure compliance with emission standards. The following example is one which may be seen
+for a boiler stack.
+The sampling train, shown in Figure 7, may, through a selector switch, sample the flue gas in the stack
+alternatively with the ambient air at a remote location. The pump operates continuously to fill the storing
+box with the gas being tested and move the sample to be tested through the sampling train.
+The position in Figure 7 shows the flue gas being tested. Valves A and D are open while B and C are closed.
+When the storing box is full, valves A and D close. The sample is cooled by circulating cooling water. When
+the temperature is correct, valves B and C open and the sample is pumped through the series of analyzers:
+#1, #2, #3, #4, #5 and #6.
+Figure 7          Automatic Sampling and Analyzing Train
+
+
+
+
+Each analyzer contains a reagent or sensor designed to absorb or react with a distinct pollutant thereby al-
+lowing the amount of that gas present to be determined. Results from the analyzers (electric or pneumatic)
+are sent to recorders and indicators in the control room. Alarms may be installed and set to go oﬀ if a preset
+allowable limit of any gas is exceeded.
+The continuous monitoring of the plant emissions is vital. As well as ensuring that they are kept at an accept-
+able level, the results from the monitoring can be used to see how well existing equipment is functioning.
+Continual monitoring also provides records of plant emissions.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                             Unit 9 • Chapter 41 • Gaseous & Noise Pollutants
+26
+
+
+     Noise Monitoring
+     As discussed previously, sound levels are measured in decibels without distinguishing between frequencies.
+     Sound measurement instruments (sound meters) contain weighting networks which take into account fre-
+     quency and adjust the readout of the meter to correspond to how loud a person would perceive the sound
+     to be.
+     There are three weighting networks: A, B and C. When noise is expressed in decibels, there may be an extra
+     letter after the dB, such as dBA. This letter, A, B or C indicates which, if any, weighting network was used to
+     measure the noise.
+     Figure 8 shows a hand-held level meter which is rated as Type 1, 2, 3 or S in accordance with noise legislation.
+     Noise laws or regulations will specify which of these types of sound meters and which weighting network
+     must be used to investigate noise levels for conformance to the regulations.
+
+     Figure 8          Sound Level Meter
+
+
+
+
+        (Courtesy of B & K Precision Corp.)
+
+
+
+
+                                                Fourth Class • Part A2
+

@@ -1,0 +1,1518 @@
+Part A2                                  CHAPTER 6
+
+        Valves and Actuators
+
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Explain the factors that determine the suitability and applications of the major valve
+          styles; gate, globe, ball, plug, butterfly and needle.
+
+       2. Explain the factors that determine the selection of valve materials, and describe
+          examples of typical valve body and trim materials. How are common control valves
+          identified?
+
+       3. Describe the configurations and applications for gate valves, including gate designs
+          (solid, split, flexible, sliding), stem configurations (rising, non-rising, outside screw-
+          and-yoke, inside screw), and bonnet designs (flanged, screwed, welded).
+
+       4. Describe the designs and applications of globe valves, including conventional disc,
+          composition disc, plug-type disc, and angle valves. Describe high-pressure plug-type
+          control valves.
+
+       5. Describe the designs, application and operation of single-seated and double-seated
+          balance valves. Explain caged trim for balanced control valves.
+
+       6. Describe the designs and applications of typical plug valve designs, including tapered
+          and cylindrical plug, four-way, eccentric, and jacketed.
+
+       7. Describe the designs and configurations for mixing and diverter valves.
+
+       8. Describe the designs and operation of diaphragm valves.
+
+       9. Describe designs and operation of butterfly valves, including vertical, horizontal,
+          swing-through, lined, and high-performance.
+
+       10. Describe the design, application, and operation of gear, motor, air-diaphragm, and air-
+           piston actuators for valves.
+
+
+                                                                                    193
+                                                           Chapter 6 • Valves and Actuators   195
+
+
+
+
+ OBJECTIVE 1
+ Explain the factors that determine the suitability and applications of
+ the major valve styles, namely gate, globe, ball, plug, butterfly and
+ needle.
+
+
+
+FACTORS AFFECTING THE SUITABILITY AND
+APPLICATION OF VALVES
+
+
+With the broad range of valve designs available to industry today, success of any
+fluid-handling system depends greatly on proper valve application. Fluid
+properties, type of service and operating conditions are factors that must be
+considered carefully for each and every valve selection. Similarly, temperature
+and pressure can vary from one location to the next and the fluid itself may
+change in character. If these variables are not taken into account during selection,
+money saved initially in valve purchases, may be spent later doing repairs and
+valve replacement.
+
+Fluid Properties
+
+In valve selection an examination of the fluid to be handled is made to determine
+its properties and characteristics. It includes the corrosive tendencies of the fluid
+and whether it contains any solids. If the fluid starts as gas, will it liquefy or when
+it enters the line as a liquid, and will it later turn into a vapor? The piping
+engineer considers all components in the fluid separately to ensure proper valve
+selection for the system.
+
+Valve Size
+
+Valves are made in a full range of sizes to match the pipe and tubing in which
+they are placed. In installations where pipe size has been purposely selected
+larger, the valve size must also be equally designed. For example, a 75 mm valve
+would be selected for use in a 75 mm piping section. As a rule of thumb, a valve
+that is smaller than the pipe should never be used. That is, a 75 mm valve would
+not be put into a 100 mm pipeline. The effect would be to reduce fluid flow and
+increase friction. It would be possible, however, to use a larger valve size in a
+given piping size but ordinarily there is no reason for doing so.
+
+Valve sizes are selected in accordance with the capacity needed and permissible
+fluid-friction losses. Also, the type of fluid handled, turbulence, specific gravity,
+and viscosity must be considered. Cavitation or other physical damage that valves
+frequently suffer may be caused by poor valve sizing.
+      196       A2 •Third Class • SI Units
+
+
+
+                         Valve size and material of construction go hand in hand. The larger the valve size
+                         selected, the stronger the material that must be used. Brass valves for example,
+                         are common up to 50 mm size. In larger valves, iron or steel is employed. More
+                         extreme services (higher temperatures and pressures) demand steel valves forged
+                         up through the 50 mm size. Larger valves over 50 mm are normally cast.
+
+                         Valve Service
+
+                         The type of valve needed is dictated by the job at hand. Simple shutoff or
+                         isolation usually calls for a gate or similar on-off valve. When either manual or
+                         automatic modulating control is required, one of many globe designs may be the
+                         best choice. To prevent flow reversal, one of the types of check valve may be
+                         appropriate. A plug or ball type valve best handles fluids, which carry solids likely
+                         to jam under the seat of a gate valve. The various types of valves are explained
+                         later in this module.
+
+                         Fluid Friction Loss
+
+                          Fluid friction loss and pressure drop are inherent losses that are responsible for
+                         a major portion of the total energy loss in many fluid-handling systems.
+
+                         In the past, designers simply had to live with the high friction loss caused by
+                         globe valves employed in flow control. But recent development work has made
+                         great strides in reducing wide open losses through many globe valve and check
+                         valve types. Manufacturers are constantly developing new configurations to
+                         minimize these energy losses and reduce operating costs.
+
+                         Generally, fluid-friction losses vary with smoothness of flow path. This is shown
+                         in Fig. 1, which shows a standard globe valve and a low-loss globe valve design.
+                         In the standard valve, sharp corners and abrupt changes in cross section create
+                         turbulence and increase in fluid-friction losses.
+
+FIGURE 1
+Fluid Friction Losses
+
+
+
+
+                          In the special low-loss valve, there are carefully contoured internal water- ways
+                         to guide the flow through the valve, while gradually altering cross section and
+                         velocity. Minimum turbulence results in lower fluid-energy losses.
+                                                        Chapter 6 • Valves and Actuators        197
+
+
+Fig. 2 illustrates the pressure loss through the most common valve types. The
+globe valve has the most restriction to flow or pressure drop. The wide-open
+gate valve has the least pressure drop. The butterfly valve also has a very small
+pressure drop compared to the other control valves, and is the reason the
+butterfly control valve is becoming more and more popular. Some pressure drop
+is necessary for flow control, however. The aim of designers is to have enough
+pressure-drop for adequate flow control, with the least amount of pressure drop.
+
+                                                                                     FIGURE 2
+                                                                                     Head (Pressure) Loss
+                                                                                     of Common Valve
+                                                                                     Types
+
+
+
+
+Pressure and Temperature
+Pressure and temperature often vary widely within a given fluid-handling circuit,
+affecting valve selection. The American Standard Association and other
+associations have set standards for pressure-temperature relationships.
+Manufacturers rate their valves in accordance with the standards. Designers
+commonly refer to these standards for applications within the pressure-
+temperature class required.
+The pressure-temperature range of a valve is often different from that required in
+a piping system. There may be, for example, a fluid in a process line operating at
+4000 kPa and 260°C. The valves required may not be necessarily of the 4000 kPa
+class. Instead, if valves of carbon steel are selected and rated at 2000 kPa, a
+significant cost saving may be achieved. It is advisable therefore, to consult the
+ASA standards or manufacturer’s tables in every valve application, since they
+represent about 97 percent of all valves used in a typical plant.
+      198    A2 •Third Class • SI Units
+
+
+
+                      Gate Valves
+
+                      Three quarters of all valves employed in refineries, petrochemical, and gas
+                      processing plants are gate valves. Gate valves offer flow with little turbulence and
+                      very little pressure drop. They are adapted for services requiring isolation of
+                      equipment and are available in sizes from 10 mm to 2700 mm.
+
+                      The gate valve, as illustrated in Fig. 3, consists of a gate-like disc, actuated by a
+                      screwed stem and hand wheel, which moves up and down at right angles to the
+                      flow. In the closed position, the disc seats against two faces to shut off flow. To
+                      retain the fluid from leaking around the valve stem, a gland containing packing is
+                      used.
+
+FIGURE 3
+Gate Valve
+
+
+
+
+                      Globe Valves
+
+                      In a globe valve, as shown in Fig. 4, the flow of the fluid passing through it
+                      changes direction twice. The disc and the seat are parallel to the main flow path,
+                      and the disc is moved toward, or away from, the seat by means of a threaded
+                      stem.
+                                                         Chapter 6 • Valves and Actuators         199
+
+
+Globe valves have the largest pressure drop or head loss of the valve types as
+shown in Fig. 2. They are commonly found for throttling applications and for
+controlling fluid flow. Control valves are often of the globe type.
+
+                                                                                       FIGURE 4
+                                                                                       Globe Valve, Plug Type
+                                                                                       Disc
+
+
+
+
+Ball Valves
+
+The ball valve has a spherical plug with a passage bored through it, as illustrated
+in Fig. 5, which controls the fluid flow through the valve body. The basic type of
+ball valve requires a quarter turn from the fully open to the fully closed position.
+The valve can be operated by means of a lever, which also serves as an open or
+shut indicator, or by the use of an automatic or powered actuator.
+
+The spherical plug not only gives precise control of the flow through the valve,
+but also gives a tight shutoff when in the closed position. The valves are
+designed so that no internal lubrication is required and the torque required to
+rotate the ball is negligible. The ball and stem are often machined from one
+piece.
+      200    A2 •Third Class • SI Units
+
+
+
+FIGURE 5
+Ball Valve
+
+
+
+
+                      For larger sizes and high-pressure ratings, the ball is constructed with a double
+                      stem and is supported by bearings. This construction requires a seal for one end
+                      and a packing box for the opposite end.
+
+                      Ball valves are suitable for handling slurries and fluids with a high solid content,
+                      and for this reason have found wide applications in the paper industry, chemical
+                      plants, and sewage treatment plants. They are also used for quick closing
+                      isolation purposes. In instrumentation they are often used for instrument air
+                      block valves.
+
+                      Plug Valves
+
+                      Fig. 6 illustrates a typical plug valve. It consists of a cylindrical or tapered plug,
+                      which fits snugly in the valve housing. A nearly rectangular opening in the plug
+                      allows the fluid to pass through when the opening is in line with the axis of the
+                      valve housing. By turning the lever attached to the stem of the plug one quarter
+                      of a turn, the valve is completely closed. The tapered plug is secured in the valve
+                      housing by the valve cover. A stuffing box is recessed in this cover where the
+                      packing is held in place by a gland, thus preventing leakage along the stem.
+
+                      Plug valves, also called cock or petcock valves, have gained acceptance because
+                      of their simplicity, compactness and quick action. Although primarily an open-
+                      close valve, plug valves can be used for flow control or throttling. In recent
+                      years, plug valves are increasingly favored in clear-liquid systems, gas and air
+                      systems, and where space is a consideration. They are easy to operate, offer
+                      positive closure, and can be automatically controlled. Plug valves are often used
+                      as quick opening valves in gas supply lines, low-pressure steam and process lines.
+                                                        Chapter 6 • Valves and Actuators        201
+
+
+
+                                                                                     FIGURE 6
+                                                                                     Plug Valve
+
+
+
+
+Butterfly Valves
+
+A butterfly valve consists of the valve body, disc, shaft, and the necessary
+packing and bushings for shaft support. The body is frequently a solid ring type,
+which is mounted between pipe flanges. The disc is generally cast in one piece.
+Correct alignment of this valve is required to prevent binding of the swing-
+through disc. The thickness of the disc is determined by the pressure drop across
+the valve (throttling or closed position).
+
+Butterfly valves come in sizes from 25 to 3800 mm and are designed for
+pressures up to 13 800 kPa and temperatures up to 1100°C.
+
+The flat disc can be rotated through 90° from the wide open to the fully closed
+position. The valve shown in Fig. 7 is fitted with a lever for manual operation. A
+power actuator is required to position the disc for bigger sizes because large
+pressure differentials can exist across the disc. The valve shown in Fig. 8 has a
+motor operator, and can be manually or electrically operated.
+       202         A2 •Third Class • SI Units
+
+
+
+FIGURE 7
+Butterfly Valves
+(Courtesy of Dezurik
+Valves)
+
+
+
+
+                                                  Lug Body (a)            Wafer Body (b)
+
+
+FIGURE 8
+Power Operated
+Butterfly Valve
+(Courtesy of Rockwell
+Manufacturing)
+
+
+
+
+                            Butterfly valves are commonly used in thermal and hydroelectric power stations,
+                            oil and gas processing industries, oil and gas transmission, and in water and
+                            sewage plants. Their advantages are: relatively light weight, ease of operation,
+                            self-cleaning, and negligible pressure drop across the valve when it is fully open.
+                                                        Chapter 6 • Valves and Actuators        203
+
+
+
+Needle Valves
+
+Needle valves allow precise flow control. Its name is derived from the sharp
+pointed disc and matching seat. Fluid flow is controlled by the insertion depth of
+the point of the needle into the seat. The stem threads are fine so that
+considerable movement of the hand wheel is required to increase or decrease the
+opening through the seat. Usually, these valves have a reduced seat diameter in
+relation to the pipe size.
+
+An example of a needle valve is shown in Fig.9. Needle valves are commonly
+used for continuous blow-down or chemical feed control services, as these
+applications require precise flow control.
+
+                                                                                     FIGURE 9
+                                                                                     Needle Valve
+204   A2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 2
+               Explain the factors that determine the selection of valve materials,
+               and describe examples of typical valve materials, trim, and
+               identification for common valve services.
+
+
+
+               MATERIALS OF CONSTRUCTION
+
+
+               Noticeable improvements in valve materials have been implemented in response
+               to the demand to meet increasingly severe operating conditions. Every
+               manufacturer keeps pace with this progress to simplify the problem of material
+               selection and to prevent over design and waste of money.
+               The valve selection factors discussed are interrelated, but the importance of
+               proper material selection demands special attention, particularly when choosing
+               valves for an energy system. Economics plays an important role in the selection
+               of valve materials. The corrosion resistant materials like stainless steel, Monel,
+               and titanium, are higher in cost than less corrosion resistant materials such as
+               carbon steel. The extra cost must be balanced off against less maintenance and
+               increased valve lifespan. Keeping a plant running can also be a factor. Having to
+               shut down part or all of a process to repair a valve can be extremely expensive.
+               One day’s production may pay for many valves. Therefore reliability is also a
+               major concern.
+               Materials commonly employed for fluid-handling range from iron and bronze for
+               low temperature, low-pressure water service to sophisticated stainless steels for
+               extreme pressure-temperature steam conditions. In addition, many other metals
+               and nonmetals are used to handle corrosive fluids ranging from acetic acid to
+               seawater.
+               When selecting valve materials, the valve body is considered separately from the
+               trim (including seats). This allows the optimum combination of materials for the
+               valve. In control valves, particularly where liquid velocities increase at the point
+               of control, erosion can be the decisive factor in trim selection. Seats and plugs
+               take the beating here and, with solid-carrying liquids, the extra cost of extremely
+               hard materials usually pays. It is very common to have valves with carbon steel
+               bodies and stainless steel trim.
+               Cast-iron valve bodies in general can be used on water service up to
+               temperatures of about 250°C, brass valves up to about 300°C. At higher
+               temperatures steel is a commonly selection. As temperatures rise above 400°C,
+               steel alloys such as the carbon-molybdenum, chrome-molybdenum and chrome-
+               nickel-molybdenum are used. For corrosive services stainless steel is the most
+               popular.
+                                                          Chapter 6 • Valves and Actuators   205
+
+
+Generally, in gate valves, the parts most severely worn are the discs and seats.
+Where erosion due to velocity or solids is a problem, disc and seat materials are
+chosen for high surface hardness. Where service dictates seats of different
+materials from the valve body, replaceable seats and disc may cut the
+maintenance costs.
+
+The valve trim refers to the valve disc and seat. The trim is the heart of any valve,
+as this is where the flow control and the shutoff take place. Selection of proper
+materials for the trim is very important.
+
+For valve trim, brass is satisfactory up to about 300°C, but it is seldom used with
+steel valves except in marine service. Stainless steel is a common valve trim
+material. Other more exotic materials include Stellite, Hastelloy, Alloy 20, and
+Titanium.
+
+Manufacturers recommendations must be followed closely. Variables effecting
+material selection are: the process fluid and its temperature, and the pressure
+range that the system will operate in. If the process fluid is very corrosive, as in
+dilute sulfuric acid service a lining material may have to be selected separately
+from the valve material.
+
+
+IDENTIFICATION OF VALVES
+
+It is extremely important that the proper type of valve is used for a particular
+service. Serious accidents have occurred when a valve of the wrong material has
+been installed in a piping system. Therefore:
+
+All valves must be properly identified as to the material of construction and the
+service conditions for which they are designed.
+
+All valves not properly or clearly identified should be rejected.
+
+All markings shall be legible, the following basic information:
+       1. Manufacturer’s name or trademark.
+       2. Service designation, for example, pressure-temperature for which the
+           fitting is designated.
+       3. Material designation, for example, steel or cast iron, and ASTM
+           Number.
+      206      A2 •Third Class • SI Units
+
+
+
+
+                         OBJECTIVE 3
+                         Describe the configurations and applications for gate valves,
+                         including gate designs (solid, split, flexible, sliding), stem
+                         configurations (rising, non-rising, outside screw-and-yoke, inside
+                         screw), and bonnet designs (flanged, screwed, welded).
+
+
+
+                        GATE DESIGNS
+
+
+                        The parts of a typical rising-stem gate valve were shown in Fig. 4. The stem
+                        rises out of the valve as the valve is opened, and in this manner indicates the
+                        position of the gate. This type of valve has an inside screwed stem and the
+                        packing is subjected to wear because of the up and down movement and
+                        turning motion of the stem.
+
+FIGURE 10
+Gates for Gate Valves
+
+
+
+
+                        Fig. 10 shows three types of gate valve closing elements or gates. The solid
+                        wedge design, on the left, was the first invented. It is the simplest and most
+                        common type. The other two types have the gate split vertically in the middle.
+                        This permits the wedged gate to adapt itself to small amounts of distortion
+                        caused strain in the piping or seat wear.
+                        The flexible wedge, in the center, is cut out between the two seats. The faces of
+                        the wedge that are pressed against the two walls of the valve body seal the
+                        passageway. This flexibility is an advantage when the valve has to be closed while
+                        it is being subjected to extremely high temperatures. The body of the valve
+                        expands because of the heat. The gate then has less space, but it must be firmly
+                        seated if it is to stop the flow. Because the gate has some “give”, excess stress on
+                        the valve spindle is not required to close the gate.
+                                                          Chapter 6 • Valves and Actuators        207
+
+
+The valve in Fig. 11 has a V-shaped insert. This type of valve would be used as a
+control valve. The V-shaped opening has a different flow characteristic, usually
+more linear, than a standard round shaped opening. The insert is designed to
+achieve the desired flow characteristics.
+
+
+                                                                                        FIGURE 11
+                                                                                        Sliding Gate Valve with
+                                                                                        V-Insert
+
+
+
+
+ © Chilton Book Company, Bela G. Liptak. This material has been copied under
+licence from CANCOPY. Resale or further copying of this material is strictly
+prohibited.
+
+
+                                                                                        FIGURE 12
+                                                                                        High Pressure Parallel
+                                                                                        Sliding Gate
+                                                                                        (Courtesy of Hopkinsons
+                                                                                        Valves and Controls)
+
+
+
+
+Fig. 12 shows a parallel sliding gate design. In this design the gate is not a wedge.
+The sides of the gate are parallel, and slide in and out to open or close the flow.
+This is a simple valve suited for on – off operation and gives a tight shut off. In
+lower pressure models the gate can be thin. It is then often referred to as a knife
+gate valve. Fig. 13 shows a knife gate type of valve.
+       208       A2 •Third Class • SI Units
+
+
+
+FIGURE 13
+Gate valve with Sliding
+Gate (Knife Gate)
+(Courtesy of Dezurik
+Valves)
+
+
+
+
+                          STEM CONFIGURATIONS
+
+
+                          In the outside screw and yoke valve, shown in Fig. 14(a), the stem threads are
+                          outside of the valve, and therefore, are not subject to extreme temperature
+                          changes with resulting galling. This valve is well suited for steam and high
+                          temperature services and severe corrosive conditions. Most process gate valves
+                          are specified with an outside screw and yoke because of the flow stream
+                          conditions encountered.
+
+                          Fig. 14(b) shows a valve that the handwheel and stem rise as the handwheel is
+                          turned. It has inside or protected screw threads. This is an advantage as the
+                          treads stay lubricated and are not fouled by atmospheric conditions such as dust.
+                          This type of valve may be used where there is ample room for the handwheel to
+                          rise. There must be room for both the handwheel and the stem to rise fully
+                          without striking any objects such as piping or steelwork.
+
+                          In Fig. 14(c) rotation of the wheel operates the valve, but the stem does not
+                          come out of the housing. The treads are inside the valve and protected. This type
+                          of gate valve is used where there is low headroom or cramped space. No extra
+                          space is needed for the stem to rise to the open position.
+                                                     Chapter 6 • Valves and Actuators     209
+
+
+In Fig 14(d) the handwheel and stem turn together. The stem may be a rising or
+non-rising type. It has outside screw threads. They are open to atmospheric
+conditions, and must be lubricated periodically.
+
+Fig. 14(e) shows a quick opening setup, where a lever moves the valve stem up
+and down. This allows for quick opening of the valve. The lever must be long
+enough to supply the mechanical advantage to lift the valve. There must be
+enough room to move the lever. The linkage is external and must be kept
+lubricated. This type of valve stem configuration is not as common as the
+handwheel designs. It is found more in lower pressure systems, where quick
+opening is an advantage.
+
+
+                                                                                 FIGURE 14
+                                                                                 Gate Valve Stem
+                                                                                 Design
+      210     A2 •Third Class • SI Units
+
+
+
+
+                       VALVE BONNET DESIGNS
+
+
+                       Bonnet designs for gate valves are classified as to how they are attached to the
+                       valve. As shown in Fig. 15, bonnets can be welded (union), flanged or threaded.
+
+                       The welded type has the bonnet welded to the valve body. The welded type is
+                       leak-proof, but repairs are difficult. The bonnet weld has to be removed before
+                       the valve can be repaired. After the valve is repaired, the bonnet and valve are
+                       again welded together.
+
+                       The flanged type consists of two flanges bolted together with a gasket forming
+                       the seal. This type is good for repairs, but the flange is heavy and a possible
+                       source of leakage.
+
+                       The treaded type has the bonnet and valve body threaded. They are screwed
+                       together. The threaded variety needs room for the bonnet to be turned for
+                       removal. Usually the threaded type is for lower pressures (where the piping has
+                       threaded joints), the bolted for medium pressures, and the welded is for higher
+                       pressures.
+
+
+FIGURE 15
+Gate Valve Bonnet
+Designs
+                                                         Chapter 6 • Valves and Actuators   211
+
+
+
+
+OBJECTIVE 4
+Describe the designs and applications of globe valves, including
+conventional disc, composition disc, plug-type disc, and angle
+valves. Describe high-pressure plug-type control valves.
+
+
+
+GLOBE VALVES
+
+
+Globe valves are used for throttling and controlling fluid flow. With the
+exception of the composition disc valve, this is a superior design for conditions
+requiring frequent operation and modulation of flow.
+
+The globe valve, compared to the gate valve, has a shorter stem travel, has
+relatively little wear and is easier to repair. Globe valve design necessitates two
+changes in the direction of flow and this causes resistance in liquid lines and
+pressure drop. Globe valves are installed so that the flow is up through the seat
+ring and against the bottom of the disc. This prevents accumulation of dirt and
+debris above the disc, which causes operating difficulties. Globe valves are best
+suited to clean service. The piping should be cleaned out after maintenance, to
+prevent solids from damaging the valves internals.
+
+Bronze is used extensively in the construction of small size globe valves for low
+and high pressure service. Also, iron body valves are made of two types of cast
+iron for light and medium metal thickness. Steel valves, both cast and forged, are
+available in a variety of compositions. For more severe service conditions, several
+types of stainless steels such as Monel, nickel, titanium, and other alloys can be
+used.
+
+Globe valves are selected based on the type of fluid and the degree of control
+required. Globe valves are made in three basic disc types:
+        a. Conventional Disc
+        b. Composition Disc
+        c. Plug Type Disc
+
+Conventional Disc
+
+The conventional type disc is the earliest type of disc and seat construction and is
+made of a ball shaped metal disc, which fits against a flat-surfaced seat in the
+body.
+      212     A2 •Third Class • SI Units
+
+
+
+                       This type of globe valve is fairly cheap and popular in low-pressure service where
+                       severe throttling is not required. Such a valve preferably should be used wide
+                       open or fully closed with little modulation of flow since the short tapered disc is
+                       subject to severe erosion and wire drawing. The seat and disc surfaces are easily
+                       reground if they are not badly damaged.
+
+                       Composition Disc
+
+                       The composition disc valve, Fig. 16, is an improvement over the ball type disc
+                       for many services, but still is not suitable for throttling purposes. Various types
+                       of composition discs are available making this type adaptable to many different
+                       services.
+
+
+FIGURE 16
+Globe Valve,
+Composition Disc
+
+
+
+
+                       The flat disc is fabricated from various materials such as synthetics and asbestos
+                       suitable for cold or hot water, steam, air, and petroleum products. This valve is
+                       easily and quickly repairable and requires less power to seat tightly. Small
+                       particles or foreign matter are not likely to cause any damage as they will likely
+                       imbed themselves in the relatively soft disc.
+
+                       Plug Disc
+
+                       The plug type globe valve, Fig. 17, is the best of the three types for throttling and
+                       hard service. The disc is a long tapered metal plug seating into a cone that
+                       produces a wide seating surface. This surface is not easily affected by foreign
+                       matter or by wire drawing and gives full flow when the valve is wide open. The
+                       construction of this valve permits easy and quick replacement of seat and disc if
+                       required.
+                                                        Chapter 6 • Valves and Actuators       213
+
+
+
+                                                                                     FIGURE 17
+                                                                                     Globe Valve, Plug Type
+                                                                                     Disc
+
+
+
+
+Angle-Style Valves
+
+Angle valves are nearly always single-ported. Single-ported means they have only
+one port and one plug. They are commonly used in boiler feedwater and in
+heater drain service. In piping layouts where space is limited, the valve can also
+serve as an elbow, as the inlet and outlet flanges are at right angles.
+
+                                                                                     FIGURE 18
+                                                                                     Flanged Angle-Style
+                                                                                     Valve
+                                                                                     (Courtesy of Flowserve –
+                                                                                     Flow Control Division)
+       214       A2 •Third Class • SI Units
+
+
+
+                          The valve shown in Fig. 18 is a control valve moved by a pneumatic actuator and
+                          has cage-style construction. Cages are cylindrical guides, with machined flow
+                          ports, that surround the disc of some globe valves. They are used to maintain
+                          uniform flow distribution around the disc, and to prevent any side movement of
+                          the disc. This valve has flanged inlet and outlet connections. The bonnet is
+                          bolted to the valve body.
+
+
+                          HIGH PRESSURE PLUG TYPE CONTROL VALVES
+
+
+                          High-pressure single-ported globe bodies, or plug type, as shown in Fig. 19, are
+                          often used in production of oil and gas. This valve has a screw bonnet
+                          connection. The inlet and outlet piping connections are also screwed. It has a
+                          long tapered plug, designed for throttling service. The stem is connected to a
+                          pneumatic actuator. Variations used include cage style trim, and bolted
+                          body/bonnet connection. Flanged and welded versions are also common.
+
+FIGURE 19
+High Pressure Globe-
+Style Valve
+(Courtesy of Fisher
+Controls)
+                                                          Chapter 6 • Valves and Actuators        215
+
+
+
+
+ OBJECTIVE 5
+Describe the designs, application and operation of single-seated
+and double-seated balance valves. Explain caged trim for balanced
+control valves.
+
+
+
+
+BALANCE VALVES
+
+
+Balance valves have nearly the same pressure on the top and bottom of the valve
+plug. This greatly reduces the mechanical effort required to move the valve or to
+hold it in a steady position. Balanced control valves are used extensively and are
+designed as single seated, or double seated.
+
+Single Seated Balance Valves
+
+The single seated balance valve, Fig. 20, has a valve plug that moves inside a
+removable cage, which holds down a seating ring. When closed, the valve plug
+will rest on the seating ring and will totally cover the ports in the cage. As the
+valve plug rises, a greater port area is allowed for passage of fluid or gas, yet the
+pressure is equal above and below the valve plug. The plug has passages or
+balance ports, which allow inlet pressure to pass to the top of the plug. As the
+bottom and top of plug are under the same pressure, little effort is required to
+move the plug and stem.
+
+
+                                                                                        FIGURE 20
+                                                                                        Single Seated Balance
+                                                                                        Valve
+                                                                                        (Courtesy of Flowserve –
+                                                                                        Flow Control Division)
+      216     A2 •Third Class • SI Units
+
+
+
+                       This type of single seated valve will provide about 37% more capacity or flow,
+                       than the standard single seated globe valve of equivalent pipe size. Also, the cage
+                       provides more guiding area for the valve plug than on other valves so that better
+                       valve closure is assured. Changing the shape of the cage ports creates different
+                       flow characteristics. Valve maintenance time is reduced as the valve plugs, cage,
+                       and valve seat can be removed for inspection by removing the bolts holding the
+                       valve bonnet. On liquid and gas applications where a very tight shut-off or
+                       bubble-tight shutoff and low friction are necessary, a seal is installed between the
+                       plug and the cage. Passages in the plug still give balanced operation.
+
+                       Double Seated Balance Valves
+
+                       The double seated balance valve, as shown in Fig. 21, can pass up to twice as
+                       much fluid as a single port valve. It generally divides the flow in half through two
+                       control ports. While the fluid velocity of the top half tends to open the upper
+                       port, (force upward) the bottom half fluid velocity is closing the lower port
+                       (force downward). This split of flow and port arrangement approaches a fluid
+                       balance between the top and bottom forces for any valve position.
+
+FIGURE 21
+Double Seated Valve
+
+
+
+
+                       Port size or area can be varied for finer balance. Size of port, between top and
+                       bottom, may also be varied to provide for the same loading on the stem. In fact,
+                       the valve is not exactly balanced, as one plug is smaller. The difference in sizes of
+                       the two plugs enables removal of the valve plug during maintenance, as the
+                       smaller plug will pass through the larger valve seat opening.
+                                                         Chapter 6 • Valves and Actuators         217
+
+
+Tight shut off is difficult to achieve with a double ported valve. When the
+temperature of the fluid increases, the stem expands so both plugs do not seat
+simultaneously, thus causing some leakage through the valve. In order to
+completely isolate line flow, hand operated isolating valves are placed before and
+after the control valve.
+
+A double seated valve will always require less power to operate than a single
+seated unbalanced valve of the same size even though it usually has the larger
+port area. Double-seated valves are more expensive to manufacture, than single
+seated valves.
+
+Balanced Plug, Cage-Style Valve Bodies
+
+A valve body with cage-style trim, balanced plug and soft seat, is shown in Fig.
+22. It is single-ported as only one seat ring is used. This type of valve has the
+advantages of a balanced valve plug similar to a double-ported valve. Cage-style
+trim is used to provide valve plug guiding, seat ring retention, and flow
+characterization. In addition, a sliding piston ring-type seal, placed between the
+upper portion of the valve plug and the wall of the cage cylinder, virtually
+eliminates leakage of the upstream high-pressure fluid into the lower pressure
+downstream system.
+
+                                                                                       FIGURE 22
+
+                                                                                       Valve with Cage-Style
+                                                                                       Trim, Balanced Plug,
+                                                                                       and Soft Seat
+                                                                                       (Courtesy of Fisher
+                                                                                       Controls)
+
+
+
+
+In a balance plug design, downstream pressure acts on both the top and bottom
+of the valve plug, thereby equalizing most of the forces. Referring to Fig. 22, the
+inlet pressure is transferred to the top of the valve plug by a balancing port (thus
+the name balanced plug). Therefore the pressure at the top and the bottom of
+the plug is the same.
+      218       A2 •Third Class • SI Units
+
+
+
+                         The reduction of unbalanced forces permits operation of the valve with smaller
+                         actuators than those necessary for conventional single-ported bodies. Fig. 23
+                         shows valve parts. The plug fits inside the cage, as a piston fits inside a cylinder.
+
+                         The type of trim affects flow characteristics and noise reduction. For most
+                         available trim designs, the standard direction of flow is in through the cage
+                         openings and down through the seat ring. These valves are common in various
+                         material combinations, and are available in sizes up to 400 mm.
+
+
+FIGURE 23
+Cage Style Valve Parts
+(Courtesy of Emerson
+Process Management)
+                                                         Chapter 6 • Valves and Actuators       219
+
+
+
+
+OBJECTIVE 6
+Describe the designs and applications of typical plug valve designs,
+including tapered and cylindrical plug, four-way, eccentric, and
+jacketed.
+
+
+
+
+PLUG VALVES
+
+
+Plug Valves consist of a tapered or straight vertical cylinder inserted into a valve
+body. The cylinder contains a horizontal opening. Rotating the cylinder opens
+and closes the opening, controlling the flow. The plug valve is a quarter turn type
+of valve. Turning the cylinder one-quarter turn changes the valve from fully open
+to fully closed.
+
+Most plug valves have a tapered plug. The cross-sectional drawing in Fig. 24
+shows a tapered plug valve with a bolted packing gland. Tapered plugs have a
+tendency to jam in the tapered seat and cause bad scoring if forced to turn. To
+eliminate this problem most plug valves are lubricated. The lubricant is supplied
+through the center of the stem and is distributed through channels to the seating
+surfaces. In many valves, the lubricant is also forced beneath the plug so it lifts
+slightly, permitting easy operation. There are also lubricant sealing grooves that
+run vertically on the plug to aid in sealing.
+
+                                                                                       FIGURE 24
+                                                                                       Plug Valve
+       220      A2 •Third Class • SI Units
+
+
+
+                         Fig. 25 shows several designs of plug valves. The ends are constructed as
+                         screwed or flanged type, and the glands can be either screwed or bolted. The
+                         screwed gland type has a packing gland and a nut, which is turned to adjust the
+                         tightness of the packing. The bolted gland type has a packing gland and a
+                         follower. Tightening or loosening the bolts, which fasten it to the valve body,
+                         adjusts the follower.
+                         The plug turns with the help of a wrench or is gear operated. If the packing is
+                         very loose, there will be leakage around the shaft. If the packing gland is over
+                         tightened, the valve becomes hard to turn.
+
+FIGURE 25
+Plug Valves
+(Courtesy of Process
+Systems, Inc.)
+
+
+
+
+                         The valves in Fig. 24 & 25 have fittings for a grease gun to pump lubricant into.
+                         Non- lubricated plug valves are equipped with a flexible, smooth liner that
+                         eliminates the need for lubrication.
+                         Fig. 26 illustrates three common plug sizes for plug valves. They are 100 percent
+                         or full port, 70 percent port and 40 percent port. The dotted line indicates the
+                         pipe opening and the unbroken lines indicated the valve port opening. The
+                         percentage opening is plug opening area compared to the pipe size on a
+                         percentage basis. The larger the port size is the larger the physical size of the
+                         valve. Normally a 70 percent port opening is supplied. If zero pressure-drop is
+                         desirable a full port plug is specified.
+                                                       Chapter 6 • Valves and Actuators       221
+
+
+
+                                                                                    FIGURE 26
+                                                                                    Plug Valve Port
+                                                                                    Designs
+                                                                                    (McGraw-Hill)
+
+
+
+
+Multiport Valves
+
+Plug valves may have one, two, three, or four ports. The various port designs of
+multiport plug valves are shown in Fig. 27. The three way valves on the top row
+have plugs with L-shaped ports. The diagram illustrates the three possible
+positions of the valve plug.
+
+T-ported plug valves have ports in the plug in the shape of a T. The center row
+in Fig. 27 illustrates the flow possibilities with the plug in various positions.
+These types of valves need clear markings to show the operator what position
+the valve plug is in.
+
+Fig. 27, on the bottom line, shows the operation of four-way plug valves. The
+plug has two separate L-ports. Fig. 29 illustrates the external appearance of a
+four-way wrench operated plug valve.
+       222      A2 •Third Class • SI Units
+
+
+
+                           A three-way plug valve is shown in Fig. 28. There are three flanges to attach to
+                           the external piping. It has a manual handwheel and a gear operator to turn the
+                           valve.
+
+FIGURE 27
+Three-Way and Four-
+Way Valve Positions
+(Courtesy of Serck Audco
+Valves)
+
+
+
+
+FIGURE 28
+Three-Way Plug Valve
+Worm and Gear
+Operated
+                                                          Chapter 6 • Valves and Actuators         223
+
+
+
+                                                                                         FIGURE 29
+                                                                                         Four-Way Plug Valve
+                                                                                         Wrench Operated
+
+
+
+
+Eccentric Plug Valves
+The eccentric plug valve, as shown in Fig. 30, is specially designed for severe
+rotary applications. It features tight shutoff with globe style seating, and excellent
+resistance to abrasive wear. Eccentric plug valves feature rotary action. They
+exhibit excellent throttling capabilities. They are used in a wide range of control
+valve applications at temperatures up to 540°C.
+Eccentric plug valves come in sizes up to 200 mm, in pressure ratings to ANSI
+600. Both flanged and flangeless body styles can be ordered in a variety of
+materials, and are usually less costly than the conventional globe-style valves of
+equal capability.
+
+                                                                                         FIGURE 30
+                                                                                         Eccentric Plug Valves
+                                                                                         (Courtesy of Fisher
+                                                                                         Controls)
+
+
+
+
+Jacketed Valves
+Process conditions may require ball valves with full, partial, or bolt-on jackets.
+The jackets as shown in Fig. 31, are used to apply heat to the valve. The heating
+fluid is piped to the valve jacket at a controlled temperature. The process fluid
+therefore is prevented from freezing or forming solids in the plug valve.
+Common heating media are low-pressure steam or glycol. The bolt-on style of
+jacket is used for converting a valve with no jacket to a jacketed valve.
+       224       A2 •Third Class • SI Units
+
+
+
+FIGURE 31
+Jacketed Ball Valves
+(Courtesy of Dezurik
+Valves)
+                                                         Chapter 6 • Valves and Actuators       225
+
+
+
+
+ OBJECTIVE 7
+Describe the designs and configurations for mixing and diverter
+valves.
+
+
+
+
+MIXING VALVES
+
+
+The mixing valve, Fig. 32, is a three-way valve. This valve is designed with two
+inlets and one discharge for blending two fluids. Moving the valve stem varies
+the proportion of liquid or gas entering each of the inlets. There is a continuous
+flow from the outlet regardless of the valve plug position. When the plug is fully
+down, the bottom inlet is shut off. When the plug is fully raised, the side inlet
+flow is shut off. Any intermediate position proportions the two inlet flows to
+meet the operating needs.
+
+                                                                                       FIGURE 32
+                                                                                       Mixing Valve
+
+
+
+
+DIVERTING VALVES
+
+
+The diverting valve in Fig. 32 is a three-way valve, with one inlet and two outlets,
+which also can be used in mixing applications, as shown in Fig. 34 - mixing. In
+mixing service, less force is required to close the valve.
+      226         A2 •Third Class • SI Units
+
+
+
+                           In diverting service (Fig. 34 Diverting – 2) the valve may maintain a constant
+                           level of fluid in a vessel, but if the inlet flow is too high when the level is
+                           maximum, the excess input can be diverted to another vessel. In this application
+                           more force is required for the initial opening, and combined forces of the line
+                           fluid and diaphragm pressure may cause the valve to slam in either direction.
+
+                           Another style of diverter valve is shown in Fig. 33. Its plugs are arranged above
+                           and below the valve seats. Its operation is shown in Fig. 34 – diverting-1. The
+                           inlet pressure acts equally on both valve plugs, reducing the force needed to
+                           move the valve stem. An unbalanced force will be produced if one discharge line
+                           has a higher pressure than the other discharge line.
+
+FIGURE 33
+Diverting Valve
+
+
+
+
+FIGURE 34
+Schematic of Mixing                                                                  AB
+and Diverting Valve
+Operation
+                                                         Chapter 6 • Valves and Actuators   227
+
+
+
+
+OBJECTIVE 8
+Describe the designs and operation of diaphragm valves.
+
+
+
+
+DIAPHRAGM VALVES
+
+
+The diaphragm valve shown in Fig. 35 is an excellent valve for flow control
+service when handling corrosive and toxic fluids. This valve is used extensively in
+raw water treatment plants, in sulfuric acid applications, and generally in services
+where bubble-tight or drip-tight closure is mandatory.
+
+Diaphragm valves have three basic parts: the valve body, the valve bonnet
+assembly, and the flexible disc or diaphragm that is the closing element. The
+diaphragm serves as a partition that separates the valve working parts (bonnet)
+from the fluid passageway. It is also a dynamic seating element. The diaphragm is
+positioned in the valve body slightly above the opening the fluid passes through.
+Pressing the diaphragm tightly against the body closes the valve.
+
+The mechanism that moves the diaphragm is separated from the fluid and no
+packing material is required as in conventional valves. This is an advantage
+because packing deteriorates and requires periodic replacement. Another
+advantage is the bonnet assembly, can be removed for cleaning or lubricating
+without shutting off the fluid in the line. Valve operation can be achieved with a
+valve wheel, quick opening lever, or mechanical power systems.
+
+Diaphragms are made of any of materials resistant to the particular fluids being
+transported. Rubber base, neoprene, and polyethylene diaphragms are most
+common, but stainless steel is frequently used to eliminate breakage. Diaphragm
+valve sizes range from 10 to 400 mm and are made with screwed or flanged ends.
+Working pressure ranges up to 900 kPa in the small valves and to 350 kPa in the
+larger sizes. Maximum temperature of fluids handled must be below the
+temperature limit for the diaphragm material.
+     228      A2 •Third Class • SI Units
+
+
+
+FIGURE 35
+Diaphragm Valves
+
+
+
+
+                       The diaphragm valve in Fig. 36 has a pneumatic operator (air operated) popular
+                       in water treatment. It has a valve body and diaphragm made of corrosion
+                       resistant materials. Diaphragm valves may have the body made of one material
+                       and the diaphragm made of another. For example, the valve body may be carbon
+                       steel and the diaphragm made of rubber.
+Chapter 6 • Valves and Actuators     229
+
+
+
+                            FIGURE 36
+                            Diaphragm Valve with
+                            Pneumatic Actuator
+                            (Nordstrom Audco)
+230   A2 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 9
+                Describe designs and operation of butterfly valves, including
+                vertical, horizontal, swing-through, lined, and high-performance.
+
+
+
+
+               BUTTERFLY VALVES
+
+
+               The butterfly valve is often used as a final control element in air or large water
+               piping systems. It may be used in piping of 200 mm and larger as a shutoff or
+               control valve. Butterfly valves are often lined with a resilient material so the
+               rotating disc seats tight when closed. They provide a bubble tight seal with low
+               operating torque. They operate by the wing-like action of the disc and when
+               open, the disc is parallel to the flow.
+
+               Butterfly valves fit into the piping in two ways: the two-flange or double ported
+               type as in Fig. 37, and the wafer type, Fig. 38. The double-ported type has a
+               flanged body and the liner terminates within the body. The small port works
+               independently and can increase the control range considerably at low flows.
+
+               The wafer type does not have flanges. It is installed by sliding it between two
+               flanges in the piping. It has a sealing surface, which matches up with the sealing
+               surfaces of the piping flanges. The wafer valve often has a molded-in seat for
+               extra life and a better seal.
+
+               Butterfly valves are also classed as vertical or horizontal. This refers to their
+               mounting position in the piping. A vertical butterfly has its shaft in a vertical
+               orientation when installed and a horizontal butterfly has its shaft in a horizontal
+               position. Fig. 38 is an example of a vertical butterfly and Fig. 39 is an example of
+               a horizontal butterfly.
+                                                          Chapter 6 • Valves and Actuators         231
+
+
+
+                                                                                         FIGURE 37
+                                                                                         Two-Flange Butterfly
+                                                                                         Valve
+                                                                                         (Courtesy of Dezurik
+                                                                                         Valves)
+
+
+
+
+                                                                                         FIGURE 38
+                                                                                         Wafer Type Butterfly
+                                                                                         Valve, Gear Operated,
+                                                                                         Vertically Mounted
+
+
+
+
+Large size butterfly valves need a mechanical aid to operate. Manual gear
+reducers, electric motors or hydraulic cylinders are used. Mechanical actuators
+close the valve rapidly until it is almost completely shut. The last part of the valve
+disc’s travel is more gradual to slowly relieve the pressure in the system.
+       232       A2 •Third Class • SI Units
+
+
+
+                          Butterfly valves do not require supports other than those required for the
+                          pipeline itself. They can be used for flow in either direction and this feature is
+                          needed in plants that periodically reverse the fluid flow. Butterfly valves are
+                          designed to handle pressures from 350-900 kPa. They are excellent for throttling
+                          fluid flow, as well as for operation in a shut off capacity.
+
+                          Swing-Through Butterfly Valves
+
+                          Butterfly valves are divided into three subcategories: swing-through, lined, and
+                          high performance. The most basic is the swing-through design, shown in Fig. 39.
+                          Rather like a stovepipe or fireplace damper, but more sophisticated, this design
+                          has no seals. The disk swings close to, but clears the body’s inner wall; therefore,
+                          they are handicapped by lack of tight shutoff. Mounting is flangeless, lugged, or
+                          welded. Body pressure ratings go up to ANSI Class 2500 and they can be used in
+                          a wide range of temperatures.
+
+FIGURE 39
+Swing-Through
+Butterfly Valve
+Horizontally Mounted
+(Courtesy of Fisher
+Controls)
+
+
+
+
+                          Lined Butterfly Valves
+
+                          Lined butterfly valves feature an elastomer or fluoropolymer (TFE) lining that
+                          contacts the disk to provide tight shutoff, as shown in Fig. 40. Since this seal
+                          depends on interference between the disk and liner, these designs are more
+                          limited in pressure drop. Temperature ranges are also considerably restricted due
+                          to elastomeric materials. An advantage of the liner is that the process fluid never
+                          touches the metallic body. Therefore, this design is used with corrosive fluids.
+                                                        Chapter 6 • Valves and Actuators         233
+
+
+
+                                                                                      FIGURE 40
+                                                                                      Lined Butterfly Valve
+                                                                                      (Courtesy of Fisher
+                                                                                      Controls)
+
+
+
+
+High Performance Butterfly Valves
+
+High performance butterfly valves have heavy shafts and discs. They have full
+rating bodies, and sophisticated seals. This makes tight shutoff at high pressures
+possible. Referring to Fig. 41, the eccentric shaft mounting allows the disc to
+swing clear of the seal to minimize wear and torque. The offset discs employed
+allow uninterrupted sealing, and a seal ring that can be replaced without
+removing the disc. These valves provide a combination of performance features,
+and are lightweight, compared to globe valves used for the same pressure ratings.
+
+                                                                                      FIGURE 41
+                                                                                      Operation of High
+                                                                                      Performance Butterfly
+                                                                                      Valve
+                                                                                      (Courtesy of Dezurik
+                                                                                      Valves)
+
+
+High performance butterfly valves come in sizes from 50 to 1800 mm, with
+flangeless or lugged (flanged) connections, and carbon steel or stainless steel
+bodies. With their very tight shutoff, heavy-duty construction, and tight linkages,
+these valves are suitable for as many process applications as their sliding stem
+counterparts. Tight, metal-to-metal seals are possible with the eccentric disc
+design. They can be used for tight shutoff in applications that are too hot for
+elastomer-lined valves to handle. Fig. 42 illustrates a high performance butterfly
+valve.
+       234       A2 •Third Class • SI Units
+
+
+
+FIGURE 42
+High Performance
+Butterfly Valve
+(Courtesy of Fisher
+Controls)
+                                                           Chapter 6 • Valves and Actuators        235
+
+
+
+
+ OBJECTIVE 10
+Describe the design, application, and operation of gear, motor, air-
+diaphragm, and air-piston actuators for valves.
+
+
+
+
+GEAR OPERATORS
+
+The most common mechanical or manual actuator or operator is the handwheel,
+which includes many novel variations to operate the valve more easily. The
+simple handwheel may be attached directly to the operating nut or stem to
+position the valve.
+A common solution to the high torque required to operate larger valves is to
+equip the valve with a gear system, as shown in Fig. 43. Gears provide a
+mechanical advantage permitting one person to operate the valve, where two
+might otherwise be needed. However, the operating time to open or shut the
+valve is increased and friction losses will occur in the gear train.
+
+                                                                                          FIGURE 43
+                                                                                          Gear Operated Valves
+
+
+
+
+Electric Actuators
+
+Electric actuators receive an electric signal to position the valve to the desired
+setting. These devices may be solenoid or electric motor operated. The solenoid-
+operated valves are normally snap acting and are frequently used in many
+automatic control systems. A solenoid is a coil of wire in the shape of a
+doughnut. When a bar of iron is put inside an energized coil, it moves along the
+coil because of the magnetic field that is created. If the plunger (iron bar) is fitted
+with a spring, it returns to its starting point when the electrical current is turned
+off.
+      236     A2 •Third Class • SI Units
+
+
+
+                       In a direct-operating valve, Fig. 44, the solenoid plunger is used in place of a
+                       valve stem and hand-wheel. The plunger is connected directly to the disc of a
+                       globe valve. As the solenoid coil is energized or de-energized, the plunger rises or
+                       falls, opening or closing the valve.
+
+FIGURE 44
+Solenoid Operated
+Valve Internals
+
+
+
+
+                       The valve in Fig. 45 is lever-operated and the moving power for the lever is a
+                       solenoid. This valve is normally a closed valve. The solenoid is connected to a
+                       lever that moves the valve plug or closing element.
+
+FIGURE 45
+Solenoid Operated
+Valve
+                                                        Chapter 6 • Valves and Actuators        237
+
+
+Solenoid valves are employed in small size systems where on and off operation is
+required. They are inexpensive to manufacture and are as reliable as their source
+of power. A common type of solenoid valve used in fuel gas systems is the
+latching valve, often referred to as a Maxon valve as shown in Fig. 46. It is
+manually latched to supply fuel to the boiler, when the boiler is running. It trips
+to the closed position, when power to the electric circuit is interrupted, as in a
+trip situation (fuel to the boiler is shut off).
+
+                                                                                      FIGURE 45
+                                                                                      Solenoid Type
+                                                                                      Latching Valves
+                                                                                      (Courtesy of Maxon
+                                                                                      Valves)
+
+
+
+
+Larger motorized valves as seen in Figs. 47 and 48 are equipped with a high-
+speed electric motor and a system of reduction gears to position the valve. The
+gear train lowers the speed, thus increasing the torque to get tight closure. This
+type of operator is excellent for frequently operated valves and the motors used
+can be reversing or unidirectional types. Limit switches are provided to open the
+motor circuit at the end of valve travel or when the motor has developed a high
+torque (as when the valve is shut).
+                                                                                      FIGURE 47
+                                                                                      Power Operated
+                                                                                      Butterfly Valve
+                                                                                      (Courtesy of Rockwell
+                                                                                      Manufacturing)
+      238       A2 •Third Class • SI Units
+
+
+
+FIGURE 48
+Electric Driven Worm
+and Gear Operator
+(Courtesy of Emerson
+Process Management)
+
+
+
+
+                         Electrical valve operators are costly both in equipment and wiring costs, but their
+                         advantages are numerous.
+
+                                 1. They can be set up for operation from several different locations –
+                                    remotely operated.
+                                 2. Remote indicating devices can be installed to show the position of
+                                    the valve at any operating station.
+                                 3. Valve operating speeds (to close the valve) from two seconds for
+                                    some units, to four minutes can be reached.
+                                 4. Valves can be operated without personnel having to climb ladders or
+                                    enter dangerous locations.
+
+                         Air Diaphragm Actuators
+
+                         Pneumatic actuators are widely used in the petroleum and chemical industries
+                         because they are safe, simple and reliable. This type of valve operator translates
+                         an air signal into valve stem motion by applying pressure to a diaphragm. The air
+                         pressure provides large amounts of force to give positive action to the stem and
+                         overcome the spring action and packing friction. Although these actuators can be
+                         used for on-off operation, they are more effective for modulating service.
+
+                         There are two types of pneumatic actuators:
+
+                         1.      The diaphragm
+                         2.      The piston
+
+                         The diaphragm type consists of a spring, which opposes the air pressure applied
+                         against the diaphragm. Springless types of diaphragm actuators, in which
+                         controlled air pressure is applied to either side of the diaphragm, are also used.
+                                                        Chapter 6 • Valves and Actuators        239
+
+
+
+                                                                                      FIGURE 49
+                                                                                      Diaphragm Actuator
+                                                                                      (Courtesy of Dezurik
+                                                                                      Valves)
+
+
+
+
+Spring Loaded Diaphragm Actuators
+
+The spring-loaded diaphragm actuator, Fig. 49, has a diaphragm and a diaphragm
+plate connected to an actuator stem. The diaphragm is enclosed in a case into
+which the air pressure from a controller or positioner (control system) is applied.
+The spring force plus the unbalanced force on the valve plug oppose the air
+pressure on the diaphragm. The spring repositions the actuator stem and valve
+plug when the air pressure on the diaphragm decreases, until the force on the
+diaphragm, due to the air pressure, is equal to the force exerted by the spring and
+valve plug.
+
+The adjusting spring allows external setting or adjustment of the initial spring
+compression. The spring force is adjusted so that the valve starts to open or
+close at the desired minimum pressure. The diaphragm areas must be large
+enough so that sufficient force is created to overcome the spring force and also
+the force on the valve plug. The actuator shown in Fig. 50 is called direct acting
+or “air to close” operation. If system safety requires the opposite action, “air to
+open” or failed closed, a reversed actuator is used and referred to as reverse
+acting. The actuator in Fig. 49 is air to open.
+       240       A2 •Third Class • SI Units
+
+
+
+FIGURE 50
+Spring Loaded, Direct-
+Acting Diaphragm
+Actuator
+(Fisher Governor Co.)
+
+
+
+
+                                        1.    Diaphragm Case           6.    Spring Seat
+                                        2.    Diaphragm                7.    Spring Adjustor
+                                        3.    Diaphragm Plate          8.    Stem Connector
+                                        4.    Actuator Spring          9.    Yoke
+                                        5.    Actuator Stem            10.   Travel Indicator
+                                                                       11.   Travel Indicator Scale
+
+
+                          Air Loaded Diaphragm Actuators
+
+                          Air loaded diaphragm actuators as in Fig. 51, have no springs and are often used
+                          in applications requiring a valve positioner. Spring action is apt to be erratic and
+                          the force provided by the spring is constant at any degree of compression. In this
+                          design, two air signal pressures control the valve differentially. One side of the
+                          diaphragm is supplied with a constant air pressure, usually in the order of 20 to
+                          30 kPa, and air pressure (20 to 103 kPa) from the controller is applied to the
+                          opposite side. This actuator is referred to as a preloaded type and has a large air
+                          dome on top of the diaphragm replacing the spring.
+                                                    Chapter 6 • Valves and Actuators      241
+
+
+
+                                                                                FIGURE 51
+                                                                                Air Loaded Diaphragm
+                                                                                Actuator
+                                                                                (Fisher Governor Co)
+
+
+
+
+Air Piston Actuators
+
+Pneumatic or hydraulic piston actuators shown in Fig. 52 are used when the
+force required in moving a valve or a damper is higher than that which can be
+provided by a diaphragm actuator.
+
+                                                                                FIGURE 52
+                                                                                Pneumatic Piston
+                                                                                Actuators
+                                                                                (Fisher Governor Co.)
+242   A2 •Third Class • SI Units
+
+
+
+               No spring is required to absorb the force of the piston. Instead, the piston is
+               double acting. When fluid is admitted to one side of the piston, the fluid from
+               the other side is allowed to pass out of the cylinder.
+
+               Compared to diaphragm valves, higher air or hydraulic pressures can be applied
+               to piston actuators. The higher pressure means a smaller volume has to be
+               displaced to and from the piston, thus causing an increase in speed of response
+               to a control signal. Piston actuators can also provide a much greater stem
+               movement than a diaphragm actuator. The stem movement is the distance
+               between open and closed.
+
+               For on-off positioning, the cylinder can be loaded and unloaded by a simple
+               solenoid valve but when it is necessary to position the valve plug at any
+               intermediate position, a positioner is required as is shown in the actuator on the
+               left-hand side of Fig. 52.
+

@@ -1,0 +1,681 @@
+                                                                           4th Class • Part B2
+
+                                                           CHAPTER 69
+
+
+                                                           Steam Turbines
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the construction and operation of steam turbines.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the principle of operation and major components of a steam turbine.
+
+    2. Describe the lubrication and sealing of steam turbine shafts.
+
+    3. Describe the construction and operation of an overspeed trip.
+
+    4. Describe the general construction of a simple type of multistage steam turbine and an
+       overall boiler-turbine cycle.
+
+    5. Describe how the rotational speed of a steam turbine is governed.
+
+    6. List the steps that are followed in a typical steam turbine start-up and shut-down.
+
+
+
+
+                                                                                                 13
+                                                                         Unit 16 • Chapter 69 • Steam Turbines
+14
+
+
+     INTRODUCTION
+     The introduction of turbine designs by Rateau, Parsons, Curtis and De Laval laid the foundation for the devel-
+     opment of the modern steam turbine in the late eighteen hundreds. Since then steam turbines have gained
+     importance as prime movers to the point of almost completely replacing the steam engine.
+     Steam turbines have taken over primarily because of their greater thermal eﬃciency and compact size in
+     comparison to the steam engine. Because of the steam turbines’ rotary motion, it is easily coupled with an
+     electrical generator and now most of the world’s electricity is produced using steam turbines. The absence of
+     reciprocating motion means that a turbine does not require a large foundation, which simplifies construction
+     and reduces cost.
+     Maintenance costs and reliability are improved; lubrication in the steam turbine is simpler than in a recip-
+     rocating engine. Also, since the turbine requires no lubrication, other than for bearings it has the ability to
+     deliver oil-free condensate or exhaust steam, a valuable consideration when used in an industrial process, or
+     when the steam must be condensed and the water re-used.
+     Another advantage that a steam turbine has over a steam engine is that the bearings are located outside of
+     the high temperature steam zone. This means that the lubricant need not withstand high temperatures, al-
+     lowing high pressure and temperature steam to be used, thus increasing eﬃciency.
+     These are some of the advantages that allow many manufacturing industries to generate their own electrical
+     energy cheaply as a by-product of the production of process steam.
+     Steam turbines may be used as prime movers for large alternators in central stations or as reliable drives for
+     fans, pumps and other auxiliaries located in the power plant itself, as well as industry in general.
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 16 • Chapter 69 • Steam Turbines                                                                            15
+
+
+
+  O BJECTIVE 1
+    Describe the principle of operation and major components of a steam turbine.
+
+
+
+
+GENERAL DESCRIPTION
+The steam turbine operates through the action of a flow of steam directed by stationary nozzles or blades
+onto rings of rotating blades. There are basically two types of steam turbines, impulse and reaction, the dif-
+ference being in the manner in which the steam is expanded through the turbine stages.
+If the entire steam pressure drop takes place in the stationary nozzles, the turbine is known as an impulse
+turbine.
+If the steam pressure drops in passing through moving blades as well as the stationary nozzles or blades, the
+machine is called a reaction turbine.
+It can be seen that two of the more important elements of a steam turbine are the stationary steam passages
+and the rotor flow passages. These, together with other essential turbine parts, are described below.
+
+Stationary Passages
+The stationary passage of an impulse turbine consists of one or more stationary nozzles which allow steam,
+at high pressure, to expand and convert some of its thermal energy into kinetic energy so that the issuing
+flow of steam is at a lower pressure, but travelling at high speed.
+On impulse turbines, the nozzle is so positioned as to direct the flow of steam onto the rotor blades, impart-
+ing an impulse force to the rotating blade as the steam jet’s direction of flow is changed by the shape of the
+rotating blades.
+Reaction turbines use stationary nozzle shaped blades to direct steam into the rotating nozzle shaped blades
+of the rotor, where further expansion takes place, imparting a reaction force to the blades, causing them to
+rotate.
+
+
+
+
+                                          Fourth Class • Part B1
+                                                                       Unit 16 • Chapter 69 • Steam Turbines
+16
+
+
+     Rotor Passages
+     Blades or buckets form the rotor flow passage and serve to change the direction of the steam received from
+     the stationary nozzles.
+     Figure 1 shows the arrangement of the steam nozzles and the blade wheel or rotor of a simple impulse tur-
+     bine.
+
+     Figure 1          Impulse vs Reaction Basic Design
+
+
+
+
+     Steam emerges from the nozzle at a high velocity and strikes the blades which change its direction of flow.
+     Figure 2 shows the typical shape of impulse and reaction turbine blades when viewed in section.
+     Figure 2          Impulse and Reaction Blades
+
+
+
+
+     The impulse blades are so shaped that, when fitted into a blade wheel, the space between blades does not
+     allow any steam pressure drop in its passage through (other than a small loss due to friction). Thus, the
+     whole of the thrust imparted by the steam on the blades derives from the change in momentum, or impulse,
+     of the steam as it changes direction to follow the shape of the blades.
+     The reaction blades, on the other hand, are specially sized and shaped to allow a steam pressure drop which,
+     in turn, produces an increase in steam speed and causes a reaction or back thrust on the blading. The eﬀect
+     is similar to that felt upon the nozzle of a fire hose when high pressure water is issuing from the jet. Most
+     large steam turbines use a combination of impulse rotors and reaction rotors with the impulse rotors at the
+     front end where steam velocity is the highest. As steam moves through the impulse rotors, its velocity de-
+     creases while it’s pressure remains constant. Then as the steam moves into the reaction rotors, the velocity
+     increases while the pressure reduces in each moving rotor wheel. The reaction rotors get larger in diameter,
+     taking advantage of the reducing pressure. This can be seen in the mid-pressure and low pressure sections
+     of the turbine in Figure 18.
+
+
+                                               Fourth Class • Part B1
+Unit 16 • Chapter 69 • Steam Turbines                                                                             17
+
+
+Figure 3 shows an “opened up” view of a small industrial mechanical drive turbine, manufactured by
+Skinner Engine Co. Dean Hill Turbine Division. These machines are built in ratings from 89.5 to 895 kW,
+taking steam at 4200 kPa and 399°C. The 89.5 kW turbine has a blade wheel diameter of 28cm running at 1000 to
+4000 r/min.
+
+Figure 3          Mechanical Drive Turbine
+
+
+
+
+Bearings
+The bearings have a split sleeve and oil ring with a precision bored high grade babbitt. Lubrication is by oil
+rings that are rotated by the shaft to bring oil up from the bearing sump. In this case, either bearing may be
+removed without disturbing the wheel case cover. The governor end bearing serves as a combined thrust
+and journal bearing.
+
+Glands
+The glands consist of several adjacently mounted segmental carbon rings, each maintained in close contact
+with the shaft by a garter spring and each located in its own independent groove. This placement results in
+negligible leakage of steam from the wheel case along the shaft, see Figure 3.
+
+Rotor and Shaft Assembly
+The rotor consists of a carefully machined and balanced forged steel disc pressed over a key on a completely
+ground shaft. At the gland areas, a generous coating of stainless steel applied by the metal spray process
+protects the shaft.
+
+Blades
+All blades are durable, rolled and drawn stainless steel, securely held in machined slots in the wheel rim by
+drive screws.
+
+Shrouding
+Inner and outer ends of blades are stainless steel shrouded to confine steam to the blade passage and stiﬀen
+the blades against vibration. See Figure 11 for an example of shrouding.
+
+Casing
+The top half may be removed without disturbing any other part or piping connections. The casing has true
+centerline support. There are no internal high-pressure joints; the casing is subject to exhaust pressure only.
+The casing has two exhaust openings so that the exhaust line may be connected at either side. The unused
+exhaust opening is provided with a blind flange, which may be removed for wheel, blade and nozzle inspec-
+tion.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                          Unit 16 • Chapter 69 • Steam Turbines
+18
+
+
+     Overspeed Trip
+     When the steam turbine speed reaches the tripping speed (normally 10–15% over the rated speed), the trip
+     plunger is flung out against spring force by centrifugal force or shaft rotation, far enough to strike the spring
+     loaded trip lever. The trip valve is spring-loaded to shut and is built such that it closes in the direction of
+     steam flow so steam flow slams shut. As the turbine rotor speed reduces, the centrifugal force is no longer
+     suﬃcient to hold the plunger out against it’s spring so the spring pulls the plunger back. The overspeed trip
+     linkage must be reset, which is done externally to the machine.
+
+     Governor
+     The governor is standard equipment and hydraulically operated, directly driven from the turbine shaft and
+     mechanically sensing. High sensitivity keeps the linkage constantly in motion which helps prevent the gover-
+     nor valve stem from sticking. There are no expensive knife edges to replace. The governor may be replaced
+     as a unit in the field since its mounting is the same for all turbine frame sizes. At rest, the governor valve is
+     closed preventing accidental start-up.
+
+     Governor Valve
+     A Monel™ (or stainless steel) double ported, balanced floating type with renewable cage, no-resist governor
+     valve stem bushing and stainless steel stem is used to prevent binding and friction.
+
+     Hand Speed Control
+     The hand speed control is located on the governor with a normal range of 10% above and 50% below the
+     rated speed.
+
+     Steam Chest and Nozzles
+     An important feature is the segregation of the high pressure and high temperature steam from the wheel
+     casing, thereby minimizing shaft misalignment due to expansion while in operation. The casing is subjected
+     only to the exhaust pressure and temperature.
+     Figure 4 is an illustration of a General Electric Company mechanical drive turbine. These machines are built
+     in ratings from 7.5 – 895 kW running at speeds from 1000 to 6500 r/min. They are used to drive pumps,
+     compressors, fans, blowers and similar equipment.
+     The turbine illustrated is a single stage, velocity compounded impulse type. Two rows of blades are arranged
+     in the one stage with a row of fixed blades between them.
+     Figure 4          Single Stage, Mechanical Drive Turbine
+
+
+
+
+                            (Courtesy of General Electric)
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 16 • Chapter 69 • Steam Turbines                                                                            19
+
+
+Figure 5 shows a turbine governing system where the governor oil pump, gear-driven by the turbine shaft,
+supplies oil through two passages to the pressure relay.
+Figure 5          Schematic Drawing of Governing System
+
+
+
+
+One passage leads directly to the pressure relay and provides a signal oil pressure varying with speed; the
+other leads through a fixed orifice to the operating bellows of the steam control valve and the drain valve of
+this pressure relay.
+Therefore, the signal pressure and power pressure oppose each other across the drain valve, with diaphragm
+spring pressure normally holding the system in equilibrium. This spring compression is adjusted by the hand
+speed changer; its setting determines the speed of the turbine.
+When turbine speed changes, the two opposing forces on the drain valve become unbalanced. If speed
+decreases, this valve opens further, more oil drains to the tank and the pressure in the power pressure line
+is reduced. When speed increases, the valve opening is reduced and pressure in the power pressure line is
+increased.
+The operating bellows responds to these changes in pressure by opening and closing the steam admission
+valve through the operating valve stem. The entire system, working as a relay, is powerful, yet sensitive.
+The governing valve and the trip-throttle valve are combined in the same assembly. The trip-throttle valve
+controls steam admission to the turbine on starting and also shuts oﬀ all steam in case of an overspeed
+trip.
+After an emergency shutdown, it is possible to reset the combined top-throttle valve and run up the turbine
+again without the necessity of shutting oﬀ steam valves ahead of the turbine.
+
+
+
+
+                                          Fourth Class • Part B1
+                                                                         Unit 16 • Chapter 69 • Steam Turbines
+20
+
+
+
+       O BJECTIVE 2
+         Describe the lubrication and sealing of steam turbine shafts.
+
+
+
+
+     LUBRICATION
+     Lubricating oil is supplied to turbine bearings in quantities much larger than those required simply for lubri-
+     cation. The purpose of this excess supply is to carry away the heat, which is conducted along the shaft from
+     the steam space, and thus maintain the bearings at a safe working temperature.
+     The lubricating oil system is shown in Figure 6. The oil pump, gear-driven from the main turbine shaft, sup-
+     plies oil under pressure for positive bearing lubrication. From the pump, the high pressure oil splits oﬀ to the
+     governor so it has the power to make immediate changes. The high pressure oil passes first through an oil
+     cooler and then to a pressure reducing valve (PRV) on the way to the bearings. The PRV reduces the high oil
+     pressure to a lower value suitable for bearing lubrication. This pressurized oil is then fed through an open-
+     ing in the top-half of the bearing shell to distribution grooves which feed the entire surface of the bearing.
+     Grooves cut in the surface of the thrust bearings are shaped so that oil is picked up readily by the thrust
+     runners and fed to the thrust bearing surfaces. The relief valve is for protection of the oil pump and piping
+     from overpressure.
+
+     Figure 6          Schematic Diagram of Turbine Lubrication System
+
+
+
+
+     Pressure lubrication contributes to bearing life and helps assure continuous, reliable service by the turbine
+     with minimum maintenance. Oil level in the reservoir is checked by means of a bayonet-type gauge or an oil
+     sight glass.
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 16 • Chapter 69 • Steam Turbines                                                                            21
+
+
+Figure 7 shows a thrust bearing with lubricating oil grooves cut in the flanges. The thrust faces operate to
+locate the turbine shaft in its correct longitudinal position by maintaining an oil wedge between the faces
+and the thrust runners on the shaft. This oil wedge acts to counteract thrust or axial movement of the shaft
+in the turbine casing and bearings, thus maintaining the relative position of the rotor wheel buckets to the
+steam nozzle(s).
+Figure 7          Thrust Bearing Lubricating Oil Grooves
+
+
+
+
+Figure 7 also demonstrates segmental carbon packing rings for the turbine shaft steam glands. Steam-tight
+glands are necessary on steam turbine shafts to restrict the flow of steam from the steam space along the
+shaft to the atmosphere. It should also be pointed out that while tight radical clearance prevents steam leak-
+age along the shaft past the carbons, the steam pressure forces the outboard face of the ring against the side
+of the packaging box ring groove to prevent steam leakage “around” the outside of the ring.
+Small turbines, illustrated in the foregoing figures, will generally use carbon ring or labyrinth glands.
+
+Carbon Glands
+Shaft openings at both ends of the turbine casing are sealed with packing boxes bolted to the casing. Packing
+boxes are integral units inserted in the casing and split on the horizontal centerline.
+To obtain an eﬃcient shaft steam seal, carbon packing rings are assembled around the shaft in each section
+of the packing boxes. They consist of three segments with the outer surface of each ring grooved to receive
+a spring. Spring pressure, combined with the steam pressure, holds the packing firmly in place axially, but
+permits slight radial movement for automatic concentric alignment with the shaft (see Figure 7).
+The packing contains graphite and is self-lubricating. Shafts are Monel metal sprayed at the carbon packing
+fit to minimize corrosive action.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                       Unit 16 • Chapter 69 • Steam Turbines
+22
+
+
+     Labyrinth Glands
+     High output machines, operating with high temperature, high-pressure steam, usually employ labyrinth type
+     glands to prevent the escape of steam along the shaft. A labyrinth gland, as the name implies, oﬀers a very
+     narrow and winding path to the steam.
+     Figure 8 shows examples of sections of labyrinth glands. In each case the clearance between turbine shaft
+     and casing is only a very few microns. Consequently, any steam escaping through this fine gap is immediately
+     reduced in pressure. A number of such pressure breakdowns is suﬃcient to restrict the steam leakage to
+     atmosphere of even high pressure steam to a very small amount.
+     Figure 8(a) shows a section of turbine shaft with one labyrinth ring and a section of turbine casing with two
+     labyrinth rings. Steam, in attempting to escape from the turbine steam space to atmosphere, is thus forced
+     to pass through three minute passages on its way out. Figure 8(b) shows further variations on the basic idea
+     illustrated in Figure 8(a).
+
+     Figure 8            Labyrinth Glands
+
+
+
+
+                                                 (a)
+
+
+
+
+                                                 (b)
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 16 • Chapter 69 • Steam Turbines                                                                              23
+
+
+
+  O BJECTIVE 3
+    Describe the construction and operation of an overspeed trip.
+
+
+
+
+OVERSPEED TRIPS
+Turbines must be protected against rotating at excessive speeds. They are designed to withstand the cen-
+trifugal forces present when running at all speeds up to their specified maximum. A sudden loss of load,
+however, can cause an unprotected machine to increase in speed to where centrifugal forces produced can
+tear the blades from the blade wheels. This outcome can result in a catastrophic wreck of the turbine with
+considerable risk of injury to operating personnel.
+The overspeed trip is designed to protect the machine against these dangers. Most designs rely on centrifu-
+gal force to release some catch, which in turn, closes the steam supply valve.
+Figure 9 illustrates a typical arrangement used on a small G.E. mechanical drive turbine. Positive overspeed
+protection is provided by this emergency governor which consists of a spring-loaded, unbalanced weight
+mounted in the turbine shaft (see Figure 10). If for any reason the speed increases to trip speed (usually 15
+per cent above normal), centrifugal force causes the weight to overpower the spring, move outward and
+trip a latch which closes the trip-throttle valve through a direct mechanical linkage, instantly shutting oﬀ all
+steam to the turbine. To eliminate hazards in explosive atmospheres, the bolt is made of non-sparking mate-
+rial. The governor itself is totally enclosed in the main governor casing. Operating in an oil atmosphere, the
+probability of rusting or sticking is minimized and reliable operation is assured to provide greater safety for
+personnel and equipment.
+Figure 9          Turbine Overspeed Trip               Figure 10         Turbine Shaft, Showing Trip Pin
+
+
+
+
+       (Courtesy of General Electric)
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                       Unit 16 • Chapter 69 • Steam Turbines
+24
+
+     Figure 11 shows a mechanical overspeed trip system using a mechanical linkage to control the flow of steam
+     to the turbine, during normal running conditions.
+
+     Figure 11         Turbine Overspeed Trip System (Normal Operation)
+
+
+
+
+     Figure 12 illustrates an overspeed situation (movements are exaggerated for clarity).
+
+     Figure 12         Mechanical Overspeed Trip System (Turbine Tripped)
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 16 • Chapter 69 • Steam Turbines                                                                           25
+
+
+
+  O BJECTIVE 4
+    Describe the general construction of a simple type of multistage steam turbine and an
+    overall boiler-turbine cycle.
+
+
+Figure 13 shows a multi-stage impulse turbine. These machines are made in sizes of 185 – 335 kW running
+at 4000 to 6000 r/min. The first stage is velocity compounded as in Figure 4 (two rows of moving blades). The
+remaining three stages are pressure compounded; that is, the remaining steam pressure is broken down in
+steps across these three stages.
+Figure 13         Multi-Stage Impulse Turbine
+
+
+
+
+                    (Courtesy of the Terry Steam Turbine Company)
+
+Figures 14 to 17 show some turbine parts typical of the Terry turbine of Figure 13.
+Figure 14 is a turbine blade wheel complete with a ring of blades. These are the moving blades of each tur-
+bine stage.
+
+Figure 14         Turbine Wheel
+
+
+
+
+                                          Fourth Class • Part B1
+                                                                        Unit 16 • Chapter 69 • Steam Turbines
+26
+
+     Figure 15 shows half of a diaphragm. Diaphragms are bedded into the turbine casing and carry the fixed
+     blades or nozzles. They form the stationary steam passages.
+
+     Figure 15         Lower Half Diaphragm
+
+
+
+
+     Figure 16 is a section through the outer rim of a blade wheel carrying two rows of blades and illustrates one
+     type of blade fastening.
+
+     Figure 16         Blade Fastenings
+
+
+
+
+     Figure 17 shows segments of carbon packing ring of a dismantled carbon gland. For a view see Figure 7.
+
+     Figure 17         Carbon Ring End Glands
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 16 • Chapter 69 • Steam Turbines                                                                          27
+
+
+Figure 18 shows the steam cycle through a simple steam power plant and is described below.
+
+Figure 18             Simple Power Plant Cycle
+
+
+
+
+Steam, generated in the boiler at high pressure and superheated to a high temperature, flows through the
+turbine and so develops power to drive the electric generator. The steam is exhausted from the turbine to
+a condenser where cooling water transforms it back again into water. The condensate is removed from the
+condenser by a pump that discharges to the boiler feedwater heater and then to a boiler feed pump. This
+pump raises the pressure above the boiler pressure to enable the water to return to the boiler and conse-
+quently continue the cycle. The condenser serves two important functions. In condensing the steam, a high
+vacuum is produced which increases the pressure drop in the turbine, thereby producing more useful work
+and a higher degree of power generation eﬃciency. It also provides a pure source of boiler feedwater, a very
+important consideration in boiler operations.
+The following two figures are included for interest only to show the appearance of a large output turbine in
+use in a central generating station.
+
+
+
+
+                                         Fourth Class • Part B1
+                                                                     Unit 16 • Chapter 69 • Steam Turbines
+28
+
+     Figure 19 shows an external view of a 100 megawatt turbo-generator. Figure 20 shows a section through the
+     turbine. This machine is designed to operate with steam conditions of 10 500 kPa and 525°C at the turbine
+     stop-valve with one stage of reheat.
+
+     Figure 19        100 MW Turbo-Generator
+
+
+
+
+                              (Courtesy of Siemens Westinghouse)
+
+
+     Figure 20        Section Through 100 MW Turbine
+
+
+
+
+                                             Fourth Class • Part B1
+Unit 16 • Chapter 69 • Steam Turbines                                                                             29
+
+
+
+  O BJECTIVE 5
+    Describe how the rotational speed of a steam turbine is governed.
+
+
+
+
+TURBINE GOVERNING
+A turbine governor is installed in order to regulate automatically the speed and the power output and enable
+changes in these to be made when required.
+To regulate the speed, a device is necessary which will produce a movement corresponding to a speed
+change. This movement can then be used as a corrective control.
+The vast majority of turbine governors are of mechanical centrifugal type. The movement of a pair of revolv-
+ing weights with changes of speed is applied to the turbine steam supply valve and acts either directly, or via
+a relay mechanism, to vary the steam supply to the turbine.
+Figure 21 shows a typical pair of governor weights. They are made to revolve by the speed of the turbine
+shaft. An increase in speed causes them to fly outwards and compress a spring until the increased pressure
+in the spring just balances the centrifugal force; the governor sleeve takes up the new position dictated by
+the increased speed.
+Figure 21         Governor Weights
+
+
+
+
+Movement of the governor sleeve can then be utilized to operate the turbine steam supply valve either
+directly or through a relay mechanism.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                           Unit 16 • Chapter 69 • Steam Turbines
+30
+
+     Figure 22 shows that principle. Oil pressure, exerted above or below a piston in the relay cylinder, is used to
+     move the turbine throttle valve. The pilot valve controls the flow of this oil under pressure by covering or
+     uncovering ports leading to the relay cylinder.
+
+     Figure 22         Governor Sleeve Movement
+
+
+
+
+     A change of turbine speed causes movement of the governor sleeve which in turn moves the pilot valve and
+     causes oil to flow to the relay piston. The resulting movement of the throttle valve spindle (and relay piston
+     rod) resets the pilot valve and the throttle valve movement ceases. The whole system is then set in a new
+     position to suit the new speed.
+     Reference to Figure 23 shows that a speed increase on the turbine shaft causes the weights to spin faster and
+     push out against the spring which, in turn, raises the governor sleeve. This raises the pilot valve, allows oil to
+     flow above the relay piston and hence lowers the throttle valve. Lowering the throttle valve lowers the pilot
+     valve and shuts oﬀ the oil flow to the relay piston which stops further movement.
+     Figure 23         Oil Relay Governor Gear
+
+
+
+
+     Lowering the throttle valve also reduces the steam supply and prevents any further increase in turbine
+     speed.
+     A hand control, named the “Speeder” handwheel is superimposed on this equipment, to allow adjustment
+     of the turbine speed when running on load.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 16 • Chapter 69 • Steam Turbines                                                                               31
+
+
+
+  O BJECTIVE 6
+    List the steps followed in a typical steam turbine start-up and shut-down.
+
+
+
+
+GENERAL INSTRUCTIONS FOR STARTING A STEAM TURBINE
+The preceding pages have described some typical turbine designs, mostly of the small mechanical drive-
+type. The following instructions apply more specifically to larger turbines of the condensing type; they are
+included here for the assistance of those Power Engineers who are interested in these machines.
+The starting and stopping of the smaller machines will follow similar procedures except that many of the
+items referring to auxiliary plant will not apply.
+It would be impossible to give complete instructions, as steam turbines diﬀer so much in detail. Many manu-
+facturers issue instruction sheets relating to their particular turbines. These should be carefully studied and
+the more important points should be note.
+The general procedure at starting is as follows:
+    1. Start the auxiliary oil pump. Note whether it is delivering oil to the bearings at the correct pres-
+       sure.
+    2. Start the circulating water pump and see that it is properly primed.
+    3. Start the condenser air pump (or steam jet ejector set) and keep it running slowly.
+    4. Start the condensate extraction pump.
+    5. Open all the steam drains in preparation for warming up and condensate removal.
+    6. Open the throttle valve or throttle by-pass valve to start the rotor moving. As soon as it begins to
+       turn, close the throttle valve to a point which enables the machine to run slowly at a speed suitable
+       for warming up (Slower warm up prevents warping and the rotor from contracting the casing). The
+       sealing steam should now be turned on to the glands, and the speed of the air pump (or steam sup-
+       ply to the steam jet air ejectors where these are fitted) should be adjusted so that the condenser
+       vacuum is suitable for warming purposes (380 to 635 mm of mercury).
+    7. If it is the practice to test the hand-trip gear every time the machine is started, then this should now
+       be done. The turbine is re-started in accordance with (6) above.
+    8. Turn on the water supply to the oil cooler.
+    9. While the machine is being warmed up, attention should be given to the bearings to ensure that
+       they are receiving an ample supply of oil.
+    10. When the turbine is properly heated, the throttle valve may be opened further to cause a gradual
+        increase in speed. As the machine approaches its full speed, the governor will take charge and main-
+        tain the correct speed. As the machine is gaining speed, the operator should listen for internal noises
+        or signs of vibration. If there are obvious signs of a vibration that is not understood, the turbine
+        should be shut down at once; an attempt should be made to re-start after more thorough warming.
+        If, on a second attempt to start, the vibration recurs, then, of course, it is advisable to shut down and
+        seek the cause of the trouble.
+    11. As the turbine speed is increasing, verify that the main oil pump takes charge of the oil supply to
+        the bearings and the governor gear and that the auxiliary pump either stops or runs at a very slow
+        speed.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                      Unit 16 • Chapter 69 • Steam Turbines
+32
+
+       12. If the glands are sealed hydraulically, the water may be turned on and the steam supply shut oﬀ.
+       13. Close the drains and increase the vacuum to its maximum value.
+       14. If the turbine is running satisfactorily, the throttle valve may be opened fully and then closed half
+           a turn to prevent it from locking. The turbine is then ready to take a load which should be added
+           gradually, particularly with large machines.
+
+
+
+     GENERAL INSTRUCTIONS FOR STOPPING A STEAM TURBINE
+       1. If the turbine is driving an alternating current generator, then, in general, the generator is unloaded
+          and electrically disconnected and the operator reduces the speed of the turbine in question.
+       2. As the load is being taken oﬀ, regulate the supply of steam to the glands to conform to the new
+          conditions.
+       3. Start the auxiliary oil pump. Where the control is automatic, check its operation later as the turbine
+          comes to rest.
+       4. When the order to stop the machine is received, the stop valve may be closed gradually or tripped
+          by hand. As a safety practice, each time the turbine is shut down (or at other specified intervals), the
+          operation of the emergency governor should be checked.
+       5. See that the bearings are receiving a proper supply of oil while the machine is slowing down.
+       6. Shut oﬀ the supply of steam and water to the glands.
+       7. When the machine has stopped, shut oﬀ the water supply to the oil coolers and stop the auxiliary oil
+          pump.
+       8. Close the steam isolating valve and open the drain between the isolation valve and stop valve. This
+          procedure will prevent steam from escaping past the stop valve while the machine is standing, in the
+          event of the isolating valve and stop valve being not quite tight.
+       9. Stop the condenser air and circulating water pumps.
+
+
+
+
+                                             Fourth Class • Part B1
+

@@ -1,0 +1,1463 @@
+Part B2                            CHAPTER 11
+
+   Refrigeration Auxiliaries
+               & Operation
+
+
+    Here is what you will be able to do when you complete each objective:
+
+       1. Explain the purpose, design and operation of the following controls on a
+          compression refrigeration system: expansion valve, low-side float,
+          high-side float, compressor controls (temperature and pressure-
+          actuated), and condenser cooling water control.
+
+       2. Explain the purpose of the following refrigeration system safety devices:
+          high-pressure cutout, oil pressure cutout and pressure relief devices.
+
+       3. Explain the effects of oil in ammonia and Freon systems and describe
+          the location and operation of an oil separator and oil still. Explain how
+          oil is manually drained from these systems.
+
+       4. Explain the effects and location of non-condensable gases. Describe
+          the operation of manual and automatic purge devices.
+
+       5. Explain the effects of moisture in a refrigeration system and describe its
+          removal.
+
+       6. Explain leak testing of a system and describe the procedure for adding
+          refrigerant.
+
+       7. Explain the principles of brine control in an indirect system and explain
+          the procedures for charging and controlling brine strength.
+
+       8. Explain refrigeration safety and environmental issues.
+
+                                                                      377
+                                      Chapter 11 • Refrigeration Auxiliaries & Operation       379
+
+
+
+
+OBJECTIVE 1
+Explain the purpose, design and operation of the following controls
+on a compression refrigeration system: expansion valve, low-side
+float, high-side float, compressor controls (temperature and
+pressure-actuated), and condenser cooling water control.
+
+
+
+EXPANSION VALVES
+
+
+Automatic Expansion Valve
+
+The automatic expansion valve is actually a pressure controlled valve which
+maintains a constant pressure within the evaporator during the time the
+compressor is operating and, in addition, shuts off when the compressor stops.
+
+The principle of operation of the automatic expansion valve shown in Fig. 1 is,
+as follows.
+
+The valve push rod is attached at the top to the diaphragm. Above the
+diaphragm is the opening spring, which acts down on the diaphragm, pushing
+the valve open. Evaporator pressure is led to the underside of the diaphragm
+through the equalizer connection, and this pressure tends to push the diaphragm
+up and close the valve. The closing spring acting under the valve assists this
+closing action.
+
+                                                                                    FIGURE 1
+                                                                                    Automatic Expansion
+                                                                                    Valve
+380   B2 • Third Class • SI Units
+
+
+
+               In operation, the opening spring is adjusted to give the desired evaporator
+               pressure. When the temperature in the refrigerated space drops below the
+               desired temperature, the compressor is stopped by means of a thermostatic
+               switch. The evaporator pressure will begin to rise as refrigerant is still entering
+               and vaporizing in the evaporator and the compressor is no longer removing this
+               vapor. This increased evaporator pressure acting upon the underside of the
+               automatic expansion valve diaphragm will cause the valve to close thus stopping
+               the flow of refrigerant to the evaporator.
+
+               When the temperature in the refrigerated space rises, the compressor is started
+               by means of the thermostatic switch and immediately pumps out the evaporator
+               producing a low evaporator pressure. As a result, there is less pressure acting
+               upon the diaphragm of the automatic expansion valve and thus the opening
+               spring will be able to force open the valve, allowing refrigerant to flow once
+               more to the evaporator.
+
+               Thermostatic Expansion Valve
+
+               The thermostatic expansion valve is the most widely used refrigerant control. It
+               is similar in construction to the automatic expansion valve but it has, in addition,
+               a thermal power element. This thermal power element consists of a bellows or a
+               diaphragm chamber connected to a bulb by means of a small internal diameter
+               tube (capillary tube). The element is usually charged with the same refrigerant
+               that is being used in the system. The bulb, which is referred to as the feeler bulb
+               or remote bulb, is strapped to the suction line at the discharge from the
+               evaporator and is therefore sensitive to temperature changes of the vapor leaving
+               the evaporator. A change in temperature will change the pressure of the
+               refrigerant contained within the power element and this will cause the bellows to
+               expand or contract or the diaphragm to move, thus opening or closing the
+               expansion valve.
+
+               A diaphragm type thermostatic expansion valve, with capillary tube and bulb, is
+               shown in Fig. 2.
+
+               Referring to Fig. 2, the bulb is strapped to the evaporator piping at the
+               evaporator outlet while the thermostatic valve itself is located at the evaporator
+               inlet. The force tending to open the valve is the force due to the pressure of the
+               refrigerant in the power element (bulb, tube and diaphragm chamber). The
+               forces tending to close the valve are the evaporator pressure acting under the
+               diaphragm via the external equalizer connection and the force of the spring.
+
+               If not enough refrigerant is flowing to the evaporator, then the temperature of
+               the vapor leaving the evaporator will be higher than saturation temperature (the
+               vapor will be superheated). This higher temperature will increase the pressure of
+               the refrigerant in the power element above that existing in the evaporator and the
+               diaphragm will be forced down, opening the valve to a greater extent. This will
+               allow more refrigerant to enter the evaporator.
+                                        Chapter 11 • Refrigeration Auxiliaries & Operation       381
+
+
+
+                                                                                      FIGURE 2
+                                                                                      Thermostatic
+                                                                                      Expansion Valve
+                                                                                      (Diaphragm Type)
+
+
+
+
+Conversely, if there is too much refrigerant flowing to the evaporator, then the
+superheat of the vapor will be reduced or eliminated. Therefore, the pressure
+within the power unit will be reduced and the combined action of the spring and
+the evaporator pressure acting under the diaphragm will tend to close the valve.
+
+
+A bellows type thermostatic expansion valve is illustrated in Fig. 3. The
+numbered parts in the sketch are, as follows:
+
+       1. Capillary tube                       4 Push rod
+       2. Power element                        5. Feeler bulb
+       3. Bellows                              6. Valve yoke
+      382     B2 • Third Class • SI Units
+
+
+
+FIGURE 3
+Thermostatic
+Expansion Valve
+(Bellows Type)
+
+
+
+
+                        LIQUID LEVEL CONTROL
+
+
+                       Low Side Float Valve
+
+                       The low-side float valve is used to maintain the liquid refrigerant level in a
+                       flooded evaporator. The term "low-side" refers to the fact that the float is
+                       located in the low-pressure side of the system. In other words, it is exposed to
+                       evaporator pressure. It is normally located in the surge drum or accumulator, of
+                       the flooded evaporator.
+
+                       A low-side float valve arrangement is shown schematically in Fig. 4.
+                                        Chapter 11 • Refrigeration Auxiliaries & Operation       383
+
+
+
+                                                                                      FIGURE 4
+                                                                                      Low-Side Float Valve
+                                                                                      Arrangement
+
+
+
+
+With this arrangement, the flow of refrigerant into the evaporator is regulated in
+accordance to the amount of refrigerant evaporated so that a constant level is
+maintained in the evaporator.
+
+High Side Float Valve
+
+The high-side float valve is installed in the high-pressure side of the system. The
+float may be installed in the liquid receiver or in its own float chamber, which
+acts as a receiver. Fig. 5 shows an arrangement with the liquid refrigerant, from
+the condenser, flowing directly into the float chamber.
+      384     B2 • Third Class • SI Units
+
+
+
+FIGURE 5
+System With High-Side
+Float Valve
+
+
+
+
+                        The float maintains a constant level in the float chamber. If the rate of
+                        vaporization in the evaporator is increased, a larger volume of vapour will be
+                        pumped by the compressor to the condenser. Therefore, more liquid refrigerant
+                        will flow to the float chamber. The level in the chamber will rise and the float
+                        valve will open to allow more liquid to flow to the evaporator.
+
+                        The heat exchanger in the sketch allows the liquid refrigerant to be cooled by the
+                        refrigerant vapor being pumped from the evaporator.
+
+
+                        COMPRESSOR CONTROLS
+
+
+                        The previous section discussed refrigeration control by means of regulating the
+                        flow of refrigerant to the evaporator. Refrigeration control can also be achieved
+                        by regulating the output of the compressor.
+                                         Chapter 11 • Refrigeration Auxiliaries & Operation        385
+
+
+One method of doing this is to have the compressor running continuously and
+to vary its output by varying its speed or by the use of clearance pockets and inlet
+valve unloaders. These methods, described in a previous module dealing with
+Air Compressors, are used for very large industrial refrigeration systems.
+
+The other method of regulating compressor output is to operate a constant
+speed compressor, intermittently. This means that the compressor is stopped
+when the desired low temperature, in the refrigerated space, is attained. Then,
+when the temperature of the space rises a certain number of degrees, the
+compressor is started once again.
+
+This starting and stopping of the compressor is normally done automatically by
+means of either a temperature-actuated control or a pressure actuated control.
+
+
+TEMPERATURE ACTUATED CONTROL (THERMOSTAT)
+
+
+Direct Type
+
+With the direct type, the thermostat is located directly in the space to be cooled
+and the temperature-sensing element is a bimetallic strip. This strip is made up
+of two dissimilar metals (usually Invar and brass or Invar and steel), which are
+bonded together into a flat strip, as shown in Fig. 6(a). Invar is an alloy that has
+a very low coefficient of expansion, whereas brass and steel have relatively high
+coefficients of expansion. Since the change in the length of the Invar, per degree
+of temperature change, will always be less than that of the brass or steel,
+increasing the temperature of the bimetal element causes the bimetal to warp in
+the direction of the Invar (the inactive metal), as shown in Fig. 6(b). A decrease
+in temperature of the bimetal element causes the bimetal to warp in the direction
+of the brass or steel (the active metal), as shown in Fig. 6(c). This bending action
+can then be used to open or close an electric circuit, thus starting or stopping the
+compressor.
+
+                                                                                        FIGURE 6
+                                                                                        Bi-Metal Type
+                                                                                        Temperature Sensing
+                                                                                        Element
+                                                                                       (Courtesy of Prentice Hall)
+       386       B2 • Third Class • SI Units
+
+
+
+                          Indirect Type
+
+                          The indirect type makes use of a fluid filled tube, or bulb, that is connected to a
+                          bellows or diaphragm chamber and filled with a gas, liquid or a saturated mixture
+                          of the two, as shown in Figs. 7(a) and 7(b). This arrangement is very similar to
+                          the power element of the thermostatic expansion valve. The fluid filled bulb is
+                          installed in the refrigerated space, while the remainder of the control is located
+                          outside the space in any convenient position. Changes in temperature will change
+                          the pressure exerted by the fluid in the bulb and this will cause the bellows or
+                          diaphragm to move and thus open or close an electric switch stopping or starting
+                          the compressor, as shown in Fig. 8.
+
+FIGURE 7 (a), (b)
+Bulb Type Temperature
+Sensing Element
+(Courtesy of Prentice
+Hall)
+
+
+
+
+FIGURE 8
+Schematic Diagram of
+A Simplified
+Thermostatic Control
+(Courtesy of Prentice
+Hall)
+                                        Chapter 11 • Refrigeration Auxiliaries & Operation       387
+
+
+
+PRESSURE ACTUATED CONTROL (PRESSURESTAT)
+
+
+This device, also called a low-pressure control, consists essentially of a low-
+pressure bellows, which is connected by means of tubing to the evaporator outlet
+piping. The pressure in the evaporator outlet piping depends upon the
+refrigerant temperature in the evaporator. For example, when using the
+refrigerant R-12, if the refrigerant is boiling at a temperature of −18°C in the
+evaporator, then the evaporator pressure will be about 62°kPa. If the
+temperature was increased to −16°C, the pressure would increase to about 75
+kPa.     Similarly, if the evaporator temperature dropped to −20°C, the
+corresponding pressure would be about 48 kPa.
+
+These pressure changes acting upon the bellows will cause it to expand or
+contract and this movement can be used to operate a switch to start or stop the
+compressor.
+
+Note that a pressure actuated control for the compressor cannot be used in
+conjunction with an automatic expansion valve refrigerant control. This is
+because the automatic expansion valve maintains a constant evaporator pressure
+and, therefore, the pressure-actuated control would not operate.
+
+In addition, the pressure-actuated control is not suitable for use with a capillary
+tube. This is because with the capillary tube, the high and the low-pressure
+sections of the system equalize, as soon as the compressor shuts down. The
+rising pressure in the evaporator would then restart the compressor immediately.
+
+A pressure actuated control for compressor starting and stopping is illustrated in
+Fig. 9.
+                                                                                      FIGURE 9
+                                                                                      Pressure Actuating
+                                                                                      Control
+      388        B2 • Third Class • SI Units
+
+
+
+
+                           CONDENSER COOLING WATER CONTROL
+
+
+                          Most refrigerating systems use water-cooled condensers rather than the
+                          air-cooled type because of the greater efficiency of the former. In order to avoid
+                          water wastage, the flow of cooling water through the condenser should be
+                          controlled automatically. This control can be achieved by the use of either a
+                          solenoid operated shut-off valve or a pressure operated throttling valve.
+
+                          A sketch of a solenoid valve appears in Fig. 10.
+
+FIGURE 10
+Solenoid Valve
+
+
+
+
+                          When the compressor is started, the solenoid coil is energized and acts as a
+                          magnet, drawing the valve plunger up into the coil center. This opens the valve
+                          and admits cooling water to the condenser.
+
+                          When the compressor is stopped, the power supply to the solenoid is also cut off
+                          and the coil no longer acts as a magnet. Therefore the valve plunger will drop
+                          thus shutting the valve and cutting off the cooling water flow.
+                                        Chapter 11 • Refrigeration Auxiliaries & Operation     389
+
+
+A pressure operated throttling valve is shown in Fig. 11.
+
+                                                                                      FIGURE 11
+                                                                                      Pressure Operated
+                                                                                      Valve
+
+
+
+
+This valve is operated by means of a bellows, which acts to open the valve and
+by a spring that tends to close the valve. The bellows is connected by means of
+tubing to the high-pressure side of the system. When the compressor starts, the
+high side pressure will begin to build up and this pressure, acting upon the
+bellows, will open the valve and allow cooling water to flow to the condenser.
+When the compressor stops, the condenser pressure will drop and the spring will
+close the valve, thus, shutting off the cooling water supply.
+390   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 2
+                Explain the purpose of the following refrigeration system safety
+                devices: high-pressure cutout, oil pressure cutout, and pressure
+                relief devices.
+
+
+
+
+               SAFETY DEVICES AND CONTROLS
+
+
+               High-Pressure Cutout
+
+               High-pressure controls are used only as safety controls. Connected to the
+               discharge of the compressor, the purpose of the high-pressure control is to cycle
+               the compressor off in the event that the pressure on the high-pressure side of the
+               system becomes excessive. This is done to prevent possible damage to the
+               equipment. When the pressure on the high-pressure side of the system rises
+               above a certain predetermined pressure, the high-pressure control acts to break
+               the circuit and stop the compressor. When the pressure on the high-pressure
+               side of the system return to normal, the high-pressure control acts to close the
+               circuit and start the compressor. However, some high-pressure controls are
+               equipped with “lock-out” devices that require that the control be reset manually
+               before the compressor can be started again. Although this type of control is not
+               desirable on all systems, they are essential on systems using water-cooled
+               condensers, due to the possibility of water supply failure.
+
+               Pressure-limiting devices shall be provided on all systems containing more than 9
+               kg of refrigerant and operating above atmospheric pressure, and on all
+               water-cooled systems so constructed that the compressor or generator is capable
+               of producing a pressure in excess of the high-side design pressure.
+
+               Pressure limiting devices shall be designed to stop the action of the compressor
+               or generator at a pressure less than 90% of the pressure relief valve setting.
+
+               Pressure limiting devices shall be connected between the compressor and the
+               stop valve on the discharge side.
+
+               Since the condensing pressures of the various refrigerants are different, the
+               cutout and cut-in settings of the high-pressure control depend on the refrigerant
+               used.
+
+               Fig. 12 is a type of high pressure cutout that also incorporates a low-pressure
+               control.
+                                          Chapter 11 • Refrigeration Auxiliaries & Operation      391
+
+
+
+                                                                                         FIGURE 12
+                                                                                         Low-Pressure Control
+                                                                                         and High-Pressure
+                                                                                         Safety Cutout
+                                                                                         Combined
+
+
+
+
+Oil Pressure Cutout
+Failure of the forced lubrication system could cause extensive damage to a
+refrigeration compressor. It is therefore necessary to equip the compressor with
+an oil pressure failure switch that shuts down the compressor when the oil
+pressure drops below the safe minimum limit, for longer than a predetermined
+period. Such a device is illustrated in Fig. 13.
+Since the crankcase or housing of a compressor is subjected to suction pressure,
+the oil pressure should be related to this pressure and be measured as the
+pressure difference between the oil pump discharge pressure and the suction
+pressure.
+The oil pressure failure switch is equipped with two opposed-acting pressure
+bellows, which operate a timed switch controlling the power supply to the
+compressor motor. The pressure of the oil pump discharge is exerted on one
+bellows while the suction pressure is exerted on the other. As long as the oil
+pressure is a specific amount higher than the suction pressure, the timed switch
+is kept in the closed position allowing operation of the compressor.
+Fig. 13 identifies the main parts of the switch. When the compressor is started
+the differential pressure switch and the timer switch are closed. The time delay
+allows the compressor to operate for about two minutes to establish the required
+oil pressure differential. If this pressure differential is not established within the
+preset time, the compressor motor shuts off. Also, when the oil pump discharge
+pressure drops below the differential pressure switch cut-in point, the differential
+pressure switch closes and the time delay relay shuts down the compressor in a
+given time.
+      392       B2 • Third Class • SI Units
+
+
+
+FIGURE 13
+Oil Pressure Failure
+Switch
+
+
+
+
+                         In Fig. 13, the contacts of the differential pressure switch (A) and timer switch
+                         (B) are both closed when the compressor is started. After the pressure
+                         differential increases to the cut-in point within the required time, the differential
+                         pressure switch will open and de-energize the heater circuit of the time delay
+                         before the bimetal strip can open the timer switch contacts. The compressor
+                         continues to operate normally.
+
+                         If the oil pressure differential does not build to the cut-in point within a preset
+                         time, the energized heater causes the bimetal strip to bend. The timer switch
+                         contacts open and the compressor stops. The compressor cannot be started
+                         again until the heater and the bimetal strip have cooled and the timer switch is
+                         manually reset.
+
+                         If the oil pump discharge pressure should drop below the cut-in point during
+                         compressor operation, the crankcase or suction pressure closes the differential
+                         pressure switch. The heater circuit is energized causing the timer switch to stop
+                         the compressor in a given time.
+                                         Chapter 11 • Refrigeration Auxiliaries & Operation       393
+
+
+
+ PRESSURE RELIEF DEVICES
+
+
+Every refrigerating system shall be protected by a pressure-relief device or some
+other means designed to safely relieve pressure due to fire or other abnormal
+conditions.
+
+All pressure-relief devices shall be directly pressure-actuated. A pressure-relief
+device shall protect each part of a refrigerating system that can be valved off and
+contains one or more pressure vessels having internal diameters greater than 152
+mm and containing liquid refrigerant.
+
+Stop valves shall not be located between the means of pressure relief and the part
+or parts of the system protected.
+
+All pressure relief devices and fusible plugs shall be connected as nearly as
+practicable directly to the pressure vessel or other parts of the system protected
+thereby, above the liquid refrigerant level, and installed so that they are readily
+accessible for inspection and repair and so that they cannot be readily rendered
+inoperative. Fusible plugs may be located above or below the liquid refrigerant
+level, except on the low side.
+
+All refrigerating systems must be protected by one or more pressure relief
+devices. These pressure relief devices may be relief valves, fusible plugs, or
+rupture members.
+All pressure-relief valves shall be set to start to function at a pressure not
+exceeding the design pressure of the parts of the system, being protected. The
+relief valve is a spring-loaded valve, which is set to open and discharge refrigerant
+if the pressure exceeds the set value. The spring-loaded safety valve has the
+advantage of resealing itself, or closing, when the pressure drops to a safe limit.
+A typical relief valve is shown in Fig. 14.
+
+                                                                                        FIGURE 14
+                                                                                        Spring Loaded
+                                                                                        Pressure Relief Valve
+                                                                                        (Courtesy of Hansen
+                                                                                        Technologies)
+       394       B2 • Third Class • SI Units
+
+
+
+                          The fusible plug contains a metal alloy that melts at a temperature, which will be
+                          reached if the saturation pressure of the refrigerant reaches a certain value. The
+                          fusible plug, as shown in Fig. 15, has a pipe thread for connecting it to the liquid
+                          receiver. The flared connection is used to fasten to the purge, or discharge line,
+                          which carries the released refrigerant outdoors.
+FIGURE 15
+Fusible Plugs
+(Mueller Brass Co.)
+
+
+
+
+                          The rupture disc, as shown in Fig. 16, is similar in appearance to the fusible plug,
+                          but it has a thin metal disc inside which will burst before the pressure in the
+                          system reaches dangerous levels. It is also threaded into the liquid receiver and is
+                          connected to a purge line to carry away the released refrigerant. All rupture
+                          members used in lieu of, or in series with, a relief valve shall have a nominal
+                          rated rupture pressure not to exceed the design pressure of the parts of the
+                          system protected.
+FIGURE 16
+Rupture Disc
+
+
+
+
+                          (Copyright 1998, American Society of Heating, Refrigerating and Air-Conditioning
+                          Engineers, Inc. www.ashrae.org. Reprinted by permission from ASHRAE 199
+                          Handbook-Refrigeration)
+                                         Chapter 11 • Refrigeration Auxiliaries & Operation     395
+
+
+
+ OBJECTIVE 3
+Explain the effects of oil in ammonia and Freon systems and
+describe the location and operation of an oil separator and oil still.
+Explain how oil is manually drained from these systems.
+
+
+
+OIL IN THE SYSTEM
+
+
+Any oil circulating through the system, with the refrigerant, will have an adverse
+effect on the efficiency and capacity. This is due to the fact that the oil tends to
+adhere to and form a film on the surface of the condenser and evaporator tubes,
+thereby, lowering the heat transfer capacity of these two exchangers. Since the
+oil thickens as the temperature is reduced, the problem with oil is the greatest in
+the evaporator and worsens as the evaporator temperature is reduced. The result
+of this will be high discharge pressure and increased power consumption, by the
+compressor.
+
+
+OIL SEPARATORS
+
+
+In order to prevent this oil carry over to the condenser, an oil separator can be
+installed in the discharge line between the compressor and the condenser. Fig. 17
+illustrates a type of cyclone oil separator used in a refrigeration system.
+                                                                                       FIGURE 17
+                                                                                       Cyclone Oil Separator
+       396       B2 • Third Class • SI Units
+
+
+
+                          In this type, the compressed gas from the compressor is given an abrupt change
+                          in the direction of flow. As a result, the oil will be thrown out of the stream and
+                          will collect at the bottom of the separator and can be recovered and used, again.
+
+                          Another oil separator used in a refrigeration system is the impingement type, as
+                          shown in Fig. 18. The impingement type separator consists of a series of baffles
+                          or screens through which the oil-laden refrigerant must pass. On entering the
+                          separator, the velocity of the refrigerant vapour is considerably reduced due to
+                          the larger area of the separator with relation to that of the discharge line.
+                          Therefore, the oil particles, having a greater momentum than that of the
+                          refrigerant vapour, are caused to impinge on the surface of the baffles or screens.
+                          The oil then drains by gravity from the baffles or screens into the bottom of the
+                          separator, from where it is returned through a float valve to the compressor
+                          crankcase or, preferably, to the suction inlet of the compressor, as shown in Fig.
+                          19.
+FIGURE 18
+Impingement Type Oil
+Separator
+(Courtesy of Prentice
+Hall)
+
+
+
+
+FIGURE 19
+Arrangement For Oil
+Return Piping To
+Compressor
+Crankcase
+(Courtesy of Prentice
+Hall)
+                                        Chapter 11 • Refrigeration Auxiliaries & Operation    397
+
+
+
+OIL STILL
+
+
+An oil still is shown incorporated in the general layout of Fig. 20. This unit serves
+to drive any refrigerant off the oil, which is drained away from oil separators,
+liquid receivers, coolers and evaporators. Not only will refrigerant wastage be
+reduced, but the oil drained away from these units will be more agreeable to
+handle.                                                                               FIGURE 20
+                                                                                      Two-Stage Duplex
+                                                                                      Compressors With An
+                                                                                      Oil Still
+
+
+
+
+Fig. 21 shows one form of still in which waste heat from condenser water or
+some other convenient source is used to distill the vapour from the oil-
+refrigerant mixture taken from the various oil drains. The vapour is led away to
+the compressor suction. The remaining oil is returned to the compressor sump.
+        398   B2 • Third Class • SI Units
+
+
+
+FIGURE 21
+Oil Still
+
+
+
+
+                       In an oil still of this type, the oil and refrigerant mixture bled from the
+                       evaporator is allowed to boil very slowly under compressor suction in a small
+                       bore tube of considerable height. The vapour rising in the tube contains droplets
+                       of oil. In a collecting chamber at the top of the tube, the vapour oil formation is
+                       broken up and the oil is collected and led to a recovery drum or to the
+                       compressor crankcase.
+
+
+                        OIL REMOVAL FROM THE SYSTEM
+
+
+                       It is essential that oil separators, and all other points in the system at which
+                       lubricating oil accumulates, are drained at frequent intervals, to maintain efficient
+                       plant operation. To remove the accumulated lubricant from oil separators and
+                       other units incorporating lubricant drains, a system of piping is normally installed
+                       to connect all these points to a common oil receiver or, recovery drum, as shown
+                       in Fig. 20. This vessel must be capable of withstanding the pressures existing in
+                       the high-pressure side of the system.
+                                        Chapter 11 • Refrigeration Auxiliaries & Operation   399
+
+
+Before draining the oil, make sure that the recovery drum or still drain valve is
+closed, and then slightly open the line from the drum to the compressor suction.
+Each oil drain may now be separately drained to the drum by opening its valve.
+When all the oil has been removed from a particular point, that valve should be
+closed before starting to drain another point.
+
+Any ammonia present in the oil transferred to the recovery drum will boil off
+and return to the compressor suction. If the drum also incorporates a heating
+element, then the refrigerant gas will be driven off at an accelerated rate. This
+boiling action will be indicated by frosting on the outside of the drum, or still.
+When frosting ceases, close the valve in the line from the drum to the
+compressor suction and allow an hour or so for the oil to settle, before opening
+the oil drain valve to the compressor sump.
+
+To drain the oil from units in ammonia systems where an integral oil recovery
+arrangement is not installed is a very simple operation. The drainpipe from the
+unit should be extended (by a piece of rubber hose) into a pail of water. The
+water will absorb any ammonia, which might escape with the oil and, at the same
+time, reduce the pungent odour to a minimum.
+
+Crack the drainpipe valve and allow the accumulated oil to blow into the water.
+When a crackling sound occurs, this can be taken as an indication that the oil has
+been drawn off completely and that ammonia vapour is condensing in the water.
+When this happens, shut the valve.
+
+Oil drains should be emptied about once a week, depending upon the size of the
+trap and the amount of oil that enters the system. The amount of oil added to
+the compressor crankcase will give an indication of how often the oil drains
+should receive attention.
+
+The oil will often appear as white milky foam in the pail. After standing a short
+time, clear oil should float on the surface. In some cases the oil will be
+discoloured and, may or may not be suitable for re-use. In other cases it will be
+in practically new condition. If a laboratory analysis of the oil shows that the
+system returns oil that has experienced little deterioration in passing through the
+compressor, arrangements should be made to filter out dirt and scale and then to
+re-use the oil. If however the oil, after standing, floats on top of the water in a
+permanently milky looking form, it is likely that water or brine has leaked into
+the system. Steps should be taken to locate and stop this leak.
+400   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 4
+                Explain the effects and location of non-condensable gases.
+                Describe the operation of manual and automatic purge devices.
+
+
+
+
+               NON-CONDENSABLE GASES
+
+
+               One of the causes of high discharge pressure is the presence of non-condensable
+               gases in the system. These consist primarily of air that has leaked into the system
+               and other gases, resulting from impurities in the refrigerant and the breakdown
+               of the lubricating oil.
+
+               These non-condensable gases are extremely undesirable, as the high discharge
+               pressure caused by them, will result in higher power consumption by the
+               compressor and a reduction in compressor capacity. In addition, the compressor
+               parts will be stressed more and the higher temperatures, which accompany the
+               higher pressures, will be detrimental to the compressor valves and lubricating oil.
+
+               The non-condensable gases may be removed from the system by purging either
+               manually or automatically. The majority of the gases tend to collect at the
+               highest point of the condenser. But some of the heavier gases will accumulate at
+               the bottom of the condenser and find their way into the receiver. Here they will
+               separate from the liquid refrigerant and require purging from the top of the unit.
+               Some form of purge should always be fitted to a condenser and frequently to the
+               receiver as well, and indeed to any portion of a system where experience has
+               shown that non-condensable gases are prone to accumulate.
+
+
+                MANUAL PURGING
+
+
+               The simplest purge is merely a hand-operated blow-off valve fitted to the top of
+               the condenser, which may be opened as necessary. The escaping gases may be
+               directly to the atmosphere, but as this process also incurs loss of refrigerant, it is
+               more usual to purge a system in a manner that will restrict a loss of refrigerant.
+
+               Numerous varieties of purging devices are available which employ refrigeration
+               to condense the refrigerant vapour and separate it from the non-condensable
+               gases. The condensed refrigerant returns to the receiver and the non-
+               condensable elements are vented to the atmosphere. Some purges are also
+               designed to eliminate water.
+                                         Chapter 11 • Refrigeration Auxiliaries & Operation     401
+
+
+The purger shown in Fig. 22 is a manually operated unit and must receive regular
+attention. Other types are designed to operate continuously and automatically,
+thus requiring only occasional attention by the plant operator.
+                                                                                        FIGURE 22
+                                                                                        Non-Condensable Gas
+                                                                                        Purge
+
+
+
+
+By operation of the manual purge, as shown in Fig. 22, non-condensable gases
+can be removed from the system without an appreciable loss of refrigerant.
+These gases usually accumulate at the top of the condenser and receiver, and
+therefore, these two points are connected to the purge. Each unit should be
+purged separately. To operate the purge (all valves being closed initially), open
+the suction and vapour inlet valves. Refrigerant vapour, containing the non-
+condensable elements, will then enter the purge housing. Partially opening the
+expansion valve will admit liquid refrigerant into the coil and since this is open to
+the compressor suction, the liquid will evaporate and cool the surrounding gases
+to a temperature that corresponds to the compressor suction pressure. This
+causes the refrigerant vapour present in the purge, to condense.
+
+When the liquid level appears in the upper sight glass, the hand expansion valve
+should be closed and the liquid drain valve opened to permit the refrigerant
+condensate to pass through the coil to the compressor suction. When the liquid
+level is seen at the lower sight glass, the liquid drain and vapour inlet-valves
+should be closed and then, by opening the purge valve, the gases will be vented
+to the atmosphere, via the water beaker. This enables escaping gas to be seen
+and also acts to seal the system against the possibility of any air entering. After
+the gases have left the purge, the vapour inlet valve, on the receiver or
+condenser, should be opened and the process repeated, until all non-condensable
+      402     B2 • Third Class • SI Units
+
+
+
+                       gases have been removed. This condition is indicated by the temperature as
+                       shown on the vessel pressure gauge (saturation temperature) falling to that
+                       indicated on the thermometer.
+
+
+                        AUTOMATIC PURGING
+
+
+                       Most systems use an automatic purger rather than a manual purge arrangement
+                       and the basic construction of an automatic purger is seen in Fig. 23.
+
+FIGURE 23
+Automatic Purger
+(Armstrong)
+
+
+
+
+                       Non-condensable gases flowing from the top of the condenser or the receiver,
+                       together with some refrigerant vapor, collect at the top of the inverted bucket
+                       trap. The gases and the vapor escape through the vent hole in the top of the
+                       bucket and the bucket sinks, thus opening the liquid supply valve, which is linked
+                       to the bucket. The air relief trap valve is held shut by the action of the float,
+                       which is held up by the liquid.
+
+                       The air or non-condensable gases, displace the liquid at the top of the purger and
+                       the liquid level drops. This causes the air relief trap float to drop and open the
+                       air relief trap valve. The air and non-condensable gases then pass out from the
+                       purger. Any refrigerant vapor is condensed by the cooling action of refrigerant
+                       passing through the refrigerant coil. When more air and gases enter the purger
+                       they will raise the inverted bucket, thus closing the liquid valve and the process
+                       repeats itself.
+                                         Chapter 11 • Refrigeration Auxiliaries & Operation   403
+
+
+
+ OBJECTIVE 5
+Explain the effects of moisture in a refrigeration system and
+describe its removal.
+
+
+
+
+MOISTURE IN SYSTEM
+
+Moisture will combine in varying degrees with most of the commonly used
+refrigerants, causing the formation of highly corrosive compounds (usually acids)
+that will react with the lubricating oil and with other materials in the system,
+including metals. This chemical reaction often results in pitting and other
+damage to valves, seals, bearing journals, cylinder walls, and other polished
+surfaces. It may also cause deterioration of the lubricating oil and the formation
+of metallic and other sludges that tend to clog valves and oil passages, score
+bearing surfaces, and otherwise, reduce the life of the equipment. Moisture
+corrosion also contributes to compressor valves failure.
+Although a completely moisture free refrigeration system is not possible, the
+moisture content must be maintained below the level that will produce harmful
+effects in the system. The minimal level that will produce harmful effects, in a
+refrigeration system, is not clearly defined and will vary considerably, depending
+on the nature of the refrigerant, the quality of the refrigerating oil, and the
+operating temperature of the system, particularly the compressor discharge
+temperature.
+Moisture may exist as “free water” or it may be in solution, with the refrigerant.
+When the moisture is present in the system in the form of free water, it will
+freeze into ice in the refrigeration control and/or the evaporator, provided that
+the temperature of the evaporator is maintained below the freezing point of
+water. The formation of ice in the refrigeration control orifice will prevent the
+flow of refrigerant through that part and render the system inoperable until the
+ice melts and the flow through the control is restored. In such cases,
+refrigeration is usually intermittent as the flow of liquid is started and stopped by
+alternate melting and freezing of the ice in the control orifice.
+The various refrigerants differ greatly both as to the amount of moisture they can
+hold in solution and to the effect that the moisture has upon them. For example,
+the straight hydrocarbons, such as propane, ethane, and butane, absorb little if
+any moisture. Therefore, any moisture contained in such systems will be in the
+form of free water and will make it s presence known by freezing out in the
+refrigerant control. Since this moisture must be removed immediately in order to
+keep the system operative, moisture corrosion will not usually be a problem
+when these refrigerants are used.
+       404          B2 • Third Class • SI Units
+
+
+
+                             Ammonia, on the other hand, has an affinity for water and therefore, is capable
+                             of absorbing moisture in such large quantities that free water is seldom found in
+                             systems using this refrigerant. The combination of water and ammonia produces
+                             aqueous ammonia, a strong alkali, which attacks nonferrous metals, such as brass
+                             and copper, but has little effect on iron or steel or any other materials in the
+                             system.
+
+                             Corrosion will not occur in systems using halocarbon refrigerants when the
+                             moisture content is maintained below the level that will cause freezing, providing
+                             that high quality lubricating oils are used and that discharge temperature are
+                             reasonably low.
+
+                             Any moisture, or water vapor present in a refrigeration system, will cause a great
+                             deal of trouble. When the evaporation temperature is below 0°C, it will freeze
+                             and clog expansion valves, capillary tubes, etc. This trouble is particularly
+                             evident in systems using Freon, as the refrigerant. Moisture can cause copper
+                             plating of iron and steel parts and may possibly promote gumming of the
+                             lubricating oil. One effect of this may be choked strainers. In addition, acid will
+                             be formed when water is in contact with the refrigerant. This will corrode the
+                             system parts and cause sludge to form, in the compressor. Never attempt to
+                             clean out any part of the system by blowing compressed air through it, since
+                             compressed air always contains much moisture, which will tend to condense out
+                             and settle in the system.
+
+                             Despite great care taken at the factory and during the installation of the system,
+                             there is always some moisture present. The best way to combat this is to install a
+                             dehydrator (drier) in the system. This is a container that is filled with a drying
+                             agent, such as silica gel or activated alumina. It is absolutely essential to use a
+                             drying agent that is compatible with the refrigerant, in use. It usually has a
+                             strainer, or screen, at each end and it is installed in the liquid line just before the
+                             expansion valve. As the liquid refrigerant passes through the dehydrator, the
+                             drying agent absorbs both moisture and acid, which may be present.
+
+                             The drying agent must be replaced when its moisture holding capacity is reached.
+                             Fig. 24 shows a dehydrator, having a replaceable cartridge containing the drying
+                             agent.
+
+FIGURE 24
+Refrigerant
+Dehydration
+(Henry Valve Co.)
+                                        Chapter 11 • Refrigeration Auxiliaries & Operation   405
+
+
+
+
+OBJECTIVE 6
+Explain leak testing of a system and describe the procedure for
+adding refrigerant.
+
+
+
+
+ SYSTEM LEAK TESTING
+
+
+In the case of a new installation, the entire refrigerant containing system must be
+thoroughly tested, for tightness.
+
+Inert Gas Testing
+
+A recommended testing medium is oil pumped dry nitrogen, which is nitrogen
+gas that has been pumped through oil to remove any moisture present. This
+nitrogen gas is supplied in cylinders under high pressure.
+
+Another testing medium that may be used is dry carbon dioxide, which is
+supplied in a similar manner to the nitrogen.
+
+Warning: Do not use other gases such as oxygen or any flammable gas such as
+         acetylene for pressure testing, as explosions may result.
+
+Assuming the testing medium to be used is dry nitrogen, then proceed as
+follows:
+
+       •   Remove control and relief valves that may be damaged by the testing
+           pressure and isolate the compressor, by shutting the discharge and
+           suction valves.
+
+       •   Open the liquid line valve (king valve) and expansion valve, so that
+           both the high and low-pressure sides of the system may be tested
+           together, initially.
+
+       •   Connect the cylinder of nitrogen to the system any place between the
+           compressor discharge valve and the liquid line valve. The nitrogen
+           cylinder should be equipped with a shut-off valve, a pressure-
+           reducing valve or regulator, a cylinder pressure gauge, a line pressure
+           gauge and a bleed valve. A suitable arrangement is shown in Fig. 25.
+406   B2 • Third Class • SI Units
+
+
+
+                       •   Set the pressure reducing valve for the required low side pressure, as
+                           given in Table 6-CSA-B52. For example, if the refrigerant to be used
+                           is ammonia R-717, the low side pressure would be 958 kPa, or if the
+                           refrigerant is R-12, the low side pressure would be 585 kPa.
+
+                       •   When the line pressure reads the required low side pressure, then
+                           shut off the cylinder. The compressor suction line gauge should also
+                           read this pressure as both high and low sides of the system are
+                           interconnected due to the liquid line and expansion valves, being
+                           open.
+
+                       •   The high side of the system must now be tested at the required high
+                           side pressure, as given in Table 6-CSA-B52. This pressure is 1482
+                           kPa for R-717 and 875 kPa for R-12. To test the high side, first shut
+                           the expansion valve, thus separating the high and the low sides.
+                           Then, set the cylinder pressure-reducing valve for the required high
+                           side pressure and open the cylinder shut-off valve. When the line
+                           pressure gauge reads the required pressure, close the cylinder shut-off
+                           valve, again.
+
+                       •   Both the high side and the low side, of the system, are now at their
+                           required test pressures.
+
+                       •   All pipe joints, in the system, should now be tested for leaks by
+                           brushing a soap solution around each joint. Leaks will be indicated
+                           by the presence of bubbles.
+
+                       •   After this testing procedure, the nitrogen is bled off from the high
+                           side by means of the bleed valve at the cylinder. When the high side
+                           pressure equals the low side pressure, the expansion valve is opened
+                           and the nitrogen will then bleed off from both the high and the low
+                           sides.
+
+                       •   When the pressure is off the system, any leaks, which were
+                           discovered during the testing, must be repaired.
+                                        Chapter 11 • Refrigeration Auxiliaries & Operation     407
+
+
+
+                                                                                      FIGURE 25
+                                                                                      Nitrogen Cylinder
+                                                                                      Hook-up
+
+
+
+
+Halide Torch Leak Detecting
+If the refrigerant used is a fluorinated hydrocarbon (Freon) such as R-12 or R-22,
+a further leak test may now be carried out, as follows:
+
+       •   First a small amount of the refrigerant is admitted to the system. The
+           system is pressurized by means of dry nitrogen, at the required test
+           pressures for high and low sides.
+
+       •   All joints are checked with a halide leak detector. This leak detector
+           is a burner that burns acetylene or propane gas. The air required for
+           this burning is brought in to the bottom of the burner by means of a
+           tube. If the air tube is held near a leaking pipe joint, then some of
+           the leaking refrigerant will pass up the tube to the burner and cause
+           the burner flame to become a brilliant green. In this way, any leaks in
+           the system may be found due to the presence of the refrigerant.
+
+       •   If no further leaks are discovered with the halide torch, then the
+           system is left pressurized for 24 hours. The nitrogen cylinder must
+           be disconnected when leaving the system unattended. If this is not
+           done the system could become over-pressurized, nitrogen leaked into
+           the system.
+
+       •   If after the 24-hour period there is no change in the system pressure,
+           then the system can be considered tight. The nitrogen refrigerant
+           mixture can now be bled off from both sides of the system and any
+           controls or valves that were previously removed can be re-installed.
+
+       •   The system is now ready for charging.
+       408        B2 • Third Class • SI Units
+
+
+
+                           Fig. 26 shows a halide torch leak detector.
+
+FIGURE 26
+Halide Torch
+
+
+
+
+                           Electronic Leak Detector
+
+                           The most sensitive leak detector of all is the electronic type, as shown in Fig. 27.
+
+FIGURE 27
+Electronic Leak
+Detector
+(Courtesy of General
+Electric Co.)
+                                        Chapter 11 • Refrigeration Auxiliaries & Operation        409
+
+
+This instrument is of the dielectric type, which measures a balance in
+surrounding air and then only responds to halogen gas. Referring to Fig. 28, the
+instrument is turned on and calibrated in a normal atmosphere. The leak-
+detecting probe is then passed over the surface suspected of leaking. If there is a
+leak the halogenated refrigerant is drawn into the leak sample intake side. The
+instrument will alarm, because the new gas changes the resistance in the circuit.
+
+                                                                                      FIGURE 28
+                                                                                      Schematic Of
+                                                                                      Electronic Leak
+                                                                                      Detector
+                                                                                      (Uson LP)
+
+
+
+
+ REFRIGERANT ADDITION
+
+
+Before admitting any refrigerant, the entire system is put under a very high
+vacuum. This is to remove any moisture in the system, as moisture will cause
+freezing of control valves and will combine with the refrigerant to form acids,
+resulting in corrosion of the system parts. The high vacuum in the system will
+cause the moisture to evaporate and it can then be removed in vapor form.
+
+A special vacuum pump should be used to pump the system out to a high
+vacuum. The system compressor should not be used, as the moisture and
+foreign materials in the system could damage compressor valves.
+     410     B2 • Third Class • SI Units
+
+
+
+                      After the system has been evacuated to a high vacuum by the vacuum pump, the
+                      vacuum is broken, by admitting dry nitrogen gas. The nitrogen gas is then
+                      evacuated from the system by the vacuum pump to produce a high vacuum,
+                      once more. This second evacuation will remove the last traces of moisture, from
+                      the system, and the system is now ready for charging.
+
+                      The entire system, including the compressor and controls, should now be
+                      checked to make sure it is ready, for operation.
+
+                      The refrigerant drum is then connected to the liquid charging valve, which is
+                      located in the liquid line between the liquid shut-off valve and the expansion
+                      valve. A dehydrator should be installed in the line between the refrigerant drum
+                      and the liquid charging valve. With the connection at the liquid charging valve
+                      left loose, the drum valve is cracked and refrigerant gas is allowed to blow
+                      through the charging line and out the loose connection. This is done to purge
+                      any air, from the charging line. The connection, at the charging valve, is now
+                      tightened and the refrigerant drum is inverted, in order to have liquid refrigerant
+                      flowing to the system. This arrangement is shown in Fig. 29.
+FIGURE 29
+Charging Hook-Up
+
+
+
+
+                      The liquid shut-off valve is then closed and the expansion valve is open, as the
+                      drum valve will act as an expansion valve. The condenser water supply is turned
+                      on and, if the evaporator is used to cool brine, then the brine must be circulated.
+                      The liquid charging valve is opened. The drum valve is then opened, sufficiently,
+                      to allow the refrigerant to slowly flow into the system.
+                                         Chapter 11 • Refrigeration Auxiliaries & Operation   411
+
+
+The compressor is then started and the refrigerant fed steadily to the system,
+until the correct amount has been added. The amount of refrigerant supplied to
+the system is determined by having the refrigerant drum on a weigh scale, during
+the charging period. If the receiver is equipped with a sight glass, then this will
+be an additional check on the amount of refrigerant in the system.
+
+   Note:        When handling refrigerants, the eyes should be protected with
+   goggles as even the "safe" refrigerants can cause serious injury by freezing the
+   moisture, in the eyes.
+
+When the correct amount of refrigerant has been added to the system, the drum
+and the liquid charging valves are closed. The liquid shut-off valve is then
+opened. The expansion valve controls the flow of refrigerant, to the evaporator,
+and the system is checked for normal operation. If everything is satisfactory,
+then the charging line may be disconnected, taking precautions, as the line will
+contain some refrigerant under pressure.
+
+After the system has been in operation for some time, it may be necessary to add
+small amounts of refrigerant periodically. When this is required, the refrigerant is
+usually added in its gaseous state by connecting the drum in an upright position,
+to the suction line of the compressor. When using this method, care must be
+taken that no liquid refrigerant is carried over from the drum to the compressor.
+412   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 7
+                Explain the principles of brine control in an indirect system and
+                explain the procedures for charging and controlling brine strength.
+
+
+
+
+                BRINE CONTROL
+
+
+               Brine is the name given to the solution that results when various salts are
+               dissolved in water. If a salt is dissolved in water, the freezing temperature of the
+               brine will be below that of pure water. Up to a certain concentration, the more
+               salt dissolved in the solution, the lower will be the freezing point of the brine.
+               However, if the salt concentration is increased beyond a certain point, the
+               freezing point of the brine will actually be raised, rather than lowered. Fig.30
+               shows the relationship of brine’s freezing point to its concentration of salt. A
+               Salometer is a type of hydrometer that is used to indicate the percentage of salt in
+               a solution. Therefore, a solution of any salt in water has a certain concentration
+               at which the freezing point is the lowest. A concentrated solution at this critical
+               point is called a eutectic solution. At any mixture above and below this critical
+               concentration, the freezing temperature of the solution will be higher, that is
+               above the eutectic temperature. The lowest freezing point obtainable for a
+               saltwater mixture of sodium chloride (common salt) is –21°C. This is at a
+               concentration of 23%, by weight. Using calcium chloride, the lowest freezing
+               point obtainable is –51°C, at a concentration of 29.87%, by weight.
+
+               This means that if the solution is too weak, the excess water will begin to
+               precipitate from the solution in the form of ice crystals. When the salt content
+               of the brine is in excess of the amount required for a eutectic solution, the excess
+               salt will begin to precipitate from the solution in the form of salt crystals.
+                                         Chapter 11 • Refrigeration Auxiliaries & Operation       413
+
+
+
+                                                                                        FIGURE 30
+                                                                                        Freezing Point Of Salt
+                                                                                        Brine Mixtures
+                                                                                        (Courtesy of Kenneth S.
+                                                                                        Hildebrand Jr., Oregon
+                                                                                        State University)
+
+
+
+
+ SYSTEM CHARGING & CONTROLLING BRINE STRENGTH
+
+
+Should it become necessary to add or strengthen the brine, or possibly add brine
+treatment to the system after the initial charge, the brine charging valve located
+between the brine shutoff valves and the system is used. A suitable brine-mixing
+tank is obtained and a connection is made near the bottom and this is then
+connected to the brine charging valve adjacent to the pump suction. This outlet
+connection should be protected by a suitable screen to prevent solids being
+drawn into the system. Another hose or line is taken from the brine-charging
+valve adjacent to the outlet of the chiller and led into the top of the mixing tank.
+
+To add new brine the tank should be filled with fresh water and flaked calcium
+chloride is then added. The tank is stirred until the flaked calcium chloride is all
+dissolved and a specific gravity reading, of at least 1.2, is read on the hydrometer.
+The brine pump is then started and the charging valve on the pump suction is
+opened. This will allow brine to be drawn into the system. When the contents
+of the mixing tank are drawn in, the charging valve is closed and the main line
+valve is opened so as to allow adequate mixing of the new brine with the old.
+Should the brine require strengthening or treatment to be added, then, rather
+than filling the mixing tank with fresh water, the brine charging valve on the
+pump discharge is opened with the pump operating, allowing the tank to fill with
+weak brine. More calcium chloride is added and it is then drawn back into the
+system as new brine.
+414   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 8
+                Explain refrigeration safety and environmental issues.
+
+
+
+
+               REFRIGERATION SAFETY
+
+
+
+               Code Regulations
+
+               There are special regulations in every Province dealing with refrigerating plants
+               and every engineer in charge of such a plant should be familiar with these
+               regulations. A few of the most important Regulations are outlined in the
+               following paragraphs as taken from Canadian Standards Association B-52, which
+               is recognized as law in most Provinces.
+
+               Emergency Discharge
+
+               All systems designed for operation of over 103 kPa and containing 182 kg or
+               more of Group 1 or 91 kg or more of Group 2 refrigerant shall be constructed
+               so that in case of emergency the refrigerant can be discharged by a manually
+               operated valve into the atmosphere.
+
+               The emergency discharge line shall be connected directly to the top of the
+               receiver or other vessel used for storing the refrigerant. There shall be no other
+               valve between the emergency valve and the vessel.
+
+               The emergency valve shall be installed in a glass fronted box painted bright red,
+               outside of the building and so placed that it cannot be tampered with by any
+               other than the person called upon to open the valve in an emergency.
+
+               The emergency line shall be provided with a diffuser at its upper end which shall
+               be placed above the roof and set back from the roof edge and also not less than
+               a radius of 7.6 m from any windows or other openings.
+
+               The manually operated emergency valve shall be installed on a horizontal pipe
+               outside the building.
+                                        Chapter 11 • Refrigeration Auxiliaries & Operation   415
+
+
+
+Design and Construction
+
+Every refrigerant-containing part of every item that is erected on the premises,
+except compressors, condensers, evaporators, safety devices, pressure gauges,
+control mechanisms and systems that are factory-tested, shall be tested and
+proved tight after complete installation and before operation.
+
+The high or low side of each system shall be tested and proved tight at not less
+than the lower of the design pressure (see Table 6) or the setting of the
+pressure-relief device protecting the high or low side of the system, respectively.
+
+Pressure-Limiting Devices
+Pressure-limiting devices shall be provided on all systems containing more than 9
+kg of refrigerant and operating above atmospheric pressure, and on all
+water-cooled systems so constructed that the compressor or generator is capable
+of producing a pressure in excess of the high-side design pressure.
+Pressure limiting devices shall be designed to stop the action of the compressor
+or generator at a pressure less than 90% of the pressure relief valve setting.
+Pressure limiting devices shall be connected between the compressor and the
+stop valve on the discharge side, as shown in Fig. 31. Fig. 31 also illustrates the
+arrangement of a pressure limiting device and a pressure relief valve, used with a
+refrigerant compressor.
+      416      B2 • Third Class • SI Units
+
+
+
+FIGURE 31
+Pressure Limiting
+Devices
+
+
+
+
+                        Pressure Gauges
+
+                        Pressure gauges shall be checked for accuracy prior to testing and immediately
+                        after every occasion of unusually high pressure, by comparison with master
+                        gauges or by using a dead weight tester.
+
+                        When the gauge is permanently installed on the high side of a system, the dial of
+                        the gauge must be graduated up to double the operating pressure, but in no case
+                        less than 1.2 times the design working pressure.
+
+                        Pressure Relief Devices
+
+                        Every refrigerating system shall be protected by a pressure-relief device or some
+                        other means designed to safely relieve pressure due to fire or other abnormal
+                        conditions.
+                                        Chapter 11 • Refrigeration Auxiliaries & Operation   417
+
+
+All pressure-relief devices shall be directly pressure-actuated. A pressure relief
+device shall protect each part of a refrigerating system, which can be valved off
+and contains one or more pressure vessels having internal diameters greater than
+152 mm and containing liquid refrigerant.
+
+Stop valves shall not be located between the means of pressure relief and the part
+or parts of the system protected thereby.
+
+All pressure-relief devices and fusible plugs shall be connected, as nearly as
+practicable, directly to the pressure vessel or other parts of the system being
+protected., above the liquid refrigerant level. They must be installed so that they
+are readily accessible for inspection and repair and so that they cannot be readily
+rendered inoperative. Fusible plugs may be located above or below the liquid
+refrigerant level, except on the low side.
+
+The seats and discs of pressure-relief devices shall be constructed of suitable
+material to resist refrigerant corrosion or other chemical action caused by the
+refrigerant. Seats or discs of cast iron shall not be used.
+
+All pressure-relief valves shall be set to start to function at a pressure not to
+exceed the design pressure of the parts of the system, being protected.
+
+All rupture members used in lieu of, or in series with a relief valve, shall have a
+nominal rated rupture pressure not to exceed the design pressure of the parts of
+the system being protected.
+
+Discharge of Pressure Relief Devices
+
+Discharge of pressure relief devices shall be to the outside of the building in an
+approved manner, as shown in Fig. 32. Fig. 32 also illustrates a method that can
+be used to empty the contents, of a refrigeration system, in the case of an
+emergency.
+      418     B2 • Third Class • SI Units
+
+
+
+FIGURE 32
+Pressure Relief
+Devices Discharge
+
+
+
+
+                       Pressure-relief valves may also discharge into the low side of the system,
+                       provided the pressure-relief devices are of a type not appreciably affected by
+                       back pressures and provided the low side of the system is equipped with
+                       pressure-relief devices. The relief devices on the low side of the system shall
+                       have sufficient capacity to protect the pressure vessels that are relieving into the
+                       low side of the system, or to protect all pressure vessels on the low side of the
+                       system, whichever relieving capacity is the largest.
+
+                       Fig. 33 shows an alternate arrangement for the discharge of pressure relief valves,
+                       which is permissible if the refrigerant is ammonia. With this system, the water in
+                       a tank, which shall be used for no other purpose, absorbs the discharged
+                       ammonia. This method can be used as an alternative to discharging directly into
+                       the atmosphere.
+
+                       At least 10 litres of fresh water is to be provided for every 1 kg of ammonia, in
+                       the system, and this water shall be prevented from freezing without the use of
+                       salt or other chemicals. The tank must be vented or have a hinged cover and all
+                       pipe connections shall be through the top of the tank, only. The discharge valve
+                       shall discharge the ammonia into the center of the tank near the bottom.
+                                       Chapter 11 • Refrigeration Auxiliaries & Operation    419
+
+
+
+                                                                                     FIGURE 33
+                                                                                     Ammonia System
+                                                                                     Relief Valves
+                                                                                     Discharge
+
+
+
+
+Respiratory Protective Equipment
+
+It shall be the duty of the owner of the premises to provide and maintain one
+mask or helmet where amounts of Group 2 or Group 3 refrigerants, between 45
+kg and 454 kg inclusive, are employed. If more than 454 kg of any refrigerant is
+employed, at least two masks or helmets shall be provided and maintained.
+
+Only complete helmets or masks marked as approved by the competent or
+enforcing authority and suitable for the refrigerants employed, shall be used.
+They shall be kept in a suitable cabinet located immediately outside the
+machinery room or in some other accepted accessible location.
+
+Canisters, or cartridges of helmets or masks, shall be renewed immediately after
+they have been used or the seal has been broken. If unused, the canisters shall
+be renewed not later than the date noted on the canister labels.
+420   B2 • Third Class • SI Units
+
+
+
+               Exit From Cold Storage Rooms
+
+               Any enclosed space that is maintained at temperatures harmful to health, which
+               can be entered by personnel, shall be equipped with a door that can be readily
+               opened from the inside and at least one of the following:
+
+                       (a) A suitable alarm system that can be operated from within the
+                           enclosed space.
+
+                       (b) An axe attached by a breakable chain to an accessible interior surface
+                           of the enclosed space.
+
+               Posting of Instructions
+
+               The person in charge of a refrigerating system, containing more than 23 kg of
+               refrigerant, shall post a card, as near as practicable to the refrigerant compressor,
+               giving directions for the operation of the system including precautions to be
+               observed in case of a breakdown or leak, as follows:
+
+                       (a) Instructions for shutting down the system, in case of emergency.
+
+                       (b) The name, address, and day and night telephone numbers for
+                           obtaining service.
+
+                       (c) The name, address, and telephone number of the inspection
+                           department having jurisdiction, and instructions to notify said
+                           department immediately, in case of an emergency.
+
+               The regulations summarized under the preceding headings are only some of
+               those contained in the CSA-B52. The student should be thoroughly familiar
+               with the entire contents of this code.
+

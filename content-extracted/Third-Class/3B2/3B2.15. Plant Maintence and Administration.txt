@@ -1,0 +1,1026 @@
+Part B2                            CHAPTER 15
+
+    Plant Maintenance and
+           Administration
+
+
+    Here is what you will be able to do when you complete each objective:
+
+       1. Explain typical communication and accountability structures within a
+          large facility, including the responsibilities for external communication.
+
+       2. Describe the typical components and responsibilities of scheduled and
+          preventive maintenance management programs.
+
+       3. Explain the importance and extent of record keeping and describe the
+          quality and content requirements for operating logbooks and records.
+
+       4. Using a complete boiler turnaround and inspection as an example,
+          describe project management using two methods, Gantt Chart and
+          critical path.
+
+       5. Explain the importance of procedures in the operation of a facility and
+          describe the application of well-written procedures to personnel training
+          and daily operation.
+
+       6. Explain typical environmental monitoring and management programs
+          for operating facilities
+
+
+
+
+                                                                      511
+                                      Chapter 15 • Plant Maintenance and Administration   513
+
+
+
+ OBJECTIVE 1
+Explain typical communication and accountability structures within a
+large facility, including the responsibilities for external
+communication.
+
+
+
+INTRODUCTION
+
+
+An effective communications structure within an organization is one of the key
+ingredients that will help it to operate effectively and efficiently. Good
+communication is the orderly exchange of information, ideas, attitudes, thoughts,
+opinions, and instructions.
+
+There are many means of communication in a large organization, but they can be
+grouped into three main types:
+
+       •   Written Communication: includes reports, letters, instructions,
+           notices, circulars, email and manuals. The types of manuals that one
+           can expect to see are Standard Policies and Procedures Manuals, and
+           Emergency Procedures manuals.
+
+       •   Spoken Communication: in the form of speeches, lectures, talks,
+           telephone conversations, explanations or instructions to staff, or
+           putting a case before a meeting. Meetings in their various forms can
+           play a big part in establishing and maintaining good communication
+           in an organization.
+
+       •   Visual Communication: includes posters, charts, films, exhibitions,
+           overheads, models and information that is presented by visual means.
+
+Communications Structure
+
+The communications structure of an organization deals with internal
+communications, external communications, equipment vendors, chemical
+suppliers, and office equipment vendors. This part of an organization’s
+communications structure is very important, as most companies rely on the
+various vendors for supply of equipment replacement parts, chemical supplies
+and various other supplies that are essential to the survival of the company.
+     514     B2 • Third Class • SI Units
+
+
+
+                      Fig. 1 shows the internal communication flow chart for a large organization. This
+                      chart demonstrates that effective communications in any organization must flow
+                      freely from management to the various departments and back. There is also a
+                      line drawn between the Maintenance and Operations Department to show that
+                      communications between various departments is required.
+
+                      In plant operations the communications link between Maintenance and
+                      Operations is very important, as both groups must work in harmony in order for
+                      the plant to operate at peak efficiency.
+
+FIGURE 1
+Communications Flow
+Chart
+                                       Chapter 15 • Plant Maintenance and Administration          515
+
+
+Each department will have it’s own communications flow chart. Examples are
+shown in Figs. 2 and 3.
+                                                                                       FIGURE 2
+                                                                                       Operations
+                                                                                       Communications Flow
+                                                                                       Chart
+
+
+
+
+Referring to Fig. 2 if the plant operator is having difficulty with the boiler water
+treatment for the boilers, then the operator needs to relay this to the shift
+engineer (team leader).
+                                                                                       FIGURE 3
+                                                                                       Maintenance
+                                                                                       Communications Flow
+                                                                                       Chart
+
+
+
+
+Referring to Fig. 3, if a trade’s person is having a problem with a certain piece of
+equipment, this problem needs to be brought to the attention of the trades team
+leader He or she would then ask for assistance to trouble shoot the problem
+from the other trades personnel, as well as plant operations people. If the
+problem cannot be solved at this level, the trades team leader may contact the
+vendor, or present the issue to the maintenance superintendent. The
+superintendent may ask the plant engineer for help, depending on the nature of
+the problem.
+
+If an operator is having difficulty with a specific piece of equipment, the shift
+leader should be notified, who in turn will talk to the trades team leader. The
+trades team leader will then ask one of the trade’s personnel to look at the
+problem, or to talk to the operator, to get the details of the problem first hand.
+Very often the problem can be solved at this level, and no help from the rest of
+the organization is required. (This shows the importance of the communications
+link between maintenance and operations).
+516   B2 • Third Class • SI Units
+
+
+
+               When a major piece of equipment needs to be overhauled or replaced the plant
+               manger will need to be involved, as it will mean getting the proper approvals for
+               this expenditure. If a plant is going to shut down for a turnaround, then those
+               affected by the plant shut down (supply vendors and customers) need to be
+               notified. They are notified by the warehouse and purchasing department. The
+               operations people usually notify the customers.
+
+               In the event of an environmental issue, the environmental department needs to
+               be made aware of it as soon as possible, so that the safety of the public can be
+               ensured, and so proper authorities can be notified.
+
+               When a policy change or other key information needs to be communicated to
+               everyone in the company, it is important that a communications structure be in
+               place to allow communication in a timely manner.
+                                        Chapter 15 • Plant Maintenance and Administration   517
+
+
+
+
+OBJECTIVE 2
+Describe the typical components and responsibilities of scheduled
+and preventive maintenance management programs.
+
+
+
+
+PREVENTIVE MAINTENANCE
+
+
+The objective of a Preventive Maintenance (PM) program is to discover
+developing problems and to prevent equipment malfunctions and breakdowns.
+This is accomplished by the systematic inspection and servicing of the
+equipment. The main components of a PM program are:
+
+       •   List of all plant equipment
+       •   PM inspection checklist for each piece of equipment
+       •   Inspection frequency – monthly, bi-annually, annually, every two
+           years, and so on
+       •   Deficiency repairs and instrumentation adjustments and calibrations
+       •   Record keeping
+       •   Cost management
+
+A successful PM program requires planning, estimating, scheduling, and
+controlling the maintenance work. PM work can be separated into two
+classifications:
+
+1. Mechanical work consisting of:
+
+       •   Inspecting
+       •   Adjusting
+       •   Tightening
+       •   Cleaning
+       •   Lubricating
+       •   Routine replacing of parts
+
+2. Paper work consisting of:
+
+       •   PM check lists
+       •   PM equipment history records
+       •   Preparing work orders
+       •   Parts inventory control
+      518      B2 • Third Class • SI Units
+
+
+
+                        The responsible person should therefore make a list of equipment, which would
+                        be part of the maintenance program and prepare an inspection checklist for each
+                        piece of equipment. The checklist should allow the maintenance person to
+                        reference the items listed for mechanical work. An example for an air
+                        compressor preventive maintenance program is shown in Fig. 4.
+
+                        The major components and checkpoints for the equipment are listed and room is
+                        provided to record the observations. The frequency of inspection is also
+                        indicated. Once checklists have been prepared for all critical equipment it
+                        becomes necessary to plan inspection frequency. Most often this will be
+                        accomplished during plant outage periods.
+
+                        Once the repair has been completed the information history should be entered
+                        into the PM Equipment History File. After a PM history is documented, certain
+                        observations can be made which may indicate a problem area.
+FIGURE 4
+Preventive
+Maintenance
+Inspection Sheet
+                                      Chapter 15 • Plant Maintenance and Administration   519
+
+
+
+Scheduled Maintenance Work
+
+The main components of a scheduled maintenance program are:
+
+       •   Work request system – this is a system for requesting maintenance
+           work (repair, replacement, adjustment, calibration) on a specific piece
+           of equipment. See Fig. 5. These requests are submitted either by
+           operations or maintenance personnel and given to the maintenance
+           team leader.
+
+       •   Work order requisition system – a work order requisition is created
+           from a work request. It tracks all work done and all materials used for
+           a repair, and connects the costs to the correct piece of equipment or
+           cost center. The requisition may be simple as in the small job repair
+           card of Fig. 6. It may be more detailed for larger jobs, as shown in
+           Fig. 7.
+
+       •   Scheduling system – this is affected by the priority of the work
+           request, and by availability of manpower. This is usually decided at a
+           maintenance-planning meeting.
+
+       •   Record keeping system – This system keeps a record of work that is
+           done on separate pieces of equipment, including associated costs.
+           Cards are often kept for each piece of equipment. Examples are
+           shown in Fig. 8 and Fig. 9.
+
+       •   Cost management system – this is where all equipment costs –
+           operating and repair, are tracked. This will enable management to
+           decide the cost effectiveness of a specific piece of equipment, and
+           whether it should be replaced or kept and maintained.
+      520      B2 • Third Class • SI Units
+
+
+
+FIGURE 5
+Work Request Form
+
+
+
+
+FIGURE 6
+Work Order
+Requisition Form for a
+Small Job
+Chapter 15 • Plant Maintenance and Administration       521
+
+
+
+                                             FIGURE 7
+                                             Work Order
+                                             Requisition Form for
+                                             Major Work
+
+
+
+
+                                             FIGURE 8
+                                             Equipment Record
+                                             Card
+     522     B2 • Third Class • SI Units
+
+
+
+FIGURE 9
+Equipment Record
+Card
+                                      Chapter 15 • Plant Maintenance and Administration   523
+
+
+
+ OBJECTIVE 3
+Explain the importance and extent of record keeping and describe
+the quality and content requirements for operating logbooks and
+records.
+
+
+
+RECORD KEEPING
+
+
+Indexing, storage and retrieval of plant information are fundamental to records
+management. Equally important to good records management are the setting up
+of filing systems, and deciding what needs to be filed, what can be discarded and
+how long to retain the files.
+
+Record keeping can be extensive, so it is important that the system chosen meets
+the requirements of the organization and is user friendly for the staff. Today
+many companies are storing their files electronically, but the need to have hard
+copies as a back up still exists.
+
+Record keeping is important for the Power Engineer for the following reasons:
+
+       •   Legal requirements
+       •   Analysis and decision making requirements
+
+Legal Requirements
+
+The Chief Engineer needs certain documentation to comply with the
+requirements of the following:
+
+       1. The Provincial Boiler and Pressure Vessel Act and Regulations
+       2. The Provincial Worker’s Compensation Board and Local Fire
+          Marshall Regulations
+       3. The insurance companies
+
+The requirements for the Provincial Boiler and Pressure Vessel Act and
+Engineers Regulations state: The chief engineer or building operator shall ensure
+that a log book is maintained to record any matters relating to the operation of
+the power plant. Records of the testing and servicing of safety valves and other
+safety devices and controls must also be kept.
+      524       B2 • Third Class • SI Units
+
+
+
+                         The logbook is a legal document and the operator must make every effort to
+                         write a complete log, with true and clear information, date and sign the book
+                         legibly. The logbook must be available to the Boiler Inspector and can be used as
+                         evidence in inquiries by various government agencies.
+                         Boiler registration and inspection certificates as well as Power Engineer
+                         Certificates must be kept in a conspicuous place near to the boiler house.
+                         The Chief Inspector must be kept informed of all accidents and casualties as well
+                         as any defects that would endanger the safety of the boilers and machinery.
+                         Written reports from the chief engineer are required.
+FIGURE 10
+Filing System
+
+
+
+
+                         Operating Log Sheets
+                         In a steam plant log sheets are also legal documents. Therefore it is very
+                         important that the information entered on the log sheets is accurate and legible,
+                         and easily understood by others who may need to use this information. The log
+                         sheets must be kept in a secure place in the event they will be required by the
+                         inspector, or become part of the evidence in an inquiry.
+                         The steam plant log sheets (run sheets) must contain:
+                                 •   All critical temperatures and pressures
+                                 •   Boiler fuel gas and air flows
+                                 •   Feed water flows from the feed pumps (if more then one pump is
+                                     supplying feed water to the boilers)
+                                 •   Steam production from each boiler
+                                 •   Boiler water analysis
+                                 •   Chemical feed rates
+                                 •   Continuous blowdown setting
+                                 •   Water softener through-put
+                                 •   Equipment run hours
+                                 •   Deaerator level
+                                 •   Any readings that the process requires for efficient, continuous
+                                     operation
+                                     Chapter 15 • Plant Maintenance and Administration   525
+
+
+
+
+OBJECTIVE 4
+Using a complete boiler turnaround and inspection as an example,
+describe project management using two methods, Gantt Chart and
+critical path.
+
+
+
+
+PROJECT MANAGEMENT
+
+
+Project management has three basic functions:
+
+       1. Planning
+       2. Implementation
+       3. Review
+
+Whenever a major project is scheduled for plant work such as a boiler
+turnaround and inspection, planning is required before the actual work begins.
+There are various planning programs that are used however all systems ensure
+that safety and efficiency are at the forefront of the project.
+
+Gantt Charts
+
+The Gantt chart is a widely used method for overall master planning. Individual
+jobs are listed on the left-hand column of the chart. Estimated or scheduled
+times are plotted to the right on a horizontal calendar scale as open bars, the
+lengths of which indicate the estimated job duration. Coloring the bars solid
+indicates work completed. This indicates the jobs, which are up to date, behind
+or ahead of schedule and by how much. An example of a blank Gantt chart is
+shown in Fig. 11
+      526     B2 • Third Class • SI Units
+
+
+
+FIGURE 11
+Gantt Chart
+
+
+
+
+                       Planning
+
+                       Planning a one-week boiler turnaround for repairs and annual inspection requires
+                       one month or more for preparation. This allows for the planner to develop a
+                       comprehensive program. The planner needs to know the following information:
+
+                               1.   Date required for the shutdown of the boiler
+                               2.   The extent and complexity of the forecasted work to be done
+                               3.   Date that the boiler is required for startup
+                               4.   Date that the internal inspection is to be done
+                               5.   The number of maintenance or contract workers required
+                                      Chapter 15 • Plant Maintenance and Administration   527
+
+
+With this information the planner can ensure spare parts are available and if they
+need to be ordered there will be sufficient time for delivery. The planner will
+schedule the jobs that need to be done and the number of workers required to
+do the job. From this following information a Gantt chart can be completed.
+Fig.12 shows a completed Gantt chart.
+
+       •   Boiler shutdown     00-05-03 – 16:00
+       •   Work period         00-05-04 – 07:00 to 05-08 – 16:00
+       •   Inspection date     00-05-07 – 10:00
+       •   Start up time       00-05-08 – 16:00
+
+Work to be done:
+
+       •   Clean boiler internally and inspect
+       •   Clean fireside of boiler and inspect
+       •   Boiler instrumentation checks
+       •   Overhaul No.1 boiler feed water pump
+       •   Repair 2 safety valves
+       •   Check I.D. fan bearings
+       •   Repair refractory
+       •   Replace gauge glass
+       •   Repack gauge glass isolation valves
+       •   Repack the non-return stop valve
+       •   Repair the blowdown valves
+
+Once the initial schedule has been produced it is necessary to meet with the
+maintenance personnel. At this time an estimate of the maintenance hours
+required for each trade is prepared. Changes to the schedule may also be made.
+      528       B2 • Third Class • SI Units
+
+
+
+FIGURE 12
+Gantt Chart for Boiler
+Turnaround
+                                       Chapter 15 • Plant Maintenance and Administration   529
+
+
+
+Implementation
+
+After the plan has been formulated and approved by management, the
+implementation of the pre-work phase and work phase begins.
+
+Pre-Work Phase
+
+The planner will continue to prepare and organize the project. He/she should
+keep in close communication with the maintenance and operation people so that
+the work can start on time and be carried out in a safe and efficient manner. All
+contractors must be trained on the site safety rules and the jobs that they will be
+responsible for. This training could be done the day before the work is actually
+started.
+
+Work
+
+When the work is begun all workers will know the work schedule, where the
+parts for each job are kept, tool and equipment lay down areas, time schedules
+for coffee and lunch breaks, smoking areas and all information that will assist the
+worker to do a safe and proper job.
+
+Review
+
+The planner will meet with the maintenance and operations people daily to
+review the work that was completed and discuss the schedule. If required the
+planner will rework the job plans. Senior Management of the facility must be
+notified if the time schedule is modified Communication among the whole
+project work “team” is essential in ensuring a successful turnaround of the
+equipment.
+
+The review can provide valuable future programs. If things did not go according
+to plan, the same mistakes may be repeated, unless a review is carried out, which
+recommends improvements. The review keeps all participants informed of
+problems and recommended improvements.
+
+Critical Path Method
+
+The Gantt chart is sufficient for most projects in the steam plant, however it
+does have the limitation of not signaling troubles or delays until the event has
+already occurred. This problem can be overcome with a more sophisticated
+planning technique called the Critical Path Method (C.PM). This program is
+usually a computer-based program, however it can be done manually.
+
+We will use the critical path method planning technique for the same boiler
+turnaround that we use with the Gantt chart, showing how to overcome the
+limitations of the Gantt Chart. First it is important to understand the logic of the
+critical path method.
+530   B2 • Third Class • SI Units
+
+
+
+               The critical path uses a series of connected arrows, to describe the relationship
+               between a numbers of related activities. The objective is to establish:
+
+                       •   A feasible sequence of doing work and showing this by means of a
+                           diagram or network
+                       •   The timetable for the start and finish of each job
+                       •   Where spare time occurs in the project
+                       •   Which activities are critical to ensure completion at the intended
+                           finish date
+
+               Arrow Diagrams
+
+               The network is composed of a series of connected arrows to describe the
+               interrelationship of the activities. The arrow has the following characteristics:
+
+                       • The tail represents the start of the activity
+                       • The head represents the completion of the activity
+
+                                              Activity
+               Start                                                                   Finish
+
+                       •   It is not drawn to scale, nor is it a vector
+                       •   It may be curved, bent, or horizontal
+                       •   It cannot be interrupted, or broken by another activity
+                       •   Time values can be assigned to the activity
+                       •   An activity can have zero time value
+                       •   Activity start and finish points are events
+                       •   Events have no time value
+
+                                Event                                         Event
+                                                         Activity
+
+
+
+               To construct a network, the project or area to be diagramed is subdivided into
+               the various component activities. This can be a formal or a "mental" list. It can
+               be prepared before the network is constructed or at the same time. To organize
+               the activities into a network, the following questions are asked concerning each
+               activity:
+
+                       •   What arrows (activities) must precede this one?
+                       •   What arrows (activities) can be concurrent with this one?
+                       •   What arrows (activities) must follow this one?
+                                        Chapter 15 • Plant Maintenance and Administration         531
+
+
+Based on these three questions the network can then be organized as shown in
+Figs. 13 and 14.
+
+                                                                                         FIGURE 13
+                                                                                         Network Organization
+
+
+
+
+                                                                                         FIGURE 14
+                                                                                         Network
+                                                                                         Representation
+
+
+
+
+Events
+
+An event is defined as the situation, which occurs after the completion of a
+particular activity or activities. It must precede the start of the following activity
+or activities. A junction point in the arrow diagram where the head of one or
+more arrows meet the tail of one or more arrows is an event. These events are
+sometimes called “nodes”, as shown in Fig. 15 All events must be numbered.
+      532      B2 • Third Class • SI Units
+
+
+
+FIGURE 15
+Number of Events
+
+
+
+
+                        Dummy Arrows
+
+                        Dummy arrows represent jobs with zero duration, and are noted by dotted lines.
+                        (Fig.16).
+FIGURE 16
+Dummy Arrows
+
+
+
+
+                        Suppose that jobs 1-2, 1-3, and1-4 can all start when event number 1 has been
+                        completed, and that 1-2 and 1-3 are of shorter duration than 1-4, and that they all
+                        have to be completed before 4-5 can start. To show this condition, use is made
+                        of dummy arrows. It means that activities 2-4 and 3-4 have zero duration.
+
+                        We are now ready to make a Critical Path Method network for a boiler overhaul
+                        and inspection. The following steps will be necessary after the boiler has been
+                        made safe for maintenance and the boiler turnover sheet has been completed for
+                        maintenance.
+
+                        The first step is to make a Critical Path Work Description Sheet, as shown in Fig.
+                        17, which lists each activity that needs to be done during the turnaround. The
+                        idea is to show the sequence of events in logical order without a lot of detail.
+                        Short duration activities such as the repacking of the gauge glass isolation valves
+                        and the non-return valve, and the replacing of the gauge glass can be lumped
+                        together, as shown on the description work sheet.
+                                     Chapter 15 • Plant Maintenance and Administration     533
+
+
+
+                                                                                  FIGURE 17
+                                                                                  Work Description
+                                                                                  Sheet for Boiler
+                                                                                  Overhaul
+
+
+
+
+Next, the activities are numbered on the work description sheet. Using the
+information on the worksheet, a network an initial critical path diagram can be
+drawn.
+
+For a simple maintenance job, most experienced supervisors would not need to
+make a network. If the pump were a large barrel type feed pump, it would
+obviously be more important to study an overhaul procedure for predicting
+manpower requirements and completion time. Sometimes, as in the case of a
+complete turbo-alternator overhaul, the network will be computerized to
+facilitate recalculating and changing a complex plan when unavoidable snags
+occur, such as: missing parts, which require 6 months for delivery; or a major
+machining job that can only be done in some other city.
+      534       B2 • Third Class • SI Units
+
+
+
+                           The major advantage of these complex networks is, that it allows us to schedule
+                           the required manpower efficiently and allows us to check, on any given day,
+                           which activities are critical to complete the job in the scheduled time. So far we
+                           have not talked about the critical path from which C.PM derives its name.
+
+                           Then the last thing that needs to be done is to calculate the time that each item
+                           (event) on the list in Fig.17 will take to complete, and to show it in the right-hand
+                           column on Fig.17, and above the activity line on the critical path (Fig. 18). After
+                           this is done, the network should be checked for accuracy and logic. Looking at
+                           Fig.18, the straight line 1-8 indicates the shortest time for job completion.
+                           Adding up the times gives a total of 35 hours.
+
+FIGURE 18
+Boiler Overhaul Critical
+Path
+
+
+
+
+                           If no advantage was taken of working concurrently on activities 1-9, 1-10, 1-11,
+                           2-12 2-13, and 2-14, the total time for the job to be completed would be 82
+                           hours. So effective planning of a turnaround of any type can mean significant
+                           reduction in the down time of a plant or a piece of equipment.
+
+                           The major advantage of these complex networks is, that it allows us to schedule
+                           the required manpower efficiently. It also allows us to check, on any given day,
+                           the activities that are critical to complete the job during the scheduled time.
+
+                           We have not talked about the critical path from which C.PM derives its name.
+                           When a job has been scheduled properly, there is always one way in which it can
+                           be completed in the shortest time and with the most efficient allocation of
+                           people. If, for example, during activity 2 - 14 (repairing of the blowdown valves),
+                           it was found that one of the valves was beyond repair, and that a new valve is
+                           required, the time of activity 2-14 will have to be revised. If it will take 24 hours
+                           to get a new valve, the critical path now goes from 1-2-3-4-5-6-7-8 to 1-2-14-5-6-
+                           7-8. Normally one would not redraw the diagram, but instead, with a heavy
+                           colored line, indicate that the critical path. It is labeled in Fig. 19.
+                                      Chapter 15 • Plant Maintenance and Administration        535
+
+
+
+                                                                                     FIGURE 19
+                                                                                     Boiler Overhaul
+                                                                                     Revised Critical Path
+
+
+
+
+Updating the network, after some delays in the work has occurred, is a powerful
+tool to reassess the progress of the work. This will allow the programmer to
+make decisions, which deal with delays or other changes, in the most efficient
+way. It is especially useful in very complex construction projects and total plant
+shut downs.
+
+After the shutdown is finished, it is important to review the shutdown activities.
+This is usually accompanied by a written record or summary, which is filed for
+future reference. An honest appraisal of the plan and its execution must be made
+and discussed with all the people involved. From this, valuable experience is
+gained for future programs.
+
+It is very likely that if things went wrong the same mistakes will be repeated
+unless there has been a review and recommendations for improvement. The
+summary of the review and recommendations is distributed to the various
+participants and filed in a special place so it becomes part of the planning
+process.
+536   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 5
+                Explain the importance of procedures in the operation of a facility
+                and describe the application of well-written procedures to personnel
+                training and daily operation.
+
+
+
+
+               IMPORTANCE OF PROCEDURES IN AN OPERATING FACILITY
+
+
+               Safety should be the top priority of every company, and each employee. One of
+               the most important reasons for having procedures for an operating facility is
+               safety. If one can obtain the information how to operate a piece of equipment, or
+               how to perform a specific procedure safely and efficiently, then the risk of an
+               accident or incident is mostly eliminated.
+
+               Procedures that are written properly will mention all associated hazard when
+               performing that procedure and how to deal with those hazards. This safety
+               concern is not only for the employees, and the company’s assets, but also for the
+               safety of the public. If a major incident occurs, it can impact the safety of the
+               public in the surrounding area of the facility. So the importance of having
+               properly written procedures is immeasurable.
+
+               Today’s large operating facilities consist of several different operating units. For
+               example a large operating complex may be comprised of a steam plant, and three
+               or four processing units. In order for an employee to be of maximum value to
+               the organization, and to give the employee the opportunity to become as
+               knowledgeable about the operation as possible, they need to be able to operate
+               some or all of those units. To do that requires the employee go into each unit
+               and operate in it until they are competent. This would be determined by
+               procedure check outs, and operating performance.
+
+               The length of time it will take to go through each operating unit may take several
+               years, and no one can remember all the operating details for each unit, unless
+               they are dealing with it on a shift-by-shift basis. The human mind becomes hazy
+               when it comes to details that are not processed on a regular basis. So as the
+               employee moves from one operating unit to another, the most effective way to
+               refamiliarize themselves with that new unit is to review the unit-specific
+               operating procedures.
+                                       Chapter 15 • Plant Maintenance and Administration   537
+
+
+By reviewing these unit-specific operating procedures, the employee not only is
+coming up to speed on how that specific unit is being operated, but this review
+also removes the guess work of how to perform a specific task. It is very
+dangerous to operate on the premise “I think this is the way I used to do it.” If
+not sure, ask or review the procedure.” Do not take unnecessary chances, as too many
+people have been hurt, and equipment damaged by human error.
+
+Another purpose for procedures is to standardize the way that a unit is operated.
+Having each shift operate it “Our” way loses too much efficiency. In order to
+standardize the way a unit is operated does require teamwork. First of all the
+various operating shifts (teams) need to agree on the content of the procedures
+(standardization), and secondly they need to agree to operate according to the
+procedures.
+
+If someone has a better way of carrying out a specific procedure, it should be
+shared with the rest of the operating teams, so that everyone can try it out. If the
+new way is better, the procedure manual should be updated. Then everyone
+should be notified of the change, and asked to review it, so that all operators
+follow the new procedure.
+
+Procedures also help to avoid complacency and thus the development of bad
+habits. This is not something that happens over night, but over a long period of
+time. Therefore it is important that each operator, no matter how long they have
+been operating in a unit, review the operating procedures for their specific unit,
+at least once a year. For those companies that are ISO 9000 certified, this is an
+annual requirement.
+
+Procedures are critical in the training of a new employee. Properly written
+procedures are the most valuable training tool that a new employee can have.
+This allows the new hire to read up on how to perform the various tasks in the
+unit, and to become familiar with all associated hazards of the operation of that
+operating unit.
+
+There is also the legal aspect to consider when it comes to operating procedures.
+The law requires that all companies demonstrate “Due Diligence.” One of the
+ways that this is done is by providing operating procedures. This gives the
+employees the tools to do their job safely and efficiently. Management is
+required to provide the training tools, and the time for the training to take place,
+however it is the operator’s responsibility to embrace the training.
+
+If a major incident occurs involving serious injury, loss of life, or the
+environment, very often the incident review will focus on the training of the
+employees involved. This would include proof of operating procedures, and
+training checkouts. This once again demonstrates the need for accurately written
+operating procedures.
+538   B2 • Third Class • SI Units
+
+
+
+               Many insurance companies require that a training program be in place before
+               they will provide insurance for an operating facility, as the chance of an incident
+               happening with a properly trained staff is far less then with a poorly trained staff.
+
+               There is another type of operating procedure that is critical to operation of a
+               facility, the Emergency Operating Procedures. These are procedures that are
+               used in the event that an unexpected incident (event) does occur. It is very
+               important that each operator be familiar with these procedures, and what their
+               responsibility is in the event that an emergency does occur.
+
+               We have discussed the importance of having operating procedures. To ensure
+               these procedures are correct and current, a system needs to be put in place so
+               they are regularly reviewed and updated as required.
+
+               Personnel Training and Daily Operation
+
+               The training of a new employee will be directly affected by how well the
+               procedures are written. All operating procedures should reference how they
+               affect other parts of the operation, and what procedures will be affected by it. It
+               is very seldom that a piece of equipment is a stand-alone item.
+
+               An operating procedure that is properly written will allow a new employee to
+               take a copy of a particular procedure, go into the operating unit, and under the
+               watchful eye of the trainer, be able to complete the task at hand using a
+               combination of general knowledge of the equipment or process and the
+               procedure.
+
+               An example would be the start up of a boiler. The procedure for the safe start-up
+               of the boiler should include all the associated hazards, and how to deal with
+               them. If any of the associated hazards are controlled products, then the
+               procedure should reference the WHMIS book that each plant control room must
+               have.
+
+               The boiler start-up procedure should include the step-by-step process to follow
+               in order to start up the boiler in a safe and efficient manner. It should also
+               reference what other parts of the operation it will affect, and what other
+               procedures need to be carried out. Some of these procedures will need to be
+               done prior to the boiler start-up, and some before the boiler is put on line.
+
+               If by following the boiler start-up procedure, some key steps are missed. They
+               should be noted and the procedure changed immediately. The procedure should
+               be circulated to the other shift teams, for review and comments, and after
+               agreement on the procedure change, the final draft of the procedure is issued.
+               Then this change should be review by all operations people.
+                                        Chapter 15 • Plant Maintenance and Administration   539
+
+
+The written procedures are the trainee’s bible. It is very important that the trainer
+be familiar the contents of the procedures, so the trainee is reading and being
+told are the same. During the training period of a new employee, it is very
+important that they are trained in accordance with the operating procedures that
+all operations people have agreed upon. Nothing is more confusing for the
+trainee than to study a procedure and then have the trainer show them how to
+perform that particular task another way. This erodes the credibility of the
+trainer, the procedures, and improves the chances of the trainee picking up bad
+habits, or being involved in an incident.
+
+These procedures also are very helpful when performing tasks that are not done
+very often, or when an unusual problem occurs with a particular piece of
+equipment.
+
+An example would be the start-up of a steam driven electric generator. This is a
+piece of equipment that would not normally be shut down except for turnaround
+or in an emergency. In this example you may miss the start-up for a year or two,
+if the turnaround happens on your days off, or if you are operating in another
+area of the plant. In this case you should be review the start-up procedure for the
+steam turbine and generator. You should also review the other procedures that
+this start-up will affect. By reviewing the appropriate procedures, you will be
+taking the guess work out of the start-up process, and avoid equipment damage
+or a prolonged shut down.
+
+When moving into another operating unit, the first thing one should do is review
+the unit operating procedures. This will update you on the procedures for the
+unit, and remove the guesswork. This also will help you to identify some of the
+bad habits that some of the existing employees may have developed. When
+training a new employee or someone that has just moved into a new operating
+unit, the learning or the re-learning curve can be quit steep for the trainer as well.
+In the daily operation of a facility questions will arise about a specific piece of
+equipment, like where the high level shut down is set on a vessel, or where the
+high temperature is set for a bearing on a pump. It is impossible to remember
+every set point, but very often it can be found in the operating procedures, or in
+the database of the computer control system for your particular operation.
+
+The review of the operating and emergency procedures is very important, and as
+mentioned earlier, mandatory in some cases. A good habit to get into is
+reviewing operating procedures and emergency procedures whenever you have
+some spare time on shift. This will keep you informed of changes and emergency
+procedures.
+540   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 6
+                Explain typical environmental monitoring and management
+                programs for operating facilities.
+
+
+
+
+                ENVIRONMENTAL MANAGEMENT PROGRAMS
+
+
+               The major focus of an Environmental Management Program is two pronged:
+
+                       •   Protection of the Environment – air, water and soil
+                       •   Public Awareness
+
+               Protection of the Environment
+
+               To protect the air, water and soil requires that the company be familiar and keep
+               current with all government regulations pertaining to these three critical items. It
+               is then the company’s responsibility to set up a program that will help them to
+               achieve compliance with these government regulations.
+
+               This program will have three main components:
+
+                       •   Training
+                       •   Monitoring
+                       •   Reporting
+
+               It is very important that employees working in positions that could affect the
+               environment receive the appropriate training in environmental regulations, and
+               environmental procedures. Some of the training that the employees should
+               receive is TDG – Transportation of Dangerous Goods, and WHMIS –
+               Workplace Hazardous Material Information Systems.
+
+               To be able to effectively monitor the air, water and soil quality will require the
+               setting up of air quality monitoring trailers, ground water observation wells, and a
+               soil-sampling program. A reporting mechanism must be set up by the company,
+               that will meet government requirements for the reporting of all air, water and soil
+               contamination. The company must ensure that all of its employees are familiar
+               with the reporting procedures. It is also very important that all licensing
+               agreements are in place and current.
+                                        Chapter 15 • Plant Maintenance and Administration   541
+
+
+
+Public Awareness
+
+This is perhaps the most difficult part of the environmental management
+program, as dealing with the public can be a very stressful job. It is very
+important that the company keep in touch with the community they are in. This
+can be done either by public information sessions, or by mailing out information
+brochures through the mail. The purpose of these information sessions and
+brochures is the sharing of information with the public about what the company
+is doing, and future plans they may have.
+
+Depending on the nature of the operation, it may be necessary to distribute to
+those living within a certain radius of the facility a list of emergency telephone
+numbers that they can call if they have any concerns about the operation of the
+facility. These same people should also have an emergency evacuation plan, in
+the event that they need to evacuate their homes or place of business due to an
+emergency situation at the plant.
+
+Environmental Monitoring
+
+This was mentioned in the above section, but because of its importance, it
+warrants further discussion. When monitoring air quality the monitoring trailers
+need to be checked regularly to see if any air quality violations took place and
+when. This permits appropriate reports to be submitted to the government’s
+environmental agency.
+
+In some operations the plant emissions are monitored hourly and a daily report is
+generated and either kept for future reference, or sent to the environmental
+agency for their records. These records tell the operators and the government
+how close the company is to exceeding their daily, or monthly emission limits,
+thus giving the operation staff the opportunity to make process adjustments to
+avoid exceeding their emission licensing agreements.
+
+There is also the issue of air quality in buildings that contain asbestos insulation.
+A lot of the older plant buildings – boiler houses, compressor buildings, inlet
+separator buildings contain a lot of asbestos insulation. This type of insulation
+was used in the ceilings, walls, and on the building beams. Today, those
+companies that have buildings with asbestos insulation must ensure that all the
+insulation is sealed. This is done to prevent any asbestos fibers from being
+released into the atmosphere, and being inhaled by the people in and around
+these building, as they are harmful to one’s health.
+
+These buildings must be inspected regularly to ensure that the seals are not
+breaking down. Those people doing these inspections must wear proper
+protective clothing, to protect themselves from inhaling asbestos fibers. If any
+repair to the seals is required, or if any of the asbestos insulation is to be
+removed, the workers must be provided with the appropriate protective clothing.
+The employer must ensure that employees are familiar with the hazardous and
+the safety procedures required, when working with asbestos.
+542   B2 • Third Class • SI Units
+
+
+
+               The monitoring of ground water quality is another important aspect of
+               environmental monitoring. This is done by drilling ground water observation
+               wells, or Piezometer Wells as they are sometimes called. These are placed in the
+               vicinity of the large holding ponds or at locations like an underground storage
+               tank where it is felt that ground water contamination may occur. To check if the
+               soil within a plant area has been contaminated, soil samples from various
+               locations in the plant are collected and then analyzed for specific contaminants.
+
+               Another pollutant that has not been discussed is that of noise pollution. This can
+               be just as irritating as any of the other forms of pollution. Taking noise readings
+               around the plant monitors this.
+
+               It is very important that pollution of the air, water and soil be kept to a
+               minimum, as it can have an adverse effect on the health of the workers in the
+               plant, as we as the health of those living close to the facility. Failure to control
+               the emissions could result in the company losing their operating license.
+

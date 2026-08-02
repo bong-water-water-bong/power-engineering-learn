@@ -1,0 +1,582 @@
+                                                                          4th Class • Part B1
+
+                                                          CHAPTER 91
+
+                    Oil Burners for Heating Boilers
+
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the various oil burners used on heating boilers.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe air, steam and mechanical oil atomizing burners for boilers.
+
+    2. Describe the auxiliary equipment needed for an oil combustion system.
+
+    3. Describe the design and operation of fuel oil systems, including storage.
+
+
+
+
+                                                                                                419
+              Unit 21 • Chapter 91 • Oil Burners for Heating Boilers
+420
+
+
+
+
+      Fourth Class • Part B1
+Unit 21 • Chapter 91 • Oil Burners for Heating Boilers                                                                421
+
+
+
+  O BJECTIVE 1
+    Describe air, steam and mechanical oil atomizing burners for boilers.
+
+
+
+
+OIL BURNERS
+Before oil can be burned properly, it must be broken up into a fine spray or vapour. This breaking up of the
+oil is known as atomization. Think of an atom as being the smallest particle of an element which still displays
+the properties of the element. Here, atomization would be equivalent to breaking the fuel into the smallest
+“particle” possible. This is necessary to ensure good O2 to fuel contact and as rapid a combustion process as
+is practical.
+Heavy oils must be heated to approximately 95°C (203°F) before they can be atomized, thus steam is a
+popular atomizing medium. Light oils do not require preheating and atomization can be accomplished by
+other means.
+Various designs of burners are used to provide the atomization; the most common types used for heating
+boilers are the gun type and the rotary type.
+Oil burners can be divided into three classes:
+     • Air and steam atomizing burners (low pressure)
+     • Mechanical or pressure atomizing burners (high pressure)
+     • Centrifugal or rotary cup burners
+
+Air Atomizing Oil Burner
+The air atomizing burner is commonly used on larger package boilers. It uses compressed air at about 100
+kPa (15 psi) as atomizing air (also called primary air). Figure 1 shows a diagram of the front part of this burner,
+called the burner nozzle.
+
+ Figure 1          Air Atomizing Burner Nozzle
+
+
+
+
+The oil is supplied under pressure to the burner tip through the centre tube, while the air flows through the
+outer tube. In the gun tip, the oil is forced through a number of small holes into the path of the air at or near
+a 90° angle, which acts to shear and thus atomize the oil. The air-oil mixture then leaves the burner through
+the tip nozzle which is designed to force the mixture into a cone-shaped, swirling pattern so it will mix easily
+with the secondary air supplied around the burner. The secondary air vanes, or tubulators, are usually angled
+so as to cause the air to have a swirling motion.
+
+
+
+
+                                            Fourth Class • Part B1
+                                                             Unit 21 • Chapter 91 • Oil Burners for Heating Boilers
+422
+
+
+       Figure 2          Burner Nozzle Parts
+
+
+
+
+      Air atomizing burners require a compressed air supply. Usually, a small rotary air compressor is mounted on
+      (or near) the front of the boiler. The compressor is driven either directly by a small electric motor or by a V-
+      belt and motor combination, which also drives a fan supplying the secondary air to the furnace.
+      This type of burner can be used for light oils and also for heavier oils that are preheated.
+      Most industrial burners use steam for atomization instead of air (primary air). Generally, the principle of
+      operation of a steam atomizing burner is much the same as that of the air atomizing burner.
+      The amount of fuel supplied to the burner can be varied to meet the changing load requirements. For this
+      reason, the air atomizing oil burner is classified as a modulating type of burner.
+
+      Mechanical Pressure Atomizing Oil Burner
+      The concept of this type of burner is to force the fuel through a very fine nozzle port, less than 1 mm diam-
+      eter. This type of burner, also called a pressure atomizing or mechanical pressure atomizing burner, comes
+      in two varieties:
+           • The constant capacity burner, which supplies a specific amount of oil at a constant pressure to the
+             furnace.
+           • The modulating pressure burner, which can vary the amount of oil supplied to the furnace to meet a
+             varying heat load. It can be kept in continuous operation except for very low boiler loads.
+      Constant Capacity Mechanical Atomizing Oil Burner
+      The oil is supplied to the burner nozzle under high pressure, about 700 kPa, by the fuel pump. In the nozzle,
+      oil is forced through small radial slots cut in the tip of the disc. The radial slots give the oil a swirling action.
+      The oil then passes through the orifice in the tip and enters the furnace. When the oil passes through the
+      orifice, its pressure drops to furnace pressure, resulting in a large increase in velocity. The nozzle also causes
+      the oil to break up into a spray of minute droplets in the shape of a spinning cone. This action is similar to the
+      adjustable nozzle on a garden hose when adjusted so that a fine mist is obtained.
+      The angle and depth of the slots in the disc determine the amount of spin imparted and the angle of spray.
+      The size of the orifice in the tip determines the nozzle capacity.
+      Because of the high oil pressure used in this type of burner, the slots in the disc and the orifice in the tip are
+      very small, and therefore more susceptible to clogging. For this reason, this burner must always be equipped
+      with a fine strainer either directly fitted in the nozzle, as shown in Figure 3, or in the supply line near the
+      burner.
+
+       Figure 3          Burner Nozzle Parts
+
+
+
+
+      Since this burner is designed for a specific pressure at the burner tip, reduction of oil pressure to reduce the
+      firing rate will result in poor atomization. Therefore, this burner can only be operated continuously when the
+      boiler is on full load. When the load is less than maximum boiler capacity, the fuel supply can only be reduced
+      by operating the burner on an on-oﬀ cycle.
+
+
+
+
+                                                   Fourth Class • Part B1
+Unit 21 • Chapter 91 • Oil Burners for Heating Boilers                                                             423
+
+
+The high-pressure atomizing oil burners used for domestic and commercial type heating boilers (except for
+large capacities) are often built as packaged units. Therefore, the burner comes complete with:
+     • Oil pump
+     • Fan
+     • Electric motor drive
+     • Ignition transformer
+     • Igniter
+The unit, mounted on an adjustable pedestal, is placed in front of the boiler so that the air tube with burner
+sticks through the firing opening of the furnace.
+Figure 4 shows a sectional view of a packaged type burner used for domestic fuel oils (No. 1 and No. 2).
+
+Figure 4          High-Pressure Atomizing Burner
+
+
+
+
+Modulating Capacity Mechanical Atomizing Oil Burner
+The operation of this burner, also called a wide-range pressure atomizing burner, is quite similar to that of
+the constant capacity oil burner. However, the amount of oil atomized by this burner can be regulated to
+match the heat demand. A diagram illustrating all the main parts of this type of burner is shown in Figure 5,
+while Figure 6 shows a cross-sectional view of the modulating nozzle.
+
+Figure 5          Parts of Modulating Pressure Atomizing Oil Burner
+
+
+
+
+As in the on-oﬀ type burner, all the oil required for maximum load is delivered to the furnace via the radial
+slots in the disc, the swirling chamber and the orifice in the tip. However, when the boiler load is below maxi-
+mum capacity, the amount of oil supplied by the burner is reduced accordingly by bleeding oﬀ part of the
+oil from the swirling chamber through a special channel in the disc and barrel. This procedure allows the oil
+to flow back via the return line to the fuel tank. The remainder of the oil passes through the orifice into the
+furnace. The amount of oil bled oﬀ is regulated by a control valve in the return line.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                           Unit 21 • Chapter 91 • Oil Burners for Heating Boilers
+424
+
+
+      Figure 6          Nozzle of Modulating Oil Burner
+
+
+
+
+      The use of a modulating pressure atomizing oil burner makes it possible to keep the burner in continuous
+      operation while maintaining constant steam pressure or hot water temperature at widely varying loads.
+      Mechanical atomizing oil burners can be used for light furnace oils as well as heavy fuel oils, the latter
+      requiring preheating to approximately 95°C.
+      Many packaged firetube boilers are equipped with oil burners that can be operated at either a low or a
+      high firing rate. Basically, these burners consist of a combination of 2 or 3 burners set in a “cluster.” A single
+      burner, the primary or “pilot” burner, is lit by an interrupted or intermittent pilot. It remains on at all times
+      that the boiler calls for heat. If the remaining burners in the cluster are required, they are lit by this primary
+      or pilot burner.
+      The cluster of burners consists of pressure atomizing oil burners of fixed capacity (on-oﬀ type); modulation
+      of the firing rate is achieved by controlling the number of burners in operation, depending on the firing rate
+      required to meet the load demand.
+      Some boilers are equipped with one constant capacity pressure atomizing burner for start-up and low firing,
+      while a modulating type burner is used as a second burner to regulate the firing rate when load demand
+      increases.
+
+      Rotary Cup Oil Burner (Centrifugal Atomizing Burner)
+      The rotary cup oil burners shown in this chapter are designed to burn No. 5 and No. 6 industrial fuel oils.
+      However, rotary burner units are available for use with light domestic oils, No. 1 and No. 2.
+      The rotary cup oil burner shown in Figure 7 is often used for larger sized packaged boilers. In this type, the oil
+      is pumped to the inside of a cup which is being rotated at about 3,500 r/min by an electric motor. Centrifugal
+      force causes the oil to be thrown oﬀ the cup’s rim in a fine spray. Primary air is forced by a fan into the path
+      of the oil spray, in a whirling motion. Additional secondary air for combustion is supplied to the oil spray as
+      it leaves the burner.
+      As the oil leaves the end of the rotating cup, it enters the primary air stream at or near a right angle and here
+      the air tends to shear or “atomize” the oil. The appearance of the fuel at this point is not unlike candy floss
+      which is “cobweb” in appearance as it is spun in the floss developing machine.
+      Almost all rotary cup oil burners are of the constant capacity type and are used with on-oﬀ firing control.
+
+      Figure 7          Operating Principle of Rotary Cup Oil Burner
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 21 • Chapter 91 • Oil Burners for Heating Boilers                                                                  425
+
+
+
+  O BJECTIVE 2
+    Describe the auxiliary equipment needed for an oil combustion system.
+
+
+
+
+AUXILIARY EQUIPMENT FOR FUEL OIL SYSTEMS
+Fuel oil systems require several types of auxiliary equipment which are discussed in the following sections.
+
+Fuel Oil Pumps
+All oil-fired boilers require a fuel oil pump to transfer oil from the storage tank to the burner and to build up
+suﬃcient oil pressure in the burner nozzle to achieve proper atomization. Rotary pumps, such as the external
+or internal gear pumps, are the most common type of pumps used for this purpose.
+The CSA B139-04 Installation Code for Oil Burning Equipment states that for fuel oil pumps the maximum
+lift, measured from the bottom of the supply tank, imposed on a fuel oil pump shall be 4.0m (16ft). When
+the fuel oil pump is located above the supply tank, the pump and supply piping shall be installed to avoid air
+locks.
+The pumps are either single-stage or two-stage models.
+
+Single-stage
+A single-stage pump is used on a single-pipe system, which has a short connecting line between the pump
+and fuel tank with the tank mounted above the level of the pump. A single stage pump has one set of gears to
+act as suction and pressurized discharge. The theoretical limit for a single stage pump for suction lift is under
+4 metres. Over 4 metres, a two stage pump should be used. A single pipe system would be used where the
+pump and burner are matched, that is the pump sends only enough oil to the burner. This would be used
+with constant capacity burners.
+
+Two-stage
+Two-stage pumps are used in systems equipped with two lines a supply and a return, between the pump
+and tank. The return line is used to return part of the excess oil pumped to the burner. Two-pipe systems
+are commonly used when the fuel tank is placed a considerable distance from the pump and/or the tank is
+placed below the level of the pump. These conditions may create a vacuum in the fuel supply line, resulting
+in air being drawn into the pump unit.
+The two stage pump has two sets of gears, one to suck the oil into the pump, and discharge it into a reservoir
+in the pump body for the second stage gears to pressurize it and discharge it to the burner. The two pipe
+system is used more with multiple burners or modulating burners. The pump will be sized to supply more
+oil than is normally necessary for the burner at most loads. The pressure regulator/modulating valve, will
+bypass the extra oil back to the tank.
+In either case the lines must be air tight to eliminate air leaks into the oil lines. This is especially crucial when
+the oil tank is below the burner pump, and the oil must be lifted to the pump suction.
+
+
+
+
+                                             Fourth Class • Part B1
+                                                         Unit 21 • Chapter 91 • Oil Burners for Heating Boilers
+426
+
+
+      Electric Ignition
+      Electric ignitors are generally used for the oil burners on packaged firetube boilers. The main components
+      of an electric ignition system are the step-up transformer and two electrodes. To be able to ignite the fuel-
+      air mixture at start-up, a very hot spark is required between the tips of the two electrodes. To achieve this
+      spark, a step-up transformer is used which boosts the applied voltage from 120 volts to 10 000–12 000 volts.
+      The electrodes are made of stainless steel mounted in ceramic insulators. The tips of the electrodes are po-
+      sitioned somewhat above and slightly in front of the tip of the burner.
+
+      Figure 8          Electrode Settings
+
+
+
+
+                                     (Courtesy of Volcano)
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 21 • Chapter 91 • Oil Burners for Heating Boilers                                                                 427
+
+
+The diagram in Figure 8 shows the proper setting of the electrodes in relation to the burner tip as used by one
+manufacturer; however, keep in mind that these settings diﬀer on other boilers. Always check your boiler
+manual for the correct setting before making any adjustments.
+When the burner consists of a cluster of nozzles operating independently, only the low-fire nozzle (pilot
+nozzle) is lit electrically. The other nozzles are then lit by the flame of the pilot nozzle.
+Instead of electrodes, a spark plug is sometimes used to light the burner. In principle, the ignition procedure
+is the same as with the use of electrodes.
+Weak ignition, improper adjustment of the electrodes, and poor insulation may cause delayed ignition
+resulting in a puﬀ back. A puﬀ back is caused by a larger than normal amount of combustible mixture in
+the furnace. When ignited, a momentarily high pressure is created, causing blow back into the boiler room
+through air intakes and observation openings. It actually is a small explosion. When the fireside of the boiler
+is not too clean, a puﬀ back may blow a considerable amount of soot into the boiler room necessitating a
+major cleaning job.
+Immediate attention should be given to the ignition system when puﬀ back occurs at startup of the boiler
+since neglect may lead to a more serious furnace explosion.
+
+Solenoid Valves
+Solenoid valves are used in fuel oil supply systems to start and stop the flow of oil to the burners. A type of
+solenoid valve used for this purpose is described in the chapter Gas Burners for Heating Boilers.
+
+Fuel Oil Filter
+The oil supplied to the burner must be absolutely free of dirt, rust particles and other impurities to prevent
+clogging of the fine channels and the orifice in the nozzle. It is common practice to install a filter in the
+supply line between the storage tank and fuel pump even when the pump or burner is equipped with an
+internal filter. A common type of filter used for this purpose is the cartridge filter illustrated in Figure 9.
+
+ Figure 9          Fuel Oil Filter
+
+
+
+
+                 (Courtesy of General Filters Inc.)
+The filter consists of three main parts:
+     • Cast-iron top with inlet and outlet openings and vent screws
+     • Filter cartridge made of layers of wool felt
+     • Steel cap which encloses the cartridge
+The whole unit is held together by a single bolt. This filter is not only eﬀective in the removal of fine particles,
+but it also absorbs a certain amount of moisture.
+
+
+
+
+                                            Fourth Class • Part B1
+                                                           Unit 21 • Chapter 91 • Oil Burners for Heating Boilers
+428
+
+
+      Cutoff/Pressure Relief Valves
+      In fuel oil supply systems for pressure atomizing burners, the oil pump draws the oil from the tank via the
+      supply line and filter, and discharges it under high pressure into the burner supply line, as shown in Figure 10.
+      For light oils, this pressure is in the 550-700 kPa range; higher pressures are often used for heavier oils.
+      The capacities of the sprayer plate in the nozzle of a fixed capacity burner and the fuel pump usually do
+      not match. Often, the oil pump supplies more oil than the sprayer plate in the burner nozzle is designed to
+      discharge at a certain pressure. This situation could result in an excessive pressure buildup. The oil pressure
+      at the burner must be kept at a constant value near the design pressure since too high a pressure would
+      cause an excessive amount of fuel to enter the furnace. Since the fan is adjusted to supply the amount of
+      combustion air required for the oil discharged from the nozzle at design pressure, incomplete combustion
+      would take place.
+
+      Figure 10         Schematic of Oil Flow to High-Pressure Atomizing Burner
+
+
+
+
+      To prevent the pressure at the burner from exceeding the design pressure, a relief (or regulating) valve is in-
+      stalled in the discharge line of the pump. This valve is spring-loaded, and will open up and release the excess
+      fuel as soon as the set pressure is reached. The released oil is then bypassed back to the strainer or system,
+      or back to the fuel tank in a two-pipe system. Figure 10 shows the basic design of this valve.
+      The oil pressure at the burner nozzle should not drop too low, otherwise the atomizing action of the sprayer
+      plate will deteriorate. A cutoﬀ valve (Figure 10) is installed in the line to the burner preventing oil flow at a
+      pressure at which poor atomization would occur. The valve stem is connected to a bellows, on which the oil
+      exerts an upward force which tends to open the valve. A closing spring exerts a downward force on the bel-
+      lows tending to close the valve. When the oil pressure is below the minimum needed for proper atomization,
+      the spring will keep the valve closed. As soon as the pressure builds up above this minimum, the upward
+      force of the oil on the bellows overcomes the downward force of the spring and the valve opens up, allowing
+      oil to flow to the burner.
+      The pressures at which cutoﬀ and pressure relief valves are set to open will vary from one system to another,
+      depending on the type of sprayer plate used and properties of the fuel. For each valve, this pressure can be
+      adjusted by increasing or decreasing the tension of the closing spring by means of the adjusting screw. Cutoﬀ
+      and pressure relief valves are usually combined as a single unit.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 21 • Chapter 91 • Oil Burners for Heating Boilers                                                             429
+
+
+Time-Delay Oil Valve
+When an oil- or gas-fired boiler with mechanical draft is started, it is necessary to pass a flow of air through
+the boiler first, to purge all flue gas passages of any combustible vapours left behind from the previous com-
+bustion cycle or introduced by leakage of fuel valves. To prevent the possibility of a furnace explosion, this
+purging must be done before the igniter is energized and fuel is supplied to the burner nozzle.
+On larger automatically-fired heating boilers, the duration of the purging cycle, time of ignition and fuel sup-
+ply are all controlled in the proper sequence by a programming control which delays the fuel supply to the
+burner by means of a regular solenoid valve.
+Smaller oil-fired heating boilers are often equipped with a packaged burner system, as described above,
+controlled by a simple control relay. This type of burner uses a single electric motor to drive the combustion
+air fan, as well as the fuel pump.
+To delay the flow of oil to the burner on start-up until the furnace has been properly purged, a time-delay
+oil valve is installed between the pressure regulating valve and the burner. When the control relay starts the
+burner motor on demand for heat, it allows a purging cycle of 10–15 seconds before the igniter is energized.
+The time-delay oil valve is adjusted to open automatically and allow oil flow to the burner from 5–15 seconds
+after the start of the igniter.
+The proper timing and operation of this valve are vital to prevent a furnace explosion during start-up. Should
+the valve malfunction, the burner should be taken out of service for repair immediately.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                          Unit 21 • Chapter 91 • Oil Burners for Heating Boilers
+430
+
+
+
+        O BJECTIVE 3
+          Describe the design and operation of fuel oil systems, including storage.
+
+
+
+
+      BASIC FUEL OIL SYSTEMS
+      Fuel oil systems diﬀer depending on the type of burner used, the number of burners, the type of fuel (light
+      or heavy), the method of burner control and whether the system is one- or two-pipe. Basic diagrams of the
+      most common fuel systems, each with a description of its operation, are given in the following sections.
+
+      Single Fixed Capacity Burner
+      Figure 11 shows a schematic diagram of a high-pressure atomizing burner with fixed capacity similar in de-
+      sign to the packaged burner type shown in Figure 4. The burner is equipped with most of the required com-
+      ponents discussed previously. Its operation is controlled by the operating pressure or temperature control
+      on the boiler on an “on-oﬀ ” cycle.
+      When the operating control senses a heat demand, it energizes a programming relay which, in the proper
+      sequence, starts the electric motor driving the combustion air fan and fuel pump. The operating control also
+      energizes the ignition system and the fuel solenoid valve in the oil supply line from the tank (not shown in
+      diagram). The burner fires and continues to fire until the operating control is satisfied (temperature or pres-
+      sure is at the upper limit). The system then shuts down and waits for the operating control to sense demand
+      again.
+
+      Figure 11          Schematic Diagram of High Pressure Atomizing Burner
+
+
+
+
+      System with Multi-Burners
+      These systems come with burners having two or three fixed capacity nozzles.
+
+      Two Fixed Capacity Nozzles
+      Figure 12 shows a diagram of a burner system with two nozzles. The primary nozzle is used for start-up and
+      low demand firing, whereas the secondary nozzle is used in conjunction with the primary nozzle when the
+      heat demand is high. The oil pump is arranged for a two-pipe system (supply and return). The oil supply pres-
+      sure to the nozzles is maintained at about 690 kPa (100 psi) by the pressure relief valve in the discharge of
+      the pump (not shown).
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 21 • Chapter 91 • Oil Burners for Heating Boilers                                                            431
+
+
+Figure 12         Schematic Diagram of a System with Two Fixed Capacity Nozzles
+
+
+
+
+The operation of the burner system is as follows:
+       Low Fire Start: the primary nozzle starts firing when the primary oil solenoid valve is opened by the
+       combustion control in the proper sequence on heat demand.
+        High Fire: when heat demand is high, the secondary or high-fire nozzle,controlled by the secondary
+        or high fire solenoid valve, is put into operation by the high-fire demand pressure or temperature
+        control in series with the combustion control. The secondary oil solenoid valve cannot be opened
+        unless the fuel leaving the primary nozzle has been ignited and the flame is recognized by the com-
+        bustion control.
+        Low-High-Low: depending on heat demand, the firing rate is alternated between high and low firing.
+        When demand is very low, only the low fire nozzle is operated on an on-oﬀ cycle.
+
+Three Fixed Capacity Nozzles
+To match the firing rate even closer to the heat demand than is possible with a burner having two fixed capac-
+ity nozzles, some manufacturers equip their boilers with a burner consisting of a cluster of three nozzles.
+These nozzles may have equal fuel capacities, but more often, the capacities of the intermediate and high fire
+nozzles are higher than that of the low fire nozzle. This arrangement makes it possible to warm the boiler up
+slowly at the lowest firing rate. A diagram of the oil supply to the three nozzle burner is shown in Figure 13.
+
+Figure 13         Oil Flow Diagram to Three Nozzle Burner
+
+
+
+
+                       (Courtesy Cleaver-Brooks)
+
+
+                                           Fourth Class • Part B1
+                                                          Unit 21 • Chapter 91 • Oil Burners for Heating Boilers
+432
+
+      Once the boiler is in operation and the demand for heat is increased, a “high fire” switch will activate the
+      air damper so that it begins to move toward high fire. At about 50% of the way there, the intermediate auto
+      fuel valve opens and places the intermediate or secondary burner into operation. The primary burner will
+      ignite it.
+      At about 75% travel toward high fire, the high fire fuel valve opens and the third (tertiary) burner will be ig-
+      nited by the two already in service. The boiler will now remain on high fire until the high fire switch opens.
+      At this point, the tertiary fuel valve closes and the air damper motor begins to move toward low fire. At about
+      50% travel, the secondary fuel valve closes and the air damper continues toward low fire.
+
+      System with Modulating Burner and Pilot
+      Oil is pumped to the burner nozzles at about 1380 kPa. The pilot nozzle is of fixed capacity and supplied via
+      a solenoid valve operated by the programming combustion control. The main nozzle is of the variable capac-
+      ity type. Oil supply to it is controlled by a solenoid valve also operated by the combustion control. The flow
+      rate of the oil through the nozzle is regulated by a modulating valve in the return line from the nozzle which
+      bleeds oﬀ part of the oil supplied to the nozzle depending on firing rate required in relation to the heat de-
+      mand. This modulating valve is operated by the pressure control. A schematic of a modulating burner and
+      pilot system is shown in Figure 14.
+
+      Figure 14         Schematic of Fuel System with Modulating Burner and Pilot Nozzle
+
+
+
+
+      Operation
+          1. On a low fire start, the pilot solenoid valve is opened by the programming control in the proper start-
+             up sequence. The pilot flame is ignited.
+           2. The flame sensor lights the pilot flame and signals the programming control. The control then opens
+              the main oil solenoid valve.
+          3. The main oil solenoid valve opens supplying oil to the main nozzle. However, the modulating valve
+             input control valve is kept open during start-up so that oil flow through the main nozzle is kept at the
+             minimum firing rate. The main nozzle flame is now ignited by the pilot.
+          4. After the main nozzle flame is established, the pilot solenoid valve closes and the modulating valve is
+             adjusted by the pressure control to regulate the oil flow to the main nozzle for the firing rate match-
+             ing the heat demand.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 21 • Chapter 91 • Oil Burners for Heating Boilers                                                           433
+
+
+FUEL OIL STORAGE
+Fuel oil systems must be installed in accordance with the regulations of the National Board of Fire Under-
+writers, and any Provincial or State Code which may be applicable to your locality. Fuel oil storage tanks and
+their location must also satisfy any local bylaws or other existing codes.
+A typical furnace and oil storage tank installation for domestic and small commercial applications is shown
+in Figure 15. It includes a tank, hand shutoﬀ valve, filter and trap combination, and a copper supply line be-
+tween the tank and burner. This is a one-pipe system. The tank is located in the furnace or boiler room.
+Regulations require that the storage tank should be at least 2.1 m (7 ft) away from the furnace. The oil fill
+cap must be at least 1.6m (5ft) from any building opening, and the vent must be at least 0.6m (2ft) from any
+building opening.
+
+Figure 15         Fuel System with Indoor Storage Tank
+
+
+
+
+The highest oil level in the tank should be less than 7.6 m (25 ft) above the burner in order to keep the line
+pressure below 70 kPa (10 psi). The tank is equipped with an outside filling pipe which should be capped
+when not in use, and an air vent with a goose neck (upside down U to keep out dirt and rain), which should
+be well above the snow level.
+Larger installations usually have the storage tank placed outside the building either above or below ground
+level. The tank should be within reasonable distance from the oil burner. Figure 16 shows the tank above the
+ground with the burner placed in the basement below the tank level. This is a two-pipe system: the supply
+line carries the oil to the burner, the return line takes the excess oil back to the tank.
+Oil tanks should be installed with a slight slant away from the pump supply line intake in order to provide
+a low spot where water and dirt can accumulate. Additionally, many “heavy oil” tanks are equipped with a
+high and low suction, allowing the system to continue operation should the sludge level become too high and
+begin plugging pump suction strainers. Thus, we should always run the system on low suction and only use
+the high suction when needed. If high suction is used all the time, we would have to shutdown if the sludge
+builds up to that level.
+
+
+
+
+                                          Fourth Class • Part B1
+                                                       Unit 21 • Chapter 91 • Oil Burners for Heating Boilers
+434
+
+
+      Figure 16        Fuel System with Outdoor Storage Tank above Burner Level
+
+
+
+
+      Figure 17 shows the storage tank installed underground and below burner level.
+
+      Figure 17        Fuel System with Outdoor Storage Tank Above Burner Level
+
+
+
+
+                                              Fourth Class • Part B1
+

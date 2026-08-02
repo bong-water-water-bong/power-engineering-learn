@@ -1,0 +1,403 @@
+                                                                          4th Class • Part A2
+
+                                                          CHAPTER 46
+
+
+                                           Engineering Materials
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the mechanical properties of engineering materials and the ability of alloying
+    elements to change the mechanical properties of materials, and identify nonferrous materials
+    as used in engineering.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Discuss the mechanical properties of materials.
+
+    2. Describe the various types of ferrous materials with respect to their mechanical
+       properties.
+
+    3. Describe the various types of non-ferrous materials with respect to their mechanical
+       properties.
+
+
+
+
+                                                                                                   81
+                                                                   Unit 10 • Chapter 46 • Engineering Materials
+82
+
+
+     INTRODUCTION
+     Properties of a metal are the characteristics by which it can be accurately identified, or by which its range of
+     usefulness can be determined. Power Engineers are concerned with the applications and properties of two
+     main groups of metals:
+          • Ferrous
+          • Nonferrous
+     The word ferrous is derived from “ferrum”, the Latin word for iron. Ferrous metals include pure iron and al-
+     loys of iron.
+     Nonferrous metals contain no iron, or possibly only a trace. Some nonferrous metals are copper, lead,
+     aluminum, zinc, nickel, tin and magnesium.
+     Serviceability and safety are the ultimate criteria in choosing metals. Knowledge of types, performance and
+     preservation are absolutely essential. By knowing to what extent each property exists in a metal, the metal
+     can be used with the assurance that it will meet requirements for a specific application.
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 10 • Chapter 46 • Engineering Materials                                                                      83
+
+
+
+  O BJECTIVE 1
+    Discuss the mechanical properties of materials.
+
+
+
+
+MECHANICAL PROPERTIES OF METALS
+Hardness
+Hardness is the ability to resist wear, abrasion, cutting and indentation. It may be a surface condition of a
+metal such as when it is subjected to case hardening, or it may be uniform throughout the metal.
+Resistance to indentation is the basis for a number of hardness tests. A ball indenter, or a cone or pyramid,
+made of hardened steel or diamond is loaded so that it produces some indentation. The indenter may be
+dropped from some height and its rebound after striking the metal is a measure of the surface hardness of
+the metal. The most commonly used tests are:
+
+The Brinell Tester
+Figure 1 shows a Brinell hardness testing machine. The test specimen is placed on top of the jack screw and
+raised until it touches the tungsten carbide ball. By means of a pump, oil is forced above the plunger to press
+the ball into the test specimen. The pressure gauge gives an approximate indication of the load. To assure no
+overload, the masses act as a pressure relief system by absorbing pressure. The ball, 10 mm in diameter, is
+forced into the piece being tested by a standard 3000 kg load, if the material is steel. For nonferrous metals
+the standard load is 500 kg. The ball will make a circular mark. The diameter may be measured by a low-
+powered microscope, the surface area of the mark is determined and the hardness calculated:
+
+                                            Load (kg)
+        Brinell Hardness Number (BHN) = ________________2)
+                                        Area of mark (mm
+
+Normally, the area of the mark is not calculated. Instead, the diameter of the depression is measured in mm
+and a chart consulted from which the hardness number can be read directly.
+Figure 1          Brinell Hardness Tester
+
+
+
+
+                                            Fourth Class • Part A2
+                                                                       Unit 10 • Chapter 46 • Engineering Materials
+84
+
+
+     The Rockwell Tester
+     The Rockwell tester uses a somewhat diﬀerent principle. A 10 kg load is used to hold a 1.6 mm ball on the
+     piece being tested. Another 90 kg load (100kg in all) is then applied to make the impression. The 90 kg is
+     removed and the 10 kg left on. The dial of the instrument measures the depth of the mark to within 0.002
+     mm and converts the depth to a hardness reading simply read oﬀ the dial. For hard materials, a diamond
+     cone is used and the total load is 150 kg. To avoid confusion, readings made with the ball are called Rockwell
+     B readings, while those with the cone are called Rockwell C readings.
+
+     Brittleness
+     Brittleness is that property of a metal which permits no permanent deformation before breaking. Brittle
+     materials generally break instantly, without any intermediate stage of bending. An example of a brittle
+     material is cast iron.
+
+     Ductility
+     Ductility is the property of a material that enables it to be drawn out to a considerable extent before rupture
+     and, at the same time, to sustain appreciable load. It is sometimes considered to be the ability of a material
+     to be permanently deformed without breaking. Mild steel is a ductile material. Ductile metal may be cold-
+     drawn into wires, as in annealed copper.
+
+     Plasticity
+     A material is said to exhibit plasticity, or to be plastic, if it is very soft and easily deformed. Examples of plastic
+     materials include wax, lead and babbitt. Plastic materials have very little elasticity; that is, they do not return
+     to their original shape after the deforming force has been removed. Plasticity is the opposite of brittleness.
+
+     Elasticity
+     Elasticity is the ability of a material to return to its original shape after any force acting on it has been re-
+     moved. It is one of the most important properties, from the engineering point of view, as it helps to deter-
+     mine the behavior of the material under a load. Materials that are tough and ductile, such as wrought iron,
+     possess a certain amount of elasticity. Hard and brittle materials, such as cast iron, have very little elasticity.
+
+     Malleability
+     Malleability is that property which allows a material to be hammered or rolled into other sizes and shapes.
+     Copper, a ductile material, is also malleable. The malleability of most materials will increase when the mate-
+     rial is heated, as when iron or steel are heated before forging.
+
+     Toughness
+     Toughness is the property that determines whether or not a material will break under a sudden impact or
+     hard blow. This property is also referred to as “impact strength”; impact tests are used to determine the
+     toughness of a material. Two commonly used tests are the Izod and the Charpy
+     In the Izod test (Figure 2), one end of a material specimen is held in a vice; the free end is struck with a
+     hammer. The energy required to break the specimen is measured and indicates the toughness of the mate-
+     rial.
+
+
+
+
+                                                   Fourth Class • Part A2
+Unit 10 • Chapter 46 • Engineering Materials                                                                   85
+
+
+Figure 2         Principle of Izod Impact Test
+
+
+
+
+The Charpy test is similar, except that the specimen to be tested is supported at each end and struck in the
+center with the hammer.
+In the Charpy Test (Figure 3), a round or square specimen is notched and then broken by a blow from a
+pendulum. The specimen, struck when the pendulum is at the bottom of its swing, is struck in such a way
+that the notch tends to be opened up. The amount of energy used in breaking the specimen is measured
+simply by noting the height to which the pendulum rises after the break. The results are given as the number
+of joules of energy absorbed.
+
+Figure 3         Principle of Charpy Impact Test
+
+
+
+
+                                         Fourth Class • Part A2
+                                                                      Unit 10 • Chapter 46 • Engineering Materials
+86
+
+
+
+       O BJECTIVE 2
+         Describe the various types of ferrous materials with respect to their
+         mechanical properties.
+
+
+
+
+     TYPES OF FERROUS MATERIALS
+     The following are types of ferrous materials that are used for the engineering of many components:
+          • Iron
+          • Cast iron
+          • Wrought iron
+          • Steel
+
+     Iron
+     Iron is produced in a blast furnace from iron ore. The iron ore is added to the furnace together with coke (for
+     fuel) and limestone which combines with the impurities to form slag. The slag floats on top of the molten
+     iron, is drawn oﬀ and discarded. The molten iron is drawn oﬀ into ladles and cast into molds to form pig
+     iron.
+     Pig iron, by itself, is of little or no use. It is hard, brittle and almost impossible to machine. It cannot be worked
+     whether hot or cold. To make the pig iron useful, it must be refined further to give one of two broad classes
+     of materials: cast iron or steel.
+
+     Cast Iron
+     Cast iron is produced by melting pig iron together with some scrap iron in a cupola furnace, similar to a small
+     blast furnace. The resulting molten iron contains 2%–4% carbon. If most of the carbon is combined chemi-
+     cally with the iron, the material is called white cast iron. It can be produced by cooling the molten material
+     rapidly in the mold thus keeping the carbon combined with the iron.
+     If most of the carbon is mechanically mixed with the iron in the form of graphite, the material is known as
+     grey cast iron. It can be produced by cooling the molten material slowly which allows the carbon to disassoci-
+     ate and form graphite within the iron.
+     White cast iron is very hard and brittle. It is used for machinery parts that are subjected to excessive wear,
+     such as crusher jaws and grinding mill balls and liners.
+     Grey cast iron is softer than white cast iron and is easily machined. It has good compressive strength and is
+     widely used for machinery bases and supports.
+     Another type is malleable cast iron which is produced by annealing (heating and cooling at a controlled rate)
+     white cast iron. The resulting product has increased toughness and ductility; it is used as material for some
+     farm implements, automobile parts, pipe fittings and tools.
+
+     Wrought Iron
+     Wrought iron is produced by a process known as a puddling. Pig iron is melted in a furnace and, as it melts,
+     the carbon and other impurities oxidize and leave the iron. As the impurities pass oﬀ, the iron forms a plastic
+     mass which is formed into a ball by the manipulation of a puddling bar. The ball is then removed from the
+     furnace and squeezed and rolled to remove most of the slag. The result is wrought iron.
+     The important properties of wrought iron are its ductility and resistance to corrosion. It was formerly used
+     extensively for boiler tubes, piping and bolts but has been largely replaced by steel.
+
+     Steel
+     Steels are alloys of iron and carbon containing less than 2% carbon. If the carbon content is greater than 2%,
+     the alloy is cast iron. Steels may be divided further into plain carbon and alloy steels. Plain carbon steels are
+     alloys of iron and carbon only.
+
+
+                                                  Fourth Class • Part A2
+Unit 10 • Chapter 46 • Engineering Materials                                                                         87
+
+
+The majority of steel manufactured in the world is produced using the basic oxygen furnace. Modern fur-
+naces will take a charge of iron of up to 350 tonnes and convert it into steel in less than 40 minutes.
+The basic oxygen furnace is the place within a steel mill where scrap iron, pig iron from the blast furnace and
+limestone are changed into liquid steel. The process is known as “basic” due to the high pH of the refractories
+- calcium oxide and magnesium oxide - that line the vessel. Oxygen is blown into the furnace through a water-
+cooled oxygen lance, which results in an oxidization of the carbon and other unwanted elements in the hot
+metal. As the charge in the furnace is heated and melted, the carbon content is reduced to the proper point
+by oxidation; in this way carbon steel is produced. If alloy steel is desired, the required alloying materials are
+added to the molten carbon steel.
+Carbon is oxidized to carbon monoxide gas which passes from the furnace to a cleaning plant. After clean-
+ing, it can be re-used as a fuel gas. The rest of the elements in the metal are converted to acidic oxides. They
+combine with the lime and other fluxes that are added during the initial furnace charging, mainly to neutral-
+ize the acidic oxides and prevent excessive wear of the furnace lining. This process produces a slag that floats
+on the surface of the metal.
+When it is at the correct temperature and composition, the steel is tapped from the furnace. The furnace
+is tilted and the molten metal runs out via the taphole into a ladle. Once the steel has been removed, the
+furnace is turned upside down and the slag remaining inside runs into another ladle. The solidified slag can
+be used in the production of cement and as an aggregate in road building.
+Special high alloy steel is frequently produced in electric furnaces where the heat is furnished by electrical
+arcs.
+
+Plain Carbon Steels
+Carbon steels are grouped according to their carbon content.
+Low Carbon Steels
+Low carbon steels have carbon content between 0.05% and 0.3%, and are commonly referred to as mild
+steel.
+Medium Carbon Steels
+These steels have a carbon content varying between 0.3% and 0.45%. They are strong and hard, but not eas-
+ily welded. Whenever the carbon content exceeds 0.35%, the steel becomes increasingly diﬃcult to weld due
+to a greater tendency toward brittleness.
+High and Very High Carbon Steels
+The carbon content ranges from 0.45% to 0.75% and from 0.75% to 1.5%, respectively, for high and very
+high carbon steels. They are very strong and hard. Hardness and strength increase with an increased carbon
+content. Impurities, such as phosphorus or sulphur, will lower the ductility, malleability, and welding qualities
+of steel. High and very high carbon steels respond well to heat treatments. Most of these materials may, in
+the annealed state, be readily machined.
+
+Alloy Steels
+Alloy steels are carbon steels to which certain elements have been added. Each of these elements gives
+certain qualities to the steel. Some of the alloying elements combine with the carbon to form compounds;
+other elements do not form compounds, but remain in solution in the ferrite. “In solution” means the
+elements do not combine with other elements, but are held suspended as crystals in the basic ferrite.
+The main advantages of alloy steels are:
+     • ability to respond to heat treatment.
+     • improved corrosion resistance.
+     • improved properties at high and low temperatures.
+     • combination of high strength with good ductility.
+
+Most alloy steels may be welded, provided the carbon content is within welding range. Generally, these
+steels require heating before, during and after welding in order to avoid residual stresses.
+An example of an alloy steel is Specification SA-335-P22, chrome molybdenum steel used for high tempera-
+ture steam piping. This material is suitable for severe service because of its high creep strength and resistance
+to oxidation and corrosion at high temperatures (above 500°C). Creep is slow, permanent stretching of a
+material under stress at high temperatures.
+
+
+
+                                            Fourth Class • Part A2
+                                                                 Unit 10 • Chapter 46 • Engineering Materials
+88
+
+     The following are some of the most important elements added to steel to produce alloy steel and their eﬀect
+     on the properties of the steel.
+     Nickel
+     Nickel is a tough, silvery element of about the same density as copper. It has excellent resistance to
+     corrosion and oxidation even at high temperatures. It improves toughness and prevents brittleness at low
+     temperatures.
+     Nickel steels are especially suitable for the case hardening process for such applications as roller bearings
+     and gears. These steels provide strong, tough cases resistant to wear and fatigue.
+     Chromium
+     Chromium resists oxidation caused by hot gases, maintains high strength at elevated temperatures and
+     increases hardness and abrasion resistance. When chromium is present in amounts in excess of 4.0%,
+     corrosion resistance is greatly promoted. With a minimum of 12% chromium, the steel is called stainless
+     steel.
+     Molybdenum
+     Molybdenum increases hardness and endurance limits of steel and decreases the tendency towards creep.
+     It also increases the steel’s resistance to corrosion.
+     Vanadium
+     Vanadium produces a fine grain structure during heat treatment, promotes hardening ability and increases
+     ductility.
+     Copper
+     Copper readily combines with many other elements and improves the atmospheric corrosion resistance
+     qualities of the steel.
+     Lead
+     Lead improves machinability.
+     Manganese
+     Manganese increases strength and hardness, promotes high impact strength, and oﬀers excellent resistance
+     to wear by abrasion.
+     Tungsten
+     Tungsten produces a fine grain structure. The alloy retains hardness and strength at high temperatures.
+
+
+
+
+                                               Fourth Class • Part A2
+Unit 10 • Chapter 46 • Engineering Materials                                                                    89
+
+
+
+  O BJECTIVE 3
+    Describe the various types of non-ferrous materials with respect to their
+    mechanical properties.
+
+
+
+
+NONFERROUS METALS
+The following are types of nonferrous materials that are used for the engineering of many components.
+
+Copper
+Copper is obtained from copper ore which is smelted and then further refined by electrolysis. It is then made
+into castings, wire, bars, sheets, plates and tubes. These properties make copper desirable as an engineering
+material:
+     • High electrical conductivity
+     • High heat conductivity
+     • High corrosion resistance
+     • Ductility
+     • Toughness
+In a power plant, copper is used primarily for electrical equipment and as an alloy in the materials used for
+heat exchanger tubes, valves and fittings.
+
+Copper Alloys
+If copper is mixed with other metals, the resulting copper alloy has superior properties to pure copper.
+For example, copper alloys are stronger, easier to machine, and have better corrosion resistance. The most
+commonly used copper alloys are various brasses and bronzes, which find use as condenser tubes, piping,
+valves, fittings and bearing shells.
+
+Brass
+Brasses are primarily mixtures of copper and zinc (up to 40%). Frequently, small amounts of other metals
+such as lead, tin, nickel, aluminum and manganese are also included in the mixture.
+
+Bronze
+Bronze, an alloy of copper and tin, may also contain zinc to ensure non-porous castings and lead to improve
+machining qualities. Additions of up to 1% phosphorus produce bearing bronzes which are hard but not
+abrasive. Bronze has a resistance to corrosion approximately equal to that of copper.
+
+Aluminum
+Aluminum is produced by electrolysis from bauxite ore. One of its most important properties is its low den-
+sity as it is only one third as heavy as iron or steel. Aluminum is:
+     • very malleable and ductile.
+     • a good conductor of electricity.
+     • an excellent conductor of heat.
+     • highly resistant to corrosion.
+A disadvantage is that, in its pure form, aluminum has a low tensile strength.
+Aluminum is usually alloyed with other materials such as copper, silicon, manganese, zinc, nickel, magnesium
+and chromium in order to improve its properties. For example, an aluminum alloy may contain 4% copper
+and 0.5% each of manganese and magnesium. Aluminum alloys are used for internal combustion engine
+parts, aircraft parts, tubing and water jackets.
+
+
+                                          Fourth Class • Part A2
+                                                                   Unit 10 • Chapter 46 • Engineering Materials
+90
+
+
+     White Metal
+     White metal (also known as babbitt) is the name given to alloys made primarily of lead and tin which in
+     some cases have small amounts of other elements added such as antimony, copper or arsenic . They are
+     chiefly used for bearing materials because they are easily melted and cast in the bearing shell, and also have
+     suﬃcient strength and ductility not to crack or squeeze out under heavy loads. In addition, they are soft
+     enough to wear suﬃciently to conform to the shape of the shaft and they have good thermal conductivity to
+     carry heat away from the bearing surface. The composition used, changes for diﬀerent applications, such as
+     turbines, internal combustion engines, marine use, and so on. The material needs to be able to adsorb and
+     hold a lubricant film on the surface, and carry away some of the foreign matter that does not get embedded
+     into the bearing material.
+     Tin based white metal, typically composed of 85% tin (Sn), 7% antimony (Sb), 7% copper (Cu), and 0.35%
+     (max) lead (Pb), is often used for a turbine bearing. Tin based white metal is better for higher speeds (730 m/
+     min, 2400 ft/min at shaft) and higher loads, (900 kg (2000lbs)) than lead based white metal.
+     Lead-based white metal is typically composed of 5% tin 14.5% antimony, 0.3-0.6% arsenic (As) and the bal-
+     ance, approximately 80% Lead. The Lead based Babbitt is acceptable for lower speeds, 304 m/min (1000 ft/
+     min) and lower loads, 225 kg (500 lbs). The main advantage to lead based babbitt is its cost, lead is relatively
+     cheap compared to tin.
+
+
+
+
+                                                Fourth Class • Part A2
+

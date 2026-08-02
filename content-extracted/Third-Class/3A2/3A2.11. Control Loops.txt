@@ -1,0 +1,1864 @@
+Part A2                              CHAPTER 11
+
+                  Control Loops and
+                          Strategies
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Describe the operation, components and terminologies for a typical control
+          loop.
+
+       2. Describe the operation and components of a purely pneumatic control loop.
+          Explain the function of each component.
+
+       3. Describe the operation and components of an analog/electronic control loop.
+          Explain the function of each component.
+
+       4. Describe the operation and components of a digital control loop. Explain the
+          function of each component.
+
+       5. Explain the purpose, operation, and give examples of on-off, proportional,
+          proportional-plus-reset, and proportional-plus-reset-plus-derivative control.
+          Define proportional band and gain.
+
+       6. Describe and give typical examples of feed forward, feed back, cascade, ratio,
+          split-range, and select control.
+
+       7. Explain, with examples, the purpose and incorporation of alarms and
+          shutdowns into a control loop/system.
+
+       8. Explain the interactions that occur and the interfaces that exist between an
+          operator and the various components of a control loop/system, including the
+          components of a controller interface.
+
+
+
+
+                                                                          425
+                                                Chapter 11 • Control Loops and Strategies   427
+
+
+
+
+ OBJECTIVE 1
+Describe the operation, components and terminologies for a typical
+control loop.
+
+
+
+
+CONTROL LOOP
+
+
+Consider the heat exchanger process in Fig. 1. Cold water needs to be heated.
+This is the process that needs to be managed. The temperature of the heated
+water leaving the exchanger is monitored by the temperature transmitter, which
+converts the temperature in °C to a pneumatic signal. This signal (20 - 100 kPa)
+goes to a controller, which compares the signal to a setpoint (or desired value). If
+there is a difference, or error, the controller sends a corrective signal to the
+control valve to manipulate the steam flow (manipulated variable).
+       428        A2 •Third Class • SI Units
+
+
+
+FIGURE 1
+Heat Exchanger
+Process
+(Courtesy of Chilton Book
+Company)
+
+
+
+
+                            If the valve is told to open, more steam enters the exchanger and the water
+                            temperature rises. If the valve closes, less steam is allowed in and the water is
+                            heated less. The valve is also called the final actuator and the water leaving the
+                            exchanger is called the controlled variable.
+
+                            The controller itself can be either on-off or proportional. On-off control is
+                            simple and inexpensive. When the water leaving the exchanger is too cool, the
+                            controller tells the steam valve to fully open. Once the water temperature
+                            exceeds the setpoint, the valve is told to close completely. Proportional control
+                            works the same way except that the valve is told by the controller to open (or
+                            close) in “proportion” to the difference between the setpoint and the exit water
+                            temperature.
+                                               Chapter 11 • Control Loops and Strategies   429
+
+
+The type of controller selected for a process will depend on the dynamics of the
+control loop. In later modules when more complex controllers are discussed, it is
+important to remember two intrinsic features of this control loop:
+
+   1. Feedback control means measuring the controlled variable after a
+      change has occurred, then signaling an additional corrective change.
+
+   2. The type of process and its speed of response to a change are critical in
+      determining the type of control strategy used.
+
+Generally, temperature and level processes are relatively “slow” while pressure
+and flow processes are “fast”. Chemical processes can be either. Fig. 1(b) shows
+a block diagram of the water/steam process, using instrument symbols.
+
+The control loop is made up of four basic functional blocks:
+
+   1.   Process
+   2.   Measurement
+   3.   Automatic controller
+   4.   The final control element
+
+Another loop function, which could be included as an additional block in the
+diagram, is the transmission media. The transmission media refers to the
+technology used for transmitting signals from one loop device to another.
+Because the transmission media usually has little effect on the control loop’s
+behavior, the media is usually not included in the block diagram. At times,
+however, the media does have an effect on the loop’s behavior and it must be
+considered. For example, long pneumatic signal lines can slow down the
+response of a high-speed loop, and information update rates in digital systems
+can add time delay.
+
+The Process
+
+The purpose of the process is to make a product of some desired quality and/or
+quantity. The process can be a very simple function such as liquid flowing in a
+pipe, a more complex device such as a distillation column, or it can include an
+entire plant. For purposes of control theory, a process can be defined as an
+action in which material and/or energy is modified to a different form.
+
+In the majority of control loops, it is the process functional block that dictates
+the behavior of the loop. For this reason, process control theory must include
+the study of the characteristics of the processes.
+430   A2 •Third Class • SI Units
+
+
+
+             Measurement
+
+             The purpose of measurement is to measure the value of the process output
+             variable (in the case of the feedback loop), and to convey the value to the
+             automatic controller. Measurement is not only the interface between the process
+             and the controller, but is also part of the interface between the process and the
+             human operator. Measurement is usually comprised of a transmitter, which is
+             used to transmit an analog or a digital signal whose value is indicative of the
+             magnitude of the process’s output variable. In most cases, measurement consists
+             of a single transmitter, such as a pressure transmitter. At times measurement can
+             be more complicated requiring a gas chromatograph or another type of chemical
+             analyzer in addition to pressure, temperature or flow.
+
+             Sometimes measurement requires more than one device to measure a single
+             variable. For example, flow rate is often measured with a head-type flow element,
+             such as an orifice plate, a differential pressure transmitter, and a square root
+             extractor. A square root extractor must be used to linearize (change the signal to
+             a straight line) the measurement signal with respect to flow and may be
+             contained within the transmitter itself, or it may be mounted remotely in the
+             control room area. Also, the square root function can be executed with software
+             in either the automatic controller or a “smart” transmitter. No matter where the
+             square root function is implemented, it is convenient to consider it to be part of
+             the measurement functional block.
+
+             There are situations in which a process variable is controlled by a controller
+             located in the process area, without the need to transmit the value of the process
+             variable to the control room for indication. The controller in this case is said to
+             be a local controller, and very often has the process fluid connected directly to its
+             internals.
+
+             Transmitters may not be necessary when low-level electronic signal generating
+             devices such as a thermocouple are used. Sometimes they can be connected
+             directly to the controller, particularly when the controller is based upon digital
+             technology.
+
+             Recording Instrumentation
+
+             Process variables such as temperature, pressure and flow rates require continuous
+             measurement and need to be recorded in real time on some form of chart
+             recorder or DCS system. Common chart recorders are in the form of strip charts
+             or circular charts (an example of a circular chart is shown in fig. 2). These charts
+             are commonly marked off in hourly increments with am & pm designations, or
+             using a 24hr. clock type of designation. The circular charts usually have a twenty
+             four hour recording capacity and are changed once a day (at the same time each
+             day).
+                                                Chapter 11 • Control Loops and Strategies         431
+
+
+A usual method is to inscribe the measurement of the parameter on a chart with
+respect to time. These charts can be circular or linear, and may be driven by a
+timing mechanism. The process parameter is recorded by a pen, which leaves a
+trace on the chart, thus producing a historical record. The duration of the record
+is a function of chart speed (time base) and length of chart paper.
+
+                                                                                       FIGURE 2
+                                                                                       Circular Chart
+                                                                                       Recorder
+                                                                                       (Courtesy of The Foxboro
+                                                                                       Company)
+
+
+
+
+The Final Actuator
+
+The final actuator is the device that regulates the supply of material and/or
+energy to affect the desired value of the controlled variable. Most often, the final
+actuator is a control valve, but it need not be. A conveyor belt, a louver, a
+motor’s variable speed drive, and a compressor’s inlet guide vanes, are all
+examples of other types of final actuators.
+432   A2 •Third Class • SI Units
+
+
+
+             Just like the measurement functional block, the final actuator block can also be
+             made up of multiple components. For example, a control valve may have the
+             following four components associated with it: a current-to-pneumatic transducer,
+             a positioner, a valve actuator, and the valve itself.
+
+             The Automatic Controller
+
+             The primary function of the automatic controller is to continually compare the
+             measurement signal to the desired value or setpoint, of the controlled variable.
+             When a difference exists between the setpoint and the measurement signal, the
+             controller takes corrective action by changing its output, which in turn adjusts
+             the final actuator. The final actuator changes the supply of material and/or
+             energy to the process, in order to bring the controlled variable closer to the
+             setpoint.
+
+             Transmission Media
+
+             A transmission medium is required to transmit a signal from one location to
+             another. Three common types of transmission media used are:
+
+             Pneumatic
+
+             Compressed air is the most common pneumatic media. The signal pressure is
+             usually 20 to 103 kPa. For remote locations, such as on gas pipelines, the gas
+             itself is used as the media.
+
+             Electronic
+
+             Electronic signals are used between centrally located controllers and plant or
+             field mounted instruments. The signal most often used is 4 to 20 milliamp.
+
+             Optical
+
+             Optical signals are sent down fiber-optic cables. The cables contain glass fibers
+             along which light (optic signals) can be transferred. The light signal is omitted
+             from an LED (light emitting diode). The light is received at the other end of the
+             fiber-optic cable and returned to an electronic signal. The major advantages of
+             fiber-optic cables are:
+
+                      •   They can carry large quantities of data over long distances
+                      •   The cables are lightweight
+                      •   The cables carry no electrical current eliminating grounding and
+                          interference problems
+                                                Chapter 11 • Control Loops and Strategies   433
+
+
+
+
+OBJECTIVE 2
+Describe the operation and components of a purely pneumatic
+control loop. Explain the function of each component.
+
+
+
+
+PNEUMATIC CONTROL LOOP
+
+
+Pneumatic systems operate on clean, dry, regulated compressed air, but other
+gases such as nitrogen or methane are used for certain applications. Pneumatic
+field instruments, employing the flapper-nozzle amplifier, have evolved over the
+years to the point where they can do an amazing number of tasks. Descriptions
+of the key devices found in a pneumatic control loop are contained in the
+following material.
+
+Transmitters
+
+Transmitters convert a process’s physical quantity such as level, pressure, flow,
+or temperature into a representative pneumatic analog signal, usually 20 - 100
+kPa, which is then transmitted to a centrally located control room.
+
+Boosters
+
+When a signal has to be transmitted more than 80 m, it often starts to exhibit
+excessive time lag due to the increasing resistance and capacitance. A signal
+booster with its own 140kPa air supply is connected at distances of every 80 -
+100 m to strengthen the signal. Boosters are normally 1:1 (signal in = signal out),
+but 1:1.5, and 2:1 boosters are available.
+
+Controllers
+
+Many control loops in a process plant are single, local (mounted on the process),
+pneumatic control loops. The main advantage is low cost installation and quick
+response. The main disadvantage is that the operator has to go out to the
+controller to change the setpoint or switch to manual control.
+
+An example of a local, field-mounted controller is a pressure control loop on a
+pressure reducing station. Another example is a pressure control loop on a
+natural gas line, where the natural gas also supplies the controller and the valve
+with instrument supply pressure. Other single loop, local controllers control
+level, temperature, or flow.
+      434       A2 •Third Class • SI Units
+
+
+
+                       A commonly used displacer-type level controller is shown in Fig. 3. The level
+                       indicator senses the level in the tank. In this case the level is transmitted
+                       mechanically to the level transmitter. The transmitter sends a pneumatic air signal
+                       directly to the final control element or control valve.
+
+FIGURE 3
+Displacer-Type Local
+Level Controller
+
+
+
+
+                       Control Valves
+
+                       Valves are termed “control valves” when they are used in the process to
+                       modulate, regulate or control a process parameter. The “control valve” shown in
+                       figure 3 is used to control the level in the tank. In a control loop, the control
+                       valve is called the “final control element or FCE” because it is the final element
+                       in the loop and the one that changes the process variable. Control valves can be
+                       operated by air pressure energy (pneumatic type as shown in figures 3 and 4),
+                       electric energy or hydraulic pressure energy.
+                                                Chapter 11 • Control Loops and Strategies        435
+
+
+
+                                                                                      FIGURE 4
+                                                                                      Control Valve with
+                                                                                      Pneumatic Diaphragm
+                                                                                      Actuator
+
+
+
+
+Pneumatic Switches
+
+Pneumatic switches are “on-off” type devices that are commonly used for
+identifying an alarm state for level, pressure, temperature, or flow rate. They may
+also be used in processes where the FCE is operated in either in the fully open or
+completely shut mode only. These switches operate in a signal range from 20kPa-
+100kPa.
+
+Chart Recorders
+
+Chart recorders are usually used to record data such as flows, pressures,
+temperatures, and levels from the various processes. These charts are either strip
+type or circular, and will be calibrated to specific time increments.
+
+Pneumatic Signal Transmission
+
+Pneumatic signal transmission most commonly uses the 20 - 100 kPa signal
+range, although 20-185 kPa is found on older systems, particularly on boiler
+controls. Air pressure values below 20 kPa are considered out of range and
+indicate problems in the system.
+436   A2 •Third Class • SI Units
+
+
+
+
+              OBJECTIVE 3
+              Describe the operation and components of an analog/electronic
+              control loop. Explain the function of each component.
+
+
+
+
+              ANALOG INSTRUMENTATION SYSTEMS
+
+             To place modern instrument technology in context, it is necessary to recall the
+             early years of electronics technology, when the transistor became commercially
+             available. The term analog goes back to the days when system designers used
+             multiple-transistor electronic devices called analog computers to represent
+             physical quantities. These physical quantities are temperature, pressure, flow, and
+             level, with electrical quantities like voltage and current.
+
+             For example, liquid level in a vessel was “modeled” using an electrical analog.
+             This was typically a voltage signal of definite range (0 - 10 volts), imposed on a
+             capacitor of a specific size. Five volts represented a level of 50% in the capacitor
+             model of the vessel. This method was used in the laboratory during the 1950s
+             and ’60s to model complex interactive control systems, in order to assess their
+             performance in a real process.
+
+             In modern times, the analog computer is rarely used, and has been replaced by
+             sophisticated programs running on powerful “digital computers”. The term
+             analog, however, became synonymous with early electronic instruments, to
+             distinguish them from the emerging “digital” technology.
+
+             Amplifiers
+
+             The heart of analog computer technology was the operational amplifier, a precise
+             electronic device used to amplify and manipulate analog signals. The most
+             significant advantage of these operational amplifiers was their ability to be
+             connected to external resistors and capacitors, in order to accurately perform
+             fundamental math operations, such as adding, subtracting, multiplying, and
+             dividing, as well as higher math operations, like integration and differentiation.
+
+             Analog Instrumentation Loop
+
+             Fig. 5 shows an analog instrumentation loop. It consists of a field
+             sensor/transmitter, a connecting input signal line, a signal converter, and a
+             signal-processing device such as a controller, an output signal line, and a final
+             control element. Following is a brief description of each element in the analog
+             loop:
+                                               Chapter 11 • Control Loops and Strategies        437
+
+
+
+                                                                                     FIGURE 5
+                                                                                     Analog Instrumentation
+                                                                                     Loop
+
+
+
+
+Sensor/Transmitter
+
+This is a device usually designed to work in a field environment, and is used to
+convert physical quantities of flow, level, temperature, pressure, and weight into
+electrical signals that represent those quantities as accurately as possible.
+Electrical signals can be voltage, such as 0 - 10 volts, but the 4 - 20 milliamp
+signal is the accepted standard for transmitter analog signals originating in the
+field.
+
+Input Signal Line
+
+The input signal to the controller, indicator, or recorder (or computer system) is
+actually the transmitter 4 - 20 milliamp output signal. Current was chosen over
+voltage because of its superior immunity to electrical noise.
+
+The 4 milliamp bias was chosen as an aid to system problem analysis, since a
+zero milliamp signal cannot be distinguished from an open or shorted circuit.
+This means that a 50% signal value will be represented by a 12 milliamp signal.
+
+The actual wire used for the signal line is number 16 or 18 AWG (American Wire
+Gauge), shielded twisted pair with a drain wire, and may run for thousands of
+feet, passing through cable trays and junction boxes.
+438   A2 •Third Class • SI Units
+
+
+
+             Signal Converter
+             Some analog systems convert the 4 - 20 milliamp signal to 0 - 10 volts for
+             internal processing. The signal converter converts current to voltage, and also
+             provides electrical isolation from field wiring.
+             Square root extractors are used to convert squared signals from differential
+             flowmeters to linear flow signals, and can be separate units installed in a rack. In
+             new installations they are rarely found as a stand-alone device, since the square
+             root is commonly extracted in either the transmitter or the controller.
+             Controller
+             The controller is the “brain” of the loop. This device is usually an electronic
+             controller, but may be a simple indicator/alarm, a recorder, or a flow totalizer.
+             The controller uses an operational amplifier to perform a mathematical
+             summation, in order to compare the input signal (process variable) with a
+             setpoint that is established by operations personnel. If the process is not at the
+             set value, the mathematical functions present in the controller will produce an
+             output signal that will correct the process. Devices such as indicators do not
+             have outputs and the “loop” stops there.
+             A typical controller station allows the operator to view and change the setpoint,
+             view the process value, view the controller output, and switch from automatic to
+             manual control and back.
+             Electronic controller hardware, indicators, and displays have traditionally been
+             placed in centrally located, environmentally regulated control rooms, where the
+             operator(s) can monitor all of the processes in a large plant. All the incoming
+             wiring terminates in cabinets that are located behind the main control panel, in
+             an adjoining electrical centre, or in a rack room.
+             The controllers are arranged in either of two ways:
+                      1. Panel mounted and completely self-contained, where the control unit,
+                         displays, setpoint adjustment, and auto/manual station are all in one
+                         unit.
+                      2. In a split architecture arrangement, such as the where the actual control
+                         units, signal conditioners, and converters are set in a separate rack (or
+                         nest), located in cabinets behind the main control panel. The
+                         operator interfaces (control stations, displays, and recorders) are
+                         mounted on the main panel.
+             Output Signal Line
+             The output signal is typically a 4 - 20 milliamp signal, and uses the same type of
+             wire as the input wiring. Thus, an instrument loop uses two twisted wire pairs of
+             pretty much equal length. The wire terminates at a final control element, which
+             ultimately will alter the process value such as flow, temperature, pressure, level,
+             or speed.
+                                               Chapter 11 • Control Loops and Strategies   439
+
+
+
+Final Control Elements
+
+The main devices used as final control elements are control valves, variable speed
+motor drives (VSDs), speed governors, and damper positioners that range in size
+from a quite small (13 mm, or one-half inch) valve, to a large blower system
+attached to a variable speed drive.
+
+The 4 - 20 milliamp signal is rarely used to directly alter the condition of the
+process, and usually requires a transducer to change the signal into a different
+and more useful form. An example of this is a current-to-pressure transducer
+(called an I/P), which converts a 4 - 20 milliamp signal to a more powerful 20 -
+100 kPa (3 - 15 psig) pneumatic signal that is applied to a valve actuator. The
+actuator converts the pneumatic signal to a large mechanical force, which in turn
+drives the valve to any position between fully open and tightly shut.
+440   A2 •Third Class • SI Units
+
+
+
+
+              OBJECTIVE 4
+              Describe the operation and components of a digital control loop.
+              Explain the function of each component.
+
+
+
+
+              DIGITAL INSTRUMENTATION SYSTEMS
+
+
+             In the modern sense, the term “digital” describes computer systems that use the
+             binary number system of ones and zeros, or “bits”, to form a numerical
+             representation of physical quantities such as level, flow, and temperature. For
+             example, the value that represents a liquid level in a vessel is stored in computer
+             memory as a binary number, in the form of a microscopic array of switches that
+             can be set at either five volts or zero volts.
+
+             These values that represent physical quantities in the real world are exact
+             numbers, and not analogs represented by a voltage signal level. The numbers are
+             handled by computer programs in exactly the same way as the rest of the data
+             stored in its memory.
+
+             The major difference between the computer systems used in instrumentation and
+             general purpose computers, is the use of devices called digital-to-analog
+             converters (DAC), and analog-to-digital converters (ADC), which are necessary
+             to interface to the field current loops. These devices were once freestanding, but
+             now are usually built-in devices, and are seldom a concern for the user.
+
+             Computers have become so small, powerful, reliable, and accurate that they have
+             largely replaced the analog electronics.
+
+             Digital Accuracy
+
+             The number of bits per second that a computer or peripheral device could
+             handle was once a measure of its ability to represent signal values accurately. For
+             instance, early microcomputers were “eight bit” machines, which introduced an
+             error of about one-half of one percent to values gathered from field sensors, and
+             this was a concern. Modern machines use thirty-two bit or more technology, as
+             well as powerful number manipulation techniques to reduce signal-processing
+             errors to a few hundredths of one percent.
+                                                 Chapter 11 • Control Loops and Strategies          441
+
+
+
+Controller Stations
+
+Small control rooms use panel-mounted digital controllers that look very much
+like the old analog controllers, but with more powerful options. Some small
+operations may even use a PLC and console, or even an ordinary PC, with
+appropriate interface electronics. Large control rooms almost invariably contain a
+number of video operator consoles attached to a large distributed control system
+data highway.
+
+It is not unusual to find individual digital controllers located in electrical centres
+scattered throughout a plant site. These controllers can be connected via a built-
+in communications port, to a laptop computer for configuration.
+
+The Digital Instrumentation Loop
+
+For all intents and purposes, the digital loop, as shown in Fig. 6, looks very much
+like an analog loop, except that there are more options from which to choose.
+The signal wiring is exactly the same as for the analog loops, and is often reused
+in upgrading from analog to digital systems. However, there are certain
+characteristics and features of the digital systems that are not found on the older
+analog systems. Following is a description of each element in the digital
+instrument loop:
+                                                                                         FIGURE 6
+                                                                                         Digital Instrument Loop
+       442        A2 •Third Class • SI Units
+
+
+
+                          Sensor/Transmitter
+
+                          The sensor/transmitter may be one of the older analog models, and will fit well
+                          into a digital instrument loop, since most systems today still use the 4 - 20
+                          milliamp signals. Many models are available today that are digital; that is to say,
+                          they contain on-board microcomputer systems that process information digitally,
+                          but provide the option of a standard 4 - 20 milliamp output through a DAC.
+                          These are the so-called “smart” transmitters.
+
+                          The name smart transmitter has emerged in the last decade to describe a new
+                          type of transmitter that does more than just output a 4 - 20 milliamp signal. The
+                          name intelligent transmitter is sometimes used interchangeably with smart
+                          transmitter, but it is more accurately used to describe a transmitter that also has
+                          considerable controller capability, along with an independent computer
+                          communications port.
+
+                          Smart transmitters transmit process information in either a digital or the 4 - 20
+                          milliamp analog format. They can be re-zeroed and rearranged remotely, using a
+                          hand-held calibrator. They can also be interrogated for information about
+                          themselves, such as flange material, o-ring material, or date of last calibration.
+                          Current practice is to select these devices based on their high accuracy, but to use
+                          them in standard 4 - 20 milliamp mode. However, future installations will likely
+                          use digital communications almost exclusively.
+
+                          The body of the smart transmitter is not appreciably different from those of
+                          standard transmitters, and is connected to the process in the same way. The
+                          sensor and internal electronics have undergone radical changes, even though the
+                          case may look like that of a standard transmitter. An example of a smart
+                          transmitter is shown in Fig. 7.
+
+FIGURE 7
+Smart Transmitters
+(Courtesy of ITT Barton
+Instruments)
+                                               Chapter 11 • Control Loops and Strategies        443
+
+
+The smart transmitter is really a digital device, containing an on-board
+microprocessor complete with memory. It has some very powerful features,
+such as remote calibration capability and storage of configuration information.
+The output can be selected from a number of voltage or milliamp ranges, as well
+as digital communications, although the most common selection is the 4 - 20
+milliamp range. Fig. 8 illustrates the components of a smart transmitter.
+
+                                                                                     FIGURE 8
+                                                                                     Functional Diagram of
+                                                                                     a Smart Transmitter
+
+
+
+
+Input Signal Line
+
+The wiring and cable schedules used for input signals to controllers and other
+signal-processing devices look much the same as those described for the standard
+analog systems. The difference is that the wires are expected to carry digital
+information as well as the analog signal. Most manufacturers superimpose the
+digital signal on top of the analog signal, and do not interfere with it. However,
+some manufacturers interrupt the analog signal to send digital communications.
+Future input-signal lines will most likely consist of fiber optic cables, strung
+together in a network.
+
+Signal Information Processor (Controller)
+
+Small control systems may use one or more controllers in what is called a “stand-
+alone mode”. Stand-alone simply means that the system is completely self-
+contained, and needs no support from any other device. Although the
+processing is done digitally in the form of special programs, the process displays
+are of the analog variety (bars, pointers, numbered scales, line graphs) with an
+accompanying digital display for configuration and diagnostics.
+444   A2 •Third Class • SI Units
+
+
+
+             To the user, it behaves as any analog controller. The input signal is usually 4 - 20
+             milliamps converted to 1-5 volts using a 250 Ω resistor, but 25 pin DIN
+             connectors are provided for digital communications with other computers, such
+             a PCs. The standard output signal is 4 - 20 milliamps, exactly the same as an
+             analog controller, but other signal ranges, like 10 - 50 milliamps, can easily be
+             selected.
+
+             For large operations, the control system is likely to be a large computer-based
+             system called a distributed control system, or DCS. Small operations may require
+             only a single pneumatic or electronic controller. If it is electronic, it will
+             invariably be a digital controller, perhaps with an analog appearance.
+
+             “Intelligent” transmitters that contain a sensor/controller and produce an output
+             of 4 - 20 milliamps have been available for some time. The evolution of
+             powerful networks will likely put most of the controller functions in the field
+             with the sensor.
+
+             Final Control Element
+
+             The majority of final control elements are, and will continue to be, the traditional
+             valves as described in the analog loop section. The application of digital
+             technology to these control devices is the current trend, and will likely continue
+             until all conventional devices are eventually replaced.
+
+             Digital advances are mainly related to communications (with wire or glass fibre),
+             remote programming of control characteristics, and even built-in loops (sensors
+             and controllers). However, it is unlikely that the physical and thermodynamic
+             phenomena that complicate valve design and selection will change appreciably.
+             The devices must still be fail-safe upon loss of power or in case of fire.
+
+             Analog and Digital Electronics Technology
+
+             The line distinguishing digital and analog electronics technology is fast becoming
+             blurred, and will eventually disappear altogether. Future systems will be totally
+             digital (computerized), and connected by fibre-optic cables or some other means
+             of communication that does not exist at present. Operator interfaces, however,
+             will likely continue to be analog forms, and will be imbedded in powerful graphic
+             displays for the bigger systems.
+
+             Despite advances in technology, the owners of factories and process operations
+             are not likely to rush into the modernization of existing operations that are
+             turning a reasonable profit. Therefore, the existing mix of new and vintage
+             analog instruments, pneumatics, and digital electronics at various states of
+             evolution, will be common for some time.
+                                                 Chapter 11 • Control Loops and Strategies   445
+
+
+
+
+OBJECTIVE 5
+Explain the purpose, operation, and give examples of on-off,
+proportional, proportional-plus-reset, and proportional-plus-reset-
+plus-derivative control. Define proportional band and gain.
+
+
+
+ON-OFF CONTROL
+
+
+The simplest type of automatic controller is the “on-off” controller, sometimes
+called the “two position” controller. In this type of control, the controller signal
+to the final control element is either 100% positive or 100% negative, that is a
+control valve will be told to either open fully or close fully. There is no throttling
+or proportional action within the control. With the controller output being either
+a minimum or a maximum, the controller cannot maintain the process variable at
+a desired condition.
+
+On-off control systems are used where the most basic control is required. The
+requirements for successful on/off control are:
+
+        1. Economics of the process do not require sophisticated control.
+
+        2. Precise set-point control is not necessary.
+
+        3. Processes, such as heat and level, which are generally slow in
+           response timework best.
+
+        4. Manipulated variable energy or volume flowing into the process is
+           relatively small compared to the capacity of the process.
+
+        5. The fully-open/closed operation of the final control element
+           introduces incrementally small changes to the process and is
+           incapable of oscillating the process into instability.
+
+Some common examples of on-off control would be:
+
+            1. A temperature controlled exhaust fan in a compressor building.
+            2. A thermostat controlled forced air furnace.
+            3. The compressed air supply to a storage tank.
+
+On-off control would unlikely be used in a flow system (other than as an
+open/closed control) where the flow rate itself was being controlled independent
+of any capacity behind the flowrate.
+      446       A2 •Third Class • SI Units
+
+
+
+                       A good example of the difference is in a three-phase separator used in gas plant
+                       inlets to separate gas, oil, and water. The water usually has an excess dump valve
+                       on the separator leg that either opens or closes completely. The oil, on the other
+                       hand, may be controlled by a proportional-type controller that uses the level or
+                       the oil flowrate as a measured variable. The oil is saleable product. Therefore, its
+                       control is more critical. The water goes to a disposal well, therefore, is waste
+                       product and need not be controlled as carefully.
+
+
+                        PROPORTIONAL CONTROL
+
+
+                       Consider a very simple form of level control, as shown in Fig.9, where a float
+                       operates a water supply control valve to maintain the water level in the tank.
+                       Assume that the valve is closed when the tank is full, and fully open when the
+                       tank level falls to a minimum; also assume that the valve opening has a linear
+                       relation with the flow (25% valve opening causes 25% flow, 50% opening causes
+                       50% flow, and so on.)
+
+
+FIGURE 9
+Simple Proportional
+Control
+
+
+
+
+                       If the output rate of liquid from the tank is 200 L/min, one can adjust the
+                       turnbuckle on the valve linkage until the set point is at 50% of maximum level.
+                       With this condition, the input and output flows would be equal. As the discharge
+                       rate is increased to 300 L/min, the level in the tank drops, causing the float to
+                       drop. This in turn increases the input valve opening so that the inflow is equal to
+                       the outflow. Now the level will stabilize below the original set point. If the
+                       discharge rate is reduced to 100 L/min, the level will stabilize above the set
+                       point. A change in the level (process variable) must take place before the final
+                       control element (valve) can be repositioned.
+                                               Chapter 11 • Control Loops and Strategies      447
+
+
+The difference between the set point and the actual value of the process variable
+is known as offset. Offset is an inherent characteristic of all proportional only
+controllers, and may be defined as a sustained error that cannot be eliminated by
+means of the proportional mode of control.
+
+If the pivot, F, in Fig. 9 is moved to the left so that the ratio of the lever arm
+AF/FB is decreased, a smaller change in level will cause the control valve to go
+from minimum to maximum opening the offset will be reduced. This increases
+the sensitivity of the control. As sensitivity is increased the offset is reduced.
+
+
+                                                                                     FIGURE 10
+                                                                                     Moment Balance
+                                                                                     Pneumatic
+                                                                                     Proportional Controller
+
+
+
+
+Fig. 10 shows a moment balance pneumatic proportional controller. For this
+controller initial discussions will assume that:
+
+       1. The pivot point is adjusted so that L1 and L2 are equal.
+
+       2. The set point and process variable are both adjusted to a minimum
+          value (assume a 20 to 100 kPa range is used).
+
+       3. The force spring is adjusted so the controller output is at the
+          minimum value of 20 kPa.
+
+When the process variable (PV) increases above the set point, the increase in
+output will bear a linear relation with the deviation (process variable minus the
+set point pressure). As the process variable increases to the maximum value of
+100 kPa, the controller output will also increase to maximum (Fig.11). An 80 kPa
+deviation in the process variable causes the controller output to increase by 80
+kPa. With a proportional controller, the deviation is often referred to as the
+offset.
+      448        A2 •Third Class • SI Units
+
+
+
+
+                         PROPORTIONAL BAND AND GAIN
+
+
+                        The output of the controller (V), or the valve position is directly related to the
+                        process variable (PV). When the process variable goes through its full range of
+                        values, the controller output does likewise, and the final control element strokes
+                        through 100% of possible opening. The percent of the process variable range
+                        that causes 100% change in controller output is often called the proportional
+                        band.
+
+                        In the above example the proportional band is 100% because a 100% change of
+                        PV will cause a 100% change of V. The ratio of change of output (ΔV) to
+                        change of input (ΔPV) is referred to as the gain (K) of a proportional controller.
+
+FIGURE 11
+Controller Output vs.
+Process Variable
+
+
+
+
+                                                    ΔV
+                                              K =
+                                                    ΔPV
+                        When the pivot is centered so that L2 = L1, the proportional gain of the
+                        controller is:
+
+                                                    ΔV
+                                              K =
+                                                    ΔPV
+
+                                                    100%
+                                                =        =1
+                                                    100%
+                                                Chapter 11 • Control Loops and Strategies   449
+
+
+The proportional gain (K) can also be calculated from:
+
+                           L2
+                    K =
+                           L1
+
+Consider what happens if the pivot point in Fig. 10 is now adjusted so that L2/L1
+= 2, and with a 20 kPa set point and PV pressures applied, the spring force is
+adjusted so the output is 20 kPa. (Normally this calibration is not required on an
+actual controller but the design features are too complicated to show in a simple
+sketch). After this adjustment, if the PV input pressure increases above the set
+point, the PV signal has to increase only to 60 kPa or 50% before the output
+increases to maximum or 100%.
+Therefore:
+                           ΔV
+                    K =
+                           ΔPV
+                           100%
+                       =        =2
+                            50%
+Also:
+                           L2
+                    K =       =2
+                           L1
+
+It can be seen that the width of the proportional band or the gain determines the
+output from the proportional controller and the amount of valve movement for
+a given error; for example, the difference between the value of the process
+variable and set point. As the gain is increased, or the proportional band is made
+narrower or decreased, the offset of a proportional controller decreases. This
+causes the process to remain closer to the set point, (Fig. 11) with variations in
+process load. The gain of the controller can be increased only to a certain value
+before the controller output will start to oscillate like an on-off controller. Any
+controller with a proportional band of 2% or less may be considered to operate
+exactly like an on-off controller. In Fig. 9, if the ratio AF/FB is made very small,
+then a disturbance on the water surface can cause the valve to be positioned
+from the fully closed to the fully open position.
+
+The fact that the proportional band is equal to the percentage change in the
+process variable (% PV) that causes a 100% change in the controller output
+(100% V), suggests that the following equation holds true:
+
+                           100%
+                    K =
+                            PB
+
+Where              PB = Proportional band
+                    K = Gain
+450   A2 •Third Class • SI Units
+
+
+
+             Normally, better control of processes is achieved if the controller output is above
+             minimum value when the error is zero, as any final control element such as a
+             valve operates better about mid opening. To overcome this effect, a constant
+             spring force, often called manual reset, is imposed by placing an opposing spring
+             opposite to the negative feedback bellows.
+
+             When the process variable is at the set point, the clockwise moments will be
+             equal to the counterclockwise moments, so the force in the negative feedback
+             bellows must also be equal to the spring force. The force of the spring can be
+             adjusted to get the desired output when the process variable is at the set point as
+             indicated in Fig. 10.
+
+             When a proportional controller is used in a process, offset will always exist. As
+             the gain is increased, the offset will decrease; but increasing the gain beyond a
+             certain limit, depending on the process, will cause oscillations or instability in
+             output and in the value of the process variable which is an undesirable result. In
+             some processes, offset cannot be tolerated, as it will result in an inferior product.
+             To overcome this problem, the constant spring force, which is manually reset, is
+             replaced by automatic reset or integral bellows.
+
+
+              PROPORTIONAL PLUS RESET CONTROL
+
+
+             Integral control, often called reset, responds to both the amount and time
+             duration of the deviation. That is to say, that as long as the deviation from
+             setpoint continues, the correction to the controller output continues. Thus this
+             mode of control continues to operate until it produces an exact correction for
+             any process load change. This is accomplished by adding a positive feedback
+             bellows to a proportional controller, as indicated in Fig. 12, which will continue
+             to change the output until the error is eliminated or possibly until the controller
+             output is at either end of its range.
+
+             Assume that a step change is introduced in a proportional plus integral controller
+             so the process variable, PV, suddenly exceeds the set point (a step change is a
+             vertical rise in PV) in Fig. 12.
+
+             The controller output will increase immediately due to proportional action by an
+             amount that depends on the gain and the size of error. This will create a pressure
+             differential. As the pressure differential decreases, the increase in force inside the
+             integral bellows causes an increase in output followed by an increase in negative
+             feedback in order to maintain moment balance. While this integration is
+             occurring, the controller output is increased further than if proportional action
+             was used alone. The final control element is moved further causing the process
+             variable to approach the set point. As the error approaches zero or the PV
+             approaches the set point, the pressure differential across the integral adjustment
+             valve approaches zero.
+                                                 Chapter 11 • Control Loops and Strategies       451
+
+
+When the PV is at the set point, moment balance is achieved so that the set
+point and PV pressures are equal. The pressure in the negative feedback bellows
+is equal to the pressure in the integral bellows. If the process variable drops
+below the set point, the action in the controller is reversed.
+                                                                                        FIGURE 12
+                                                                                        Proportional Plus
+                                                                                        Reset Controller
+
+
+
+
+The capacity tank causes a delay in the integral action by providing a capacitance
+and thus providing more stability in control. In proportional plus integral
+controllers the offset due to proportional action is eliminated over a period of
+time. The rate of change of the corrective output by the integral mode is
+expressed in terms of the output change due to proportional action alone. For
+any given deviation, the change in proportional controller output will depend on
+the gain. Integral or reset action is always expressed in terms of the time that it
+takes for the integral action to reproduce or repeat the output due to
+proportional action after a step change is introduced. The time that it takes
+integral action to reproduce the proportional action is known as reset time,
+expressed in minutes. Integral action can also be expressed in terms of repeats
+per minute, which is the number of times per minute that the initial proportional
+action is repeated by integral action.
+
+Reset on integral time can be varied by manipulating the integral adjustment
+valve. If the valve restriction is increased (assuming PV is above the set point,
+SP), the pressure in the integral bellows that provides positive feedback will
+increase more slowly and the controller output will increase at a lesser rate. If the
+restriction valve is open wide, the pressures in both feedback bellows will
+increase almost simultaneously so the positive feedback will cancel the effects of
+negative feedback immediately. This will result in a very short reset time and the
+output of the controller oscillates similar to an on-off controller.
+      452        A2 •Third Class • SI Units
+
+
+
+
+                         PROPORTIONAL PLUS RESET PLUS DERIVATIVE CONTROL
+
+
+                        In many processes, such as temperature control, there is considerable lag or delay
+                        from the time that a change in load takes place, to the time that the change in the
+                        process variable is sensed by the controller. Derivative or rate action, which
+                        could not possibly control the process by itself, takes into account the speed at
+                        which the variable is deviating from the set point. Fig. 13 illustrates the response
+                        of proportional action to a sudden (step) change in the process variable and the
+                        controller response when rate action is added.
+
+FIGURE 13
+Rate Contribution to
+Controller Output
+
+
+
+
+                        Rate contribution occurs only when there is a change in rate of error. This
+                        change occurs only at time T0 because after that the error is changing at a
+                        constant rate. The speed of rate action is known as rate time, TD. In Fig.13:
+
+                                              TD = T2 − T1
+
+                        If the process variable starts to deviate from the set point at a faster rate, rate
+                        contribution to controller output will increase; also, T1 − T2 becomes greater.
+
+                        Fig. 14 illustrates a pneumatic proportional plus reset plus rate controller. If the
+                        process variable, PV, deviates from the set point, the controller output will
+                        increase. The rate or derivative adjustment valve delays the effect of negative and
+                        positive feedback. Before the pressure differential across the rate valve equalizes,
+                        the controller will momentarily act like an on-off controller causing the output to
+                        increase to a higher value than with only proportional plus reset action. After rate
+                        action has taken place, the controller acts similar to the proportional plus reset
+                        controller.
+                                              Chapter 11 • Control Loops and Strategies      453
+
+
+In slow processes that undergo large load changes, rate action causes the process
+variable to stabilize more quickly. When controlling processes such as flow that
+respond quickly, rate action is not recommended because it will cause instability
+and the process will swing or oscillate.
+
+
+                                                                                    FIGURE 14
+                                                                                    Proportional Plus
+                                                                                    Reset Plus Rate
+                                                                                    Controller
+
+
+
+
+If the error appears quickly, the rate action will counter it and allow the
+proportional and reset action to begin earlier and work more efficiently.
+     454       A2 •Third Class • SI Units
+
+
+
+
+                       OBJECTIVE 6
+                       Describe and give typical examples of feed forward, feed back,
+                       cascade, ratio, split-range, and select control.
+
+
+
+
+                       FEEDFORWARD CONTROL
+
+
+                      A manual method of implementing feedforward control is illustrated in Fig. 15.
+                      Here, a disturbance enters the process, the operator observes an indication of the
+                      disturbance, and adjusts the manipulated variable in such a manner as to prevent
+                      any immediate change or variation in the controlled variable due to the
+                      disturbance.
+
+                      The difference between feedback and feedforward control is apparent. Feedback
+                      control works to eliminate errors, whereas feedforward control operates to
+                      prevent errors from occurring in the first place.
+
+
+FIGURE 15
+Manual Feedforward
+Control
+
+
+
+
+                      Automatic Feedforward Control
+
+                      In the automatic control system illustrated in Fig. 16, it is possible to maintain
+                      the manipulated variable (m) at a point that will balance the loads (q) and hold
+                      the measurement (c) at the desired setpoint (r).
+                                                Chapter 11 • Control Loops and Strategies      455
+
+
+
+                                                                                      FIGURE 16
+                                                                                      Feedforward Model
+
+
+
+
+Fig. 17 is a block diagram of a feedforward control scheme with feedback trim.
+The signal from the feedback trim controller is fed into the feedforward math
+model. Feedback trim resembles feedback control in that a transmitter and a
+controller are utilized. However, its function is not quite the same. The feedback
+trim signal is fed into the model to trim the model parameters, and therefore it
+compensates for any imperfections in the feedforward control scheme.
+
+                                                                                      FIGURE 17
+                                                                                      Feedforward Control
+                                                                                      With Feedback Trim
+
+
+
+
+The use of feedback trim assumes that all major influences on the process have
+been considered in the model, and the trim is merely making minor adjustments
+to the manipulated variable signal. If this is not the case, and the trim signal is
+called upon to do a major share of the control because the model is grossly in
+error, the object of a feedforward control strategy will be defeated.
+      456       A2 •Third Class • SI Units
+
+
+
+                         A typical application of feedforward is applied to tank level when the level is to
+                         be controlled precisely, as in the case of a boiler drum. Fig. 18 shows the
+                         arrangement.
+
+FIGURE 18
+Feedforward of a Level
+Process
+
+
+
+
+                         Since it is not possible to take into account all the loads on the system, such as
+                         measurement accuracy and varying pressure drops across pumps and fittings, it is
+                         necessary to include the level loop as a feedback trim. Any changes in the tank
+                         outflow will be compensated for immediately by a change in inflow. Any
+                         discrepancy between inflow and outflow will be adjusted by the feedback trim
+                         loop (level).
+
+
+                         CLOSED-LOOP CONTROL (FEEDBACK)
+
+
+                         In a closed-loop control configuration, a measurement is made of the controlled
+                         variable, and this is compared with the desired value or set point. If a difference,
+                         or error, exists between the actual and the desired value, the controller will
+                         operate to limit the deviation of the value from the setpoint. The controller’s
+                         function is to provide a corrective signal to the “final control element” (the
+                         physical device which affects changes in the manipulated variable) that would
+                         bring the process variable in line with the setpoint thus reducing the difference
+                         or error. The controller action is to position the final control element in order to
+                         reduce the error (PV−SP) to zero. Fig. 19 illustrates the feedback concept
+                         associated with a closed-loop control configuration.
+
+                         The objective of a control system is to maintain a balance between supply and
+                         demand over a period of time. Supply and demand is defined in terms of energy
+                         or material into and out of the process. The closed-loop control system achieves
+                         this balance by measuring process variable and regulating the supply, in order to
+                         maintain the desired balance over time.
+                                                 Chapter 11 • Control Loops and Strategies       457
+
+
+The Fig. 19 process example can be used to determine how automatic control
+replaces the operator action on a consistent basis. There are disturbances
+associated with the process, such as cold-water temperature, cold-water flow, hot
+water temperature, and blended water discharge flow rate. The controller
+functions automatically to maintain the desired value by means of measuring the
+controlled variable to provide feedback from the process.
+
+A comparison of Fig. 16 with Fig 19 will show the basic difference between
+open-loop and closed-loop control. In open-loop control, no actual process
+measurement is made. On the other hand, in the feedback control loop shown in
+Fig. 19, the temperature controller reads the blended water temperature and
+compares it with the established temperature set point. Based on the temperature
+measurement and the set point, an output signal would be developed to position
+the temperature control valve. The Temperature Control valve is called the final
+control element and is manipulated by the output signal from the controller.
+
+
+                                                                                        FIGURE 19
+                                                                                        Temperature Control
+                                                                                        Loop
+
+
+
+
+Feedback Loop Elements
+
+Another example of closed-loop control is illustrated in Fig. 20. This simple
+control loop shows the four major elements of any feedback control loop. In this
+example the “measurement” block is illustrated. This function is generally
+performed by a transmitter, which reports the status of the controlled variable to
+the controller. The controller then compares the process variable measurement
+to the setpoint. An error or difference between these two values must exist
+before the controllers’ output will change to manipulate the final control element
+(FCE). This is referred to as feedback control, since the effect of the final control
+element action is fed back to the controller via the process reaction.
+      458       A2 •Third Class • SI Units
+
+
+
+FIGURE 20
+Feedback Control Loop
+
+
+
+
+                         © Chilton Book Company, Norman A. Anderson. This material has been copied
+                         under license from CANCOPY. Resale or further copying of this material is strictly
+                         prohibited.
+
+
+
+                         CASCADE CONTROL
+
+
+                         Process systems have a supply side and a demand side. The supply side is usually
+                         characterized as the side that supplies energy and materials to the process. The
+                         demand side is the product demanded by the customer or the next process stage.
+                         Fig. 22 illustrates the two sides of a process: the supply side (steam supply) and
+                         demand side (hot water).
+
+FIGURE 21
+Typical Process Supply
+and Demand
+
+
+
+
+                         In most cases, the supply side is controlled by the process control scheme and
+                         the demand side is not. Disturbances to both the supply and demand sides of the
+                         process require different techniques to control the process and maintain process
+                         stability. Control of supply side disturbances is best achieved by a feedback
+                         strategy such as a single loop or a cascade control loop. The control of demand
+                         side disturbances is the domain of feedforward control, especially when feedback
+                         cannot provide acceptable control criteria.
+                                                Chapter 11 • Control Loops and Strategies     459
+
+
+There are at least two process conditions that can make the overall effectiveness
+of feedback control unsatisfactory. One is the occurrence of large magnitude
+disturbances of such frequency that the feedback control system can never get
+the process under control. Secondly, processes that possess large amounts of lag
+cannot be controlled effectively with feedback control.
+
+Different control strategies can be used to overcome the ineffectiveness of
+feedback control. However, these are more complex, and require in-depth
+process knowledge to implement a successful control scheme.
+
+Cascade Control Theory
+
+Cascade control is used in a situation like the one illustrated in Figs. 22 and 23.
+This method of control is used to minimize the effect upon a primary variable
+due to upsets in a secondary (supply) variable. Cascade control is achieved by the
+use of two controllers, but only one control valve or final actuator.
+
+Fig. 23 shows a heat exchanger in which the output temperature is held at the
+setpoint (r) by manipulating the steam supply valve in response to load changes.
+
+                                                                                      FIGURE 22
+                                                                                      Simple Feedback Loop
+
+
+
+
+Consider what would happen to this heat exchanger if there were a supply upset.
+For example, the demand from another user on the steam header might vary and
+the header pressure also changes. This will cause a change in the steam flow,
+which will propagate through the heat exchanger as a deviation of T2 from
+setpoint. The control system will then reposition the valve to compensate for this
+steam flow upset, as shown in Fig. 23.
+      460        A2 •Third Class • SI Units
+
+
+
+FIGURE 23
+Response to Supply
+Upsets
+
+
+
+
+                        In a cascade system, as shown in Fig. 24, a secondary loop replaces the final
+                        actuator. Note here that the output (m1) of the temperature (primary) controller is
+                        input as the setpoint (r2) of the flow (secondary) controller. Typically, the loop
+                        closest to the process that controls supply input is the secondary loop consisting
+                        of the flow transmitter, the flow controller, and the final actuator. It is
+                        sometimes referred to as the slave, or inner loop.
+
+FIGURE 24
+Simple Cascade
+Control Loop
+
+
+
+
+                        The loop controlling the dynamic variable is the primary loop, and consists of
+                        the temperature transmitter, the temperature controller, and the secondary loop.
+                        It is sometimes referred to as the master or outer loop. The primary controller
+                        operates in a normal manner, considering the input to the secondary loop no
+                        different from the input to a final actuator.
+
+                        There will now be faster compensation for changes in steam flow. A steam
+                        pressure (flow) change will be detected as a steam change, rather than as a
+                        temperature change after it has propagated through the lag time of the process. It
+                        should be kept in mind, however, that for cascade control to be effective, the
+                        response of the secondary loop must be faster than the response of the primary
+                        loop.
+                                                     Chapter 11 • Control Loops and Strategies           461
+
+
+
+Advantages of Cascade Control
+
+Consider first an upset entering the secondary loop (that is, a supply upset). Fig.
+25 shows cascade control improving loop performance following a supply upset.
+
+                                                                                                FIGURE 25
+                                                                                                Relative Loop
+                                                                                                Performance to Supply
+                                                                                                Upsets
+
+
+
+
+The response of the dynamic variable to a supply upset is greatly improved, since
+now the primary controller is telling how much energy or mass to supply, rather
+than how to position the final actuator.
+
+The advantages of cascade control are:
+
+        •    It provides isolation from supply upsets.
+
+        •    It improves loop dynamics.
+
+        •    It removes the influence of the valve characteristic with respect to
+             the primary loop, since it defines the amount of supply input, rather
+             than the position of the final actuator.
+
+        •    The secondary loop permits an exact manipulation of the flow of
+             mass or energy into the process by the primary controller.
+
+
+RATIO CONTROL
+
+
+A ratio control system is a strategy whereby one process variable is controlled in a specific
+ratio to another process variable. Ratio is a common type of control used frequently in
+process control. Ratio control is often associated with process operations when it
+is necessary to continuously mix two or more streams together in order to
+      462       A2 •Third Class • SI Units
+
+
+
+                       maintain steady composition of the resulting mixture. In practice, this is
+                       accomplished by using a conventional flow controller on one (primary) stream,
+                       and a ratio controller on the other (secondary) stream to maintain the secondary
+                       flow at some preset ratio or fraction of the primary flow.
+
+                       Auto-selector control allows the automatic selection between two or more
+                       measurement inputs and provides a single control output to manipulate one final
+                       control element.
+
+                       Split-range control has one controlled variable as an input, and two manipulated
+                       variables as outputs. A split-range control system is used when precise
+                       manipulation of two variables is required to maintain a controlled variable as
+                       close as possible to a setpoint. This type of control is also referred to as
+                       DUPLEX control. Consider the simple sketch shown in Fig. 26.
+
+FIGURE 26
+Basic Ratio Process
+
+
+
+
+                       Fig. 27 depicts two ingredients, A and B, that are to be mixed to give a product
+                       R, which has a specific ratio in relation to B and A. It is important to realize that,
+                       in order to maintain the correct ratio, process variables A and B must be of
+                       consistent quality to ensure that the product remains in the correct ratio. In other
+                       words, if it can be ensured that A and B flows are of consistent quality, then the
+                       only two variables are the flow of the two streams A and B, and the ratio of the
+                       two streams. Any other variables, such as stream quality, consistency, and
+                       chemical composition, will result in errors in the calculation of the desired
+                       product R.
+
+
+                        SPLIT-RANGE CONTROL
+
+                       An example of a split-range control system can be found in water going to a tank
+                       that treats boiler feedwater with chemicals before it the water enters the boiler.
+                       The temperatures of the Hot and Cold water (the manipulated variable) are
+                       required to be maintained within close tolerances to a specific temperature (the
+                       controlled variable) in order so that the chemicals will mix properly and totally
+                       with the water at that specific temperature.
+                                                Chapter 11 • Control Loops and Strategies       463
+
+
+A feedback loop employing a single manipulated variable has a drawback.
+Although it may be relatively easy to heat or cool a process by the application of
+energy, the system must rely on the process load to return the process back to
+the setpoint in the opposite direction. However by the application of a split-
+range control strategy to a process, energy or material is applied in two directions
+to force the process variable back to the setpoint (Fig. 27).
+
+                                                                                       FIGURE 27
+                                                                                       Typical Split-Range
+                                                                                       Control Loop
+
+
+
+
+The two control valves commonly used in split-range control systems use a
+common signal applied to both valves and the signal is split between the two.
+Referring to Fig. 28 the valves are typically ranged as follows: The cold water
+valve is direct acting with a range of 60-100 kPa (12-20 mA). The hot water valve
+is reverse acting with a range of 20-60 kPa (4-12 mA).
+
+                                                                                       FIGURE 28
+                                                                                       Direct and Reverse
+                                                                                       Acting Valves
+464   A2 •Third Class • SI Units
+
+
+
+             There are at least two process conditions that can make the overall effectiveness
+             of feedback control unsatisfactory. One is the occurrence of large magnitude
+             disturbances of such frequency that the feedback control system can never get
+             the process under control. Secondly, processes that possess large amounts of lag
+             cannot be controlled effectively with feedback control.
+
+              SELECT CONTROL
+
+
+             The Auto-Select loop control allows the automatic selection between one or
+             more measured or controlled variables to produce a single output that is used as
+             a controlled variable. Fig. 29 describes a typical selection of three variables
+             around a pump. The output of each controller is polled and the lowest output is
+             selected as the controlled variable forming the loop that will actuate the control
+             valve.
+
+             Under normal pump operating conditions, the control valve should be throttled,
+             based on the discharge pressure of the pump. However, if any of the following
+             conditions occur it will be necessary to position the control valve based on an
+             alternate controlled variable:
+
+                      (a) Pump suction pressure too low.
+                      (b) Motor electrical load too high.
+                      (c) Pump discharge pressure too high.
+
+             A suction pressure that drops below a predetermined level can cause the pump
+             to cavitate, thereby causing severe mechanical damage. Also, if the motor
+             electrical load rises above a predetermined level, motor damage can occur from
+             excessive current draw. Finally, if the discharge pressure rises too high, then
+             damage to pipes and vessels downstream can occur.
+Chapter 11 • Control Loops and Strategies     465
+
+
+
+                                     FIGURE 29
+                                     Auto-Select Cut Back
+                                     Control
+466   A2 •Third Class • SI Units
+
+
+
+
+              OBJECTIVE 7
+              Explain, with examples, the purpose and incorporation of alarms
+              and shutdowns into a control loop/system.
+
+
+
+
+              CONTROL LOOP ALARMS
+
+
+             Loop alarms are devices that signal the existence of an abnormal condition by
+             means of an audible or visible discrete change, or both, intended to attract
+             attention. Audible or visible alarm displays are placed where the process or
+             machine operator is located, such as a central control room or computer screen.
+             In many cases where a complex process is spread out over a large area, local
+             audible or visual alarms adjacent to processing units or machines may be used to
+             alert personnel in specific areas.
+
+             Traditionally, a loop alarm is dedicated to a single purpose. It is to alert a human
+             operator that one or more conditions in a process or machine may lead to
+             personnel injury and damage to equipment. It may indicate the control loop is
+             operating out of preset and specific operating parameters (set point).
+
+             For example: A High Level alarm on a water tank may exist to notify an operator
+             that the level in the tank has exceeded the set point level for that tank. In this
+             case, the level is above the set point but the water going into the tank will
+             continue to flow. The alarm is only to warn the operator that eventually the tank
+             may overflow or a shutdown condition can occur if corrective action is not
+             taken. If the level continues to rise then a High-High Level alarm can exist in the
+             loop to shutdown the equipment and not allow any flow to continue into the
+             tank.
+
+             In most cases when an alarm condition occurs, the process continues to operate
+             and the operator takes corrective actions to remedy the high level by adjusting
+             the water into or out of the tank or by changing the set point on the controller.
+
+             Most alarms are equipped with an “acknowledge” button either in a central
+             control room or near the equipment (or both) that allows the operator to reset or
+             silence the alarm. The tank level alarm may only be a temporary condition and
+             the control loop may, over time return the level to its original set point without
+             any need for the operator to make any changes to the control loop. Processes
+             like a tank level loop can experience bumps or momentary abnormal conditions
+             that will return to acceptable limits within time. In the example of the high level
+                                               Chapter 11 • Control Loops and Strategies   467
+
+
+in the tank, a high-level alarm is meant to notify the operator. Acknowledging the
+alarm maybe the only corrective action that needs to be taken.
+
+Other alarms such as gas detection alarms, warn the plant staff that a gas leak
+exists or the concentration of a specific gas has surpassed a certain limit. This
+type of alarm indicates that an unsafe or hazardous condition exists and plant
+staff may need to put on safety-breathing equipment before they are allowed to
+take corrective actions.
+
+Alarms occur when faults in the process are noticed. These faults may develop
+slowly over time or instantaneously (e.g., when a pump fails). Over time
+operators will understand what the consequences are of each alarm and how to
+specifically react to them.
+
+Purpose of an Emergency Shutdown
+
+Sometimes, despite plant operator’s best efforts, things get out of control with
+the possibility of dramatic negative effects on plant operations. At times like
+these there must be some way of quickly and safely shutting down facilities, or
+portions of facilities, in a way that will isolate and contain the problem.
+
+Emergency ShutDown (ESD) systems serve this purpose. An ESD system is
+made up of special purpose devices that are designed to quickly open or close
+valves, energize or de-energize equipment; either from a manual station(s), or
+automatically if certain operating parameters are exceeded. The devices are
+operated by air, hydraulics, electricity, or combinations of all three and may be
+operated selectively by different modes of ESD depending on the nature of the
+emergency. Typical ESD modes are as follows:
+
+       •   Shutdown and isolate rotating equipment. This will remove a source
+           of ignition and stop a leak that may be located in the equipment, but
+           still allow the process to remain pressurized.
+
+       •   Shutdown, isolate, and depressure. The additional step here will
+           depressure the facility in the event of a rupture to lower the risk
+           created by the compressed material.
+
+Sometimes it is only necessary to shutdown and isolate a particular piece of
+equipment or process. The remainder of the process may be kept pressurized.
+There are also times when it is not advisable to depressure because that would
+present a greater hazard. An example of this would be the release of combustible
+vapor to atmosphere when there is a fire already burning in the immediate area.
+468   A2 •Third Class • SI Units
+
+
+
+             Activating An ESD
+
+             An emergency shutdown could be activated automatically or manually. For
+             example, an automatic ESD could be activated at an unmanned station where a
+             gas monitor detects a concentration of gas approaching the point of combustion.
+             All sources of ignition would be shut off, the station isolated and possibly
+             depressured. Ventilation fans might be turned on to clear gas from the building.
+
+             Another example of an automatic ESD might be in a pipeline system. If there is
+             a difference in readings between a meter placed at the discharge of a station and
+             another meter placed at the inlet to the plant that is receiving the pipeline
+             product, an automatic signal is sent to shut down pumps and close valves. This
+             blocks both ends of the pipe and isolates a possible leak.
+
+             Manual shutdown stations are more common in manned facilities and allow an
+             individual to shut down a section of a facility quickly. These stations are usually
+             located outside of buildings on the normal route of travel, so that they can be
+             activated while on the way out of the emergency situation. They are clearly
+             marked and easily accessed.
+
+             Equipment Protection
+
+             Individual pieces of equipment need to be protected against operating conditions
+             that can cause serious damage. These conditions are very specific to each piece
+             of equipment and are specified by the manufacturer of the equipment or by the
+             designer of the process. Some of the more common conditions monitored by a
+             sensor and that activate shutdowns are:
+
+                      •   High or low temperature
+                      •   Loss of lubricating oil
+                      •   Vibration
+                      •   Low flow
+                      •   High or low level
+                      •   High or low pressure
+                      •   Combustible gas
+                      •   Toxic gas
+
+             Sensors that monitor operating conditions will immediately remove the source of
+             energy from the equipment the moment an operating condition exceeds specified
+             limits. While the sensors are specific to the piece of equipment, the valves or
+             switches they operate are often the same ones used for general control purposes.
+             An example is a fuel gas valve on an engine. A controller may adjust the valve to
+             regulate engine speed. However, a low oil pressure switch or an ESD will stop
+             the engine by closing the valve completely.
+                                              Chapter 11 • Control Loops and Strategies          469
+
+
+Fig. 30 shows an example of a single end device being used for more than one
+purpose. An inlet valve to a vessel is normally operated by a level control. The
+level control can be overridden by a high-level shutdown or an ESD. The valve
+will close and stays closed until an operator takes action.
+
+Protective devices prevent individual pieces of equipment from being damaged
+by extreme process conditions, or faults within the equipment itself. ESDs are
+intended to safely shutdown whole facilities (or portions of a facility) when
+operating conditions are threatened from an external source, or become unstable
+and out of control.
+
+                                                                                    FIGURE 30
+                                                                                    Multiple Use of an End
+                                                                                    Device
+
+
+
+
+Interlocks
+Interlocks are another mechanism of protection. They will not allow a piece of
+equipment to run unless some specific conditions are satisfied. An example is
+shown in Fig. 31. Before the burner can be lit there must be sufficient flow
+through the tubes, otherwise the tubes would overheat and be damaged.
+Interlocks are also used to prevent a restart attempt until a manual reset action
+has been performed.
+                                                                                    FIGURE 31
+                                                                                    Interlocks
+470   A2 •Third Class • SI Units
+
+
+
+             Operation of End Devices
+             End devices are the mechanisms that will actually shut down a piece of
+             equipment or a section of a process. While some of these devices are electrical (a
+             switch for example), many are valves that stop the flow of process fluid or
+             product.
+             Valves can be operated directly by air, or by a motor mounted on the valve. It is
+             powered electrically or by air. All of these devices are fail-safe. Fail safe means
+             that rather than remaining in the current position, the end devices will either be
+             fully open or fully closed once the source of power (electricity or air) has been
+             removed. Valves that serve to isolate equipment will usually fail closed, while
+             valves that depressure will normally fail open. Should the source of power fail for
+             some reason, the facility will shutdown in a way that isolates and depressures
+             equipment, and removes sources of ignition.
+
+             Air or Gas Operated Shutdown Systems
+             Most field facilities utilize pneumatic devices to shut down equipment with either
+             air or fuel gas providing the source of power. Fig. 32 illustrates a typical
+             shutdown relay. In Fig 32(a), the device is in the OPERATING mode. The
+             shuttle piston is to the right. In this position air (or gas) enters the IN port and
+             flows to the OUT port, which in turn goes to an end device such as a valve, to
+             keep it open. Air also flows through the orifice in the piston. With the trip
+             mechanisms all closed, no air escapes through the TRIP port. The shuttle piston
+             is maintained in this position by air acting on the larger end of the piston, forcing
+             the piston toward the VENT port, which is at atmospheric pressure. The
+             marking on the piston indicates through the window that this relay is in the
+             OPERATING mode.
+
+             The TRIP port may be connected to one or several trip sensors. Trip sensors
+             may sense pressure, temperature, vibration, low lubricating oil pressure, etc.
+             Whenever a trip sensor is activated, it opens the TRIP port to atmospheric
+             pressure. Pressure from the IN port causes the shuttle piston to move to the left
+             position as shown in Fig. 32(b). The OUT port is now connected to the VENT
+             port which causes the valve (or end device) to go to failed safe position. The IN
+             port is no longer connected to the OUT port. A check of the window indicates
+             that this relay is in the TRIPPED position.
+
+             When the cause of the trip has been reset, air flowing through the orifice will
+             again pressurize the left side of the shuttle piston causing it to slide to the
+             operating position and allow air pressure to flow from the OUT port. Flow from
+             the OUT port may be directed to other relays in a series arrangement, each
+             having only one trip sensor. In this type of operation a quick look at the relay
+             windows will indicate what type of problem caused the shut down to occur.
+                                                 Chapter 11 • Control Loops and Strategies      471
+
+
+
+                                                                                        FIGURE 32
+                                                                                        Pneumatic Shutdown
+
+
+
+
+Some relays may be equipped with springs to force the shuttle piston one way or
+the other in the event that operating air pressure is lost. Because ESD systems
+must be able to operate at any time, consideration must be given to correct
+installation, routine maintenance, and testing.
+
+One critical item is the quality of the operating air or gas. The air must be
+adequately dried so that it can never freeze at the end devices. ESD systems are
+dead-ended most of the time and are places where water would tend to collect.
+Valve actuators, of the piston type, which are operated by air, should use
+lubricants that will perform well through all temperatures encountered at the site.
+Most piston type operators require a lubricator on the supply airline just as it
+enters the operator.
+
+A lubricator is a device that will atomize lubricating oil and inject it into the air
+stream as the air is used. Valves should be exercised (stroked) occasionally to
+assure their reliability. During scheduled or unscheduled shutdowns, valves
+should be stroked or exercised through their full operating range to confirm their
+ability to make effective closure, and to indicate that they have not become
+lodged in the normal running position.
+      472       A2 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 8
+                        Explain the interactions that occur and the interfaces that exist
+                        between an operator and the various components of a control
+                        loop/system, including the components of a controller interface.
+
+
+
+                        LOCAL CONTROL LOOPS
+
+
+                       Local or field control loops have the controller and controller interface located in
+                       the plant process or field areas. The operator for the area adjusts the field
+                       controller. As the entire control loop is in the area the operator may troubleshoot
+                       the loop. This can involve stroking the valve or final control element.
+
+                       Operating the control loop usually means adjusting the setpoint of the controller.
+                       The operator can watch the output of the controller and the value of the process
+                       variable to see if the setpoint change has the desired effect. Some local
+                       controllers can be switched to hand or manual control. In manual the operator is
+                       manually loading or adjusting the air pressure to the control valve. For example,
+                       at 3 psi the valve is fully shut. At 15 psi the valve is fully open. An example of a
+                       local controller is shown in Fig. 33. The field operator adjusts the setpoint and
+                       the controller changes its output to control the process variable. The process
+                       variable and the setpoint should be close to the same value if the controller is
+                       functioning well.
+FIGURE 33
+Local Control Loop
+                                               Chapter 11 • Control Loops and Strategies      473
+
+
+
+Operator Interaction
+
+In general the operator will initiate changes or corrections to a control loop by
+adjusting the controller. Occasionally, other components of the loop need to be
+interfaced with and the operator may investigate if a transmitter is sending a
+faulty signal to a controller or the final control element or valve is not
+responding to a signal from the controller. When a loop is not controlling
+properly, the operator may have to troubleshoot each component of that control
+loop.
+
+The use of a control room panel or console increases the operator’s ability to
+clearly and easily monitors specific areas of the process. The panel is the
+operator’s interface and is the work center for the operators. This an area where
+the operators follow the process, taking advantage of the fast and accurate
+translation of raw data into useful trends and patterns, which can help in
+deciding which action, the operator will take. One section of the panel is usually
+dedicated to each section of a plant.
+
+Analog Control Panel
+
+An analog control panel can be a field-mounted panel or it can be located in a
+centralized control room. The field-mounted type of panel is shown in Fig. 34. It
+has a row of analog controllers in the center. Above the controllers is the
+annunciator panel with alarm windows. Below the analog controllers are start-
+stop switches for electric motors. A strip chart is located on each side of the
+controllers.
+
+                                                                                     FIGURE 34
+                                                                                     Analog Field Panel
+     474      A2 •Third Class • SI Units
+
+
+
+                      The analog field panel is normally located close to the equipment it is controlling.
+                      For example many package boiler have locally mounted control panels. They
+                      have control loops for each section of the boiler such as fuel gas flow and
+                      airflow. The operator can start and stop the boiler from this panel, and adjust the
+                      firing rates. Annunciator or alarm panels are also located on this panel.
+
+                      Analog panels can be located in centralized control rooms. Here a large number
+                      of controllers are mounted on control room panels. The control operator has
+                      control of a large number of controllers at once. Most control loops will have
+                      alarms and/or shutdowns. An operator may have to silence or acknowledge an
+                      alarm and proceed to look at the condition or state of all the components in that
+                      loop. If a bump or change to a process occurs, operators can place the
+                      controller of a specific loop into manual and make changes as they see fit. A
+                      controller in manual allows the operator to change the set point and wait to see if
+                      the system or control loop will respond correctly. Once a new set point has been
+                      established then the operator may enter that new value into the controller and
+                      switch it back into automatic.
+
+                      Digital Control Panels
+
+                      The equipment used for computer based control rooms is physically similar to
+                      modern office equipment. There are CRT based computer consoles, keyboards
+                      and printers. Fig. 35 illustrates a control console arrangement for one operator. It
+                      has three screens, one for each keyboard, and one central used as an alarm
+                      screen. Between the keyboards and the screens are strip charts.
+
+                      The design of the workstations is modular, and can be built to match the number
+                      of operators and the size of the plant. As the plant expands, new modular
+                      consuls can be added. DCS control rooms require less space than analog control
+                      rooms. The computer systems do require extra space for computer equipment
+                      next to the control room.
+FIGURE 35
+DCS System Consoles
+                                                 Chapter 11 • Control Loops and Strategies        475
+
+
+
+Digital Displays and Controllers
+
+Digital control layouts on CRT screens give the operator access to the digital
+controllers. Overviews of the process or plant appear on the CRT displays.
+Controllers are identified on the displays. The separate controllers can be
+enlarged in its own window. Each digital controller is made to appear as an
+analog controller. They have process variables, set points, and outputs. The
+operator can change set points on the CRT using a keyboard, mouse, or
+trackball, depending upon the system.
+
+The CRT may also be a touch screen, in which the operator can make changes by
+touching the screen. The touch feature is used to change displays and bring up
+control displays. Entering the data is often done with the keyboard, or mouse.
+Changing set points can be done using up and down arrows on the touch screen.
+
+Fig. 36 shows part of a typical digital control screen. It consists of a schematic of
+a section of process, including the position of the controllers for that portion of
+the process. On the schematic are the controllers for that section of the process.
+Changes can be made by calling up various controller faceplates. The base level
+controller has been called up on the screen in this example.
+                                                                                        FIGURE 36
+                                                                                        Digital Control Screen
+       476           A2 •Third Class • SI Units
+
+
+
+                            The display in Fig. 37 looks similar to a row of analog controllers. These
+                            controllers are digital however. The drum level controller LIC-704 has been
+                            expanded for illustration purposes. It has the setpoint, process variable (drum
+                            level) and controller output. This controller has a few extra indications on the
+                            screen: the setpoint limit and output limit. There is also a deviation limit. They
+                            set limits on the setpoint output and deviation of the controller.
+
+                            There are many variations in the appearance of digital control screens and
+                            controllers. The plant engineers, operators and computer technicians at each
+                            plant configure their own displays. The displays may also be changed for plant
+                            additions or upgrades.
+FIGURE 37
+Digital Controller
+Display
+

@@ -1,0 +1,1155 @@
+Part B2                           CHAPTER 12
+
+               Heat Exchangers &
+                  Cooling Towers
+
+
+    Here is what you will be able to do when you complete each objective:
+
+    1. Describe double pipe heat exchangers, including jacketed pipe, U-tube,
+       and concentric pipe designs.
+
+    2. Describe shell-and-tube heat exchangers including fixed straight tube and
+       U-tube designs. Describe common front and rear head designs, shell flow
+       configurations, and explain the purpose of baffles.
+
+    3. Explain the operation and the typical fittings/equipment on the
+       steam/condensate side of a reboiler and a feed water heater.
+
+    4. Describe the design and operation of a plate-and-frame exchanger.
+
+    5. Describe the design and components of overhead, aerial coolers, including
+       fan and cooler arrangements. Explain cooler control.
+
+    6. Describe the design and components, including controls, of an overhead,
+       aerial condenser. Explain condenser operation, control and precautions
+       when used to condense excess steam.
+
+    7. Describe the design and explain the operation of natural draft cooling
+       towers, including atmospheric and hyperbolic styles.
+
+    8. Describe the design and operation of mechanical draft cooling towers,
+       including forced draft, induced draft counterflow, and induced draft
+       crossflow.
+
+                                                                    423
+                                         Chapter 12 • Heat Exchangers & Cooling Towers           425
+
+
+
+ OBJECTIVE 1
+Describe double pipe heat exchangers, including jacketed pipe, U-
+tube, and concentric pipe designs.
+
+
+
+
+DOUBLE PIPE HEAT EXCHANGERS
+
+
+The double pipe heat exchanger belongs to the recuperator category. In this type
+of exchanger, the hot and cold fluids do not come into direct contact with each
+other. The energy exchanged flows from one fluid to the outer surface of the
+pipe, through the pipe wall, and then from the inside surface of the pipe to the
+second fluid. In this type of heat exchanger the fluid flows can either be co-
+current or counter current.
+
+A simple form of double pipe heat exchanger is the jacketed pipe. It is a pipe
+surrounded by another larger diameter pipe. A sketch of this arrangement is
+shown in Fig. 1. The outer pipe or shell is often welded to the inner pipe. An
+inlet and outlet connection is then welded to the shell. Fig. 1 is a countercurrent
+flow design, where the fluids flow in opposite directions.
+                                                                                      FIGURE 1
+                                                                                      Basic Double Pipe Heat
+                                                                                      Exchanger
+                                                                                      (Courtesy of Pearson
+                                                                                      Education, Inc.)
+
+
+
+
+Concentric Pipe Heat Exchanger
+
+The concentric pipe heat exchanger is a simple form of double pipe heat
+exchanger. It consists of a single pipe placed inside a larger pipe. The inner pipe
+can be plain or have fins attached to increase the heat transfer surface. The
+double pipe heat exchanger is compact and the components and fittings are small
+in dimension, which lends the double pipe heat exchanger to high-pressure
+services. Typically double pipe heat exchangers are designed with counter current
+flow.
+      426       B2 • Third Class • SI Units
+
+
+
+                         The double pipe heat exchanger does not provide large heat transfer surface
+                         areas. Double pipe heat exchangers are used for low heat duties with heat
+                         transfer areas less than 50 m2. When larger heat exchange duty is required several
+                         units can be connected in series or parallel to fit into the space available.
+
+                         The inner pipe may have fins on its outer surface. The fins add heat transfer
+                         surface to the inner pipe or pipes. Fins can be attached to the pipe by welding,
+                         soldering, by mechanical insertion into grooves, or they can be part of the piping.
+                         Fig. 2 shows three different types of fins: longitudinal, helicoidal and studs.
+FIGURE 2
+Fin Construction
+Details
+
+
+
+
+                            Longitudinal fins           Helicoidal Plain Fins                Studs
+
+
+                         Double pipe heat exchangers may have a bundle of inner tubes rather than a
+                         single tube. This is illustrated in Fig. 3, showing cross sections of a bundle with
+                         bare tubes, and a bundle with fin tubes.
+FIGURE 3
+Hairpin Exchanger with
+Bundle of Inner Tubes
+(Courtesy of Koch
+Industries, Inc.)
+                                         Chapter 12 • Heat Exchangers & Cooling Towers           427
+
+
+
+Hairpin Heat Exchangers
+Hairpin (often called U-Tube) heat exchangers can be assembled in any pipe
+fitting shop from standard parts. They are primarily used when the total required
+heat transfer area is less than 18 m2. These units have two sets of concentric
+pipes, two tees, and a return bend. The inner pipes are connected by a return
+bend and the outer pipes are connected using tees. Joining together of multiple
+hairpins is another option. Fig. 4 shows how hairpins are often joined together in
+series.
+                                                                                      FIGURE 4
+                                                                                      Hairpin Joined In
+                                                                                      Series
+                                                                                      (CRC Press)
+
+
+
+
+The principle disadvantage of hairpin heat exchangers is that a single hairpin has
+a small heat transfer surface. When more heat transfer area is required, more
+hairpins must be employed, and each hairpin introduces more points where leaks
+may occur. Dismantling and cleaning hairpin heat exchangers is time consuming
+and expensive.
+
+The advantage of double pipe heat exchangers is their simple construction and
+their suitability for high pressures. The modular construction adds flexibility, as
+units can be added or removed as required. The parts can be standardized for
+simple maintenance and inventory purposes.
+       428       B2 • Third Class • SI Units
+
+
+
+
+                           OBJECTIVE 2
+                           Describe shell-and-tube heat exchangers including fixed straight
+                           tube and U-tube designs. Describe common front and rear head
+                           designs, shell flow configurations, and explain the purpose of
+                           baffles.
+
+
+
+                          SHELL AND TUBE HEAT EXCHANGERS
+
+
+                          The shell and tube heat exchanger is the most common type of heat transfer
+                          equipment. It is well suited for pressure applications and its versatility allows
+                          designs to meet most applications. The shell and tube heat exchanger possesses
+                          large surface areas for heat transfer and can be constructed for high temperatures
+                          and pressures.
+
+                          The shell and tube heat exchanger has an outer shell surrounding a nest or
+                          bundle of tubes, which are parallel to the longitudinal axis of the shell. Two
+                          principal types of shell-and-tube exchangers are:
+
+                                  •   U-tube
+                                  •   Fixed tube sheet
+
+                          U-Tube Shell and Tube Heat Exchangers
+
+                          The tubes in this shell and tube exchanger are U-shaped. Both ends of the U-
+                          shaped tubes are fixed to a single tube sheet. Construction of U-tube exchangers
+                          requires only one tube sheet joint. This is a great advantage as it eliminates the
+                          problems of differential thermal expansion. The exchanger shell and the tubes
+                          can expand at different rates. Fig. 5 shows the construction and flow paths of a
+                          U-tube shell and tube heat exchanger. U-tube exchangers are well suited for high
+                          pressure and high temperature applications.
+FIGURE 5
+U-Tube Heat
+Exchanger
+(Courtesy of Patterson-
+Kelley Co.)
+                                         Chapter 12 • Heat Exchangers & Cooling Towers           429
+
+
+Other advantages are that the U-tube bundle can be easily removed for cleaning.
+Fig. 6 shows a U-tube exchanger with the shell on wheels. The shell can be rolled
+back, exposing the tube bundle for cleaning or maintenance.
+                                                                                      FIGURE 6
+                                                                                      U-Tube Shell and Tube
+                                                                                      Heat Exchanger
+
+
+
+
+When a straight tube is formed into a U-shape, the outer wall of the bend thins.
+To prevent excessive thinning a minimum bend radius must be established.
+Because the tube can only be bent to the minimum bend radius, there is a space
+between the two arms of the U-tube, which reduces the heat transfer area.
+U-bend shell and tube heat exchangers should have the fouling fluids routed on
+the shell side while the tube-side contains less fouling fluids. Fouling fluids are
+any fluids that tend to form deposits on the tubes. Even thin deposits or films
+reduce the heat transfer. Repairing of individual tubes is limited to the outside
+rows only. Damaged tubes are usually plugged off.
+Fig. 7 shows a U-tube bundle partly removed from the shell. Fig. 8 shows a
+stainless steel U-tube bundle and baffles, which have been removed from the
+shell.
+                                                                                      FIGURE 7
+                                                                                      U-Tube Bundle
+                                                                                      Removal
+      430       B2 • Third Class • SI Units
+
+
+
+FIGURE 8
+U-Tube Bundle
+(Courtesy of Edmonton
+Exchanger)
+
+
+
+
+                         Fixed Tube Sheet Shell and Tube Exchangers
+                         In this exchanger, the tube sheets (plates that the tubes are attached to) are
+                         welded to the shell at both ends. The tubes are straight and can completely fill
+                         the shell. They are secured in tube sheets that can extend beyond the shell to
+                         serve as flanges for bolting.
+                         In the fixed tube sheet design the shell side has no gasket or packed joints (joints
+                         with packing glands). This provides excellent protection from leakage of shell
+                         side fluids to the outside, which in turn makes the fixed tube sheet exchanger
+                         desirable for high-pressure. The fixed tube sheet shell and tube heat exchanger is
+                         simple in design and easy to fabricate, resulting in a low initial capital cost.
+                         Individual tubes can be repaired or plugged easily. The fixed tube sheet
+                         exchangers are used in moderate temperature services, which create a low
+                         differential of thermal expansion.
+                         The fixed tube sheet shell and tube heat exchanger is suited for services where
+                         the shell side fluids are nonfouling and tube side fluids are fouling. The tube
+                         bundle cannot be removed for cleaning, maintenance or inspection. The tube
+                         side of the exchanger can be accessed for cleaning or replacement. Access is
+                         gained by removing the channel heads or covers. The tube sheets and tubes are
+                         then exposed. Running a brush or high-pressure water jet down the tubes does
+                         the cleaning.
+                         Chemical cleaning, such as acid washing is sometimes used to clean tubes on the
+                         shell side. An acid solution us used to dissolve deposits on the tubes. The type
+                         and concentration of acid is selected depending upon the composition of the
+                         deposit. A pump mounted on a truck circulates the acid through the exchanger.
+                         A heater on the truck heats the solution. The heated acid solution is very
+                         effective at removing deposits.
+                                         Chapter 12 • Heat Exchangers & Cooling Towers   431
+
+
+
+Head Designs and Shell Types
+
+There are many variations in head designs for shell and tube heat exchangers.
+Some designs are shown in Fig. 9. Often the channel head has a removable cover
+bolted to the channel head. Designs A, C, and N have bolted channel covers. In
+design B, the channel head is one piece and has the nozzles attached to it. The
+high-pressure design D has a welded cover plate.
+
+The rear head designs are often similar to the front head designs. The simplest is
+the U-tube bundle design. It has no channel head or cover plate, as shown in Fig.
+9 U. The floating tubesheet designs allow the tubesheet to move in relation to
+the shell. They allow for different rates of expansion of the tubes and the shell.
+
+Fig. 9 E to X shows different shell types. They are classified according to the
+fluid flow through the shell side of the exchanger.
+     432      B2 • Third Class • SI Units
+
+
+
+FIGURE 9
+Types of Shell and
+Tube Heat Exchangers
+                                          Chapter 12 • Heat Exchangers & Cooling Towers         433
+
+
+
+Baffles
+
+The fluid in the shell tends to take the shortest path from the inlet to the outlet
+connection of the shell, reducing the use of the heating surface available. Baffles
+are used to direct the shell fluid flow over tube surface in all parts of the
+exchanger. The most common baffles are drilled plates, Fig. 10, equally spaced
+along the tube length with a segment cut out at opposite sides to cause flow back
+and forth across the unit. The design in Fig. 11 is called disk and doughnut
+baffling. The large baffles with the hole in the middle resemble donuts. There is a
+small baffle or disc between each large baffle.
+
+                                                                                       FIGURE 10
+                                                                                       Sectional Baffling
+
+
+
+
+                                                                                       FIGURE 11
+                                                                                       Disk and Doughnut
+                                                                                       Baffling
+
+
+
+
+The center-to-center distance between baffles is called the baffle pitch or
+spacing. It affects the pressure drop in the shell. The baffle spacing is determined
+by the designer to maximize heat transfer without increasing the pressure drop
+significantly.
+      434       B2 • Third Class • SI Units
+
+
+
+
+                          OBJECTIVE 3
+                          Explain the operation and the typical fittings/equipment on the
+                          steam/condensate side of a reboiler and a feedwater heater.
+
+
+
+
+                          REBOILERS
+
+                         Reboilers are shell and tube heat exchangers found in gas processing and
+                         petrochemical plants. They consist of a shell, generally horizontal with a tube
+                         bundle inside it. The steam flows through the tubes while the process liquids
+                         pass around the external surface issuing into the vapor release space above the
+                         tube bundle. Excess liquids that are not vaporized overflow from a weir plate
+                         and pass to storage or another process.
+                         There are three types of reboilers:
+
+                                 •   Kettle.
+                                 •   Thermosyphon horizontal.
+                                 •   Thermosyphon vertical.
+                         Kettle Type Reboiler
+                         The kettle type reboiler (Fig. 12) provides flexibility and ease of control. It has a
+                         large liquid volume and is easily accessible for maintenance. This type of reboiler
+                         depends on gravity for circulation of the liquid through the unit as shown in Fig.
+                         13.
+FIGURE 12 (a), (b)
+Kettle Type Reboiler
+                                         Chapter 12 • Heat Exchangers & Cooling Towers          435
+
+
+
+                                                                                      FIGURE 13
+                                                                                      A Typical Arrangement
+                                                                                      for Using a Kettle Type
+                                                                                      Reboiler
+
+
+
+
+Horizontal Thermosyphon Reboiler
+
+The horizontal thermosyphon reboiler (Fig. 14) is designed with no vapor space
+above the tubes. The location of the exchanger is important and must be at an
+elevation lower than the liquid level in the bottom of the tower. This ensures that
+the entire shell is flooded completely, submerging all the tubes and a part of the
+return line in liquid hydrocarbon. To transfer heat to the liquid, the tubes must
+be below the liquid level. When steam is supplied to the unit the generated
+vapors return to the tower. The vapors supply heat to the tower.
+
+Vertical Thermosyphon Reboiler
+
+The vertical thermosyphon reboiler is positioned vertically and attached closely
+to the side of the tower. Often vertical reboilers have the heated liquid on the
+tube side and the steam or heating medium on the shell side.
+
+                                                                                      FIGURE 14
+                                                                                      Operation of a
+                                                                                      Horizontal
+                                                                                      Thermosyphon
+                                                                                      Reboiler
+     436       B2 • Third Class • SI Units
+
+
+
+                        Reboiler Steam Side Operation
+
+                        The reboiler in Fig.15 is a horizontal thermosyphon type. The process solution
+                        being heated flows into the bottom of the shell side of the reboiler and exits at
+                        the top of the shell side. The exchanger is a U-tube design. Steam enters the top
+                        of the channel head. It flows into the U-tubes. As the steam condenses in the U-
+                        tubes, heat is transferred to the solution on the shell side of the U-tubes. The
+                        condensate formed from the condensing steam collects in the bottom of the
+                        lower channel end, as shown.
+
+                        The steam to the inlet of the reboiler has a block valve, which runs in the open
+                        position. A level transmitter on the steam/condensate side is connected to a level
+                        controller. The level controller sends a signal to a level control valve. The
+                        condensate flows through the level control valve and is returned to the deaerator
+                        via a condensate return header.
+
+                        Varying the level controller setpoint can vary the level of condensate in the tube
+                        side of the exchanger. This will expose more or less heating surface to the steam.
+                        In this way the amount of solution passing through the shell side can be varied.
+                        The level controller can be a local or field controller, or it may reside in the
+                        control room. The hand/auto station enables the field operator to run the
+                        control valve manually in the field.
+
+FIGURE 15
+A Horizontal
+Thermosyphon
+Reboiler
+                                          Chapter 12 • Heat Exchangers & Cooling Towers   437
+
+
+
+Feed Water Heaters
+
+Feed water heaters are utilized in all steam cycle generating stations. They are
+used to heat the boiler feed water before it goes to the economizer section of the
+steam generator. The lower pressure feed water heaters are between the hot well
+or extraction pumps and the dearator, and the high-pressure feed water heaters
+are between the boiler feed water pumps and the steam generator. Steam, which
+is bled off (extracted at different pressures) the turbine, is used to heat the water
+as it passes through the heaters.
+
+Industrial plants also use feed water heating to improve the efficiency of their
+cycles. There are not usually as many feedwater-heating stages as in a power plant
+cycle. Often there is one feed water heater upstream of the deaerator, and one or
+two downstream of the deaerator. The heating medium can be low-pressure
+steam or any process fluid. The designs vary a great deal depending upon the
+process.
+
+The feed water heater shown in Fig.16 is a low-pressure heater from a power
+plant cycle. It is the first heater downstream of the hot well pumps. The
+exchanger is a U-tube design with the water on the tube side and low-pressure
+steam on the shell side. Steam, which is bled off the L.P. turbine, condenses in
+the shell side and heats the feed water passing through the tubes. The shell side
+of the exchanger has a vent line connected to the surface condenser. Any non-
+condensable vapors that build up in the shell side are discharged through the
+vent.
+
+The condensate exits the shell side of the exchanger and is piped back to the
+surface condenser. It flows through a seal leg and a flash box before entering the
+hot well. The seal leg is designed to operate with a water level of sufficient height
+to stop any steam from passing directly into the flash box. Because the
+condensate from the heater is at a higher temperature than the hot well, some of
+the condensate vaporizes before it enters the hot well. The flashing occurs in the
+flash box. The flash steam enters the surface condenser to be condensed and the
+liquid drains to the hot well via a seal leg.
+
+The shell side of the heater is equipped with a float operated trip gear. If the
+condensate level becomes high enough to lift the float, the heater trips off-line.
+When this happens, the motor operated inlet and outlet valves close, while the
+motor operated bypass valve opens. The bypassing arrangement protects the
+shell side of the exchanger from being over pressured by water from the tube
+side in the event of a tube leak. A tube leak results in high-pressure water
+entering the shell side of the heater. The condensate level soon reaches the float
+operated trip gear, causing the heater to trip off-line. The high-pressure heaters
+are often arranged in pairs. A high level in one heater will cause both heaters to
+trip off line.
+      438     B2 • Third Class • SI Units
+
+
+
+FIGURE 16
+U-Tube Feedwater
+Heater
+                                         Chapter 12 • Heat Exchangers & Cooling Towers           439
+
+
+
+OBJECTIVE 4
+Describe the design and operation of a plate-and-frame exchanger.
+
+
+
+
+PLATE HEAT EXCHANGERS
+
+
+Plate heat exchangers (PHE) have a number of pressed metal plates, aligned on a
+frame clamped together with gaskets between the plates. Each pressed plate is
+corrugated, having a alternating ridges and grooves. The pattern and geometry of
+the corrugations are chosen to produce a particular flow arrangement. The inlet
+and outlet ports are located in the corners of each plate. Gaskets are installed in
+grooves on the periphery of each plate. The gaskets contain the fluids and direct
+the flow distribution.
+The fluids flow between alternating plates. The flow distribution depends upon
+the opening of the circumferential gasket (gasket running around the outside of
+the plates) to an inlet or outlet port. Circumferential gaskets surround the inlet
+and outlet ports. These gaskets prevent mixing of the exchanger fluids.
+Plates are spaced with nominal gaps of two (2) to five (5) millimetres (mm). This
+close spacing provides the same results as using very small diameter tubes, which
+helps to produce high heat transfer coefficients. Plate heat exchangers require
+less surface area for heat transfer. The corrugated plates create turbulence, which
+also promotes high heat transfer rates, by continuously altering the flow direction
+and velocity of the fluids. The flow of fluids through a plate heat exchanger is
+shown in Fig. 17.
+                                                                                      FIGURE 17
+                                                                                      Flows Through a Plate
+                                                                                      Heat Exchanger
+                                                                                      (Courtesy of Alfa Laval
+                                                                                      Inc.)
+       440      B2 • Third Class • SI Units
+
+
+
+                         The following is a list of plate heat exchanger parts (shown in Fig. 18) and their
+                         use:
+
+                                 Plates: Pressed plates have corrugations that provide turbulence and
+                                 surface area for heat transfer.
+
+                                 Ports: Inlet and outlets ports for fluids.
+
+                                 Gaskets: Seal plates and provide back up for leakage protection between
+                                 fluids.
+
+                                 End Plates: Pressure plates that do not contact fluid, and provide
+                                 pressure to seal gaskets.
+
+                                 Compression Bolts: Bolts used to tighten End plates and provide
+                                 pressure to seal gaskets.
+
+                                 Carrying Bars: Bars maintain plates in upright position. The upper
+                                 carrying bar carries the weight of the plates. Plates are installed by sliding
+                                 them along the carrying bars.
+FIGURE 18
+Parts of a Heat Plate
+Heat Exchanger
+                                         Chapter 12 • Heat Exchangers & Cooling Towers          441
+
+
+The gaskets are a very important part of any plate heat exchanger. Fig. 19
+illustrates the gasket position between the plates. It also shows the flows of the
+two process fluids. Normally the plates are tightened and the gaskets are
+compressed until there is no external leakage from the exchanger. Fig. 20 shows
+a plate exchanger that has been spread apart for cleaning.
+                                                                                     FIGURE 19
+                                                                                     Plate Heat Exchanger
+                                                                                     Gaskets
+                                                                                     (Courtesy of Alfa Laval
+                                                                                     Inc.)
+
+
+
+
+                                                                                     FIGURE 20
+                                                                                     Plate Heat Exchanger
+                                                                                     Cleaning
+                                                                                     (Courtesy of Alfa Laval
+                                                                                     Inc.)
+442   B2 • Third Class • SI Units
+
+
+
+               Advantages of Plate Heat Exchangers (PHE)
+
+                       1. Low fouling characteristics due to high turbulence, few stagnant
+                          regions and low residence times.
+
+                       2. High heat transfer coefficients, reducing the surface area required for
+                          a given duty to one third or one half of that required for a tube and
+                          shell heat exchanger.
+
+                       3. Leakage is detected immediately.
+
+                       4. Floor space required is small as PHEs are compact (small liquid hold
+                          up, reduced volume and weight). They also require little clearance to
+                          dismantle for repair or cleaning.
+
+                       5. By varying the number of plates the rating of the PHE can be
+                          changed easily even after installation.
+
+                       6. PHE are capable of rapid start-up (related to volume of PHE).
+
+                       7. No insulation is required (heat loss minimal).
+
+                       8. Vibration free.
+               Disadvantages of PHEs
+
+                       1. Limited to application by pressure and temperature. Pressure limited
+                          to 2.07 Mpa and temperature to 175°C. Pressure affects plates,
+                          frames and gasket sealing. Temperature affects gasket material.
+                       2. Not recommended for viscous (thick) fluids.
+                       3. Clearance between plates stops particles (larger than the clearance)
+                          from passing through the PHE. PHE should not be used for fluids
+                          with suspended fibers.
+                       4. Low flow rates creating velocities less than 0.1 m/s can create flow
+                          poor distribution.
+                       5. High pressure drops. Friction factor is high for PHE and PHE have
+                          limited entry port diameter. PHE are not suitable for air coolers and
+                          gas-to-gas services.
+                       6. Not suitable for containing toxic materials or liquids that may form
+                          explosive mixtures with air. Leakage is external to the atmosphere
+                          and is not contained.
+                       7. Can only be disassembled a certain number of times before new
+                          gaskets are required. New gaskets often have to be bonded to the
+                          plates.
+                                         Chapter 12 • Heat Exchangers & Cooling Towers   443
+
+
+
+ OBJECTIVE 5
+Describe the design and components of overhead, aerial coolers,
+including fan and cooler arrangements. Explain cooler control.
+
+
+
+
+AERIAL COOLERS
+
+
+Aerial coolers are coming into greater prominence in all industries due to the
+many difficulties encountered with water supplies in water-cooled units. In aerial
+coolers the fluid is cooled or condensed as it circulates inside the tubes while
+atmospheric air is forced across the coil sections. This type of dry-surface cooler
+is basically a non-contact convection heat exchanger adaptable to either induced
+or forced drafts.
+
+Air-cooled exchangers are also called finned tube exchangers because fins are
+attached to the tubes for heat exchange efficiency. The fins may be welded on
+the tubes, wrapped mechanically or expanded to fit the tubes. The fin height,
+thickness and number on each tube are based on their use.
+
+The aerial cooler is preferred for processes where the temperature of fluids to be
+cooled is at least 55°C. They are also used where fouling of the tubes on the
+cooling waterside of a water-cooled exchanger is a concern. If a fluid stream at a
+high temperature requires cooling below the ambient temperature, a combination
+of aerial cooling followed by water-cooling will often prove to be efficient and
+economical since a large portion of the heat load is removed before the water is
+used.
+
+Forced and Induced Draft Coolers
+Induced draft air coolers use a top-mounted motor driven fan. It induces airflow
+across a horizontal bank of tubes and then discharges the air upwards. The tubes
+carry the fluid in a closed circuit. The tube ends are enclosed in boxes, called
+headers, one for the inlet and another for the outlet.
+
+The forced draft cooler has the fans located under the tubes. The air is
+discharged vertically through the tubes. Fig. 21 shows the layout of forced draft
+and induced draft aerial coolers. Fig. 22 shows a forced draft and an induced
+draft aerial cooler. This figure shows the basic components of each design. The
+driving motor and its connection to the fan is shown. The plenum is the
+shrouding or ducting, which directs the airflow through the fan and cooler coils.
+       444      B2 • Third Class • SI Units
+
+
+
+FIGURE 21
+Forced Draft and
+Induced Draft Aerial
+Coolers
+
+
+
+
+FIGURE 22
+Forced Draft and
+Induced Draft Aerial
+Coolers
+(Courtesy of Pearson
+Education)
+
+
+
+
+                         Air Cooler Arrangements
+
+                         The forced draft cooler in Fig. 23 is arranged in sections and has two-fans. The
+                         terminology for the cooler layouts is shown in Fig. 24 and is as follows:
+
+                                 •   A Bay is defined as one or more tube bundles, served by two or more
+                                     fans, complete with structure and auxiliary equipment.
+
+                                 •   A Unit is one or more tube bundles, in one or more bays for an
+                                     individual service or process use.
+
+                                 •   A bank is a group of one or more bays, including one or more units,
+                                     arranged in a single or continuous structure.
+                                          Chapter 12 • Heat Exchangers & Cooling Towers          445
+
+
+
+                                                                                       FIGURE 23
+                                                                                       Forced Draft Aerial
+                                                                                       Cooler
+
+
+
+
+                                                                                       FIGURE 24
+                                                                                       Coolers Arranged in
+                                                                                       Bays
+                                                                                       (Courtesy of Pearson
+                                                                                       Education)
+
+
+
+
+Aerial Cooler Control
+
+To control the outlet temperature of the process fluid, from an aerial cooler, the
+speed of the fans is varied, or the fans may be stopped and started. When the
+ambient temperature is high, the unit is often run at maximum, with the louvers
+(dampers) wide open and the fans at top speed.
+
+The flow of air through an aerial cooler may be restricted by fluff or debris in the
+air. Fig. 25 illustrates how coils that have been blocked by airborne debris can
+restrict airflow. The coils must cleaned before maximum airflow and cooling can
+be established.
+      446      B2 • Third Class • SI Units
+
+
+
+FIGURE 25
+Coils Plugging With
+Airborne Debris
+                                            Chapter 12 • Heat Exchangers & Cooling Towers            447
+
+
+
+
+OBJECTIVE 6
+Describe the design and components, including controls, of an
+overhead, aerial condenser. Explain condenser operation, control
+and precautions when used to condense excess steam.
+
+
+
+ OVERHEAD AERIAL CONDENSERS
+
+
+Air-cooled bundles come in horizontal, vertical and A-frame configurations, as
+shown in Fig. 26. The horizontal type is the most commonly used type. The
+vertical arrangement is used if a small footprint is required, that is if floor space is
+limited. The performance of vertical units is affected by the wind direction.
+Small packaged units are often of the vertical design.
+
+The V Frame and A Frame bundle arrangements require less room than the
+horizontal types, and are less affected by wind than the vertical types. The A
+Frame is often used in steam condensing applications.
+                                                                                           FIGURE 26
+                                                                                           Air-Cooled Exchanger
+                                                                                           Bundle Configurations
+                                                                                           (Courtesy of Pearson
+                                                                                           Education)
+      448     B2 • Third Class • SI Units
+
+
+
+                       The bundle configurations of aerial condensers have header boxes (Fig. 27), to
+                       which the tubes are connected. As with aerial coolers, the tubes are fined to
+                       expand the heat transfer surface. The plugs on the opposite side of the header
+                       box are used to clean the tubes. The tubes can be manually lanced, jetted, or
+                       chemically cleaned. For steam condensers, the steam/water mixture is on the
+                       inside of the tubes. There are few impurities in the steam, so the tubes seldom
+                       require cleaning.
+
+FIGURE 27
+Headers and Finned
+Tubes
+
+
+
+
+                       The end view of a box header is shown in Fig. 28. The black dots represent the
+                       threaded cleaning plugs as shown in Fig. 27. They are often a source of leaks if a
+                       large number of the plugs are removed to clean the tubes.
+
+FIGURE 28
+End View of Header
+Box
+                                          Chapter 12 • Heat Exchangers & Cooling Towers          449
+
+
+Aerial steam condensers can be built in sizes used in power generation plants.
+The two steam condensers in Fig. 29 are the A-Frame type. The steam piping
+enters at the top of the condensers and steam condensate drains from the
+bottom of the units. These are vacuum condensers installed at a waste
+incineration plant. They condense the turbine exhaust steam, similar to surface
+condensers in a water-cooled plant.
+
+                                                                                       FIGURE 29
+                                                                                       A-Frame Aerial Steam
+                                                                                       Condensers
+                                                                                       (Courtesy of Jord Balcke-
+                                                                                       Duerr)
+
+
+
+
+Condensers, especially those in steam service, require ways to control the outlet
+condensate temperature.       This is especially critical in below freezing
+temperatures. Freezing of the condensate in the tubes would damage the tubes.
+Often the fans have more than one speed or are of the variable speed design.
+The fan speed controls the amount of air passing over the tubes and fins.
+The louvres at the entrance or exit to the cooler can be throttled to reduce the
+airflow. If the condensate temperature is still too low, hot air can be recirculated
+back to the inlet of the cooler. A recirculation arrangement is shown in Fig. 30.
+In this setup, control louvres allow hot air to exit the cooler and mix with the
+inlet cold air.
+       450       B2 • Third Class • SI Units
+
+
+
+FIGURE 30
+Aerial Cooler
+Temperature Control
+(Courtesy of Pearson
+Education)
+
+
+
+
+                            The control louvres can be manually operated, controlled by field control loops,
+                            or connected to a control room or DCS (distributed control) system. The finer
+                            or more exact the temperature control required, the more elaborate the control
+                            scheme is.
+
+                            When there is a shortage of cooling water, aerial condensers may be used instead
+                            of surface condensers and cooling towers. The aerial condensers in Fig.31 are
+                            used instead of evaporative cooling in a 680 MW combined cycle power station.
+
+FIGURE 31
+Power Plant with Aerial
+Condensing
+(Courtesy of Jord Balcke-
+Duerr)
+                                         Chapter 12 • Heat Exchangers & Cooling Towers          451
+
+
+
+
+ OBJECTIVE 7
+Describe the design and explain the operation of natural draft
+cooling towers, including atmospheric and hyperbolic styles.
+
+
+
+
+NATURAL DRAFT COOLING TOWERS
+
+
+There are two classes of natural draft cooling towers:
+
+       •   Atmospheric cooling towers
+       •   Hyperbolic cooling towers
+
+Atmospheric Cooling Towers
+
+Atmospheric towers, shown in Figs. 32 and 33, are those in which the air
+movement through the tower is dependent on atmospheric conditions. They
+operate effectively only in locations where there are relatively constant winds and
+large open spaces away from obstructions.
+
+                                                                                      FIGURE 32
+                                                                                      Atmospheric Spray-
+                                                                                      Filled Tower
+                                                                                      (Courtesy of Marley
+                                                                                      Cooling Technologies,
+                                                                                      Inc.)
+
+
+
+
+The spray filled tower in Fig. 33 has spray nozzles spraying the water downward.
+The water flow creates airflow by natural induction or aspiration of the spray
+nozzles. Wind currents add to the airflow inside the tower. There is no packing
+or fill material in this design. These are inexpensive towers and used mostly in
+industrial applications. They are affected by wind conditions.
+     452     B2 • Third Class • SI Units
+
+
+
+                      An atmospheric tower that contains fill or packing made of wood or plastic slats
+                      is shown in Fig. 33. As the water falls from a perforated overhead flume or from
+                      spray nozzles, down through the packing, it strikes the faces of the packing and
+                      breaks into fine droplets. In this process, the fine droplets of water come in close
+                      contact with the air currents, enhancing the process of evaporation and cooling.
+                      A basin collects the cooled water at the bottom of the tower. The sides of
+                      atmospheric towers have louvers, which direct airflow into the tower and contain
+                      the water in the tower. Air flows across the tower by natural currents.
+
+FIGURE 33
+Packed Atmospheric
+Tower
+
+
+
+
+                      Hyperbolic Cooling Towers
+
+                      Hyperbolic Cooling Towers such as the one in Fig. 34 are large chimney like
+                      structures. They can be up to 150 m high. Air flow up the tower is produced by
+                      the density differential between the heated air inside the tower and the cooler
+                      (more dense) air outside the tower. The term hyperbolic comes from the
+                      geometric shape of the shell.
+
+                      Because of their size, hyperbolic towers are expensive to construct. The steel
+                      reinforced concrete structure with a round base is mostly stack or empty space.
+                      The bottom 10 – 15 m contains the packing material over which the water flows.
+                      They are extremely dependable and predictable in operation. They are used when
+                      there is a stable heat load. These towers are used mostly in electric power
+                      generation. An advantage of the hyperbolic tower is the savings of power and
+                      maintenance costs as no fans are used. They work best in areas with high relative
+                      humidity. Mechanical draft towers are used in dry climates.
+
+                      Hyperbolic towers come in counterflow and crossflow designs. In counterflow
+                      towers, the airflow is up through the fill and counter to the water flow. In a
+                      crossflow tower, the air flows across the fill and the water flow.
+                                       Chapter 12 • Heat Exchangers & Cooling Towers        453
+
+
+
+                                                                                  FIGURE 34
+                                                                                  Hyperbolic Cooling
+                                                                                  Tower-Counterflow
+                                                                                  (Courtesy of Marley
+                                                                                  Cooling Technologies,
+                                                                                  Inc.)
+
+
+
+
+Operation of Natural Draft Cooling Towers
+
+The operator has minimal control over the airflow through natural draft cooling
+towers, because it is dependent upon ambient conditions. Some of the operating
+variables that can be checked are:
+
+       •   Water flow over the tower, making sure that no nozzles are plugged
+           or obstructed
+
+       •   Suction screens on cooling water to the pumps should be clean
+
+       •   Cooling tower basin level. High level leads to overflowing and low
+           level may cause a decrease in flow
+
+       •   Cooling water loss or drift. This can be caused by high winds, or
+           broken louvres
+
+       •   Cooling water quality and chemical treatment should be monitored
+           closely
+       454       B2 • Third Class • SI Units
+
+
+
+
+                            OBJECTIVE 8
+                            Describe the design and operation of mechanical draft cooling
+                            towers, including forced draft, induced draft counterflow, and
+                            induced draft crossflow.
+
+
+
+                            MECHANICAL DRAFT COOLING TOWERS
+
+                            Mechanical draft towers use one or more fans to move large quantities of air
+                            through the tower. They are divided into two classes:
+
+                                   •   Forced draft cooling towers
+                                   •   Induced draft cooling towers
+
+                            Mechanical draft towers must be located so that air intakes are not obstructed,
+                            and discharge air diffuses freely and does not recirculate through the tower.
+                            Cooling towers should be located as close as possible to the plant systems they
+                            serve, to minimize pumping horsepower. Towers should be at a higher elevation
+                            than the condenser to prevent condenser water draining into the cooling tower
+                            after shutdown. Fig. 35 shows how a counterflow induced draft cooling tower is
+                            used in a power plant cycle with a condensing turbine.
+FIGURE 35
+Wet Evaporative
+Cooling System
+(Courtesy of Global Water
+Technologies, Inc.)
+                                           Chapter 12 • Heat Exchangers & Cooling Towers            455
+
+
+The airflow in either class may be crossflow or counterflow with respect to the falling
+water. Crossflow means the airflow is horizontal through the filled portion of the
+tower. Counterflow means the airflow is upward.
+The counterflow tower occupies less floor space than a crossflow tower but is
+taller for a given capacity. Advantages of the crossflow tower are the low-
+pressure drop (of the air flow) and low fan power requirement leading to lower
+energy costs.
+Forced Draft Cooling Towers
+The forced draft tower, shown in Fig. 36, has the fan, basin, and piping located
+within the tower structure. In this model, the fan is located at the base. There are
+no louvred exterior walls. Instead, the structural steel or wood framing is covered
+with paneling made of aluminum, galvanized steel, or fiberglass panels. Air enters
+the tower only via the forced draft fan.
+
+                                                                                          FIGURE 36
+                                                                                          Forced Draft Tower
+                                                                                          (Courtesy of Marley
+                                                                                          Cooling Technologies,
+                                                                                          Inc.)
+
+
+
+
+During operation, the fan forces ambient air horizontally into the tower below
+the packing. It then flows vertically through the packing against the downward
+flow of the water. The drift eliminators remove water entrained in the air. They
+are located at the top of the tower. Vibration and noise are minimal since the
+rotating equipment is built on a solid foundation. The fans handle mostly dry air
+(air that has not been in the cooling tower), greatly reducing erosion and water
+condensation problems.
+These towers are not as suited to cold weather operation as induced draft towers
+are. The fan pumps cold ambient air. If this air contains moisture the fan blades
+can build up with ice. Ice on the blading causes vibration due to imbalance.
+Moisture in the air surrounding cooling towers is common as air from the top of
+towers can recirculate back to ground level. Towers are designed to avoid
+recirculation, but there is always some.
+      456     B2 • Third Class • SI Units
+
+
+
+                       Forced draft cooling towers often have the fan located at ground level. The fan is
+                       closely monitored for ice buildup in cold weather. The fan may be equipped with
+                       air recirculation ducts to increase the temperature of the air before it reaches the
+                       cooling tower fill.
+                       Induced Draft Cooling Towers
+                       The induced draft tower illustrated in Fig. 37 has one or more fans, located at the
+                       top of the tower, that draw air upwards against the downward flow of water
+                       passing through the fill or packing. Because airflow is counter to the water flow,
+                       the coolest water at the bottom is in contact with the driest air while the warmest
+                       water at the top is in contact with the moist air, resulting in increased heat
+                       transfer efficiency.
+
+FIGURE 37
+Counterflow Induced
+Draft Cooling Tower
+
+
+
+
+                       The fans at the top discharge the hot, moisture laden air upward and away from
+                       the air entering at the bottom of the tower, thus preventing any recirculation of
+                       warm air. Warm water enters the distribution system located just under the drift
+                       eliminators and above the fill. The fans and their mechanical drives are mounted
+                       on the top deck.
+                       Counterflow Induced Draft Towers
+                       The components of counter flow induced draft towers are shown in Fig. 38 and
+                       Fig. 39 in greater detail. These towers require large electric motors due to the
+                       complex path that the air takes. The water is distributed over the fill by a
+                       distribution system. It consists of headers and spray nozzles. The nozzles direct
+                       the water evenly over the fill. The fill consists of wood or PVC slats that fit in a
+                       fiberglass grid or framework. The water is collected in a basin at the bottom of
+                       the tower. Air enters the tower via louvres. They direct the airflow evenly into
+                       the tower, while preventing loss of water. The air flows up through the fill and
+                       exits after passing through the drift eliminators. The drift eliminators change the
+                       direction of the airflow several times. This causes any water droplets to be left
+                       behind. The air exits via the induced draft fan.
+Chapter 12 • Heat Exchangers & Cooling Towers      457
+
+
+
+                                         FIGURE 38
+                                         Counterflow Induced
+                                         Draft Tower
+
+
+
+
+                                         FIGURE 39
+                                         Counterflow Induced
+                                         Draft Tower
+                                         (Courtesy of Global Water
+                                         Technologies, Inc.)
+       458       B2 • Third Class • SI Units
+
+
+
+                            Crossflow Induced Draft Towers
+
+                            Crossflow induced draft towers provide horizontal airflow as the water falls
+                            through the packing (Fig. 40). A two cell induced draft crossflow cooling tower is
+                            shown in Fig. 41.
+
+
+FIGURE 40
+Crossflow Induced
+Draft Tower Design
+
+
+
+
+                            The fans, located at the top, draw air through cells and packing that are
+                            connected to a suction area beneath each fan. The water falls from the
+                            distribution system in a cascade of small drops over the packing and across the
+                            horizontal flow of air. The total travel path of the air is longer and there is less
+                            resistance to airflow than in the counterflow design.
+
+
+FIGURE 41
+Crossflow Induced
+Draft Cooling Tower
+(Courtesy of Global Water
+Technologies, Inc.)
+                                        Chapter 12 • Heat Exchangers & Cooling Towers         459
+
+
+
+Cooling Tower Fill
+
+Cooling tower efficiency is dependent upon the contact time between air and
+water in the fill material. The fill must promote maximum air contact time and
+minimum restriction of airflow.
+
+Many cooling towers have been built with fill made of wood slats. The wood
+used is redwood or pressure treated Douglas fir. Fig. 42 shows wood fill, placed
+in a fiberglass grid.
+
+                                                                                    FIGURE 42
+                                                                                    Cooling Tower Wood
+                                                                                    Fill
+                                                                                    (Courtesy of Marley
+                                                                                    Cooling Technologies,
+                                                                                    Inc.)
+
+
+
+
+The splash type fill material shown in Fig. 43 is constructed of PVC. It is often
+used as a replacement for wood fill. The PVC is strong and withstands chemicals.
+The side of the diagram shows how the fill breaks up water into droplets. The
+water droplets fall down the fill making contact with the air moving up through
+the fill.
+       460      B2 • Third Class • SI Units
+
+
+
+FIGURE 43
+Cooling Tower Splash
+Fill –PVC
+(Courtesy of Marley
+Cooling Technologies,
+Inc.)
+
+
+
+
+                         Film Type Fill
+                         Film type fill, as shown in Fig. 44 is made of thin sheets. The sheets are spaced
+                         closely together. Film fill is made of PVC, because it is resistant to chemicals.
+                         The water spreads out on the sheets forming a thin film with a large surface area.
+                         The air flows up between the sheets. Film fill provides more cooling than the
+                         same volume of splash fill. Uniform water distribution and spacing of the sheets
+                         is required to provide uniform airflows. Sections of film fill can be added to
+                         towers with splash fill to provide increased cooling capacity.
+Chapter 12 • Heat Exchangers & Cooling Towers      461
+
+
+
+                                         FIGURE 44
+                                         Cooling Tower Louvers
+                                         and Film Fill
+                                         (Courtesy of Marley
+                                         Cooling Technologies,
+                                         Inc.)
+

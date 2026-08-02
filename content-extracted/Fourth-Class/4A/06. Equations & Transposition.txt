@@ -1,0 +1,542 @@
+                                                                            4th Class • Part A1
+
+                                                                CHAPTER 6
+
+
+                               Equations & Transposition
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Transpose equations in order to find values for different variables in a formula.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Transpose equations involving addition, subtraction, multiplication, division and
+       powers, and solve word problems using transposition.
+
+
+
+
+                                                                                                  73
+                                                                Unit 1 • Chapter 6 • Equations & Transposition
+74
+
+
+     INTRODUCTION
+     Equations and transposing of their terms is much easier if values are included. This allows us the opportunity
+     to verify that our transposition is correct. For example, if 10 = 5 x 2, then 5 = 10 ÷ 2 and 2 = 10 ÷ 5. The
+     equations all consist of three terms and the values are common in all equations. If the equations contain
+     only alpha values and no numerics, then proving the transposition becomes more diﬃcult since there are no
+     mathematical values given. Thus the use of “mental numerics.”
+
+
+
+
+                                               Fourth Class • Part A1
+Unit 1 • Chapter 6 • Equations & Transposition                                                                     75
+
+
+
+  O BJECTIVE 1
+      Transpose and solve equations involving addition, subtraction, multiplication, division
+      and powers, and solve word problems using transpositions.
+
+
+
+
+EQUATIONS
+An equation is a statement about certain things that balance each other. It is the mathematical way to state
+an equivalency. Any arithmetical expression that contains an “equals” sign is an equation. For example:
+             1 D + 0.75 mm
+         W = __
+             2
+and
+         C= πxD
+are equations.
+In each of these examples, the expression on the right of the equal sign is identical in value to the expression
+on the left; therefore, the statement of this equality forms an equation. The two sides of an equation must
+always be equal or balanced, just as the masses in the two pans of a druggist’s scales must be equal if the
+scales are to balance.
+Formulas are generally written with a single letter or symbol on the left representing the quantity whose val-
+ue is to be found. This symbol is the subject of the equation. The letters and symbols representing the known
+quantities are arranged on the right hand side of the equation as a formula for this unknown quantity.
+The formula for the area of a circle, A = 0.7854 D2 is written this way because it is normally used to find the
+value of the area when the diameter is known. If the area is known and the diameter is unknown, the for-
+mula must be changed to show how to obtain the value of the diameter from the value given for the area. In
+other words, the formula must be changed into the form:
+                  _______
+          D =
+              √  A
+              ______
+              0.7854
+The formula for the volume of a cylinder is usually written: V = πr2 h. However, if the volume was given and
+the student was required to find the height, it would be more convenient to have h standing alone on the
+left side of the equation and the other values on the right side. The formula would then become:
+
+          h= V___
+              πr2
+However, whenever changes or transformations are made in a formula, the equality between the two sides
+of the equation must not be destroyed. No matter what form the formula is changed to, the expression on
+the left side must equal the expression on the right.
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                Unit 1 • Chapter 6 • Equations & Transposition
+76
+
+
+     TRANSPOSITION
+     The process of moving a letter or number from one side of an equation, changing its sign so as not to disturb
+     the equality, is called transposing or transposition.
+     If a steel rod 100 mm long has a mark dividing it into two parts 70 mm and 30 mm long, as in Figure 1(a), the
+     length of the pin can be expressed by 100 mm or 70 mm + 30 mm.
+     Then:
+             100 mm = 30 mm + 70 mm
+     It is evident that one part is equal to the whole length minus the other part.
+             100 mm - 70 mm = 30 mm
+     In this last equation, the equality remains, but one term has been transposed from the right of the origi-
+     nal equation to the left. Notice that the 70 mm has been transposed by changing its sign from positive to
+     negative.
+      Figure 1         Steel Rod
+
+
+
+
+     If one part of the rod shown in Fiugre 1(b) is 70 mm long, the other part is b mm long and the whole length
+     is L mm.
+     Then:
+             L = b + 70 mm
+     And
+             L - 70 mm = b
+     Or
+             L - b = 70 mm
+     Here, the same process of transposing a term by changing its sign to the exact opposite, positive to negative,
+     has been followed.
+     Likewise, a negative term can be transposed by changing its sign from negative to positive. Hence, any term
+     may be transposed from one side of an equation to the other by changing its sign.
+     If
+             b = L- 70 mm
+     Then
+             b + 70 mm = L
+     This process may also be explained in another way, which is often useful. The same quantity can be added to
+     or subtracted from both sides of the equation. To the formula, b = L - 70 mm, add 70 mm to both sides of the
+     equation, or add 70 mm = 70 mm to the original equation.
+             b + 70 mm = L - 70 mm + 70 mm
+             b + 70 mm = L
+
+
+     This manipulation produces the same result as transposing the 70 mm. Therefore, if equal quantities are
+     added to equal quantities, the sums are equal. If equal quantities are subtracted from equal quantities, the
+     remainders are equal.
+
+
+
+
+                                               Fourth Class • Part A1
+Unit 1 • Chapter 6 • Equations & Transposition                                                                     77
+
+
+The formula relating the circumference and the diameter of a circle is C = π x D. If the circumference is known
+and D is to be discovered, then π can be transposed by dividing it into the other side of the equation, so
+that:
+         C=D
+        ___
+        π
+
+Similarly, to return to the original formula, π can be transposed by multiplying it into the expression on the
+other side.
+Now, the multiplication sign (×) and the division sign (÷) can be said to be opposites just as (+) and (-) are
+opposites. The same rule holds here that any term may be transposed from one side of an equation to the
+other by changing its sign.
+        C÷π=D
+To state this principle in another way, when C = π x D was changed to C ÷ π = D, both sides of the original
+equation were divided by π.
+Thus:
+         C = πD
+        ___  ___
+        π    π
+Similarly, to return to the original formula, both sides can be multiplied by π:
+        C=πxD
+Thus:
+         C x π = ___
+        ___      πD x π
+        π          π
+Then, if equal quantities are multiplied by equal quantities, the products are equal. If equal quantities are
+divided by equal quantities, the quotients are equal.
+The foregoing statements about equations can be summarized as follows:
+    • The two sides of an equation will remain equal if at all times any operations performed on one side
+        are also performed on the other.
+When both sides of C = π x D are divided by π, the right hand side of the equation is multiplied and divided
+by π. These operations are equal but opposite in direction, so they cancel each other. Numbers cancel each
+other because a number divided by itself equals one and one times any quantity is equal to the original
+quantity. In the following equation, π divided by π equals one and the one is not normally written in the final
+equation.
+         Cxπ=πx
+        ___     D
+             _____
+        π          π
+             C =1xD
+            ___
+            π
+             C=D
+            ___
+            π
+The formula for determining the area of a rectangle, A = L x W, is written this way because in most cases, it is
+used to get the value of the area (A) when the length (L) and width (W) are known. If the area and length are
+known and the width is required, the equation must be changed to a diﬀerent form.
+         A
+        __ = L x W
+             _____
+         L      L
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                Unit 1 • Chapter 6 • Equations & Transposition
+78
+
+     Whatever changes or transformations are made in a formula, the equality between the two sides of the
+     equation must remain. It does not matter what form the equation is changed to, the expression on the left
+     side must equal the expression on the right.
+     There are several valid rules or methods by which an equation can be changed; they all involve performing
+     the same operations to both sides of the equation so that the two sides remain equal.
+          • Add or subtract the same value to or from each side of the equation.
+          • Multiply or divide each side of the equation by the same value, as long as it is not zero.
+           • Take any root of each side of the equation or raise each side of the equation to any power.
+     It is worthwhile reviewing the order of operations at this point.
+         1. If there are multiple sets of brackets, simplify what is inside the innermost brackets first, then work
+            outwards.
+         2. Perform any operations involving exponents.
+         3. Carry out multiplication or division next, working from LEFT to RIGHT.
+         4. Finally, addition or subtraction is carried out.
+
+     Example 1:
+     Solve the following equation for d.
+             L = ab(d - t)
+
+     Solution:
+     First, divide each side of the equation by ab.
+
+             ___  ab (d - t)
+              L = ________
+             ab       ab
+
+     Now, the equation has become:
+              L
+             ___ = d - t
+             ab
+
+     Then, add to both sides of the equation:
+              L
+             ___ + t = d - t + t
+             ab
+
+     The result is then:
+              L + t = d (Ans.)
+             ___
+             ab
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 1 • Chapter 6 • Equations & Transposition                                                                   79
+
+
+Example 2:
+Solve the following equation for y.
+        __   x+y
+        a = ____
+         c     y
+Solution:
+    1. Multiply both sides of the equation by the product cy to get rid of the fractions. Note the brackets
+       around x + y.
+
+                 cya cy(x
+                 ___       + y)
+                  c  = _______
+                           y
+                 ya = c(x + y)
+    2. Expand the right side by multiplying all the terms in the brackets by c.
+                 ya = cx + cy
+    3. Subtract cy from each side to get all terms with y on one side.
+                 ya - cy = cx + cy - cy
+                 ya - cy = cx
+    4. Extract the common factor y from each term on the left side. (i.e. factor the left side of the equa-
+       tion).
+                 y(a - c) = cx
+    5. Divide both sides by the term (a - c); cancel the common factors from the numerator and denomina-
+       tor of the left side. In this case the only common factor is the whole term (a - c).
+                y(a - c) _____
+                ______   = cx
+                 (a - c) (a - c)
+
+                    v = cx
+                       _____ (Ans.)
+                       (a - c)
+Example 3:
+Solve the following equation for r.
+        __   ab
+         r ___
+        c= r
+Solution:
+    1. Multiply both sides by c and r.
+       crr = ab
+       ___       cr
+             _____
+        c      r
+
+         r2 = abc
+
+
+    2. To solve for r, take the square root of r2. To maintain the balance, take the square root of the entire
+       right hand side of the equation as well.
+          __   ____
+        √r2 = √abc
+               ____
+          r = √abc (Ans.)
+
+
+
+
+                                          Fourth Class • Part A1
+                                                                Unit 1 • Chapter 6 • Equations & Transposition
+80
+
+
+     Cross Multiplication
+     Examination of the last example shows that in the beginning the on the left side was below the line as a
+     denominator at the end of Step 1 it appeared above but the line on the right side as a multiplier. The process
+     involved multiplication and cancellation. A short cut method of moving factors of an equation is called cross
+     multiplication.
+     Following the process of multiplication or division and cancellation, the following can be determined:
+          • Factors changed from one side of an equation to the other have the same value but are opposite in
+            operation. Thus, in isolating a particular term, terms can be moved across the equal sign by changing
+            their operating sign.
+     Example 4:
+     Solve the following equation for d:
+              a
+             __ = c
+                  __
+             b d
+
+
+
+
+     Solution:
+     The arrows across the equal sign indicate the path that symbols should travel.
+             d = cb
+                 ___ (Ans.)
+                  a
+     A review of this problem using multiplication, division and cancellation should arrive at the same answer.
+
+     Example 5:
+     Solve the following equation for r.
+             mn = __
+             ___    st
+              qr w
+
+     Solution:
+     Move each term across the equal sign to isolate r above the line.
+            mnw
+            _____ = r (Ans.)
+             qst
+     This is a time saving shortcut but full meaning of the operation must be kept in mind.
+
+     SOLVING WORD PROBLEMS
+     Solving Engineering Problems
+     Transposition involves adjusting a formula to isolate a variable in an equation, thus making it the subject of
+     the equation. The following examples provide a quick overview of some instances in which transposition can
+     be used to solve engineering problems.
+
+     Example 6:
+     The power, P, in a circuit is given by:
+              P=IxV
+     where I is current and V is voltage.
+     Transpose the equation to create one in which V is the subject.
+
+
+
+
+                                               Fourth Class • Part A1
+Unit 1 • Chapter 6 • Equations & Transposition                                                                      81
+
+Solution:
+To transpose the equation for V , the formula V = _______ must be created.
+To do this:
+     1. Isolate V
+            a) P = I x V
+
+               P=Ix
+            b) __ ____V
+                I   I
+
+            c) P / I = V
+
+
+     2. Move V to the Left Hand Side (LHS) of the equation
+            a) V = P/I (Ans.)
+
+
+Example 7:
+The final velocity V of an object with initial velocity U undergoing constant acceleration A over time T is given
+by the equation.
+         V = U+AxT
+Transpose the equation to one which has T as the subject.
+
+Solution:
+Steps
+     1. Isolate T
+            a) V = U + A x T
+
+
+            b) V - U = A x T
+
+
+            c) V - U =A
+               _____    xT
+                      _____
+                 A      A
+
+               V-U = T
+            d) _____
+                 A
+
+     2. Move T to the Left Hand Side (LHS) of the equation
+        a) T = V -  U (Ans.)
+                _____
+                  A
+
+
+
+
+                                           Fourth Class • Part A1
+                                                               Unit 1 • Chapter 6 • Equations & Transposition
+82
+
+     Example 8:
+     A gas cylinder with pressure P1, temperature T1 and volume V1 expands into a new volume V2 creating having
+     a new pressure P2 and temperature T2. The relationship between these quantities is given by the equation.
+              P1 x V1 P2
+              ______       xV
+                     = ______2
+                 T1       T2
+     Solution:
+     Transpose the equation to one which has T1 as the subject.
+         1. Isolate T1
+
+
+                 P x V 1 P2
+                 ______     xV
+              a) 1      = ______2
+                   T1       T2
+
+                 P1 x V1 x T1 _________
+                              P xV xT
+              b) _________   = 2 2 1
+                      T1          T2
+
+                               P x V x T1 x T2
+                               _____________
+              c) P1 x V1 x T2 = 2 2
+                                     T2
+
+                 P x V1 x T2 P2
+                 _________      x V2 x T1
+              d) 1          = _________
+                   P2 x V2      P2 x V2
+
+                 P x V1 x T2
+                 _________
+              e) 1           = T1
+                   P2 x V2
+
+         2. Move T to the Left Hand Side (LHS) of the equation
+
+
+                     P x V1 x T2
+                     _________
+              a) T1 = 1          (Ans.)
+                        P2 x V2
+
+     Alternatively:
+         1. Invert Both sides
+
+
+                 P x V 1 P2
+                 ______     xV
+              a) 1      = ______2
+                   T1       T2
+
+                   T1       T2
+              b) ______ = ______
+                 P1 x V1 P2 x V2
+
+                 T x P1 x V1 T2
+                 __________     x P1 x V1
+              c) 1          = _________
+                   P1 x V1      P2 x V2
+
+                     T x P1 x V1
+                     _________
+              d) T1 = 2
+                        P2 x V2
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 1 • Chapter 6 • Equations & Transposition                                                                       83
+
+Example 9:
+A gas cylinder has a volume of 0.16 m3. It is filled with nitrogen to a pressure of 140 kPa. The cylinder is fully
+evacuated to another vessel having a volume of 0.50 m3. The system temperature is constant during the time
+of the evacuation at 25°C. What is the final pressure?
+
+Solution:
+Equation to use
+        P1 x V 1 P2
+        ______      xV
+                = ______2
+           T1       T2
+
+        Where P1 = 140 kPa, V1 = 0.16 m3, P2 = ?, V2 = 0.50 m3 and T1 = T2 = 298 K (25°C)
+    1. Isolate P2
+
+
+               P1 x V1 ______
+                       P xV
+            a) ______ = 2 2
+                  T1     T2
+
+               P x V1 x T2
+               _________
+            b) 1           = P2
+                 T1 x V 2
+
+    2. Move P2 to the Left Hand Side (LHS) of the equation
+
+
+                   P x V1 x T2
+                   __________
+            a) P2 = 1
+                      T1 x V 2
+
+    3. Insert Values and Solve
+
+                                      3
+            a) P2 = 140 kPa x 0.16 m x 298 K
+                    _____________________
+                         0.50 m3 x 298 K
+
+                  = 44.8 kPa (Ans.)
+
+
+
+
+                                            Fourth Class • Part A1
+

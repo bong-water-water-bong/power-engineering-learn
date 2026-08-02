@@ -1,0 +1,2156 @@
+Part A2                             CHAPTER 10
+
+
+     Electrical Calculations
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Use Ohm’s Law and Kirchhoff’s Laws to calculate current, resistance or
+          voltage drop in series or parallel multi-resistor circuits.
+
+       2. Calculate unknown resistances using a Wheatstone Bridge circuit.
+
+       3. Explain and perform calculations involving electrical power, work and energy.
+
+       4. Calculate the frequency, period and phase angle for an ac sine wave.
+
+       5. Define terms and calculate the peak-to-peak, root mean square, and
+          maximum values for ac voltage and current.
+
+       6. Given required parameters, calculate the inductive reactance, capacitive
+          reactance, total reactance, and impedance for an ac circuit, plus circuit
+          frequency and current flow.
+
+       7. Calculate real power, imaginary power and power factor for an ac circuit.
+
+       8. Given the load, voltage and power factor of a 3-phase generator, calculate the
+          kVA and kW ratings of the generator
+
+
+
+
+                                                                         369
+                                                      Chapter 10 • Electrical Calculations       371
+
+
+
+
+ OBJECTIVE 1
+Use Ohm’s Law and Kirchhoff’s Laws to calculate current,
+resistance or voltage drop in series or parallel multi-resistor circuits.
+
+
+
+
+UNITS USED FOR CALCULATIONS
+
+
+The potential difference (p.d.) is the difference in electric charge between two
+points. P.d. is measured in volts. A device that has the ability to maintain a
+potential difference in charge between two points is said to develop an
+electromotive force (emf).
+
+A potential difference causes a current to flow and an emf maintains a potential
+difference. Both are measured in volts. As both are measured in volts, a common
+term, voltage, is used to indicate a measure of either.
+
+Although potential difference, emf, and Voltage do not mean exactly the same
+thing, they are often used interchangeably. In calculations, E or V are used for
+voltage, emf, and potential difference.
+
+Simple Direct Current Circuits
+
+At its simplest, an electric circuit has a source of electromotive force, a wire or
+conductor connecting the source to a load or resistance, and a second wire
+connecting the load to the source again. (See Fig. 1).
+
+Fig. 1 shows an electric circuit where I is the current in amperes (A), E is the
+electromotive force in volts (V), and R is the resistance in ohms (Ω).
+
+                                                                                      FIGURE 1
+                                                                                      Simple Direct Current
+                                                                                      Circuit
+      372      A2 •Third Class • SI Units
+
+
+
+
+                       OHM’S LAW
+
+
+                      Ohm’s Law states the relationship between current, potential difference (change
+                      in voltage), and resistance as found by experiment. It states that current is
+                      directly proportional to electromotive force and inversely proportional to
+                      resistance. It can be written as:
+                                                    E
+                                              I =
+                                                    R
+                      where:
+                                              I = current in amperes (A)
+                                              E = electromotive force (potential difference) in volts (V)
+                                              R = resistance in ohms (Ω)
+                      The equation can be algebraically changed to find E or R as follows:
+                                                  E                   E
+                                            I =     or E = I R or R =
+                                                  R                   I
+
+
+                       KIRCHHOFF’S LAWS
+
+
+                      More complicated electric circuits may be solved with the aid of two simple rules,
+                      Kirchhoff’s laws.
+                      First Law – Kirchhoff’s Current Law
+                      The algebraic sums of the currents at any electrical junction (node) must equal
+                      zero. The law can also be stated as the sum of currents flowing away from any
+                      point in an electric circuit must equal the sum of currents flowing toward the
+                      point. Fig. 2 is an example of current flowing into and away from a junction. In
+                      this case the equation would be:
+                                       I1 + I4 = I2 + I3 + I5
+
+FIGURE 2
+Current Flow Away
+From a Point
+                                                       Chapter 10 • Electrical Calculations       373
+
+
+
+Second Law – Kirchhoff’s Voltage Law
+
+Around any closed path in an electric circuit the algebraic sum of all potential
+differences (voltages) is zero. To apply Kirchhoff’s Second Law follow these
+steps:
+
+        •   Specify the direction of the different emf sources, and voltage drops.
+
+Note: We will consider the direction of potential difference (change of voltage)
+      positive if it is in clockwise direction. The direction of the voltage drop
+      across a resistance is the same as the direction of conventional current
+      flow through the resistance, Fig. 4.
+
+        •   Mark the direction of current in every branch (connection between
+            two current joints), or junctions as shown in Fig. 3.
+
+
+                                                                                       FIGURE 3
+                                                                                       Change of Voltages
+
+
+
+
+                                                                                      FIGURE 4
+                                                                                      Current Flow
+
+
+
+
+Example 1:
+
+Write Kirchhoff’s laws for all the current junctions and closed paths in Fig. 5.
+
+                                                                                       FIGURE 5
+     374   A2 •Third Class • SI Units
+
+
+
+                  Solution:
+
+                  Show the possible current paths and indicate the direction of all changes in
+                  potential.
+
+                  Current Law for junction A: I1 = I2 + I3
+
+                  Current Law for junction B: I1 = I2 + I3
+
+FIGURE 6
+
+
+
+
+                  Path 1:               V1 + V2 + (−E1) = 0
+
+                                  I1R1 + I2 R2 + (−El) = 0 (Ans.)
+
+                  Path 2:          −E2 + V3 + (−V2) = 0
+
+                              (−E2) + I3R3 + (−I2 R2) = 0 (Ans.)
+
+                  Path 3: V1 + (−E2) + V3 + (−E1) = 0
+
+                          I1R1 + (−E2) + I3R3 + (−El) = 0(Ans.)
+
+                  Series Circuits
+
+                  With resistors connected in series, the same current flows through all the
+                  resistors. The total resistance is equal to the sum of all the resistances in the
+                  series. The sum of the voltage drops across the resistors in the series is equal to
+                  the total potential (voltage) drop in the circuit. The supplied emf in volts is also
+                  equal to the total potential drop in the circuit.
+                                                          Chapter 10 • Electrical Calculations      375
+
+
+
+                                                                                         FIGURE 7
+                                                                                         Series Circuit
+
+
+
+
+Applying this to Fig. 7 gives the total resistance in the circuit as:
+
+                    Rt = R1 + R2 + R3
+
+and the voltage drops (measured by the voltmeters) as:
+
+                    Vt = V1 + V2 + V3
+
+The subscript ‘t’ stands for total. The resistance of the wires from the generator
+and between the resistors is assumed to be zero, or it could be included in R1, R2,
+or R3, or represented by a new resistor, R4.
+
+Applying Ohm’s Law to Fig. 7 gives the current in the circuit to be:
+
+                             E
+                      I =
+                             R
+where:
+                     E = Vt
+                     R = Rt
+
+therefore
+                            Vt
+                      I =
+                            Rt
+
+The voltage drop across R1 equals V1 and:
+
+                    V1 = IR1
+
+The voltage drop across R2 equals V2 and:
+
+                    V2 = IR2
+      376         A2 •Third Class • SI Units
+
+
+
+                         The voltage drop across R3 equals V3 and:
+
+                                               V3 = IR3
+
+                         Finally the voltage drop, Vt, across all the resistors equals:
+
+                                               Vt = V1 + V2 + V3
+
+                         Substituting IR1 for V1, IR2 for V2 and IR3 for V3 , the equation is:
+
+                                               Vt = IR1 + IR2 + IR3
+
+                         or
+
+                                               Vt = I(R1 + R2 + R3)
+
+                         Example 2:
+
+                         Fig. 8 shows a series circuit with three resistors. Using Ohm’s Law calculate:
+
+                                  (a) The total resistance in the circuit.
+                                  (b) The voltage drop across each resistor.
+                                  (c) The total voltage drop.
+
+FIGURE 8
+Series Circuuit
+
+
+
+
+                         Solution:
+
+                         (a)      The total resistance in the circuit equals Rt.
+
+                                               Rt = R1 + R2 + R3
+
+                                                  = 4Ω+6Ω+8Ω
+
+                                                  = 18 Ω (Ans.)
+                                                   Chapter 10 • Electrical Calculations   377
+
+
+(b)        The voltage drop across R1 equals V1.
+
+                     V1 = IR1
+
+                          = 2A×4Ω
+
+                          = 8 V (Ans.)
+
+           The voltage drop across R2 equals V2.
+
+                     V2 = IR2
+
+                          = 2A×6Ω
+
+                          = 12 V (Ans.)
+
+           The voltage drop across R3 equals V3.
+
+                     V3 = IR3
+
+                          = 2A×8Ω
+
+                          = 16 V (Ans.)
+
+(c)        The total voltage drop equals Vt.
+
+                      Vt = V1 + V2 + V3
+
+                          = 8 V + 12 V + 16 V
+
+                          = 36 V (Ans.)
+
+      or              Vt = IRt
+
+                          = 2 A × 18 Ω
+
+                          = 36 V (Ans.)
+      378        A2 •Third Class • SI Units
+
+
+
+                        Example 3:
+
+                        Fig. 9 shows a series circuit with four resistors. Calculate:
+
+                                 (a) The total resistance, Rt, of the circuit.
+                                 (b) The current in the circuit.
+                                 (c) The voltage drop across each resistor.
+
+FIGURE 9
+Series Circuit
+
+
+
+
+                        Solution:
+
+                        (a)      The total resistance equals Rt.
+
+                                              Rt = R1 + R2 + R3 + R4
+
+                                                 = 5 Ω + 4 Ω + 10 Ω + 6 Ω
+
+                                                 = 25 Ω (Ans.)
+
+                        (b)      The current in the circuit equals I.
+
+                                               I = E/Rt
+
+                                                 = 50 V/25 Ω
+
+                                                 = 2 A (Ans.)
+                                                    Chapter 10 • Electrical Calculations   379
+
+
+(c)    The voltage drop across R1 equals V1.
+
+                 V1 = IR1
+
+                      = 2A×5Ω
+
+                      = 10 V (Ans.)
+
+       The voltage drop across R2 equals V2.
+
+                 V2 = IR2
+
+                      = 2A×4Ω
+
+                      = 8 V (Ans.)
+
+       The voltage drop across R3 equals V3.
+
+                 V3 = IR3
+
+                      = 2 A × 10 Ω
+
+                      = 20 V (Ans.)
+
+       The voltage drop across R4 equals V4.
+
+                 V4 = IR4
+
+                      = 2A×6Ω
+
+                      = 12 V (Ans.)
+
+Checking the total of all voltage drops, or the applied emf (E), will provide a
+quick check of your answer:
+
+                  E = V1 + V2 + V3 + V4
+
+                      = 10 V + 8 V + 20 V + 12 V
+
+                      = 50 V
+       380       A2 •Third Class • SI Units
+
+
+
+                        Example 4:
+
+                        The series circuit shown in Fig.10 consists of four known and one unknown
+                        resistance. The resistors are supplied with a current of 5 A from a generator
+                        producing an applied emf of 110 V. Calculate:
+
+                                   (a) The total resistance in the circuit.
+                                   (b) The resistance of R5.
+                                   (c) The voltage drop across each resistor.
+
+FIGURE 10
+Series Circuit
+
+
+
+
+                        Solution:
+
+                        (a)      The total resistance equals Rt.
+
+                                              Rt = E/I
+
+                                                 = 110 V/5 A
+
+                                                 = 22 Ω (Ans.)
+
+                        (b)      Find R5.
+
+                                              Rt = R1 + R2 + R3 + R4 + R5
+
+                                              R5 = Rt − R1 − R2 − R3 − R4
+
+                                                 = 22 Ω − 3 Ω − 5 Ω − 2 Ω − 8 Ω
+
+                                                 = 4 Ω (Ans.)
+                                                    Chapter 10 • Electrical Calculations   381
+
+
+(c)      The voltage drop across R1 equals V1.
+
+                   V1 = IR1
+
+                        = 5A×3Ω
+
+                        = 15 V (Ans.)
+
+      and:
+
+                   V2 = IR2
+
+                        = 5A×5Ω
+
+                        = 25 V (Ans.)
+
+      and:
+
+                   V3 = IR3
+
+                        = 5A×2Ω
+
+                        = 10 V (Ans.)
+
+      and:
+
+                   V4 = IR4
+
+                        = 5A×8Ω
+
+                        = 40 V (Ans.)
+
+      and:
+
+                   V5 = IR5
+
+                        = 5A×4Ω
+
+                        = 20 V (Ans.)
+
+Checking for Vt which equals the applied emf (E):
+
+                    E = V1 + V2 + V3 + V4 +V5
+
+                        = 15 V + 25 V + 10 V + 40 V + 20 V
+
+                        = 110 V
+       382          A2 •Third Class • SI Units
+
+
+
+                           Parallel Circuits
+
+                           Fig. 11(a) shows a circuit with resistors in parallel. In a parallel circuit, the sum
+                           of the individual currents through each loop or path is equal to the total current
+                           in the circuit. This is different from a series circuit where the same current flows
+                           through all the resistors. In a parallel circuit the same voltage is applied to all
+                           resistors. Fig. 11(b) shows another way to represent a parallel circuit that may
+                           make the circuit easier to visualize.
+
+FIGURE 11
+Parallel Circuits
+
+
+
+
+                           The total resistance of the circuit in Fig. 11 is:
+
+                                                 Rt = E/It
+
+                           The total current is:
+
+                                                   It = I1 + I2 + I3
+
+                           and the voltage is:
+
+                                                 E = I1R1
+
+                           or
+
+                                                 E = I2R2
+
+                           or
+
+                                                 E = I3R3
+
+                           When Ohm’s Law is applied to the individual resistors, the individual currents
+                           can be expressed as:
+
+                                                   I1 = E/R1
+
+                                                   I2 = E/R2
+                                                      Chapter 10 • Electrical Calculations   383
+
+
+and:
+
+                     I3 = E/R3
+
+then:
+
+                     It = (E/R1) + (E/R2) + (E/R3)
+
+or:
+
+                     It = E [(1/R1) + (1/R2) + (1/R3)]
+
+since:
+
+                     It = E/Rt
+
+then:
+
+                 E/Rt = V [(1/R1) + (1/R2) + (1/R3)]
+
+and dividing both sides of the equation by V gives:
+
+                  1/Rt = (1/R1) + (1/R2) + (1/R3)
+
+The final equation shows that any number of resistors in parallel may be replaced
+with a single resistor with a value equal to the reciprocal of the sum of the
+reciprocals of the individual units.
+
+Rt is known as the total or equivalent resistance.
+
+Example 5:
+
+The parallel circuit shown in Fig. 12 has four resistors. If the circuit has an
+applied voltage of 100 V find:
+
+         (a) The total or equivalent resistance.
+         (b) The total current of the circuit.
+         (c) The current through each resistor.
+       384         A2 •Third Class • SI Units
+
+
+
+FIGURE 12
+Parallel Circuit
+
+
+
+
+                          Solution:
+
+                          (a)      The equivalent resistance equals Rt.
+
+                                            1/Rt = (1/R1) + (1/R2) + (1/R3) + (1/R4)
+
+                                            1/Rt = (1/5 Ω) + (1/8 Ω) + (1/6 Ω) + (1/16 Ω)
+
+                                            1/Rt = (0.200 Ω) + (0.125 Ω) + (0.167 Ω) + (0.062 Ω)
+
+                                            1/Rt = 0.554 Ω
+
+                                                Rt = 1 Ω /0.554
+
+                                                   = 1.805 Ω (Ans.)
+
+                          (b)      The total current equals It.
+
+                                                It = E/Rt
+
+                                                   = 100 V/1.805 Ω
+
+                                                   = 55.40 A (Ans.)
+                                                     Chapter 10 • Electrical Calculations   385
+
+
+(c)      The current through R1 equals I1.
+
+                     I1 = E/R1
+
+                        = 100 V/5 Ω
+
+                        = 20 A (Ans.)
+
+         The current through R2 equals I2.
+
+                     I2 = E/R2
+
+                        = 100 V/8 Ω
+
+                        = 12.5 A (Ans.)
+
+         The current through R3 equals I3.
+
+                     I3 = E/R3
+
+                        = 100 V/6 Ω
+
+                        = 16.67 A (Ans.)
+
+         The current through R4 equals I4.
+
+                     I4 = E/R4
+
+                        = 100 V/16 Ω
+
+                        = 6.25 A (Ans.)
+
+      Check with:   It= I1 + I2 + I3 + I4
+
+                     It = 20 A + 12.5 A + 16.67 A + 6.25 A
+
+                        = 55.42 A
+
+(The slight difference between the calculated values is due to using fractions in
+one method and decimals in the other method.)
+       386         A2 •Third Class • SI Units
+
+
+
+                          Example 6:
+
+                          The parallel circuit shown in Fig. 13 has a total current of 30 A. Find:
+
+                                   (a) The applied voltage.
+                                   (b) The current through each resistor.
+
+FIGURE 13
+Parallel Circuit
+
+
+
+
+                          Solution:
+
+                          (a)      First calculate the total resistance for the circuit, Rt.
+
+                                             1/Rt = (1/R1) + (1/R2) + (1/R3)
+
+                                                    = (1/10 Ω) + (1/12 Ω) + (1/15 Ω)
+
+                                                    = (0.100/ Ω) + (0.083/ Ω) + (0.067/ Ω)
+
+                                                    = 0.250/ Ω
+
+                                                Rt = 4 Ω (Ans.)
+
+                          Since we now know the total or equivalent resistance, Rt, in the circuit, we can
+                          find the applied voltage using:
+
+                                                E = IRt
+
+                                                    = 30 A × 4 Ω
+
+                                                    = 120 V (Ans.)
+                                                         Chapter 10 • Electrical Calculations      387
+
+
+(b)     The current through R1 is
+                      I1 = E/R1
+                         = 120 V/10 Ω
+                         = 12 A (Ans.)
+        The current through R2 is
+                      I2 = E/R2
+                         = 120 V/12 Ω
+                         = 10 A (Ans.)
+        The current through R3 is
+                      I3 = E/R3
+                         = 120 V/15 Ω
+                         = 8 A (Ans.)
+        Check with:
+                      It = I1 + I2 + I3
+                         = 12 A + 10 A + 8 A
+                         = 30 A
+Example 7:
+Calculate the resistance, R4, for the circuit shown in Fig. 14.
+
+                                                                                         FIGURE 14
+                                                                                         Parallel Circuit
+388   A2 •Third Class • SI Units
+
+
+
+             Solution:
+
+             This and many problems can often be solved by different methods. Two
+             different approaches are used and shown in this example.
+
+             Method 1: From the information we can calculate the total resistance, Rt.
+
+                                   Rt = E/It
+
+                                      = 120 V/45 A
+
+                                      = 2.67 Ω
+
+                 and:          1/Rt = (1/R1) + (1/R2) + (1/R3) + (1/R4)
+
+                          1/2.67 Ω = (1/15 Ω) + (1/8 Ω) + (1/10 Ω) + (1/R4)
+
+                          0.375/ Ω = 0.067/ Ω + 0.125/ Ω + 0.100/ Ω + 1/R4
+
+             Rearranging this equation to solve for R4:
+
+                               1/R4 = (0.375 − 0.067 − 0.125 − 0.100)/ Ω
+
+                               1/R4 = 0.083/ Ω
+
+                                   R4 = 1 Ω /0.083
+
+                                      = 12.05 Ω (Ans.)
+
+             Note: If this answer were calculated using fractions and common denominators
+                    it would be equal to exactly 12. Either answer is acceptable.
+
+             Method 2: From the known resistors, R1, R2 and R3 and It, find I4.
+
+                                   I4 = It – I1 – I2 – I3
+
+                 and:
+
+                                   I1 = E/R1
+                                      = 120 V/15 Ω
+                                      = 8A
+                                   I2 = E/R2
+                                      = 120 V/8 Ω
+                                      = 15 A
+                                                        Chapter 10 • Electrical Calculations   389
+
+
+                     I3 = E/R3
+
+                         = 120 V/10 Ω
+
+                         = 12 A
+
+                     I4 = It – I1 – I2 – I3
+
+                     I4 = 45 A − 8 A − 15 A − 12 A
+
+                         = 10 A
+
+Using this value for I4, calculate R4.
+
+                    R4 = E/I4
+
+                         = 120 V/10 A
+
+                         = 12 Ω (Ans.)
+
+
+
+Self Test Problems
+1.      A series circuit consists of three known and one unknown resistance.
+        The resistors are R1 = 6 Ω, R2 = 10 Ω, and R3 = 15 Ω. R4 is unknown.
+        The resistors are supplied with a current of 5 A from a generator
+        producing an emf of 220 V. Calculate:
+        (a) The total resistance in the circuit
+        (b) The unknown resistance R4
+        (c) The voltage drop across each resistor
+                                                                   (a) (Ans. 44 Ω)
+                                                                   (b) (Ans. 13 Ω)
+                             (c) (Ans. Vt= 30 V, V2 = 50 V, V3 = 75 V, V4 = 65 V)
+
+2.      A parallel circuit has a total flow of 50 A. It has 3 resistors: R1 = 10 Ω,
+        R2 =15 Ω, and R3 = 20 Ω. Calculate:
+        (a) The applied emf
+        (b) The current through each resistor
+                                                                    (a) Ans. 230.75 V)
+                                (b) (Ans. I1 = 23.075 A, I2 = 15.383 A, I3 = 11.5 A)
+      390      A2 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 2
+                        Calculate unknown resistances using a Wheatstone Bridge circuit.
+
+
+
+
+                        WHEATSTONE BRIDGE CIRCUIT
+
+
+                        The Wheatstone Bridge circuit shown in Fig. 15 and modifications of it are
+                        frequently used to measure resistance accurately as it can be very precise. Ohm's
+                        Law will be used first to introduce the principle of the circuit.
+
+FIGURE 15
+The Wheatstone Bridge
+Circuit
+
+
+
+
+                        Suppose that resistors Rl and R2 of 10 and 14 Ω respectively are connected in
+                        series to form one branch ABC of a parallel circuit whose power supply E is 120
+                        V. Using Ohm's Law the current flow through this branch is:
+
+                                                      E     120
+                                            I2 =          =        =5 A
+                                                   R1 + R2 10 + 14
+
+                        Then the voltage drop across AB = I1 R1 = 5 × 10 = 50 V
+                        and the voltage drop across BC = I1 R2 = 5 × 14 = 70 V
+
+                        Also, suppose that resistors R4 and the variable resistor R3 are fixed at 16 and 24
+                        ohms respectively in the other branch, ADC, of the parallel circuit where current
+                        flow I2 is passing
+                                                          Chapter 10 • Electrical Calculations   391
+
+
+
+                                  E     120
+                       I2 =           =        =3A
+                               R3 + R4 24 + 16
+
+The voltage drop across AD = I2 R4 = 3 × 16 = 48 V
+
+A voltage drop of 50 V exists across AB while a voltage drop of 48 V exists
+across AD so the galvanometer, acting as a voltmeter, would show a voltage
+drop of 2 V across BD. If the variable resistance R3 is reduced to 22.4 Ω then:
+
+                                  120     120
+                       I2 =             =     = 3.125 A
+                               16 + 22.4 38.4
+
+and the voltage drop across AD would be:
+
+                 I2 R4 = 3.125 × 16 = 50 V
+
+Points B and D would be at the same voltage potential and the galvanometer
+would indicate zero. If the resistances of R1 and R4 are fixed and known
+accurately, and the maximum value of R3 is also known, it is possible to
+determine the value of an unknown resistance R2 by adjusting the variable
+resistance until the potential difference across the galvanometer is zero. To
+balance the bridge, switches S1, and S2 are closed simultaneously. These switches
+are spring loaded to stay in the open position when released.
+
+If the galvanometer reads zero, the Wheatstone Bridge is in a balanced position
+and the unknown resistance R2 can be calculated as follows:
+
+                  I1R1 = I2R4         (1) (Potential difference across AB is equal to
+                                           that across AD)
+
+and               I1R2 = I2R3         (2)
+
+dividing (1) by (2)
+
+                      I 1R1 I 2R4      R   R
+                             =       or 1 = 4
+                      I 2 R 2 I 2 R3   R 2 R3
+
+                              R1R3
+                       R2 =        or R1 × R3 = R2 × R4
+                               R4
+
+In general, when the bridge indicates a balanced voltage condition, the product
+of opposite resistances (R1 × R3) will be equal to the product of the other two
+(R2 × R4) that are also opposite each other.
+
+R2 can be a resistor used to measure temperature, analysis of fluids and other
+variables frequently found in industrial applications.
+      392        A2 •Third Class • SI Units
+
+
+
+FIGURE 16
+A Simplified Bridge
+Circuit
+
+
+
+
+                        Fig. 16 is a simplified wheatstone bridge arrangement of resistors that consists of
+                        two parallel branches, each with two series resistors. With the appropriate choice
+                        of resistor values, it is possible to have a source emf E, produce a zero voltage
+                        difference between terminals A and B. Under this condition, the bridge is
+                        balanced. A balanced condition will exist only if:
+
+                                         R1/R3 = R2/R4
+
+                        Note: Pay attention to the relative position of each of the resistors, as the
+                              resistors may not always be labeled as they are in this example.
+
+                        This relationship can be used to solve for one unknown resistance, when the
+                        values of the remaining three are known. The ohmmeter utilizes a Wheatstone
+                        Bridge arrangement to find unknown resistances in electrical applications.
+
+                        Example 8:
+
+                        What value would R3 have to be, to balance the bridge shown in Fig. 17?
+
+FIGURE 17
+Wheatstone Bridge
+                                                       Chapter 10 • Electrical Calculations    393
+
+
+Solution:
+
+To balance the bridge, this relationship must exist:
+
+               R1/R3 = R2/R4
+
+The value of R3 can be found by transposing the equation:
+
+                   R3 = (R1 × R4)/R2
+
+                   R3 = (800 Ω × 300 Ω)/500 Ω
+
+                        = 480 Ω (Ans.)
+
+The unknown resistor, R3, could be a temperature sensitive resistor (thermistor).
+The bridge is initially balanced, to set the output voltage to zero, by adjusting a
+variable resistor (R4). A voltage change could be registered on a scale converted
+to show temperature, giving an accurate temperature-measuring instrument. A
+simplified circuit for this application is shown in Fig. 18.
+
+                                                                                      FIGURE 18
+                                                                                      A Wheatstone Bridge
+                                                                                      Adapted to Measure
+                                                                                      Temperature
+
+
+
+
+Self Test Problem
+3.      A Wheatstone Bridge is laid out as in Fig. 17, where the applied voltage
+        E = 24 V, R1 = 400 Ω, R2 = 500 Ω, and R4 = 200 Ω. Calculate the value
+        of R3 required to balance the bridge.
+                                                                   (Ans. 160 Ω)
+       394          A2 •Third Class • SI Units
+
+
+
+
+                            OBJECTIVE 3
+                            Explain and perform calculations involving electrical power, work
+                            and energy.
+
+
+
+
+                            ENERGY
+
+
+                           Energy is the ability to do work. For example, a coiled spring has energy, since it
+                           can power a clock for weeks. Water stored behind a dam has energy. When it is
+                           released it can be changed into mechanical and then electrical energy by the
+                           turbines and generators. Energy is stored work. Therefore energy is expended
+                           whenever work is done. Energy also exists in many forms such as mechanical
+                           energy, chemical energy, electrical energy, and heat energy. It can be changed
+                           from one form to another. For example, when coal is burned, chemical energy is
+                           changed to heat energy. An electric generator changes mechanical energy into
+                           electrical energy. Energy can neither be created nor destroyed. This is the
+                           principle of conservation of energy. When energy is supplied to an electric
+                           motor, it is not destroyed. It is merely changed from one form into another;
+                           from electrical energy into mechanical and heat energy.
+                           Electrical Work and Energy
+                           Work is energy transferred when a force moves through a distance. When a
+                           force of one newton moves through a distance of one metre, it does one newton
+                           metre (N·m) of work. This unit of work is called the joule. Power is the rate of
+                           energy transfer. The unit of power is the watt and 1 watt = 1 joule per second
+                           (l W = 1 J/s).
+                           Electric power is also the rate of doing work. Consider the power equation P =
+                           IE, and recall that I represents current in amperes. An ampere is the rate of
+                           current flow and is defined in terms of the quantity of electrons moving past a
+                           given point per second. E represents electromotive force in volts. So IE
+                           represents a force moving a certain number of electrons per second past a given
+                           point. That is, IE is the rate at which the electromotive force does work. In
+                           other words, IE is power in watts.
+FIGURE 19
+Simple Electrical
+Circuit
+                                                        Chapter 10 • Electrical Calculations   395
+
+
+If the switch in the simple electric circuit as in Fig. 19 is closed, a current flows
+through the load (electric motor, heater, lamp) and the electrical energy
+transmitted to the circuit from the source will be changed to another form of
+energy (mechanical, thermal and so on). The work done in an electric circuit is a
+product of current flow and voltage, and on the length of time the current flows
+through the load (resistance).
+To calculate the work done in a simple electrical circuit as shown in Fig. 19, the
+formula
+ W = EIt is used, where:
+                   W    = work in watt seconds
+                   E    = potential difference across the load in volts
+                    I   = current flow in amperes
+                    t   = time of current flow in seconds
+                Watt = volt × ampere
+         Watt second = volt × ampere × second (joule, J)
+A watt second or joule is a relatively small unit of work.
+               1 W·h = 3600 Ws = 3600 J
+               1 kWh = 103 W·h = 3.6 × 106 J = 3.6 MJ
+Since E = IR we can calculate work in the following ways:
+
+                         E     E2
+                   W = E× ×t =    t = I 2Rt
+                         R     R
+Electrical Power
+Power is the rate of energy transfer or of doing work. If work W is done in time
+t, power is:
+                           Work              W
+                Power =                 P=
+                           time              t
+For example, two different motors lift a load. One motor requires 40 seconds to
+lift it. A second motor lifts the load in10 seconds. The rate of doing work for the
+second motor is higher; therefore the second motor has more power.
+             W
+If      P=     and W = E I t, then
+             t
+                      EIt
+                   P=     = EI
+                       t
+                   t = time of current flow in seconds
+                  P = electric power in watts
+                  E = potential difference in volts
+                   I = current in amperes
+396   A2 •Third Class • SI Units
+
+
+
+             Larger power units are: 103 watts = 1 kilowatt (kW)
+                                          106 watts = 1 megawatt (MW)
+             Since, E = IR we can calculate power as follows:
+
+                                              E2
+                                   P = EI =      = I 2R
+                                              R
+             Electric power absorbed by a resistor with resistance R and changed to heat is
+
+                                                       E2
+                                   PA = IR 2 or PA =
+                                                       R
+             The power rating of a resistor is given by the amount of power that can be
+             dissipated by the resistor without affecting its characteristics. The power rating is
+             related to a specific temperature such as 20°C.
+             Example 9:
+             What is the power used by an electric lamp that draws 1 A from a 120 V line?
+             Solution:
+                                   P = EI
+                                      = 120V × 1 A
+                                      = 120 watts (Ans.)
+             Example 10:
+             What is the power used by a 30 Ω electric heater when a voltage of 240 V is
+             applied?
+             Solution:
+
+                                        E2
+                                   P=
+                                         R
+                                        (2400 V)2
+                                      =
+                                           30 Ω
+                                          57600
+                                      =
+                                            30
+                                      = 1920 W
+
+                                     =1.92 kW (Ans.)
+                                                      Chapter 10 • Electrical Calculations   397
+
+
+Example 11:
+
+What amount of power is dissipated in a 180 Ω resistor if a 120 V is applied?
+
+Solution:
+
+                          E2
+                    P=
+                          R
+                          (120 V)2
+                      =
+                           180 Ω
+                          14400
+                      =
+                           180
+                      = 80 watts (Ans.)
+
+Example 12:
+
+A 25 Ω resistor has a power rating of 1 W. What is the maximum loading current
+of the resistor?
+
+Solution:
+
+                    P = I 2R
+
+                          P
+                   I2 =
+                          R
+                              P
+                    I=
+                              R
+
+                              1
+                      =
+                              25
+                      = 0.2 A (Ans.)
+
+Example 13:
+
+An electric heater used 10 kWh in 8 h. If the voltage at the heater is 120 V, what
+is the resistance of the heater?
+398   A2 •Third Class • SI Units
+
+
+
+             Solution:
+             Given,                W = 10 kWh
+                                   E = 120 V
+                                    t = 8h
+                                          W
+                                   P =
+                                          T
+                                          10
+                                      =
+                                           8
+                                      = 1.25 W
+
+                                          E2
+                                   P =
+                                          R
+
+                                       E2
+                                   R =
+                                       P
+
+                                          (1.2 × 10 2 )2
+                                      =
+                                           1.25 × 103
+                                      = 1.152 × 10
+                                      = 11.52 Ω (Ans.)
+             Example 14:
+             How much energy in joules, megajoules and kilowatt hours does a 100 watt lamp
+             use in 12 hours?
+             Solution:
+                          one joule = one watt second (1 kWh = 3.6 MJ)
+                                   W = Pt
+                                   W = 100W × 12 h
+                                      = 1200 W·h
+                                      = 1.2 kWh (Ans.)
+                                                            MJ
+                           1.2 kWh = 1.2 kWh × 3.6
+                                                           kWh
+                                      = 4.32 MJ
+                                      = 4.32 × 106 J
+                                                   Chapter 10 • Electrical Calculations   399
+
+
+
+Self Test Problems
+4.   What amount of power is being dissipated in a 180 Ω resistor if an emf
+     of 240 V is applied?
+                                                              (Ans. 320 W)
+
+5.   A 50 Ω resistor has power rating of 2 W. What is the maximum loading
+     current of the resistor?
+                                                               (Ans. 0.2 A)
+
+6.   An electric heater used 20 kWh in 8 h. If the voltage at the heater is 240
+     V, calculate the resistance of the heater.
+                                                                 (Ans. 23.0 Ω)
+
+7.   How much energy in kilowatt-hours is used by a 200 watt lamp in 12
+     hours?
+
+                                                               (Ans. 2.4 kWh)
+      400       A2 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 4
+                        Calculate the frequency, period and phase angle for an ac sine
+                        wave.
+
+
+
+
+                        ALTERNATING CURRENT
+
+
+                       Almost all of the electrical power supplied at present is in the form of alternating
+                       current. It has two major advantages over direct current. Firstly, it can be
+                       generated without the limits imposed by commutators, and secondly, after
+                       generation its voltage can be very easily transformed up or down for
+                       transmission and distribution.
+
+                       Observing the generator principle shows that a conductor rotated through a
+                       magnetic field produces an alternating emf having a sine wave form. Passage of
+                       the conductor across two poles produced one cycle (on the sine wave diagram
+                       this means from zero through positive maximum, to zero, to negative maximum
+                       and back to zero). Generation of a sine wave is shown graphically in Fig. 20.
+
+                       The number of times that this occurs in one second determines the frequency in
+                       cycles per second, or hertz, of the generator output.
+
+FIGURE 20
+Generation of a Sine
+Wave
+
+
+
+
+                       Phase Relationship
+
+                       If an ac voltage is applied to a circuit it will produce an ac current flow. If the
+                       voltage and the current reach their maximum values at the same time they are
+                       said to be “in phase.” This would be the case in a circuit having only resistance.
+                       When the current reaches its maximum later than the voltage it is said to be a
+                       lagging current. If the current reaches its maximum earlier than the voltage it is
+                       said to be a leading current.
+                                                        Chapter 10 • Electrical Calculations      401
+
+
+If we connect an ac source to the electric circuit, an ac current will flow. If the ac
+current and ac voltage have values of zero at the same time, and have maximum
+values (in same direction) at the same time (Fig. 21), the current is in phase with
+the voltage. In some types of circuits where the current and voltage zero and
+maximum values do not occur at the same time, the current and voltage are out of
+phase.
+                                                                                         FIGURE 21
+                                                                                         Current in Phase
+
+                                                                                         FIGURE 22
+                                                                                         Leading Current
+
+                                                                                         FIGURE 23
+                                                                                         Lagging Current
+
+
+
+When the current maximum value occurs earlier than the voltage maximum, the
+current leads the voltage (Fig. 22).
+
+When the current maximum value occurs later than the voltage maximum, the
+current lags the voltage (Fig. 23).
+
+Generation of an Alternating Electromotive Force (emf)
+
+When a coil is rotated by constant speed in a uniform magnetic field, an emf is
+generated in that coil. This emf reverses its direction at time intervals
+corresponding to the coil rotation and is continually changing its value. Such an
+emf is called alternating and the value of the emf at any given time is called the
+instantaneous value. The plot of the instantaneous values of emf as a function of
+time is shown in Fig. 24. The alternating emf changes not only the instantaneous
+values but also reverses its direction.
+
+                                                                                         FIGURE 24
+                                                                                         Values of emf versus
+                                                                                         Time of One Cycle (or
+                                                                                         Period)
+
+
+
+
+The plotted curve is periodic and we call it the sine wave of an alternating emf.
+Two characteristic values of the sine wave are the cycle and the frequency.
+402   A2 •Third Class • SI Units
+
+
+
+             Cycle and Frequency
+
+             The sine wave is periodic, which means that a certain part of the wave is
+             repeating itself in regular time intervals or periods. A repeating portion of the
+             sine wave defines one cycle (Fig. 24).
+
+             The time of one cycle is the period T measured in seconds. The number of
+             complete cycles in one second is the frequency f. The frequency is measured in
+             numbers of cycles per second,
+             or hertz (Hz),where:
+
+                         One hertz = one cycle per second
+
+             The common power frequency in America is 60 Hz, but in Europe and in most
+             of Asia and Africa it is 50 Hz. The relationship between frequency and period is:
+
+                             1
+                       f =          f = frequency in Hz
+                             T
+                                    T = period in seconds
+
+             Example 16:
+
+             What is the period of a 60 Hz wave?
+
+             Solution:
+
+             Given                 f = 60 Hz
+
+                                         1
+                                   f =
+                                         T
+
+                                         1
+                                   T =
+                                         f
+
+                                          1
+                                    =
+                                         60
+
+                                    = 0.016 sec (Ans.)
+
+             Example 17:
+
+             What is the frequency of a wave, which has a period of 2 μ sec?
+                                                    Chapter 10 • Electrical Calculations   403
+
+
+Solution:
+
+Given              T = 2 μ sec
+                     = 2 × 10-6 sec
+
+                          1
+                    f =
+                          T
+
+                              1
+                      =
+                          2 × 106 s
+
+                      = 0.5 × 106 MHz
+
+                      = 0.5 MHz (Ans.)
+
+
+Self Test Problems
+8.      What is the frequency of a wave, which has a period of 4 μ sec?
+                                                                (Ans. 0.25 MHz)
+
+9.      What is the period of a 50 Hz wave?
+                                                                 (Ans. 0.02 sec)
+     404      A2 •Third Class • SI Units
+
+
+
+
+                      OBJECTIVE 5
+                      Define terms and calculate the peak-to-peak, root mean square, and
+                      maximum values for ac voltage and current.
+
+
+
+
+                      VALUES OF ALTERNATING CURRENT AND VOLTAGE
+
+
+                     One value of the alternating current is the instantaneous value. The largest value
+                     of all instantaneous values in a positive or negative direction is the amplitude or
+                     the maximum value of the alternating current (Imax), as seen in Fig. 25.
+
+                     The peak-to-peak amplitude is the magnitude measured from the lowest negative
+                     value to the highest positive value. The peak-to-peak value (Ipp) is equal to two
+                     times the maximum value as shown in Fig. 25.
+
+                              Ipp = 2 Imax
+
+FIGURE 25
+Maximum Current
+Values
+
+
+
+
+                     Figure 26 illustrates peak to peak as well as instantaneous values in a sine wave.
+                                                      Chapter 10 • Electrical Calculations     405
+
+
+
+                                                                                     FIGURE 26
+                                                                                     Alternating Current
+                                                                                     Values
+
+
+
+
+The effect of dc current flowing through a resistance is the production of heat.
+The rate of heating can be measured as I2R watts. Similarly the effect of ac
+current flowing through a resistance is the production of heat dependent upon
+the square of the instantaneous current flow. The effective current flow in an ac
+circuit is therefore taken as being the instantaneous values throughout one cycle,
+squared, averaged and the square root taken of the average.
+
+                                                                                     FIGURE 27
+                                                                                     Rms Values
+
+
+
+
+The name given to this value is the “root mean square” (rms), or effective value.
+The rms value is always 0.707 of the maximum value for any sine wave. Both
+current flow and voltage in ac circuits will always be quoted as rms (effective)
+values. Figure 27 illustrates the effective value (rms values) of a sine wave.
+
+       I = 0.707 × Imax                       I, E = Effective (rms) values
+
+       E = 0.707 × Emax                       Imax, Emax = The maximum value
+406   A2 •Third Class • SI Units
+
+
+
+             Example 19:
+
+             What are the peak-to-peak and rms values of voltage with a maximum value 170
+             V?
+
+             Solution:
+
+             Given             Emax = 170 V
+
+                                   Epp = 2 × Emax
+
+                                       = 2 × 170 V
+
+                                       = 340 V (Peak-to-Peak) (Ans.)
+
+                               E(rms) = 0. 707 × Emax
+
+                                       = 0.707 × 170 V
+
+                                       = 120.19 V (rms) (Ans.)
+
+             Example 20:
+
+             What are the peak-to-peak and the maximum values of an alternating current if
+             the rms value is 12 A?
+
+             Solution:
+
+             Given                   I = 12 A
+
+                                     I = 0.707 × Imax
+
+                                              I
+                                   Imax =
+                                            0.707
+
+                                            12 A
+                                       =
+                                            0.707
+
+                                       = 16.97 A (Ans.)
+
+                                   Ipp = 2 × Imax
+
+                                       = 2 × 16.97A
+
+                                       = 33.94 A (Ans.)
+                                                  Chapter 10 • Electrical Calculations   407
+
+
+
+
+Self Test Problems
+10.   What are the peak-to-peak and rms values of voltage with a maximum
+      value of 311 V?
+
+                                  (Ans. 622 V peak-to-peak, and 220 V rms)
+
+11.   What are the peak-to-peak and the maximum alternating current values if
+      the rms current value is 20 A?
+
+                        (Ans. Max. = 28.29 A, and peak-to-peak = 56.58 A)
+408   A2 •Third Class • SI Units
+
+
+
+
+              OBJECTIVE 6
+              Given required parameters, calculate the inductive reactance,
+              capacitive reactance, total reactance, and impedance for an ac
+              circuit.
+
+
+
+              INDUCTANCE AND INDUCTIVE REACTANCE
+
+
+             Inductance is a circuit property, just as resistance is. A circuit with inductive load
+             is usually one containing a coil or coils, very often around a magnetic core.
+             Examples are motor, generator and transformer windings. Inductance is an
+             opposition to any change in the current flow.
+
+             Inductance affects the current flow only when the current is changing in value.
+             In an ac circuit the current is continuously changing in value. Therefore an
+             alternating emf is also generated. The unit of inductance is the henry (H) and the
+             symbol is L. L = inductance in henry.
+
+             The opposition of the inductance to the flow of an ac current is called inductive
+             reactance. The symbol for inductive reactance is XL. The current flow through a
+             circuit that contains only inductive reactance is calculated:
+
+
+                            E
+                     I =
+                            XL
+
+                    E = effective voltage drop across the reactance in volts
+                   XL = inductive reactance in ohms
+                     I = effective current in amps
+
+             Inductive reactance may be calculated from the formula:
+
+                   XL   =   2π f L
+                    π   =   3.14
+                    F   =   frequency in hertz
+                    L   =   inductance in henry
+                   XL   =   inductive reactance in ohms
+
+             An inductance in a pure inductive circuit (inductive load only) causes the current
+             to lag the applied voltage by 90° (Figs. 28 and 29).
+                                                     Chapter 10 • Electrical Calculations      409
+
+
+
+                                                                                    FIGURE 28
+                                                                                    Inductive Circuit
+
+
+
+
+                                                                                     FIGURE 29
+                                                                                     Current Lagging
+                                                                                     Voltage by 900
+
+
+
+
+Example 21:
+
+A coil with an inductance of 0.2 H is connected to a 120 V, 60 Hz supply. Find:
+
+         (a) the inductive reactance of the coil.
+         (b) the current flowing through the coil.
+
+Solution:
+
+Given:              L = 0.2 H
+
+                    E = 120 V
+                     f = 60 Hz
+
+(a)                XL = 2 π f L
+
+                        = 2 × 3.14 × 60 Hz × 0.2 H
+
+                        = 75.4 Ω (Ans.)
+
+                            E
+(b)                  I =
+                            XL
+
+                            120 V
+                        =
+                            75.4 Ω
+
+                        = 1.59 A (Ans.)
+      410   A2 •Third Class • SI Units
+
+
+
+                   Example 22:
+
+                   A coil has an inductance 20 mH. The inductive reactance is 100 Ω. Find the line
+                   frequency.
+
+                   Solution:
+
+                   Given                  L = 20 mH = 0.02 H
+                                         XL = 100 Ω
+
+                                         XL = 2 π f L
+
+                                                     XL
+                                           f =
+                                                    2π L
+
+                                                          100 π
+                                               =
+                                                    2 × 3.14 × 0.02 H
+
+                                               = 796 Hz (Ans.)
+
+                   Capacitance and Capacitive Reactance
+
+                   Any two conductors that are separated by an insulating material form a capacitor
+                   or condenser as in Fig. 30. A current flows in a circuit containing a capacitor only
+                   if the applied voltage of that circuit is changing.
+
+FIGURE 30
+Capacitor
+
+
+
+
+                   Capacitive reactance of the capacitor is its opposition to the flow of an ac
+                   current. The symbol for capacitive reactance is XC, and is measured in ohms. It
+                   may be calculated by formula:
+
+                                                      1
+                                         XC =
+                                                   2π f C
+
+                   where                 XC    = capacitive reactance in ohms
+                                          π    = 3.1416
+                                           f   = frequency in hertz (Hz)
+                                          C    = capacitance of capacitor in farad (F)
+                                                      Chapter 10 • Electrical Calculations      411
+
+
+More practical units for capacitance are:
+
+            1 μF (microfarad) = 10-6 F
+             1 pF (picofarad ) = 10-12 F
+
+The current flowing in a circuit containing only capacitive reactance is calculated
+by:
+
+           E
+        I =
+           XC
+       I = effective current in amps
+      E = effective voltage, in volts
+     XC = capacitive reactance, in ohms
+Capacitance in a purely capacitive circuit causes the current to lead the applied
+voltage by 90° (Figs. 31 and 32).
+
+                                                                                      FIGURE 31
+                                                                                      Capacitive Circuit
+
+
+
+
+                                                                                      FIGURE 32
+                                                                                      Leading Current
+
+
+
+
+Example 23:
+What is the capacitive reactance of a 0.2 μF capacitor at 60 Hz and at 600 kHz?
+Solution:
+
+Given               C = 0.2 μF = 0.2 × 10-6 F
+                    f1 = 60 Hz
+                    f2 = 600 KHz = 6 × 105 Hz
+412   A2 •Third Class • SI Units
+
+
+
+                                              1
+                                   XC1 =
+                                            2πf 1C
+
+                                                        1
+                                       =
+                                            2 × 3.14 × 60 × 0.2 × 10-6
+                                       = 1.33 × 104 ohms (Ans.)
+                                              1
+                                   XC2 =
+                                            2π f 2C
+
+                                                          1
+                                       =
+                                           2 × 3.14 × 6 × 105 × 0.2 × 10-6
+                                       = 1.33 ohms (Ans.)
+             Example 24:
+             What current will flow when a 10 μF capacitor is connected to a 240 V, 60 Hz
+             supply?
+             Solution:
+             Given                  C = 10 μF = 10 x 10-6 F
+                                    E = 240 V
+                                    F = 60 Hz
+                                              1
+                                   XC =
+                                            2πf C
+
+                                                        1
+                                       =
+                                            2 × 3.14 × 60 × 10 × 10 −6
+                                       = 265.39 ohms
+                                            E
+                                    I =
+                                            XC
+
+                                             240
+                                       =
+                                            265.39
+                                       = 0.9 A (Ans.)
+             Reactance
+
+             Inductive reactance causes the current to lag behind the applied voltage, while
+             capacitive reactance causes the current to lead the voltage. When inductive and
+             capacitive reactance are connected in series, their effects tend to neutralize each
+             other and the combined effect is their difference:
+                                                        Chapter 10 • Electrical Calculations   413
+
+
+
+      X = XL− XC
+      X = reactance in ohms
+
+     XL = inductive reactance in ohms
+     XC = capacitive reactance in ohms
+
+Impedance
+
+Impedance is the total opposition, or combined effect of the resistance, and the
+reactance of a circuit against the flow of current. The symbol for impedance is Z.
+The unit is the ohm.
+
+The impedance of a series circuit is:
+
+                    Z   = R 2 + ( X L − X C )2
+                    Z   = impedance in ohms
+                    R   = resistance in ohms
+                   XC   = capacitive reactance in ohms
+                   XL   = inductive reactance in ohms
+
+Ohm’s Law for an ac circuit is:
+
+              E                                              E
+        I =                 or E = I × Z            or Z =
+              Z                                              I
+
+Example 25:
+
+A resistance of 50 Ω is connected in series with an inductive reactance of 70 Ω
+and a capacitive reactance of 20 Ω. What is the impedance of the circuit?
+
+Solution:
+
+Given               R = 50 Ω
+                   XL = 70 Ω
+                   XC = 20 Ω
+
+                    Z =      R 2 + ( X L − X C )2
+
+
+                        =    50 2 + (70 − 20)2
+
+                        =    5000
+
+                        = 70.71 Ω (Ans.)
+414   A2 •Third Class • SI Units
+
+
+
+             Example 26:
+             A coil with inductance 0.2 H is connected in series with a resistor of 60 Ω, to a
+             120 V, 60 Hz source. What current will flow through the coil?
+             Solution:
+             Given                 L   = 0.2 H
+                                   R   = 60 Ω
+                                   E   = 120 volt
+                                   F   = 60 Hz
+                                   XL = 2 π f L
+                                       = 2 × 3.14 × 60 × 0.2
+                                       = 75.36 Ω
+
+                                    Z =     R 2 + ( X L − X C )2
+
+
+                                       =    60 2 + 75.362
+                                       = 96.33 ohms
+                                              E
+                                   IL = I =
+                                              Z
+                                            120
+                                       =
+                                           96.33
+                                       = 1.25 A (Ans.)
+
+
+             Self Test Problems
+             12.      A coil has an inductance 40 mH. The inductive reactance is 200 Ω. Find
+                      the line frequency.
+                                                                              (Ans. 796 Hz)
+
+             13.      What current will flow when a 10 μF capacitor is connected to a 120 V,
+                      60 Hz power supply?
+                                                                              (Ans. 0.452 A)
+
+             14.      A resistance of 60 Ω is connected in series with an inductive reactance of
+                      50 Ω and a capacitive reactance of 40 Ω. What is the impedance of the
+                      circuit?
+                                                                                (Ans. 60.83 Ω)
+                                                      Chapter 10 • Electrical Calculations   415
+
+
+
+
+ OBJECTIVE 7
+Calculate real power, imaginary power and power factor for an ac
+circuit.
+
+
+
+
+POWER
+
+
+Power in a dc circuit is equal to the product of the current and voltage. In ac
+systems the product of the effective value of current and voltage is apparent
+power, expressed in voltamperes (VA). In ac circuits true active power or real
+power is used only in resistive components. Reactive components, such as
+inductors and capacitors use so-called reactive or imaginary power. Energy is
+taken from the source for some part of a cycle, but it is returned during another
+part. The net power used therefore, is zero.
+
+If the electric network has an impedance (combination of resistors and
+reactances) total current and applied voltage are usually not in phase. Current
+leads or lags voltage by some phase angle θ.
+
+We can calculate active power (real power) as:    P = EI cos θ
+
+and reactive power (imaginary power) as:          A = EI sin θ
+
+And apparent power as:                            S = EI
+
+Where              S    = apparent power in voltamperes
+                   P    = active or real power in watts
+                   A    = reactive or imaginary power in vars
+                    I   = effective value of current in amperes
+                   E    = effective value of voltage in volts
+                   θ    = phase angle between current and voltage
+
+Power Factor
+
+The power in an ac circuit is equal to the current I times the voltage E at that
+instant. This is only really true when the current and voltage are in phase. When
+reactance is present, the voltage and current are out of phase. In this case the
+value of power produced is less than E × I. The value of E × I in a circuit is the
+apparent power (S) measured in voltamperes (VA) or kilovoltamperes (kVA).
+The real power (in watts) is the apparent power (in voltamperes) multiplied by
+the power factor (pf).
+      416      A2 •Third Class • SI Units
+
+
+
+                                                                                     P
+                               P (watts) = EI × power factor or     Power factor =
+                                                                                     EI
+                                            kW = kVA × pf (Power factor)
+                      Relation between different powers is:
+
+                      APPARENT POWER =              (ACTIVE POWER )2 + (REACTIVE POWER )2
+
+FIGURE 33
+Power Phase
+Relationship
+
+
+
+
+                      The relationship of the real power (EI cos θ), apparent power (EI), and reactive
+                      power (EI sin θ)is shown in the phase diagram Fig. 33. The angle between the
+                      apparent and reactive power is θ, and the power factor is cos θ. Note that θ is
+                      also the angle between the emf and the current.
+                      The term cos θ is known as the power factor and has a value between one and zero
+                      (100% and zero). Because of the large number of induction motors and other
+                      inductive devices the power factor of many such systems is low (75%), resulting
+                      in line losses and substantial voltage drops. To improve power factor a corrective
+                      capacitor can be used. Power factor can be expressed as a percentage or as
+                      decimal value (75% or 0.75 for example).
+                      Example 27:
+                      A single-phase circuit has meter readings of 20 A, and 220 V. The power factor
+                      is 78.8%. Calculate: (a) the real power of the circuit
+                                           (b) the imaginary power of the circuit
+                      Solution:
+                      Given                  E = 220 V (rms)
+                                              I = 20 A (rms)
+                                             Pf = 0.788
+                      (a)                    P = EI cos θ
+
+                                                = 220V × 20A × 0.788
+
+                                                = 3467 W (Ans.)
+                                                          Chapter 10 • Electrical Calculations   417
+
+
+(b)                 A = EI sin θ where A is imaginary power
+                      = 220V × 20A × sin θ
+
+            since cos θ = 0.788
+
+                     θ = 38° (from log tables, or calculator)
+
+               ∴sin θ = 0.6157 (from log tables, or calculator)
+
+                    A = 220V × 20A × 0.6157
+
+                           = 2709 W (Ans.)
+
+Example 28:
+
+The following meter readings were taken in an inductive single-phase circuit:
+wattmeter 2400 W; voltmeter 240 V; ammeter 15 A, frequency meter, 60 Hz.
+Note that a wattmeter indicates the active power and voltmeters and ammeters
+indicate effective (rms) values.
+
+Find: (a) the apparent power (VA)
+      (b) the power factor of the circuit.
+
+Solution:
+
+Given                 P       =   2400 W (active power)
+                      E       =   240 V (rms)
+                       I      =   15 A (rms)
+                       f      =   60 Hz
+
+(a)                   S       = E×I
+
+                              = 240V × 15A
+
+                              = 3600 VA (Ans.)
+
+(b)                   P       = EI × power factor
+
+                                   P
+            power factor      =
+                                  E×I
+
+                                  2400
+                              =
+                                  3600
+
+                              = 0.67 or 67% (Ans.)
+418   A2 •Third Class • SI Units
+
+
+
+
+             Self Test Problems
+             15.      The following meter readings were taken in an inductive single-phase
+                      circuit: wattmeter 2800W; voltmeter 120 V; ammeter 25 A, frequency
+                      meter, 60 Hz. Find:
+
+                      (a) The apparent power
+                      (b) The power factor
+
+                                                                         (a) (Ans. 3000 VA)
+                                                               (b) (Ans. 0.933 pf or 93.3%)
+                                                      Chapter 10 • Electrical Calculations    419
+
+
+
+
+OBJECTIVE 8
+Given the load, voltage and power factor of a 3-phase generator,
+calculate the kVA and kW ratings of the generator.
+
+
+
+
+THREE-PHASE CIRCUITS
+
+
+A balanced three-phase circuit can be looked upon as a combination of three
+single-phase circuits as far as the relationships of current voltage and power are
+concerned. With this in mind, problems on three-phase become a little simpler to
+solve.
+
+In a single-phase circuit the flow of power is pulsating. Where the current and
+voltage are in phase (unity pf) the power will be zero twice during each cycle.
+
+A three-phase circuit will have the phase voltages and currents spaced by 120°, as
+in Fig. 34 below, which shows three voltage sine waves. This will result in a
+smoothing out of the power flow.
+
+                                                                                     FIGURE 34
+                                                                                     Three Phase Power
+
+
+
+
+Three-Phase Connections
+
+There are two possible methods of connecting up three-phase generator
+windings. These are known as the Star (or wye) and the Delta connections.
+
+If the three windings are connected in star, then one end of each is joined at the
+star point, and the other three ends are brought out to form the three line
+connections. The star point or neutral can be brought out to an outside terminal
+also.
+
+Diagrammatically, the winding arrangement is shown in Fig. 35 in which the
+windings are represented as being spaced 120° in rotation. The voltage between
+any two lines of a wye connection is 1.73 times the voltage of any single phase.
+       420         A2 •Third Class • SI Units
+
+
+
+                           For example, Phase 1 has a voltage of 100 V. The voltage between Line 1 and
+                           Line 2 is 100 V × 1.73 or 173 V.
+
+FIGURE 35
+Star Voltage and
+Current Relationship
+(Courtesy Prentice Hall)
+
+
+
+
+                           Fig. 36 shows an ac generator with its three-phase windings connected in delta.
+                           In the diagrammatic representation of the windings, three connections are
+                           brought out to form the three lines A, B, and C; no neutral point is available in
+                           this arrangement.
+
+FIGURE 36
+Delta Connection
+Voltage and Current
+Relationship
+(Courtesy Prentice Hall)
+
+
+
+
+                           The voltage between any two of the leads is called the line voltage. It is the same
+                           voltage as generated in one winding, which is called the phase voltage. Fig. 36
+                           illustrates that all phase voltages and all line voltages are equal and they all have
+                           the same value. Each line and each phase has a voltage value of 100 volts.
+
+                           The current in any line is 1.73 time the current in any one phase of the winding.
+                           For example, the phase currents in Fig. 36 are all 1 A. The line currents are 1.73
+                           times the phase currents, or 1.73 × 1, or 1.73 A.
+                                                       Chapter 10 • Electrical Calculations   421
+
+
+Summarizing these two sets of conditions we have:
+Star Connection               Line amperage (IL) = Phase amperage (IP)
+                                 Line volts (EL) = 3 × Phase volts (EP)
+                                 Line volts (EL) = 1.73 × Phase volts (EP)
+Delta Connection                 Line volts (EL) = Phase volts (EP)
+                              Line amperage (IL) = 3 × Phase amperage (IP)
+                              Line amperage (IL) = 1.73 × Phase amperage (IP)
+Power in Three Phase Circuits
+The power in a single-phase ac circuit is the product of the emf (E), times the
+current (I) and the pf. It is written:
+           Single-phase power = EI cos θ
+A three-phase circuit can be taken as a combination of three single-phase circuits
+so that:
+            Three-phase power = 3 × Single-phase power
+                              = 3 × Ep × Ip × pf
+where:                        Ep = phase volts and Ip = phase current
+Or,         Three-phase power = 3 × Ep × Ip cos θ
+Put in terms of line voltage (EL) and line current flow (IL) this becomes:
+For a star connection:
+                                          EL
+            Three-phase power = 3 ×          × IL × cos θ
+                                           3
+                                  =    3 EL IL cos θ
+and for a delta connection:
+                                                IL
+            Three-phase power = 3 × EL ×           × cos θ
+                                                 3
+                                  =    3 EL IL cos θ
+Therefore whether the circuit be connected in star or in delta the equation
+remains the same, using line values for voltage and current flow:
+
+            Three-phase power =        3 EL IL cos θ
+Or                             P = 1.73 EL IL cos θ
+                               S = 1.73 EI (VA is the apparent power)
+422   A2 •Third Class • SI Units
+
+
+
+             Where                 P    = real power in watts
+                                   E    = effective value of voltage between phases in volts
+                                    I   = effective value of current in one phase in amperes
+                                   S    = apparent power in voltamperes
+
+             For three phase power, the power factor rating cos θ is:
+
+                               cos θ = P/1.73 E I
+
+             and is equal to the cosine of the angle between the phase current and phase
+             voltage.
+
+             Example 28:
+
+             A three phase generator has a terminal voltage of 480 V and delivers full load
+             current of 300 A per terminal at a lagging power factor of 75 percent. Calculate:
+
+             (a)          The apparent power in kilovoltamperes
+             (b)          The full load real power in kilowatts
+
+             Solution:
+
+                                 E = 480 V
+                                  I = 300 A
+                              Cos θ = 0.75
+
+             (a)                   S = 1.73 EI
+
+                                        = 1.73 × 480 V × 300 A
+
+                                        = 249.12 × 103 VA
+
+                                        = 249.12 kVA (Ans.)
+
+             (b)                   P = 1.73 EI cos θ
+
+                                        = 249.12 kVA × 0.75
+
+                                        = 186.84 kW (Ans.)
+                                                    Chapter 10 • Electrical Calculations   423
+
+
+
+
+Self Test Problems
+16.   A three phase generator has a terminal voltage of 600 V and delivers full
+       load current of 200 A per terminal at a lagging power factor of 80
+       percent. Find:
+
+       (a) The kilovoltampere rating
+       (b) The full load power in kilowatts
+
+                                                          (a) (Ans. 207.6 kVA)
+                                                          (b) (Ans. 166.08 kW)
+

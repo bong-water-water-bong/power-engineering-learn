@@ -1,0 +1,921 @@
+Part A2                              CHAPTER 9
+
+                       AC Systems,
+                  Switchgear, Safety
+
+
+    Here is what you will be able to do when you complete each objective:
+
+       1. Using a one-line electrical drawing, identify the layout of a typical industrial AC
+          power system with multiple generators, and explain the interaction of the
+          major components.
+
+       2. Explain the function of the typical gauges, meters, and switches on an AC
+          generator panel.
+
+       3. Explain the purpose and function of the circuit protective and switching
+          equipment associated with an AC generator: fuses, safety switches, circuit
+          breakers, circuit protection relays, automatic bus switchover, grounding and
+          lightning arrestors.
+
+       4. Explain the components and operation of a typical Uninterruptible Power
+          Supply (UPS) system.
+
+       5. Explain safety procedures and precautions that must be exercised when
+          working around and operating electrical system components.
+
+
+
+
+                                                                            341
+                                              Chapter 9 • AC Systems, Switchgear, Safety   343
+
+
+
+ OBJECTIVE 1
+Using a one-line electrical drawing, identify the layout of a typical
+industrial AC power system with multiple generators, and explain the
+interaction of the major components.
+
+
+
+INDUSTRIAL AC POWER SYSTEM
+
+
+Normal Utility Power Supply Systems
+
+The main function of a power distribution system is to provide electrical power,
+for whatever need, in a safe and dependable manner. This is accomplished by
+using a variety of electrical equipment such as transformers, switchgear, breakers,
+motor control centres and emergency generators. To provide a reliable source of
+power, most modern plants use a dual supply system for power distribution. A
+dual supply system is one in which two independent power lines are used to
+supply the same load. This dual system is used from the inlet of the main source
+of power to, up and including, the end users.
+
+Referring to Fig. 1, the power is supplied from two separate onsite electrical
+generators, which are producing power at 13.8 kV, or 13800 volts. There is also
+an external backup power source, being supplied at 138000 volts, which when
+required, is transformed down to 13800 volts.
+
+This is then separated into two individual power lines, or buses. These are
+identified, in Fig. 1, as “A” bus and “B” bus. The 15 kV main feeder breakers,
+identified as 11-01 and 11-02, supply the 13.8/4.16 kV – 10 MVA power
+transformers, PTR-101 and PTR-102. Here, the power is reduced in voltage,
+from 13.8 kV to 4.16 kV, through the use of step-down transformers. This 4.16
+kV power is then fed to the 5 kV incoming switchgear breakers, 11-201 and 11-
+202. These two 5 kV switchgear breakers, together with the tiebreaker, 11-203,
+make up the first level of automatic power transfer.
+
+Under normal operation, both incoming breakers, 11-201 and 11-202, are closed
+and the tiebreaker is open. When one of the incoming breakers loses its power
+supply, that breaker will open and the tiebreaker will then close, reestablishing
+power through the other breaker. This 5 kV is also supplied to high voltage
+motors in the plant site. The power from the 4.16 kV transformer then feeds the
+4.16 kV feeder breakers. 4.16 kV power is also supplied to MCC#1 to provide
+power for the 4160V boiler feed and cooling water pumps.
+344   A2 •Third Class • SI Units
+
+
+
+               Feeder breakers, 11-211 and 11-212, supply the 3 MVA, 4.16- kV/480V power
+               transformers, PTR-211 and PTR-212. Feeder breakers, 11-221 and 11-222,
+               supply the 2 MVA, 4.16- kV/480V power transformers, PTR-221 and PTR-222,
+               which, in turn, supplies Substation #1.
+
+               Two other feeder breakers, 11-231 and 11-232, also receive power from the main
+               4.16 kV supply. These two 5 kV switchgear breakers and the tiebreaker, 11-233,
+               make up the second level of automatic power transfer. This system supplies
+               power to critical 4.16 kV motor drivers.
+
+               Referring to Fig. 2, 4.16 kV power from PTR-211 and PTR-212 supplies feeder
+               breakers, 11-301 and 11-302. These feeder breakers, together with the tiebreaker
+               11-303, make up the third level of automatic power transfer. This system
+               provides power to the many 480 kV users.
+                                          Chapter 9 • AC Systems, Switchgear, Safety       345
+
+
+
+                                                                                FIGURE 1
+                                                                                High Voltage Power
+                                                                                Supply
+
+
+
+
+Emergency Power Supply Systems
+There are two emergency power supplies within this system. One, shown in Fig.
+1, consists of a 900 kW natural gas turbine generator, two automatic transfer
+switches and one 4.16 kV motor control centre. The other, shown in Fig. 2,
+consists of a 250 kW diesel generator, two automatic transfer switches and a
+480V motor control centre. The purpose and the method of operation of these
+systems are described below:
+      346     A2 •Third Class • SI Units
+
+
+
+                       4.16 kV Emergency MCC
+                       In the event that the incoming 4.16 kV power should be lost, critical users are
+                       supplied with 4.16 kV emergency power from the 900 kW natural gas turbine
+                       generator. Referring to Fig. 1, the automatic transfer switch, ATS-1, can be fed
+                       with 4.16 kV power from either of the feeder breakers, 11-231 or 11-232. If
+                       both of these feeder breakers suffer a loss of incoming power, the emergency
+                       supply system will sense a loss of this voltage and will then start the natural gas
+                       turbine generator. The automatic transfer switch, ATS-2, will switch over to this
+                       generator in order to supply the emergency MCC.
+
+                       480V Emergency MCC
+                       In the event that the incoming utility power should be lost, critical users are
+                       supplied with 480V emergency power from the 250 kW diesel generator. The
+                       operation of the automatic transfer switches, ATS-3 & ATS-4, function in the
+                       same manner as the automatic transfer switches describes above for the 4.16 kV
+                       Emergency MCC system.
+FIGURE 2
+Medium And Low
+Voltage Power Supply
+                                             Chapter 9 • AC Systems, Switchgear, Safety   347
+
+
+
+
+OBJECTIVE 2
+Explain the function of the typical gauges, meters, and switches on
+an AC generator panel.
+
+
+
+
+AC GENERATOR PANEL
+
+
+Indicators & Controls
+
+The following is a description to the unit shown in Fig. 3 which consists of a
+steam turbine coupled to an AC generator. The generator is rated at 250 kW,
+600VAC, 60 Hertz.
+
+       1. Kilowatt Hours Meter
+
+           This is a meter that measures and records the amount of power
+           produced by the generator.
+
+       2. Exciter Field Voltage
+
+           This gives an indication of the DC voltage that is being supplied to
+           the generators field windings.
+
+       3. Exciter Field Current
+
+           This gives an indication of the DC current that is being supplied to
+           the generators field windings.
+
+       4. AC Kilowatts
+
+           This is an indication of the AC kilowatts that the generator is
+           producing.
+
+       5. A, B & C Phases
+
+           These are an indication of the AC current, expressed in amps or
+           amperes, which is being produced by the three-phase generator.
+
+       6. Voltage Adjust
+
+           This is used to adjust the generators excitation voltage.
+      348     A2 •Third Class • SI Units
+
+
+
+                               7. Frequency
+
+                                   This is an indication of the frequency of the power being produced
+                                   by the generator. It is expressed in hertz’s.
+
+                               8. Power Factor
+
+                                   This is a meter that is used to check the power factor of the
+                                   generation system.
+
+                               9. AC Volts
+
+                                   This is an indication of the AC voltage, expressed in volts, which is
+                                   being produced by the three-phase generator.
+
+                               10. AC Kilovars
+
+                                   This is a measurement of the reactive power being generated by the
+                                   AC generation system.
+
+                               11. Voltmeter Selector
+
+                                   This is used to check and verify the voltage on each phase of the
+                                   generator.
+FIGURE 3
+AC Generator Control
+Panel
+                                             Chapter 9 • AC Systems, Switchgear, Safety   349
+
+
+
+
+ OBJECTIVE 3
+Explain the purpose and function of the circuit protective and
+switching equipment associated with an AC generator: fuses, safety
+switches, circuit breakers, circuit protection relays, automatic bus
+switchover, grounding and lightning arrestors.
+
+
+
+
+INTRODUCTION
+
+
+The protection of generators involves the consideration of more possible
+abnormal operating conditions than the protection of any other system element.
+In unattended power stations, automatic protection against all harmful abnormal
+conditions should be provided.
+
+
+CIRCUIT PROTECTIVE AND SWITCHING EQUIPMENT
+
+
+Fuses
+
+A fuse is the simplest form of automatic over-current protection that has a
+circuit-opening fusible link directly heated and destroyed by the passage of the
+overload current, through it. The link is so sized that the heat created by the
+normal flow of current through it is not sufficient to fuse or melt the metal.
+
+Plug fuses are used on circuits rated 125 volts or less, to ground. The maximum
+continuous current-carrying capacity of plug fuses is 30 A, and the
+commonly-used standard sizes are 10, 15, 20, 25 and 30 A. These fuses do not
+have published interrupting capacities since they are ordinarily used on circuits
+that have relatively low values of available short-circuit current.
+
+Cartridge fuses are used on circuits with voltage ratings up to 600 volts, the
+standard voltage ratings of these fuses being 250 and 600 volts. The
+nonrenewable cartridge fuse is constructed with a zinc or alloy fusible element
+enclosed in a cylindrical fiber tube. The ends of the fusible element are attached
+to metallic contact pieces at the ends of the tube, which is filled with an
+insulating porous powder. On overloads or short circuits, the fusible element is
+heated to a high temperature, causing it to vaporize. The powder, in the fuse
+cartridge, cools and condenses the vapor and quenches the arc, thereby,
+interrupting the flow of current.
+      350       A2 •Third Class • SI Units
+
+
+
+                         Fig. 4 shows types of plug and cartridge fuses, of General Electric Company
+                         manufacture.
+
+
+FIGURE 4
+Types of Plug and
+Cartridge Fuses
+(Courtesy Canadian
+General Electric)
+
+
+
+
+                         Cartridge fuses, both in the 250 and 600V ratings, are made to fit standardized
+                         fuse-clip sizes. These sizes are the 30, 60, 100, 200, 400, and 600 A sizes. Each
+                         fuse-clip size has several continuous ratings of 70, 80, 90, and 100 A.
+
+                         Time lag fuses are made in both the plug and cartridge types. These fuses are
+                         constructed so as to have a much greater time lag than ordinary fuses, especially
+                         for overload currents. They do operate, however, to clear short-circuit currents
+                         in about the same time, as do the standard fuses.
+
+                         Time lag fuses have two parts, a thermal cutout part and a fuse link. The thermal
+                         cutout, with its long time lag, operates on overload currents up to about 500
+                         percent of normal current. Currents, above this value, are interrupted by the fuse
+                         link. Time lag fuses find their greatest application in motor circuits where it is
+                         desirable that the fuse provide protection for the circuit and yet, not operate
+                         because of a momentary high current, during the starting period of the motor.
+
+                         High-voltage fuses are used for the protection of circuits and equipment with
+                         voltage ratings, above 600V. Two of the commonly used fuses are shown in Fig.
+                         5.
+                                              Chapter 9 • AC Systems, Switchgear, Safety         351
+
+
+
+                                                                                       FIGURE 5 (a), (b)
+                                                                                       High Voltage Fuses
+
+
+
+
+Fig. 5(a) shows an expulsion fuse, which consists of a fusible element mounted in
+a fuse tube and depends upon the pressure built up in the fiber tube, when the
+metal melts to blow the gases out of the open end. This takes with it the bottom
+section of the fuse link, and establishes a gap between the two contacts. Fig. 5(b)
+shows a liquid-filled fuse in which the arc is quenched by the liquid. The action
+is similar to that in an oil-immersed switch. A spring is normally held in tension
+by a high resistance tension wire. This wire is paralleled by the fuse wire that
+carries the current.
+
+When high current melts the fuse wire, the tension wire immediately melts and
+releases the spring, which then contracts and pulls the contacts apart.
+
+Safety Switches
+
+A switch is a device for isolating parts of an electric circuit or for changing
+connections in a circuit, or system. When a switch is mounted in a metal
+enclosure and is operable by means of an external handle, it is called a safety
+switch. The switch itself is not designed for interrupting the flow of short circuit
+currents. However, switches and fuses are often incorporated into a single
+device called a fusible safety switch, as shown in Fig. 6.
+
+Safety switches are made in two-, three-, four-, or five-pole assemblies, either
+fused or unfused. They are made in single-throw and double-throw units; and
+depending upon their use, they have a variety of constructional features. One
+type, known as type A, has a quick-make, quick-break mechanism so arranged
+that regardless of the speed at which the operating handle is moved, a
+spring-loaded arrangement cause the contacts to open or close with a quick
+motion. This type of switch also has a door interlock to prevent the opening of
+the enclosure door, when the switch is closed.
+      352      A2 •Third Class • SI Units
+
+
+
+                        Enclosed switches, either fusible or non-fusible, are used as disconnecting
+                        devices for main services into buildings, for feeder and branch circuit protective
+                        and switching devices, and for motor protection and switching.
+
+                        Safety switches are available in two voltage ratings, 230 and 575 volts alternating
+                        current. Current ratings are the same as for standard fuse-clip sizes.
+
+FIGURE 6
+Fusible Safety Switch
+
+
+
+
+                        Circuit Breakers
+
+                        A circuit breaker is an automatic device that opens under abnormally high
+                        current conditions. In three phase systems, circuit breakers can open all three
+                        hot lines, when an overload occurs. They are designed so that they will
+                        automatically open when a current occurs, which exceeds the rating of the
+                        breaker. Most circuit breakers employ either a thermal or a magnetic tripping
+                        element.
+                                              Chapter 9 • AC Systems, Switchgear, Safety         353
+
+
+They may also be activated by remote control relays. Relay systems may cause
+circuit breakers to open due to changes in frequency, voltage or current. The
+internal construction of a circuit breaker is shown in Fig. 7. In most cases, the
+circuit breakers must be reset manually.
+
+                                                                                      FIGURE 7
+                                                                                      Internal Construction
+                                                                                      Of A Circuit Breaker
+                                                                                      (Courtesy Airpax
+                                                                                      Corporation)
+
+
+
+
+Circuit Protection Relays
+
+Loss Of Excitation (Loss of Field)
+
+Modern alternators consist of a stator on which the alternating current (AC)
+voltage producing windings are installed. It also contains a rotating armature, or
+rotor, on which a direct current (DC) excitation winding is placed. When a
+synchronous generator loses excitation, the rotor accelerates and it operates as an
+induction generator, running above synchronous speed.
+
+As a result, the machine draws inductive reactive power from the system instead
+of supplying it to the system. Heavy currents are induced in the rotor teeth and
+wedges and can cause thermal damage to the machine if it continues to operate.
+Round rotor generators are not suited to such operation because they do not
+have windings that can carry the induced rotor currents.
+354   A2 •Third Class • SI Units
+
+
+
+               This device detects the loss of excitation on the generator. It includes two mho
+               characteristics, looking into the generator, each with adjustable reach, offset and
+               time delay. Mho is the unit of measurement of electrical conductance.
+
+               Over Excitation
+
+               When the ratio of the voltage to frequency (volts/Hz) exceeds a set value for a
+               given generator, severe overheating could occur due to saturation of the
+               magnetic core of the generator and the subsequent inducement of stray flux in
+               components not designed to carry flux.
+
+               Such over-excitation most often occurs during start-up or shutdown while the
+               unit is operating at reduced frequency, or during a complete load rejection, which
+               leaves transmission lines connected to the generating station. Failure in the
+               excitation system can also cause over excitation.
+
+               A volts/Hz relay, with an inverse time characteristic that matches the capabilities
+               of the protected equipment and with definite time setpoints, is used to protect
+               the generator from over excitation.
+
+               Loss-Of-Synchronism Protection
+
+               When two areas of power systems, or two interconnecting systems, lose
+               synchronism, there will be large variations in voltages and currents throughout
+               the systems. The voltages will be maximum and the currents minimum, when
+               the systems are in phase. The voltages will be minimum and the currents
+               maximum, when the systems are 180 degrees, out of phase.
+
+               The resulting high peak currents and off frequency operation may cause winding
+               stresses, pulsating torques and mechanical resonances that are potentially
+               damaging to the turbine-generator. Therefore, to minimize the possibility of
+               damage, the unit should be tripped without delay.
+
+               Negative Phase Sequence or Unbalanced Currents
+
+               Unbalanced faults and other system conditions can cause unbalanced three phase
+               currents in the generator. The negative sequence components of these currents
+               cause double frequency currents in the rotor that can lead to overheating and
+               damage.
+
+               The negative sequence overcurrent function relay, shown in Fig. 8, is provided to
+               protect the unit before the specified limit for the machine is reached.
+                                            Chapter 9 • AC Systems, Switchgear, Safety         355
+
+
+
+                                                                                    FIGURE 8
+                                                                                    Negative Sequence
+                                                                                    Relay
+
+
+
+
+Over Voltage
+
+Generator over voltage may occur during a load rejection or excitation control
+failure. In the case of hydroelectric or gas turbine driven generators, upon load
+rejection, the generator may speed up and the voltage can reach high levels
+without necessarily exceeding the generator’s V/Hz limit.
+
+The voltage regulating equipment often provides this protection. If it is not, it
+should be provided by an AC overvoltage relay. This relay should have a time
+delay unit with pickup at about 110% of the rated voltage. It should also have an
+instantaneous unit with pickup at about 130% to 150% of the rated voltage. It is
+not generally required with steam turbine driven generators.
+
+Under Voltage
+
+An under voltage condition is a decrease in the rms AC voltage, to less than 90%
+at the power frequency for a duration, longer than 1 minute. The term
+"brownout" is often used to describe sustained periods of under voltage initiated
+by the utility to reduce power demand. Under voltages result from events which
+are the reverse of those causing over voltages.
+
+A large load, switching on, or a capacitor bank, switching off, can cause under
+voltage until the voltage regulation equipment can bring the voltage back to
+within tolerances. Overloaded circuits can also cause under voltages.
+356   A2 •Third Class • SI Units
+
+
+
+               Reversal of Power
+
+               For generators operating with another generator, it is imperative that the power
+               direction be supervised. If the prime mover fails, the alternator operates as a
+               motor and drives the prime mover. A relay detects the reversal of power
+               direction and switches off the alternator. Power losses and damage to the prime
+               mover are avoided.
+
+               Dead Generator Energization Protection
+
+               If a dead generator is accidentally energized, while on turning gear, it will start
+               and behave as an induction motor. During the time when the generator is
+               accelerating, very high currents are induced in the rotor and it may be damaged
+               very quickly.
+
+               Protection is usually provided by three, directional inverse time overcurrent
+               relays, one in each phase connected to operate for reverse power flow into the
+               generator.
+
+               Over Frequency
+
+               Faults in the system can result in a system breakup into islands, which leaves an
+               imbalance between available generation and the load. This results in an excess of
+               power for the connected loads. Excess power results in an over frequency
+               condition with a possible overvoltage from reduced load demands.
+
+               Full or partial load rejection can lead to overspeed of the generator, therefore,
+               over frequency operation. In general, over frequency operation does not pose
+               any serious overheating problem unless the rated power and about 105% voltage
+               are exceeded. Control action can be taken to reduce the generator speed and
+               frequency to normal, without tripping the generator.
+
+               Under Frequency
+
+               When insufficient power is being generated for the connected load, under
+               frequency results with a heavy load demand. The drop in voltage causes the
+               voltage regulator to increase the excitation, which results in overheating in both
+               the stator and rotor. At the same time, more power is being demanded with the
+               generator less able to supply it at the reduced frequency.
+
+               Prolonged operation of a generator, at reduced frequencies, can cause particular
+               problems for gas or steam turbine generators, which are susceptible to damage
+               from operations outside of their normal frequency band. The turbine is more
+               restrictive than the generator, at reduced frequencies, because of possible
+               mechanical resonance in many stages of the turbine. If the generator speed is
+               close to the natural frequency of any of the blades, there will be an increase in
+               vibration, which can lead to cracking of the blade structure.
+                                               Chapter 9 • AC Systems, Switchgear, Safety   357
+
+
+While load shedding is the primary protection against generator overloading,
+under frequency relays should be provided to provide additional protection.
+
+Stator Ground Fault
+
+Although a single field-ground fault will not affect the operation of a generator
+or produce any immediate damaging effects, the first ground fault establishes a
+ground reference, thereby making a second ground fault more likely. This will
+increase the stress to ground at other points in the field. A second ground fault
+will cause extensive damage by:
+
+        •   Shorting out parts of the field winding
+        •   Causing high unit vibrations
+        •   Causing rotor heating from unbalanced currents
+        •   Arc damage at the points of the fault
+
+A field ground relay is installed, which must reliably detect the first ground fault.
+This will allow action can be taken, either through the tripping of the unit or an
+operator alarm. This is to avoid continued field winding insulation deterioration
+that would cause a second ground fault and major damage.
+
+Ground Fault Protection
+
+One of the main causes of ground fault is insulation failure. The zero sequence
+impedance of a generator is usually lower than the positive or negative sequence
+impedance, therefore, for a solidly grounded generator, the single phase to
+ground fault current is greater than the three-phase fault current. Generators are
+usually grounded through an impedance, to limit the ground fault current.
+
+The fault current available for sensing a phase to ground fault, on an impedance
+grounded generator, can be very small compared to phase-to-phase faults.
+Depending on the location of the fault and the method of grounding the
+generator, separate ground fault protection is usually provided.
+
+Stator Overheating Protection
+
+This problem is caused by overloading or by failure of the cooling system.
+Overheating because of short-circuited laminations is very localized and it is just
+a matter of chance whether it can be detected before serious damage is done.
+
+The practice is to embed resistance temperature-detector coils (RTDs), or
+thermocouples in the slots with the stator windings of generators larger than 500
+to 1000 kVA. Fig. 9 shows the bridge circuits employed with RTDs. Enough of
+these detectors are located at different places in the windings so that an
+indication can be obtained of the temperature conditions throughout the stator.
+      358      A2 •Third Class • SI Units
+
+
+
+                        Several of the detectors that give the highest temperature indication are selected
+                        for use with a temperature indicator or recorder, usually having alarm contacts.
+                        The detector giving the highest indication may be arranged to operate a
+                        temperature relay to sound a alarm.
+
+FIGURE 9
+RTD Bridge Circuits
+
+
+
+
+                        Overspeed
+
+                        Overspeed protection is recommended for all prime mover driven generators.
+                        The overspeed element should be responsive to machine speed by mechanical,
+                        or equivalent electrical connection. If it is electrical, the overspeed element
+                        should not be adversely affected by generator voltage.
+
+                        The overspeed element may be furnished as part of the prime mover, or its
+                        speed governor, or of the generator. It should operate the speed governor, or
+                        whatever other shutdown means is provided to shutdown the prime mover. It
+                        should also trip the generator circuit breaker. This is to prevent over frequency
+                        operation of the generator itself from the AC system.
+
+                        The overspeed element should be adjusted to operate about 3% to 5% above the
+                        full load rejection speed.
+
+                        Phase Fault Protection
+
+                        Phase faults, in a generator stator winding, can cause thermal damage to
+                        insulation, windings, and the core, and mechanical shock to shafts and couplings.
+                        Trapped flux within the machine can cause fault current to flow for many
+                        seconds after the generator is tripped and the field is disconnected.
+                                               Chapter 9 • AC Systems, Switchgear, Safety   359
+
+
+Primary protection, for generator phase-phase faults, is best provided by a
+differential relay. Differential relays will detect phase-phase faults, three phase
+faults, and double phase-to-ground faults. With low-impedance grounding of the
+generator, some single phase to ground faults can also be detected.
+
+Automatic Bus Switchover
+
+A type of an automatic bus switchover unit, shown in Fig. 10, operates in the
+following manner.
+
+Normal Utility Power Mode
+
+Under normal circumstances, when utility power is available, the utility power
+runs through the transfer switch control contactors, the power is connected to
+the distribution panel and then to the electrical loads. A battery charger installed,
+in the transfer switch control, is powered by the utility to keep the starting
+battery, in the generator set, charged.
+
+Power Outage Occurs
+
+When the utility power voltage fails to less than 85% of its normal value, or it
+fails entirely, the standby power system will automatically go through a start
+sequence. The transfer switch control circuitry constantly monitors the power
+quality from both the utility source and the generator set. When the transfer
+switch control circuitry senses the unacceptable utility power, the control waits
+for 3 seconds and then sends a signal to start the generator set engine. If the
+utility power returns before the 3 seconds has passed, the generator set will not
+be signaled to start.
+
+When the start signal is received and providing the manual/auto switch is set to
+auto, the engine starts, reaches the proper operating speed and AC power is
+available, at the generator set. The transfer switch control circuitry senses this,
+waits for the 3 seconds and will then transfer the generator set power to the
+transfer switch contactors. The sequence of operation usually occurs in less than
+10 seconds from the time the power outage occurred to the time when generator
+set power is connected.
+
+The transfer switch includes a manually operated handle. If the transfer circuitry
+does not cause the automatic transfer to generated power, the manual/auto
+switch can be moved to the manual position and the handle then used to transfer
+from utility power to emergency power, or visa-versa.
+      360      A2 •Third Class • SI Units
+
+
+
+                        Utility Power Returns
+
+                        When the utility power comes back on, the transfer switch control circuitry
+                        senses this and will watch for acceptable voltage levels, for a period of 5 minutes.
+                        After this 5-minute period and the voltage levels have been stable, the control
+                        will signal the transfer switch contactors to re-transfer the load back to utility
+                        power source and then disconnect the generator set source. At this point, the
+                        generator set is “off-line” and will be operated automatically another 5 minutes,
+                        to allow it to properly cool down. After this cool down cycle, the generator set
+                        will be automatically shutdown and reset to standby mode.
+
+FIGURE 10
+Automatic Transfer
+Switch
+
+
+
+
+                        Grounding System
+
+                        A ground is defined as a reference point of zero voltage potential, which is
+                        usually an actual connection to the ground of the earth. The need for grounding
+                        is very important in that an open ground condition could present severe safety
+                        problems to anyone operating the power generation equipment. Grounding
+                        assures that any person who touches any of the metal parts will not receive a
+                        high voltage electrical shock. The conductor, which is used for this purpose, is
+                        either a bare wire or a green insulated wire.
+
+                        Lightning Arrestors
+
+                        Lightning arrestors are used to cause the conduction to ground of excessively
+                        high voltages that are caused by lightning strikes or other system problems.
+                        Power lines and associated equipment could become inoperable when struck by
+                        lightning. They are designed to operate rapidly and repeatedly, if necessary.
+                        Lightning arrestors are connected to transformers or the insides of switchgear.
+                                            Chapter 9 • AC Systems, Switchgear, Safety         361
+
+
+The lightning arrestor, shown in Fig. 11, is used to provide a path to ground for
+lightning strikes, or hits.
+                                                                                    FIGURE 11
+                                                                                    Lightning Arrestor
+                                                                                    (Courtesy Prentice Hall)
+362   A2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 4
+               Explain the components and operation of a typical Uninterruptible
+               Power Supply (UPS) system.
+
+
+
+
+               UNINTERRUPTIBLE POWER SUPPLY (UPS) SYSTEM
+
+
+               An uninterruptible power supply is required for plant systems that cannot
+               tolerate a momentary loss of voltage and/or frequency. The purpose of this type
+               of system, shown in Fig. 12, is to provide a bumpless supply of electrical energy
+               to critical plant control and shutdown circuitry. The term “bumpless” means
+               that when the normal supply of utility power is interrupted, power is always
+               maintained to the users by backup sources, such as batteries and generators.
+               These would include plant computers, control systems, plant lighting and
+               compressor trip solenoid valves.
+
+
+               UPS SYSTEM COMPONENTS
+
+
+               Rectifier
+
+               This unit converts 600V, 3 phase AC power to 220V DC, which provides power
+               to charge the batteries and also supply the inverter.
+
+               Battery Bank
+
+               These are used to store electrical energy and supply the inverter in the event of a
+               loss of AC power.
+
+               Inverter
+
+               It converts the 220V DC power from the inverter to 120V, single phase AC, for
+               critical plant AC power users to maintain a supply of stable voltage and
+               frequency output power.
+                                               Chapter 9 • AC Systems, Switchgear, Safety   363
+
+
+
+Static Switch
+
+120V, single-phase AC power from the inverter, is fed through the static switch
+to the 120V critical users. If the inverter should fail, for whatever reason, the
+control system will automatically open the switch located upstream of the
+rectifier and close the switch on the alternate 600V feed. This 600V power will
+then be reduced to 120V, single-phase AC, through the use of a step-down
+transformer. The static switch will also switch over to this alternate supply
+source. This all occurs within one two hundred and fortieth of a second (1/4
+cycle).
+
+
+ UPS SYSTEM OPERATION
+
+
+Utility power, at 600 volts AC, is supplied to the rectifier/charger section from
+the MCC (Motor Control Centre). The rectifier/charger converts the 600 volts
+AC to 125 volts DC. This 125 volts DC is used to supply power to critical
+control circuitry and also to maintain the battery banks, in a fully charged
+condition. This 125 volts DC power output from the rectifier/charger also goes
+to the inverter where it is converted back to alternating current. This 120-volt
+AC single-phase power passes through the bypass switch to supply the various
+AC power users.
+
+If there is a loss of utility power, the DC and AC users will then be supplied,
+with power, from the battery banks. This will be until the automatic transfer
+switch starts the emergency generator and the generator will then supply the
+power to the UPS system.
+
+If the inverter should fail, the bypass power will automatically be selected to
+supply the AC UPS users. The bypass switch is a “make-before-break” type of
+switch to provide a bumpless transfer of power. An alarm will annunciate to
+alert the operator of a “UPS Trouble”. If there is a loss of utility power while the
+inverter is on bypass, circuitry, in the automatic transfer switch, will not allow it
+to transfer back to normal or utility power, when it becomes available.
+
+This interlock ensures a bumpless transfer of power to the AC UPS users by
+employing a time delayed restoration of normal power 60 seconds after the
+inverter has been placed back in service. Whenever the inverter is on bypass and
+there is a temporary loss of normal or utility power to the UPS system from the
+MCC, then the 120-volt AC circuits will be lost until power has been restored to
+the MCC, either from the utility or the generator starts.
+     364     A2 •Third Class • SI Units
+
+
+
+FIGURE 12
+UPS System
+
+
+
+
+                      UPS System Battery Design
+
+                      The duration of time for which the batteries can perform their function will
+                      depend on their ampere-hour rating and the current drawn by the various DC
+                      circuits and the inverter. If the power draw is normal and providing that the
+                      batteries are in good condition and fully charged, they should provide adequate
+                      power for approximately 4 hours.
+
+                      The batteries, for this application, use the same design as all lead-acid batteries.
+                      The sulphuric acid electrolyte has been immobilized in a micro-porous absorbent
+                      medium leaving no free liquid acid in the battery cases. The individual cases are
+                      sealed with rupture protection provided by a relief valve, which opens at 41.3
+                      kPa and resets between 15-20 kPa. Under normal operation conditions, the
+                      batteries should not leak or vent hydrogen and acid mist, during recharging.
+                                              Chapter 9 • AC Systems, Switchgear, Safety   365
+
+
+
+UPS BATTERIES MAINTENANCE
+
+
+Testing
+
+Testing the batteries should be done anywhere from one to four times each year.
+Recording of the voltages, at the time of each inspection, should be performed.
+The completion of a load test should be done four times per year.
+
+Visual Inspection
+
+A visual inspection should be completed, during each scheduled maintenance.
+This visual inspection should include the possibility of any sign of cracks, leaks,
+swelling and corrosion of the battery cases, taking place. Another important part
+of the visual inspection is to make sure that there is sufficient space between
+each battery. This air gap will allow heat to escape.
+
+Torquing the Connections
+
+All connections must be torqued, each year, to maintain a tight connection. It is
+important to follow the manufacturer’s specified torque values. If the
+connection is too loose, it could overheat during a discharge and cause problems.
+If it is too tight, the post or terminal could be distorted.
+
+Cleaning
+
+The exterior of the batteries should be cleaned with a damp cloth. You may
+need to use a damp cloth with a mixture of a neutralizer to remove any acid film.
+Corrosion should be brushed away with either a stainless steel brush or a brass
+brush.
+
+Record Keeping
+
+The installation date of each battery should be recorded. A clear and accurate
+log of all the findings from each maintenance period should be maintained.
+366   A2 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 5
+                Explain safety procedures and precautions that must be exercised
+                when working around and operating electrical system components.
+
+
+
+
+               SAFETY PROCEDURES
+
+
+               Safe working habits are largely a matter of common sense. Power plant
+               operators should be aware of the possible danger to themselves, and others,
+               when operating electrical equipment. Quite often, an operator must report any
+               electrical malfunction and take equipment out of service for maintenance by
+               qualified personnel. When a power plant engineer is involved in plant design,
+               safety of equipment and personnel is of vital importance. Attention should be
+               placed on the following:
+
+               Electrical Installations
+
+               All motors, generators and equipment should be installed in such a way that no
+               live parts are exposed. Sufficient space must be allowed around equipment for
+               inspection and repair to be carried out safely. Guards must adequately cover all
+               rotating parts. Identify all feeders and circuits as to their purpose so that correct
+               circuit breakers and switch gear can be observed easily at a breaker panel.
+
+               Personal Clothing And Habits
+
+               Comfortable but close fitting clothing should be worn. Wearing of insulated
+               safety shoes is recommended when working on electrical equipment. Avoid
+               wearing any loose articles such as rings, and chains that may come in contact
+               with live equipment.
+
+               Working On Live Equipment
+
+               Consider all circuits to be alive unless one is certain that they are dead and
+               cannot, by some human error, be made live. Place tags that show equipment is
+               out of service for maintenance when opening an electrical circuit. The tag
+               should bear the name of the person who put it there and should only be
+               removed by this person and the switch reclosed by that person. An operator
+               should isolate all equipment, such as pumps, before maintenance is started. All
+               switches must be locked open, at the source of the power.
+                                               Chapter 9 • AC Systems, Switchgear, Safety   367
+
+
+Test the equipment, after isolation, by attempting to start it at the start/stops
+station. The circuit may be open but charged capacitors can injure a person.
+Always open switches completely before removing fuses. If it is necessary to
+change a fuse in a live circuit, use approved fuse pullers that can withstand the
+line voltage. When removing fuses of live circuits, break contact with the line
+side first. Make contact with the line side first when inserting a new fuse.
+Switches should be opened in a firm, positive manner to prevent arcing. All
+portable electrical tools should be properly grounded.
+
+Fire Hazards
+
+Due to the conductive nature of water, it should never be used on an electrically
+generated fire. Likewise, if electrical equipment is in the area of a fire, and water
+is the appropriate fighting medium, isolate the equipment, before attempting an
+approach.
+

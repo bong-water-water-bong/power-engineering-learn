@@ -1,0 +1,493 @@
+                                                                        4th Class • Part B2
+
+                                                      CHAPTER 133
+
+
+                             Air Conditioning Systems II
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the design and operation of combined air conditioning systems and explain the
+    factors to consider when selecting an air conditioning system.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the general layout and operation of combined air conditioning systems.
+
+    2. Discuss the alternative arrangements of equipment for air conditioning systems.
+
+    3. Discuss the selection criteria for air conditioning systems.
+
+
+
+
+                                                                                              473
+                                                            Unit 28 • Chapter 133 • Air Conditioning Systems II
+474
+
+
+      INTRODUCTION
+      This chapter is a continuation of topics presented in the chapter Air Conditioning Systems I.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 28 • Chapter 133 • Air Conditioning Systems II                                                                 475
+
+
+
+  O BJECTIVE 1
+    Describe the general layout and operation of combined air conditioning systems.
+
+
+
+
+COMBINED SYSTEMS
+These systems maintain space conditions by combining a central air system with supplementary equipment
+in each zone. The air system includes an air-handling unit located in a mechanical room and distribution
+ductwork throughout the building. It provides cooling, ventilation, humidity control and air circulation. Sup-
+plementary units located in each zone provide heating and/or additional cooling as required to handle zone
+load conditions.
+These systems are utilized in a wide variety of buildings in which multiple zoning and fine control of individual
+room temperatures is required. They usually require less building space for mechanical rooms and ductwork
+than an equivalent central system, as the air system is smaller due to the additional capacity of the supple-
+mentary units in each zone. They generally improve energy eﬃcient in operation by allowing more flexibility
+for energy saving measures. For example, the air system can be shut down during unoccupied periods, and
+building space conditions can be maintained by operation of the heating units only in each zone.
+
+Constant Air Volume System with Perimeter Heating
+This system combines a central air system and perimeter heating elements, such as wall fin radiators located
+along exterior walls in each zone, as shown in Figure 1. The air handling unit is located in a central mechanical
+room and includes an air mixing section, filters, cooling coils and humidifier. The unit operates at a constant
+volume and supplies air at approximately 12.5°C (54.5°F) through low velocity ductwork to all areas of the
+building. Perimeter heating is installed below windows to oﬀset heat loss and prevent cold down drafts. This
+system usually consists of hot water wall fin radiation, since the water temperature can be reset in accor-
+dance with outdoor air temperature, but steam or electric heat may also be used. The hot water is supplied
+by a boiler located in a central mechanical room and piped throughout the building in a system designed to
+support the required temperature control zones.
+Room thermostats modulate control valves to maintain space conditions. Note overcooling of rooms can
+develop with the 12.5°C (54.5°F) air supply if cooling loads are less than maximum in the zones. This problem
+is remedied by providing reheat coils in ducts to interior zones and increasing the heating capacity of the wall
+fin radiators in exterior zones accordingly.
+This system is used for multizone buildings, such as schools, because it provides eﬀective control of room
+conditions, is relatively easy to operate and maintain and the shutdown of the air system during lengthy
+unoccupied periods reduces energy consumption. However, it is not well suited for larger buildings due to
+the space requirements for the low velocity ductwork. Also, the cooling and reheating of supply air is not
+energy eﬃcient when rooms are at less than maximum cooling load.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                            Unit 28 • Chapter 133 • Air Conditioning Systems II
+476
+
+
+      Figure 1           Constant Volume System with Perimeter Heating
+
+
+
+
+      Fan-Coil Units with Makeup Air System
+      This system is used extensively in motels and hotels due to its minimal space requirement, relatively low
+      initial cost and high degree of individual zone control. Fan-coil units are installed in each room and provide
+      the heating, cooling and air circulation requirements. These units include a disposable filter, fan and heat-
+      ing/cooling coil. They are located on the exterior wall or in the false ceiling space above the entrance to the
+      room. In addition, a 100% outside air system is installed to provide ventilation and humidity control. The air
+      handling unit is located in a central mechanical room and includes filters, heating coil, cooling coil, humidi-
+      fier and supply fan. The conditioned air is distributed in low velocity ductwork and usually supplied to each
+      room through a wall grille.
+      Temperature control in each room is provided by a wall thermostat, which cycles the fan-coil unit on as
+      required. A manual fan switch may also be included to allow continuous fan operation. The makeup air sys-
+      tem provides supplementary heating and cooling and the supply air temperature is normally on an outdoor
+      air reset schedule during the heating season. Note condensate drain piping from the cooling coil is required
+      in each fan-coil unit.
+      Boilers and chillers located in the central mechanical room provide hot water heating and chilled water sup-
+      ply to the coils in each room. Piping may be connected to the coils in a two-, three- or four-pipe system, as
+      shown in Figure 2, depending upon the degree of control required and initial cost limitations.
+      The two-pipe arrangement (a) is the least costly and made up of a supply and return connection to a single
+      coil in each unit. Piping is connected to the boiler for winter operation and to the chiller for summer cool-
+      ing, but cannot provide both functions at once, so it must be “changed-over” in accordance with seasonal
+      requirements. This system provides adequate control during the peak heating and cooling seasons, but per-
+      forms poorly during intermediate seasons when room loads may change from heating to cooling during the
+      course of a day.
+      A three-pipe system (b) includes separate hot water and chilled water supply pipes and a common return
+      pipe. Therefore, the boiler and chiller may operate simultaneously and the room thermostat maintains con-
+      ditions in the room by adjusting a three-way valve to provide the required blend of hot and chilled water to
+      the fan-coil unit. This system provides superior control of room conditions, but has higher initial cost. Also,
+      it is not energy eﬃcient during intermediate seasons because the common return water pipe results in false
+      loading of the boiler and chiller, thus increasing operating requirements.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 28 • Chapter 133 • Air Conditioning Systems II                                                             477
+
+
+Figure 2                   Fan-Coil System Piping Arrangements
+
+
+
+
+                                                                    (a) Two-Pipe Arrangement
+
+
+
+
+                                                                   (b) Three-Pipe Arrangement
+
+
+
+
+                                                                  (c) Four-Pipe Arrangement
+
+
+The four-pipe system (c) provides the best control of room conditions on a year round basis. In this arrange-
+ment, two separate supply and return piping systems are connected to separate coils in each unit. Each coil
+is provided with separate hot water and chilled water control valves, which are sequentially controlled by
+the room thermostat. This arrangement has the highest initial cost, but provides maximum comfort and
+improved energy eﬃciency.
+The fan-coil unit with makeup air system is well suited for use in motels and hotels and provides acceptable
+conditions, especially with the four-pipe arrangement. The individual fan-coil unit in each room provides
+rapid response to a change in thermostat setting, thus set points may be lowered to reduce energy consump-
+tion when the room is unoccupied. However, a common complaint is the noise generated by the fan. This
+aspect should be carefully considered when selecting units.
+
+
+
+
+                                          Fourth Class • Part B2
+                                                             Unit 28 • Chapter 133 • Air Conditioning Systems II
+478
+
+
+      Hydronic Heat Pump System
+      This recently developed system combines packaged hydronic heat pump units with a central makeup air
+      system, as shown in Figure 3. Heat pump units range in capacity from approximately 0.9 to 4.5 tonnes
+      (1 to 5 tons) or more and include a low eﬃciency filter, fan, direct expansion coil and refrigeration system with
+      reversing valve. The refrigeration system is water-cooled and its condenser is connected to a water piping
+      system which runs throughout the building. Units are installed in the false ceiling space in the occupied
+      areas of the building, with one unit typically provided for each zone. A room thermostat cycles the heating or
+      cooling as required to satisfy space conditions. Conditioned air from the heat pump is delivered to the zone
+      through low velocity ductwork.
+      The units discharge heat to the water piping system during the cooling mode and remove heat during the
+      heating mode. Water temperature in the hydronic circuit is maintained within the 15°C to 32°C (59°F to 90°F)
+      range, optimum for heat pump operation. As this range is above the dew point temperature of room air,
+      the piping need not be insulated, reducing initial cost. The system is thermally self-balancing during certain
+      seasons when heat rejected to the water circuit by interior zone units operating in the cooling mode is re-
+      moved from the circuit by exterior zone units operating in the heating mode. A hot water boiler and a “closed
+      circuit” type heat rejector are incorporated in the water circuit to provide supplementary heating during
+      winter and to dissipate excessive heat to outdoors during summer. The heat pump units provide the primary
+      heating, cooling and air circulation for the zone. Note dehumidification is also provided during cooling coil
+      operation; thus condensate drain piping is required from each unit.
+
+      Figure 3          Hydronic Heat Pump System
+
+
+
+
+      A 100% outside air system is included in a mechanical room to provide ventilation and humidity control. The
+      unit includes filters, heating and cooling coils, humidifier and fan. The supply air is cooled to 12.5°C (54.5°F)
+      during summers and is heated in accordance with an outdoor air reset schedule during winters. The con-
+      ditioned air is ducted throughout the building and normally released into the false ceiling space near the
+      intakes of the heat pump units for circulation into the room.
+      This system provides multizone control capability and reduced mechanical space requirements since part of
+      the equipment is located in the zone; it is used in hotels, retail areas, shopping malls and oﬃce buildings.
+      While it is relatively low in energy consumption, a large portion of its energy input is electrical, which may be
+      very costly in certain areas. The heat pump units provide individual zone control, but the stop-start compres-
+      sor operation may result in rapid swings in room temperature and compressor noise may be objectionable.
+      From a maintenance aspect, adequate space must be provided for access to the units. A location above cor-
+      ridors is preferred to minimize disruption to occupied areas during servicing.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 28 • Chapter 133 • Air Conditioning Systems II                                                                  479
+
+
+Induction System
+An induction air conditioning system is one in which a supply of conditioned air from a central makeup unit is
+distributed through ducts to the various rooms. This air, which travels at high velocity, passes through room
+units which contain additional heating and cooling coils. The high velocity “primary” air induces a flow of
+“secondary” room air through the coils; the mixture is discharged at the correct temperature back into the
+room. The unit operates on 100% outside air and provides ventilation and humidity control, as well as sup-
+plementary heating and cooling. The ratio of secondary to primary air flow is typically 4 to 1.
+Referring to Figure 4, outdoor air is drawn into the central makeup unit. It passes through a filter and then
+through a preheat coil which prevents freezing air from reaching the dehumidifier section. The dehumidifier
+section consists of a set of spray nozzles and a cooling coil, which removes moisture from the air by control-
+ling the dew point temperature. The sprays may also be used to provide moisture to the air if humidification
+is desired. Then the air passes through eliminator baﬄes, which remove any entrained water droplets from
+the air stream. The final temperature of the air is now adjusted as it passes through the reheat coil.
+The air is now blown by the fan at high velocity through a sound absorber to the various room units. The
+sound absorber uses baﬄes and sound absorbing material to reduce fan noise. The high velocity air induces
+room air to recirculate through the room units where, depending upon the season, it is either heated or
+cooled by the unit coil, which may be supplied with either hot or chilled water.
+Figure 4             Induction System Schematic
+
+
+
+
+Temperature control in each zone is achieved by a room thermostat, which modulates a control valve to vary
+the flow of chilled water or hot water to the induction unit coil. The induction units are selected so the chilled
+water to the coil satisfies the summer cooling load and hot water to the coil handles the winter heating
+load.
+The main diﬃculty in operating this system with a two-pipe installation is maintaining satisfactory room
+conditions during the intermediate seasons, particularly in rooms with large solar loads on the east, south
+and west building exposures. To provide operating flexibility, the ducting and reheat coils for the primary
+air and the piping circuits to the induction units are usually designed to provide separate control zones for
+each of the four faces of the building. This arrangement permits a separate primary air reheat schedule to be
+used for each zone to better compensate for varying solar loads and allows each of the four secondary water
+zones to be independently switched over from chilled water to hot water supply for the induction units. The
+outdoor temperature at which this change occurs is called the “changeover temperature” and may be diﬀer-
+ent for each face of the building.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                            Unit 28 • Chapter 133 • Air Conditioning Systems II
+480
+
+
+      Figure 5          Cross-Section of High Pressure Induction System
+
+
+
+
+      As with fan-coil systems, controllability can be improved by using three- or four-pipe connections for the
+      induction units. The four-pipe connection provides the best control, since the room thermostat can obtain
+      heating or cooling from the induction unit coil at any time as required. However, both the initial and operat-
+      ing costs are higher than for a two-pipe system.
+      Because building space requirements for ductwork are minimized, this system is well suited for use in very
+      large buildings with multiple zones, such as hospitals. It provides good overall control of room conditions,
+      particularly when building operators determine optimum changeover temperatures for two-pipe systems
+      after a few years of occupancy. Note the induction system is used for exterior zones only and a separate air
+      system is required for cooling and ventilation of interior zones. A recirculating constant volume or variable
+      volume system is normally provided for these areas.
+
+      Variable Air Volume with Perimeter Heating
+      This system is similar to the constant volume system with perimeter heating, but diﬀers in the manner in
+      which room temperatures are controlled in the cooling mode. In the constant volume system, air is supplied
+      at constant temperature and is reheated by perimeter radiation or reheats coils to maintain space condi-
+      tions. In the variable air volume system, air is supplied at a temperature of approximately 12.5°C (54.5°F) and
+      space conditions are maintained by modulating the volume of air supplied to each room.
+      The system combines a central air system with perimeter heating in exterior zones. The air handling unit is
+      located in a mechanical room and includes an air mixing section, filters, cooling coils, humidifiers and a fan.
+      A preheat coil may be provided if required in cold climates to increase supply air temperature during morn-
+      ing start up. The conditioned air is distributed throughout the building in low or medium velocity ductwork;
+      branch ducts are arranged to create the desired zoning in the space.
+      As shown in Figure 6, a variable air volume (VAV) box is located in each branch duct, and modulates the air
+      flow to the zone. Each box includes a damper and operator to control air quantity, acoustic attenuation, and
+      a pressure regulator to compensate for the varying inlet air pressure in the main duct.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 28 • Chapter 133 • Air Conditioning Systems II                                                               481
+
+
+Figure 6          Variable Air Volume with Perimeter Heating System
+
+
+
+
+The control of this system is more complex than for other systems, as the total air volume handled by the
+supply and return air fans is continuously changing in accordance with the air quantities being supplied to
+each zone. The variable air volume boxes are controlled by room thermostats. In interior zones, the boxes
+are selected to modulate between 0 and 100% of maximum capacity and the thermostat adjusts its output
+to maintain space conditions. In exterior zones, a split range thermostat modulates the box to reduce air
+flow to the room as cooling load reduces. When air flow reaches a minimum stop position of approximately
+20% in the box, the thermostat begins to modulate the output of the perimeter radiation to maintain space
+conditions. Therefore, the heating elements must be sized to handle the maximum room heat loss plus the
+reheating of the 20% minimum air flow.
+The central fans are provided with variable inlet vanes or other volume control devices to automatically
+adjust their output in accordance with total system requirements. The output of the supply fan is normally
+controlled to maintain a set discharge static pressure in the main supply duct downstream of the fan. The
+return fan is controlled to maintain the desired building pressurization, or is “slaved” to the supply fan vol-
+ume control.
+The unique feature of this system is the variable volume operation, permitting the diversity of cooling loads
+in the building to be considered during selection of equipment. For example, branch ductwork and diﬀusers
+for a west exterior zone must be sized for maximum cooling load requirements, but the variable air volume
+boxes will operate on reduced air flow until the maximum solar load develops in late afternoon. Therefore,
+the building cooling system need not be designed to simultaneously satisfy the maximum loads on every
+building exposure, which results in a typical 20% to 30% reduction in maximum air quantity and reduced size
+of air handling units, main ductwork and chillers.
+This system has gained popularity due to its energy eﬃcient operation and is now used for all types of build-
+ings with diversity of cooling loads and multiple zones. It is energy eﬃcient, as only the amount of heating
+and/or cooling actually required is provided and the air system may be shut down during unoccupied peri-
+ods. However, the controls are more complicated and diﬃcult to maintain. Room air supply diﬀusers must
+be carefully selected to handle maximum air flows without excessive noise and minimum air flows without
+dumping cool air on occupants. The air circulation rate will change in each room with varying air flows and
+may be objectionable to occupants at minimum conditions. In addition, control of building pressurization
+relative to outdoor conditions may be diﬃcult to achieve due to the varying air volume being handled by the
+supply and return air fans.
+
+
+
+
+                                          Fourth Class • Part B2
+                                                             Unit 28 • Chapter 133 • Air Conditioning Systems II
+482
+
+
+      Compartmental Variable Air Volume System
+      This variation of the previous system provides more operating flexibility in larger buildings. It uses smaller,
+      4.7 to 9.4 m3/s (10 000 to 20 000 cfm), air systems rather than large central systems. For example, for a
+      20-storey building, one 4.7 m3/s (10 000 cfm) compartmental system could be provided per floor rather than
+      two 47 m3/s (10 000 cfm) systems ducted throughout the entire building.
+      The air handling units include filters, cooling coil and supply fan. These are installed in a mechanical room
+      usually located on each floor near the building central core, as shown in Figure 7. Air is supplied through
+      low velocity ductwork and variable air volume boxes to the occupied space. Thermostatic zone control is
+      provided in accordance with the previous system and perimeter heating is installed for exterior zones. A
+      100% outside air unit located in a central building mechanical room is ducted to each compartmental unit,
+      providing a fixed 10 to 15% amount of outside air to each floor for ventilation. This makeup air unit consists
+      of filters, heating coil, cooling coil, humidifiers and supply fan. The air is supplied at approximately 12.5°C
+      (54.5°F) on a year round basis and also provides building humidification.
+      Figure 7           Compartmental Variable Air Volume System with Perimeter Heating
+
+
+
+
+      Compared to a central, variable air volume system, less building space is required for ductwork, but a me-
+      chanical room is located on each floor. The main advantage is in operating flexibility as it eliminates the prob-
+      lem of the entire building being aﬀected when a major component of a large central system breaks down.
+      Also, if occupancy of only one floor is desired on a weekend, only the compartmental system for that floor
+      needs to be operated.
+      On the other hand, compartmental systems require more maintenance due to the greater number of com-
+      ponents located throughout the building. Close attention must be given to the location and construction of
+      each mechanical room to prevent transmission of noise and vibration to adjacent occupied areas. Also, since
+      the units operate on recirculated air with a fixed minimum amount of outside air, they are not capable of
+      providing “free cooling” and the chillers and cooling towers must operate on a year round basis which may
+      result in water freezing problems in colder climates.
+      Alternatively, the compartmental units may be located on an outside wall where an air mixing section and
+      louvres can be incorporated to allow free cooling. However, the mechanical room must be larger for this ad-
+      ditional equipment, a return fan is normally required, along with supply ductwork more costly than for a unit
+      located near the core. This arrangement would eliminate the need for the central makeup air system, but a
+      source of humidification would have to be provided for each compartmental unit.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 28 • Chapter 133 • Air Conditioning Systems II                                                               483
+
+
+
+  O BJECTIVE 2
+    Discuss alternative arrangements of equipment for air conditioning systems.
+
+
+
+
+ALTERNATIVE EQUIPMENT ARRANGEMENTS
+Many alternative types of equipment and sources of heating and cooling may be used in the design of
+air systems. The final selection is based upon performance requirements. Air filters may range from low
+eﬃciency panel type units to a combination of disposable media pre-filters and higher eﬃciency cartridge
+or bag filters.
+Heating coils in air handling units may be electric, steam, hot water, or a glycol solution to prevent freezing
+in colder climates. Indirect gas-fired burners are used in unitary and central systems; direct gas-fired makeup
+air units are used for applications such as underground parking areas. Supplementary heating in zones can
+be provided by electric, steam or hot water equipment as well as by radiant heating panels.
+For provision of cooling in air handling units, direct expansion coils are commonly used in unitary equipment
+and central systems; this equipment may either be air-cooled or water-cooled. Chilled water systems are
+normally more economical to use in large central and combined systems. Humidification may be achieved by
+steam grids, evaporative media or water spray equipment. Supply and return air fans may be of the centrifu-
+gal or axial type, and are selected in accordance with the air handling requirements of each application.
+System types and components can also be selected to be compatible with supplementary equipment used
+to reduce energy consumption. For example, heating costs of makeup air units can be greatly reduced by re-
+covering heat from a continuous exhaust system with the installation of a rotary heat wheel, cross-flow heat
+exchanger or “glycol run-around coil” system. Solar heating can provide supplementary heat for hot water
+systems and can be even more eﬀective if combined with thermal storage. The operating cost of refrigeration
+equipment can also be reduced if thermal storage tanks are cooled by oﬀ-peak operation of chillers. Double
+bundle condensers in centrifugal chillers can recover heat of refrigeration for use as a source of secondary
+heat for the building. Some of these approaches are examined in the chapter Air Conditioning Heat Recovery
+Systems.
+In summary, many alternative equipment components and arrangements are available for use in the design
+of air conditioning systems. Also, many variations of the systems described in this chapter have been devel-
+oped to better satisfy local factors, such as extremely cold winters, rapid fluctuations in weather conditions
+or high electrical energy rates.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                             Unit 28 • Chapter 133 • Air Conditioning Systems II
+484
+
+
+
+        O BJECTIVE 3
+           Discuss the selection criteria for air conditioning systems.
+
+
+
+
+      SELECTION OF SYSTEMS
+      Many factors must be considered in the selection of the air conditioning system that is best suited for each
+      application. The major factors are discussed in the following sections.
+
+      Geographical Location
+      Climatic conditions influence the heating and cooling loads on a building and therefore are of prime impor-
+      tance. Greater emphasis must be placed on the selection of the heating system in colder climates and on
+      the cooling system in areas with very hot summers. In remote areas, systems should be selected to provide
+      simple, reliable operation due to the limited availability of qualified operating personnel and spare parts.
+
+      Building Layout
+      The physical size and overall layout of the building must be analyzed to determine the space available for
+      mechanical rooms and ductwork. The cost of long runs of large ductwork for central systems must be
+      evaluated against smaller ductwork in combined systems. Can supplementary equipment be located in the
+      occupied space in order to minimize central system requirements? The building exterior shell should be
+      designed to minimize heating and cooling loads; the ratio of exterior to interior conditioned space will
+      influence system selection.
+
+      Building Function
+      The function of the building will obviously aﬀect system design. Normal occupancy periods and the need to
+      operate certain areas during oﬀ-hours are important factors. The amount of zoning required and the degree
+      of control of environmental conditions in each zone must be clearly defined.
+
+      Capital Cost
+      The funds available for the air conditioning portion of the building project may be a limiting factor in system
+      selection. If the initial funding is not adequate, cost saving measures, such as substitution of lower quality
+      components, a reduction in the number of zones or deletion of acoustical treatment often result in problems
+      once the building is occupied.
+
+      Building Owner’s Considerations
+      The overall requirements of the building owner must be determined. If operating personnel from another
+      building will be transferred to the new building, it may be best to utilize an air conditioning system similar to
+      the type they know. If the proposed leasing contracts allow for use of areas during oﬀ-hours, more operat-
+      ing flexibility and zoning of systems will be required. If vertical shafts for ductwork cannot be considered as
+      part of the “leased floor area”, this space could be minimized by locating supplementary equipment along
+      exterior walls in the occupied space.
+
+      Operating Costs
+      The energy consumption and operating eﬃciency of the air conditioning system is an important factor.
+      However, energy eﬃcient systems usually have higher initial capital cost, so the payback on each proposed
+      energy-saving feature must be analyzed. In buildings leased to tenants, the prime consideration is to main-
+      tain acceptable space conditions, so energy saving measures should not result in discomfort or disruptions to
+      occupants.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 28 • Chapter 133 • Air Conditioning Systems II                                                            485
+
+
+Maintenance Requirements
+The amount and type of maintenance required should be considered. Generally, locating equipment in
+mechanical rooms or service areas is preferred so maintenance may be performed without disturbing the
+occupants. However, certain components, such as wall fin radiators, that require minimal maintenance can
+be located in the conditioned space and serviced during oﬀ hours if required.
+In summary, all of the factors discussed should be considered in the selection of an air conditioning system
+for a building. More than one type of system is often suitable for a particular application.
+
+
+
+
+                                         Fourth Class • Part B2
+

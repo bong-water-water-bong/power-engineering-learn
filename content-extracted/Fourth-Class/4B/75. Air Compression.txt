@@ -1,0 +1,663 @@
+                                                                         4th Class • Part B1
+
+                                                         CHAPTER 75
+
+
+                                                      Air Compression
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the operating principles of the different types of air compressors.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the main classifications and types of air compressors.
+
+    2. Describe air compressor auxiliary equipment, including capacity control systems.
+
+    3. Discuss preventative maintenance for reciprocating air compressors.
+
+
+
+
+                                                                                               131
+                                                                       Unit 17 • Chapter 75 • Air Compression
+132
+
+
+      I NTRODUCTION
+      Compressed air is essential for operating much of the equipment found in large industrial, commercial and
+      residential buildings.
+      Some uses of compressed air include:
+          1. Operating pneumatic control systems in which air is used as a medium to transmit signals and oper-
+             ating power-actuated devices, such as pistons in cylinders and control valves
+          2. Starting emergency equipment driven by diesel and gas fired engines
+          3. Atomizing fuel oil in boiler combustion equipment
+          4. Creating a water spray in air humidification equipment
+          5. Mixing or agitating in water treatment processes
+          6. Operating tools
+          7. Spray painting
+          8. Operating fire protection equipment
+          9. Blast cleaning or sandblasting
+
+
+      Using compressed air to drive tools and other machinery has these advantages over the use of electricity or
+      steam:
+          1. Compressed air machines cannot be damaged by overloading. When the load is too great, the com-
+             pressed air machine simply slows down or stops.
+          2. Air driven hand tools are lighter in weight
+          3. Air driven hand tools do not become hot after extensive use
+          4. Air driven hand tools do not create a shock hazard
+          5. Compressed air machinery may be used safely in explosive atmospheres
+          6. Transmission losses are less with compressed air than with steam, since the air will not condense
+          7. Air piping and hoses remain cool to the touch; therefore they do not require insulation
+
+
+      Disadvantages of compressed air tools include:
+          1. They are usually more expensive than electrically driven tools
+          2. Air transmission piping is more expensive and diﬃcult to install than electrical wiring
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 17 • Chapter 75 • Air Compression                                                                               133
+
+
+
+  O BJECTIVE 1
+    Describe the main classifications and types of air compressors.
+
+
+
+
+A IR C OMPRESSOR C LASSIFICATION
+Regardless of the complexity of an air supply system, the air compressor is the key component. Air compres-
+sors can be classified in two categories: positive displacement and dynamic compressors.
+A positive displacement compressor draws in a charge of free air, traps it, reduces its volume and then dis-
+charges it. This type of compressor may be a reciprocating or rotary type.
+Dynamic compressors accelerate the air using impellers or blades and convert the kinetic energy of the high
+velocity, low pressure air into the potential energy of low velocity, high pressure air. Examples of dynamic
+compressors are centrifugal and axial flow compressors.
+
+Positive Displacement Compressors
+Reciprocating Compressors
+A reciprocating compressor is one in which the air is compressed by a piston moving back and forth within a
+cylinder. The cylinder must be equipped with intake and discharge valves to control the flow of air entering
+and leaving. This type of compressor is used in a wide variety of applications including: power plant service,
+commercial and industrial buildings and mining installations. It is suitable for all ranges of pressures.
+
+Single or Double-Acting Compressors
+Compressors can be single or double-acting, depending on the cylinder design. In a single-acting type, com-
+pression and discharge take place at one end of the cylinder only. Therefore, there is one compression stroke
+for every crankshaft or flywheel revolution.
+In a double-acting type, as illustrated in Figure 1, compression and discharge take place at both ends of the
+cylinder. Therefore, there are two compression strokes per revolution of the crankshaft.
+
+Figure 1          Double-Acting Compressor Cylinder
+
+
+
+
+Referring to Figure 1, when the piston moves to the left, a partial vacuum is formed in the right end of the
+cylinder; as a result, air is drawn in through the right hand suction valve. At the same time, air is being com-
+pressed by the piston and forced out through the left hand discharge valve. When the piston reverses and
+moves to the right, it will compress the air to the right of it and force the air through the right hand discharge
+valve. At the same time, air will be drawn into the cylinder through the left hand suction valve.
+
+
+
+                                            Fourth Class • Part B1
+                                                                           Unit 17 • Chapter 75 • Air Compression
+134
+
+
+      Single-Stage Versus Two-Stage Compressors
+      Air-cooled compressors for general industrial use are usually either single or two-stage. The maximum oper-
+      ating pressure required is the determining factor as to which type is used.
+      A single-stage compressor may have one or more cylinders as shown in Figure 2. If more than one cylinder is
+      used, each cylinder will be the same size as the others. The function of each cylinder is to compress air from
+      the surrounding atmosphere to the desired final pressure.
+      Since higher pressure air occupies less space when it exits the low pressure cylinder than when it entered,
+      the high pressure cylinders are always smaller in diameter.
+
+      Figure 2          Single-Stage Compressor Variations
+
+
+
+
+      A two-stage compressor consists of two or more cylinders, with the first stage being larger in diameter than
+      the second. Figure 3 shows two variations in two-stage compressor design.
+      Figure 3(a) shows a two-stage, two cylinder air compressor. Atmospheric air is drawn through a filter into
+      the first stage to be compressed to its initial pressure. It is then discharged into the inlet of the second stage
+      where it is compressed to its final pressure and discharged into a storage tank. A finned intercooler is in-
+      stalled between the two stages to reduce the air temperature.
+      When a larger volume of compressed air at a moderate pressure is required, two low pressure cylinders
+      (both first stage) may discharge into a single high pressure or second stage as indicated in Figure 3(b).
+      Since higher pressure air occupies less space when it exits, the low pressure cylinder than when it entered,
+      the high pressure cylinders are always smaller in diameter.
+
+      Figure 3          Two-Stage Sir Compressor Variations
+
+
+
+
+      Rotary Compressors
+      A rotary compressor is also classed as a positive displacement type. Several designs can be used, the most
+      common being the sliding vane, rotary lobe and rotary screw.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 17 • Chapter 75 • Air Compression                                                                              135
+
+
+Sliding Vane Compressors
+A sliding vane compressor, as shown in Figure 4, consists of a cylindrical rotor having sliding vanes fit into
+radial slots. The rotor is contained within a water jacketed cylinder or casing and is supported by bearings so
+that it is eccentric to the casing. As the rotor turns, the sliding vanes move out against the casing wall due to
+centrifugal force. Pockets of air are trapped between the vanes and the wall. Due to the eccentricity, these
+pockets decrease in volume as the vanes move around the casing from the intake to the discharge, compress-
+ing the trapped air.
+Figure 4          Sliding Vane Compressor, Sectional View
+
+
+
+
+In a two-stage sliding vane compressor, air is first compressed in a low pressure compressor and then flows
+through a shell and tube intercooler to a high pressure compressor. The two compressor shafts are con-
+nected by a flexible coupling; the drive for the unit may be applied at either the high or low pressure side.
+The operating speeds of these types of compressors range up to 3000 r/min with the most common drive
+being a directly connected electric motor. Internal combustion engines are also used with speed-reducing or
+speed-increasing gears where necessary. Discharge pressure may be as high as 1000 kPa.
+Lubrication under pressure is provided to bearings and cylinders by a belt driven lubricator.
+The sliding vane compressor is less eﬃcient than the reciprocating compressor, but it has a lower first cost
+and produces a steadier flow of air. In addition, it has low starting torque requirements because, on starting,
+compression does not begin until suﬃcient speed has been reached to cause the vanes to move out against
+the cylinder wall due to centrifugal force.
+Another important advantage of the sliding vane compressor is that it does not require inlet or discharge
+valves. This advantage is common to all rotating compressors.
+Rotary Lobe Compressors
+A rotary lobe compressor has two figure-eight shaped impellers revolving in opposite directions within a cas-
+ing (Figure 5). One impeller is driven directly, and the other maintains relative position to the driven lobe by
+means of timing gears.
+Figure 5          Rotary Lobe Compressor
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                         Unit 17 • Chapter 75 • Air Compression
+136
+
+      As each lobe sweeps past the inlet, a pocket of air is trapped between the lobe and the casing wall and is
+      carried around to the discharge on the opposite side of the casing.
+      The impellers do not come in contact with each other or with the casing. Therefore, a cylinder lubricant is
+      not required.
+      The lobe type runs at speeds up to about 1750 r/min and may be driven directly by an induction motor or
+      internal combustion engine.
+      Pressures produced by this type are quite low, approximately 100 kPa for single-stage and 200 kPa for two-
+      stage.
+      The lobe compressor has the advantages of being compact and requiring no inlet or discharge valves. In ad-
+      dition, it produces an even flow of oil-free air.
+      Rotary Screw Compressors
+      Rotary screw compressors feature two intermeshing rotors contained within a close fitting casing. The male
+      rotor has four convex lobes; the female rotor has six concave flutes. As the rotors turn and intermesh, the air
+      is compressed and forced out of the discharge. The rotors do not come in contact with each other or with
+      the casing; therefore, internal lubrication is not required. The male rotor is usually driven directly while the
+      female rotor is driven by means of timing gears.
+      The rotary screw compressor is suitable for high speeds ranging from 3000 r/min to 12 000 r/min rpm. Due
+      to this high speed requirement, a speed increasing gear is normally required between the compressor and
+      the driver.
+      The single-stage type will develop discharge pressures to about 400 kPa; for higher pressures, multistage
+      designs are used.
+      The advantages of the rotary screw compressor are similar to those of the rotary lobe type including com-
+      pactness, vibration free operation, smooth flow, oil free air and no suction or discharge valves. However, like
+      other rotating types, its eﬃciency is less than that of a reciprocating type.
+
+      Dynamic Compressors
+      The term “dynamic” is used to describe those compressors using blades or vanes to give velocity and then
+      pressure to the air. There are two general types or designs: the centrifugal and axial flow.
+      Centrifugal Compressors
+      This compressor is similar in operation and construction to a centrifugal pump. It consists of an impeller
+      rotating at high speed inside a volute shaped casing. In many cases it also has a stationary ring of diﬀuser
+      vanes in addition to the casing. Air is drawn in at the centre, or eye, of the impeller and is discharged at the
+      impeller periphery with high velocity due to centrifugal force. On leaving the impeller, the high velocity air
+      passes through the diﬀuser vanes attached to the casing where some of the kinetic energy due to air velocity
+      is converted to potential energy due to pressure.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 17 • Chapter 75 • Air Compression                                                                          137
+
+
+The air then passes through the volute shaped casing where a further conversion of velocity into pressure
+takes place as illustrated in Figure 6.
+
+Figure 6          Volute and Diffuser Arrangements
+
+
+
+
+Single-Stage Centrifugal Compressor
+A single-stage centrifugal compressor is one with a single impeller and may be able to compress atmospheric
+air to a pressure of about 300 kPa. Figure 7 shows a single-stage compressor having both diﬀuser vanes and
+a volute casing. The impeller is the over-hung type that is mounted on the shaft end and only requires one
+shaft seal. The diﬀuser vanes are adjustable in order to change the operating characteristics of the compres-
+sor, when required. In addition, adjustable inlet vanes are provided in order to control the amount of air
+flowing to the impeller and thus the capacity of the unit. The impeller itself is equipped with vanes at the
+eye. These are shaped to provide shock less entry to the impeller.
+If higher pressures are needed, a multistage compressor, having several impellers placed on a common shaft,
+is used.
+Figure 7 shows a sectional view of a two-stage centrifugal compressor.
+Figure 7            Centrifugal Compressor with Diffuser Vanes
+
+
+
+
+                                          Fourth Class • Part B1
+                                                                       Unit 17 • Chapter 75 • Air Compression
+138
+
+
+      Two-Stage Centrifugal Compressor
+      If higher pressures are needed, a multistage compressor, having several impellers placed on a common shaft,
+      is used.
+      Figure 8 shows a sectional view of a two-stage centrifugal compressor.
+      Figure 8            Centrifugal Compressor with Diffuser Vanes
+
+
+
+
+                                               Fourth Class • Part B1
+Unit 17 • Chapter 75 • Air Compression                                                                             139
+
+
+Centrifugal compressors are commonly used for large volume, low pressure applications and have the ad-
+vantages of simple and rugged construction with low maintenance requirements. Since they do not require
+internal lubrication, they supply oil-free air. Their eﬃciency, however, is lower than the positive displacement
+type and they are not suited for low capacity work.
+Drivers commonly used with centrifugal compressors are electric motors and reciprocating type internal
+combustion engines. Centrifugal compressors require high speeds, so increasing gears are required when
+electric motors or reciprocating type internal combustion engines are used.
+Axial Flow Compressors
+In a basic design of an axial flow compressor, moving blades are attached to the rotor, alternating with fixed
+blades attached to the casing (Figure 9). As the rotor turns, the velocity and pressure of the air is increased
+in the moving blades. When the air passes through the fixed blades, its pressure is increased by converting
+high velocity air to low velocity air.
+Figure 9          Axial Flow Compressor
+
+
+
+
+Each pair of moving and fixed blades constitutes a stage. The pressure rise per stage is small, so, for high
+pressures, a large number of stages are required.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                                        Unit 17 • Chapter 75 • Air Compression
+140
+
+
+
+        O BJECTIVE 2
+          Describe air compressor auxiliary equipment, including capacity control systems.
+
+
+
+
+      A IR C OMPRESSOR A UXILIARIES
+      Air Compressors have various auxiliaries that are necessary for the eﬃcient and safe operation of the
+      compressors and the processes they supply.
+
+      Intercoolers and Aftercoolers
+      Due to the heat of compression, larger air systems usually employ some type of cooling system, usually
+      shell and tube type heat exchangers that may be designed to have water flowing through the tubes while
+      air passes over them or with air flowing through tubes surrounded by water. Their function is to cool the air,
+      either between stages of compression (intercoolers), or after the compression is completed (aftercoolers).
+      Some reasons for cooling the air include:
+          1. To remove water vapour and oil vapour from the air between compression stages and after the last
+             stage. When the air is cooled, the water and oil vapours will condense and can be drained from the
+             bottom of the coolers.
+              If the oil vapour is not condensed and removed, it can have a detrimental eﬀect on air operated
+              instruments and may also build up deposits which could ignite and explode in pipes and reservoirs.
+              If water vapour is not removed from the air, it may condense and collect in pipelines causing water
+              hammer or damage from freezing. In the case of air driven tools and machinery, the entrained water
+              can wash away lubricating oil from the machine surfaces.
+          2. Intercoolers decrease the amount of power required to compress the air. Cooling the air during
+             compression will increase the eﬃciency of operation so costs are reduced. The use of an intercooler
+             to cool the air between stages of compression will reduce the power required for compression by
+             approximately fifteen percent. For this reason, in addition to using intercoolers, compressors are
+             usually water jacketed to aid in removing the heat of compression.
+          3. Other purposes in reducing the air temperature by means of coolers are to make cylinder lubrication
+             more eﬀective, reduce weakening of parts due to high temperatures and reduce the possibility of an
+             explosion of oil vapour mixed with air
+      Intercoolers and aftercoolers may be either air-cooled or water-cooled.
+      The air-cooled type is normally used when the compressor itself is air-cooled. It consists of a finned pipe
+      through which the compressed air passes.
+      The water-cooled type, as mentioned previously, is of shell and tube construction with either cooling water
+      passing through tubes surrounded by the compressed air or compressed air passing through the tubes sur-
+      rounded by water on the shell side.
+      Intercoolers should be provided with a safety valve, pressure gauge and thermometer on the compressed air
+      side and a thermometer on the cooling water side also.
+      Figure 8 shows an aftercooler in which the compressed air flows through the tubes while the cooling water
+      flows around them on the shell side. As the air discharges from the aftercooler, it passes through a cyclone
+      separator where condensed moisture and other particles are designed to drop out and be removed from the
+      air stream.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 17 • Chapter 75 • Air Compression                                                                                141
+
+
+ Figure 10         Aftercooler with Cyclone Separator
+
+
+
+
+Aftercoolers, like intercoolers, are fitted with pressure gauges and thermometers and, if there is a shut-oﬀ
+valve between the aftercooler and the receiver, the aftercooler must also be fitted with a safety valve. After-
+coolers should always be equipped with separators installed as close to the aftercooler as possible.
+
+Air Dryers
+Air used for instrumentation and control must have a low moisture content. The moisture is removed from
+the air by passing the air from the receiver outlet through an air dryer filled with chemicals called sorbents.
+Sorbents are divided into two classes: adsorbents (soaking up by surface) and absorbents (soaking up by
+volume).
+Adsorbents, such as, silica-gel, activated alumina and bauxite, are solid substances which attract water va-
+pour from the air. This vapour condenses on the surface of the adsorbent and remains there as a thin water
+film. Because adsorbents are very porous and have an extremely large surface, they are able to hold a large
+amount of moisture. Silica-gel will hold an amount of moisture up to 40% of its own weight. Adsorption is
+thus basically a condensation process. The latent heat released by the condensing water vapour and the
+heat of the reaction are transferred to the air passing through the adsorbent layer, or bed, as sensible heat,
+causing a rise in temperature. It will often be necessary to pass the dehumidified air through a cooling coil
+to reduce its temperature.
+When the adsorbent becomes saturated, it has to be regenerated. The bed is then taken out of operation and
+heated to about 150°C. A small air purge flow will drive the adsorbed moisture oﬀ by evaporation.
+Absorbants are not commonly used because they are diﬃcult to generate. As a result, they are used in “throw
+away” type filters. Since they absorb internally, this adds a significant pressure loss to the dryer system.
+
+Air Compressor Receivers
+An air receiver is a pressure vessel used as an air reservoir in a compressed air system. In addition to acting
+as a reservoir, it acts to dampen pulsations in the discharge pressure of a reciprocating compressor. Another
+function of the receiver is to allow moisture and oil to settle out from the air. These liquids collect at the bot-
+tom of the receiver and are drained periodically.
+Air receivers may be either horizontal or vertical. Their specifications must conform to the A.S.M.E. Code,
+Section VIII, Pressure Vessels. They are fitted with a safety valve, pressure gauge, drain valve, openings for
+inspection and cleaning and a regulator connection.
+There have been instances of air receiver failure due to either defective safety valves or weakening of the
+vessel material due to corrosion. To ensure proper operation, safety valves should be tested regularly by
+lifting the valve oﬀ the seat with the hand lever. The receiver should also be kept drained to minimize cor-
+rosion.
+Receivers should be inspected and hydrostatically tested periodically by proper authorities. After opening an
+air receiver for inspection, the interior should be thoroughly ventilated so there is no possibility of the forma-
+tion of carbon monoxide gas, which can be formed from deposits within the vessel. Naked lights and other
+possible sources of ignition should be kept away from the vicinity, since carbon monoxide is a combustible
+gas.
+
+                                            Fourth Class • Part B1
+                                                                          Unit 17 • Chapter 75 • Air Compression
+142
+
+
+      A IR C OMPRESSOR I NSTALLATION
+      An air compressor should be located in a well lit area that is easily accessible and clean with no foreign mate-
+      rial in the atmosphere. If several compressors are required, they should be centralized in one area for ease
+      of maintenance and operation.
+      An air filter should always be installed in the inlet line to prevent dust and other particles from being carried
+      into the compressor. Where possible, the air supplied to the inlet should be outside air and the intake should
+      be located away from engine or exhaust outlets. The inlet piping should be at least as large as the compressor
+      intake connection. If the inlet pipe is extremely long, it should be a larger size than the intake connection.
+      The discharge pipe should be at least as large as the compressor outlet and should run directly to the after-
+      cooler, or the receiver if no aftercooler is used. The line should be run with as few bends as possible; drain
+      valves should be provided at any low spots or pockets.
+      Figure 11 shows a general arrangement of piping from the compressor to the aftercooler and receiver.
+      Figure 11         Compressor Discharge Piping
+
+
+
+
+      Check Valves
+      Check valves, or non-return valves, are designed to allow air to flow in one direction only. They are normally
+      fitted between the compressor and the receiver to prevent high pressure air in the receiver from blowing
+      back into the compressor. Check valves are also used in other applications in a compressed air distribution
+      system.
+
+      Instruments
+      A pressure gauge and thermometer should always be connected to the delivery (discharge) side of an air
+      compressor and also between stages when more than one stage is used. Pressure gauges are fitted to receiv-
+      ers and intercoolers, and thermometers are installed directly in the discharge lines from the cylinders of a
+      reciprocating compressor.
+      These instruments will indicate variations from normal operation; thus, the conditions responsible for abnor-
+      mal readings can be traced and corrected.
+      Pressure gauges and pressure regulators should be installed at locations where the required air pressure is
+      lower than the pressure supplied by the compressor. Approved safety valves should be provided to relieve
+      pressure in case of a pressure regulator malfunction.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 17 • Chapter 75 • Air Compression                                                                           143
+
+
+The National Fire Protection Association Code states that automatic air supply to more than one dry-pipe
+fire system shall be connected so that proper pressure can be maintained in each system. A check valve shall
+be installed in the air supply to each system to prevent water flow back into the air lines. Outlets should be
+provided at critical points on the sprinkler system for the attachment of a pressure gauge for test purposes.
+
+
+A IR C OMPRESSOR C ONTROL
+The discharge flow of air from the compressor must be varied to suit load requirements and maintain a con-
+stant pressure in the system. Three methods are used to control the compressor output:
+    1. Start and stop control
+    2. Variable speed control
+    3. Constant speed control
+
+Start and Stop Control
+In this method, the compressor is shut down when little or no air is required by the system and started when
+the demand increases. This starting and stopping can be done by means of a pressure switch sensing the
+pressure in the receiver. For example, in order to supply a system with air at 700 kPa, the control could be
+arranged to start the compressor when the pressure drops to 650 kPa and to stop it when the pressure rises
+to 750 kPa.
+The start and stop method is only used on electric motor driven units. A suﬃciently large receiver should
+be installed so that the compressor does not continuously start and stop and operates less than 50% of the
+time. The compressor should be automatically unloaded during the start-up period to protect the motor
+from overloading.
+A suitable unloader operates as a function of speed, independent of a pressure switch. It unloads the com-
+pressor when it stops and loads it when it reaches operating speed after starting.
+Figure 9 shows a centrifugal type unloader. When the compressor stops, the unloader weights snap to closed
+position and open the unloader valve. Compressed air trapped in the compressor intake is allowed to escape
+(Figure 12(a)). When the compressor reaches operating speed after starting, the weights automatically close
+the unloader valve and compression takes place (Figure 12(b)).
+
+Figure 12         Compressor Unloader
+
+
+
+
+                                          Fourth Class • Part B1
+                                                                           Unit 17 • Chapter 75 • Air Compression
+144
+
+
+      Variable Speed Control
+      The variable speed control method can be used when the compressor is driven by a steam turbine or an
+      internal combustion engine.
+      In order to maintain the system pressure at a constant value, the compressor speed is increased or decreased
+      according to the system demand. This adjustment is done by regulating steam supply to the turbine or the
+      fuel supply to the internal combustion engine. For example, if the demand for air decreases, the receiver
+      pressure will increase which will cause a pressure actuated control to slow down the driving engine or tur-
+      bine. On an increased demand for air, the receiver pressure will drop and the pressure actuated control will
+      speed up the engine or turbine.
+
+      Constant Speed Control
+      In this method, the compressor drive (usually an electric motor) runs at a constant speed at all times, but the
+      output from the compressor is varied according to the air demand by a pilot type unloader.
+      This type of unloader may operate in one of three way:
+          1. It may hold the inlet valves open
+          2. It may close the compressor intake valve
+          3. It may open a by-pass valve in the discharge back to the compressor intake
+      The latter method is seldom used because it is not energy eﬃcient.
+      Figure 13 illustrates a type of pilot valve used to operate the compressor inlet valve unloader.
+      Figure 13         Pilot Valve
+
+
+
+
+      The piston of the pilot valve is held down on its seat by a spring. Air pressure from the air receiver is connect-
+      ed to the underside of the piston and, when the air pressure is high enough, it lifts the piston oﬀ its seat and
+      allows air to flow to the inlet valve unloader. The piston in the unloader then moves against a spring pressure
+      and the legs on the unloader lift the plates of the compressor inlet valve oﬀ their seats. Now “unloaded”, the
+      inlet valve becomes totally ineﬀective and air will pass freely in and out of the compressor cylinder without
+      gaining any compression at all.
+      When the pressure in the air receiver falls low enough, the reduced air pressure from the receiver will allow
+      the spring to reseat the pilot valve. The inlet valve unloader retracts and allows the compressor inlet valve
+      plates to be seated again. The compressor is now “loaded” and resumes normal operation.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 17 • Chapter 75 • Air Compression                                                                            145
+
+
+Figure 14 shows another type of inlet valve unloader operated by pressure from the pilot valve acting under
+a diaphragm.
+Figure 14         Inlet Air Unloader
+
+
+
+
+In addition to those controlling the output of a compressor, other systems of protective controls or interlocks
+should be used. A typical two-stage compressor might have an automatic shutdown device which would
+operate in the event of any of the following conditions occurring:
+     • High lubricating oil temperature
+     • High intercooler temperature
+     • High discharge air temperature
+     • High discharge air pressure
+     • Low lubricating oil pressure
+     • Low lubricating oil level
+     • Excessive vibration
+     • Cylinder lubricator stopped
+
+Air Compressor Lubrication
+Lubricating oil is necessary in an air compressor to perform the following functions:
+     • To prevent wear by providing a film between surfaces
+     • To reduce friction and resulting power loss by providing a film between surfaces
+     • To remove heat produced by friction
+     • To reduce corrosion by providing a coating for metal surfaces
+      • To provide sealing around piston rings, vanes, valves, etc.
+Compressor lubrication may be divided into two main sections: external lubrication and internal lubrica-
+tion.
+
+
+
+                                           Fourth Class • Part B1
+                                                                            Unit 17 • Chapter 75 • Air Compression
+146
+
+
+      External Lubrication
+      External lubrication refers to lubrication of moving parts external to the compressor cylinder or casing. These
+      parts include: crankshaft bearings, connecting rod bearings and crossheads on reciprocating compressors,
+      and rotor shaft bearings on rotary and dynamic compressors.
+      For reciprocating compressors, a pump driven from the compressor shaft delivers oil under pressure to the
+      crankshaft and connecting rod bearings. The oil is pumped from the crankcase to the bearings and then
+      drains back to the crankcase again.
+      For small single-acting reciprocating compressors, a splash system of lubrication is frequently used, where
+      the movement of the crankshaft splashes oil onto the various bearings. The splash method provides internal
+      lubrication at the same time since some oil is splashed onto the cylinder walls.
+      In rotary and dynamic compressors, the rotor shaft bearings may be ring or chain oiled, but often a pressure
+      system is used with a pump forcing oil to the bearings. This pump may also supply oil to the bearings of the
+      electric motor driving the compressor.
+
+      Internal Lubrication
+      Internal lubrication refers to the lubricating oil applied to the cylinder walls and pistons of reciprocating com-
+      pressors and to the vanes and casing walls in some types of rotary compressors.
+      Dynamic types of compressors, such as centrifugal and axial flow, do not require internal lubrication, an
+      important advantage.
+      Lubricating oil is generally fed directly to the cylinder walls of reciprocating compressors by means of a me-
+      chanical lubricator driven from the crankshaft or crosshead. Each cylinder may have one or more points to
+      which the oil is pumped and each should be fed by a separate pump unit of the lubricator. After the oil enters
+      the cylinder through these feed points, the compressor piston spreads the oil over the cylinder walls.
+      In a single-acting compressor having the bottom of the cylinder open to the crankcase, cylinder lubrication is
+      provided by oil being splashed from the crankcase onto the cylinder walls.
+      In addition to reciprocating compressors, sliding vane rotary compressors require internal lubrication to pre-
+      vent metal to metal contact between vanes and casing and also provide sealing between vanes and casing.
+      A pressure lubricator is used to supply the oil; discharge the oil into the air intake. The air then carries the oil
+      along to the rotating vanes. The lubricator may also discharge the oil directly to points on the casing and, in
+      some designs, the oil is pumped through a longitudinal hole in the rotor shaft and then through radial holes
+      to the rotor periphery.
+
+
+      C OMPRESSOR D RIVES
+      Electric motors and internal combustion engines are the two principal methods for driving compressors.
+
+      Electric Motor Drives
+      Electric motors are commonly used to drive all sizes of compressors that are used for continuous service.
+      They may be connected directly to the compressor shaft or use belts. Reduction gears may be used to reduce
+      the compressor speed when the electric motor speed is too high.
+
+      Internal Combustion Engine Drive
+      Internal combustion engines are used mainly as drives for emergency compressors that operate when power
+      failures occur. They are connected to compressors in the same way that electric motors are. They are usually
+      fuelled by either gasoline or diesel oil.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 17 • Chapter 75 • Air Compression                                                                            147
+
+
+
+  O BJECTIVE 3
+    Discuss preventative maintenance for reciprocating air compressors.
+
+
+
+
+P REVENTIVE M AINTENANCE
+One of the most important items for continuous, trouble-free and economic operation is the maintenance of
+the correct working temperature within a compressor cylinder. Temperatures do not become high until the
+point of maximum compression is reached. At this point, near the end of the stroke, the temperature under
+normal conditions will be approximately 90°C, although in very exceptional circumstances the temperature
+may rise as high as 200°C.
+The cooling water for cylinder jackets and heads must always be turned on before the compressor is started
+and, while in operation, frequent temperature readings of the water should be taken at both the inlet and
+outlet. A change will indicate an irregularity, possibly in the action or wearing of the discharge valves.
+Scale in the water jackets, intercooler pipes and other water-cooled parts may accumulate if cooling water
+which contains impurities or deposit-forming salts is used. Such accumulations may seriously interfere with
+the heat transfer from the compressed air to the circulating water. These water-cooled parts should be thor-
+oughly cleaned as often as necessary. The frequency of cleaning required will depend on the quality of water
+being used.
+The condition of the air entering a compressor is also an important consideration. The correct treatment of
+this air has a marked eﬀect on the operation of a compressor and also on the extent to which its moving parts
+will need to be repaired or replaced.
+Impurities in the intake air must be removed by filters before the air enters the cylinder of the compressor.
+Air should be drawn from as clean a source as possible outside the engine room and away from any engine
+exhaust. It should also be as cool as possible.
+Abrasion resulting from the mixture of lubricating oil and dust, which enters with the air, causes wear, ne-
+cessitating early replacement of parts, shut-downs and needless labour charges. Sticky accumulations form
+behind the piston rings and are quickly baked into hard deposits which interfere with the free action of the
+rings and impair the piston seal.
+How often air filters need cleaning is influenced by local conditions, the type and capacity of the filter, the
+volume of air handled and the amount of dust in the atmosphere. A clean filter imposes very little restriction
+upon the flow of air passing through it. Contaminants should never be allowed to accumulate to an extent
+which will seriously impede the airflow. The manufacturer of the particular filter in use should be consulted
+to ascertain the correct method of determining when a filter needs cleaning and also the best method to
+clean it.
+
+
+
+
+                                          Fourth Class • Part B1
+

@@ -1,0 +1,994 @@
+                                                                         4th Class • Part A2
+
+                                                          CHAPTER 49
+
+                                     Introduction to Piping &
+                                                Pipe Fittings
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Discuss the basic types of piping, piping connections, supports and drainage devices used
+    in industry.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. State the applications for the most common materials and identify the sizes of
+       commercial pipe.
+
+    2. Describe methods of connection for screwed, flanged and welded pipe and identify
+       fittings and their markings.
+
+    3. Describe methods and devices used to allow for pipe expansion and support.
+
+    4. Explain the methods used to promote good drainage of steam piping, including the
+       installation and maintenance of steam traps. Explain water hammer.
+
+    5. Explain the need for piping insulation and describe materials and methods of insulation.
+
+
+
+
+                                                                                                  125
+                                                  Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings
+126
+
+
+      INTRODUCTION
+      Piping is used in power plants to convey fluids to and from their place of usage and forms an essential part
+      of the operation of the plant.
+      It is advantageous for the student at Fourth Class level to understand the diﬀerences between piping re-
+      quirements for the various fluids concerned, the best materials to use, commercial pipe sizes, methods of
+      connection and fittings.
+
+
+
+
+                                               Fourth Class • Part A2
+Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings                                                       127
+
+
+
+  O BJECTIVE 1
+
+    State the applications for the most common materials and identify the sizes of
+    commercial pipe.
+
+
+
+PIPING MATERIALS
+The material to be used for pipe manufacture must be chosen to suit the operating conditions of the
+piping system. Guidance in selecting the correct material can be obtained from standard piping codes. As an
+example, the ASME Codes (B31.1, B31.3, etc.) contain sections on:
+     • Power Piping
+     • Industrial Gas and Air Piping
+     • Refinery and Oil Piping
+    • Refrigeration Piping Systems
+The object is to ensure that the material used is entirely safe under the operating conditions of pressure,
+temperature, corrosion, and erosion expected.
+Some of the materials most commonly used for power plant piping are:
+     • Steel
+     • Cast iron
+     • Brass and copper
+
+Steel
+Steel is the most frequently used material for piping. Forged steel is extensively used for fittings while cast
+steel is primarily used for special applications. Steel pipe is manufactured in two main categories—seamless
+and welded.
+
+Cast Iron
+Cast iron has a high resistance to corrosion and abrasion and is used for ash handling systems, sewage lines
+and underground water lines. However, it is very brittle and is not suitable for most power plant services. It
+is made in diﬀerent grades such as gray cast iron, malleable cast iron and ductile cast iron.
+
+Brass and Copper
+Non-ferrous materials such as copper and copper alloys are used in power plants in instrumentation and
+water services where temperature is not a prime factor.
+
+
+COMMERCIAL PIPE SIZES
+Commercial pipe is made in standard sizes, each having several diﬀerent wall thicknesses or weights. Up
+to and including 304.8 mm pipe, the size is expressed as nominal (approximate) inside diameter. Above
+304.8 mm, the size is given as the actual outside diameter.
+All classes of pipe of a given size have the same outside diameter, with the extra thickness for diﬀerent weights
+on the inside. For example, if a pipe was designated as 152.4 mm size, it would have a nominal or approximate
+inside diameter of 152.4 mm. The outside diameter is 168.28 mm. This is a constant value no matter what the
+wall thickness is. The actual inside diameter of the pipe will depend upon its wall thickness. For a standard
+wall thickness, the actual inside diameter of 152.4 mm pipe is 154.06 mm. For an extra strong wall thickness,
+the actual inside diameter is 146.34 mm.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                                                          Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings
+128
+
+      There are two systems used to designate the various wall thicknesses of diﬀerent sizes of pipe. The older
+      method lists pipe as standard (S), extra strong (XS) and double extra strong (XXS). The newer method, which
+      is superseding the older method, uses schedule numbers to designate wall thickness. These numbers are
+      10, 20, 30, 40, 60, 80, 100, 120, 140 and 160. In most sizes of pipe, schedule 40 corresponds to standard and
+      schedule 80 corresponds to extra strong.
+      Table 1 lists the dimensions and the mass per metre in kilograms of diﬀerent sizes of steel pipe with varying
+      wall thicknesses.
+
+       Table 1                                    Dimensions and Masses of Steel Pipe
+       nominal          equivalent                                                                            SCHEDULE
+       pipe size        nominal        outside                                                                                                                                     Double
+                                                                                   Std.                             Extra
+                                                   10         20         30                   40         60                  80         100        120        140        160        Extra
+       Imperial units   pipe size mm   diameter                                    wall                            Strong
+                                                                                                                                                                                   Strong
+
+          1/2             12.70         21.34       ------     ------     ------     2.77      2.77       ------     3.73     3.73       ------     ------     ------     4.75       7.47
+                                                    ------     ------     ------     1.26      1.26       ------     1.61     1.61       ------     ------     ------     1.92       2.53
+
+          3/4             19.05         26.67      ------      ------     ------     2.87      2.87       ------     3.91     3.91       ------     ------     ------     5.54       7.82
+                                                   ------      ------     ------     1.67      1.67       ------     2.17     2.17       ------     ------     ------     2.87       3.61
+
+            1             25.40         33.40      ------      ------     ------     3.38      3.38       ------     4.55     4.55       ------     ------     ------     6.35       9.09
+                                                   ------      ------     ------     2.48      2.48       ------     3.21     3.21       ------     ------     ------     4.20       5.41
+
+        1 1/4             31.75         42.16      ------      ------     ------     3.56      3.56       ------     4.85     4.85       ------     ------     ------     6.35       9.70
+                                                   ------      ------     ------     3.36      3.36       ------     4.43     4.43       ------     ------     ------     5.57       7.70
+
+        1 1/2             38.10         48.26       ------     ------     ------     3.68      3.68       ------     5.08     5.08       ------     ------     ------     7.14      10.16
+                                                    ------     ------     ------     4.02      4.02       ------     5.37     5.37       ------     ------     ------     7.18       9.47
+
+            2             50.80         60.33      ------      ------     ------     3.91      3.91       ------     5.54     5.54       ------     ------     ------     8.71      11.07
+                                                   ------      ------     ------     5.39      5.39       ------     7.42     7.42       ------     ------     ------    11.00      13.35
+
+        2 1/2             63.50         73.03      ------      ------     ------     5.16      5.16       ------     7.01     7.01       ------     ------     ------     9.53      14.02
+                                                   ------      ------     ------     8.56      8.56       ------    11.32    11.32       ------     ------     ------    14.79      20.25
+
+            3             76.20         88.90      ------      ------     ------     5.49      5.49       ------     7.62     7.62       ------     ------     ------    11.13      15.24
+                                                   ------      ------     ------    11.20     11.20       ------    15.15    15.15       ------     ------     ------    21.16      27.46
+
+        3 1/2             88.90        101.60       ------     ------     ------     5.74      5.74       ------     8.08     8.08       ------     ------     ------     ------    16.15
+                                                    ------     ------     ------    13.46     13.46       ------    18.49    18.49       ------     ------     ------     ------    33.77
+
+            4           101.60         114.30      ------      ------     ------     6.02      6.02       ------     8.56     8.56       ------    11.13       ------    13.49      17.12
+                                                   ------      ------     ------    15.95     15.95       ------    22.14    22.14       ------    28.10       ------    33.27      40.70
+
+            5           127.00         141.30      ------      ------     ------     6.55      6.55       ------     9.53     9.53       ------    12.70       ------    15.88      19.05
+                                                   ------      ------     ------    21.61     21.61       ------    30.71    30.71       ------    39.97       ------    48.71      56.98
+
+            6           152.40         168.28       ------     ------     ------     7.11      7.11       ------    10.97    10.97       ------    14.27       ------    18.24      21.95
+                                                    ------     ------     ------    28.04     28.04       ------    42.23    42.23       ------    53.78       ------    66.95      78.57
+
+            8           203.20         219.08       ------     6.35       7.04       8.18      8.18      10.31      12.70    12.70      15.06      18.24      20.62      23.01      22.23
+                                                    ------    33.05      36.51      42.20     42.20      52.68      64.13    64.13      75.18      89.61     100.15     110.39     111.47
+
+           10           250.40         273.05       ------     6.35       7.80       9.27      9.27      12.70      12.70    15.06      18.24      21.41      25.40      28.58       ------
+                                                    ------    41.44      50.61      59.83     59.83      80.91      80.91    95.08     113.17     131.84     153.90     170.93       ------
+
+           12           304.80         323.85       ------     6.35       8.38       9.53     10.31      14.27      12.70    17.45      21.41      25.40      28.58      33.32       ------
+                                                    ------    49.34      64.69      73.25     79.16     108.13      96.69   130.82     158.44     185.47     206.45     236.88       ------
+
+           14           355.60         355.60       6.35       7.92       9.53       9.53     11.13      15.06      12.70    19.05      23.80      27.76      31.75      35.71       ------
+                                                   54.26      67.52      80.65      80.65     93.66     125.50     106.55   156.86     193.22     222.69     251.59     279.52       ------
+
+           16           406.40         406.40       6.35       7.92       9.53       9.53     12.70      16.66      12.70    21.41      26.19      30.94      36.53      40.46       ------
+                                                   62.15      77.39      92.49      92.49    122.33     158.89     122.33   201.69     243.62     284.20     330.33     362.27       ------
+
+           18           457.20         457.20       6.35       7.92      11.13       9.53     14.27      19.05      12.70    23.80      29.36      34.93      39.67      45.24       ------
+                                                   70.04      87.25     121.28     104.33    154.82     204.22     138.12   252.37     307.36     360.84     405.31     455.98       ------
+
+           20           508.00         508.00       6.35       9.53      12.70       9.53     15.06      20.62      12.70    26.19      32.54      38.10      44.45      49.99       ------
+                                                   77.93     116.17     153.90     116.17    181.66     245.94     153.90   308.71     378.52     438.03     504.15     560.18       ------
+
+           24           609.60         609.60       6.35       9.53      14.27       9.53     17.45      24.59      12.70    30.94      38.89      46.02      52.37      59.51       ------
+                                                   93.72     139.85     208.10     139.85    252.99     341.33     185.74   438.02     543.02     634.64     714.07     800.99       ------
+
+           30           762.00         762.00       8.03      12.70      15.88       9.53      ------     ------    12.70     ------     ------     ------     ------     ------     ------
+                                                  117.40     232.83     289.81     175.36      ------     ------   232.83     ------     ------     ------     ------     ------     ------
+
+
+      Note:              Upper figures are wall thickness in millimetres.
+                         Lower figures are mass per metre in kilograms.
+
+
+
+
+                                                                                   Fourth Class • Part A2
+Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings                                                  129
+
+
+
+  O BJECTIVE 2
+    Describe methods of connection for screwed, flanged and welded pipe and identify
+    fittings and their markings.
+
+
+
+
+METHODS OF CONNECTING PIPE
+There are three general methods used to join or connect lengths of pressure piping. These include:
+     • using threaded pipe and screwed connections.
+     • using flanges.
+     • using welded joints.
+
+Screwed Connections
+With this method, threads are cut on each end of the pipe and screwed fittings such as unions, couplings,
+and elbows are used to join the lengths. This method is generally used for pipe sizes less than 101.6 mm for
+low and moderate pressures. It has the advantage that the piping can be easily disassembled or assembled.
+However, the threaded connections are subject to leakage and the strength of the pipe is reduced when
+threads are cut in the pipe wall.
+Figure 1 illustrates various screwed fittings that may be used when fabricating a pipe system.
+
+Figure 1          Threaded Pipe Fittings
+
+
+
+
+The purposes of the fittings illustrated in Figure 1 may be generally stated as follows:
+
+Elbows - for making angle turns in piping.
+Nipples - for making close connections. They are threaded on both ends with the close nipple
+threaded for almost its entire length.
+Couplings - for connecting two pieces of pipe of the same size in a straight line.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                   Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings
+130
+
+
+      Unions - for providing an easy method for dismantling piping. A union is made in two pieces that
+      are joined together by a large nut, which is hexagonal to enable easy application of a wrench.
+      Tees and Crosses - for making branch line connections at 90°.
+      Y-bends - for making branch line connections at 45°.
+      Return Bends - for reversing direction of a pipe run.
+      Plugs and Caps – for closing off open pipe ends or fittings. Plugs have male (external) threads
+      and caps have female (internal) threads.
+      Bushings - for connecting pipes of different sizes. The male end fits into a coupling and the smaller pipe
+      is then screwed into the female end. The smaller connection may be tapped eccentrically to permit free
+      drainage of water.
+      Reducers - for reducing pipe size. Reducers have two female connections into which the dif-
+      ferent sized pipes fit. They may also be made with one connection eccentric for free drainage of
+      water.
+
+      Pipe Cutting and Threading
+      When making up a piping system with screwed connections, it is necessary to cut the pipe into the required
+      lengths and then thread the ends onto which the fittings will be screwed.
+      The pipe is supplied from the manufacturer in standard lengths and may be cut to the required length by
+      means of a pipe cutter. The type of cutter usually employed for small piping sizes consists of a cutting wheel
+      and adjustable guiding rollers, as illustrated in Figure 2.
+      Figure 2          Pipe Cutter
+
+
+
+
+              (Courtesy of Ridge Tool Co.)
+
+
+      When pipe is cut with a wheel and roller cutter, a burr is left on the inside of the pipe and a shoulder is
+      formed on the outside of the pipe. The external shoulder may be removed by filing and the internal burr is
+      removed with a special tool known as a pipe reamer, which is illustrated in Figure 3.
+      Figure 3          Pipe Reamer
+
+
+
+
+          (Courtesy of Ridge Tool Co.)
+
+      It is extremely important that the internal burr be removed completely because it will tend to catch foreign
+      material passing through the pipe and an obstruction will be formed.
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings                                                       131
+
+
+After the pipe has been cut to the proper length, reamed, and the external shoulder removed, the threads
+are cut on the pipe ends. Male threads are cut by means of a set of cutters known as dies, which are held in
+a frame called a stock. These may be moved around the pipe by means of a hand driven ratchet lever or else
+a power driven machine is used to turn the pipe while the dies are held stationary. Female threads are cut
+by a cutter called a tap.
+The ratchet type dies are shown in Figure 4 and the power driven threading machine in Figure 5.
+Figure 4          Power Driven Threading Machine
+
+
+
+
+             (Courtesy of Ridge Tool Co.)
+
+
+Figure 5          Ratchet Pipe Dies
+
+
+
+
+             (Courtesy of Ridge Tool Co.)
+
+
+Flanged Connections
+This method uses flanges which are bolted together face to face, usually with a gasket between the two
+faces. Flanged connections have the advantage over welded connections of permitting disassembly and are
+more convenient to assemble and disassemble than the screwed connections.
+There are three general types of pipe flanges used and these are classified according to the method of
+attaching to the pipe end. These types of flanges, illustrated in Figure 6, are:
+     • Screwed
+     • Welded
+     • Loose or lapped Van Stone flange
+Note that two types of welded flanges are shown: the slip-on weld and the weld-neck. In the weld-neck type,
+the hub of the flange is butt welded to the pipe whereas the slip-on flange is attached by two fillet welds.
+Van Stone flanges are used in piping systems constructed from stainless steel or other costly materials. The
+flanges in the system are usually of carbon steel. In the Van Stone type, the flange fits loosely on the pipe and
+the pipe end is lapped over and faced oﬀ as shown in Figure 6. The pipe to be connected is similarly lapped
+and has a loose companion flange. A gasket is used between the two lapped faces of the pipes.
+
+
+
+
+                                            Fourth Class • Part A2
+                                                     Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings
+132
+
+
+      Figure 6           Pipe Flange Types
+
+
+
+
+      To prevent leakage at flanged connections, the flange faces, which butt together, need to be absolutely flat
+      and smooth. While it is theoretically possible to grind the faces to this condition, it is a time consuming and
+      expensive proposition. Therefore, gaskets are usually used between flange faces. Gaskets are made of a
+      comparatively soft material which, when the flanged connection is tightened, will fill in any small depressions
+      in the flange faces and thus prevent leakage.
+      Gaskets are made in three general designs. The full-face gasket covers the entire face of the flange and has
+      holes provided for the flange bolts. This is primarily a low-pressure type of joint and is used for joining cast
+      iron to steel flanges. The flat ring gasket covers the flange face up to the bolt holes in the flange. The ring
+      joint gasket is an oval ring, which fits in the grooves that are machined in ring joint flanges. Ring joint gaskets
+      are generally used for high pressure and special services.
+      When making up a flanged joint, it is important that flange and gasket surfaces be clean and free from any
+      foreign particles. The flanges must be carefully aligned so that the flange faces fit together properly. The
+      bolt threads should be lubricated and the nuts screwed on by hand as far as possible. When pulling up with
+      a wrench, the bolts should not be tightened in rotation, but the cross-over method should be used where
+      opposite bolts around the flange are tightened gradually and evenly. A suitable sequence for bolt tightening
+      is shown in Figure 7.
+      Figure 7           Bolt Tightening Sequence
+
+
+
+
+                                                  Fourth Class • Part A2
+Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings                                                    133
+
+
+Welded Connections
+In this method, the pipe lengths are either welded directly to one another or to any valves or fittings that
+may be required. The use of these welded joints for piping has several advantages over screwed or flanged
+connections:
+    1. The possibility of leakage is removed with the elimination of screwed or flanged joints.
+    2. The weight of the piping system is reduced due to the elimination of connecting flanges or fittings.
+    3. The cost of material and the need for maintenance are reduced with the elimination of flanges and
+       fittings.
+    4. The piping looks neater and is easier to insulate with the elimination of bulky flanges and fittings.
+    5. Welded joints give more flexibility to the piping design as the pipes may be joined at practically any
+       angle to each other.
+The main disadvantage of using welded joints for piping is the necessity of obtaining a skilled welder when-
+ever a connection is to be made.
+Piping of 50.8 mm size and smaller, when welded, is usually socket welded. The couplings, valves and other
+fittings have a recessed portion into which the pipe fits and the weld is made around the socket edge. This
+method is illustrated in Figure 8.
+Figure 8          Socket Welding Elbows
+
+
+
+
+For larger sizes of pipe, the pipe ends are either butt welded together or to valves or fittings. When this
+method is used, the edges of the pipes or fittings are beveled to form a groove for depositing the weld metal.
+Backing or back up rings, which fit inside the pipe at the weld, are used for lining up the pipe and also to
+prevent weld metal from protruding inside the pipe. This method is shown in Figure 9.
+
+Figure 9          Butt Weld Groove with Backing Ring
+
+
+
+
+                                          Fourth Class • Part A2
+                                                     Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings
+134
+
+
+      IDENTIFICATION OF FITTINGS
+      To ensure that valves, fittings, flanges, and unions are of the proper strength and material for the particular
+      service for which they are used, it is necessary they be clearly marked or identified.
+               ALL FITTINGS NOT PROPERLY OR CLEARLY IDENTIFIED SHOULD BE REJECTED.
+      All markings, which shall be legible, must indicate the following minimum requirements:
+          1. Manufacturer’s name or trade mark.
+          2. Service designation, such as pressure-temperature rating for which the fitting is designated.
+          3. Material designation, steel, cast, malleable or ductile iron, and ASTM No. (Assigned by the American
+             Society for Testing and Materials.)
+      The above markings are listed according to the degree of importance, however, for cast and ductile iron
+      fittings, (2) and (3) will be reversed in order since the material identification is more important than the ser-
+      vice designation.
+
+      Table 1         Service Symbols
+       Symbol         Reference            Symbol Reference
+           A          Air                     O       Oil
+          G           Gas                     S       Steam
+           L          Liquid                  W       Water
+
+
+      Table 2                         Material markings symbols or identification system
+
+      Material Marking                      Abbreviated Symbol or Identification System
+
+      Malleable Iron                        MI
+      Cast Iron                             not required for gray cast iron
+      Ductile (Nodular) Cast Iron           Ductile or DI
+      Carbon Steel                          Steel or ASTM Specification No. and Grade
+      Alloy Steel                           Grade Identification Symbol and Steel ASTM No.
+
+
+
+
+                                                  Fourth Class • Part A2
+Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings                                                         135
+
+
+
+  O BJECTIVE 3
+    Describe methods and devices used to allow for pipe expansion and support.
+
+
+
+
+PIPING EXPANSION
+As piping is heated, it will expand in length. Unless this is allowed for in the design of a piping system, it will
+cause additional stress in the piping. The following are methods used to provide expansion in pipelines:
+     • Expansion bends
+     • Expansion joint
+
+Expansion Bends
+Expansion bends make use of pipe fabricated with special bends. The increase in the length of pipe due to
+expansion is taken up by flexing or springing of these bends. Figure 10 illustrates some typical shapes of
+expansion bends.
+The use of expansion bends is usually preferred for high-pressure work as there is no maintenance involved
+and little likelihood of leaks developing.
+
+ Figure 10         Expansion Bends
+
+
+
+
+Expansion Joints
+Two types of expansion joints in general use are the:
+     • Slip
+     • Corrugated
+Slip Expansion Joint
+This type, which is illustrated in Figure 11, features a slip pipe with a flange bolted to an adjoining pipe. The
+slip pipe fits into the main body of the joint, which is fastened to the end of the other adjoining pipe. When
+the pipe line expands, the slip pipe moves within the joint body. To prevent leakage between the slip pipe
+and the joint body, semi-plastic packing is used around the outside of the slip pipe and the slip pipe moves
+within the packing. Additional plastic packing may be added while the joint is in service by means of a pack-
+ing ram. Grease fittings are used to provide lubrication.
+
+
+
+
+                                            Fourth Class • Part A2
+                                                    Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings
+136
+
+
+      Figure 11         Slip Expansion Joint
+
+
+
+
+      Corrugated Expansion Joint
+      A corrugated expansion joint consists of a flexible corrugated section which is able to absorb a certain amount
+      of endwise movement of the pipe.
+      The bellows type corrugated expansion joint shown in Figure 12 is suitable for pressures up to 2000 kPa. This
+      type may be supplied with or without anchor bases.
+      Figure 12         Bellows Type Corrugated Expansion Joint
+
+
+
+
+                (Courtesy of ADSCO Manufacturing Corporation)
+
+
+      Piping Supports
+      Piping must be supported to prevent its weight from being carried by the equipment to which it is attached.
+      The supports used must prevent excessive sagging of the pipe and, at the same time, must allow free
+      movement of the pipe due to expansion or contraction. The supporting arrangement must be designed to
+      carry the weight of the pipe, valves, fittings and insulation plus the weight of the fluid contained within the
+      pipe.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings                                                  137
+
+
+Figure 13 illustrates various types of pipe supports and hangers.
+
+Figure 13         Pipe Supports and Hangers
+
+
+
+
+                                       (Courtesy of Crane Limited)
+
+
+A pipe hanger or support at 3 metre intervals is considered good rule-of-thumb practice for ordinary instal-
+lations. Hangers and supports should be placed close to valves and other heavy equipment.
+
+
+
+
+                                          Fourth Class • Part A2
+                                                    Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings
+138
+
+
+
+        O BJECTIVE 4
+
+          Explain the methods used to promote good drainage of steam piping, including the
+          installation and maintenance of steam traps. Explain water hammer.
+
+
+
+
+      PIPING DRAINAGE
+      In the case of steam piping, it is necessary to constantly drain any condensate from the lines. If this is not
+      done, the condensate will be carried along with the steam and may produce water hammer and possibly
+      rupture pipes or fittings. In addition, the admission of moisture-carrying steam to turbines or engines is most
+      undesirable. The following devices are used to remove this condensate and moisture from the lines:
+           • Steam separators
+           • Steam traps
+
+      Steam Separators
+      Steam separators, sometimes called steam purifiers, are devices which, when installed in the steam line, will
+      remove moisture droplets and other suspended impurities from the steam. To accomplish this, the separator
+      either causes the steam to suddenly change its direction of flow or it imparts a whirling motion to the steam.
+      Both of these cause the moisture and other particles to be thrown out of the steam stream.
+      The separators shown in Figure 14 use baﬄes to cause the steam flow to suddenly change direction. The
+      moisture particles thus removed collect at the bottom and pass out through a drain opening.
+
+      Figure 14         Baffle Type Steam Separators
+
+
+
+
+      Steam Traps
+      The purpose of the steam trap is to discharge the condensed water from steam lines, separators and other
+      equipment, without allowing steam to escape. Also, most traps are designed to discharge air from the lines
+      or equipment.
+      Steam traps should be installed where condensate must be drained as rapidly as it accumulates, and where
+      condensate must be recovered for heating, hot water needs, or for return to boilers. They are a “must” for
+      steam piping, separators, and all steam heated or steam operated equipment.
+      There are numerous trap designs, which can be classified into three types, according to their principles of
+      operation. These classes are:
+           • Mechanical
+           • Thermostatic
+           • Thermodynamic
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings                                                      139
+
+
+Mechanical Traps
+In the mechanical trap design, use is made of either a ball or bucket float to open and close the trap outlet
+valve, depending upon whether any condensate is present within the trap body.
+The ball float trap, illustrated in Figure 15, has a hollow float. As the condensate enters, the float rises and
+opens the outlet valve. Then, as the condensate is discharged, the float sinks and closes the outlet valve.
+This type also features a bellows controlled air vent located near the top of the trap. If steam surrounds the
+bellows, the bellows expands and closes the vent outlet. However, if air (which is cooler than steam)
+surrounds the bellows, the bellows contracts and opens the vent, allowing air to escape.
+
+ Figure 15         Float Trap with Thermostatic Air Vent
+
+
+
+
+             (Courtesy of Spirax Sarco Limited)
+
+
+Figure 16 illustrates the operation of a similar type of float trap.
+
+ Figure 16         Float Trap Operation
+
+
+
+
+                             (Courtesy of Armstrong International, Inc.)
+
+The float trap works equally well whether the condensate load is light or heavy as its operation is not aﬀected
+by changes in steam pressure. It does not become air-locked upon start-up when there is a large amount of
+air present, as it will discharge this air immediately and automatically. However, the ball float trap has the
+disadvantage of being vulnerable to damage from water hammer. In addition, this type of trap is not suited
+for outdoor use because it will freeze in cold weather.
+
+
+
+
+                                            Fourth Class • Part A2
+                                                    Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings
+140
+
+      Another common mechanical trap is the inverted bucket trap, also called an inverted open-float trap. Two
+      styles are shown in Figure 17.
+      Figure 17         Inverted Bucket Trap
+
+
+
+
+                               (Courtesy of Spirax Sarco Limited)
+
+      The operating principle is the same for both styles. The bucket initially hangs down and holds the discharge
+      valve open. Condensate enters the trap and flows under the bottom edge of the bucket to fill the trap body.
+      Then the condensate will flow out through the open discharge valve at the outlet. Any steam that enters the
+      trap will collect at the top of the inverted bucket giving it buoyancy and causing it to rise, thus closing the
+      discharge valve. Air and CO2 gas also collects at the top of the inverted bucket and passes through the vent
+      at the top of the bucket to the upper part of the trap body. Figure 18 illustrates the operation of an inverted
+      bucket steam trap.
+
+      Figure 18         Operation of an Inverted Bucket Steam Trap
+
+
+
+
+                        (Courtesy of Spirax Sarco Limited)
+
+      Thermostatic Traps
+      The operation of thermostatic traps depends upon the diﬀerence in temperature between the steam and the
+      condensate. They are commonly used on radiators in steam heating systems, hence they are also known as
+      radiator traps. Figure 19 shows the construction of a bellows type (radiator) steam trap.
+      As the steam in the radiator gives up its heat to the room, it condenses to water. This water must be removed
+      from the radiator as fast as it is formed. The radiator trap is a device that allows the condensed steam or wa-
+      ter to be discharged from the radiator, but prevents any steam from discharging. Essentially, the trap consists
+      of a corrugated bellows or flat hollow disc to which is attached a valve-shaped plunger. The bellows contains
+      a volatile fluid, which boils by the heat from the steam that surrounds the bellows.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings                                                    141
+
+
+Figure 19         Thermostatic Steam Trap
+
+
+
+
+Figure 20 illustrates the operation sequence of a bellows type trap. In Figure 20 (a), only condensate is
+being discharged from the heating unit. The trap is wide open, so condensate flows freely. As steam enters
+the trap, Figure 20 (b), pressure within the bellows increases and causes it to expand. In Figure 20 (c), most
+of the condensate is drained from the heating unit. When steam completely surrounds the bellows, Figure
+20 (d), pressure forces the plunger to seat securely onto the discharge port.
+
+Figure 20         Operation of a Radiator Trap
+
+
+
+
+Another type of thermostatic trap is the bimetal steam trap shown in Figure 21. This design consists of
+bimetal strips (dissimilar metals welded together), which deflect when heated. As the condensate passes
+through the trap, its temperature will increase, deflecting the bimetal strip, which allows the valve to open
+and the condensate to flow through the trap. However, when the trap fills with steam, the bimetal strip will
+deflect downwards enough to fully close the valve.
+
+Figure 21         Bimetal Steam Trap in the Open Position
+
+
+
+
+               (Courtesy of Spirax Sarco Limited)
+
+
+
+
+                                           Fourth Class • Part A2
+                                                     Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings
+142
+
+
+      Thermodynamic Traps
+      This type of trap employs the heat energy in the steam and condensate to control its operation. One design
+      of thermodynamic trap is the impulse trap, shown in Figure 22.
+      Figure 22         Impulse Trap
+
+
+
+
+      This design consists of a piston type valve working within a control cylinder. When cool condensate enters the
+      trap, the pressure of the condensate acting upon the piston disk will lift the valve to the open position, thus
+      allowing the condensate to escape through the outlet orifice. However, a portion of the condensate,
+      instead of escaping through the outlet orifice, passes up past the piston disk into the upper part of the control
+      cylinder and then down through a small hole drilled through the centre of the piston valve to the outlet.
+      If the condensate entering the trap is at steam temperature, then the part entering the upper section of the
+      control cylinder will flash into steam as the section is at a lower pressure (outlet pressure). The large volume
+      of steam resulting will plug or choke the small hole through the centre of the valve and pressure will build up
+      above the piston disk, thus forcing the valve into the shut position.
+      Figure 23 is a cutaway view of the impulse trap.
+
+      Figure 23         Impulse Trap Cutaway View
+
+
+
+
+              (Courtesy of Yarnall Waring Co.)
+
+
+      Another design of thermodynamic trap is the disk type, shown in Figure 24.
+      In this type, the condensate entering the trap raises the disk and flows under it to the discharge. When steam
+      enters the trap, the steam expands and travels at high velocity across the underside of the disk. Some of the
+      steam also passes up to the small space above the disk. The steam, passing at high velocity under the disk,
+      causes a pressure reduction in that area and the steam above the disk, being at full pressure, forces the disk
+      down, thus closing oﬀ the outlet of the trap.
+      Details of the thermodynamic disk trap are shown in Figure 25.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings                                                    143
+
+
+Figure 24         Disk Trap                               Figure 25           Disk Trap Details
+
+
+
+
+                                                               (Courtesy of Spirax Sarco Limited)
+
+Trap Installation
+New lines must be blown clear of all foreign matter before installing the trap. The trap is installed below
+the lowest point in the system with the line leading to the trap pitched downward to assure good drainage.
+A sediment separator is always installed just ahead of the trap to prevent the entry of foreign matter. Inlet
+and outlet gate valves permit isolating the trap for inspection and cleaning. A bypass line with a globe valve
+makes it possible to rid the system of condensate by hand throttling while the trap is out of service.
+Figure 26 shows the piping arrangement. To put the trap into operation, close the valve in the outlet line,
+open the inlet valve, and allow condensate to fill the trap. When the trap is filled, open the outlet valve.
+
+Figure 26         Typical Piping Arrangement for Inverted Open Float Steam Trap
+
+
+
+
+                                 (Courtesy of Crane Limited)
+
+
+Trap Inspection and Servicing
+Frequency of inspection depends on condition of the line. To isolate the trap for inspection, close the inlet
+and outlet gate valves and open the sediment blowoﬀ or the test valve to relieve the pressure. Inspection or
+repairs can be made while the trap is in the line or the trap can be removed from the line easily by loosening
+the unions.
+
+
+
+
+                                          Fourth Class • Part A2
+                                                   Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings
+144
+
+
+      WATER HAMMER
+      Water hammer is the term used to describe a series of shocks produced by a sudden change in velocity of
+      water flowing within a pipeline.
+      When steam is introduced into a cold pipe, or when flow in a steam pipe is very slow and normal cooling
+      occurs, the steam reverting to water forms condensate. If the condensate can be removed from the pipe as
+      fast as it is being formed, there will not be any problem with water hammer occurring. However, there are
+      not always drains located at all the points where condensate may form.
+      Tests have been conducted in transparent piping, and observations indicate that water hammer occurs when
+      a bubble of steam has become enclosed by cooler condensate. Steam in the bubble transfers heat to the
+      surrounding water and then reverts to condensate. This rapid condensation leaves a low pressure void and
+      condensate rushes in to fill the void. In other words, the steam bubble implodes with the result that the
+      inrushing water from one side of the bubble is met by inrushing water from the opposite side of the bubble.
+      This causes a bang, or shock wave, generated by a collision of the masses in motion. Figure 27 illustrates the
+      progressive collapse of a steam bubble.
+      Figure 27         Collapsing Steam Bubble
+
+
+
+
+                            (Courtesy of Crane Limited)
+
+
+      Another situation that produces water hammer is the sudden stopping of a motor driven centrifugal pump
+      due to a power interruption or “trip out”. When this happens, the water in the pump discharge line will
+      stop and then reverse direction. Subsequent rapid closing of the check valve at the pump will cause water
+      hammer.
+      Water hammer will also be produced if steam is admitted to a pipe containing water or condensate. The
+      steam, on passing above the surface of the water, will raise up behind it a mass of water and thus a pocket
+      of steam will be formed. This steam will rapidly condense due to contact with the water and a vacuum will
+      be formed in the pocket. The water rushing into this vacuum will produce water hammer, which can rupture
+      piping or fittings.
+      Higher steam pressures applied to the system serve to increase the pressure diﬀerential, driving the water
+      into the collapsing void with greater ferocity. Shattered pipe fittings, broken mains or damaged equipment
+      are visible evidence of the violent results of uncontrolled water hammer.
+      Figure 28 shows how a steam trap failure, or trying to bring on a steam main faster than the trap can remove
+      the condensate, could cause water hammer to occur.
+
+      Figure 28         Condensate, form Collapsing Bubbles
+
+
+
+
+                                     Courtesy of Crane Limited
+      As shown in Figure 28, steam entering from the left overruns the cold condensate. The steam can displace
+      any air existing above the condensate so that if a bubble is formed, there is no air in the collapsing bubble
+      to cushion the impact. As the velocity of the steam increases, it causes ripples to form on top of the water.
+
+
+                                                Fourth Class • Part A2
+Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings                                                  145
+
+
+These ripples come in contact with the top of the pipe and steam chambers are formed. For this reason,
+multiple shock waves are produced. In small piping, such as in a steam heating radiator, repeated banging is
+common. When the thermostat calls for steam to be admitted to the radiator, intense banging may begin.
+As steam progresses through the radiator, residual condensate is warmed and the banging becomes less
+violent.
+Therefore, it must be stressed that before admitting steam to any piping system, all water or conden-
+sate must be positively removed from all parts of the system. Traps which are fitted to main and branch
+lines, and separators for drainage purposes, must be installed with bypass lines around them which may be
+opened to ensure positive drainage, as shown in Figure 26.
+
+
+
+
+                                         Fourth Class • Part A2
+                                                    Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings
+146
+
+
+
+        O BJECTIVE 5
+          Explain the need for piping insulation and describe materials and methods of insulation.
+
+
+
+
+      PIPING INSULATION
+      Most power plant piping systems are used to convey substances that are at temperatures much higher than
+      that of the surrounding air. Examples include the main steam and feedwater piping. To reduce the amount of
+      heat lost to the surrounding air from the hot substance, the piping is covered with insulation. The insulation
+      not only retains the heat in the hot lines but also prevents the temperature inside the power plant building
+      from becoming uncomfortably high. In addition, insulation of hot pipe lines will prevent injury to personnel
+      due to contact with the bare surfaces of the pipe.
+      In the case of piping that carries substances at a lower temperature than that of the surrounding air, insulat-
+      ing the piping will prevent sweating of the pipe and consequent dripping and corrosion.
+      A material that is suitable for use as insulation should have the following characteristics:
+           • High insulating value
+           • Long life
+           • Vermin proof
+           • Non corrosive
+           • Ability to retain its shape and insulating value when wet
+            • Ease of application and installation
+      An insulating material may be defined as one that transmits heat poorly. It has been found that substances
+      having a large number of microscopic air pockets dispersed throughout the material make the most eﬃcient
+      insulators. This is because the extremely small air spaces restrict the formation of convection currents as air
+      is a poor conductor of heat.
+
+      Piping Insulation Materials
+      Some of the more common materials used for piping insulating are:
+           • Calcium silicate
+           • Glass fibre
+           • Mineral fibre
+           • Expanded silica
+           • Elastomeric
+           • Foamed plastic
+           • Refractory fibre
+           • Insulating cement
+           • Magnesia (85%)
+           • Reflective metal insulation
+      Calcium Silicate
+      Calcium silicate is a granular insulation made of lime and silica, reinforced with organic and inorganic fibres
+      and molded into rigid forms. Service temperature range is 38°C to 650°C. Its flexibility is good. Calcium sili-
+      cate is water absorbent, but it can be dried out without deterioration. The material is non-combustible and
+      is used primarily on hot piping and surfaces.
+
+
+                                                 Fourth Class • Part A2
+Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings                                                          147
+
+
+Glass Fibre
+This is glass that has been processed into fibres and then formed into pipe covering sections, which are
+suitable for temperatures up to 454°C. It is non-combustible but is water absorbent.
+
+Mineral Fibre (Rock and Slag Wool)
+Rock and/or slag fibres are bonded together with a heat resistant binder to produce mineral fibre or wool
+available in loose blanket, board, pipe insulation, and molded shapes. Upper temperature limit can reach
+1040°C. The material has a practically neutral pH, is non-combustible, and has good sound control quali-
+ties.
+
+Expanded Silica, or Perlite
+Perlite is made from an inert siliceous volcanic rock, combined with water. Heating, causing the water to
+vaporize and its volume to expand, expands the rock. This creates a cellular structure of minute air cells
+surrounded by vitrified product. Added binders resist moisture penetration and inorganic fibres reinforce
+the structure. The material has low shrinkage and high resistance to corrosion. Perlite is non-combustible
+and operates in the intermediate and high temperature ranges. The product is available in rigid pre-formed
+shapes and blocks.
+
+Elastomeric
+Foamed resins, combined with elastomers, produce a flexible cellular material. It is available in pre-formed
+shapes and sheets. Elastomeric insulations possess good cutting characteristics and low water and vapour
+permeability. The upper temperature limit is 104ºC. Elastomeric insulation is cost eﬃcient for low tem-
+perature applications with no jacketing necessary. Resiliency is high. Consideration should be made for fire
+retardancy of the material.
+
+Foamed Plastic
+Insulation produced from foaming plastic resins creates predominately closed-cellular rigid materials.
+Foamed plastics are light weight with excellent moisture resistance and cutting characteristics. The chemical
+content varies with each manufacturer. It is available in pre-formed shapes and boards. Foamed plastics are
+generally used in the low and lower intermediate service temperature range, 150°C to 183°C. Consideration
+should be made for fire retardancy of the material.
+
+Refractory Fibre
+Refractory fibre insulations are mineral or ceramic fibres, including alumina and silica, bound with extremely
+high temperature binders. The material is manufactured in blanket or rigid form. Thermal shock resistance is
+high. Temperature limits reach 1650°C. The material is non-combustible.
+
+Insulating Cement
+Insulating and finishing cements are a mixture of various insulating fibres and binders with water and cement,
+to form a soft plastic mass for application on irregular surfaces. Insulation values are moderate. Cements may
+be applied to high temperature surfaces. Temperature limits reach 1038°C. Finishing cements, or one-coat
+cements, are used in the lower intermediate range and as a finish to other insulation applications.
+
+Magnesia (85%)
+This material is composed of magnesium carbonate with asbestos fibre. It is available in molded form for
+pipe covering and is also supplied in powdered form to be mixed with water to form an insulating cement,
+which is used to cover pipe fittings. Magnesia pipe covering is suitable for service up to 320°C.
+
+Reflective Metal Insulation
+This is a fairly new type of insulation constructed of metal reflective sheets of stainless steel, spaced and
+baﬄed to form isolated air chambers around the piping. The highly polished reflective sheets reflect the heat
+and prevent loss due to radiation, yet absorb little heat by conduction. This is used for temperatures above
+1040°C.
+
+Pipe Insulation Types
+Piping insulation is normally fabricated in half-cylindrical sections for fitting over the pipe. It is held together
+by metal wire or bands, and then covered with canvas, sheet metal, aluminium or galvanized steel.
+Some typical examples of pipe insulating sections are shown in Figure 29. Figure 29 (a) shows insulation for
+dmall diameter pipe. It is split along its length and opens up to fit over the pipe. Figure 29 (b) and (c) show the
+half-cylindrical sections of insulation for various larger size pipes.
+
+
+                                             Fourth Class • Part A2
+                                                    Unit 11 • Chapter 49 • Introduction to Piping & Pipe Fittings
+148
+
+
+      Figure 29                Molded Pipe Insulation
+
+
+
+
+                         (a)                                   (b)                            (c)
+
+
+
+      Figures 30, and 31 illustrate the molded form used for piping and piping fittings.
+
+      Figure 30         Insulated Piping Systems
+
+
+
+
+                           (Courtesy of Owens Corning)
+
+
+      Figure 31         Pipe Elbow Insulation
+
+
+
+
+                                                 Fourth Class • Part A2
+

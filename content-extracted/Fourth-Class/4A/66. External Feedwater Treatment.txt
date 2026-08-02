@@ -1,0 +1,629 @@
+                                                                          4th Class • Part A2
+
+                                                          CHAPTER 66
+
+
+                      External Feedwater Treatment
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Discuss the general principles, methods and equipment used in preparing raw feedwater for
+    steam production in a boiler.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Discuss the common impurities in raw water and their potential effects on a boiler.
+
+    2. Describe the various ways in which water is filtered to remove suspended solids.
+
+    3. Describe the purpose, processes and equipment used in boiler water softening.
+
+    4. Describe the theory, process and equipment used in deaeration.
+
+
+
+
+                                                                                                409
+                                                           Unit 15 • Chapter 66 • External Feedwater Treatment
+410
+
+
+      INTRODUCTION
+      Boiler feedwater is commonly treated before it enters the boiler. This process is called external treatment,
+      and is achieved through the addition of chemicals to the feedwater.
+      Boiler water testing is critical to the safe and eﬃcient operation of a steam plant. Poorly treated or untreated
+      water can produce corrosion, sludge, pitting, scaling and quite possibly catastrophic failure.
+      This chapter describes the main impurities found in raw water sources and explains the methods of external
+      treatment such as filtration, softening, demineralization, and deareation.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 15 • Chapter 66 • External Feedwater Treatment                                                                   411
+
+
+
+  O BJECTIVE 1
+    Discuss the common impurities in raw water and their potential effects on a boiler.
+
+
+
+
+IMPURITIES
+The water used in a boiler starts out in its raw state, containing many chemicals which are contaminants in
+the context of steam production.
+Therefore, it is necessary to treat boiler feedwater in order to prevent:
+     • sludge from depositing on boiler surfaces.
+     • scale from forming on boiler surfaces.
+     • corrosion of boiler metal.
+     • carryover of impurities with the steam leaving the boiler.
+The above four items are caused by impurities in the water being fed to the boiler. These impurities may be
+classed into the following main groups:
+     • Suspended matter
+     • Dissolved solids
+     • Dissolved gases
+     • pH values
+
+
+SUSPENDED MATTER
+Suspended matter is material not dissolved in the water, but which is floating on the surface or dispersed
+throughout the water. It consists of sand, mud, clay and organic material, such as sewage and vegetable
+matter. These impurities are usually quite visible in water.
+The sand, mud and clay will form sludge-like deposits in the bottom of the boiler shell, mud drums and
+headers. These deposits will keep the water away from the metal causing it to overheat. To prevent this
+sludge from forming, these impurities can be removed by passing the water through filters or settling tanks
+before it enters the boiler. Also, if any sludge does deposit in the boiler, it can be blown out through the boiler
+blowoﬀ connections.
+
+
+DISSOLVED SOLIDS
+These solids are dissolved in the water and so are not visible. The ones causing the most trouble in the boiler
+are these compounds of calcium and magnesium:
+         Calcium bicarbonate                 Ca (HCO3)2
+         Magnesium bicarbonate               Mg (HCO3)2
+         Calcium sulphate                    CaSO4
+         Magnesium sulphate                  MgSO4
+These cause “hardness” of the water and deposit scale within the boiler.
+
+
+
+
+                                            Fourth Class • Part A2
+                                                             Unit 15 • Chapter 66 • External Feedwater Treatment
+412
+
+      The bicarbonates of calcium and magnesium cause temporary hardness because they can easily be removed
+      from the water by heating to below its boiling point. The bicarbonates then drop out of solution and deposit
+      as a soft scale. If heating is carried out before the water enters the boiler, the soft scale will deposit in the
+      feedwater heater. If the bicarbonates are not removed before the water enters the boiler, they will form a
+      soft scale on the boiler surfaces.
+      The sulphates of calcium and magnesium cause permanent hardness since these compounds cannot be
+      removed by heating the water. They form a hard, dense scale on the boiler surfaces.
+      Deposits of either the soft bicarbonate or the hard sulphate scale are undesirable as they will keep the water
+      away from the metal of the boiler tubes and plates causing overheating of these surfaces.
+      The dissolved solids, being in solution in the water, cannot be removed by filters or settling tanks. Instead,
+      water softeners of various types are used to remove the hardness before the water enters the boiler. Also,
+      chemicals can be added directly to the boiler feedwater to prevent formation of scale on the boiler surfaces.
+      This will be discussed in the next chapter.
+
+
+      DISSOLVED GASES
+      The gaseous impurities of concern are oxygen (O2) and carbon dioxide (CO2). These are dissolved in the water
+      and can cause corrosion of the boiler metal and pipelines.
+      Oxygen produces a special type of corrosion known as pitting. These pits may be small or large and are
+      usually covered by blisters of iron oxide. Carbon dioxide corrosion produces grooves in the metal and
+      especially attacks pipe threads.
+      These gases can be removed from the water before it enters the boiler by the use of a deaerator. In the
+      deaerator, the water is heated to the boiling point, causing the gases to be driven oﬀ through a vent in the
+      top.
+      Chemicals added directly to the boiler can also be used to absorb dissolved oxygen and neutralize carbon
+      dioxide. See the chapter on internal water treatment.
+
+
+      pH VALUES
+      The condition of the boiler water in regard to its acidity or alkalinity is extremely important. If the water
+      is acidic, corrosion of the boiler metal will occur at a rapid rate. On the other hand, if the water has high
+      alkalinity, foaming within the boiler may occur and there is risk of embrittlement of the boiler metal.
+      In order to indicate the degree of acidity or alkalinity of the boiler water, a scale of numbers, called pH values,
+      from 0 to 14 is used. The pH value of the boiler water is determined by taking a sample and testing it.
+           • If the water is neutral (neither acidic nor alkaline), then its pH value is 7.
+           • If the water is acidic, its pH value will be less than 7; the more acidic the water, the lower the pH
+             value.
+            • If the water is alkaline, the pH value will be greater than 7; the more alkaline, the greater the pH
+               value.
+      If the boiler water is acidic, then the boiler metal will corrode. Although a solution with pH 7.0 is said to be
+      neutral, it will still attack steel in an acidic manner until the pH is increased to at least 8.5. It should be noted
+      that pH is a logarithmic scale; a reduction of one (1) in pH value is an increase in acidity of ten (10) times. To
+      prevent corrosion, the boiler water should be kept alkaline. Water with a pH value of 10.5 usually provides
+      the necessary alkalinity. Table 1 lists the complete scale of pH values.
+
+
+
+
+                                                   Fourth Class • Part A2
+Unit 15 • Chapter 66 • External Feedwater Treatment                  413
+
+
+Table 1             pH Scale
+
+Solution                                               pH Value
+Most Acidic                                                 0
+                                                            1
+                                                            2
+          Acidity decreases with increasing pH              3
+                                                            4
+                                                            5
+Least Acidic                                                6
+Neutral (neither acidic or alkaline)                        7
+Least Alkaline                                              8
+                                                            9
+                                                           10
+          Alkalinity increases with increasing pH          11
+                                                           12
+                                                           13
+Most Alkaline                                              14
+
+
+
+
+                                            Fourth Class • Part A2
+                                                           Unit 15 • Chapter 66 • External Feedwater Treatment
+414
+
+
+
+        O BJECTIVE 2
+          Describe the various ways in which water is filtered to remove suspended solids.
+
+
+
+
+      METHODS OF TREATMENT
+      The methods of treating boiler water can be divided into two main groups:
+           • Internal treatment
+           • External treatment
+
+      Internal Treatment
+      With modern water treatment, chemicals may be added to the water already in the boiler or in the feed-
+      water system before the water enters the boiler. In some cases, chemicals are added to the steam as well.
+      The addition of these chemicals, regardless of where they are added, is considered to be internal feedwater
+      treatment. Internal treatment of boiler water will be discussed in the following chapter.
+
+      External Treatment
+      External treatment is, traditionally, the treatment of water before it enters the boiler.
+      The methods of external water treatment that will be discussed in this chapter:
+           • Filtration
+           • Water softening
+           • Deaerating
+      Filtration
+      Most municipalities use large settling basins and filters to remove suspended matter from water before it is
+      pumped into the water supply mains for distribution to customers. These filtration systems are usually quite
+      eﬃcient and there is no need for the customer to provide additional filtration. However, the waterworks
+      in some small cities and towns only remove the coarse impurities. The water supply could still contain a
+      certain amount of finer suspended solids. Thus, it will be necessary to filter the water before it can be used
+      as boiler feedwater. Filtration also applies to industrial sites, where river or lake water is the prime source of
+      feedwater.
+      A few of the most common types of filters on the market include:
+           • Pressure
+           • Filter-aid tubular (pressure type)
+           • Cartridge
+
+
+      Pressure Filter
+      A pressure filter, shown in Figure 1, consists of a closed cylindrical vessel. The water flows downward through
+      graded layers of sand, anthracite or calcite supported by a gravel bed. Any suspended matter in the water will
+      be trapped by the porous material. The clarified water is collected at the bottom.
+      After a filter has been in service for a period of time, its bed will become plugged with suspended matter
+      that has been removed from the water. When plugging occurs, the filter must be backwashed. Backwashing
+      consists of reversing the direction of flow through the filter, thus freeing the trapped material from the bed
+      and washing it to waste.
+
+
+
+
+                                                  Fourth Class • Part A2
+Unit 15 • Chapter 66 • External Feedwater Treatment                                                                  415
+
+
+Figure 1          Pressure Filter
+
+
+
+
+                                        (Courtesy of Betz)
+
+
+Filter-Aid Tubular Filter (Pressure Type)
+This filter (Figure 2) consists of a closed cylindrical housing containing several screen-type cylindrical tubes
+covered by socks made of dacron or polyethylene filter cloth.
+A slurry of filter-aid (usually diatomaceous earth) is fed through the inlet at the beginning of the filter cycle.
+The filter-aid coats the tubes and serves as the filter medium. The upper part of the filter housing of the
+tubular filter is filled with air which is compressed by the water during the operation of the filter. When the
+filter starts to clog and requires backwashing, the inlet and outlet valves are closed and the drain valve is
+opened. The compressed air in the top of the filter forces water through the tubes in the reverse direction at
+high speed. This blasts the filter cake loose from the tubes and it is removed through the drain.
+
+
+ Figure 2          Tubular Filter-Aid Filter
+
+
+
+
+                                               Fourth Class • Part A2
+                                                           Unit 15 • Chapter 66 • External Feedwater Treatment
+416
+
+
+      Cartridge Filter
+      Cartridge filters, shown in Figure 3, are widely used for the removal of suspended solids, especially fine sol-
+      ids. The filter element consists of one or more renewable cartridges made of various types of finely woven
+      filter material process.
+
+      Figure 3          Cartridge Filter
+
+
+
+
+      When the filtered-out solids start clogging the filter and the pressure drop between the inlet and outlet
+      reaches a specified maximum value, the cartridge must be replaced.
+      Filters are frequently used in conjunction with settling tanks. In this process most of the suspended impuri-
+      ties are allowed to settle out in the settling tank and the water is then passed through the filter to remove
+      any remaining impurities.
+      The fine particles, suspended in water, tend to carry a negative surface charge. Since they all have the same
+      charge, they repel each other and therefore stay as small particles in suspension. To overcome this, a chemi-
+      cal is added that holds a surface charge that is positive. This attracts the negatively charged particles causing
+      them to collect together to form larger particles. This chemical added is called a coagulant. This chemical
+      combines with the settled solids and forms a blanket of spongy substance in the bottom section of the set-
+      tling tank or clarifier called a floc. These larger masses will settle out more readily. Flocculating agents are
+      also added in some cases to increase the amount of floc formed.
+      The most commonly used coagulants include:
+           • Aluminium sulphate Al2(SO4)3
+           • Aluminium hydroxide Al(OH)3
+           • Sodium aluminate Na2Al2O4
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 15 • Chapter 66 • External Feedwater Treatment                                                                 417
+
+
+
+  O BJECTIVE 3
+    Describe the purpose, processes and equipment used in boiler water softening.
+
+
+
+
+BOILER WATER SOFTENING
+Most dissolved solids are more soluble in hot water than cold water. The exception are the salts of calcium
+and magnesium which do not dissolve in water very well at all, but they dissolve better in cold water than
+hot. Water having dissolved calcium and magnesium compounds is referred to as “hard” water. Since cold
+water is pumped into the boiler and heated, the hardness salts tend to come out of solution in the boiler on
+the heating surfaces where they cause scale formation. To minimize the formation of scale, these hardness
+compounds must be removed from the water before the water enters the boiler.
+The hardness causing salts can either be removed completely or changed to salts that are more soluble in
+hot water than in cold water. For example, sodium salts are very soluble in hot water. If the calcium and
+magnesium are removed and replaced with sodium, the water will no longer be hard and scale will not be
+formed. The process of removing the calcium and magnesium and replacing them with sodium is called wa-
+ter softening.
+The common types of water softeners include:
+     • Lime-soda
+     • Sodium zeolite
+     • Demineralizers
+
+Lime-Soda Softeners
+The lime-soda softener is a method of removing scale-forming dissolved solids, such as calcium and
+magnesium compounds, from the feedwater. Calcium hydroxide, Ca (OH)2 (lime) and sodium carbonate,
+Na2CO3 (soda), are added to the water, causing the scale-forming dissolved solids to precipitate (drop out of
+solution) in the softener. The sodium from the soda replaces calcium and magnesium dissolved in the water,
+making the water “soft ”. If, for example, there is calcium carbonate in the water entering the softener, it will
+be changed to sodium carbonate.
+Lime-soda softeners are classified into two general types according to whether the water is heated or not
+during the process. Hot process softening refers to the type where the water is heated during the treatment,
+while Cold process softening is the name given to the type involving unheated water. Of the two, the hot
+process is more commonly used for boiler feedwater treatment.
+The sketch in Figure 4 represents the general arrangement of the hot process softener. The raw water
+enters at the top where it is heated by exhaust or live steam and mixes with the calcium hydroxide and sodium
+carbonate, which are also introduced at the top of the softener.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                           Unit 15 • Chapter 66 • External Feedwater Treatment
+418
+
+
+      Figure 4          Hot Process Lime-Soda Softener
+
+
+
+
+                                 (Courtesy of Betz)
+
+      As the chemical reactions take place, precipitates form and settle as sludge at the bottom of the sedimenta-
+      tion tank where they can be removed as required. Part of the sludge forms a blanket through which the water
+      passes on its way to the outlet. Some of this sludge is recirculated to the top of the tank by means of a pump
+      to aid in the formation of precipitates.
+      The sludge is periodically blown down to remove the precipitates and the softened water, leaving the
+      softener, is usually passed through a pressure filter to remove any suspended matter.
+      An advantage of the hot process softener is that large quantities of water can be treated in a relatively small
+      unit. The high temperature obtained during the process increases the eﬃciency of the chemical treatment.
+
+      Sodium Zeolite Softening
+      The sodium zeolite softener uses the principle of cation exchange to convert scale-forming calcium and
+      magnesium salts dissolved in the water into soluble, non-scale-forming sodium salts.
+      When water contains certain compounds, such as salts in solution, the compounds break down (dissociate)
+      to form positively charged cations and negatively charged anions. For example, if the water contains the
+      scale-forming salt, calcium sulphate (CaSO4), then it will be in solution in the form of Ca (calcium) cations and
+      SO4 anions.
+      The same applies to the scale-forming magnesium salts, such as magnesium bicarbonate, Mg (HCO3)2. In
+      solution, this salt will be in the form of Mg (magnesium) cations and HCO3 anions.
+      By removing the calcium and magnesium cations from the water and replacing them with sodium (Na)
+      cations, the salts are converted into sodium salts, namely sodium bicarbonate (NaHCO3) and sodium
+      sulphate (Na2SO4) which are highly soluble and do not produce scale in the boiler.
+
+
+
+                                                 Fourth Class • Part A2
+Unit 15 • Chapter 66 • External Feedwater Treatment                                                              419
+
+
+The sodium zeolite softener consists of a pressure tank partially filled with a granular exchange material
+called zeolite, a styrene-based resin. The zeolite is charged with a large amount of sodium cations. When wa-
+ter containing calcium and magnesium salts is passed through the zeolite, it removes the Ca and Mg cations
+from the water and exchanges them for Na cations. In other words, a cation exchange takes place resulting in
+the conversion of the hardness causing Ca and Mg salts into non-hardness causing soluble Na salts.
+Expressed in chemical formulae, using the letter Z to represent the zeolite material, the softening process by
+cation exchange is as follows:
+        Ca(HCO3)2 + Na2Z → CaZ + 2NaHCO3
+or      MgSO4 + Na2Z → MgZ + Na2SO4
+When the zeolite material has given up all its Na cations in exchange for the Ca and Mg cations, it has to be
+regenerated before it can resume the softening process. The regeneration is done by removing the zeolite
+softener from service and filling it with a strong sodium chloride (NaCl) solution (brine).
+The zeolite then absorbs the Na cations from the brine and discards the Ca and Mg cations to the brine as
+shown in the following formulae:
+        CaZ + 2NaCl → Na2Z + CaCl2
+or      MgZ + 2NaCl → Na2Z + MgCl2
+The brine, now containing the Ca and Mg cations, is then flushed to the sewer and the zeolite bed is rinsed
+with water. The softener is then returned to service until regeneration is again necessary.
+Figure 5 shows the arrangement of the zeolite softener together with a regenerant brine tank. The zeolite or
+exchange material is supported on a bed of gravel or anthracite and is contained in a steel pressure tank.
+
+Figure 5          Zeolite Softener Arrangement
+
+
+
+
+                                          Fourth Class • Part A2
+                                                           Unit 15 • Chapter 66 • External Feedwater Treatment
+420
+
+      The four main steps in the operation of a zeolite softener include:
+           • Service
+           • Backwash
+           • Regeneration
+           • Rinsing
+
+
+      Service (Softening)
+      Referring to Figure 5, by opening valves A & E and then closing B, C, D and F, the hard water enters the top of
+      the softener and travels downward through the bed of zeolite. The Ca and Mg ions of the salts in the water
+      are exchanged for the Na ions held by the zeolite. The softened water leaves the softener at the bottom.
+
+      Backwash
+      When the zeolite becomes exhausted, the softener is taken out of service and backwashed by manipulating
+      the valves so that raw water enters at the bottom and flows upward through the bed to the wash water
+      collector and then to waste. The backwashing serves to separate and clean the bed.
+
+      Regeneration
+      By opening valves D & F and then closing A, B, C & E, untreated or raw water is admitted to an ejector or
+      eductor. The water flowing through the ejector produces a vacuum, which draws the brine up from the re-
+      generant or brine tank, and the brine is then forced into the softener just above the surface of the zeolite
+      bed. The Na ions of the brine solution exchange place with the Ca and Mg ions held by the zeolite.
+      The regeneration is then followed by a slow rinse where the brine is shut oﬀ but the water continues to flow
+      through the eductor. This water flow pushes the brine through the softener at the same speed until all the
+      brine has passes through and the resin has all been regenerated for the same length of time. The brine, dis-
+      charged to sewer, contains the calcium (Ca) and the magnesium (Mg) ions.
+
+      Rinsing
+      Rinsing, also called fast rinse, is done with water passing in through the top of the softener and down through
+      the resin bed as when the unit is in service, except the water is discharged to waste. To accomplish this, valves
+      A & D are opened and B, C, E & F are closed. This removes any residual brine and hardness ions remaining in
+      the bed. When hardness tests taken on the water leaving the softener show that all salts have been rinsed
+      out, the softener is put back into service.
+      Instead of having a number of valves to control the operation of the softener, as shown in Figure 5, many
+      softeners have a master “multiport” valve. Figure 6 illustrates how the various operations of the softener are
+      controlled by placing a single lever in certain positions.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 15 • Chapter 66 • External Feedwater Treatment                                 421
+
+
+Figure 6          Master Valve Positions
+
+
+
+
+  SERVICE - Raw water enters                  BACKWASH - Raw water enters
+  valve, flows from top of tank to            valve, flows from bottom of tank to
+  bottom where softened water is              top, returns to valve and out to
+  collected and directed through              drain.
+  valve to service.
+
+
+
+
+  REGENERATION - Raw water                    RINSING - Raw water enters
+  enters valve, draws in brine, flows         valve, flows from top of tank to
+  down through the bed to bottom of           bottom where water is directed
+  tank, returns to valve and out to           through valve to drain.
+  drain.
+
+
+
+Troubleshooting of Zeolite Softeners
+The capacity of zeolite softeners depends on such factors as:
+    • quantity, type and condition of the exchange material
+    • amount of dissolved minerals in the water
+    • amount and strength of regenerant used
+    • mechanical condition of the softener and regenerating equipment
+
+
+
+
+                                           Fourth Class • Part A2
+                                                          Unit 15 • Chapter 66 • External Feedwater Treatment
+422
+
+      Problems may be encountered in the operation of a softener. These problems are usually indicated either by
+      a reduction in capacity or incomplete softening of the water. The causes of these problems can be divided
+      into the following groups:
+          1. A change in water quality - surface waters usually change in hardness from season to season which
+             aﬀects softener capacity. For example, if a sodium zeolite softener is rated to soften 11 350 L of
+             water when the hardness of the raw or untreated water is 120 ppm (parts per million), and the hard-
+             ness of the water increases to 160 ppm, the capacity of the softener will be reduced to:
+                      120
+                      ____ x 11 350 L = 8513 L
+                      160
+
+              On the other hand, a drop in hardness would increase the capacity. For example, if the hardness drops to
+              100 ppm, the capacity of the above softener would increase to:
+                       120
+                      ____ x 11 350 L = 13 620 L
+                       100
+
+
+              Changes in capacity due to varying hardness in the raw water are to be expected and should not
+              worry the operator.
+          2. Improper flow rates - the maximum flow rates during the softening and backwash cycles should
+             not exceed those recommended by the manufacturer. An excessive flow during softening results in
+             insuﬃcient softening. Excess flow during backwash will cause zeolite material to be washed out of
+             the softener.
+          3. Improper brine injection during regeneration - the amount and strength of the brine injected into
+             the softener during regeneration should be as recommended by the manufacturer. Erratic brine
+             injection can be caused by an insuﬃcient amount of salt for dissolution in the tank, a worn injector,
+             a defective float valve in the tank or a malfunctioning sequence timer.
+          4. Fouled exchange material - contaminants in the supply water, such as suspended solids, iron, oil or
+             microbiological growth in the zeolite bed hamper the proper reaction in the softener resulting in
+             reduced output or improper softening.
+          5. Mechanical defects - broken or plugged baﬄes, distributors or collecting headers cause poor
+             distribution of water or brine solution and channelling. The result is again reduced capacity and poor
+             softening. Leaking valves cause contamination of the softened water by the raw water.
+          6. Loss of exchange material by attrition - there is a slow wearing down of the surface of the beads. The
+             amounts of fines produced and washed out of the softener is typically about 3% per year of the total
+             amount of beads, resulting in a corresponding drop in capacity of 3% per year.
+
+      Demineralizers
+      Demineralizers, used when mineral-free water is required, consist of two ion exchangers, as shown in
+      Figure 7. The first exchanger is a hydrogen cation exchanger which works on the same principle as the
+      sodium zeolite exchanger described above; however, instead of exchanging the cations of the salts in the water
+      for sodium ions, the exchange material supplies hydrogen ions. The exchanger not only removes calcium and
+      magnesium cations, but it also removes sodium and all other cations as shown in the following formulae:
+
+              CaSO4 + H2Z → CaZ + H2SO4
+           Ca(HCO3)2 + H2Z → CaZ + 2H2O + 2CO2
+               2NaCl + H2Z → Na2Z + 2HCl
+      As seen in these formulae, the salts dissolved in the water entering the cation exchanger are converted into
+      acids, such as sulphuric and hydrochloric acid, as well as into carbon dioxide and water.
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 15 • Chapter 66 • External Feedwater Treatment                                                              423
+
+
+Figure 7          Demineralizer Arrangement
+
+
+
+
+The acid containing water now enters the second exchanger which contains anion exchange material charged
+with hydroxide (OH)- anions. When the water passes through the exchange bed; the anions of the acids
+(acid radicals) are exchanged for hydroxide anions.
+        H2SO4 + Z(OH)2 → ZSO4 + 2H2O
+        2HCl + Z(OH)2 → ZCl2 + 2H2O
+
+
+Summing up the process in a demineralizer:
+    1. In the cation exchanger, the cations of the salts in the water are exchanged for hydrogen ions, thus
+       converting the salts into acids, CO2 and water.
+    2. In the anion exchanger, the anions of the acids in the water are exchanged for hydroxide ions, thus
+       converting the acids into water.
+    3. The water leaves the demineralizer practically free of minerals.
+
+
+When the exchange materials in the ion exchangers become exhausted, they have to be regenerated in a
+similar manner as described for the sodium zeolite softener. However, instead of using a brine solution, the
+cation exchanger is recharged by passing a diluted solution of sulphuric acid through the bed. The following
+formula shows one of the reactions:
+        CaZ + H2SO4 → H2Z + CaSO4
+Thus, the exchange material recharges by rejecting the Ca, Mg and Na cations and attracting the H2 cations
+from the acid. The salts formed during regeneration are rinsed out and discharged to waste.
+The anion exchanger is regenerated by passing a diluted solution of caustic soda through the bed, and the
+following chemical formula shows one of the reactions taking place:
+        ZSO4 + 2NaOH → Z(OH)2 + Na2SO4
+This exchanger’s material rejects the acid radicals and attracts the hydroxide anions. The sodium salts formed
+are rinsed out and discharged to waste.
+After regeneration of both exchangers, the demineralizer is ready for service.
+
+
+
+
+                                          Fourth Class • Part A2
+                                                          Unit 15 • Chapter 66 • External Feedwater Treatment
+424
+
+
+
+        O BJECTIVE 4
+          Describe the theory, process and equipment used in deaeration.
+
+
+
+
+      DEAERATION
+      Dissolved oxygen and carbon dioxide in the feedwater cause corrosion in boilers. The term deaeration
+      refers to the removal of dissolved gases, such as oxygen and carbon dioxide, from the water by raising its
+      temperature to the boiling point and allowing the released gases to be vented to the atmosphere. The process is
+      assisted by scrubbing the water with a flow of steam to sweep away the released gases from the water.
+      The removal of these gases is carried out in a vessel known as a deaerator and, after deaeration, the water is
+      pumped from the deaerator to the boiler. An outline sketch of a deaerator is shown in Figure 8 and a cutaway
+      view is shown in Figure 9.
+
+      Figure 8          Deaerator (Outline)
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 15 • Chapter 66 • External Feedwater Treatment                                                            425
+
+
+Figure 9         Deaerator (Cutaway)
+
+
+
+
+Referring to Figures 8 and 9, the inlet water enters the heater compartment through spray nozzles and is
+heated by steam rising from the scrubber compartment. The heated water then flows down into the scrubber
+section where it is scrubbed by the steam entering through a central pipe. The steam and the gases scrubbed
+from the water then rise through the heating compartment, where most of the steam is condensed, to the
+vent condenser chamber. The water spray in this chamber condenses any remaining steam and the gases
+then pass out through the vent.
+The steam used for heating and scrubbing of the water in most types of deaerators is exhaust steam from
+some source. If exhaust or waste steam is not available, live steam can be used after reduction of pressure.
+The operating pressure is usually about 70 to 100 kPa.
+
+
+
+
+                                         Fourth Class • Part A2
+

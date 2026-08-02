@@ -1,0 +1,1004 @@
+                                                                               4th Class • Part A2
+
+                                                             CHAPTER 57
+
+                                                        Introduction to
+                                                    Boiler Combustion
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Discuss the basic theory of combustion in a boiler, and the equipment used to provide
+    proper combustion conditions.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the principles of combustion, combustion equations and the relationships
+       between theoretical and excess air.
+
+    2. Describe the three general classes of boiler fuels.
+
+    3. Describe the firing methods used in the combustion of various fuels, the effects of
+       combustion on refractory and how the flow of fuel is controlled.
+
+    4. Describe flue gas analysis and its relationship to boiler efficiency.
+
+
+
+
+                                                                                                     273
+                                                     Unit 13 • Chapter 57 • Introduction to Boiler Combustion
+274
+
+
+      INTRODUCTION
+      The term “combustion” refers to the burning of a fuel in a boiler furnace to produce heat. It is important
+      that the Power Engineer understands this process because, if the combustion is not carried out in the proper
+      manner, then the fuel will not be completely burned and less heat per kilogram of fuel will be produced.
+      Therefore, more fuel than necessary will have to be fed to the furnace with a resulting higher fuel bill. In
+      addition, if the combustion is not carried out in a proper manner, there will be a danger of explosions
+      occurring in the furnace.
+      In order to understand the basic process of combustion, it is necessary to know what components the vari-
+      ous fuels contain and what part they play in the combustion process.
+
+
+
+
+                                               Fourth Class • Part A2
+Unit 13 • Chapter 57 • Introduction to Boiler Combustion                                                         275
+
+
+
+  O BJECTIVE 1
+    Describe the principles of combustion, combustion equations and the relationships
+    between theoretical and excess air.
+
+
+
+COMBUSTION
+All fuels, whether in solid, liquid or gaseous state, are composed of combustible and non-combustible
+elements. The combustible elements include:
+     • Hydrogen
+     • Carbon
+     • Sulphur
+The non-combustible elements include, in variable quantities:
+     • Moisture
+     • Ash
+     • Carbon dioxide
+     • Other trace elements
+Some of the combustible elements may be chemically united, such as hydrogen and carbon, called volatile
+matter or hydrocarbons. Occasionally, in gaseous fuels, the carbon is combined with oxygen and denoted
+as carbon monoxide (CO), a combustible gas which can also be produced during an incomplete combustion
+process.
+Moisture (H2O) is another example of a combustible element combined with oxygen; two atoms of hydrogen
+combine with one atom of oxygen forming one molecule of water. The presence of moisture in a fuel, such
+as coal, may be due to the absorption of moisture from the atmosphere or from hydrogen and oxygen in the
+fuel being chemically combined prior to combustion.
+
+Theory of Combustion
+In the process of combustion, the main combustible elements of the fuel, carbon, hydrogen and sulphur,
+combine chemically with oxygen from the air. As a result of this combination, heat is produced. Thus, com-
+bustion is the rapid oxidation of a fuel whereby large quantities of heat are produced.
+To ensure complete combustion of the fuel in the furnace, the following conditions must be fulfilled:
+         1. Enough air must be supplied to the furnace to provide suﬃcient oxygen to combine with all the
+            combustible elements of the fuel.
+         2. The air and fuel must be thoroughly mixed together (known as turbulence) so that each particle
+            of fuel can come in contact with the necessary oxygen.
+         3. The temperature in the furnace must be high enough to ignite the fuel as it enters.
+          4. The furnace must be large enough to allow suﬃcient time for the combustion to be completed
+             before the gases strike the cooler areas of the heating surfaces.
+The above conditions may be summed up as enough air plus enough time, temperature and turbulence.
+The last three terms are often referred to as the three T’s of combustion. In other words, the requirements
+for proper combustion are the three T’s plus enough air. If poor combustion is taking place in a furnace, then
+one or more of the four conditions is not being met.
+
+
+
+
+                                          Fourth Class • Part A2
+                                                                    Unit 13 • Chapter 57 • Introduction to Boiler Combustion
+276
+
+
+      Products of Complete Combustion
+      Of the combustible elements in a fuel, carbon usually forms the greatest percentage. If the combustion is
+      complete, each atom of carbon combines with two atoms of oxygen to produce gaseous carbon dioxide
+      (CO2), plus heat.
+      The hydrogen in a fuel combines with the oxygen to produce water vapour (H2O) plus heat.
+      The sulphur in the fuel combines with oxygen to produce gaseous sulphur dioxide (SO2), plus heat.
+      The combustion process can be expressed in simple chemical equations, which represent the combination of
+      these combustible elements with oxygen during complete combustion (Equations 1–3):
+          1. Carbon + Oxygen → Carbon Dioxide
+                   C    +       O2        →             CO2
+          2. Hydrogen + Oxygen → Water Vapour
+                   2H2 +             O2       →         2H2O
+          3. Sulphur + Oxygen → Sulphur Dioxide
+                  S +     O2 →          SO2
+      The non-combustible elements of fuel will not combine with oxygen, but will form ash or pass through the
+      furnace unchanged.
+
+      Products of Incomplete Combustion
+      If any of the requirements for complete combustion are missing, then the combustible elements will
+      not combine completely with oxygen. Equations 4–7 represent the incomplete combining of oxygen and
+      combustibles.
+          4. Carbon + Insuﬃcient oxygen → Carbon monoxide
+                  2C    +                     O2         →         2CO
+      Equation 4 shows the formation of carbon monoxide instead of carbon dioxide. This reaction is undesirable
+      because carbon monoxide is a combustible compound and, in passing out of the furnace without burning, it
+      represents a loss of heating value and a waste of fuel, as well as a contributing factor to pollution. However,
+      if the carbon monoxide combines with more oxygen before leaving the furnace, then its combustion will be
+      complete and carbon dioxide will be formed (Equation 5).
+          5. Carbon monoxide + Oxygen → Carbon dioxide
+                  2CO                     +        O2   →         2CO2
+      Equation 6 shows the formation of free hydrogen. This process is undesirable because hydrogen is a combus-
+      tible element, which, if not burned, will represent a waste of fuel and a loss of heating value.
+          6. Hydrogen + Insuﬃcient oxygen → Water Vapour + Free hydrogen
+                  3H2       +                  O2             →      2H2O    +          H2
+      Similarly, the formation of free sulphur (Equation 7) is undesirable because, being combustible; it represents
+      a waste of fuel. In actual practice, the sulphur in most fuels is considered to be an impurity because, although
+      it is a combustible element, it tends to produce corrosive acids in the presence of water. The sulphur dioxide
+      discharged into atmosphere also contributes to air pollution.
+          7. Sulphur + Insuﬃcient oxygen → Sulphur dioxide + Free sulphur
+                  2S +            O2        →          SO2        +      S
+      Hydrogen is extremely reactive and will normally burn completely and the amount of sulfur in most fuels is
+      very small. Therefore, the main concern with incomplete combustion is the formation of carbon monoxide.
+      However, if the combustion reaction is very poor, free carbon can be produced. This occurs when carbon
+      in the fuel is vaporized but some does not combine with any oxygen; as it leaves the combustion zone and
+      cools, it turns back to solid carbon particles, resulting in black smoke. Note that the formation of carbon
+      monoxide does not create visible smoke because it is a colourless gas.
+
+
+
+
+                                                               Fourth Class • Part A2
+Unit 13 • Chapter 57 • Introduction to Boiler Combustion                                                           277
+
+
+Combustion Air and Excess Air
+Air is basically composed of a mixture of oxygen and nitrogen. The approximate proportions are 21 percent
+oxygen and 79 percent nitrogen, by volume. The other components are low in concentration and will be as-
+sumed to be zero.
+The oxygen required for complete combustion must be obtained from the air supplied to the furnace. The
+amount of air required to supply just enough oxygen for complete combustion is called the theoretical air.
+However, in actual practice, it is necessary to supply more than this theoretical amount of air in order to
+make sure that all particles of fuel come in contact with oxygen. The amount of air in excess of the theoretical
+air is called excess air. It is usually expressed as a percentage of the theoretical air.
+
+Example 1:
+If the theoretical amount of air required for the complete combustion of 1 kg of coal is 12 kg and if the actual
+amount of air used in the furnace is 18 kg for every kilogram of coal, what is the excess air?
+
+Solution
+The amount of air in excess of 12 kg is 6 kg (18 - 12 = 6). Expressed as a percentage of the theoretical air
+(12 kg), this would be:
+           6 x 100% = 50% (Ans.)
+         ___
+          12
+The percentage of excess air required for proper combustion of a fuel may vary from 10% to 60% or even
+higher. The amount required will depend upon:
+    1. The time available for the fuel to mix with the air before it comes in contact with the relatively cool
+       heating surfaces and is cooled below ignition temperature. (Time)
+    2. How well the fuel and air can be mixed together. (Turbulence)
+    3. The temperature existing within the furnace. (Temperature)
+Therefore, it can be seen that a gaseous fuel, such as natural gas, that can easily be mixed with the combus-
+tion air will require less excess air than a solid fuel such as coal.
+It is desirable to reduce the amount of excess air supplied to the furnace as much as possible since the air is
+heated to a high temperature in the furnace, and therefore carries a large amount of heat out through the
+stack. In addition, the power required for forced and induced draft fans will decrease if less air is supplied.
+On the other hand, if the excess air is reduced too much, then there will be the possibility of incomplete
+combustion occurring, resulting in the formation of carbon monoxide and free hydrogen, as explained
+previously.
+
+Flue Gases
+Analyzing the chemical composition of the burned gases after they leave the furnace enables the operator to
+ascertain whether complete combustion has been attained. A typical composition of burned gases, denoted
+from now on as flue gases, may consist of CO2, H2O, SO2, O2, N2 and possibly ash in a finely divided state.
+The presence of oxygen is due to supplying more air than theoretically is required to assure complete
+combustion.
+The nitrogen (N2) is contained in the combustion air. Air by weight is composed of 23% oxygen and 77%
+nitrogen and, in terms of volume, 21% oxygen and 79% nitrogen. Nitrogen is actually a waste product be-
+cause it is heated in the furnace and leaves the chimney at a relatively high temperature. The heat contained
+in the nitrogen represents a heat loss as it will be lost into the atmosphere. For this reason, the amount of
+excess air should be reduced to a minimum. The ideal amount required is determined by the following fac-
+tors:
+     • Composition and condition of the fuel fired.
+     • Method used for burning the fuel.
+For example, coal ground to a fine powder will require less excess air than coal supplied to the furnace in the
+form of large particles.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                        Unit 13 • Chapter 57 • Introduction to Boiler Combustion
+278
+
+      The approximate amounts of excess air typically required for the various firing methods and types of fuels,
+      as shown in Table 1.
+
+      Table 1                 Characteristics of Fuel Oil
+
+                                                 Excess Air            O2%
+
+                              Stoker firing        30 - 35%          6 - 7%
+      Coal
+                              Pulverized           15 - 20%          3 - 4%
+
+      Fuel Oil                                          15%             3%
+
+      Gaseous Fuel                                      10%             2%
+
+
+      If an insuﬃcient amount of air is supplied, or any other requirement for complete combustion is not met, the
+      result will be incomplete combustion indicated by CO or, under the most adverse conditions, soot (carbon)
+      appearing in the flue gases. This residue represents a serious waste of fuel and, in addition, the possibility of
+      a furnace explosion exists due to pockets of CO being formed in parts of the furnace.
+
+      Air Supply to Boiler or Furnace Room
+      It is extremely important that adequate openings be provided to allow suﬃcient outside air to enter the
+      boiler room for the satisfactory combustion of the fuel.
+      These openings must be in addition to doors and windows which are usually kept shut in cold weather.
+      A shortage of combustion air results in incomplete combustion of the fuel, which, in turn, can cause:
+           • Sooting of heating surfaces
+           • Plugging of gas passages
+           • Poor heat transfer
+           • Increased fuel consumption
+           • The possibility of a disastrous explosion, when firing oil or gas
+           • Carbon monoxide poisoning to anyone entering the room
+      CGA Bl49.1, the Installation Code for Natural Gas Burning Appliances and Equipment, specifies standards
+      for the type, location and size of outside air supply inlets with regard to gas burning equipment of various
+      capacities with natural or mechanical draft. Strict adherence to this code is required.
+
+
+
+
+                                                  Fourth Class • Part A2
+Unit 13 • Chapter 57 • Introduction to Boiler Combustion                                                           279
+
+
+
+  O BJECTIVE 2
+    Describe the three general classes of boiler fuels.
+
+
+
+
+FUELS
+Fuels can be classified into three groups:
+     • Solid
+     • Liquid
+     • Gaseous
+
+Solid Fuels
+Solid fuels used as fuel in boilers include:
+     • Coal
+     • Wood and Other Biomass
+     • Refuse
+Coal
+Coal is composed of carbon, hydrogen, oxygen, sulphur, nitrogen, moisture and ash. Of these components,
+only carbon, hydrogen and sulphur are combustible. The hydrogen is combined with some of the carbon to
+form hydrocarbons, called volatile materials since they pass oﬀ as gas when the coal is heated. The remain-
+ing carbon, that not combined with hydrogen, is referred to as fixed carbon. The sulphur represents a very
+small percentage of a coal’s composition and, although it is combustible, it is considered an impurity since its
+combustion product, sulphur dioxide, tends to produce corrosion in the boiler and chimney and also
+contributes to air pollution.
+
+Wood and Other Biomass
+Historically, wood and other natural organic materials were an important source of boiler fuel. The growth
+in pulp and paper and wood manufacturing industries, combined with the development of coal, oil and gas
+(which are more concentrated and transportable sources of chemical energy) led to the decline of wood as
+a fuel. Nevertheless, the byproducts of wood processing, such as bark, chips and sawdust, continue to be
+used as fuel in favorable situations, such as pulp and paper production. These materials are often referred to
+collectively as hog fuel.
+The use of residual organic materials like sugar cane stalks, animal waste, and shells from nuts as fuels is
+also common to the food industries and community waste processing plants. Recently, the term biomass has
+been applied collectively to this type of fuel.
+
+Refuse
+The burning of household garbage is common in many areas of North America and Europe due to the
+problems of disposing of this waste using landfills. Specially designed refuse boilers can eﬀectively burn the
+waste material and modern flue gas treatment systems can reduce harmful emissions to acceptable levels.
+These operations have become commercially viable since they can charge the municipalities to dispose of
+the garbage and use the steam generated to drive turbines and produce electrical power that can also be
+sold. In addition, many refuse plants sell steam to adjacent industrial facilities. The refuse may be processed
+before combustion to remove recyclable materials or simply burned and only the ferrous metals recovered
+from the ash using magnetic separators.
+
+Liquid Fuel
+Liquid fuels used for boiler firing include fuel oil.
+
+
+
+
+                                               Fourth Class • Part A2
+                                                             Unit 13 • Chapter 57 • Introduction to Boiler Combustion
+280
+
+
+      Fuel Oil
+      Fuel oils are derived from petroleum. Petroleum, called crude oil in its unrefined state, is a mixture of a large
+      variety of hydrocarbon compounds varying from very light hydrocarbons in the gaseous state through a
+      range of progressively heavier hydrocarbons in the liquid state to very heavy hydrocarbons in the semisolid
+      state.
+      In the refinery, the fractional distillation process is used to separate crude oil into a number of distinguish-
+      able groups according to specific characteristics: boiling point, specific gravity and viscosity. These groups
+      include:
+           • Gases such as methane and ethane
+           • Gasoline
+           • Jet fuel
+           • Kerosene
+           • Diesel fuel
+           • Light fuel oils
+           • Lubricating oils
+           • Heavy oils
+            • Residue
+      The distinction between these groups is not always sharply defined; they may overlap. For example, the die-
+      sel fuel range overlaps the light fuel oil range.
+      This overlapping means that some diesel fuels are quite similar in composition and characteristics to light
+      fuel oils. In fact, No. 2 diesel fuel is nearly identical to No. 2 fuel oil, the most widely used oil for packaged
+      firetube boilers.
+      The main components of fuel oils are carbon and hydrogen combined as hydrocarbons.
+      They also contain small amounts of oxygen, sulphur, nitrogen and traces of ash. Fuel oils are classified into
+      grade numbers according to such characteristics as:
+          1. Relative density (specific gravity) - the ratio of the mass of a certain volume of oil to the mass of an
+             equal volume of water.
+          2. Viscosity - a measure of the internal resistance of the oil to flow.
+          3. Flash point - the lowest temperature at which the fuel oil gives oﬀ suﬃcient vapour to ignite when
+             exposed to an open flame.
+      The flash point is a good indication of the fire hazard involved in the storage and pumping of the oil. Since
+      the flash point of fuel oils is well above ambient temperatures, they are relatively safe fuels to store, even
+      inside a building.
+      Table 2 shows the various classes of fuel oil, their application and the average values of the characteristics
+      discussed above.
+
+      Table 2                  Characteristics of Fuel Oil
+
+          Commercial                Relative                  Viscosity           Minimum
+            Grade                    Density                    SSU*             Flash Point          Application
+             No.                    at 15.5°C                  at 38°C          °C         °F
+                 1                     0.815                     31             37.8      100        Light Domestic
+
+                 2                     0.86                    32 - 39          37.8      100      Medium Domestic
+
+                 3                     0.92                    45 - 120         54        130        Light Industrial
+
+                 4                     0.95                   140 - 700         54        130      Medium Industrial
+
+                 5                     0.98                  900 and up         66        150       Heavy Industrial
+
+      *SSU stands for Saybolt Seconds Universal. See chapter entitled Lubrication Principles for explanation of this
+      unit.
+
+                                                    Fourth Class • Part A2
+Unit 13 • Chapter 57 • Introduction to Boiler Combustion                                                           281
+
+
+Grades 1 and 2, often called furnace oils, have a relatively low viscosity and relative density. They do not
+require heating before being fired in the boiler furnace.
+Grade 2 oil is the most popular fuel oil for domestic and small commercial or industrial furnaces and boil-
+ers.
+Grades 4, 5 and 6 are heavier oils with higher viscosities. They require heating during storage and pumping,
+and additional heating, usually to about 95°C, before they can be satisfactorily burned in a furnace.
+Fuel oils have certain advantages over coal as a boiler fuel including:
+     • Less storage space is required.
+     • The amount fed to the furnace is more easily controlled.
+     • Less handling equipment and labour is required.
+    • They burn more cleanly (less residuals) and are eﬃcient to use.
+Two major disadvantages are that oil is more expensive and less abundant than coal.
+Gaseous fuels used for combustion in boilers include:
+     • Natural gas
+     • Liquefied petroleum gases
+
+Natural Gas
+Natural gas is obtained from gas wells drilled in gas-bearing rock formations or as a by-product from oil wells.
+Processing is usually required to remove any undesirable components before it is piped to the markets. The
+main components of natural gas supplied to the consumer are the hydrocarbons, methane (80–90%) and
+ethane (10–20%). It also may contain traces of propane, butane, nitrogen, oxygen, carbon dioxide and
+hydrogen sulphide. Although natural gas may be more expensive per kilojoule than oil in some areas, the
+cost of heating, compressing, and additional maintenance required makes natural gas the best choice where
+it is available. However in most cases, a secondary fuel such as oil is normally required because when the
+residential demand for natural gas is high, the gas company may curtail industrial users.
+The advantages of natural gas as a boiler fuel are:
+     • No ash is produced when gas is burned.
+     • Little handling equipment is required.
+     • The amount fed to the furnace is easily controlled.
+     • It is easily mixed with air.
+     • It is very clean - no spills, no mess, no residue.
+     • No storage space is required.
+
+However, natural gas is more expensive than coal and (in some locales) oil and requires long pipelines for
+transmission from its source to the heating plant. The relative economics of cost and supply for natural gas
+and oil will be dependent on a number of factors and will be specific to a given location.
+
+Liquefied Petroleum Gases (LPG)
+Liquefied petroleum gases are petroleum products consisting of light hydrocarbons (butane, propane or a
+mixture of the two) which exist in the gaseous state at atmospheric pressure, but can be condensed to form
+a liquid by the application of moderate pressure. In other words, they are petroleum gases that can be easily
+liquefied.
+As a liquid, the product takes as little as 1/120th of the space it needs as a gas, making it easily stored
+and transported and then burned as a gas. The liquid is converted to gas by reduction of the pressure and
+absorption from the surrounding area of the latent heat required for evaporation. The boiling point of bu-
+tane at atmospheric pressure is 0°C, and that of propane is -42°C. These gases burn completely and cleanly
+with a bright flame. These fuels are commonly used for pilot flames on oil fired boilers where natural gas is
+not available.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                       Unit 13 • Chapter 57 • Introduction to Boiler Combustion
+282
+
+
+      Fuel Heating Value
+      When a unit amount of fuel is burned completely, the heat produced by this combustion is called the heating
+      value of the fuel. The unit amount can be a mass unit (kilogram) or a volume unit (cubic metre) depending
+      on the type of fuel.
+      The heating value of a fuel depends primarily on the amount of carbon, hydrogen and sulphur in the fuel.
+      Typical average heating values for various fuels are listed below in Table 3.
+
+      Table 3         Average Fuel Heating Valves
+                                Heating Values            Heating Values
+      Fuel                      (SI)                      (USCS)
+      Coal (bituminous)         25 600 kJ/kg              11 000 Btu/lb
+      Fuel Oil (light)          45 360 kJ/kg              19 500 Btu/lb
+      Natural Gas               37 260 kJ/m3              1000 Btu/ft3
+      Propane                   93 150 kJ/m3              2500 Btu/ft3
+      Butane                    122 200 kJ/m3             3200 Btu/ft3
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 57 • Introduction to Boiler Combustion                                                        283
+
+
+
+  O BJECTIVE 3
+    Describe the firing methods used in the combustion of various fuels, the effects of
+    combustion on refractory and how the flow of fuel is controlled.
+
+
+
+BOILER FIRING
+Boiler firing methods vary according to the type of fuel being used, namely solid, liquid or gaseous. The
+methods discussed will be for the most commonly used fuels:
+     • Coal
+     • Fuel oil
+     • Natural gas
+
+Coal Burning Apparatus
+The type of coal burning equipment used depends upon whether the coal is in large particles or powdered
+form. Large coal particles are used in mechanical stokers in which the coal is moved by mechanical means.
+Powdered coal is used in pulverizers in which the coal is carried by air.
+
+Mechanical Stokers
+Mechanical stokers may be classified into three main types: underfeed, crossfeed and overfeed.
+An underfeed stoker is shown in Figure 1. In this type, the coal is fed up through the firebed by means of a
+ram and pusher blocks. The ram is operated by steam, compressed air or oil pressure. The coal fed at the bot-
+tom is gradually forced upward to the incandescent layer at the top where it ignites and spills over onto the
+side grates. The air for combustion is supplied below the grates and passes through openings called tuyeres,
+which run the length of the firebed on either side.
+As the coal burns, the ashes collect on the grates at each side from where they can be dumped into an ashpit
+below. The combustion air is supplied by means of draft fans.
+This stoker is particularly adapted to burning coal which is high in volatile content.
+
+Figure 1          Underfeed Stoker
+
+
+
+
+                                           Fourth Class • Part A2
+                                                      Unit 13 • Chapter 57 • Introduction to Boiler Combustion
+284
+
+      Figure 2 shows the arrangement of a crossfeed stoker. This type is also referred to as a chain grate or a bar
+      grate stoker, depending upon the construction of the grate surface.
+      The grate surface consists of a moving endless belt, which extends into the furnace from the boiler front. The
+      coal is fed by gravity onto the front portion of the moving grate. The thickness of the fire and the speed of
+      the grate can be regulated so that the fuel is completely burned by the time it reaches the back of the grate
+      and is dumped into the ashpit. The combustion air is supplied by a draft fan and passes up through the grate
+      to the fuel bed.
+      Additional air is admitted through overfire air jets above the bed at the side where the coal enters the fur-
+      nace. These air jets assist in burning the volatile matter driven oﬀ as the coal is heated.
+
+      Figure 2          Crossfeed Stoker Arrangement
+
+
+
+
+      Figure 3 shows the overfeed stoker, also known as the spreader stoker. In this type, the coal is spread over
+      the surface of the grate by means of a revolving rotor having blades or paddles which strike the coal pieces
+      and bat them into the furnace.
+      The grates shown in Figure 3 are the power operated dumping types which are arranged so that they can be
+      tilted in order to dump the ash into a pit underneath. Combustion air is supplied under the grates by a draft
+      fan and passes up through openings in the grates to the fuel.
+
+      Figure 3          Spreader Stoker with Dumping Grates
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 13 • Chapter 57 • Introduction to Boiler Combustion                                                           285
+
+
+Pulverized Coal Mills and Burners
+Pulverized coal has been ground to a fine powder or dust. It is carried by means of air flow through pipes
+from the grinding mills, or pulverizers, to the burners in the boiler furnace. Due to the powdered form of the
+coal, it mixes well with the combustion air. In addition to this advantage, pulverizing the coal allows cheaper
+grades to be burned satisfactorily. As well, better combustion control is possible with the coal in a powdered
+rather than a solid form.
+Figure 4 shows a commonly used pulverizer design. In this type, the raw coal is fed into a rotating bowl. Spring
+loaded rolls are held in place inside the bowl where the coal is ground to a fine powder between the rolls
+and the bowl sides. Hot air enters at the side of the mill and flows upward and across the top of the bowl,
+picking up the powdered coal. This coal-air mixture is drawn by an exhauster fan from the mill and travels to
+the burners through piping.
+
+Figure 4          Raymond Bowl Mill
+
+
+
+
+                           (Courtesy of Combustion Engineering)
+
+
+
+
+                                           Fourth Class • Part A2
+                                                       Unit 13 • Chapter 57 • Introduction to Boiler Combustion
+286
+
+      The pulverized coal burner is illustrated in Figure 5. The coal-air mixture from the pulverizer enters and flows
+      through a large central nozzle. The additional air required for combustion, known as secondary air, passes
+      through a housing surrounding the central nozzle and the combustion takes place at the burner throat.
+      Figure 5                    Pulverized Coal Burner
+
+
+
+
+      Hog fuel and biomass fuels can be burned either on their own, or in conjunction with coal, oil or gas firing
+      systems. A variety of arrangements have been developed to handle the solid materials, including refractory
+      lined chambers and stationary, traveling and vibrating grates. Hog fuel may be burned separately or with
+      coal. When burned with oil or gas, these fuels have their own burners separate from the hog fuel.
+
+      Fuel Oil Burners
+      Before oil can be burned properly it must be broken up into a fine spray or vapour. This breaking up of the
+      oil is known as atomization; it is necessary for the combustion air to mix well with the oil. Heavy oils must be
+      heated to approximately 90°C before they can be atomized while light oils do not require heating.
+      The air atomizing oil burner, shown in Figure 6, is commonly used in packaged boilers. It uses compressed
+      air at about 103 kPa as atomizing air (also called primary air). This primary air mixes with the oil near the
+      burner tip and causes atomization to occur. The secondary air necessary for combustion then mixes with the
+      atomized oil as it leaves the burner.
+
+      Figure 6          Air Atomizing Oil Burner
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 57 • Introduction to Boiler Combustion                                                           287
+
+
+The steam atomizing oil burner, shown in Figure 7, is frequently used in boilers larger than the packaged
+type. Its principle of operation is much the same as the air atomizing burner except that steam is used to
+produce atomization by coming in contact with the oil before it leaves the burner tip. The combustion air
+then mixes with the atomized oil as it sprays from the burner.
+Figure 7          Atomizing Oil Burner
+
+
+
+
+A mechanical atomizing oil burner is shown in Figure 8. In this type, the oil is pumped under high pressure
+through slots in a sprayer plate producing atomization of the oil. This type of burner is used in both packaged
+and larger boilers.
+Figure 8          Mechanical Atomizing Oil Burner
+
+
+
+
+The rotary cup oil burner, shown in Figure 9, is often used for larger sized packaged boilers. In this type, the
+oil is pumped to the inside of a cup which is being rotated at about 3500 r/min by an electric motor. Cen-
+trifugal force causes the oil to be thrown oﬀ the cup’s rim in a fine spray. Primary air is forced in a whirling
+motion by a fan into the path of the oil spray. Additional secondary air for combustion is supplied to the oil
+spray as it leaves the burner.
+
+Figure 9          Rotary Cup Oil Burner
+
+
+
+
+                                           Fourth Class • Part A2
+                                                        Unit 13 • Chapter 57 • Introduction to Boiler Combustion
+288
+
+
+      Oil Burner Maintenance and Operation
+      If the installation is new, the fuel lines should be thoroughly cleaned by blowing out with compressed air or
+      steam before putting burners into operation. This cleaning will prevent dirt and other foreign materials from
+      plugging the small holes and passageways in the burner.
+      When oil burners become dirty, they should be replaced promptly with clean spare burners. The dirty burners
+      should then be cleaned. When cleaning burners, use a clean work area and take care not to damage the
+      delicate parts of the burner. Kerosene or special solvents can be used along with compressed air to blow out
+      the burners. Be sure to wear goggles when blowing out with compressed air. After cleaning burners, hang
+      them vertically with the tips immersed in kerosene. When shutting oﬀ air or steam atomizing burners, the oil
+      should be shut oﬀ first and then the burner blown out with steam or air.
+      The freedom of movement of louvres or registers should be checked regularly and the linkage lubricated.
+      When the burner is in operation, the registers must be adjusted to give the proper ratio of air to oil. Too little
+      air will produce a dark, heavy smoke while too much air will produce a gray-coloured smoke.
+      When the boiler is operating at low ratings, the number of burners in service should be reduced to maintain
+      adequate oil pressure to produce a stable flame at the burners still in service. When burners are not in use,
+      they should be removed from the furnace. Otherwise, the heat may cause carbon to form within them.
+
+      Natural Gas Burners
+      Since gas is already in an atomized condition, further atomization at the burner is not necessary. Therefore,
+      the main function of the gas burner is to provide complete and turbulent mixing of the gas and combustion
+      air.
+      A type of gas burner often used in packaged firetube boilers is sketched in Figure 10. Essentially, it consists
+      of a tube contained within another tube. Air, blown by a fan, travels through the central tube while the gas
+      is admitted to the annular space between the two tubes. The gas issues from small holes at the end of the
+      annular space while the air passes out through louvres at the end of the central tube. The two mix together;
+      the mixtures are given a whirling motion by the velocity of the air.
+      This type of burner is known as an after-mix or outside mixing type as the gas and air mix together after they
+      leave the burner.
+
+      Figure 10         Packaged Boiler Gas Burner
+
+
+
+
+      The burner sketched in Figure 11 is known as a pre-mix type as the gas and some air (primary air) mix to-
+      gether inside the burner itself. The amount of gas entering the burner is controlled by a needle valve; the
+      primary air enters through a controlling shutter at the end of the burner. The two mix together as they pass
+      through a venturi tube. Additional (secondary) air for combustion is supplied as the mixture leaves the tube.
+      This type is used in small installations.
+
+
+
+
+                                                  Fourth Class • Part A2
+Unit 13 • Chapter 57 • Introduction to Boiler Combustion                                                              289
+
+
+ Figure 11         Pre-Mix Gas Burner
+
+
+
+
+A gas burner suitable for use in a large boiler is shown in Figure 12. In this ring type burner, gas is supplied to
+a ring manifold containing numerous gas outlet holes. Air is admitted through the register louvres and mixes
+with the gas leaving the ring holes. An oil burner is mounted at the centre of the ring manifold.
+
+ Figure 12         Ring Type Gas Burner
+
+
+
+
+Gas Burner Maintenance and Operation
+Gas shut-oﬀ cocks should be lubricated periodically with grease and air registers should be checked for
+freedom of movement and lubricated when necessary. The amount of air admitted to the burner should be
+adjusted to give a stable flame. The flame color should be blue with yellow tips.
+Gas burners should be cleaned whenever the boiler is shut down for routine maintenance or inspection.
+Carbon deposits can usually be removed with a wire brush and solvents used to cut grease deposits. Burner
+holes, if seriously plugged, can be drilled out with a proper sized drill.
+The number of burners should be reduced at low loads in order that the remaining burners in service will
+have adequate gas pressure and a stable flame.
+
+
+
+
+                                            Fourth Class • Part A2
+                                                         Unit 13 • Chapter 57 • Introduction to Boiler Combustion
+290
+
+
+      EFFECTS OF COMBUSTION ON REFRACTORY
+      The term refractory is used for those materials that can withstand very high temperatures. The most com-
+      mon example of a refractory is firebrick. Earlier designs of boilers used refractory materials for furnace walls
+      but the use of the watercooled furnace wall in the modern boiler has largely reduced the use of refractory.
+      Since water filled tubes absorb heat from the furnace quickly, some refractory is often used in the furnace
+      area to absorb heat and keep the furnace temperature high enough to ensure complete combustion.
+      However, refractory is still in use in certain areas in the modern boiler. These areas include:
+           • Burner throats
+           • Inspection door openings
+           • Combustion chambers
+           • Baﬄes
+      The fuel used in the boiler will have an eﬀect on the refractory, some fuels being more destructive than
+      others. Stoker fired units burning coal produce ash slag which will both corrode and erode refractory. Ash
+      clinkers, forming on the brickwork, will cause portions to break away.
+      In the case of oil-fired boilers, the refractory may be corroded by the ash from the oil. In addition, if the flame
+      from the burner impinges directly on the brickwork, the surface will tend to break oﬀ. If the oil burner is not
+      positioned correctly, carbon will build up on the burner throat refractory.
+      When natural gas is used as fuel, the refractory problems are usually reduced although, as with the oil
+      burner, impingement of the flame directly on the brickwork surface will cause deterioration.
+
+
+      FUEL FLOW CONTROL
+      Just as proper air flow is necessary to meet the boiler steam flow and pressure requirements, the fuel flow
+      must also be controlled. The fuel flow rate is generally adjusted to ensure that boiler steam pressure remains
+      constant regardless of steam demand.
+      Any changes to the fuel flow rate must be matched to corresponding air flow changes to maintain stable
+      and eﬃcient combustion conditions. However, the fuel flow is changed using the following three general
+      methods:
+           1. Solid fuel: adjustment of primary air flow (for pulverized coal), grate or stoker speed.
+           2. Fuel oil: solenoid valve (on-oﬀ or multi-range control) or control valve (modulating control)
+           3. Natural gas: solenoid valve (on-of or multi-range control) or control valve (modulating control)
+
+
+
+
+                                                  Fourth Class • Part A2
+Unit 13 • Chapter 57 • Introduction to Boiler Combustion                                                          291
+
+
+
+  O BJECTIVE 4
+    Describe flue gas analysis and its relationship to boiler efficiency.
+
+
+
+
+FLUE GAS ANALYSIS
+Earlier in this chapter, the need for a certain amount of excess air in order to obtain complete combustion
+of the fuel was discussed. Too much excess air will cause the eﬃciency of the boiler to drop since the air will
+carry a large amount of heat out through the stack. To check the amount of excess air the flue gas contains,
+a sample of the gas is taken and analyzed for CO2 content.
+Carbon in the fuel combines with oxygen in the combustion air to form carbon dioxide (CO2), which will be
+part of the total amount of flue gases leaving the boiler. By determining the percentage of CO2 in the flue
+gases, the amount of excess air supplied can be calculated. The amount of CO2 produced per unit amount
+of fuel burned will be constant, but the percentage of CO2 in the flue gases depends on the amount of air
+supplied. The higher the amount of excess air, the lower will be the percentage of CO2, and vice versa.
+The percentage of CO2 found in the flue gases also depends on the kind of fuel burned, as various fuels con-
+tain diﬀerent amounts of carbon per unit amount of fuel.
+Analyzing the flue gas for CO2 content is a fairly simple procedure; it can be performed by service personnel
+or a boiler operator provided with the proper equipment. A flue gas analyzer of moderate cost commonly
+used for heating boilers is the Fyrite analyzer.
+
+Electronic Flue Gas Analyzers
+Flue gas analysis is used both for eﬃciency and emissions purposes. Thanks to advances in electronics, it is
+now cheaper, easier and therefore more common to monitor flue gases. Due to tightening environmental
+regulations, monitoring may be mandatory. The electronic instruments used for analysis range from inexpen-
+sive small hand-held devices that produce reasonable accuracy to larger, permanently installed units that are
+capable of producing lab quality results on a continuous basis. The latter, often referred to as Continuous
+Emissions Monitoring Systems (CEMS) are the standard for regulated emissions.
+The combustion process inputs are fuel and air. Therefore, the components of flue gas are primarily made
+up of compounds of oxygen, nitrogen, sulphur, hydrogen and carbon. The components that are of interest
+because they aﬀect eﬃciency are primarily oxygen (O) and carbon (C). In boilers using coal or wood as fuel,
+the components that are of most interest from an environmental perspective are nitrous oxides (NOx), car-
+bon dioxide (CO2), carbon monoxide (CO), and sulphur dioxide (SO2). Often a continuous or periodic mercury
+analysis is also commonly performed in regulated emissions testing programs.
+
+Testing Procedures
+Flue Gas Analysis is performed by either inserting an analyzer probe directly into the flue of the furnace,
+boiler, duct etc., or sampling the flue gas and pumping it to a sampling chamber or tube within the external
+analyzer unit. The latter is more typical of continuous monitoring equipment and for very large systems
+where it is not easy to reach a spot in the flue to insert a probe or locate a portable meter. Depending on the
+gas being measured, most electronic analyzers use infrared sensors or undergo some sort of electrochemical
+reaction.
+The environments within external analyzer units vary according to analysis and sensor needs. The sampling
+chamber may need to be heated in order to keep the product to be measured from condensing out, such
+as NO2, SO2, and HCl. In other cases, the flue gases must be cooled and dried to prevent moisture damage
+to the probe. Instruments often use a device called a ‘Peltier Cooler’ which is an electrochemical device that
+produces a cool surface that condenses any moisture out of the flue gas before it reaches the measuring
+sensor.
+Probes and sensors do not last forever; some electrochemical sensors are consumed by the measurement
+process and others will wear out with use as they are exposed to high temperatures and corrosive gases.
+IR Sensors are therefore becoming more popular for many applications, but they are more expensive, not
+always as accurate and are aﬀected by dirt, fogged lenses and other application issues with where and how
+they can be used.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                       Unit 13 • Chapter 57 • Introduction to Boiler Combustion
+292
+
+      Measurement values are either provided in part per million (ppm) or percentage (%) depending on the size
+      of the reading. Larger numbers, such as oxygen and carbon dioxide are generally provided in percentage and
+      small numbers, such as NOx and carbon monoxide are provided in ppm.
+
+      Chemical Based Analyzers
+      The body of the Fyrite analyzer is moulded of a clear, high-strength plastic. It consists of a top and bottom
+      reservoir connected by a centre tube (Figure 13).The bottom of the lower reservoir is sealed oﬀ by a synthetic
+      rubber diaphragm which rests on a perforated metal plate. The upper reservoir is covered by a moulded
+      plastic cap, containing a double-seated plunger valve.
+      A spring holds this valve against a seat in the top cap providing a perfect seal making the instrument spill
+      proof in any position. When the valve is fully depressed, it vents the top reservoir to the atmosphere and
+      seals the centre tube beneath it. With the valve partially depressed, the entire instrument is open to the
+      atmosphere.
+      The bottom reservoir is filled with an absorbing fluid extending approximately 6 mm into the bore of the
+      centre tube when the instrument is held upright. The scale, mounted to one side of the centre tube, is
+      movable so that, before each test, it may be conveniently adjusted to locate the zero scale division exactly
+      opposite the top of the fluid column in the centre tube.
+      Figure 13         Flue Gas Analyzer
+
+
+
+
+                       (Courtesy of Bacharach, Inc.)
+
+
+      Testing Procedure
+      To perform a test with the analyzer, the metal sampling tube at the end of the rubber hose is inserted into the
+      chimney flue. Then the connector plug at the other end of the rubber hose is pressed down on the spring-
+      loaded valve at the top of the analyzer, (Figure 14 (a)). This act opens a passage into the top reservoir and
+      seals oﬀ the centre bore at the same time. By squeezing and releasing the rubber bulb, a sample of the gas
+      is pumped into the top reservoir.
+      It takes at least 18 bulb strokes to ensure that the rubber hose and top reservoir are thoroughly purged and
+      filled with the fresh sample. On the last stroke, the connector plug is released which automatically returns
+      the valve to its upper position against the top seat. With the valve in this position, 60 ml of the sample are
+      locked in the analyzer and the top is opened to the centre bore (Figure 14 (b)).
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 57 • Introduction to Boiler Combustion                                                           293
+
+
+Figure 14              Fyrite Testing Procedure
+
+
+
+
+                                    (Courtesy of Bacharach, Inc.)
+
+
+The analyzer is now turned over, forcing the gas sample to bubble through the absorbing solution. The
+solution will absorb all CO2 in the gas sample. The analyzer is then turned back upright.
+Absorption of CO2 by the fluid reduces the volume of gas in the analyzer, causing a slight vacuum to develop.
+The atmospheric pressure acts on the flexible diaphragm in the lower reservoir to equalize the pressure. This
+equalization forces an amount of liquid up the centre tube equal to the volume of CO2 absorbed by the liquid
+(Figure 14 (c)).
+If the scale was zeroed as described, the reading corresponding to the top of the fluid column is the
+percentage of the CO2 in the sample tested, which in Figure 14 (c) is 12 percent.
+Instead of analyzing the flue gases for CO2 content to determine the amount of excess air, an analyzer could
+be used to measure the O2 content in the gases for the same purpose. Since the O2 in the excess air is not
+needed for combustion, it will pass through the boiler and form part of the flue gases. A high percentage
+of excess air will result in a high percentage of O2 content in the flue gas and, inversely, a low percentage of
+excess air will show a low percentage of O2 in the flue gas. The same type of analyzer can be used, however
+it should contain a fluid that will absorb O2 instead of CO2.
+The absorbing fluids used in the analyzer are good for several hundred readings, but they eventually must be
+replaced. Be sure that the fluids you are using are not at the end of their usable life.
+Another type of flue gas analyzer using a chemical absorber is the Orsat analyzer, which works on a prin-
+ciple similar to that used by the Fyrite.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                           Unit 13 • Chapter 57 • Introduction to Boiler Combustion
+294
+
+
+      Excess Air Calculations
+      With the CO2 or O2 content of the flue gas known, the amount of excess air can be found either by calculation
+      or from tables or graphs. Using tables or graphs is the simplest way.
+      Table 4 shows the percentages of CO2 and O2 that will be found by flue gas analysis for the various percentages
+      of excess air supplied when burning coal, oil or natural gas. If the type of fuel oil or coal used in your boiler is not
+      represented in Table 4, you should be able to obtain equivalent figures for your particular type of fuel by
+      consulting with your local supplier or utility.
+
+       Table 4                CO2 and O2 Percentages in Flue Gas
+                                Combustion                            Percentages of Excess Air
+               Fuel
+                                 Products            0      10      20      30       40      50      60      80      100
+       Coal (Bituminous)             CO2            18.6    16.9    15.5    14.3     13.2    12.2    11.3    10.2      9.2
+                                      O2             0.0     2.0     3.5      5.0     6.1     7.1     8.0      9.4    10.6
+       Fuel Oil (Light)              CO2            15.4    13.8    12.6     11.5    10.6    10.0     9.3      8.2     7.4
+                                      O2             0.0     2.0     3.7      5.2     5.2     6.3     7.3      8.2     9.6
+       Natural Gas                   CO2            12.2    10.9     9.9      9.1     8.4     7.9     7.3      6.4     5.7
+
+                                      O2             0.0     2.1     3.9      5.4     6.4     7.5     8.4      9.8    10.9
+
+      Example 2:
+      After analyzing a sample of flue gas from a gas-fired boiler, the reading on the scale of the analyzer shows a
+      CO2 content of 9.6%. What is the percentage of excess air being supplied to the boiler?
+
+      Solution
+      Using Table 4, follow the horizontal CO2 line for natural gas and see if 9.6% is shown on this line. If not, the
+      values above and below 9.6 (9.1 and 9.9) must be used to interpolate (i.e. calculate) the approximate value
+      of excess air for a CO2 percentage of 9.6.
+      Read the percentage of excess air on top of the vertical column for each of 9.1 and 9.9.
+      In this case:
+                          20% when the percentage of CO2 is 9.9%
+                 And
+                          30% when the percentage of CO2 is 9.1%.
+      These readings show that, in this range, the percentage of CO2 in the flue gas drops 0.8% when excess air is
+      increased by 10%. This is equivalent to a drop of 0.1% CO2 for each 1.25% increase in excess air.
+      Since the reading of 9.6% CO2 is 0.3% below 9.9% CO2, the excess air will be:
+                 3 x 1.25% = 3.75% higher, or
+                 Excess air = 20% + 3.75%
+                 Excess air = 23.75% (Ans.)
+      The results of the analysis should be used as a guide to regulate the air supply so that no more excess air to
+      obtain complete combustion is supplied than is necessary.
+      The ideal amount of excess air varies for diﬀerent types of boilers and firing equipment. Boiler operators are
+      advised to consult the boiler manufacturer’s service manual for their particular boiler for the recommended
+      amount of excess air to be supplied to the boiler. Keep in mind that a clean-burning flame, together with the
+      correct amount of CO2 in the flue gas, is essential for good combustion.
+
+
+
+
+                                                    Fourth Class • Part A2
+Unit 13 • Chapter 57 • Introduction to Boiler Combustion                                                       295
+
+
+Combustion Efficiency (Boiler Efficiency)
+The combustion eﬃciency indicates what percentage of the heat produced by the combustion of the fuel is
+actually absorbed by the water in the boiler.
+Consequently, it also indicates how much of the heat is disappearing up the stack. A certain amount of heat
+loss cannot be avoided since the flue gases carry some heat up the stack. The boiler operator can limit this
+heat loss by limiting the excess air to the amount required for complete combustion and by keeping the heat-
+ing surfaces as clean as possible (soot blowing) so the maximum amount of heat can be transferred from the
+flue gases to the water before the gases leave the boiler.
+A boiler operator or service person can determine the eﬃciency of a boiler simply through the use of a
+combustion eﬃciency chart (Figure 15). To use the charts in Figure 15, two things must be known:
+    1. The percentage of CO2 in the flue gases leaving the boiler (found by flue gas analysis).
+    2. The net stack temperature, i.e. the diﬀerence between the temperature of the flue gases leaving
+       the boiler (thermometer in the boiler stack) and the temperature of the air entering the combustion
+       chamber (thermometer in the wind box).
+By applying this information to the chart pertaining to the fuel used, the eﬃciency of the boiler can be
+found.
+
+
+
+
+                                         Fourth Class • Part A2
+                                             Unit 13 • Chapter 57 • Introduction to Boiler Combustion
+296
+
+
+      Figure 15   Combustion Efficiency Charts
+
+
+
+
+                                       Fourth Class • Part A2
+Unit 13 • Chapter 57 • Introduction to Boiler Combustion                                                           297
+
+
+Example 3:
+The flue gas analysis of an oil-fired boiler shows a 12% CO2 content while the net stack temperature is 275°C
+(527°F). Find:
+    a) The percentage of excess air supplied
+    b) The combustion eﬃciency of the boiler
+
+Solution
+
+    a) Following the CO2 line for fuel oil in Table 4, at 12.6%
+       CO2, excess air is 20%. At 11.5% CO2 excess air is 30%. Thus, CO2 content drops 1.1% for a 10%
+       increase in excess air. Since CO2 content is 12%, 0.6% below 12.6%, the excess air increase will be:
+               0.6% / 1.1% × 10% = 5.5% above 20%
+               Thus, the percentage of excess air is 25.5% (Ans.)
+
+
+    b) Using the eﬃciency chart for oil in Figure 15, follow the CO2 column for 12% to the intersection with
+       the net stack temperature column and read the eﬃciency.
+           Since the 275°C net stack temperature falls between the 500°F and 550°F temperature columns
+           given on the chart, the reading is taken at the intersections of both columns. At 12% CO2 content
+           and a 500°F net stack temperature, the eﬃciency is 81.5%. At 12% CO2 content and a net stack tem-
+           perature of 550°F, the eﬃciency is 79.5%. Since the temperature is 275°C, almost exactly halfway
+           between 500°F and 550°F, the corresponding eﬃciency value of 80.5% (halfway between 79.5% and
+           81.5%) can be used and will be very close to the exact value obtained using calculations.
+           With a 12% CO2 content and a net stack temperature of 275°C, the boiler eﬃciency will be approxi-
+           mately 80.5% (Ans.)
+
+
+The eﬃciency charts show us that:
+    a) an increase in excess air, resulting in a drop in percent CO2 content in the flue gases, lowers the
+       eﬃciency of the boiler and, vice-versa, a decrease in excess air results in higher boiler eﬃciency.
+    b) a rise in net stack temperature at a specific firing rate results in a drop in boiler eﬃciency and a drop
+       in net stack temperature will give higher boiler eﬃciency.
+A rise in net stack temperature can be caused by the heating surfaces fouling due to scale forming on the
+waterside or soot and ash deposits on the fireside. It can also be caused by an increase in excess air. Because
+the extra air increases the total volume of flue gases that have to pass through the boiler during a specific
+time, the gases must travel faster through the boiler. This process results in a lower time of contact between
+gas and heating surfaces, less heat transferred to the water and, hence, lower eﬃciency.
+
+
+
+
+                                            Fourth Class • Part A2
+

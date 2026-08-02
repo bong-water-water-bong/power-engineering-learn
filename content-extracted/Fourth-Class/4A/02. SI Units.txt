@@ -1,0 +1,682 @@
+                                                                           4th Class • Part A1
+
+                                                                 CHAPTER 2
+
+
+                                                                             SI Units
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Perform simple calculations involving SI units.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. List basic SI units; identify and list symbols for unit prefixes.
+
+    2. Perform unit analyses in simple problems.
+
+    3. List derived SI units and their symbols.
+
+    4. Perform conversions between SI and Imperial units.
+
+
+
+
+                                                                                                 19
+                                                                                 Unit 1 • Chapter 2 • SI Units
+20
+
+
+     INTRODUCTION
+     Various systems of measurement have been used in diﬀerent parts of the world for centuries. However,
+     because each system was designed with its own base units, conversions from one system to another pre-
+     sented many problems. It became obvious that a standard system would have to be developed. This system
+     would have to be precise to allow for accurate measurement, yet simple enough to allow for conversions
+     from one unit to another within the system.
+     Such a system - the Metric System - was developed in France in the seventeenth century and was gradually
+     adopted by other countries. In 1960, the latest version of the Metric System was developed and named
+     Le Systeme International d’unites (the International System of Units), more commonly called SI. The last
+     major addition to SI occurred in 1971 with the addition of the “mole” as the base unit for the amount of a
+     substance.
+     The SI system is based on the units kilogram, metre and second. In Canada, it replaced the older Imperial
+     system of units, based on the foot, pound and second.
+     Currently, the United States still uses the Imperial system of units but it is now called the United States
+     Customary System of Units (USCS).
+
+
+
+
+                                              Fourth Class • Part A1
+Unit 1 • Chapter 2 • SI Units                                                                                      21
+
+
+
+  O BJECTIVE 1
+    List basic SI units; identify and list symbols for unit prefixes.
+
+
+
+
+BASIC UNITS
+There are seven base units in SI, as shown in Table 1.
+Table 1                   SI Base Units
+
+Quantity                  Name of Base Unit         Symbol
+
+Length                    metre                     m
+Mass                      kilogram                  kg
+Time                      second                    s
+Electric Current          ampere                    A
+Thermodynamic             kelvin                    K
+temperature
+Amount of substance       mole                      mol
+Luminous intensity        candela                   cd
+
+
+
+Note:    The base unit, kilogram, is the only one with a prefix. It was selected as a base unit since the gram
+         was considered to be too small to be functional.
+         Several SI base units may be familiar to you while others may not. In any case, the student must
+         know this chart thoroughly before proceeding with this chapter.
+
+Multiples and Submultiples of Base Units
+One area with which SI is simple to work, compared to other systems, is that of converting small units to large
+and vice versa.
+For example, convert a distance (miles) to a value with smaller units (inches). First, the distance in miles
+would be converted to yards, or feet, using 1 mile = 1760 yards, or 1 mile = 5280 feet. Then, using 1 foot = 12
+inches or possibly 1 yard = 3 feet, the correct value and units would be obtained. However, the conversion
+factors have to be exact and an error could occur simply because the conversion may require several steps
+to complete.
+In SI, conversion factors are not required. Changing from a larger unit to a smaller one, or vice versa, simply
+requires that you multiply or divide the unit by 10 or a multiple of 10 (i.e., 100, 1000, etc.) This calculation
+can be done merely by moving a decimal point, in most cases.
+A specific set of prefixes is used to denote the resulting units after a decimal point has been moved. Table 2
+indicates the various prefixes and the asterisks indicate those most commonly used.
+To illustrate the use of prefixes, consider the unit of length, the metre, in SI with some prefixes, as shown in
+Table 3.
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                                        Unit 1 • Chapter 2 • SI Units
+22
+
+
+     Table 2                 Metric Prefixes
+
+                 Prefix           Symbol                 Factor by Which Unit is Multiplied
+
+                   exa                E                                       1 000 000 000 000 000 000      1018
+                  peta                P                                           1 000 000 000 000 000      1015
+                  tera                T                                              1 000 000 000 000       1012
+                  giga                G                                                  1 000 000 000        109
+      *           mega                M                                                         1 000 000     106
+      *            kilo               k                                                             1 000     103
+                  hecto               h                                                              100      102
+                  deca                da                                                              10      101
+                                                                                                       1      100
+                  deci                d                                                               0.1    10-1
+      *           centi               c                                                              0.01    10-2
+      *           milli               m                                                             0.001    10-3
+      *           micro               μ                                                         0.000 001    10-6
+                  nano                n                                                  0.000 000 001       10-9
+                  pico                p                                              0.000 000 000 001       10-12
+                  femto               f                                          0.000 000 000 000 001       10-15
+                  atto                a                                       0.000 000 000 000 000 001      10-18
+
+
+
+     Table 3                    Metric Prefixes
+
+     Name                       Symbol             Meaning                              Multiply Metres By
+     megametre                  Mm                 one million metres                   1 000 000
+
+     kilometre                  km                 one thousande metres                 1 000
+
+     hectometre                 hm                 one hundred metres                   100
+
+     decometre                  dam                ten metres                           10
+
+     decimetre                  dm                 one tenth of a metre                 0.1
+
+     centrimetre                cm                 one hundreth of a metre              0.01
+     millimetre                 mm                 one thousandths of a metre           0.001
+
+     mecrometre                 um                 one millionth of a metre             0.000 001
+
+
+     Although any multiple or submultiple of a unit may be used, it is recommended that prefixes representing 10
+     raised to the power of a multiple of 3 (i.e. 10-3, 103, 10-6, 106, 109, etc.) are selected. For example, kilometre
+     (km = 103 × m) is preferred to hectometre (10² × m).
+
+
+
+
+                                                  Fourth Class • Part A1
+Unit 1 • Chapter 2 • SI Units                                                          23
+
+
+The following are examples of conversions from one prefix to another:
+
+Example 1:
+Convert 0.723 km to metres.
+
+Solution:
+1 km = 1000 m (or there are one thousand metres per kilometre) written as 1000 m/km.
+                                1000 m
+        0.723 km = 0.723 km x _______
+                                  km
+                = 0.723 m (Ans.)
+
+Example 2:
+Convert 0.045 m to millimetres.
+
+Solution:
+        Since 1 m = 1000 mm
+                                   mm
+            0.045 m = 0.045 x 1000 ____
+                                    m
+            0.045 m = 45 mm (Ans.)
+
+Exmple 3:
+Convert 109 mm to centimetres.
+
+Solution:
+        Since 1 cm = 10 mm
+            109 mm = 109 mm x 1   cm
+                               _______
+                                10 mm
+            109 mm = 10.9 cm (Ans.)
+
+
+
+
+                                          Fourth Class • Part A1
+                                                                                     Unit 1 • Chapter 2 • SI Units
+24
+
+
+
+       O BJECTIVE 2
+         Perform unit analysis in simple problems.
+
+
+
+
+     BASIC UNITS
+     In the preceding examples, the units are included in the solutions. Units should be included in all calculations
+     if possible. If the student conducts a “unit analysis” for a solution and when the units for the final solution
+     are proven to be correct, then the numeric result is usually correct.
+     For example, a unit analysis for Example 3 would be:
+                     cm
+              mm x ____
+                     mm = cm
+     The millimetres cancel out, leaving only cm in the final answer.
+              mm x mmcm
+                    ____ = cm
+
+     If the problem had been solved this way:
+              109 mm x 10   mm = 1090 cm
+                        ______
+                          1 cm
+     A unit analysis would reveal your error:
+              mm x ____    ____2 which is not a unit of length
+                     mm = mm
+                     cm     cm
+     For simple problems, such as Example 3, do a unit analysis while solving the problem:
+              109 mm x 1    cm = 10.9 mm
+                        ______
+                        10 mm
+     For more advanced calculations, it might be easier to perform a separate unit analysis. The important thing
+     to remember is: Always do a unit analysis.
+
+     Example 4:
+     Find the area of a rectangle that is 1.5 m long, and 93 cm wide. Use the formula, A = L x W.
+     In cases like this, when units are multiplied together, they need to be in the same units. In this example, the
+     final unit was not specified, so there are various ways of solving the problem.
+
+     Solution A:
+     Change both dimensions to centimetres.
+             A=LxW
+             A = (1.5 m x 100 cm/1 m) x 93 cm
+             A = 150 cm x (0.93 m)
+             A = 13 950 cm² (Ans.)
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 1 • Chapter 2 • SI Units                                                                                   25
+
+Solution B:
+Change both dimensions to metres.
+         A=LxW
+         A = 1.5 m x (93 cm x 1 m/100 cm)
+         A = 1.5 m x (0.93 m)
+         A = 1.395 m² (Ans.)
+Alternate Solution B:
+From Solution A:
+Since,
+              A = 13 950 cm²
+         1 m² = 1 m x 1 m
+         1 m² = 100 cm x 100 cm
+         1 m² = 10 000 cm²
+Then,
+         1.395 m² = 1.395 m² x (10 000 cm²/1 m²)
+         1.395 m² = 13 950 cm² (Ans.)
+
+
+
+Example 5:
+Convert 278 827 cg to kg.
+
+Solution:
+
+         278 827 cg x (1 g/100 cg) x (1 kg/1000 g)
+
+                   = 2.788 27 kg (Ans.)
+
+
+
+Example 6:
+Convert 1 000 000 mm to km.
+
+Solution:
+
+         1 000 000 mm x (1 m/1000 mm) x (1 km/1000 m)
+
+         = 1 km (Ans.)
+Notice in these examples that the conversion was done in two steps. Sometimes it is easier to convert a value
+to unity (1 kg, 1 m, etc.) and then to convert to the final unit.
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                                      Unit 1 • Chapter 2 • SI Units
+26
+
+
+     Writing SI Symbols
+     The following basic rules for writing SI symbols and numbers with SI units should be understood before
+     attempting problems using SI units and symbols.
+         • Always use the correct symbol. For example, use kg for kilogram, rather than something like klg
+           which does not exist.
+         • SI unit symbols must always be written in roman type. For example, use kg, not kg.
+         • Symbols are lower case letters, unless they are derived from a proper name. For example, use s (sec-
+           ond), not S. (One exception to this rule will be mentioned later.)
+         • Symbols are always singular. For example, 75 kg, not 75 kgs.
+         • Do not use a period after a symbol, unless the symbol is at the end of a sentence. For example, use
+           “. . . 27 m long.”, not “. . . 27 m. long.”
+         • Do not leave a space between a prefix and a unit symbol. For example, use kg, not k g.
+         • Use only the symbol with numerals. Use the full name of the unit when the number is written out.
+           For example, use 5 m, not 5 metres. Use five metres, not five m.
+         • Leave a space between a number and a symbol. For example, use 18 kg, not 18kg. An exception to
+           this would be when a letter does not follow a number, such as in 18°C.
+         • When writing numbers, use decimals rather than fractions. For example, use 1.5 kg, not 1 1/2 kg.
+         • If a number is less than one, use a zero before the decimal point. For example, use 0.8 m, not .8 m.
+         • Numbers must be separated into blocks of three digits each, instead of using commas. For example,
+           use 78 232 456.738 92 mm, not 78,232,456.73892 mm. However, if a number has only four digits on
+           either side of the decimal place, a space is optional. For example, use 3.1416 cm or 3.141 6 cm.
+         • A half-high dot is used to signify multiplication in SI. For clarity in learning in this text, when multiply-
+           ing, use the multiplication sign (×) instead of a dot. For example, use 178 × 97.3 m, not 178 • 97.3 m
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 1 • Chapter 2 • SI Units                                                                                      27
+
+
+
+  O BJECTIVE 3
+    List derived SI units and their symbols.
+
+
+
+
+MEASURING PHYSICAL QUANTITIES
+The following is an introduction to several other units that are used in the SI system. The topics are discussed
+in greater detail in other chapters.
+
+Length
+Although the SI unit of length is the metre (m), multiples or submultiples are often used in everyday situ-
+ations. Engineering drawings frequently use millimeters (mm), the textile industry often uses centimetres
+(cm) and highway distances may be given in kilometres (km). For navigational purposes, the nautical mile, a
+distance of 1852 m, has been in use for a long time and is presently included in SI.
+
+Area
+In SI, the product of any two quantities produces the unit of the resultant quantity. For example, unit length
+(1 m) multiplied by unit width (1 m) equals unit area (1 m2). Although the square metre (m2) is the unit of
+area, the square centimetre (cm2) and the square millimetre (mm2) are often used.
+When measuring land area, such as a farm, the hectare (ha) is often used.
+        1 ha = 1 hm2
+        1 ha = 1 hm x 1 hm
+        1 ha = 100 m x 100 m
+        1 ha = 10 000 m2
+For measuring extremely large geographical areas, the square kilometre (km2) is used.
+
+Volume
+The cubic metre (m3) is the unit of volume in SI.
+        1 m3 = 1 m x 1 m x 1 m
+The cubic centimetre (cm3) is often used for laboratory work.
+        1 cm3 = 1 cm x 1 cm x 1 cm
+The cubic decimetre (dm3) is also used for measuring solids, liquids or gases.
+        1 dm3 = 1 dm x 1 dm x 1 dm
+        1 dm3 = 0.1 m x 0.1 m x 0.1 m
+        1 dm3 = 0.001 m3
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                                     Unit 1 • Chapter 2 • SI Units
+28
+
+     The cubic decimetre is given the name “litre” (L). (If the student refers back to the rules on writing of SI
+     symbols, the litre (L) is the one exception referred to in bullet 3).
+     Since
+              1 dm3 = 1 L
+     And
+              1 L = 0.001 m3
+     Then
+              1000 L = 1 m3
+     The millilitre (mL) is often used as a unit of volume in medicine, cooking and laboratories.
+
+     Speed and Velocity
+     Speed is defined as the distance a body travels in a unit of time. Speed and velocity are not identical, al-
+     though their units are. The unit for distance is the metre (m); the unit for time is the second (s).
+     In SI, the quotient of any two quantities produces the unit of the resultant quantity. In the case of speed, a
+     distance of one metre (1 m) divided by a time of one second (1 s) results in a unit of speed of one metre per
+     second (1 m/s).
+     Kilometres per hour (km/h) are often used to describe automobile and airplane speeds.
+     Ships and aircraft often use the knot (kn) as a measure of speed. One knot is a speed of one nautical mile
+     per hour.
+              1 kn = one nautical mile per hour
+              1 kn = one thousand eight hundred and fifty-two metres per hour (1852 m/h)
+     Since,
+              1 hr = 3600 s (60 s/min x 60 min/hr)
+     Then,
+              1 kn = 1852 m h x (1 h/3600 s)
+              1 kn = 0.514 m/s
+     The manner in which the unit for speed (m/s) was written is important. When two symbols are combined to
+     form a unit, the following rules must always be applied:
+           • Use a slash (oblique stroke) with symbols rather than the word “per”. For example, use km/h, not
+             km per h.
+          • Use the word “per” when writing full names of symbols rather than a slash. For example, use kilome-
+             tres per hour, not kilometres/hour.
+     Velocity is often used as a measurement instead of speed where a directional component is required. For
+     example, a transport truck carrying hog fuel for the utility boiler of a wood veneer plant, travelling at a speed
+     of 100 km/h has a velocity of 100 km/h in an easterly direction.
+
+
+
+
+                                                  Fourth Class • Part A1
+Unit 1 • Chapter 2 • SI Units                                                                                      29
+
+
+Acceleration
+Acceleration is defined as the rate of change of velocity. The unit of velocity is measured in m/s. The word
+“rate” indicates a unit of time, the second (s). Acceleration deals with change in velocity (m/s) per unit of
+time, the second (s), or acceleration is metres per second, per second. The unit becomes m/s/s.
+Then,
+                                        m/s
+        metres per second, per second = ____
+                                          s
+                                        m/s _1s_
+        metres per second, per second = ____                               _1
+                                          s x _1 {multiply top & bottom by s , which does not change the value}
+                                                  s
+
+        metres per second, per second =m/s x 1
+                                             __
+                                             s
+        metres per second, per second = m/s²
+Therefore, the unit for acceleration is m/s2 with an additional directional component.
+
+Mass
+The mass of a body refers to the quantity of matter that it contains. (The term “weight” is not the same as
+mass; the diﬀerence between the terms is explained in another chapter.) In everyday use, the term “weight”
+is frequently misused to mean “mass” when working in SI.
+The unit of mass is the kilogram (kg). Large masses may be expressed in megagrams (Mg), equal to one thou-
+sand kilograms. This is also called a metric ton or tonne (t).
+        1000 g = 1 kg
+        100 kg = 1 Mg
+                = 1t
+
+Density
+Density refers to the mass of a unit volume of a substance. Since mass is in kilograms (kg) and volume is in
+cubic metres (m3), the unit of density is measured in kilograms per cubic metre, kg/m3.
+
+Temperature
+The degree Celsius (°C) is the unit encountered in everyday use. For scientific work, the unit of temperature
+is the kelvin (K) which is an absolute value. The terms “Celsius degree”, “degree Kelvin”, “K” and “deg” are all
+incorrect and must not be used when expressing a temperature.
+
+Force
+A force is the pull or push exerted on a body. It may make a body move, increase its movement, slow its
+movement or come to rest. Part of the definition of force involves the idea of imparting acceleration (m/s²)
+to a mass (kg). The force required is calculated using the following formula:
+        Force = Mass x Acceleration
+        Force = kg x m/s2
+        Force = kgm/s2
+The unit kgm/s2 is called a newton (N). This unit is very important because it is used to form several other
+units as well.
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                                    Unit 1 • Chapter 2 • SI Units
+30
+
+
+     Work
+     Work is done when a force causes a body to move through a distance. The following formula can be used:
+              Work = Force x Distance
+              Work = N x m
+              Work = Nm (newton metre)
+     The newton metre (Nm) is called a Joule (J).
+
+     Energy
+     The term energy means the ability to do work. In other words, energy can be converted to work. Since the
+     unit of work is the joule (J), then energy must also be expressed in joules, or a multiple of joules.
+     There are many forms of energy and various formulae are used to calculate them. As the student encounters
+     each form of energy he/she should do a unit analysis for each formula to prove that the units are in joules,
+     or a multiple of joules.
+
+     Power
+     Power is defined as the rate of doing work. As was mentioned earlier, the word “rate” indicates a unit of time,
+     the second (s). Power then, is a measure of work, in joules (J), over a given time period in seconds (s).
+              Power = Work/Time
+              Power = J/s
+     When one joule of work is done per second, we say the power developed is one watt (W).
+              J/s = W
+     The kilowatt (kW) and megawatt (MW) are usually used to indicate larger values of power.
+
+     Pressure
+     Pressure is defined as the force exerted over a unit area of a surface.
+              Pressure = force/area
+              Pressure = N/m²
+     A force of 1 N acting on an area of 1 m2 is called a pascal (Pa).
+     Most equipment such as boilers, pumps and compressors develop pressures which are expressed in kilopas-
+     cals (kPa) or megapascals (MPa) since the pascal (Pa) is a relatively low pressure.
+     A unit of pressure sometimes associated with SI is the bar.
+               1 bar = 100 kPa
+     However, the bar is not a recognized unit in SI.
+     A millibar (mbar) is equal to a pressure of one hundred pascals (100 Pa). It may be used only when perform-
+     ing international meteorological work.
+     In United States Customary System (USCS) units, the standard pressure unit is the psi which equals 6.895
+     kPa.
+     Note:Some of the units introduced in the last few topics have been given a symbol beginning with a
+     capital letter. These symbols are derived from a proper name; some examples are newton (N), joule (J),
+     watt (W), and pascal (Pa). Refer to the section on “Writing SI Symbols”, bullet 3.
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 1 • Chapter 2 • SI Units                                                                      31
+
+
+Table 4 shows a number of commonly used units.
+
+Table 4              Derived Units
+Quantity             Unit                        Symbol            Derivation
+
+Area                 square metre                m2                mxm
+
+Volume               cubic metre                 m3                mxmxm
+
+Speed                metre per second            m/s               distance per unit time
+
+Acceleration         metre per second squared    m/s2              change is speed per unit time
+
+Density              kilogram per cubic metre    kg/m3             mass per unit volume
+
+Specific volume      cubic metres per kilogram   m3/kg             volume of a unit mass
+
+Frequency            hertz                       Hz                l/s; reciprocal time
+
+                                                                   kg m/s2; mass times
+Force                newton                      N
+                                                                   acceleration
+
+Pressure             pascal                      Pa                N/m2; force per area
+
+                                                                   N m; force times
+Energy (work)        joule                       J
+                                                                   displacement
+
+Power                watt                        W                 J/s; energy per time
+
+Concentration        mole per litre              mol/L             mole per unit volume
+
+Molar Mass           gram per mole               g/mol (kg/kmol)   mass per unit mole
+
+Molar volume         cubic metre per mole        m3/mol            volume per unit mole
+
+Mass flow rate       kilogram per second         kg/s              kilogram per unit time
+
+
+
+
+                                        Fourth Class • Part A1
+                                                                               Unit 1 • Chapter 2 • SI Units
+32
+
+
+
+       O BJECTIVE 4
+         Perform conversions between SI and Imperial units.
+
+
+
+
+     UNIT CONVERSIONS
+     There may be occasions when units from one system may have to be converted to units of another system.
+     The conversion chart shown below can be used to convert from SI units to Imperial units and vice versa.
+
+     Table 5      Unit Conversions
+     Capacity               1 in = 2.54 cm               Force                 1 lb = 4.448 N
+
+                          1 cm = 0.3937 in                                     1 N = 0.225 lb
+
+                            1 ft = 0.3048 m              Pressure       1 lb/in2 (psi) = 6.895 kPa
+
+                           1 m = 3.28 ft                                     1 kPa = 0.145 lb/in2 (psi)
+
+                         1 mile = 1609 m                                      1 bar = 100 kPa
+
+     Area                  1 in2 = 6.45 cm2                                   1 bar = 14.51 psi
+
+                          1 cm2 = 0.155 in2                                   1 psi = 0.069 bar
+
+                           1 ft2 = 0.093 m2              Energy              1 ft lb = 1.356 J
+
+                           1 m2 = 0.75 ft2                                      1 J = 0.737 ft lb
+
+                       1 sq mile = 2.59 km2                                   1 Btu = 1.055 kJ
+
+                          1 km2 = 0.386 sq mile                                1 kJ = 0.948 Btu
+
+     Volume                1 in3 = 16.39 cm3                                 1 kcal = 3.968 Btu
+
+                          1 cm3 = 0.061 in3                                   1 Btu = 0.252 kcal
+
+                           1 ft3 = 0.0283 m3                                 1 kcal = 4.186 kJ
+
+                           1 m3 = 35.336 ft3                                   1 kJ = 0.239 kcal
+
+     Capacity              1 qt = 1.136 L                                   1 hp-hr = 2.685 MJ
+
+                            1 L = 0.88 qt                                     1 MJ = 0.372 hp-hr
+
+                          1 gal = 4.546 L                                 1 watt-hr = 3.6 kJ
+
+                            1 L = 0.22 gal                                     1 kJ = 0.278 watt-hr
+
+     Mass                   1 lb = 0.454 kg              Power                 1 hp = 0.746 kW
+
+                           1 kg = 2.2 lb                                      1 kW = 1.34 hp
+
+
+
+
+                                               Fourth Class • Part A1
+Unit 1 • Chapter 2 • SI Units                                                                                33
+
+
+Example 7:
+Convert 22 miles to kilometres.
+
+Solution:
+        1 mile = 1609 m
+        1 mile = 1.609 km
+From the chart:
+        22 miles = 22 miles x 1.609 km/miles
+        22 miles = 35.398 km (Ans.)
+
+
+
+Example 8:
+Convert 13 790 kPa to pounds per square inch.
+
+Solution:
+                1 psi = 6.895 kPa
+From the chart:
+        13 790 kPa = 13 790 kPa x 1 psi/6.895 kPa
+        13 790 kPa = 2000 psi (Ans.)
+As the student become competent familiar with SI, some of the commonly used conversions will become
+familiar; for example, 1 inch = 2.54 cm, or 25.4 mm. Another common conversion is 1 psi = 6.895 kPa.
+Once the student has memorized some of the common conversions, some of the others can be derived. For
+example, suppose a cube has sides of 3.75 feet and the student wishes to calculate the number of square
+metres in the cube. The problem could be solved in the following manner, without referring to a conversion
+chart, knowing from memory that 1 inch = 2.54 cm:
+        Each side length = 3.75 feet x 12 inches/foot
+        Each side length = 45 in
+
+
+        Each side length in SI = 2.54 cm/inch x 45 inches
+        Each side length in SI = 114.3 cm
+      114.3 cm x 1 m/100 cm = 1.143 m
+
+
+      Volume of Cube = 3.75 feet x 12 inches/foot
+      Volume of Cube = (1.143 m3)
+      Volume of Cube = 1.49 m3 (Ans.)
+Notice that the unit, m, is also cubed.
+As the student becomes more proficient with conversions, the same problem can be solved more quickly:
+            Side Length = (3.75 t x 12 in/ft) x 2.54 cm/in x 1 m/100 cm
+            Side Length = 1.143 m
+               Volume = (1.143 m)3
+               Volume = 1.49 m3 (Ans.)
+
+
+
+
+                                            Fourth Class • Part A1
+

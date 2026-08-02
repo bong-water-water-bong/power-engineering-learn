@@ -1,0 +1,1472 @@
+Part A2                              CHAPTER 3
+
+               Fuels, Combustion,
+                Flue Gas Analysis
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Explain/define complete combustion, incomplete combustion, combustion
+          products, and write balanced combustion equations
+
+       2. Explain the purpose and benefits of excess air and calculate the theoretical
+          and excess air required for the complete combustion of a given fuel.
+
+       3. Explain proximate analysis, ultimate analysis, and heating value of a fuel and
+          describe the use of calorimetry to determine calorific value.
+
+       4. Given the ultimate analysis of a fuel, use Dulong’s Formula to calculate the
+          heating value of the fuel.
+
+       5. Describe the properties, classifications and combustion characteristics of coal.
+
+       6. Describe the properties, classifications and combustion characteristics of fuel
+          oil.
+
+       7. Describe the properties and combustion characteristics of natural gas.
+
+       8. Explain the use and combustion characteristics of non-fossil fuels, including
+          biomass, wood wastes, solid municipal wastes, coke, oil emulsions.
+
+       9. Explain the analysis of flue gas for the measurement of O2, CO, and CO2 in
+          relation to combustion efficiency. Describe typical, automatic flue gas
+          analyzers.
+
+       10. Explain the formation, monitoring and control of nitrogen oxides (NOx), sulphur
+           dioxide, and particulates
+                                                                          59
+                                        Chapter 3 • Fuels, Combustion, Flue Gas Analysis   61
+
+
+
+
+ OBJECTIVE 1
+Explain/define complete combustion, incomplete combustion,
+combustion products, and write balanced combustion equations.
+
+
+
+
+COMBUSTION
+
+
+Combustion is the chemical union of the combustible elements of a fuel and the
+oxygen in the air, at a rate that produces useful heat energy. Air is a mixture of
+oxygen, nitrogen and small amounts of water vapor, carbon dioxide and other
+gases. The principal combustible elements are carbon and hydrogen, often
+combined as hydrocarbons. During combustion, they combine with oxygen to
+form carbon dioxide and water. Small quantities of sulphur are often present in
+fuels and since sulphur is combustible, it increases the heating value of the fuel.
+However, the corrosive and toxic nature of sulphur compounds makes its
+presence undesirable.
+The composition of dry atmospheric air is as follows:
+                      % by volume                        % by mass
+   Nitrogen             78.09%                             76.85%
+   Oxygen               20.95%                             23.15%
+   Other gases           0.96%                               —
+
+Perfect Combustion
+Perfect combustion would occur when exactly the theoretically correct amount
+of air necessary was supplied and the combustibles were all completely burned.
+This is impossible in any commercial furnace because of the difficulty of
+contacting between the O2 and the combustibles in the presence of large
+quantities of diluting gases. The products of perfect combustion would be CO2,
+SO2, H2O, N2 and ash.
+Complete Combustion
+Complete combustion occurs when all of the combustibles in the fuel are
+completely burned, but more air than the minimum theoretically required is used
+(excess air). This is attainable in any boiler furnace that is properly designed for
+the fuel being used and the load being carried. The resulting stack gases will
+contain CO2, SO2, H2O, O2, N2 and ash.
+There will be an increase in N2, above the value calculated for perfect
+combustion due to the nitrogen supplied with the excess O2.
+62   A2 •Third Class • SI Units
+
+
+
+              Complete combustion is attained with the following conditions:
+
+                      • Sufficient air must be admitted and some portion of this air must be
+                        admitted over and close to the surface of the fire.
+
+
+                      • The temperature must be high enough to ignite the combustible gases
+                        given off.
+
+                      • The air must have a turbulent flow within the furnace to ensure that
+                        O2 contacts all the combustibles present.
+
+                      • The gases must be in the hot zone for sufficient time for combustion
+                        to proceed to completion.
+
+              Complete Combustion Equations
+
+              The following equations represent the combining of the carbon, hydrogen and
+              sulphur combustible elements, with oxygen, during complete combustion.
+
+                      1. Carbon     +     Oxygen →       Carbon Dioxide
+                         C         +      O2     →       CO2
+
+                      2. Hydrogen +       Oxygen →       Water Vapor
+                         2H2      +       O2     →       2H2O
+
+                      3. Sulphur    +     Oxygen →       Sulphur Dioxide
+                         S          +     O2     →       SO2
+
+              The nitrogen, being a non-combustible element, does not combine with oxygen,
+              but passes through the furnace unchanged, except for an increase in its
+              temperature.
+
+              Incomplete Combustion
+
+              Incomplete combustion occurs when some of the C, CO and H2 pass to the
+              stack. The stack gas will consist of CO2, SO2, H2O, N2, CO, H2, C (carbon as
+              soot), probably CH4 or other hydrocarbons and may or may not contain free O2.
+
+              Incomplete Combustion Equations
+
+              If any of the requirements for complete combustion are missing, then the
+              combustible elements will not combine completely with oxygen. The following
+              equations represent the incomplete combining of the oxygen and the
+              combustibles.
+                                        Chapter 3 • Fuels, Combustion, Flue Gas Analysis    63
+
+
+
+       1. Carbon +         Insufficient Oxygen     → Carbon Monoxide
+          C      +         ½ O2                    → CO
+
+       2. Hydrogen + Insufficient Oxygen           → Water Vapour + Free Hydrogen
+          2H2      + ½ O2                          → H2O          + H2
+
+The formation of the free hydrogen is undesirable because it is a combustible
+element, which if not burned, will represent a waste of fuel.
+
+       3. Sulphur + Insufficient Oxygen → Sulphur Dioxide              +     Free Sulphur
+          2S      + O2                  → SO2                          +     S
+
+Similarly, the formation of free sulphur is undesirable as it represents a waste of
+fuel. The sulphur in a fuel is considered an impurity although it is a combustible
+element; it tends to produce corrosive acids in the presence of water.
+64   A2 •Third Class • SI Units
+
+
+
+
+              OBJECTIVE 2
+              Explain the purpose and benefits of excess air and calculate the
+              theoretical and excess air required for the complete combustions of
+              a given fuel.
+
+
+
+
+              EXCESS AIR
+
+
+              Air is composed of a mixture of oxygen and nitrogen in the proportion of 23.23
+              parts of oxygen to 77 parts of nitrogen, by mass.
+              The oxygen required for complete combustion must be obtained from the air
+              supplied to the furnace. The amount of air required to supply, just enough
+              oxygen for complete combustion is called the “theoretical air”. However, in
+              actual practice, it is necessary to supply more than this theoretical amount of air
+              in order to make sure that all particles of fuel come in contact with oxygen.
+              The amount of air in excess of the theoretical air is called “excess air” and is
+              usually expressed as a percentage of the theoretical air. For example, if the
+              theoretical amount of air required for the complete combustion of 1 kg of a coal
+              is 12 kg and the actual amount of air used in the furnace is 18 kg, per kg of coal,
+              then the excess air = 18 − 12 = 6 kg. Expressed as a percentage, this would be
+              6/12 × 100 = 50%.
+              The percent of excess air required depends on the fuel, the method of firing, the
+              burner and furnace design and the load on the boiler. Natural gas requires the
+              least excess air and coal, the most. The excess air is added to ensure that all of
+              the fuel comes in contact with oxygen and that complete combustion takes place.
+              Examples of required excess air, at the furnace outlet, are:
+
+                      •   Natural gas                5 − 10 %
+                      •   Oil                        5 − 15 %
+                      •   Coal (pulverized)         15 − 30%
+                      •   Coal (stoker fired)       25 − 50%
+              It is desirable to reduce the amount of excess air supplied to the furnace as much
+              as possible as the air is heated to a high temperature in the furnace and carries a
+              large amount of heat out through the stack. In addition, the power required for
+              forced draft and induced draft fans will decrease with decreased air supplied. If
+              the excess air is reduced too much, then there will be the possibility of
+              incomplete combustion occurring with formation of carbon monoxide and free
+              hydrogen.
+                                        Chapter 3 • Fuels, Combustion, Flue Gas Analysis   65
+
+
+The efficiency of the boiler depends to some extent on the efficiency of the
+combustion. This efficiency can be maximized when the boiler has a flue gas
+analyzer enabling the operator to minimize excess air, while still maintaining
+complete combustion.
+
+Designing the boiler, furnace and firing equipment for efficient combustion is
+the responsibility of the manufacturer. Operating the equipment to obtain
+complete combustion, with the minimum of excess air, is the responsibility of
+the operator.
+
+Effect of Incorrect Excess Air
+
+Too much air reduces the furnace temperature and so reduces combustion
+efficiency and may cause solid carbon to be cooled and deposited as soot. The
+extra oxygen and nitrogen, leaving the stack at an elevated temperature will
+further reduce efficiency since they carry off sensible heat. Too much excess air
+may result in a pulsating flame and a flame that is pulled too far away from the
+burner. Temperatures at the back of the furnace or further along the flue gas
+path may be elevated due to increased velocities of the flue gas resulting in less
+time for heat transfer.
+
+Too little air results in incomplete combustion. Results may include deposits of
+unburned solid carbon as soot; the production of CO. When CO is present in
+the flue gas there are generally also other combustible components. The furnace
+temperature is not necessarily increased because less heat is liberated from the
+fuel. The flame may appear smoky and the flue gas leaving the stack may be gray
+or black. Efficiency is reduced due to energy that has not been released by
+combustion.
+
+Calculation Of Theoretical Air
+
+Mass of Air for Combustion
+
+The amount of air required to supply a specific quantity of oxygen must be
+calculated for a combustion process. Since dry air is 23.15% oxygen by mass,
+each kilogram of air contains 0.2315 kg of oxygen. A simple proportion
+calculation:
+
+                         1 kg air    X kg air
+                                   =
+                        23
+                            kg O2 1 kg O2
+                       100
+                                     1 kg air × 1 kg O2
+                                  X=                    ×100
+                                         23 kg O2
+                                  = 4.35 kg air
+
+Therefore, 4.35 kg of air will contain 1 kg of oxygen.
+66   A2 •Third Class • SI Units
+
+
+
+              Formula for Required Air
+
+              Often fuels being burned are a mixture of combustibles. An analysis of the fuel
+              gives the percentage, by mass, of each ingredient or element in the fuel. Using
+              basic combustion equations, the number of kilograms of air required for each
+              combustible element can be determined and totalled to obtain the total required
+              oxygen. The three combustible elements in any fuel are carbon, hydrogen and
+              sulphur.
+
+              The kilomole is defined as that quantity of a substance that has a mass in
+              kilograms, equal to its molecular mass. For example, the molecular or molar
+              mass of water is 12. Therefore, a kilomole of water is an amount of water having
+              a mass of 12 kg. (See NPE3-1-12 for more detail.)
+
+              Carbon
+
+                             C       +      O2       →       CO2
+
+                      1 kmol C + 1 kmol O2           → 1 kmol CO2
+              which gives the relation
+
+                       12 kg C       +   32 kg O2    →     44 kg CO2
+
+              dividing by 12 to get 1 kg of carbon
+
+                                         32                 44
+                       1 kg C        +      kg O2 →            kg CO2
+                                         12                 12
+
+                                         8
+              So, for 1 kg carbon,         kg O2 is required and the theoretical amount of air
+                                         3
+              required is:
+
+                                     8         100
+                                 ∴     kg O2 ×     kg air/kg O2 = 11.59 kg air
+                                     3          23
+
+              Hydrogen
+
+                        2H2          +      O2       →      2H2O
+
+                    2 kmol H2        + 1 kmol O2     → 2 kmol H2O
+
+              or:     4 kg H2        +   32 kg O2    → 36 kg H2O
+                                             Chapter 3 • Fuels, Combustion, Flue Gas Analysis   67
+
+
+dividing by 4
+
+        1 kg H2       +       8 kg O2    →      9 kg H2O
+
+Thus 1 kg of hydrogen requires:
+
+                      100 kg air
+      ∴ 8 kg O2 ×                        =     34.78 kg air
+                       23 kg O2
+Sulphur
+
+            S         +         O2       →         SO2
+
+        1 kmol S      + 1 kmol O2        → 1 kmol SO2
+
+      ∴ 32 kg S       +       32 kg O2   →      64 kg SO2
+
+or, dividing by 32:
+
+          1 kg S      +       1 kg O2    →       2 kg SO2
+
+Thus, for 1 kg sulphur, 1 kg O2 is required. As calculated the air required to
+supply 1 kg of O2 is 4.35 kg.
+
+These results of the carbon, hydrogen and sulphur formulas can be combined to
+give the following formula:
+
+Air required for 1 kg fuel = 11.52 × %C + 34.56 × %H2 + 4.32 × %S
+
+When the analysis of the fuel indicates that it contains oxygen, it is assumed that
+the oxygen is found as part of the water contained in the fuel. This means that
+some of the hydrogen in the fuel is bound to water and is not available for
+combustion. The mass of hydrogen must be reduced in the formula. Since the
+mass ratio of oxygen to hydrogen is 8/1 (that is, one kg of hydrogen requires 8
+                                                                          O
+kg of oxygen to form H2O) the amount of hydrogen is reduced to H - 2 .
+                                                                          8
+
+This changes the formula for theoretical air required to:
+
+                              8            O         100
+                          [     C + 8 (H2 - 2 ) + S]
+                              3             8         23
+
+        where:            C = percent carbon                  O2 = percent oxygen
+                          H2 = percent hydrogen               S = percent sulphur
+68   A2 •Third Class • SI Units
+
+
+
+              The previous calculations are all based on the equations for the complete
+              combustion of carbon, hydrogen and sulphur. It must be remembered that
+              incomplete combustion of carbon to carbon monoxide is possible and should be
+              avoided, as carbon monoxide is a combustible and toxic gas.
+
+              Theoretical Air Required
+              Given the following analysis of coal, calculate the theoretical amount of air
+              required:
+
+                      Nitrogen      2.0%
+                      Oxygen        7.9%
+                      Carbon       76.7%
+                      Ash           7.0%
+                      Sulphur       0.5%
+                      Hydrogen      4.9%
+
+              Note that ash and nitrogen are incombustible. Using the formula derived for
+              theoretical air required:
+                                        8            O         100
+                                  = [     C + 8 (H2 - 2 ) + S]
+                                        3             8         23
+
+                                        8                   7.9          100
+                                  = [     x 76.7 + 8 (4.9 -     ) + 0.5]
+                                        3                    8            23
+
+                                                              100
+                                  = [204.533 + 31.3 + 0.5]
+                                                               23
+                                    100
+                                  =      (236.333)
+                                     23
+                                  = 10.21 kg air / kg fuel (Ans.)
+
+              ∴ Each kilogram of fuel burned will require a theoretical air supply of 10.21 kg.
+
+              Calculation of Excess Air
+              Since in the operation of a boiler, theoretical conditions are never attained, it is
+              important that the foregoing calculations be tied in with practical conditions.
+
+              The mass of air theoretically required for the combustion of one kg of dry coal is
+              (from the above tabulation) 10.21 kg. For each 20% in excess of this amount
+              (that is, each 2.042 kg above 10.21) there will appear in the products of
+              combustion:
+                                        23
+                             2.042 ×              = 0.4727 kg O2
+                                       100
+                                        77
+                             2.042 ×              = 1.5693 kg N2
+                                       100
+                                         Chapter 3 • Fuels, Combustion, Flue Gas Analysis   69
+
+
+
+
+ OBJECTIVE 3
+Explain proximate analysis, ultimate analysis, and heating value of a
+fuel and describe the use of calorimetry to determine calorific value.
+Explain higher and lower calorific values.
+
+
+
+
+FUEL ANALYSIS
+
+
+It is necessary to analyze a fuel to determine its constituents, as these determine
+the fuels burning characteristics, the amount of air that will be required for
+combustion, and the heating value of the fuel. Two methods of standard analysis
+are used, the proximate analysis and the ultimate analysis.
+
+Proximate Analysis
+
+This analysis is performed on a solid fuel, such as coal, to determine the
+percentages of moisture, volatile material, fixed carbon and ash. This will
+indicate the behavior of the fuel in the furnace, to some extent, and will suggest
+the best method of firing the fuel.
+
+The procedure is to take three weighed samples, one for each part of the analysis.
+The first sample is dried for one hour in an oven, at 110°C, and then weighed
+again. The percentage of moisture will be the loss of mass divided by the
+original mass of the sample, and the result, times 100.
+
+The second sample is heated for seven minutes in a covered oxygen free
+container, to 950°C. The loss of mass represents both moisture and volatile
+material, and the percentage of volatile material is obtained by subtracting the
+percentage of moisture, determined earlier.
+
+The third sample is heated for two hours, at 760°C, to achieve complete
+combustion. The residue is the ash content.
+
+The percentage of fixed carbon is taken to be the difference between 100 and the
+sum of the ash, volatile material and moisture percentages.
+
+An example of a proximate analysis is:
+
+       Fixed carbon       57.43%
+       Volatile matter    34.67%
+       Moisture            2.71%
+       Ash                 5.19%
+70   A2 •Third Class • SI Units
+
+
+
+              Ultimate Analysis
+
+              The proximate analysis is sufficient for the determination of the burning qualities
+              of a fuel, but a more detailed analysis is required for combustion calculations.
+              This detailed analysis, called the ultimate analysis, determines the elements
+              present, such as carbon, nitrogen, oxygen, hydrogen and sulphur, by chemical
+              methods. This must be done, in a laboratory, by a qualified chemist.
+
+              The ultimate analysis of the same coal used in the proximate analysis is:
+
+                      Carbon         79.71%
+                      Hydrogen        5.29%
+                      Sulphur         1.26%
+                      Oxygen          7.13%
+                      Nitrogen        1.42%
+                      Ash             5.19%
+
+              Since the proximate and ultimate analyses are based on mass percentage, the ash
+              content will be the same, for both. The carbon content, in the ultimate analysis,
+              is both the fixed carbon and the carbon, in the volatile material. Therefore, the
+              carbon percentage, in the ultimate analysis, is greater than in the proximate
+              analysis.
+
+              The analyses may be expressed in several ways:
+
+                      a) As received, or as fired
+                      b) Dry or moisture free
+                      c) Moisture and ash free
+
+              In method (a), the constituents are listed as found in the fuel as received, or as
+              fired in the furnace. The moisture content is included in the hydrogen and
+              oxygen content.
+
+              In method (b), the mass of the moisture is removed and the constituents are
+              listed as a percentage of the remaining mass of fuel.
+
+              In method (c), both the mass of the moisture and ash are removed and the
+              constituents are listed as a percentage of the remaining mass of fuel.
+
+              Heating Value
+
+              When a unit amount of a fuel is burned completely, the heat, produced by this
+              combustion, is called the heating value or calorific value of the fuel. It is expressed as
+              kJ/kg, for solid and liquid fuels, and kJ/m3, for gaseous fuels. In the case of a
+              gaseous fuel, the cubic metres are measured at standard conditions of 16°C and
+              101.3 kPa.
+                                         Chapter 3 • Fuels, Combustion, Flue Gas Analysis   71
+
+
+Two methods are used to determine the heating value of a fuel:
+
+        •   By calculation, based on the ultimate analysis of the fuel.
+
+        •   By burning a sample of the fuel and measuring the heat produced, in
+            an instrument, called a calorimeter.
+
+The first method is based upon the knowledge that, when burned:
+
+        •   1 kg of carbon will produce 33 700 kJ
+        •   1 kg of hydrogen will produce 144 000 kJ
+        •   1 kg of sulphur will produce 9 300 kJ
+
+These values having been obtained by experimentation. Therefore, if the
+amount of carbon, hydrogen and sulphur contained in the fuel is known from
+the ultimate analysis, then the heating value, of the fuel, can be calculated.
+
+In the second method, where a calorimeter is used, a measured mass of a solid or
+liquid fuel or a measured volume of a gaseous fuel is burned in the presence of
+sufficient air to ensure complete combustion. The heat produced is absorbed by
+a measured amount of water contained in a jacket around the fuel container.
+The temperature rise of the water is measured and, in this way, the amount of
+heat produced is determined. The outside of the calorimeter is insulated to
+prevent the escape of heat to the surrounding atmosphere.
+
+Calorimetry
+
+Calorimetry is an experimental procedure that measures the amount of energy
+(heat) transferred, in order to determine the thermal properties of a substance.
+The instrument, used for this measurement, is a calorimeter and the most
+common type, for the determination of heating values, is the ‘oxygen-bomb’
+calorimeter.
+
+The calorimeter, as shown in Figs. 1 to 3, consists of:
+
+        •   The bomb in which the fuel sample is burned.
+
+        •   The bucket, holding a measured amount of water and the bomb.
+
+        •   The jacket, protecting the bucket from variations in room
+            temperature and drafts.
+
+        •   The thermometer, usually 60 cm long and graduated from 19°C to
+            35°C, in 0.02°C increments.
+       72      A2 •Third Class • SI Units
+
+
+
+FIGURE 1
+Bomb of a Bomb
+Calorimeter
+(Courtesy of Parr
+Instrument Company)
+
+
+
+
+FIGURE 2
+Assembled Calorimeter
+(Courtesy of Parr
+Instrument Company)
+                                        Chapter 3 • Fuels, Combustion, Flue Gas Analysis          73
+
+
+
+                                                                                       FIGURE 3
+                                                                                       Cross-Section of a
+                                                                                       Bomb Calorimeter
+                                                                                       (Courtesy of Parr
+                                                                                       Instrument Company)
+
+
+
+
+Procedure
+
+The fuel sample, approximately 1 gm and weighed to four decimal places, is
+placed in a crucible in the bomb with an ignition wire placed just above the
+sample. The bomb is closed and charged with oxygen to a pressure of 2000 to
+2500 kPa. The bomb is placed in the bucket and a measured mass of water,
+generally 2 kg, is poured into the bucket. The calorimeter cover, with the mixer
+and thermometer, is put on and the mixer started. When the temperature has
+stabilized, usually after about 5 minutes, power is applied to the ignition wire and
+an explosive combustion occurs.
+
+The heat, produced by the combustion of the fuel, is transferred to the water,
+causing a rise in temperature. The rise, in temperature, is applied to the formula
+supplied with the instrument, and the value, so calculated, is the higher calorific
+value (kJ/kg), as the heat from any water vapor in the bomb is transferred to the
+outside water bucket and the water remains as a liquid, inside the bomb.
+74   A2 •Third Class • SI Units
+
+
+
+              Higher and Lower Calorific Value
+
+              The calorific values, determined through the use of calorimetry or by Dulong’s
+              formula, are called the higher heating or calorific values. These higher heating
+              values include the latent heat of the water vapor in the products of combustion.
+              The use of Dulong’s formula will be explained in the next objective. They
+              represent the total energy released by the complete combustion of a unit quantity
+              of fuel.
+
+              In actual boiler operation, the water vapor in the combustion gas leaving the
+              boiler is not cooled below the dew point. Therefore, the latent heat is not
+              available to make steam. Subtracting the latent heat, from the higher calorific
+              value, gives the lower calorific value.
+
+              This reduction of the heating value, in kJ/kg of fuel, is equal to the total mass of
+              water vapor per kilogram of fuel, (moisture in the fuel plus vapor formed by
+              combustion of hydrogen in the fuel), multiplied by the latent heat of evaporation.
+                                         Chapter 3 • Fuels, Combustion, Flue Gas Analysis   75
+
+
+
+
+OBJECTIVE 4
+Given the ultimate analysis of a fuel, use Dulong’s Formula to
+calculate the heating value of the fuel.
+
+
+
+
+HEATING VALUE
+
+
+The calorific, or heating value of fuel, can be calculated using the results of the
+ultimate analysis of the fuel. From the fuel analysis, the percentages of
+combustibles (carbon, hydrogen and sulphur) are known. Since the heat of
+combustion of these elements is known, it is quite easy to calculate the calorific
+value of fuels. Table 2 shows the heat of combustion for carbon, hydrogen and
+sulphur.
+Example 1:
+Calculate the heating value of a fuel with the following ultimate analysis:
+        Carbon       65.0% (0.65 kg/kg of fuel)
+        Hydrogen      4.7%
+        Sulphur       0.5 %
+        Ash           9.8%
+        Oxygen       18.2%
+        Nitrogen      1.8%
+Solution:
+The chemical heating value of a fuel is calculated using Dulong’s Formula. It is:
+                                                    O2
+        Calorific value     = 33.7 C + 144 (H −        ) + 9.3 S
+                                                    8
+Where C, H, and S represent the mass of carbon, hydrogen, and sulphur
+respectively per kilogram of fuel. The result is in MJ per kg of fuel.
+Using the analysis given in example 1, the calorific value, by Dulong’s formula, is:
+                                            0.182
+        = (33.7 × 0.65) + [144 × (0.047 –         ] + (93 × 0.005)
+                                               8
+        =   (33.7 × 0.65) + [144 × (0.047 – 0.0228)] + (93 × 0.005)
+        =   (33.7 × 0.65) + [144 × 0.02425] + (93 × 0.005)
+        =   21.905 MJ+ 3.492 MJ + 0.0465 MJ
+        =   25.4435 MJ/kg (Ans.)
+76   A2 •Third Class • SI Units
+
+
+
+
+              OBJECTIVE 5
+              Describe the properties, classifications and combustion
+              characteristics of coal.
+
+
+
+
+              COAL CLASSIFICATIONS
+
+
+              The American Society for Testing and Materials, ASTM, classifies coal into four
+              main groups, with several sub classifications (see Table 1). The four main groups
+              are:
+
+                      •   Anthracite
+                      •   Bituminous
+                      •   Sub-bituminous
+                      •   Lignite
+
+              Anthracite
+
+              Anthracite coal is hard, dense, very brittle and shiny black with no layering. It
+              has a high percentage of fixed carbon and a low percentage of volatile matter,
+              mostly methane (CH4). Anthracites include a variety of slow burning fuels,
+              merging into graphite at one end of the classification and, into bituminous coal,
+              at the other end. Most anthracite coals have a lower heating value than the
+              highest grade of bituminous coal.
+
+              Anthracite coal is expensive, has a high ignition temperature and burns slowly.
+              This makes it an unsuitable fuel for utility boilers.
+
+              Semi-anthracites are dark gray and distinctly granular. They have lower
+              percentages of fixed carbon and higher percentages of volatile matter. The lower
+              fixed carbon content makes them burn, faster, and the higher volatile matter
+              content lowers the ignition temperature. This increases the stability of the
+              ignition.
+
+              Bituminous
+
+              Bituminous coals form the largest group. The name derives from their tendency
+              to produce a sticky, cohesive mass, when heated. The carbon content is lower
+              than that of anthracite, but the volatile matter content is higher. The
+              composition of the volatile matter is more complex than in anthracite and the
+              calorific value is higher.
+                                         Chapter 3 • Fuels, Combustion, Flue Gas Analysis   77
+
+
+Bituminous coals burn easily, especially when pulverized. They are not well
+suited for use with stokers as they bake on the surface of the coal bed, prevent an
+even air supply, and cause unburned fuel losses.
+
+Low volatile bituminous coal is grayish black and granular. High volatile coal is
+distinctly laminar in structure with thin layers of shiny black coal alternating with
+dull, charcoal-like layers. Medium volatile coal is in transition from the high
+volatile to the low volatile coal. They have the characteristics of both, as some
+are granular, soft and easily crumble while others have a faint indication of a
+layered structure.
+
+Sub-Bituminous
+
+These coals are black in colour and have high moisture content. They
+disintegrate when exposed to air and are difficult to store. When burning, they
+do not cake but burn freely. Due to their high moisture content, they are not
+usually shipped for power plant use.
+
+Lignite
+
+Lignite coals are dark brown, with a laminar structure, often with remnants of
+woody fibers, present. The name comes from the Latin “lignum”, meaning
+wood. Freshly mined lignite is tough but not hard, and on exposure to air, it
+loses moisture rapidly and crumbles. Even when it appears quite dry, the
+moisture content of lignite may be as high as 30%. Due to its high moisture
+content and low heating value, it is not economical to transport lignite over long
+distances. As lignite is found close to the surface, it is easy to strip mine and is
+used extensively in nearby thermal power stations.
+
+Table 1 provides an overview of the main classes of coal and their sub groups.
+Since this is an ASTM standard, the calorific values are given in US Customary
+units. To convert Btu/lb to kJ/kg, multiply Btu/lb by 2.326. For example,
+Bituminous 3, has a calorific value of 32 564 kJ/kg (14,000 Btu/lb x 2.326).
+       78       A2 •Third Class • SI Units
+
+
+
+TABLE 1
+Classification of Coals
+by Rank
+
+
+
+
+                          Typical Coals
+
+                          Table 2 shows the constituent percentages of some typical coals.
+TABLE 2
+Constituent
+Percentages of Coals
+                            District          Fixed     Volatile     Moisture        Ash      Heat
+                             Value           Carbon                                          (kJ/kg)
+                            Camrose            37.9       26.6         28.5           7.0    18 700
+                           Crowsnest           57.8       24.9         2.5           14.8    29 000
+                           Drumheller          44.2       30.7         18.2           6.9    22 700
+                           Wabamun             39.5       26.5         21.8          12.2    18 580
+                            Bienfait           33.0       26.0         35.0           6.0    17 130
+                            Estevan            30.8       24.4         35.2           9.6    15 580
+                          Pennsylvania         66.5       20.6          3.4           9.5    31 610
+                                        Chapter 3 • Fuels, Combustion, Flue Gas Analysis   79
+
+
+
+
+OBJECTIVE 6
+Describe the properties, classifications, and combustion
+characteristics of fuel oil.
+
+
+
+
+FUEL OIL
+
+
+Crude petroleum is sometimes burned, but it usually contains lighter gasoline
+fractions, which lower the flash point and, therefore, presents a fire hazard.
+Limited fractional distillation, or topping, removes the lighter gasolines and
+produces a safe fuel oil.
+
+The term fuel oil covers a wide range of petroleum products from crude
+petroleum through to a light fraction similar to kerosene, or gas oil, and to a
+heavy residue, after distilling off the gases, gasoline and some of the kerosene.
+Referring to Table 3, specifications have been established for several grades of
+fuel oil. Fuel oil, used for steam generation, is petroleum or a liquid residue
+remaining after the more volatile petroleum constituents have been removed.
+
+Mainly, the temperature of their distillation range specifies grades No. 1 and 2,
+sometimes called light and medium domestic fuel oil. Grade No. 6, heavy
+industrial fuel oil or Bunker C oil, is specified mainly by viscosity. The specific
+gravities of Grades No. 4, 5 and 6 are not specified, as they will vary with the
+source of the crude petroleum and the extent of the refining process. Despite
+the great number of chemical compounds found in fuel oils, the analyses of these
+oils are fairly constant.
+
+Specific Gravity
+
+Specific gravity is the ratio between the mass of a volume of oil, at 15°C, and the
+mass of an equal volume of water, at 15°C. The common designation is SpGr
+15/15°C and is expressed as a decimal, to four places. It is generally measured
+with a hydrometer.
+
+Heating Value
+
+The heating value of fuel oil, expressed as kJ/kg, varies inversely with the
+specific gravity. This is due to the fact that the hydrogen content increases as the
+oil becomes lighter. It ranges from 42 566 kJ/kg to 45 350 kJ/kg.
+                                                                                                                   Typical Analyses
+                                                                                                                                       TABLE 3
+                                                                                                                   and Properties of                                                           80
+
+
+                                                                                                                   Fuel Oils
+
+
+
+               Grade                        No. 1            No. 2           No. 4          No. 5           No. 6
+                                           Fuel Oil         Fuel Oil        Fuel Oil       Fuel Oil        Fuel Oil
+
+                Type                       Distillate       Distillate     Very Light       Light          Residual
+                                          (Kerosene)                       Residual        Residual
+               Colour                        Light           Amber            Black          Black          Black
+                                                                                                                                                                                               A2 •Third Class • SI Units
+
+
+
+     API gravity, 15.5°C (60°F)               40               32              21             17              12
+    Specific gravity, 15.5/15.5°C           0.8251           0.8654          0.9279         0.9529          0.9861
+        Lb U.S. gallon (60°F)               6.870            7.206            7.727          7.935          8.212
+                                                     -6               -6              -6             -6
+Viscosity, Centistokes, 38°C (100°F)      1.6 x 10         2.68 x 10        15 x 10        50 x 10        360 x 10-6
+                  2
+Viscosity, Saybolt Univ., 38°C (100°F)     31 x 10-6        35 x 10-6       77 x 10-6      232 x 10-6     1660 x 10-6
+Viscosity, Saybolt Furol, 50°C (122°F)        …                …               …              …           1.7 x 10-6
+         Pour point, °C (°F)             Below -18 (0)    Below -18 (0)      -12 (10)       -1 (30)        18 (65)
+  Temperature for pumping,°C (°F)        Atmospheric      Atmospheric      -10 min (15)    2 min (35)      38 (100)
+                                                                                                                                        Table 3 gives some typical properties for fuel oils.
+
+
+
+ Temperature for atomizing,°C (°F)       Atmospheric      Atmospheric      -4 min 25)      54 (130)        93 (200)
+         Carbon residue, %                  Trace            Trace             2.5            5.0            12.0
+             Sulphur, %                      0.1            0.4 – 0.7       0.4 – 1.5       2.0 max        2.8 max
+      Oxygen and nitrogen, %                 0.2               0.2            0.48           0.70            0.92
+            Hydrogen, %                      13.2             12.7            11.9           11.7            10.5
+             Carbon, %                       86.5             86.4            86.10          85.55          85.70
+       Sediment and water, %                Trace            Trace           0.5 max        1.0 max        2.0 max
+               Ash, %                       Trace            Trace            0.02           0.05            0.08
+                kJ/L                        32 000           32 700         33 9000         34 300          34 800
+             Btu/gallon                    114 900          117 400         121 700        123 100         124 900
+                                         Chapter 3 • Fuels, Combustion, Flue Gas Analysis   81
+
+
+
+Viscosity
+
+Viscosity is defined as the resistance to flow. It can be measured in a
+viscosimeter and is expressed in units of Saybolt Universal viscosity. The
+viscosity is the time, in seconds, for 60 cm3 of oil to run through a standard size
+orifice, at 38°C.
+
+Viscosity of fuel oil decreases as the temperature increases and becomes nearly
+constant, above 120°C. Therefore, when fuel oil is heated to reduce the viscosity
+to allow proper atomization, there is little to be gained by heating the oil above
+this 120°C. It is also desirable to operate in the viscosity range where
+temperature variations have least effect as burners operate most efficiently with
+oil of constant viscosity.
+
+Flash Point
+
+The flash point, of a fuel oil, is the lowest temperature at which sufficient vapor
+is present to form a momentary flash, when a flame is brought near the oil.
+
+Fire Point
+
+The fire point, of a fuel oil, is the lowest temperature at which continuous
+combustion is possible.
+
+Pour Point
+
+The pour point, of a fuel oil, is the lowest temperature at which oil will flow.
+
+Combustion of Oil
+
+Oil can be vaporized into the gases of its component hydrocarbons if the
+temperature is sufficiently high. This is seldom the case in the short time
+available in the combustion chamber. In practice, the oil is atomized, by the use
+of steam, air, or mechanically, into extremely small portions. This is to present
+more surface for collecting heat and thereby, promoting vaporization. The
+majority of oil burners produce a white flame that indicates some solid carbon is
+burning separately.
+82   A2 •Third Class • SI Units
+
+
+
+
+              OBJECTIVE 7
+              Describe the properties and combustion characteristics of natural
+              gas.
+
+
+
+
+              NATURAL GAS
+
+
+              Of all the fossil fuels, natural gas is the most desirable for steam generation
+              purposes. It is free of ash and mixes readily, with air, to give complete
+              combustion with low amounts of excess air.
+
+              Raw natural gas may be ‘sweet’ gas or ‘sour’ gas. ‘Sweet’ gas is free of hydrogen
+              sulphide and is sometimes used directly for boiler operation. Apart from this
+              exception, natural gas is refined before use.
+
+              Natural gas, from a well, is a mixture of the following gases:
+
+                      •   Methane (CH4)
+                      •   Ethane (C2H6)
+                      •   Propane (C3H8)
+                      •   Butane (C4H10)
+                      •   Hydrogen sulphide (H2S)
+                      •   Nitrogen (N2)
+                      •   Carbon dioxide (CO2)
+                      •   Traces of other gases
+
+              A typical analysis of sour natural gas is listed below with the values as volume
+              percentages.
+
+                      Methane                  77.73
+                      Ethane                    5.56
+                      Other Hydrocarbons        4.21
+                      Hydrogen Sulphide         7.00
+                      Carbon Dioxide            5.50
+
+              In the refined gas, only the hydrocarbons are left and the N2, CO2, H2S and any
+              moisture are removed. Products, such as ethane (C2H6), propane (C3H8) and
+              butane (C4H10), are removed and sold separately. The remaining natural gas,
+              which is used for combustion, is greater than 95% methane (CH4).
+                                        Chapter 3 • Fuels, Combustion, Flue Gas Analysis   83
+
+
+Refined natural gas is colorless and odorless. An odorant, usually a mercaptan, is
+added for purposes of detecting a natural gas leak. A proper natural gas flame
+will be blue with a yellow tip, and is highly explosive, when mixed with the
+correct proportion of air.
+
+The advantages of natural gas firing are:
+
+       •   A storage facility is not required
+
+       •   As it is clean burning, no ash is produced to leave deposits on the
+           heating surfaces
+
+       •   Stack emissions are relatively clean as the flue gas contains essentially
+           only N2, CO2, and H2O
+
+       •   It can be easily mixed with air
+
+       •   It does not require any extensive handling equipment in the plant
+
+       •   It is easy to control
+
+The disadvantages of natural gas firing are:
+
+       •   The hydrogen content in the gas decreases the efficiency of
+           combustion (i.e. heat available to transfer energy to the boiler) as
+           each kilogram of hydrogen produces 9 kg of H2O (water). This leaves
+           the boiler as superheated water vapor with an approximate loss of
+           2800 kJ/kg of water or 2800 x 9 = 25 900 kJ/kg hydrogen burned.
+           This is evident on a cold day as the visible water vapour exiting the
+           stack.
+
+       •   It is usually more expensive than the solid and liquid fuels.
+
+       •   Its use involves the use of long large diameter pipelines for
+           transmission to the plant.
+
+The heating value of natural gas will vary according to its constituents and,
+expressed in terms of mass, will generally run from 46 420 to 55 700 kJ/kg.
+However, it is more usual to rate the heating value for a gas in terms of volume.
+Natural gas usually has a value of about 37 250 kJ/m3, at a standard temperature
+and pressure of 16°C and 101.3 kPa.
+84   A2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 8
+               Explain the use and combustion characteristics of biomass fuels,
+               including wood wastes and solid municipal wastes, coke and, oil
+               emulsions.
+
+
+
+              BIOMASS FUELS
+
+
+              Biomass fuels are any fuel sources that are, or were, alive. Specific examples
+              include grass, leaves, vines, coffee grounds and other waste products from the
+              food industry. These products have always been used as a source of fuel, but
+              only recently, has there been sufficient pressure to develop commercial systems
+              for their utilization. Increased costs of fossil fuels, shortages of landfills,
+              advances in technology and the use of co-generation systems have made biomass
+              fuels viable as alternative sources of heat and electricity.
+
+              The heat and electricity, produced by the combustion of biomass products, is
+              generally utilized by the production facility producing the waste products.
+              Facilities, that do not require all of the energy released by the combustion of
+              biomass, have the ability to sell the excess electricity produced. Municipal wastes
+              generally contain large amounts of biomass material that may be suitable for use
+              as a fuel. The biomass fuels may be fired alone or in combination with gas, oil or
+              coal.
+
+              Wood Wastes
+
+              The wood industry produces large amounts of bark, sawdust, wood chips, and
+              sludge from clarifier equipment. These products may be utilized to produce
+              steam for process heating requirements or for the production of electricity for
+              internal use, or sale. Wood products with moisture contents as high as 65% may
+              produce stable combustion in water-cooled furnaces. Preheated combustion air
+              is utilized to reduce the time required to dry the fuel, prior to ignition. Air
+              entering above the grate or burner area, is utilized to ensure that the volatile
+              gases produced are completely burned. The heating value of dry wood bark is
+              about 20 000 kJ/kg.
+
+              Solid Municipal Wastes
+
+              Solid municipal wastes over the last several decades have changed dramatically
+              due to conservation programs and changes in the manner in which foods are
+              packaged. The heating value of the waste is increasing and the moisture content
+              is decreasing. The heating value of municipal waste varies from approximately 6
+                                       Chapter 3 • Fuels, Combustion, Flue Gas Analysis   85
+
+
+000 kJ/kg to 15 000 kJ/kg, depending on the moisture content (20% to 35%)
+and the combustible compounds (15% to 35%).
+
+There are two general methods of burning municipal wastes. One method
+involves the removal of large non-combustibles such as metal and appliances,
+with the rest of the waste products pushed onto stoker grates. The ash and other
+non-combustibles, enters an ash pit for reclamation or disposal. Another
+method involves the preparation of the fuel prior to entering the furnace area,
+with recyclable products removed and the combustibles sorted and delivered to
+the furnace.
+
+Coke
+
+Petroleum cracking produces heavy residuals that may be suitable as fuel. The
+heavy residuals are heated in a reactor producing a solid mass (coke). The coke
+is pulverized and burned on a grate in a Cyclone furnace, or on a fluidized bed.
+Regardless of the firing method, coke generally requires a supplemental fuel for
+ignition and proper combustion. Coke has a heating value of about 35 000
+kJ/kg.
+
+Oil Emulsions
+
+Very small droplets of oil are suspended in water and are prevented from coming
+together, through the use of chemicals. The oil emulsions can be used as a fuel
+having similar properties and handling characteristics, to fuel oil. Bitumen oil
+emulsions are finding use as a fuel in areas where heavy oils are extracted with
+large amounts of water.
+
+Firing
+
+Each of the above fuels has their own unique firing problems and methods. The
+determination of the type of firing method will depend on the particular fuel that
+is being used. Corrosion of furnace parts and the removal of particulate material
+must be addressed, for each particular fuel. The use of biomass produces less
+sulphur dioxide and nitrogen oxides, than fossil fuels.
+86   A2 •Third Class • SI Units
+
+
+
+
+              OBJECTIVE 9
+              Explain the analysis of flue gas for the measurement of O2, CO, and
+              CO2 in relation to combustion efficiency. Describe typical automatic
+              flue gas analyzers.
+
+
+
+
+              FLUE GAS ANALYSIS
+
+
+              When an analysis of the flue gas is made, the volume percentages of CO2, O2 and
+              CO are determined. While the flue gas may also contain some SO2 and water
+              vapor, the percentages of these are not normally obtained. The SO2 content is so
+              small that it may be neglected and the water vapor does not provide a guide for
+              combustion efficiency.
+
+              If a fuel composed entirely of pure carbon were burned completely with no
+              excess air, then the part of the air that combined with the carbon would be the
+              oxygen that makes up 21% of the air volume. The volume of CO2 formed by
+              the combining of the oxygen with the carbon, will be equal to the volume of the
+              oxygen, which it has replaced and will therefore be 21% of the flue gas. The
+              other 79% by volume of the flue gas will be nitrogen.
+
+              If excess air is used in the burning of the carbon, then the nitrogen percentage in
+              the flue gas will increase. In addition there will be a percentage of O2 present
+              because of the excess air providing more O2 than is needed, to combine with the
+              carbon. As a result, the CO2 percentage will decrease.
+
+              If a fuel consisting of hydrogen and carbon is burned completely without excess
+              air, there will be H2O from the combustion of the hydrogen as well as CO2 in the
+              flue gas. As a result, the CO2 percentage will be reduced. The higher the
+              percentage of hydrogen in the fuel, the lower will be the percentage of CO2, in
+              the flue gas.
+
+              The maximum CO2 content of flue gas for various fuels are, as follows:
+
+                  •   For coal, approximately 19%
+                  •   For oil, approximately 15.5%
+                  •   For natural gas, approximately 12%
+
+              These figures are for combustion with no excess air. If excess air is used, as it
+              would be in actual practice, the above percentages will be reduced in accordance
+              with the amount of excess air. For example, coal burned with 50% excess air will
+              give a percentage of CO2, in the flue gas, of approximately 12%.
+                                        Chapter 3 • Fuels, Combustion, Flue Gas Analysis   87
+
+
+Automatic Gas Analyzers
+
+There are numerous devices for analyzing the flue gases leaving a boiler furnace.
+These devices are usually arranged to continuously draw a sample of flue gas
+from the stack, analyze it and record the results of the analysis on a chart. Some
+types only determine the CO2 content of the sample, while others are designed to
+analyze the O2 component. Another type analyzes the flue gas sample for O2
+and combustibles, such as CO and H2.
+
+Fig. 4 illustrates the arrangement of an automatic gas analyzer that determines
+both the O2 and combustible content of the flue gas. Referring to Fig. 4, the
+sample of the flue gas is withdrawn from the boiler and supplied to the analyzer,
+under pressure, by a water operated aspirator or injector. Two pressure
+regulating valves; placed in series, control the pressure of the sample. These
+regulating devices consist of free floating valves that float on the gas stream and,
+if the gas sample pressure increases, then these valves will rise and allow some of
+the gas to escape to atmosphere. Conversely, if the gas sample pressure drops,
+then the valves will lower and reduce the escape of the gas to the atmosphere. In
+this way, the gas sample pressure is maintained at a constant value, which is
+determined by the weight of the valves.
+
+After passing through the pressure regulating valves, a portion of the gas sample
+is bled off through the oxygen analyzer sample orifice to the oxygen analyzer cell.
+Another portion of the sample is bled off through the combustibles analyzer
+sample orifice to the combustibles analyzer cell. After passing through the
+oxygen sample orifice, this portion of the gas sample is mixed with hydrogen
+supplied from a storage cylinder. This mixture of sample gas and hydrogen now
+passes into the oxygen analyzing cell, which contains two platinum filaments.
+Enough electrical current is passing through these filaments to cause them to
+glow. One of these filaments is called the “measuring filament” and the gas
+mixture has free access to it. The other filament is called the “compensating
+filament” and only a small amount of the gas mixture can contact it.
+      88        A2 •Third Class • SI Units
+
+
+
+FIGURE 4
+Automatic Gas
+Analyzer
+
+
+
+
+                         When the mixture of sample gas and hydrogen comes in contact with the hot
+                         filaments, the hydrogen, in the mixture, will begin to burn. The amount of
+                         combustion and, therefore, the amount of heat produced from this combustion,
+                         will depend upon the amount of oxygen contained in the flue gas sample, as this
+                         is the only oxygen available to combine with the hydrogen.
+
+                         The measuring filament will be heated by this combustion, to a greater extent
+                         than the compensating filament, as the measuring filament is exposed to a greater
+                         amount of the burning gas. The electrical resistance, of the measuring filament,
+                         will be increased to a greater extent than that of the compensating filament, due
+                         to this heating. The change, in electrical resistance, is measured automatically
+                         and is proportional to the oxygen percentage, in the gas sample. This percentage
+                         is then indicated on a recorder.
+
+                         The portion of the gas sample that passes through the combustibles orifice mixes
+                         with compressed air, which is supplied at a regulated pressure from a compressed
+                         air source. The mixture of sample gas and air then enters the combustibles
+                         analyzing cell which, like the oxygen analyzing cell, contains two platinum
+                         filaments, one a measuring filament and the other a compensating filament. This
+                                       Chapter 3 • Fuels, Combustion, Flue Gas Analysis   89
+
+
+mixture has free access to the measuring filament while the compensating
+filament comes in contact with only a small amount of the mixture.
+
+If any combustibles are present in the gas sample, they will combine with the
+oxygen from the compressed air, and burn. The heat produced, will increase the
+resistance of the measuring filament to a greater extent than that of the
+compensating filament. This change will be proportional to the combustibles
+percentage in the sample. This percentage can then be indicated on a recorder.
+
+The block, containing the analyzing cells, is maintained at a constant temperature
+by means of a thermostatically controlled heater element. Pressure sensitive
+alarms are used on the sample gas inlet line and on the compressed air inlet line,
+to indicate failure of the supply of either one.
+90   A2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 10
+               Explain the formation, monitoring and control of nitrogen oxides
+               (NOx), sulphur dioxide and, particulates.
+
+
+
+
+              NITROGEN OXIDES
+
+
+              Formation
+              Nitrogen oxides, generally called NOx, are composed primarily of nitrogen
+              monoxide (NO) and nitrogen dioxide (NO2). The majority of the NOx formed,
+              greater than 90%, is nitrogen monoxide (NO). However the calculations for
+              concentrations are normally expressed as nitrogen dioxide (NO2). The nitrogen
+              may originate from atmospheric air, in which case the products are known as
+              “thermal NOx”. The nitrogen may also be an organically bound component of
+              fuels such as oils and coals, in which case the products are known as “fuel NOx”.
+
+              The amount of NOx formed, is dependant on the:
+
+                      •   Temperature
+                      •   Time for reaction
+                      •   Mixing
+                      •   Amounts of nitrogen, and oxygen, available
+
+              Thermal NOx is rapidly formed when the combustion temperatures exceed
+              approximately 1500°C, and is the predominate product when burning natural gas
+              or other low nitrogen content fuels.
+
+              Fuel NOx is dependant on the fuel nitrogen content and the volatility of the fuel,
+              and is the predominate product, up to 85%, when burning fuels high in
+              organically bound nitrogen.
+
+              Control
+              The amount of NOx formed, can be controlled by:
+
+                      •   Restricting the amount of excess air used in combustion
+                      •   Reducing the temperature in the combustion zone
+
+              Two-stage combustion supplies less air than that theoretically required for
+              complete combustion at the burners. Additional overfire air is supplied above
+              the main combustion area to complete the combustion process. Reburning, an
+                                       Chapter 3 • Fuels, Combustion, Flue Gas Analysis         91
+
+
+NOx reducing strategy, involves staging of both the air and the fuel in the
+combustion process. Flue gas recirculation for the reduction of thermal NOx,
+involves the recirculation of a percentage of the flue gas back to the burner. The
+control of NOx in the combustion process, involves specific design of burners
+and furnaces. These burners and furnaces are discussed in another module. NOx
+control after the combustion zone, may be through the use of:
+
+       •   Non-catalytic process
+       •   Catalytic process
+
+Non-Catalytic Process
+
+An example of the non-catalytic removal of NOx as shown in Fig. 5, is the
+addition of ammonia to the flue gas. This system consists of the storage and
+handling equipment for mixing the chemical with the carrier (compressed air,
+steam or water) and the injection equipment. The liquid ammonia is fed to a
+vaporizer where it is vaporized into a gaseous state. It is mixed with the carrier
+and fed to the injection unit. This gaseous mixture is then injected into the flue
+gas stream. It combines with the nitrogen oxides, in the temperature region of
+750°C – 1100°C, and water vapour is formed.
+
+The main component is the injection system and consists of nozzles located at
+various elevations in the furnace walls to match the expected flue gas operating
+temperatures. The number and location of the nozzles are established by the
+supplier and are based on obtaining good reagent distribution within the flue gas.
+
+                                                                                     FIGURE 5
+                                                                                     Non-Catalytic Removal
+                                                                                     of NOx System
+                                                                                     (Courtesy Babcock and
+                                                                                     Wilcox)
+
+
+
+
+The non-catalytic removal of NOx is generally restricted to smaller units, using
+fuels with low nitrogen content. The addition of these chemicals may result in
+other undesirable products leaving the stack or with corrosion and fouling of
+equipment.
+
+Catalytic Process
+
+With the catalytic system, the highly efficient removal of NOx is achieved
+through the addition of ammonia in the presence of a catalyst. This is the most
+effective method of reducing NOx emissions, especially where high removal
+       92       A2 •Third Class • SI Units
+
+
+
+                         efficiencies, 70 to 90%, are required. The effective temperature range is between
+                         250°C and 450°C. The catalyst used may be base metals, such as titanium oxide,
+                         or Zeolites such as aluminosilicate. Precious metals such as platinum can also be
+                         used.
+
+                         The NOx reduction takes place as the flue gas passes through the catalyst
+                         chamber. Before entering the catalyst, ammonia is injected into and mixed with
+                         the flue gas, as shown in Fig. 6. Once the mixture enters the catalyst, the NOx
+                         reactions with the ammonia (NH3) are shown, as follows:
+
+                                 Nitrogen Monoxide + Ammonia + Oxygen → Nitrogen + Water
+
+                                         4NO            +    4NH3     +      O2    →      4N2      + 6H2O
+
+                                 Nitrogen Dioxide       + Ammonia     + Oxygen → Nitrogen + Water
+
+                                         2NO2           +    4NH3     +      O2    →       3N2     + 6H2O
+
+FIGURE 6
+Catalytic Removal of
+NOx System
+(Courtesy Babcock and
+Wilcox)
+
+
+
+
+                         SULPHUR DIOXIDE
+
+                         Formation
+
+                         Sulphur dioxide is formed when fuels containing sulphur are used in the
+                         combustion process.
+
+                                 Sulphur     + Oxygen        →   Sulphur Dioxide
+
+                                     S       +     O2        →        SO2
+
+                         When this gaseous SO2 combines with liquid water, it forms a dilute aqueous
+                         solution of sulphurous acid ((H2SO3).
+
+                                  Sulphur Dioxide +         Water →    Sulphurous Acid
+
+                                         SO2 (g)    +   H2O (L) →           H2SO3 (aq)
+                                        Chapter 3 • Fuels, Combustion, Flue Gas Analysis   93
+
+
+Sulphurous acid can easily oxidize in the atmosphere to form sulphuric acid
+(H2SO4). Dilute sulphuric acid is the major component of acid rain.
+
+       Oxygen + Sulphurous Acid          →     Sulphuric Acid
+
+        O2 (g)   +      2H2SO3 (aq)      →       2H2SO4 (aq)
+
+Control
+
+The control of sulphur dioxide is best achieved by burning fuels with no sulphur
+content, such as natural gas, certain oils and selected coals. Selecting a low or
+zero sulphur content fuel in the design stage or retrofitting a plant to burn these
+fuels may be a practical consideration. However, economic considerations may
+make this alternative too expensive.
+
+Certain combustion modifications such as the use of a fluidized bed of
+limestone, will not only reduce nitrous oxides but will also significantly reduce
+sulphur dioxide emissions by the combination of sulphur dioxide with the
+limestone.
+
+Another control strategy for dealing with sulphur dioxide is the injection of a
+calcium sorbent material into the flue gas stream, at an optimum temperature.
+The sorbent material reacts with the sulphur dioxide. Examples of calcium
+sorbents include lime (CaO) and hydrated lime (Ca(OH)2). A typical reaction is,
+as follows:
+
+       2Ca(OH)2 (s) + 2SO2 → 2CaSO3 · H2O (l)
+
+Wet and dry scrubbing involves the injection of slurry made up of water and a
+sorbent material such as those stated above. The waste products formed are
+either wet or dry, depending on the style of the reactor vessel used. The wet
+products may be removed for the recovery of usable products. The dry products
+formed must be removed by particulate control equipment.
+
+
+PARTICULATES
+
+Formation
+
+Other than natural gas, all fossil and most biomass fuels contain varying
+quantities of ash. Some of the ash produced will drop to the bottom of the
+furnace and can be removed. The remaining ash is called flyash and is carried
+out of the furnace with the flue gas. The amount of particulate matter produced
+will depend on the fuel used and the firing method. Coals can have an ash
+content ranging from 5% to 30%.
+94   A2 •Third Class • SI Units
+
+
+
+              The amount of flyash leaving with the flue gas varies with the method of firing,
+              as per the following:
+
+                      •   Pulverized coal - up to 90% of the ash content
+                      •   Cyclone furnace - up to 40% of the ash content
+                      •   Stoker firing - up to 40% of the ash content
+                      •   Fluidized bed furnaces - all of the ash traveling out of the furnace
+
+              The composition of the flyash includes but is not limited to oxides of silicon,
+              titanium, iron, aluminum, magnesium, calcium, potassium, sodium, and sulphur.
+
+              Control
+
+              Cyclone separators produce a centrifugal force on the particulate matter to
+              effectively remove larger particles from the flue gas. For very fine particulate
+              matter, the efficiency of a cyclone type separator may drop to 90%.
+
+              Fabric filters or bag houses, will allow the flue gas to pass through while
+              collecting the particulate matter. Bag house filters have the disadvantage of
+              requiring high fan power. However they can be greater than 99% efficient in the
+              removal of particulate matter.
+
+              Electrostatic precipitators negatively charge the particles using high voltage DC
+              charging plates. The particles collect on grounded plates and are then removed.
+              Electrostatic precipitators have an efficiency of greater than 95%.
+
+              Monitoring
+
+              Continuous monitoring of emissions has been developed to meet the increasing
+              regulation requirement for all types of industrial plants. Continuous monitoring
+              analyzers may be of three different types:
+
+                      a) Extraction type analyzers, used where the monitoring equipment is
+                         close to the sample point
+
+                      b) Dilution - extraction type analyzers, use a carrier such as instrument
+                         air to distribute a dilute sample to an analyzer that is a long distance
+                         from the flue gas sample
+
+                      c) In-situ analyzers, directly located in the flue gas path
+
+              Generally the analyzers consist of a measuring cell and a reference cell. The
+              instruments are zeroed and the span adjusted using air or a standard calibration
+              gas. The voltages across the measuring and reference cells are measured and
+              compared, to determine the composition of the flue gas. Specific cells are used
+              to analyze each substance being measured.
+                                       Chapter 3 • Fuels, Combustion, Flue Gas Analysis         95
+
+
+One method of measuring nitrous oxides is by injecting ozone into the sample.
+The ozone reacts with the NOx generating a light that is measured by a photocell.
+A second method is by using a light detector to measure the concentration of a
+specific constituent, after infrared light is passed through a measurement filter.
+
+Particulate matter can be measured through the use of an in situ transmissometer
+analyzer, as shown in Fig. 7. A transmissometer is an instrument for measuring
+the transmission of light through a fluid (as the atmosphere). Passing a light
+through the flue gas and using a mirror to reflect the light back to a measuring
+instrument can measure particulate matter. The quantity of light returned is
+proportional to the particle matter and aerosols in the flue gas.
+
+                                                                                     FIGURE 7
+                                                                                     In-Situ Transmissometer
+                                                                                     Analyzer
+                                                                                     (Courtesy Babcock and
+                                                                                     Wilcox)
+

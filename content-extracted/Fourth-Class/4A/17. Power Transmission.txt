@@ -1,0 +1,426 @@
+                                                                         4th Class • Part A1
+
+                                                        CHAPTER 17
+
+
+                                             Power Transmission
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Discuss the major types of power transmission systems.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe belt drive systems and calculate pulley speeds, transmitted power
+       and efficiency.
+
+    2. Describe gear and chain drive systems and calculate gear speeds
+
+
+
+
+                                                                                               227
+                                                                    Unit 2 • Chapter 17 • Power Transmission
+228
+
+
+      INTRODUCTION
+      Mechanical power may be transmitted by belts, chains, or gears. Linear motion is motion that takes place
+      in a straight line. For example, a piston moving in a cylinder is moving with linear motion. Circular motion
+      is motion that takes place by rotation about a fixed center. For example, consider a point on the wheel of a
+      vehicle, or the crankpin of an engine.
+
+
+
+
+                                               Fourth Class • Part A1
+Unit 2 • Chapter 17 • Power Transmission                                                                            229
+
+
+
+  O BJECTIVE 1
+    Describe belt drive systems and calculate pulley speeds, transmitted power
+    and efficiency.
+
+
+
+BELT DRIVES
+A belt drive moves a pulley (follower or driven pulley) from another pulley (driver) by means of a friction
+force between the surface of the belt and the pulleys.
+If there is no slippage between the belt and the pulleys, the linear speed of a point on each pulley will be the
+same and equal to the linear speed of the belt. If the pulleys are the same diameter, the rotational speeds
+(r/min) of the pulleys will be equal. If the driver pulley is smaller in diameter than the follower, the follower
+will rotate at a lower r/min than the driver, and vice versa.
+Considering the belt driven pulley shown in Figure 1, the belt drive should be arranged so that the tension
+(force F1) in the bottom belt is always greater than the tension (force F2) in the top belt. This increases the
+angle of contact of the belts with the pulleys and reduces slippage, with a resulting increase in power
+transmission from the driver to the follower. Belt drives are used to transmit power, or to change rotational
+speeds, or both.
+Figure 1          Belt Driven Pulley
+
+
+
+
+Rotational Speed of Pulleys
+If the belts do not slip (eﬃciency = 100%), then any point on the rim of each pulley will travel at the same
+linear speed (r/min) as the belt itself, although the rotational speed (m/s) of the pulleys will vary if they are
+diﬀerent diameters. This is illustrated in Figure 2.
+If there is no belt slippage, a point on the rim of the driver would travel a distance equal to the circumference
+of the driver for each revolution.
+
+Figure 2          Belt Drive
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                       Unit 2 • Chapter 17 • Power Transmission
+230
+
+      Referring to Figure 2, for one revolution of the driver, the linear distance moved by the belt
+              Linear distance = πD (or 2πR)
+                               =πx1m
+                               = 3.1416 m
+      This would be the distance traveled by a point on the belt and also by a point on the rim of the follower.
+      For one revolution of the follower, the circumference:
+              Circumference = πD (or 2πR)
+                              = π x 0.5 m
+                              = 3.1416 x 0.5 m
+                              = 1.5708 m
+      But for one revolution of the driver, a point on the rim of the follower moves 3.1416 m. That is, the follower
+      rotates:
+              3.1416 m/1.5708 m = 2 times for each revolution of the driver
+      Since π is a constant, the revolutions of the pulleys are inversely proportional to the diameters. In the last
+      case:
+                       Driver diameter = 1 m
+                    Follower diameter = 0.5 m
+               Revolutions of follower = 1 m/0.5 m
+                                          = 2 x revolution of driver
+
+      Summary:
+              If D1 = Diameter of pulley 1
+                 N1 = r/min of pulley 1
+                 D2 = Diameter of pulley 2
+                 N2 = r/min of pulley 2
+      then     D1N1 = D2N2
+                  N
+                  ___
+                    1 =
+                        D
+                        ___
+                          2
+                   N2 D1
+      Also, the linear velocity of a belt being driven without slippage by a rotating drive wheel of radius R (in m)
+      is:
+                                       r/min x 2πRm/r
+               Linear velocity (m/s) = _____________
+                                            60 s/m
+
+
+
+
+                                                   Fourth Class • Part A1
+Unit 2 • Chapter 17 • Power Transmission                                                                          231
+
+Example 1:
+A pulley with a diameter of 1m is driven at (a) 200 r/min, (b) 150r/min, (c) 120 r/min. What will be the linear
+speed in m/s of a point on the rim of the pulley for each rotational speed?
+
+Solution:
+                               r/min x 2πRm/r
+    a) Linear velocity (m/s) = _____________
+                                  60s/min
+
+                                200r/min
+                              = ________ x 2 x 3.1416 x 0.5 m/r
+                                 60s/min
+                              = 3.33 r/s x 2 x 3.1416 x 0.5 m/r
+                                                                           r/min x 2πRm/r
+                              = 10.46 m/s (Ans.)b) Linear velocity (m/s) = _____________
+                                                                              60 s/min
+
+                                150 r/min
+                              = _________ x 2 x 3.1416 x 0.5 m/r
+                                 60 s/min
+                              = 2.5 r/s x 2 x 3.1416 x 0.5 m/r
+                              = 7.85 m/s (Ans.)
+
+
+                               r/min x 2πRm/r
+    c) Linear velocity (m/s) = _____________
+                                  60 s/min
+
+                                120 r/min
+                              = _________ x 2 x 3.1416 x 0.5 m/r
+                                 60 s/min
+                              = 2r/s x 2 x 3.1416 x 0.5 m/r
+                              = 6.28 m/s (Ans.)
+Example 2:
+A pulley with a diameter of 1.5 m is driven at 50 r/min by a belt drive from a pulley of 0.5 m diameter. What
+will be the r/min of the driving pulley?
+
+Solution:
+        D1 = 1.5 m
+        N1 = 50 r/min
+        D2 = 0.5 m
+
+        N1 _____
+        ___   N1
+            =
+            N2   N2/m
+
+        ___  N
+        N1 ___
+            = 2  m2
+            N2
+            N D1
+            ____
+        N2 = 1
+             D2
+
+             50 r/min x 1.5 m
+        N2 = ______________
+                  0.5 m
+             75 r/min/m
+        N2 = __________
+                0.5 m
+
+        N2 = 150 r/min (Ans.)
+
+
+                                           Fourth Class • Part A1
+                                                                          Unit 2 • Chapter 17 • Power Transmission
+232
+
+
+      Power Transmitted By Belts
+              Power transmitted (watts) = (F1 - F2) x Speed of belt
+                                 Where F1 = Tension on tight side (N)
+                                         F2 = Tension on slack side (N)
+                             Speed of belt = Speed, m/s
+      Example 3:
+      The tensions in the tight and slack side of a belt drive system are 2000 N and 500 N, respectively. If the belt
+      speed is 5 m/s, what power will be transmitted if there is no belt slippage?
+
+      Solution:
+
+              Power transmitted (watts) = (F1 - F2) x Speed of belt
+
+                                         = (2000 N - 500 N) x 5 m/s
+
+                                  Power = 1500 N x 5 m/s
+
+                                         = 7500 Nm/s
+
+                                         = 7500 J/s
+
+                                         = 7500 W
+
+                                         = 7.5 kW (Ans.)
+
+
+
+      Belt Slippage
+      In practice, belts slip on pulley drives and there is a resulting loss of energy or power transmitted, so that the
+      eﬃciency is less than 100%.
+                               Power output
+               % Eﬃciency = ____________ =x 100%
+                                Power input
+
+      Example 4:
+      In a belt drive system, the input to the driver pulley is 75 kW and the output from the follower is 70 kW. What
+      is the % eﬃciency of the drive?
+
+      Solution:
+                           Power output
+              % Eﬃciency = ____________ =x 100%
+                            Power input
+
+                            = 70 kW x 100%
+                              ______
+                              75 kW
+
+                            = 0.9333 x 100%
+                            = 93.33% (Ans.)
+
+
+
+
+                                                  Fourth Class • Part A1
+Unit 2 • Chapter 17 • Power Transmission                                                                          233
+
+
+Pulley Trains
+A pulley train consists of a series of pulleys connected by belts. Pulley trains are used to change speeds and/
+or to transmit power at varying speeds to diﬀerent shops or machines. When considering pulley trains, the
+principles for simple pulley arrangements can be applied.
+
+Example 5:
+Find the linear speed of the 2 m diameter pulley in the train shown in Figure 3 if there is:
+    a) No belt slippage
+    b) Overall belt slippage of 10%
+
+Figure 3          Pulley Train
+
+
+
+
+Solution:
+
+    a) If N1 = 100 r/100
+
+               N2 = N1 x D
+                         ___
+                           1
+                         D2
+                   = 100 r/min x 0.5 m
+                                 _____
+                                 1.5 m
+                   = 100 r/min x 0.3333
+
+                   = 33.33 r/min
+If pulley #2 rotates at 33.33 r/min, then pulley #3 must also rotate at 33.33 r/min, since it is on the same
+shaft.
+Thus: N4 = N3 D  ___
+                   3
+                 D4
+
+        N3 = 33.33 r/min
+        N4 = 33.33 r/min x 0.5 m
+                           _____
+                            2m
+           = 33.33 r/min x 0.25
+             = 8.33 r/min (Ans.)
+     b) Assuming 10% belt slippage overall:
+              N4 (with belt slippage) = 8.33 r/min - (10% of 8.33 r/min)
+                                     = 8.33 r/min - 8.33 r/min
+                                     = 7.50 r/min (Ans.)
+Note:   With belt drives, the pulleys all rotate in the same direction.
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                    Unit 2 • Chapter 17 • Power Transmission
+234
+
+
+        O BJECTIVE 2
+
+          Describe gear and chain drive systems and calculate gear speeds.
+
+
+
+
+      GEAR DRIVES
+      In gear drives, teeth cut into each gear wheel mesh together to transmit the power. For single gears meshing
+      together, the direction of rotation becomes reversed. The ratio of rotational speeds of the gears depends
+      upon the number of teeth on each gear as shown in Figure 4.
+      Figure 4         Gear Drive
+
+
+
+
+              Linear speed A (r/min) Number of
+              ___________________               teeth on B
+                                    = ___________________
+              Linear speed B (r/min) Number of teeth on A
+      Example 6:
+      A gear wheel having 20 teeth and rotating at 200 r/min drives a gear having 40 teeth. What will be the r/min
+      of the driven gear?
+
+      Solution:
+                                                             Number of teeth on driver gear
+              Speed of driven gear = r/min of driver gear x ___________________________
+                                                             Number of teeth on driven gear
+                                   = 200 r/min x  20 teeth
+                                                  ________
+                                                  40 teeth
+                                   = 200 r/min x 0.5
+
+                                    = 100r/min (Ans.)
+
+      Intermediate Gears
+      Intermediate gears, or idler gears, are used to transmit power between gears that are a distance apart. In-
+      termediate gears do not aﬀect the speed of the driven gear, since the same number of teeth mesh with both
+      the driven gear and driver.
+      If two intermediate gears were used, then the rotation of the driver and driven gears would be in opposite
+      directions. The intermediate gears do not aﬀect the speed ratio.
+
+
+
+
+                                               Fourth Class • Part A1
+Unit 2 • Chapter 17 • Power Transmission                                                                           235
+
+Example 7:
+An idler gear is used as shown in Figure 5. The driver rotates at 200 r/min and has 20 teeth. If the driven gear
+has 30 teeth and the idler gear has 40 teeth, what will be the r/min of the driven gear?
+
+Figure 5          Idler Gear
+
+
+
+
+Solution:
+                            Number of teeth on A
+        r/min B = r/min A x ___________________
+                             Number of teeth on B
+               = 200 r/min x 20  teeth
+                              ________
+                              40 teeth
+               = 200 r/min x 0.5
+                = 100 r/min
+
+
+                            Number of teeth on B
+        r/min C = r/min B x ___________________
+                             Number of teeth on C
+                = 100 r/min x 40 teeth
+                              ________
+                              30 teeth
+                = 100 r/min x 1.3333
+
+                 = 133.33 r/min (Ans.)
+If there were no intermediate gear:
+                      r/min C = r/min A x Number of  teeth on A
+                                          ___________________
+                                           Number of teeth on C
+                              = 200 r/min x 20 teeth
+                                            ________
+                                            30 teeth
+                              = 200 r/min x 0.6667
+                               = 133.33 r/min as before
+The idler gear does reverse the direction of rotation of C, which rotates in the same direction as A. An advan-
+tage of gear drives over belt drives is that there is no slippage. However, badly meshing or poorly lubricated
+gears result in excessive friction and low eﬃciency. Gears are able to transmit more power than belt systems
+of comparable size.
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                      Unit 2 • Chapter 17 • Power Transmission
+236
+
+
+      CHAIN DRIVES
+      Chain drives use special gears called sprockets, which are driven by chains. An advantage of chain drives is
+      that the gears do not have to mesh together and a positive drive can be obtained over a longer distance. The
+      speeds of chain drives are calculated in the same way as for gear drives.
+
+      Gear Trains
+      A number of gears may mesh together in a train, to produce variations in shaft speeds and directions of rota-
+      tion. Gear trains are considered in a similar manner to pulley trains.
+
+      Backlash
+      Because clearance is necessary between teeth that have to mesh, gears can be moved slightly when not driv-
+      ing. This movement is called backlash and, if excessive, can cause extreme forces on the teeth during starting
+      or reversing.
+
+
+
+
+                                                Fourth Class • Part A1
+

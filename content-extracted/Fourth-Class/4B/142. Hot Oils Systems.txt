@@ -1,0 +1,343 @@
+                                                                           4th Class • Part B2
+
+                                                      CHAPTER 142
+
+
+                                                         Hot Oil Systems
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Discuss the basic design of a hot oil system and the requirements for the safe operation of a
+    direct fired heater.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the general design and layout of a hot oil system.
+
+    2. Describe the specific designs of the components of a hot oil system.
+
+    3. Describe the general operation and regular inspection of a hot oil system.
+
+
+
+
+                                                                                                    649
+                                                                          Unit 30 • Chapter 142 • Hot Oil Systems
+650
+
+
+      INTRODUCTION
+      Hot oil systems are typical of the many processes that have become areas of responsibility for the Power
+      Engineer in modern plants. The student will undoubtedly notice many similarities between the firing systems
+      of boilers and directly fired heaters or furnaces. A basic survey of hot oil systems will thus assist you in seeing
+      the close relationship between the steam and process equipment which function side by side in refinery and
+      petrochemical operations.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 30 • Chapter 142 • Hot Oil Systems                                                                                651
+
+
+
+  O BJECTIVE 1
+    Describe the general design and layout of a hot oil system.
+
+
+
+
+HOT OIL SYSTEM
+A hot oil system is one that uses oil as a thermal fluid, in place of steam or water, to transfer heat from a
+central source to other vessels and heating coils in a plant. It consists of a furnace with a burner and internal
+coils, piping to distribute the heated oil and return the cooled oil, heat exchangers to transfer the oil’s heat
+to other fluids and a pump to create the required circulation.
+As such, it is very much like a hot water heating system, the fundamental diﬀerence being that the fluid
+chosen has a much higher boiling point than water and the system runs at a higher temperature. In fact, in
+some plants, hot oil systems are used in place of low temperature steam systems because they do not pres-
+ent the same operational hazards as high pressure steam and do not require certified operators. On the other
+hand, furnace fires in hot oil systems, as shall be discussed, can be particularly spectacular and destructive.
+A typical hot oil system is illustrated in Figure 1. For simplicity, the system is shown with only one user, i.e.
+one heater to transfer heat to another fluid. In every plant there are normally several users, but the system
+still contains the same major components, namely furnace, surge tank, pump and control devices.
+In the system shown, oil flows from the surge tank at a temperature of about 120°C and a pressure of about
+60 kPa into the pump suction. The pump raises oil pressure to about 450 kPa and delivers it to a two-pass
+furnace or fired heater. Each pass is provided with a flow indicator, so that the operator may observe that
+suﬃcient oil is flowing. Just as a low water level can destroy a boiler, a loss or even restriction of flow can ruin
+a fired heater. In such cases, the overheated oil breaks down in a solid mass of carbon called “coke” and, very
+shortly afterwards, the overheated tubes rupture.
+Under normal operation, the heated oil flows out of the lower part of the heater furnace at a temperature of
+235 to 290°C to the various users, such as heat exchangers, and then returns to the surge tank.
+The oil temperature is controlled by the firing rate in the furnace. The oil temperature is sensed at the fur-
+nace outlet and the control system adjusts the amount of fuel and air flowing to the burner to maintain a
+constant temperature. Depending upon the size of the heater, it may have anywhere from 2 to 20 burners.
+Combustion air flow is regulated by a register on each burner.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                              Unit 30 • Chapter 142 • Hot Oil Systems
+652
+
+
+      Figure 1   Typical Hot Oil System
+
+
+
+
+                                          Fourth Class • Part B2
+Unit 30 • Chapter 142 • Hot Oil Systems                                                                            653
+
+
+
+  O BJECTIVE 2
+    Describe the specific designs of the components of a hot oil system.
+
+
+
+
+SYSTEM DETAILS
+Direct Heater Classifications
+There are three general classifications of fired heaters: radiant, convection and a combination of the two.
+
+Radiant Heaters
+In this type, the combustion gases do not flow across the tube surfaces; rather, heat is transferred from the
+burning fuel to the tubes by means of radiation across the furnace space. Eﬃciencies in this type are quite
+low (40 to 50%).
+
+Convection Heaters
+In this type, the combustion gases are made to flow across the tubes which are usually of the extended type
+(i.e., have fins on their outer surface); heat then transfers by conduction through the tube metal to the hot
+oil flowing in the tubes. These heaters generally have an eﬃciency of 75–85%.
+
+Combination Radiant and Convection Heaters
+These are most commonly applied because of their favorable eﬃciency, particularly in larger units.
+
+Fired Heater Design
+The up-draft model is typical of fired heater designs. It consists of both radiant and convection tube sections.
+Figure 2 illustrates a horizontal rectangular heater in which the convection section is located in the breech-
+ing. This construction is very common in modern direct heaters.
+Hot oil enters the heater tubes located in the convection section (usually arranged in two separate passes),
+flows along each tube in series in a descending direction and then flows into the radiant section in which the
+tubes are located along each wall of the furnace. Hot oil exits from the lowest tube on each wall and then is
+delivered to the process equipment in the plant.
+The gas burners are mounted on the floor of the furnace and extend along a centre line from the front to
+the back.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                                         Unit 30 • Chapter 142 • Hot Oil Systems
+654
+
+
+      Figure 2          Horizontal Rectangular Direct-Fired Heater
+
+
+
+
+      The inner walls and floor are lined with refractory brick and other suitable insulating material to contain heat
+      inside the furnace and prevent overheating of the metal skin which encloses it. The heater is strengthened
+      and supported by structural support beams mounted on reinforced concrete piers.
+      A concrete dike surrounds the foundation to prevent hot oil from spreading beyond the immediate confines
+      of the heater in the event of a tube rupture. A drain is provided from within the diked area to a pit located
+      about 50m from the heater, which permits hot oil to drain to a safe area.
+
+      Protective Devices
+      Just as with a boiler, the fired heater of a hot oil system requires careful operation and properly functioning
+      safety devices to prevent major damage to life and property. Although the hot oil is in a liquid form under
+      moderate pressures and not likely to present an expansive-explosion hazard like steam does, its ability to
+      burn rapidly is of equal concern.
+      In the event of poor oil flow through the furnace, followed by an overheated tube which fails and splits open,
+      the hot oil will spray into the furnace and become ignited by the burners. The oil thus takes part in the gen-
+      eral combustion within the furnace and, because of the volume of oil, will quickly overheat it. If the oil flow
+      to the coils and the fuel gas flow to the burners are not both immediately stopped, the heater will burn up in
+      a large fire. The complete loss of the heater is the general result and, in worse cases, the size of the fire may
+      threaten personnel as well as other vessels and equipment in the near vicinity.
+      For this reason, just as with boilers, hot oil systems are provided with a number of automatic shutdown de-
+      vices or “interlocks.”
+      Protective devices incorporated into this hot oil system, as shown in Figure 1, include:
+           • Surge tank low oil level (LSDL), to prevent loss of suction to the pump
+           • Pilot burner flame failure (BSDL): a heater with multiple burners usually does not require that all
+             pilot burners must be lit; if two or three adjacent burners are lit, the shutdown will not cause an
+             interruption of fuel
+
+
+                                                 Fourth Class • Part B2
+Unit 30 • Chapter 142 • Hot Oil Systems                                                                          655
+
+
+     • Low hot oil flow (FSDL): since severe overheating and probable tube failure would occur if hot oil
+       stopped flowing through the heater, a low hot oil flow device is always installed in the outlet line
+       from the heater
+     • Hot oil high temperature (TSDH 1): coking of hot oil in the heater tubes is very likely if temperatures
+       exceed 350°C; therefore, a hot oil high temperature shutdown is provided in the outlet line from the
+       heater
+     • High stack temperature (TSDH 2): since the hot oil is very flammable, a high temperature in the heat-
+       er stack would result if a tube failed and permitted oil to spray into the furnace space and combust.
+       The high furnace temperature resulting from the increased combustion of the oil can be sensed at
+       the stack outlet and used as a signal to shut the furnace down
+     • Emergency shutdown (ESD): this is a manually activated switch the operator would use if any part
+       of the plant were placed in danger from malfunction of equipment, releases of gas to atmosphere
+       or any other occurrence which leads the operator to conclude that a total plant shutdown is neces-
+       sary
+     • High or low fuel gas pressure shutdown (PSDH/L): this is provided to avoid unstable burner operation
+         in the event of high or low fuel gas pressure
+In the event any of the foregoing devices sense a malfunction, both UV valves would close, cutting oﬀ the fuel
+supply to the main and pilot burners.
+Figure 3 shows a typical process heater or furnace of vertical cylindrical design.
+Figure 3          Vertical Cylindrical
+
+
+
+
+                                           Fourth Class • Part B2
+                                                                        Unit 30 • Chapter 142 • Hot Oil Systems
+656
+
+
+      Hot Oil Pumps
+      Two pumps are usually installed in a hot oil system: one operating, the other on standby.
+      The pumps are usually conventional, single stage centrifugal pumps with the maximum allowable pump
+      temperature governed by the mechanical seal material. If the non-metallic parts of the mechanical seal are
+      Teflon, a maximum temperature of 200°C is permissible.
+      The suction valve of the standby pump should be left open all the time to allow a small amount of hot oil
+      to flow backwards through the pump around the discharge check valve. This flow is recommended in order
+      to maintain the standby pump at operating temperature, as it would otherwise be diﬃcult to start in cold
+      weather because of the high viscosity of the hot oil at low temperatures.
+      A minimum hot oil flow must be maintained at all times through the heater tubes to prevent overheating
+      and possible rupture. For this reason, and also to maintain a minimum hot oil flow through the pump, a flow
+      transmitter is provided in the discharge line from the pump (see Figure 1) which causes the flow control valve
+      (FCV) to open if the hot oil flow to the reboiler falls below the minimum required to maintain safe conditions
+      in the system.
+      A safety relief valve, located downstream of the heater, is provided in the discharge line of the pump. The
+      discharge from the valve returns to the hot oil surge tank.
+      A strainer may be installed in the suction line to the pump and cooling water may be supplied to the pump
+      bearings.
+      The pump should be located at a level suﬃciently below the surge tank to provide necessary static head to
+      avoid possible cavitation in the pump suction.
+
+      Heat Transfer Fluids (Hot Oil)
+      Oils intended for use as heat transfer fluids should meet the following basic requirements:
+           • Possess good heat transfer characteristics (high specific heat)
+           • Resist deterioration through thermal breakdown at normal operating temperatures
+           • Have low vapour pressure at operating temperature in order to avoid the necessity of operating the
+             system at high pressure to prevent vapour bubbles and cavitation in the pumps
+           • Have a low viscosity to reduce pipe friction and thus power required for pumping
+           • Be non-corrosive to metals used in the system
+           • Be readily available at reasonable cost
+           • Have a low pour point to avoid startup diﬃculties during cold weather
+           • Have a high flash point to reduce fire risk
+
+      Petroleum oils are widely used in hot oil systems operating up to 290°C. They oﬀer such advantages over
+      synthetic materials as ready availability, good heat transfer characteristics, ease of handling and reasonable
+      price.
+      Petroleum oil may deteriorate due to thermal cracking at the temperatures normally found in the heater
+      (260 to 290°C). At these temperatures, some of the carbon-hydrogen bonds are broken and some heavier
+      products are formed. These more viscous and insoluble materials increase the resistance to fluid flow and
+      lead to the formation of coke-like deposits on the heater tubes. Such deposits may cause serious overheating
+      of the tubes and, if not remedied, may cause a tube rupture which may result in a fire and complete destruc-
+      tion of the heater.
+
+      Piping
+      Carbon steel is generally the preferred material for a hot oil system.
+      Copper and copper alloys should be avoided because they promote oxidation and sludging; an exception may
+      be made for small parts, such as valves and instruments. Cast iron should not be used as it may fracture.
+      Piping 25.4 mm or 1 inch in diameter or smaller should be Schedule 80 with screwed connections.
+      Larger diameter piping (above 25.4 mm) may be Schedule 40 pipe. The flanges should have a smooth raised
+      face and suitable metallic gaskets should be used.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 30 • Chapter 142 • Hot Oil Systems                                                                               657
+
+
+
+  O BJECTIVE 3
+    Describe the general operation and regular inspection of a hot oil system.
+
+
+
+
+SYSTEM OPERATION
+Initial Filling and Startup
+Before filling a new system, it is necessary to ensure all safety and control devices are in working order and
+the system has been pressure tested. The latter should preferably be done with glycol or water internally and
+soapy water on the exterior of all joints. After the pressure test is complete, the system should be thoroughly
+drained to ensure no water or glycol is left in the system. Then, the system should be purged with nitrogen
+prior to filling with oil. Since hot oil systems normally contain several thousand litres, the initial fill will be
+delivered into the surge tank by bulk truck.
+Filling the system should follow a pattern to continually remove nitrogen from the system. After oil begins
+to return to the surge tank, the oil level should be brought to about one-quarter to allow for expansion once
+the system reaches normal operating temperature. Blanket gas may be admitted into the vapour space of the
+surge tank and nitrogen vented oﬀ to a flare.
+The circulating pump should then be started and run for three to four hours to ensure the system is full. After
+this initial run, pump suction strainers should be inspected and cleaned.
+Heater refractory must be dried out in accordance with the supplier’s instructions. Oil should be circulated
+in the tubes during this time, which will gradually rise in temperature at not more than 55°C per hour. Once
+the dryout is complete, the system is available for regular service.
+
+Normal Operation
+The heater is the most important piece of equipment in a hot oil system and requires the most operator
+attention.
+In order to prevent tubes overheating, the hot oil pump must always be in operation and oil must be flowing
+through the tubes prior to attempting ignition of the pilot burners. Most heater fuel controls are interlocked
+to prevent pilot burner fuel supply if hot oil flow is below a preset limit.
+During normal operation, operators should record temperature and pressure gauge readings to use for fu-
+ture reference. The hot oil temperature leaving each heater pass is particularly important it is a good indica-
+tor of overheating occurring in the tubes. Hot oil flow should also be monitored in each pass to ensure it does
+not fall below the desired minimum.
+If the system is shut down, it is recommended that the hot oil be circulated through the heater for about
+30 minutes after the burners have been shut oﬀ to prevent heat stored in the refractory from causing hot
+spots.
+Since virtually all products used in hot oil systems are flammable, it is essential to operate a leak free sys-
+tem. Seldom will it be necessary to add makeup oil, but if makeup becomes necessary, it is advisable to add
+only those oils which have been recommended as being compatible with the hot oil in the system, after an
+analysis has been obtained. Failure to take this precaution may increase thermal instability of the hot oil with
+consequential operating problems due to coking, formation of sludge or reduction in flash point of the oil.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                                         Unit 30 • Chapter 142 • Hot Oil Systems
+658
+
+
+      Heater Inspection
+      Hot oil heaters should be inspected annually. Tubes should be checked for signs of flame impingement and
+      internal deposits. A reliable method for the latter is to strike the tube lightly with a hammer; a ringing tone
+      indicates a tube free of deposits, whereas a dull sound indicates a tube which almost certainly has a deposit
+      of coke on the inner wall.
+      A radiographic inspection carried out by an experienced technician will confirm the presence or absence of
+      a deposit. It is preferable to drain the heater prior to attempting a radiographic inspection as it is diﬃcult to
+      obtain a clear diﬀerence between the oil and the solid coke.
+      Tube supports should be inspected to ensure that they are all in place and that the tubes are, in fact, being
+      supported.
+      The refractory brick should also be inspected, particularly for abnormal cracks and possible damage at the
+      burners.
+      The outer metal cover and structural supports should be checked for obvious hot spots while the heater is in
+      operation and very thoroughly during shutdown, particularly noting locations where cracks in the refractory
+      are observed, as hot flue gas may be coming in contact with the metal behind the refractory.
+      During the time the heater is down, main and pilot burners should be checked for cleanliness; all control
+      instruments and protective devices should be calibrated and checked for proper function, as well.
+
+      Health and Safety
+      Products used in hot oil systems require similar precautions to those taken with other petroleum products
+      including avoidance of skin contact, of contact with eyes and of breathing vapours. In case of contact with
+      skin or eyes, flush with water.
+      Hot oil systems, by their very nature, can cause severe burns; persons working on or near hot oil piping or
+      equipment should wear long sleeves and high-temperature gloves.
+      Hot oil is flammable; suitable precautions must be taken when working with hot oil systems. Foam or dry
+      chemical extinguishing agents should be used to extinguish burning hot oil.
+
+
+
+
+                                                 Fourth Class • Part B2
+

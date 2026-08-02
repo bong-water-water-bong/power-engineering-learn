@@ -1,0 +1,1768 @@
+Part A2                                 CHAPTER 4
+
+            Piping Design,
+      Connections, Support
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+       1. Identify and explain the general scope of the CSA, ASME, ANSI, ASTM codes and
+          standards with respect to piping and pipe fittings. Differentiate between power piping
+          (Code B31.1) and pressure piping (Code B31.3).
+
+       2. Explain methods of pipe manufacture; size specifications and service ratings, and the
+          material specifications and applications for ferrous pipe.
+
+       3. Using pipe specifications and the ASME code Sections I and II you will able to identify
+          the size of pipe required for a particular installation, process or operating condition.
+
+       4. Explain the materials, code specifications and applications of common, non-ferrous
+          metal piping.
+
+       5. Describe screwed, welded, and flanged methods of pipe connection and identify the
+          fittings used for each method.
+
+       6. Describe the construction, designs, and materials of flange gaskets and explain the
+          confined, semi-confined, and unconfined flange styles.
+
+       7. Explain the materials, construction and approved applications of common, non-
+          metallic pipe.
+
+       8. Explain the effects of temperature on piping; explain the mechanisms and the dangers
+          of expansion in piping systems, including attached equipment.
+
+       9. State the purpose and explain the designs, locations and applications of simple and
+          offset U-bend expansion bends.
+
+       10. Describe designs, locations, care and maintenance of slip, corrugated, bellows,
+           hinged, universal, pressure-balanced, and externally pressurized expansion joints.
+
+       11. Describe design, location, operation of pipe support components, including hangers,
+           roller stands, variable spring hangers, constant load hangers, anchors, and guides.
+
+                                                                                 97
+                                         Chapter 4 • Piping Design, Connections, Support   99
+
+
+
+
+ OBJECTIVE 1
+Identify and explain the general scope of the CSA, ASME, ANSI,
+ASTM codes and standards with respect to piping and pipe fittings.
+Differentiate between power piping (Code B31.1) and process piping
+(Code B31.3).
+
+
+
+REGULATIONS GOVERNING THE DESIGN, CONSTRUCTION
+AND INSTALLATION OF BOILERS AND PRESSURE VESSELS
+
+
+In Canada, the federal government and all of the provincial jurisdictions and
+territories have Boilers and Pressure Vessels Acts or their equivalents. This is
+also true of many American states and large American cities.
+The Canadian jurisdictions have all adopted CSA B51 via the use of Regulations
+as allowed by their Acts. CSA B51 references the ASME (American Society of
+Mechanical Engineers), ANSI (American National Standards Institute), and
+other codes and standards. Thus, by simply adopting CSA B51, the ASME and
+ANSI Codes are used in Canada.
+Most of the provincial jurisdictions, American states and large American cities,
+and much of the developed world have adopted some or all of the ASME
+standards, and use them as references for a standard of performance or quality
+control.
+CSA B51 establishes that every boiler, pressure vessel, safety valve, relief valve,
+safety relief valve and rupture disc shall be stamped with either an ASME Code
+Symbol Stamp, or other stamping acceptable to the regulatory authority.
+ASME controls the quality of boiler and PV manufacturing shops, which they
+approve by issuing code symbols (which ASME retains ownership of), by issuing
+Certificates of Authorization, and by controlling advertising, which makes
+reference to the ASME codes. ASME-approved boiler and PV manufacturing
+shops undergo regular intensive inspections by inspectors employed by ASME.
+Any new boiler, pressure vessel or fitting going into service must have a
+Canadian Registration Number (CRN), that is issued by the province in which it
+is to be installed, and it must be fabricated in an ASME approved shop if not
+made in Canada. If it is fabricated in Canada it, must be fabricated by an ASME
+approved or other shop acceptable to the regulatory authority.
+Non-code shops are those that fabricate storage tanks, water heaters, etc., for use
+in areas not included in the scope of the Act, codes, or standards. These vessels
+are not made to conform to ASME or CSA standards and are not inspected by
+authorized inspectors.
+100   A2 •Third Class • SI Units
+
+
+
+               Adoption of Codes
+
+               The Codes and Standards that have been adopted as regulations and are of
+               particular interest to power engineers are:
+
+                       i) Canadian Standards Association (CSA)
+
+                           CSA B51 - Boiler, Pressure Vessel, and Pressure Piping Code
+                           CSA B52 - Mechanical Refrigeration Code
+
+                       ii) American Society of Mechanical Engineers (ASME)
+
+                           ASME Section I - Rules for Construction of Power Boilers
+                           ASME Section II - Materials
+                           ASME Section IV - Rules for Construction of Heating Boilers
+                           ASME Section V - Nondestructive Examination
+                           ASME Section VI - Recommended Rules for the Care and Operation
+                                              of Heating Boilers
+                           ASME Section VII - Recommended Guidelines for the Care of
+                                              Power Boilers
+                           ASME Section VIII - Rules for Construction of Pressure Vessels
+                           ASME Section IX - Welding and Brazing Qualifications
+
+                       iii) ASME Pressure Piping Codes
+
+                           B.31.1 - Power Piping
+                           B.31.3 - Chemical Plant and Petroleum Refinery Piping
+                           B.31.4 - Liquid Transportation Systems for Hydrocarbons, Liquid
+                                    Petroleum Gas,
+                                    Anhydrous Ammonia, and Alcohols
+                           B.31.5 - Refrigeration Piping
+
+               Canadian Standards Association
+
+               The Canadian Standards Association has formulated and published many
+               standards, which relate to power engineering equipment. These standards are
+               recommendations only and do not have the force of law until adopted officially
+               by a jurisdiction
+
+               CSA B51 - Boiler, Pressure Vessel, and Pressure Piping Code
+
+               This code is produced by a CSA boilers and pressure vessels committee. This
+               committee consists of representatives from the provincial and territorial
+               government departments, representatives from boiler and pressure vessel
+               manufacturers and representatives from boiler insurance companies. The
+               committee, therefore, is well qualified to make rules and regulations regarding
+               boiler and pressure vessel construction and inspection.
+                                           Chapter 4 • Piping Design, Connections, Support   101
+
+
+CSA B51 states that all fittings shall be designed, constructed, inspected and
+tested as specified in the relevant ASME Code and to ANSI standards. This code
+has two purposes: first, to provide for the safe design, construction, installation,
+operation, inspection, testing and repair of boilers and pressure vessels and
+Pressure Piping; and second, to promote uniform requirements among the
+jurisdictions. Pressure Piping is a broad classification (used in CSA- B-51) covering
+all sub-classifications such as Power Piping as covered in B31.1 and Process Piping as
+covered in B-31.3.
+
+General Requirements
+
+In this section are listed the various standards which have been adopted by CSA
+B51. Some standards in CSA B51 may reference other codes or may contain
+similar rules and materials as other codes such as the ASME and ANSI codes. It
+is important to note however that when any rule of this code is at variance with
+the other listed standards then the rules of CSA B51 shall prevail.
+
+ASME Codes
+
+ASME references standards and methods set out by other bodies, such as ANSI
+and ASTM. A list of all referenced standards in a particular ASME Code can be
+found in the Appendix section of the Code.
+
+ASME Boiler and Pressure Vessel Code Section I
+
+This code applies to the Boiler proper and the boiler “external piping”. Super
+heaters, economizers and other pressure parts connected directly to the boiler
+without intervening valves are considered as parts of the boiler proper. Boiler
+external piping is that which begins where the boiler proper terminates and
+which extends up to and including the valve or valves required by this code. The
+exact rules for the code scope are given in ASME Section I PG-58.
+
+B31.1 Power Piping sets boiler piping rules for: materials, design, fabrication,
+construction, and testing. There are two classifications of Boiler piping covered
+in B31.1. They are:
+
+        •   Boiler External Piping. This is the piping that begins where the boiler
+            proper leaves off. Examples are piping between the boiler and the
+            first stoop valve on the main steam line, and piping located between
+            the mud drum and the first blow-down valve.
+
+        •   Non-Boiler External Piping. This is the steam system piping that is
+            not covered in the Boiler External Piping category. An example is the
+            plant steam distribution piping.
+102   A2 •Third Class • SI Units
+
+
+
+               B-31.3 Process Piping sets the rules for Pressure or Process Piping in the rest
+               of the plant that is not covered in B-31.1 or ASME Section I. In general B31.1 is
+               connected to ASME Section I (Power Boilers), and B.31.3 is connected to
+               ASME Section VIII (Pressure Vessels).
+
+               ANSI (American National Standards Institute) does not itself develop standards.
+               It facilitates development by consensus of qualified groups. These groups
+               develop national and international standards. A common ANSI standard used
+               for piping is ANSI B16.5 Steel Pipe Flanges and Flanged Fittings.
+
+               ASTM is a voluntary organization for developing international standards. ASME
+               uses ASTM standards for such things as material specifications.
+
+               Design Registration
+
+               The designs of piping systems with volumes over 0.5 cubic meters (18 cubic feet)
+               must be registered with the Provincial Boilers and Safety Division in your area..
+               If the design is satisfactory a piping number is stamped on the drawing. For
+               example, PP-455-E-03-P is stamped on the drawing. PP designates pressure
+               piping. The number 455 identifies the particular owner of the plant. The E
+               indicates that the plant is in the Edmonton Inspection District. The number 03
+               indicates that this is the third plant in the district owned by company 455. The
+               last letter identifies the type of plant: P = petroleum gathering, C = chemical,
+               R = refrigeration, and so on.
+
+               Quality Control
+
+               Quality Control Programs are required to manufacture, repair or modify a boiler,
+               pressure vessel, piping, fired heater pressure coil, or fitting. The objective of the
+               Quality Control Program is to ensure that the company or organization
+               performing specific work on regulated equipment will do so to a standard that
+               ensures the safety of the equipment, the public and the environment. The
+               information contained in the Quality Control Program provides guidance to
+               company staff to ensure that all Code and Branch requirements are met during
+               construction, modification or repair of all regulated equipment.
+
+               Once a company has developed a Quality Control Program it must have the
+               program reviewed and approved by a Boilers Branch Inspector. The inspector
+               will audit the program and the company to ensure that they can demonstrate
+               competence in both managing and execution of the program to the standards
+               required. The Boilers Branch will then provide provincial certification to the
+               “approved company” which gives them official authorization for a period of 3
+               years to perform the work described in their QC Program. The “official copy” of
+               the QC Program will be stamped with a Boilers Branch acceptance stamp on the
+               Statement of Authority page.
+                                        Chapter 4 • Piping Design, Connections, Support   103
+
+
+Any owner/user who hires an organization to construct, modify or repair,
+boilers, pressure vessels or piping systems must verify that the contractor doing
+the work has a certified QC Program covering the scope of work being
+requested. This can be done by asking for a copy of the contractors registered
+QC Manual.
+
+After the Quality Control Manual has been reviewed and if the organization with
+the QC system has demonstrated to a Boilers Branch Inspector that they are
+following the QC program, they are authorized, for a period of three years, to
+construct the work described. The Boilers Branch provides the authorized
+organization with a Certificate describing the work they are authorized to
+perform. One copy of the organization’s QC manual is stamped with a Boilers
+Branch acceptance stamp on the Statement of Authority page.
+
+Any owner hiring an organization to construct or repair pressure vessels or
+piping should verify that the contractor has a valid QC program for the scope of
+work by asking for a copy of the contractor’s registered QC manual.
+104   A2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 2
+               Explain methods of pipe manufacture, size specifications and
+               service ratings, and the material specifications and applications for
+               ferrous pipe.
+
+
+
+               METHODS OF PIPE MANUFACTURE
+
+               Pipe is either welded or seamless. If the pipe is welded, the welding may be done
+               by the electric fusion method, the electric resistance method, or the double
+               submerged-arc method.
+
+               In the electric fusion method, also known as the furnace butt weld method, flat
+               plate having the proper width and thickness and having been heated in an electric
+               furnace to the proper welding temperature is shaped by forming rolls into a tube-
+               like form. The edges of the plates are then squeezed together in order to fuse
+               them. The formed pipe then passes through a series of rolls to give it its final
+               dimensions.
+
+               In the electric resistance method, the flat plate is formed cold into a tube shape
+               by rollers and then it passes between welding electrodes which make contact with
+               the pipe on either side of the joint. The welding current passes between the
+               electrodes through the pipe joint where resistance of the pipe metal to the
+               current flow produces sufficient heat to fuse the joint edges together.
+
+               In the double submerged-arc method, also known as the automatically welded
+               method, flat plate is formed into a tube shape and placed in an automatic welder
+               with the inside backed by a water-cooled copper shoe. Two electrodes are used
+               which are not in actual contact with the pipe. The welding current passes from
+               one electrode through a powdered flux and across the pipe joint to the other
+               electrode. A welding rod placed just above the pipe joint is thereby melted and
+               deposited in the groove of the pipe joint. The pipe is then welded in a similar
+               manner on the inside. Seamless pipe can be produced by: piercing and rolling,
+               cupping and drawing, extrusion, or by the forging-boring-turning method.
+
+               The piercing and rolling method involves forcing a heated billet of steel over a
+               piercing mandrel by means of rolls. The hollow billet then passes over further
+               mandrels and through further rolls to obtain the correct outside diameter and
+               wall thickness. With this method, the billet must be of high quality forged metal
+               because of the pulling and tearing action of the initial rolls.
+                                          Chapter 4 • Piping Design, Connections, Support   105
+
+
+In the cupping and drawing method, a forged billet at about 1260°C is formed
+into a thick-walled cup by means of a mandrel or ram. The still red-hot cup is
+then forced by a long mandrel through a series of dies progressively smaller in
+diameter, and then leaves the last die as a long tube closed at the front end. This
+closed end is then removed.
+
+With the extrusion method, a hot billet is forced by a ram into the space between
+a die and a closely centered mandrel. In this way the billet leaves the die as a tube
+or pipe. Both the billet and the mandrel are wrapped with glass, which melts and
+provides lubrication for the process.
+
+The forging-boring-turning method is used for large high temperature – high-
+pressure pipe that cannot be produced in ordinary commercial pipe mills. The
+large billet or ingot from which the pipe will be made is heated and then forged
+into a solid round bar. The bar, after controlled cooling and heat treatment, is
+rough-bored to the approximate inside diameter. The outside is then turned
+down and then the inside is given a finish-boring to achieve the desired smooth
+inside diameter.
+
+Commercial Pipe Sizes
+
+Commercial pipe is made in standard sizes each having several different wall
+thickness or weights. Up to and including 300 mm pipe the size is expressed as
+nominal (approximate) inside diameter. Above 300 mm the size is given as the
+actual outside diameter.
+
+For example, if a pipe was designated as 152 mm size this would mean that it has
+a nominal or approximate inside diameter of 152 mm. The outside diameter is
+168.3 mm and this is a constant value no matter what the wall thickness is. The
+actual inside diameter of the pipe will depend upon its wall thickness. For a
+standard wall thickness the actual inside diameter of 152 mm pipe is 154.1 mm.
+For an extra strong wall thickness the actual inside diameter is 146 mm.
+
+There are two systems used to designate the various wall thicknesses of different
+sizes of pipe. The older method lists pipe as standard (S), extra strong (XS) and
+double extra strong (XXS). The newer method, which is superseding the older
+method, uses schedule numbers to designate wall thickness. These numbers are:
+10, 20, 30, 40, 60, 80, 100, 120, 140 and 160. In most sizes of pipe, schedule 40
+corresponds to standard and schedule 80 corresponds to extra strong.
+
+Applications of Ferrous Pipe
+
+The most frequently used materials for power piping systems are: low carbon
+steels, alloy steels and austenitic stainless steels. Table PG23.1 in the ASME code
+lists the allowable stress values for these materials for various temperatures up to
+and including 815o C. This table can be found in Section I in versions of the code
+dated before 1990 and in Section II of the code in versions dated 1990 or later.
+106   A2 •Third Class • SI Units
+
+
+
+               Low carbon steel is the lowest priced steel and it is used extensively for steam,
+               water, fuel oil and compressed air piping for temperatures below 400°C. Above
+               400°C, it is not recommended as graphitization may occur within the pipe
+               material at these elevated temperatures. Graphitization is the breaking down of
+               part of the material into iron and graphite, and failure of the material will occur
+               along lines where there is a concentration of graphite. The vast majority of piping
+               in power plants is low carbon steel. It is used everywhere except where corrosion
+               or high temperatures are a problem.
+
+               Pipe made from low carbon steel may be seamless, electric resistance welded or
+               butt-welded. Specification numbers of some examples of low carbon steel pipe
+               as listed in Table PG-23.1 are: SA-53B, SA-106B and SA-135A.
+
+               Alloy Steels such as the chrome-molybdenum types are used for temperatures
+               above 400°C, for example in steam generator outlet piping at 540°C or more.
+               The use of some types of low chromium alloys, where graphitization can be a
+               problem, is limited to 525°C. low chromium alloys are very common materials
+               for boiler superheater and reheater tubing and outlet piping.
+
+               Alloy steel pipe may be seamless or welded and some examples as listed in Table
+               PG-23.1 are: SA-213T12, SA-335P11 and SA-423-2.
+
+               Austenitic stainless steels are a special class of high alloy steels, which contain
+               18% chromium and from 8 to 12% nickel. They are highly resistant to corrosion
+               and maintain adequate high strength at high temperatures. This piping is
+               available as seamless or welded pipe and some specification numbers as listed in
+               Table PG-23.1 are: SA-312TP304, SA-376TP304, SA-430FP304 and SA-
+               249TP304. Applications would include once-through boiler tubes or high
+               temperature furnace tubes.
+
+               Table 1 lists some materials commonly used for piping together with comments
+               regarding their use and method of manufacture.
+Chapter 4 • Piping Design, Connections, Support      107
+
+
+
+                                           TABLE 1
+                                           Piping Materials
+108   A2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 3
+               Using pipe specifications and the ASME code Sections I and II you
+               will able to identify the size of pipe required for a particular
+               installation, process or operating condition.
+
+
+
+               STRENGTH OF PIPING
+
+
+               The strength of a pipe will depend upon its wall thickness, the material from
+               which it is made and the temperature to which it is subjected. A formula is given
+               in ASME Power Boilers Code, paragraph PG-27.2.2 that is used to determine the
+               minimum wall thickness necessary for boiler piping so it will safely handle the
+               designed operating pressures and temperatures. This formula is for ferrous
+               piping and is the same formula that is used to determine the thickness of boiler
+               drums and headers.. This formula is for ferrous-piping and it is the same formula
+               as used to determine the thickness of boiler drums and headers.
+
+               Example 1:
+
+               Calculate the minimum thickness required for a seamless steel pipe of material
+               SA-209 grade T1. The outside diameter of the pipe is 323.85 mm and the
+               operating pressure and temperature are 5200 kPa and 500°C respectively. The
+               pipe is plain ended. Assume that the material is austenitic steel.
+
+               Note: Plain end pipe is that which does not have its wall thickness reduced
+                     when joined to another pipe. For example, pipe lengths welded together
+                     rather than joined by threading are classified as plain end pipes.
+
+               Solution:
+
+               From ASME Section 1 PG-27.2.2:
+
+                                      PD
+                       t   =                  +C
+                                   2SE + 2 yP
+
+               When:
+                       t   = maximum required thickness, mm
+
+                       P = maximum allowable working pressure, MPa
+
+                       D = outside diameter of cylinder, mm
+                                        Chapter 4 • Piping Design, Connections, Support   109
+
+
+
+        C = maximum allowable for threading and structural stability, mm
+            (PG-27.4, note 3)
+
+        S = maximum allowable stress value at the operating temperature of
+            the metal, MPa PG-23 (ASME SECTION II D tables 1A and 1B
+            in 2001 Edition Codes)
+
+        E = efficiency, value given in PG-27.4, Note 1
+
+        y   = temperature coefficient, as given inPG-27.4, Note 6
+
+        P = 5.2 MPa, as given
+
+        D = 323.85 mm, outside diameter as given
+
+        C = 0, PG-27.4, Note 3 (101.6 mm nominal and larger)
+
+        S = stress value at 500°C for SA-209-T1, see PG-9.1
+
+            = 69 MPa, from Table PG-23.1 (SECTION II D tables 1A and 1B
+              in 2001 Edition Codes)
+
+        E = 1.0 see PG-27.4, Note 1, seamless pipe as per PG-9.1
+
+        y   = 0.4 see PG-27.4, Note 6 (austenitic steel, 500°C)
+
+Then:
+
+                   PD
+        t   =              + C
+                2SE + 2 yP
+                         5.2 MPa × 323.85 mm
+            =                                          +0
+                (2 × 69 MPa × 1) + (2 × 0.4 × 5.2 MPa)
+
+                  1684.02 MPa mm
+            =
+                138 MPa + 4.16 MPa
+                1684.02 MPa mm
+            =
+                  142.16 MPa
+            = 11.845 948 mm
+
+            = 11.85 mm (Ans.)
+110   A2 •Third Class • SI Units
+
+
+
+               This thickness is exclusive of the manufacturer’s tolerance. As the manufacturing
+               process does not produce absolutely uniform wall thickness, an allowance is
+               made which is called the manufacturing tolerance. This usually is done by
+               increasing the minimum required thickness, as calculated in the formula, by
+               12.5%.
+
+               Therefore:
+
+                       t    = 11.85 × 1.125
+
+                            = 13.33 mm (Ans.)
+
+               Therefore, the pipe wall thickness required is 13.33 mm. See PG-16.5 and PG-
+               27.4, Note 7.
+
+               Table 2 lists the dimensions and the mass, in kilograms per metre, of different
+               sizes of steel pipe with varying wall thickness.
+
+               From Table 2 it can be seen that the wall thickness of 13.33 mm for a pipe with
+               an outside diameter of 323.85 mm lies between schedule 40 (10.31 mm) and
+               schedule 60 (14.27 mm). Therefore schedule 60 pipe would be used.
+                                     Chapter 4 • Piping Design, Connections, Support      111
+
+
+
+                                                                                TABLE 2
+                                                                                Dimensions and
+                                                                                Masses of Steel Pipe
+
+
+
+
+Upper figures in each square denote wall thickness in mm and lower figures
+denote mass per metre in kilograms
+112   A2 •Third Class • SI Units
+
+
+
+
+               Self Test Problems
+               1.      Calculate the minimum thickness required for a seamless steel pipe of
+                       material SA-312 Grade TP347H. The outside diameter of the pipe is
+                       323.85 mm and the operating pressure and temperature is 5200 kPa and
+                       500°C respectively. The pipe is plain ended. (Stress value S can be found
+                       in Table 1).
+
+                                                                              (Ans. 9.2012 mm)
+                                         Chapter 4 • Piping Design, Connections, Support   113
+
+
+
+
+OBJECTIVE 4
+Explain the materials, code specifications and applications of
+common, non-ferrous metal piping.
+
+
+
+
+OTHER MATERIALS
+
+
+Metals other than steel, which may be used in power plant piping, are cast iron
+and nonferrous materials such as copper and brass. These materials, however, are
+limited by the code in regard to pressure and temperature. According to the
+ASME Code Section I, cast iron can be used for steam pressures up to 1725 kPa
+providing the steam temperature does not exceed 230°C, but in no case can be
+used for boiler blow-off connections.
+
+Cast iron piping should not be used where shock loading may occur.
+
+The ASME Code Section I also specifies that nonferrous pipe or tubes shall not
+be used for blow-off piping or for any other service where the temperature
+exceeds 210°C. In cases where the use of nonferrous materials is allowed, there is
+a possibility of galvanic corrosion occurring when these materials are used in
+conjunction with steel or other metals.
+
+Nonferrous Metals
+
+Nonferrous metals are those containing very little or no iron, such as red brass,
+admiralty brass, aluminum brass, copper silicon and copper nickel alloys. These
+are highly resistant to corrosion and are used for special power plant
+applications. They are more expensive than the ferrous materials.
+
+The ASME code B31.1 (105.3) limits the use of nonferrous pipe (copper and
+brass) for water and steam service, to pressures not exceeding 1750 kPa, and to
+design temperatures not exceeding 208°C.
+
+Copper and brass for air service may be used as per the allowable stresses of the
+stress tables. The tables are found in ASME Section II Part B –Nonferrous
+Material Specifications
+114   A2 •Third Class • SI Units
+
+
+
+               Brass                              85% Cu      − 15% Zn
+
+               Brass is an alloy of copper and zinc. With a high copper content, it is called red
+               brass, and with a lower copper content, it is called yellow brass. Copper contents
+               vary from 65% to 85%. Connections can be threaded, brazed, soldered, or
+               flanged.
+
+               Brass for utility piping systems shall conform to ASTM B 43 specifications. Brass
+               is commonly used in water lines, fuel piping, lube-oil and compressed air coolers.
+
+               Admiralty Brass                    71% Cu      − 28% Zn        − 1% Sn
+
+               Used in evaporators, condensate and air coolers. Stress tables are found in
+               ASME SECTION II – Part B Nonferrous Material Specifications (tables 1A and
+               1B in the 2001 Edition Codes).
+
+               Aluminum Brass                     78% Cu      − 20% Zn        − 2% Al
+
+               This material is gradually replacing admiralty because of better resistance to
+               seawater corrosion. . Stress tables are found in ASME SECTION II – Part B
+               Nonferrous Material Specifications (tables 1A and 1B in the 2001 Edition
+               Codes).
+
+               Copper Silicon Alloys            95.8% Cu      − 1.1% Mn − 3.1% Si
+
+               Widely used in sewage and water treating plants. Stress tables are found in
+               ASME SECTION II – Part B Nonferrous Material Specifications (tables 1A and
+               1B in the 2001 Edition Codes).
+
+               Cupro Nickel Alloys         8.4% Cu − 10 Ni% − 0.4% Mn − 1. 2% Fe
+
+               These are harder and more resistant to cracking compared to any other type of
+               copper alloy. Copper tubing may be used for steam tracing of product lines and
+               for instrument air lines providing the tubes will not be subjected to corrosive
+               atmospheres (sulphur, ammonia, etc.). Stress tables are found in ASME
+               SECTION II – Part B Nonferrous Material Specifications (tables 1A and 1B in
+               the 2001 Edition Codes).
+
+               Cast Iron -Section I – Power Boilers states that cast iron shall not be used for
+               nozzles or flanges attached directly to the boiler for any pressure or temperature.
+               (PG-8.2.1)
+
+               Grey Cast Iron - In PG-8.2.2 it is stated that grey cast iron (SA-278) may be
+               used for boiler and superheater connections under pressure such as pipe fittings,
+               water columns, valves and their bonnets for pressures up to 1720 kPa provided
+               the steam temperature does not exceed 232°C.
+                                         Chapter 4 • Piping Design, Connections, Support   115
+
+
+Cast Nodular Iron – As designated in PG-8.3, nodular cast iron (SA-395) may
+be used for boiler and superheater connections under pressure. Such uses would
+be for pipe fittings, water columns, and valves and their bonnets. It is limited to
+pressures of 2410 kPa and 232°C.
+116   A2 •Third Class • SI Units
+
+
+
+
+               OBJECTIVE 5
+               Describe screwed, welded, and flanged methods of pipe connection
+               and identify the fittings used for each method.
+
+
+
+
+               METHODS OF CONNECTING PIPE
+
+               There are three general methods used to join or connect lengths of pressure
+               piping. Each of these methods has certain advantages and disadvantages and
+               each method will be discussed in the following sections. The methods are:
+
+                       •   By the use of threaded pipe and screwed connections,
+
+                       •   By the use of flanges fastened to the pipe ends and bolted together
+                           and,
+
+                       •   By the use of welded joints.
+               Screwed Connections
+               With this method, threads are cut on each end of the pipe and screwed fittings
+               such as unions, couplings, elbows, etc., are used to join the lengths. This method
+               is generally used for pipe sizes less than 100 mm for low and moderate pressures.
+               It has the advantage that the piping can be easily disassembled or assembled.
+               However the threaded connections are subject to leakage and the strength of the
+               pipe is reduced when threads are cut in the pipe wall. Fig. 1 illustrates various
+               screwed fittings which may be used when fabricating a pipe system,
+               The fittings are threaded to conform to American standard pipe threads and
+               unless otherwise specified, right-hand threads are used. Cast iron, malleable iron,
+               cast steel; forged steel and brass may be used as material for fittings depending
+               upon the service they are to be used for.
+               As in the case of pipe, there are several weights of fittings made which are
+               designed for pipe of a corresponding weight. However, instead of schedule
+               numbers as with pipe, the fittings are designated as to the pressure for which
+               they are suited. Often two service ratings are used, one for steam service and one
+               for cold water, oil, or gas, non-shock service.
+               For example, a malleable iron fitting may have a rating of 1000 kPa for saturated
+               steam and a rating of 2000 kPa for cold water, oil or gas, non-shock. Similarly, a
+               cast iron fitting may have a rating of 850 kPa for saturated steam and a rating of
+               1200 kPa for cold water, oil or gas, non-shock. The letter S marks steam service
+               fittings. Water is W, oil is O and gas service is denoted by the letter G.
+                                        Chapter 4 • Piping Design, Connections, Support        117
+
+
+
+                                                                                    FIGURE 1
+                                                                                    Threaded Pipe Fittings
+                                                                                    (Courtesy of Crane
+                                                                                    Limited)
+
+
+
+
+Steel fittings are rated as to the maximum pressure at a certain maximum
+temperature for which they are suited. For example, a certain fitting rated at 13
+500 kPa at 35°C might only be rated at 1600 kPa at 535°C, The manufacturer's
+service tables must be consulted when deciding upon which fitting to use.
+
+Pipe Threading
+When making up a piping system with screwed connections, it is necessary to cut
+the pipe into the required lengths and then thread the ends onto which the
+fittings will be screwed. The pipe is supplied from the manufacturer in standard
+lengths and may be cut to the required length by means of a pipe cutter. The type
+of cutter usually employed consists of a cutting wheel and adjustable guiding
+rollers as illustrated in Fig. 2.
+       118       A2 •Third Class • SI Units
+
+
+
+                          When pipe is cut with a wheel and roller cutter a burr is left on the inside of the
+                          pipe and a shoulder is formed on the outside of the pipe. The external shoulder
+                          may be removed by filing and the internal burr is removed with a special tool
+                          known as a pipe reamer, which is illustrated in Fig. 3.
+
+FIGURE 2
+Pipe Cutter
+(Courtesy of Ridge Tool
+Co.)
+
+
+
+
+FIGURE 3
+Pipe Reamer
+(Courtesy of Ridge Tool
+Co.)
+
+
+
+
+                          It is extremely important that the internal burr be removed completely otherwise
+                          it will tend to catch foreign material passing through the pipe and an obstruction
+                          will be formed, and piping system capacity will be reduced.
+
+                          After the pipe has been cut to the proper length, reamed, and the external
+                          shoulder removed, the threads are now cut on the pipe ends. The threads are cut
+                          by means of a set of cutters known as dies, which are held in a frame known as a
+                          stock. These may be moved around the pipe by means of a hand driven ratchet
+                          lever or else a power driven machine is used to turn the pipe while the dies are
+                          held stationary. The ratchet type dies are shown in Fig. 4.
+
+FIGURE 4
+Ratchet Pipe Dies
+(Courtesy of Ridge Tool
+Co.)
+                                        Chapter 4 • Piping Design, Connections, Support        119
+
+
+The dies should be well lubricated with oil while the threads are being cut and
+should be thoroughly cleaned after use. Before screwing the fittings on the
+threaded pipe the threads must also be thoroughly cleaned and a small amount of
+lubricant or "pipe dope" used on the pipe threads. The dope should not be used
+on the fitting threads otherwise the excess may be squeezed into the pipe and
+washed through the system when it is put into service.
+
+Flanged Connections
+
+This method uses flanges at the pipe ends, which are bolted together, face to
+face, usually with a gasket between the two faces. Flanged connections are
+suitable for intermediate pressure service and are frequently used on systems
+operating at pressures up to and including 8400 kPa. They have the advantage
+over welded connections of permitting disassembly and are usually more
+convenient to assemble and disassemble than the screwed connections. Also,
+flanged connections are stronger and more suited for high pressure than are
+screwed connections. They are, however, subject to leakage if not properly lined
+up and installed with suitable gaskets.
+
+There are three general types of pipe flanges used and these are classified
+according to the method of attaching to the pipe end. These types are the
+screwed flange, the welded flange and the loose or lapped flange.
+
+Screwed Flange
+
+The inside of the screwed flange is threaded and the flange is screwed onto the
+threaded pipe as shown in Fig. 5. The companion flange is attached in the same
+way to the connecting pipe. Threaded flanges are widely used because no welding
+equipment is required for assembly. However, this type of a joint may develop
+leaks along the threaded portion and they have a further disadvantage in that the
+pipe wall thickness is reduced and therefore weakened by the threading process.
+
+                                                                                    FIGURE 5
+                                                                                    Threaded Flange
+      120     A2 •Third Class • SI Units
+
+
+
+                       Welded Flange
+                       In the welded flange, as illustrated in Fig. 6, the flange is made with a welding
+                       neck as an integral part. This neck is butt welded to the pipe and distortion of the
+                       flange due to the welding heat is prevented by the fact that the weld is away from
+                       the immediate area of the flange face. The long tapered hub reinforces the flange,
+                       permits stress-relieving and x-raying. These advantages make welded neck flanges
+                       particularly suitable for severe service involving high pressure, extreme
+                       temperature or hazardous service.
+                       Another method of attaching a flange to a pipe by welding is shown in Fig. 7.
+                       The socket- welded flanges are used for moderate services, particularly in the
+                       smaller sizes, because of ease of fit up and alignment.
+
+FIGURE 6
+Welded Neck Flange
+
+
+
+
+FIGURE 7
+Socket Welded Flange
+
+
+
+
+                       Figure 8 shows a slip-on type of welded flange. This type is used in specific
+                       installations and under specific conditions. When making system modifications
+                       or add-ons, slip on flanges may be used as they give greater ease of fit-up and can
+                       correct some minor misalignment issues.
+                       The lapped or loose flange is shown in Fig. 9. In this type a lapped and machined
+                       stub with flange slipped on is welded to the pipe. The pipe to be connected is
+                       similarly lapped and has a loose companion flange. A gasket is used between the
+                       two lapped faces of the pipes. The ability of the flange to rotate simplifies
+                       assembly and alignment of bolting on systems requiring frequent dismantling.
+                                        Chapter 4 • Piping Design, Connections, Support       121
+
+
+
+                                                                                   FIGURE 8
+                                                                                   Slip-On Welded Flange
+
+
+
+
+                                                                                   FIGURE 9
+                                                                                   Lap Joint Flange
+
+
+
+
+With the exception of the lapped flange connection, in all the other flanged
+connections the faces of the flanges butt together. These faces are made with
+various designs, which attempt to reduce the possibility of leakage. Three
+common arrangements are: the raised face design, the male and female design
+and the tongue and groove design. These are illustrated in Fig.10.
+
+                                                                                   FIGURE 10
+                                                                                   Raised Face
+                                                                                   Male and Female
+                                                                                   Tongue and Groove
+
+
+
+
+The raised face type has a raised portion 1.5 to 6 mm high on each of the mating
+flanges. The male and female type has a recess in one flange and a corresponding
+raised portion on the other flange. The tongue and groove type has a groove
+machined into the face of one flange into which the tongue of the mating flange
+fits. It has been found that the raised face type is the most suitable for high
+pressure and is the most easily disassembled.
+      122        A2 •Third Class • SI Units
+
+
+
+                          Other facing designs, which are used, include the plain straight-faced flanges,
+                          which have an entirely straight or level face. Ring joint flanges have grooves
+                          machined in each flange face for a special gasket.
+
+                          Welded Connections
+
+                          In this method, the pipe lengths are welded directly to one another and directly
+                          to any valves or fittings that may be required. The use of these welded joints for
+                          piping has several advantages over the use of screwed connections or flanged
+                          connections:
+
+                                  •   The possibility of leakage is removed with the elimination of screwed
+                                      or flanged joints.
+
+                                  •   The weight of the piping system is reduced due to the elimination of
+                                      connecting flanges or fittings.
+
+                                  •   The cost of material and the need for maintenance are reduced with
+                                      the elimination of flanges and fittings.
+
+                                  •   The piping looks neater and is easier to insulate with the elimination
+                                      of bulky flanges and fittings.
+
+                                  •   Welded joints give more flexibility to the piping design as the pipes
+                                      may be joined at practically any angle.
+
+                          The main disadvantage of using welded joints for piping is the necessity of
+                          obtaining a skilled welder whenever a connection is to be made. Piping of 50 mm
+                          size and smaller when welded is usually socket welded. The couplings, valves and
+                          other fittings have a recessed portion into which the pipe fits and the weld is
+                          made around the socket edge. Fig. 11 shows various types of socket welded
+                          fittings and Fig. 12 illustrates how a pipe is fitted in and welded to the fitting.
+
+FIGURE 11
+Socket Welding
+Fittings
+                                          Chapter 4 • Piping Design, Connections, Support       123
+
+
+
+                                                                                       FIGURE 12
+                                                                                       Socket Welding Elbows
+
+
+
+
+When using socket weld type connections it is important that the connections are
+properly fitted on the pipe before the welding commences. The pipe needs to be
+installed completely into the fitting so there is no gap between the end of the
+pipe and the back of the socket. Any gap that is left will allow erosion and
+corrosion to happen in the open area increasing potential for fitting failure. As
+well during the welding process it is important that enough heat is used to give
+adequate penetration of the fitting and the pipe material for a proper weld. The
+major issue with socket welded connections is that the weld may be done too
+quickly and with two low a welding temperature making the weld a seal weld only
+and not a full penetration, strength joint weld.
+
+For larger sizes of pipe the pipe ends are butt welded together or butt welded to
+valves or fittings. When this method is used, the edges of the pipes or fittings are
+beveled so as to form a groove for depositing of the weld metal. Backing or
+back-up rings which fit inside the pipe at the weld joint may be used under
+special conditions to assist in pipe alignment before the welding process begins.
+Use of a backup ring causes a number of problems as it supplies a restriction
+inside the pipe, which tends to increase the potential for corrosion and erosion
+to occur. As well it can impact the strength of the weld joint and impedes the
+weld inspection process. Therefore backing rings should only be used in the rare
+instances where all other options have been exhausted.
+
+Illustrated in Fig.13 are several butt-welding fittings with the beveled edges
+visible. Fig. 14 illustrates the use of a backing ring. The dimension T is the
+thickness of the pipe wall and the gap G is the distance the pipe ends are apart.
+
+Depending upon the pipe material and thickness, preheating before welding and
+stress relieving after welding may be required. Both the welding procedures and
+the welders should be qualified in accordance to the boiler or piping codes.
+When required, the welds may be inspected by radiography and tested by means
+of a hydrostatic test.
+       124      A2 •Third Class • SI Units
+
+
+
+FIGURE 13
+Butt Welding Fittings
+
+
+
+
+FIGURE 14
+Butt Weld Groove with
+Backing Ring
+
+
+
+
+                         Identification Of Fittings
+
+                         In order to insure that valves, fittings, flanges, and unions are of the proper
+                         strength and material for the particular service for which they are used, it is
+                         necessary that they be clearly marked or identified.
+
+                         ALL FITTINGS NOT PROPERLY OR CLEARLY IDENTIFIED
+                         SHOULD BE REJECTED.
+
+                         All markings, which shall be legible, must indicate the following minimum
+                         requirements:
+
+                                 1. Manufacturer’s name or trademark.
+
+                                 2. Service designation, for example, pressure-temperature rating for
+                                    which the fittings are designated.
+
+                                 3. The markings identified above are listed according to their degree of
+                                    importance. For fittings made out of cast iron and ductile steel
+                                    however, items # 2 and # 3 will have their order reversed since the
+                                         Chapter 4 • Piping Design, Connections, Support   125
+
+
+           material identification is more important to them than their service
+           designation.
+
+The above markings are listed according to the degree of importance, however,
+for cast and ductile iron fittings (2) and (3) will be reversed in order since the
+material identification is more important than the service designation.
+
+The following is a partial list of material markings with their abbreviation symbol
+or identification system:
+
+       -Malleable Iron - “MI”
+       -Cast Iron - not required for gray cast iron
+       -Ductile (Nodular) Cast Iron - “Ductile” or “DI”
+       -Carbon Steel - “Steel” or ASTM Specification No. and Grade
+       -Alloy Steel - Grade Identification symbol and steel or ASTM No.
+
+The following is a list of service symbols that may be encountered:
+
+       A, to signify Air               O, to signify Oil
+       G, to signify Gas               S, to signify Steam
+       L, to signify Liquid            W, to signify Water
+      126     A2 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 6
+                        Describe the construction, designs, and materials of flange gaskets
+                        and explain the confined, semi-confined, and unconfined flange
+                        styles.
+
+
+
+                       No matter how smoothly the flange faces are machined there will still be some
+                       minor discontinuities and flaws on the surface that would impede the ability of
+                       the faces to seal and hold pressure if they were bolted directly together. To
+                       ensure a positive seal under pressure and to compensate for minor surface flaws
+                       and misalignment of the flange faces, “gaskets” are installed between the flange
+                       faces. Gaskets are made of a material that is “softer” than the flange face so that
+                       upon compression it will move into the flaws of the flange faces and allow for a
+                       positive seal.
+
+
+                       FLANGE FACES
+
+
+                       Gaskets fit between mating surfaces or flanges. It is these flanges that provide
+                       the sealing surfaces and the means of bolting the surface together. Flanges are
+                       described briefly here because of their relationship with gaskets. Flange faces fall
+                       into three main groups: unconfined, semi-confined, and confined.
+
+                       Unconfined
+
+                       Unconfined flange faces as those used for machine case joints and large circular
+                       joints.
+
+                       Often the gasket in a flat-faced flange extends to the outside edge of the flange.
+                       In these cases, holes have to be punched in the gasket to permit the installation
+                       of the bolts. For this reason flat-faced flanges are sometimes called full-faced
+                       flanges. Unconfined flat-faced and raised-face flanges are shown in Fig. 15.
+
+FIGURE 15
+Unconfined Flange
+Faces
+                                         Chapter 4 • Piping Design, Connections, Support       127
+
+
+
+Semi-Confined
+
+Semi-confined flange faces are designed for circular shapes where the gasket is
+located accurately by the flange. Several types of semi-confined flange faces are
+shown in Fig. 16.
+                                                                                      FIGURE 16
+                                                                                      Semi-Confined (Male-
+                                                                                      Female) Flange Faces
+
+
+
+
+Confined
+
+Confined flange faces are used for circular flanges, with narrow gaskets located in
+grooves. These flange configurations are used for high-pressure applications.
+Fig. 17 shows a groove-to-flat flange face and a tongue-and-groove flange face.
+      128       A2 •Third Class • SI Units
+
+
+
+FIGURE 17
+Confined Flange Faces
+
+
+
+
+                         Fig. 18 shows a confined flange configuration for a ring type joint, commonly
+                         known as an RTJ, with an oval, solid metal, heavy cross-section type gasket.
+                         These gaskets are used for high-pressure applications.
+FIGURE 18
+Confined Flange, Ring-
+Type Faces
+
+
+
+
+                         The RTJ gaskets are machined, from various types of metal, into rings (see
+                         Fig. 19). These rings have different cross-sectional areas (see Fig. 20) depending
+                         upon application and manufacturer.
+
+FIGURE 19
+RTJ Oval, Solid Metal,
+Heavy Cross-Section
+Gasket
+                                         Chapter 4 • Piping Design, Connections, Support      129
+
+
+
+                                                                                     FIGURE 20
+                                                                                     Cross Sections of
+                                                                                     Various Heavy Metal
+                                                                                     RTJs
+
+
+
+
+Flange Surface Markings
+
+It is desirable to have some roughness (tool markings) on most flange surfaces to
+help grip the gasket and prevent it from creeping under internal pressure. These
+tool marks should run the same way as the lay of the gasket; that is, a circular
+gasket should have circular tool marks in the flange face.
+
+There are two types of tool marks (ridges) on flanges:
+
+       •   Concentric - where the ridges and hollows are in concentric rings
+           around the flange face.
+
+       •   Phonographic - where one continuous groove spirals around many
+           times until it reaches the opposite edge of the flange (similar to a
+           phonograph record).
+
+In theory, concentric is more desirable because each tool mark is a separate,
+closed ring, thereby reducing leakage paths. In practice, phonographic rings seem
+to work just as well. Care should be taken to prevent scratches or dents that run
+cross-grain to these ridges, as a leakage channel could be established.
+
+Metallic Gaskets
+
+Generally gaskets can be classified into two categories: metallic and nonmetallic.
+Metal gaskets may be of the solid metal, heavy cross-section type, as used in
+RTJs, or they may have flat cross sections for use in other flanges. Fig. 21 shows
+a solid, flat metal gasket and a serrated, flat metal gasket.
+      130       A2 •Third Class • SI Units
+
+
+
+FIGURE 21
+Metal Gaskets
+
+
+
+
+                           Where more conformability is needed in the gasket to compensate for flange
+                           imperfections, a corrugated metal gasket may be used. Fig. 22 shows a corrugated
+                           metal gasket and a similar gasket filled with asbestos cord. The asbestos cord
+                           gasket may be found in steam applications up to 4000 kPa.
+
+FIGURE 22
+Corrugated Metal
+Gaskets
+
+
+
+
+                           Metal-jacketed gaskets, with soft fillers, such as Teflon, better service some
+                           flanges. Fig. 23 shows some of the common profiles.
+
+FIGURE 23
+Metal Jacket Soft Filled
+Gaskets
+                                         Chapter 4 • Piping Design, Connections, Support       131
+
+
+Another type of metallic gasket is the spiral wound gasket. In this type of gasket,
+a V-shaped metal strip is wound like a roll of tape. A layer of asbestos or other
+material is also wound in, separating the metal strips.
+
+When the gasket is compressed in a flange, the V-shaped metal acts like a spring
+to give some resilience to the gasket. The spiral metal gasket may have a
+compression-limiting ring inside or outside, or both, depending on the
+application. Fig. 24 shows a spiral wound gasket cross-section with inside and
+outside compression limiting rings.
+
+                                                                                      FIGURE 24
+                                                                                      Spiral Wound Gasket
+
+
+
+
+Nonmetallic Gaskets
+
+The more common nonmetallic gasket materials used in lower pressure
+applications come in different forms. Some come precut to fit intricate internal
+sealing requirements, such as the gasket for an automatic transmission. Some
+materials come in rolls for the user to make a gasket for a particular application.
+Some material comes in sheets of different sizes and thickness.
+
+The nonmetallic gasket materials are made from a wide variety of sources,
+including cellulose and other natural fires, asbestos, rubber, cork, neoprene, and
+polymers. They may be woven into cloth, held together with binder material, or
+reinforced with a metal mesh or stranded core. Some have a woven fiber core,
+such as nylon, with a layer of rubber or neoprene applied to each side.
+
+Some nonmetallic gasket material is made using a similar process to making
+paper. Fibers, fillers, and binders are mixed in slurry and deposited on a screen
+drum. The mat is drawn off the rotating drum and sent through rollers and dried.
+The material may be further sprayed, dipped, laminated, or coated with various
+resins and then cured.
+
+Another method is to make a thicker mix of fibers (some include asbestos),
+binders, and fillers into a “putty”, which is compressed between rollers and
+deposited on the larger steam heated roller until the proper thickness is achieved.
+The material is then removed and cut into sheets of various sizes.
+132   A2 •Third Class • SI Units
+
+
+
+               Further treatment may include treating the surface of the material with a release
+               agent (such as graphite or molybdenum disulphide) so that the gasket can be
+               easily removed when a flange joint is taken apart.
+
+               Other gasket materials are made from cork (the bark of the cork tree). The bark
+               is granulated and mixed with binders and resins and formed into blocks from
+               which sheets of materials are cut. Cork and rubber combinations are also made.
+               The rubber addition holds the material together better. Cork gaskets are used for
+               low-pressure oil and water applications.
+
+               Rubber gaskets have a wide range of application, since rubber is flexible and
+               elastic, thus affording good sealing characteristics even when flange faces are
+               quite rough. The makeup of the rubber can be modified with various polymers
+               to meet specific requirements. Rubber can be reinforced with fiber or metal
+               gauze to prevent creeping, or to add strength to the gasket. The common “Red
+               Rubber” gasket is used for air, low-pressure steam, hot and cold water.
+
+               Polytetrafluoroethylene (PTFE), commonly known as Teflon, is used in gaskets
+               by itself or in combination with other materials. Its high resistance to chemical
+               attack and its non-stick characteristics make PTFE a valuable material for certain
+               applications, including cryogenic service. PTFE has an upper temperature limit
+               of about 260°C (500°F).
+
+               For high temperature service, flexible graphite gasket material is used. In a non-
+               oxidizing application, graphite gaskets are effective up to 3000°C (5400°F).
+
+               The application determines what type and thickness of gasket material should be
+               used. Consideration should be given to:
+
+                       1.   The fluid in the process.
+                       2.   The temperature and pressure the process is likely to reach.
+                       3.   How much bolt force is on the gasket.
+                       4.   How much will the gasket cost - not all gaskets have to be expensive,
+                            but an inexpensive gasket that fails could be a costly maintenance
+                            activity.
+
+               Gasket suppliers are able to recommend the proper gasket for a given
+               application. If any confusion exists, the supplier should be consulted.
+                                         Chapter 4 • Piping Design, Connections, Support   133
+
+
+
+
+ OBJECTIVE 7
+Explain the materials, construction and approved applications of
+common, non-metallic pipe.
+
+
+
+
+NON-METALLIC PIPING
+
+
+Most plants contain some non-metallic piping. The most common type is
+manufactured form plastic. The major advantage of plastic is its resistance to
+corrosive materials and its ease of installation.
+
+Power Piping as governed by ASME Code B31.1-105.1. The ASME B31.1 (2001
+Edition) states that plastic may be used for water and nonflammable liquids
+where experience or tests have demonstrated that the plastic pipe is suitable for
+the service conditions. The pressure and temperature conditions also have to be
+within the manufacturers limits. Plastic materials are limited to 1000 kPa and
+60°C, for water service. For other services, pressure and temperature limits shall
+be based on the hazards involved, but in no application shall they exceed 1000
+kPa and 60°C. Appendix III of B31.1 also has non-mandatory rules or
+guidelines for the use of plastic pipe.
+
+There are two broad classifications of plastic piping materials. They are
+Thermoplastics and Thermosets. Thermoplastics will soften when heated,
+allowing for shaping and forming. Thermosets will not soften when heated. They
+will start to decompose if heated too high.
+
+
+THERMOPLASTICS
+
+
+PVC (Polyvinyl chloride)
+
+PVC is one of the strongest and most widely used plastic pipes. Pipe is available
+in schedule 40 and 80 and in diameters up to 150mm. It is used in pressure and
+non-pressure systems and is approved for potable water applications. It is strong
+and corrosion resistant, but is not resistant to solvents.
+134   A2 •Third Class • SI Units
+
+
+
+               CPVC (Chlorinated Polyvinyl Chloride)
+
+               CPVC is a chemical modification of PVC. CPVC has two chlorine atoms for
+               two carbon atoms. PVC has one chlorine atom for two carbon atoms. It is good
+               for higher temperatures than PVC, the upper limit being about 90°C. The sizes
+               and other properties of CPVC are very similar to PVC.
+
+               PE (Polyethylene Pipe)
+
+               Polyethylene pipe is probably the best-known polyolefin. It is tough, ductile, and
+               flexible. It is also rated for potable water service, and may also be used for
+               underground fuel gas distribution piping. It is also used for gravity and
+               pressurized drainage systems. Its disadvantages are the lowest mechanical
+               strength of all the plastic pipes, and only a moderate resistance to chemicals.
+
+               PP (Polypropylene)
+
+               PP is resistant to sulfur compounds and can withstand corrosive environments.
+               Of the plastic pipes, it is the most resistant to organic solvents. It is only slightly
+               less rigid than PVC Piping. The common uses are pure water services and
+               laboratory drainage systems. It is available in schedule 40 and 80, and up to 300
+               mm in diameter.
+
+               ABS (Acrylonitrile Butadiene Styrene)
+
+               It is slightly more rigid than PVC, but has the lowest solvent resistance of all the
+               plastic pipes. The upper temperature limit for ABS is 80°C. ABS is available in
+               schedules 40 and 80 and in diameters up to 300 mm. Common applications are
+               potable water systems and pressurized liquid lines for salt water, or crude oil.
+
+               PB (Polybutylene)
+
+               PB is a polyolefin and is slightly less stiff than regular types of PE. It has more
+               strength than PE. It is resistant to soaps, most acids, and bases, and popular
+               solvents are lower temperatures. It is used mainly for water and to some extent
+               for chemical waste lines.
+
+
+               THERMOSETS
+
+
+               Resin Pipe (RTR)
+
+               Reinforced Thermosetting Resin (RTR) is a class of composite pipe that consists
+               of a resin reinforced with a fiber. The fiber is usually imbedded in the resin.
+               There are four resin types that are normally used. They are epoxy, polyester,
+                                          Chapter 4 • Piping Design, Connections, Support        135
+
+
+vinyl ester, and furans. The most common reinforcement material is fiberglass.
+RTR can also be used in buried flammable and combustible liquid service.
+
+Resin pipes have excellent corrosion resistant properties and can handle
+temperatures to 140°C. Reinforced thermosetting resin pipe may be used in
+similar services to plastic piping. It is very strong yet has a lightweight.
+
+When choosing a plastic piping material it is necessary to know the physical
+characteristics of the material, as well as the chemical resistance of the material.
+Table 3 lists the physical properties of common plastic piping materials. Table 4
+is a table of chemical resistance of plastic piping materials.
+                                                                                       TABLE 3
+                                                                                       Physical Properties of
+                                                                                       Common Plastic
+                                                                                       Piping Materials
+      136       A2 •Third Class • SI Units
+
+
+
+TABLE 4
+Chemical Resistance of
+Plastic Piping Materials
+
+
+
+
+                           Flexible Non-Metallic Pipe or Tubing
+
+                           A flexible non-metallic pipe or tubing arrangement may be used in applications
+                           where:
+
+                              •   Satisfactory service experience exists
+                              •   The pressure and temperature conditions are within the manufacturers
+                                  recommended limits
+
+                           Flexible tubing and small-bore piping is being used for applications such as for
+                           instrumentation tubing or for water and steam piping to sample coolers. Its
+                           advantages are its ease of installation and being able to bend it through tight
+                           openings.
+
+                           Reinforced Concrete Pipe
+
+                           Reinforced concrete pipe may be used in water service for temperatures up to
+                           65°C. It is manufactured from reinforced or non-reinforced concrete.
+                           Applications include; gravity drainage systems, and pressurized water service.
+                           Sizes of concrete pipe range from 10.16 cm to 91.44 cm. Reinforced concrete
+                           pipe is available in sizes up to 365.76 cm. It is usually used for non-potable
+                           process or cooling water service.
+                                           Chapter 4 • Piping Design, Connections, Support     137
+
+
+
+
+ OBJECTIVE 8
+Explain the effects of temperature on piping; explain the
+mechanisms and the dangers of expansion in piping systems,
+including attached equipment.
+
+
+
+
+EXPANSION OF PIPING
+
+
+Expansion control in pipelines, which carry hot or cold fluids, or which are
+exposed to large variations in ambient temperature, can be a major problem. As
+the metal temperature of the pipe increases or decreases, its length also varies
+due to thermal expansion or contraction. Therefore, unless provision is made for
+these changes in length, excessive stresses will be induced in the piping. Large
+forces will be transmitted through the system to anchors and connected
+equipment.
+
+Several different methods are available for controlling pipeline expansion. Two
+of the most common are expansion bends and expansion joints.
+
+A pipeline will expand and contract due to alternate heating and cooling. When a
+pipe is out of service it is at the ambient temperature, possibly 20°C. However,
+when the pipeline is in service it will be at the temperature of the fluid, which it is
+conveying. In the case of a line carrying high-pressure superheated steam, the
+temperature may be as high as 500°C or more. The change in length of the pipe
+due to the change from out-of-service temperature to in-service temperature may
+be calculated by considering the coefficient of linear expansion of the pipe
+material and the length of the pipe. This change in length will be equal to the
+original length times the coefficient of linear expansion times the change in
+temperature.
+
+For example, a steam line 150 m long is installed in a plant at an ambient
+temperature of 20°C. When in service the line will carry steam at 580°C. How
+much will the line increase in length when put into service?
+
+The coefficient of linear expansion of steel is 12 × 10-6/°C.
+
+Change in length = original length × coefficient of linear expansion × change in temperature
+
+                   = 150m × 1.1 × 10-6/°C × (580 − 20)°C = 1.548 m
+138   A2 •Third Class • SI Units
+
+
+
+               As this example illustrates, the expansion of certain pipelines can be a
+               considerable amount and provision must be made for this movement otherwise
+               excessive stress will be exerted on piping, supports and connected equipment. In
+               addition, the piping must be securely anchored at the proper points. It is very
+               important when commissioning a piping system to be aware of the piping
+               expansion. A very close watch must be kept on piping anchors and expansion
+               joints. Piping without the proper room to expand can distort and come in
+               contact with other pipes. In extreme cases piping can crack and spring leaks. This
+               is very dangerous as the contents of the pipe are released.
+
+               Piping is usually disconnected from major pieces of equipment such as turbines,
+               when they are being inspected or overhauled. After the turbine has been aligned,
+               the piping is reattached. The alignment is often rechecked to insure that the
+               piping has not changed any of the alignment settings. The equipment must not
+               have forces of piping expansion exerted on it. The piping supports, expansion
+               joints and hangers must support the piping forces.
+                                        Chapter 4 • Piping Design, Connections, Support     139
+
+
+
+
+ OBJECTIVE 9
+State the purpose and explain the designs, locations and
+applications of simple and offset U-bend expansion bends.
+
+
+
+
+EXPANSION BENDS
+
+
+There are two methods in common use for providing for expansion in pipelines.
+One method involves the use of expansion bends and the other the use of
+expansion-joints. With this method, the pipe is fabricated with special bends and
+the increase in the length of pipe due to expansion is taken up by flexing or
+springing of the bends. Fig. 25 shows some typical shapes of expansion bends.
+
+
+                                                                                    FIGURE 25
+                                                                                    Expansion Bends
+
+
+
+
+The use of expansion bends is usually preferred for high-pressure work as there
+is no maintenance involved and little likelihood of leaks developing. However,
+expansion bends require a large amount of extra space and add to pressure losses
+due to the extra amount of pipe through which the fluid has to pass. Fig. 26 A is
+of a typical expansion loop in a run of pipe.
+
+These loops are common on pipe racks with long runs of pipe. Fig. 26 B, C, D
+illustrates locations where expansion loops can be added to runs of piping. Each
+example illustrates a run of pipe with no extra expansion provision next to a run
+with extra expansion loops.
+      140       A2 •Third Class • SI Units
+
+
+
+FIGURE 26
+Typical Locations for
+Expansion Bends
+                                         Chapter 4 • Piping Design, Connections, Support      141
+
+
+
+
+OBJECTIVE 10
+Describe designs, locations, care and maintenance of slip,
+corrugated, bellows, hinged, universal, pressure-balanced, and
+externally pressurized expansion joints.
+
+
+
+
+SLIP EXPANSION JOINT
+
+
+Two types of expansion joints in general use are the slip expansion joint and the
+corrugated expansion joint. The slip expansion joint, which is illustrated in Fig.
+27, features a slip pipe, which is welded to an adjoining pipe. The slip pipe fits
+into the main body of the joint, which is fastened to the end of the other
+adjoining pipe. When the pipeline expands, the slip pipe moves within the joint
+body. To prevent leakage between the slip pipe and the joint body, packing is
+used around the outside of the slip pipe and the slip pipe moves within the
+packing.
+
+In the joint illustrated, the packing consists of two sections of asbestos packing
+separated by a section of plastic packing. Additional plastic packing may be
+added while the joint is in service by means of a packing plunger. Grease fittings
+are used to provide lubrication.
+
+
+                                                                                     FIGURE 27
+                                                                                     Slip Expansion Joint
+      142     A2 •Third Class • SI Units
+
+
+
+                        Slip expansion joints are simple and rugged and are capable of handling a large
+                        amount of expansion. Their space requirements are a minimum and they
+                        produce little pressure drop and heat loss. However, they must be located where
+                        the packing can be given attention. Also, problems may arise if the joint is poorly
+                        aligned or if it becomes corroded and therefore the joint should be installed and
+                        maintained according to manufacturer’s instructions. The proper packing must
+                        be used and this should be lubricated two or three times a year unless self –
+                        lubricating packing is used.
+
+
+                        CORRUGATED EXPANSION JOINT
+
+
+                        This type of expansion joint consists of a flexible corrugated section, which is
+                        able to absorb a certain amount of endwise movement of the pipe.
+
+
+FIGURE 28
+Low Pressure
+Corrugated Expansion
+Joint
+
+
+
+
+                        A simple design suitable for only low pressures is illustrated in Fig. 28 and is
+                        available with either flanges or welding ends. For higher pressures the corrugated
+                        joint uses control or reinforcing rings which surround the corrugations as
+                        illustrated in Fig. 29.
+
+FIGURE 29
+Reinforced Corrugated
+Expansion Joint
+                                         Chapter 4 • Piping Design, Connections, Support      143
+
+
+
+                                                                                     FIGURE 30
+                                                                                     Bellows Type
+                                                                                     Corrugated Expansion
+                                                                                     Joint
+
+
+
+
+The bellows type corrugated expansion joint shown in Fig. 30 is suitable for
+pressures up to 2070 kPa. It is equipped with an internal safety sleeve having a
+limit stop to prevent undue extension or compression. Also, as this sleeve is
+closely fitted it will prevent excessive leakage if failure of the bellows section
+occurs. This type may be supplied with or without anchor bases.
+
+Corrugated expansion joints, as with the slip type, have the advantages of
+requiring less space and producing less pressure drop and heat loss than the
+expansion bends or loops. In addition, they do not require maintenance as in the
+case of the slip type. However, the amount of movement provided by the
+bellows or corrugations is less than can be provided by the slip expansion joint.
+Also they are vulnerable to condensate corrosion during shutdown periods, as
+the condensate will not drain effectively from them. Figure 31 illustrates the
+various different designs of bellows or corrugations.
+
+                                                                                     FIGURE 31
+                                                                                     Types of Bellows
+      144       A2 •Third Class • SI Units
+
+
+
+FIGURE 32
+Pressure Balanced
+Expansion Joint
+
+
+
+
+                         Fig. 32 is a complicated design of expansion joint – a pressure balanced
+                         expansion joint. It has rods to restrict movement or pressure thrust. It can be
+                         self-supporting, and is used where structural supports are not available, and
+                         expansion provisions are still required. An example would be high above ground
+                         level between two pressure vessels, where no supports are available.
+
+FIGURE 33
+Externally Pressurized
+Expansion Joint
+
+
+
+
+                         The externally pressurized expansion joint in Fig. 33 is suitable for higher-
+                         pressure service. This is possible because the bellows has the line pressure on the
+                         internal and external surfaces. There is an outer casing or pipe, which contains
+                         the pressure of the fluid in the pipe.
+                                          Chapter 4 • Piping Design, Connections, Support       145
+
+
+
+
+ OBJECTIVE 11
+Describe design, location, operation of pipe support components,
+including hangers, roller stands, variable spring hangers, constant
+load hangers, anchors, and guides.
+
+
+
+
+PIPING SUPPORTS
+
+
+Piping must be supported in such a way as to prevent its weight from being
+carried by the equipment to which it is attached. The supports used must prevent
+excessive sagging of the pipe and at the same time must allow free movement of
+the pipe due to expansion and contraction. However, unlike a pipe guide, the
+pipe support does not control the direction of the pipe movement.
+
+The supporting arrangement must be designed to carry the weight of the pipe,
+valves, fittings and insulation, plus the weight of the fluid contained within the
+pipe. Fig. 34 illustrates two types of adjustable pipe hangers, which can be
+suspended from overhead beams.
+
+The roller stands in Fig. 35 may be bolted to brackets, structural supports, floors,
+etc. Vertical adjustment of the pipe position in the case of the adjustable stand
+may be obtained by means of four adjustment screws, which raise or lower the
+roller upon which the pipe rests. These roller type supports also act as guides as
+they also keep the pipes from moving sideways.
+
+                                                                                       FIGURE 34
+                                                                                       Adjustable Pipe
+                                                                                       Hangers
+                                                                                       Strap and Roller Type
+      146       A2 •Third Class • SI Units
+
+
+
+FIGURE 35
+Roller Stands
+
+
+
+
+                         In the case of a horizontal pipe, which may be subjected to vertical movement by
+                         the action of some other part of the piping system, the rigid type hangers or
+                         supports in Fig. 34 and Fig. 35 are not suitable. In this situation, variable spring
+                         hangers are used which permit the pipe to move up or down without disturbing
+                         the load distribution. Fig. 36 shows the variable spring type of hanger.
+
+
+FIGURE 36
+Variable Spring Hanger
+
+
+
+
+                         If the amount of vertical movement of the supported pipe is large, then a
+                         constant support hanger as shown in Fig. 37 is used. This type features a coiled
+                         helical spring, which is arranged to move as the pipe moves and thus maintains a
+                         constant supporting force on the spring. Roller bearings with sealed-in
+                         lubrication are used to reduce friction between the moving parts of the hanger.
+
+                         The constant support hanger is factory adjusted and tested to support the
+                         specified load throughout a definite range of travel. The spring compression can
+                         be adjusted in the field to give a plus or minus 10% variation in the load setting.
+                                          Chapter 4 • Piping Design, Connections, Support       147
+
+
+
+                                                                                       FIGURE 37
+                                                                                       Constant Support
+                                                                                       Hanger
+
+
+
+
+Piping Anchors and Guides
+
+Anchors are important in any piping system but there are some special
+considerations necessary when expansion joints are used. No expansion joint will
+operate properly unless the pipeline is securely anchored. In addition, the
+pipeline must have enough guides or supports to prevent buckling or bowing of
+the pipe.
+
+When guides are installed near an expansion joint they will hold the pipe in the
+proper position for best operation of the joint. With the slip type joint, this will
+prevent misalignment of the sleeve in the joint. With the bellows type joint, the
+guides prevent excessive stress on the bellows, which would result from
+misalignment of the pipe. Fig. 38 shows a pipe guide and a slide. The pipe slide
+supports the piping and allows for movement with expansion. Details of a pipe
+slide are shown in Fig. 39. It allows for movement of the pipe both laterally and
+axially.
+       148      A2 •Third Class • SI Units
+
+
+
+FIGURE 38
+Pipe Guide and Slide
+
+
+
+
+FIGURE 39
+Pipe Slide Details
+(Courtesy of Pipe
+Supports Limited)
+
+
+
+
+                         A pipe alignment guide is a form of sleeve or framework, fastened to some rigid
+                         part of the installation, which permits the pipe to move freely in one direction
+                         only, along the axis of the pipe. It should allow sufficient clearance between the
+                         fixed and moving parts to give proper guidance without excessive friction.
+                         Anchors, in general, are installed to stabilize the piping at certain points, such as
+                         valves or other equipment, junctions of two or more pipes, and terminal points.
+                         With expansion joints, anchors serve to divide the system into sections, so that
+                         each expansion joint absorbs only the expansion of its own section. Fig. 40
+                         shows typical welded-in piping anchors.
+                                          Chapter 4 • Piping Design, Connections, Support       149
+
+
+If only one expansion joint is used in the pipe- line it should be placed in the
+middle of the line if it is not fitted with an anchor and the line should be
+anchored at each end. If the single joint is fitted with an anchor then it should be
+placed at the end of the line. When several expansion joints are used in a piping
+system, the pipe may be anchored midway between the joints or else at the joints
+themselves if they are fitted with anchor bases.
+
+                                                                                       FIGURE 40
+                                                                                       Typical Piping Anchors
+

@@ -1,0 +1,566 @@
+                                                                       4th Class • Part A1
+
+                                                          C H A P T E R 11
+
+
+                                                      Simple Machines
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Define simple machines and do calculations relating to them.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Define the term simple machine and calculate the concepts of mechanical advantage,
+       velocity ratio and efficiency of simple machines.
+
+
+
+
+                                                                                             145
+                           Unit 2 • Chapter 11 • Simple Machines
+146
+
+
+
+
+      Fourth Class • Part A1
+Unit 2 • Chapter 11 • Simple Machines                                                                               147
+
+
+
+  O BJECTIVE 1
+    Define the term simple machine and calculate the concept of mechanical advantage,
+    velocity ratio and efficiency of simple machines.
+
+
+
+SIMPLE MACHINES
+A machine may be defined as a device that receives energy from some source and uses this energy to do
+work. A simple machine is one that receives energy by means of a single applied force and produces work
+by means of a single output force.
+In all machines, the work output is always less than the work input, as work must be done to overcome fric-
+tion and other resistive forces.
+Lifting machines, in particular, are often so arranged that a relatively small eﬀort can raise a relatively large
+load (velocity ratio of the machine), that is, the machine has a mechanical advantage.
+
+
+ACTUAL MECHANICAL ADVANTAGE (MA)
+In any machine, the ratio of the load to the eﬀort is called the actual mechanical advantage of the machine.
+         Actual mechanical advantage (MA) = Load
+                                               _____
+                                               Eﬀort
+As the load and eﬀort have the same units, MA is simply a pure number which indicates the advantage of
+using the machine only.
+
+Example 1:
+A lever is used to move a load of 1000 N by applying an eﬀort of 100 N. What is the mechanical advantage
+of the lever?
+
+Solution:
+                     Load
+        Actual MA = _____
+                    Eﬀort
+
+                    = 1000 N
+                      ______
+                       100 N
+                    = 10 (Ans.)
+That is, this lever gives an advantage of 10:1.
+
+Levers
+A lever is a straight bar or other rigid structure supported at a fulcrum in such a way that a small force (or
+eﬀort) can balance or move a much larger load.
+
+Forces at Fulcrum (Reaction)
+In a lever system, there must be a force or reaction at the fulcrum to balance the net forces (upward and
+downward) on the system.
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                        Unit 2 • Chapter 11 • Simple Machines
+148
+
+      Example 2:
+      Find the force necessary to just move the mass on the end of the lever shown in Figure 1. Find the magnitude
+      and direction of the reaction at the fulcrum. Find the mechanical advantage of the system. Neglect the mass
+      of the lever itself.
+      Figure 1           Lever
+
+
+
+
+      Solution:
+      Note:   The mass of 100 kg must be converted to a load in newtons:
+
+
+      100 kg x 9.81 N = 981 N
+               ______
+                 kg
+      Taking moments about the fulcrum:
+
+              Clockwise moments = Counterclockwise moments
+                          F x 2 m = 981 N x 1 m
+
+                                  F = 981 Nm
+                                      ______
+                                        2m
+                                   = 490.5 N acting downward on the right end (Ans.)
+
+                    Upward forces = Downward forces
+                   Force at fulcrum = 490.5 N + 981 N
+                                    = 1471.5 N upwards (Ans.)
+
+                                    Load
+                        Actual MA = _____
+                                    Eﬀort
+                                      981 N
+                                   = _______
+                                     490.5 N
+
+                                  = 2 (Ans.)
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 2 • Chapter 11 • Simple Machines                                                                            149
+
+
+Example 3:
+A small hand pump is shown in Figure 2. If an eﬀort of 500 N applied to the right end of the lever is required
+to overcome the resistance of the water plunger, calculate the force exerted by the plunger on the lever and
+the mechanical advantage of the lever.
+Figure 2          Small Hand Pump
+
+
+
+
+The system may be simplified to a lever system as shown in Figure 3 with the fulcrum at the left hand end.
+
+Figure 3          Lever System
+
+
+
+
+Solution:
+Taking moments about the fulcrum:
+            Clockwise moments = Counterclockwise moments
+                 500 N x 0.65 m = LoadN x 0.05 m
+
+                           Load = 500 N x 0.65 m
+                                  ___________
+                                     0.05 m
+                                = 6500 N in an upward direction (Ans.)
+
+                    Actual MA = Load
+                                _____
+                                Eﬀort
+
+                               = 6500 N
+                                 ______
+                                  500 N
+                              = 13 (Ans.)
+
+
+
+
+                                            Fourth Class • Part A1
+                                                                        Unit 2 • Chapter 11 • Simple Machines
+150
+
+
+      VELOCITY RATIO (VR)
+      The velocity ratio of a machine is the ratio of the distance moved by the eﬀort to the distance moved by the
+      load.
+                                     Distance moved by eﬀort
+               Velocity ratio (VR) = _____________________
+                                      Distance moved by load
+      As the same units appear on the top and bottom of the equation, VR is a number without units.
+
+      Example 4:
+      In a lifting machine, the eﬀort applied moves a distance of 1 m while the load moves 100 mm. What is the
+      velocity ratio?
+
+      Solution:
+                              Distance moved by eﬀort
+                         VR = _____________________
+                               Distance moved by load
+                            = 1 m
+                             _____
+                             0.1 m
+                            = 10 (Ans.)
+
+      Therefore, the eﬀort moves 10 times further than the load.
+      Note:   The units must be the same when determining velocity ratio.
+
+
+
+      EFFICIENCY
+      The eﬃciency of a machine is determined by the ratio of the output work to the input work.
+                            Output work
+                 Eﬃciency = ___________
+                             Input work
+                  Output work = Load x Distance moved by load
+                   Input work = Eﬀort x Distance moved by eﬀort
+
+      Therefore:
+                                 Load x Distance moved by load
+                     Eﬃciency = ___________________________
+                                Eﬀort x Distance moved by eﬀort
+                                _____ x Distance
+                              = Load
+                                                  moved by load
+                                        _____________________
+                                Eﬀort Distance moved by eﬀort
+
+                              = Actual MA x 1
+                                           ___
+                                           VR
+
+                              = Actual MA
+                                _________
+                                   VR
+
+      Percentage eﬃciency = Actual MA x 100
+                            _________
+                               VR
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 2 • Chapter 11 • Simple Machines                                                                               151
+
+
+Ideal Machine
+If a machine has no losses, then the eﬃciency would be 100% (MA = VR). This would be the ideal mechanical
+advantage and would indicate a perfect machine:
+        Ideal MA = VR
+Example 5:
+A machine is used to lift a load of 1000 N to a distance of one metre. If the eﬀort applied is 100 N, what is the
+MA? What distance will the eﬀort move if the eﬃciency of the machine is 75%?
+
+Solution:
+
+                        Load = 1000 N
+
+Distance moved by the load = 1 m
+
+                      Eﬀort = 100 N
+
+                  Eﬃciency = 75% (0.75)
+
+                 Actual MA = Load
+                             _____
+                             Eﬀort
+
+                            = 1000 N
+                              _______
+                               100 N
+                            = 10 (Ans.)
+
+
+                             Actual MA
+                  Eﬃciency = _________
+                                VR
+                              Actual MA
+                         VR = _________
+                               Eﬃciency
+
+                            = 10
+                             ____
+                             0.75
+                            = 13.33
+                              Distance moved by eﬀort
+                            = _____________________
+                               Distance moved by load
+Or
+Distance moved by eﬀort x Distance moved by load x VR
+                          = 1 m x 13.33
+                            = 13.33 m (Ans.)
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                           Unit 2 • Chapter 11 • Simple Machines
+152
+
+      Example 6:
+      An eﬀort of 200 N is required to raise a mass of 200 kg in a certain machine. If the mass is raised one metre
+      while the eﬀort moves 10 m, calculate the following:
+                  a) VR
+                  b) Actual MA
+                  c) Eﬃciency
+
+      Solution:
+                          Distance moved by eﬀort
+                  a) VR =______________________
+                          Distance moved by load
+                            10 m
+                          = _____
+                             1m
+                          = 10 (Ans.)
+
+
+                                  Load
+                  b) Actual MA = ______
+                                 Eﬀort
+
+                                   200 kg x 9.81 N/kg
+                                 = ________________
+                                         200 N
+                                 = 9.81 (Ans.)
+
+
+                  c) Eﬃciency = Actual MA
+                                _________
+                                   VR
+
+                                = 9.81
+                                  ____
+                                   10
+                                = 9.81
+                                = 98.1% (Ans.)
+
+
+      PULLEY SYSTEMS
+      Pulley systems, comprised of pulleys or wheels with ropes or chains, are lifting machines designed to lift
+      heavy loads by the application of a relatively small eﬀort.
+      The simplest arrangement is a single pulley or wheel with a single rope (shown in Figure 4). Although this
+      system only has an actual mechanical advantage of only 1, it is often used, as it allows a load to be lifted ver-
+      tically by a downward eﬀort. In the single pulley system, the force in the rope supporting the pulley is equal
+      to the sum of the load plus the eﬀort (upward forces = downward forces).
+      Figure 4             Single Pulley
+
+
+
+
+                                                  Fourth Class • Part A1
+Unit 2 • Chapter 11 • Simple Machines                                                                           153
+
+
+Block and Tackle System
+Figure 5 shows a useful block and tackle system which consists of a top and bottom pulley block, each carry-
+ing a number of pulleys that are free to rotate on a common axle. There may be an equal number of pulleys
+in each block or one more pulley in one than in the other. The rope is threaded over each pulley in turn from
+top to bottom, one end of the rope being fastened to the block opposite the last pulley and the other end
+being free to apply the eﬀort. Both top and bottom blocks have hooks, the top hook to support the system
+and the bottom hook to support the load.
+                Load
+         MA = ______
+               Eﬀort
+              Distance moved by eﬀort
+         VR = _____________________
+               Distance moved by load
+
+As before, if losses are neglected:
+        VR = Ideal MA
+The velocity ratio of a pulley block system is equal to the number of ropes supporting the load block. If the
+blocks are used in the normal way, with an eﬀort pulling down to lift a load vertically, the number of ropes
+supporting the bottom block is equal to the total number of pulleys in the system. In Figure 5, there are 5
+pulleys, therefore: VR = 5.
+Figure 5          Block and Tackle
+
+
+
+
+                                          Fourth Class • Part A1
+                                                                          Unit 2 • Chapter 11 • Simple Machines
+154
+
+
+      Downward Effort Versus Upward Effort
+      Figure 6 demonstrates alternative arrangements for a pulley system. The same block and tackle, with four
+      pulleys, is used in both Figure 6(a) and 6(b); however, in 6(b) the system is inverted so that the eﬀort must be
+      directed upwards. This upward arrangement is very common, particularly in large cranes where the eﬀort
+      motor is located at the top of the crane.
+      The significant diﬀerence in operation between these two arrangements lies in the number of cable sections
+      that are actually supporting (that is, applying upward lift to) the load. Notice that, in Figure 6(a), there are
+      four cable sections supporting the load. The eﬀort is acting downwards from the top block so is not supplying
+      any upward force to the load. However, in Figure 6(b), the eﬀort cable is applying upward force to the load
+      block, so the total number of cable sections supporting the load becomes five.
+
+      Figure 6          Block and Tackle Systems
+
+
+
+
+      The significance of the above two arrangements becomes important when determining the velocity ratio for
+      a pulley system.
+      Figure 7 shows some common block and tackle arrangements and the lifting force required for the given load
+      forces, assuming 100% eﬃciency.
+
+      Figure 7          Block and Tackle Systems
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 2 • Chapter 11 • Simple Machines                                                                               155
+
+Example 7:
+A block and tackle system has 3 pulleys in each block. If an eﬀort of 100 N is required to raise a load of 480 N,
+calculate the eﬃciency of the system. (Normal hookup with eﬀort pulling down.)
+
+Solution:
+
+Total number of pulleys = 6
+
+                      VR = 6 (normal hookup, pulling down)
+                           Load
+                     MA = ______
+                          Eﬀort
+
+                          = 480 N
+                            _____
+                            100 N
+                          = 4.8
+
+
+               Eﬃciency = MA
+                          ____
+                           VR
+                            4.8
+                          = ___
+                             6
+                          = 0.8 (Ans.)
+
+
+             % Eﬃciency = 0.8 x 100
+
+                          = 80% (Ans.)
+
+
+
+Simple Wheel and Axle
+A simple wheel and axle is shown in Figure 8. The load is applied to the smaller diameter axle and the eﬀort
+to the wheel. The wheel and axle ropes are wound in opposite directions.
+If the radius of wheel = R (diameter = D)
+        Radius of axle = r (diameter = d)
+Taking moments about centre O and neglecting losses:
+        Clockwise moments = Counterclockwise moments
+
+                     Load x r = Eﬀort x R
+
+                        Load = 500 N x 0.65 m
+                               ___________
+                                   0.05 m
+
+                              = Load
+                                _____ = R
+                                        __
+                                Eﬀort r
+        Or
+        Ideal MA = VRIf losses are included:
+                               Actual load
+                Actual MA = ___________
+                              Actual eﬀort
+                              R or D
+                        VR = __     __
+                              r     d
+                 % Eﬃciency = MA
+                              ____ x 100
+                               VR
+
+
+
+
+                                             Fourth Class • Part A1
+                                                                         Unit 2 • Chapter 11 • Simple Machines
+156
+
+
+      Figure 8               Wheel and Axle
+
+
+
+
+      Example 8:
+      A simple wheel and axle has a wheel diameter of 250 mm and axle diameter of 50 mm. Calculate the follow-
+      ing:
+          a) VR
+          b) MA if the eﬃciency is 90%
+          c) Eﬀort to raise a load of 500 N
+
+      Solution:
+                          D
+                  a) VR = __
+                          d
+                             Load
+                          = ______
+                            Eﬀort
+                            D
+                       VR = __
+                            d
+                           250 mm
+                         = _______
+                            50 mm
+
+                         = 5 (Ans.)
+
+
+                  b)                   MA x 100
+                          % Eﬃciency = ____
+                                        VR
+
+                                  90 = MA
+                                       ____ x 100
+                                         5
+                                         90 x 5
+                                  MA = ____
+                                        100
+                                     = 4.5 (Ans.)
+
+
+
+
+                                                    Fourth Class • Part A1
+Unit 2 • Chapter 11 • Simple Machines                                                                              157
+
+
+
+
+         c)          Load
+               MA = ______
+                    Eﬀort
+
+              Eﬀort = Load
+                      _____
+                       MA
+
+                   = 500 N
+                     _____
+                      4.5
+                   = 111.11 (Ans.)
+
+Inclined Plane
+An inclined plane (Figure 9) is a simple machine. An example is the use of a 5 m long ramp to raise a barrel of
+oil having a mass of 180 kg a vertical distance of 1 m.
+Figure 9           Inclined Plane
+
+
+
+
+When the barrel of oil has been rolled up the ramp to the platform level, it will have a potential energy of:
+        180 kg x 9.81 N/kg x 1 m = 1765.8 Nm or 1765.8 J
+If there is no friction, then the work done by rolling the barrel up the ramp will be equal to the output work,
+that is 1766 Nm. If there is friction, then some of the work done by rolling the barrel up the ramp will be
+turned into heat energy along the ramp. In this case, the input work will be greater than 1766 Nm.
+The law of conservation of energy can be applied to simple machines and is written as:
+        Input work = Output work + Wasted work
+Work in overcoming friction can be considered as wasted work.
+Other simple machines that use the inclined plane principle are the screw jack and the wedge.
+The screw jack is a special type of inclined plane. It is an inclined plane that has been wrapped around a
+cylinder. This simple machine is frequently used as part of a car’s tool kit. The wedge is used to raise a heavy
+load a small distance so as to insert some other device under it or to promote or restrain movement.
+
+
+
+
+                                           Fourth Class • Part A1
+

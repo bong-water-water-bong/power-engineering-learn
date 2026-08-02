@@ -1,0 +1,320 @@
+                                                                            4th Class • Part A2
+
+                                                         CHAPTER 58
+
+
+                               Fluidized Bed Combustion
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Discuss the basic theory and design of a fluidized bed steam generator and describe the
+    special operational and control aspects of fluidized bed combustion.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Define and discuss the history and benefits of “fluidized bed combustion.”
+
+    2. Explain the types and operation of fluidized bed combustion units.
+
+    3. Discuss the advantages and disadvantages of fluidized bed combustion.
+
+    4. Discuss two start-up strategies and explain bed expansion.
+
+
+
+
+                                                                                                  301
+                                                            Unit 13 • Chapter 58 • Fluidized Bed Combustion
+302
+
+
+      INTRODUCTION
+      This chapter will serve as a brief introduction to the process known as “fluidized bed combustion” or FBC.
+      This is a relatively new technology in the steam industry, having been very thoroughly researched over the
+      past few decades.
+      Several large systems are now using FBC and it shows every sign of becoming a conventional technology for
+      a number of furnace and combustion applications in the power and petrochemical industries.
+
+
+
+
+                                               Fourth Class • Part A2
+Unit 13 • Chapter 58 • Fluidized Bed Combustion                                                                  303
+
+
+
+  O BJECTIVE 1
+    Define and discuss the history and benefits of “fluidized bed combustion.”
+
+
+
+
+FLUIDIZED BED COMBUSTION
+Fluidized bed combustion (FBC) covers a range of systems. There is no unique system. In a utility steam
+generator, it is a method of burning crushed coal in a bed of limestone particles and ash. The combustion air
+blows up from the bottom, thus keeping the bed in “fluidized” motion. The force of the air velocity on the
+particles must be suﬃcient to counteract gravitational forces, but not so great as to transport the entire bed
+of particles along with the air stream.
+The bed materials are kept suspended (fluidized) by the same air used for combustion, so the intimate
+mixing of the burning coal and heated limestone ensures that combinations of sulphur, lime and oxygen
+become relatively inert compounds such as calcium sulphate.
+Figure 1 shows a typical FBC unit. The coal and limestone are fed to the furnace and suspended in an updraft
+of fluidizing air from the FD fan. Notice that watertubes are submerged in the limestone-coal bed. The flue
+gases, exiting the furnace, are passed through the dust collector (cyclone) and any carryover of limestone
+particles is returned to the bed.
+
+Figure 1          Fluidized Bed Furnace
+
+
+
+
+                                          Fourth Class • Part A2
+                                                                Unit 13 • Chapter 58 • Fluidized Bed Combustion
+304
+
+
+      Benefits of FBC
+      FBC has the potential to significantly increase power generation eﬃciency while, at the same time, meeting
+      the stringent sulphur oxide (SOX) and nitrogen oxide (NOX) emission regulations that apply in an increasing
+      number of countries.
+      In the past, coal had always meant pollution. The sulphur and nitrogen emissions of coal-burning power and
+      heating plants, such as SO2 and NO2, dissolved in the water vapour of the atmosphere and came back down
+      as toxic particles and corrosive acid rain.
+      Conventional coal-fired power stations with NOX reduction, dust separation and desulphurization equipment
+      are complex and expensive. One study estimated that this added cost would increase to 47% of the total
+      capital outlay. At a minimum, the vast majority of power stations in the world are equipped with
+      electrostatic precipitators or fabric filters for eﬀective removal of fine dust. Flue gas desulphurization (FGD)
+      plants deal with sulphur products in the flue gas, but they are also expensive to build, troublesome to operate and
+      maintain, and can entail problems with disposal of wastewater and sludge products.
+
+
+
+
+                                                  Fourth Class • Part A2
+Unit 13 • Chapter 58 • Fluidized Bed Combustion                                                                   305
+
+
+
+  O BJECTIVE 2
+    Explain the types and operation of fluidized bed combustion units.
+
+
+
+
+TYPES OF FLUIDIZED BED COMBUSTION UNITS
+There are two types of Fluidized Bed Combustion Units:
+     • Atmospheric fluidized bed combustion (AFBC)
+     • Pressurized fluidized bed combustion (PFBC)
+
+
+Atmospheric Fluidized Bed Combustion
+The AFBC technology has attained commercial application with large industrial units that produce up to
+500 000 kg/h of steam. It is expected that soon the increase in unit size will enable capacities of 1 000 000
+kg/h.
+Within AFBC types are two major subgroups known as bubbling bed and circulating bed. Each of these has
+various classes.
+With the AFBC, the combustion air pressure is typically 25 cm of H2O pressure at the FD fan, 16 cm at the
+base of the active bed and atmospheric pressure at the top of the combustion mass. In this design, the
+“bubbling” mass is maintained at an approximate depth of 1 metre. Particles carried over, especially when fuel
+is added above the bed, are captured with cyclone separators and reinjected into the bed to further improve
+combustion eﬃciency and sulphur reduction. In AFBC, the fuel content by mass of the turbulent inert mate-
+rial is usually less than two percent.
+Velocities through the bed of the fluidizing air are in the range of 2–3 m/s which makes for more even tem-
+perature distribution, thus enhancing high thermal eﬃciency. The watertube heating surfaces can be sub-
+merged directly into the swirling mass to optimize heat transfer.
+One boiler was originally a spreader stoker watertube type that was converted to an FBC design. The steam
+generating system remained as original, but with additional steam generating tubes immersed in the bed.
+These immersed tubes now produce about 60% of the total boiler output, with the remaining 40% being
+produced by the original convection superheater and economizer sections.
+The combustion can be controlled at a furnace temperature of 850°C instead of 1600°C, because the heat
+transfer coeﬃcient is so high. Since nitrogen oxides are produced at high furnace temperatures, this factor
+virtually eliminates them from the stack gases, thus reducing a major source of acid rain and haze.
+A further advantage is that the crushed or pulverized limestone is easily mixed with the crushed coal to
+act as a desulphuring agent. At 850°C, the limestone is converted to calcium oxide and combines with the
+sulphur dioxide that is released from coal to form calcium sulphate (gypsum). This gypsum becomes part of the
+residual ash and can be utilized as an aggregate for building materials, so that even the furnace waste can
+be put to good use.
+In theory, SO2 emissions could be nearly totally eliminated by this process, but in actual fact this outcome
+depends on the following:
+     • How much limestone is added
+     • The depth of the bed
+     • Time in the limestone flux
+
+For practical purposes, about 10% limestone reduces SO2 emissions by 80%. For a coal containing 5% sulphur,
+close to 1/2 tonne of limestone would be fed for each tonne of coal; this process is still more economical than
+building and operating a Flue Gas Desulphurization system.
+The results of one test indicate that by adding three times the theoretical quantity of lime required for the
+reactions, it is possible to reduce emissions of sulphur oxides by 80–90%.
+
+
+                                           Fourth Class • Part A2
+                                                              Unit 13 • Chapter 58 • Fluidized Bed Combustion
+306
+
+
+      Pressurized Fluidized Bed Combustion
+      The eﬃciency of a combined cycle plant based on PFBC is potentially about 5% higher than a conventional
+      pulverized coal plant.
+      One type of combined gas/steam cycle uses a PFBC boiler. About 1/3 of the electrical power is provided by
+      the gas turbine and 2/3 by the steam turbine(s).
+      Figure 2 shows a pressurized FBC of this type which has the advantages of FBC and combined steam-gas
+      turbine cycle operations. The coal and limestone (dolomite) are treated and fed to the furnace. The combus-
+      tion (pressurizing) air is delivered by the gas turbine compressor. The hot pressurized combustion gases, after
+      transferring most of their heat to the boiler, are then passed through cyclones and a granulator bed filter to
+      drive the gas turbine and its generator.
+      The steam produced in the boiler goes to the steam turbine and condenser in a conventional power plant
+      cycle.
+       Figure 2         Boiler Combined Cycle
+
+
+
+
+      The potential advantages of this type of combined cycle include:
+           • Larger total electrical power output compared to a gas turbine alone
+           • Increase in overall eﬃciency of power generation
+      Improved fluidization quality for a PFBC boiler occurs because the higher pressure brings about a reduction
+      in bubble size that is especially important for beds composed of fine particles. With this design, the hot
+      gases must be expanded through a turbine, so the boiler eﬃciency can’t be evaluated by itself. Performance
+      measurement includes the gas turbine operation.
+      Another approach for a PFBC design uses compressed air as the cooling medium for the combustion cham-
+      ber. The air is then mixed with the pressurized products of combustion (after they have been cleaned). The
+      mix then expands through the turbine; any leftover heat energy passes to a waste heat boiler.
+      In this cycle, about 60% of the power comes from the gas turbine and the remainder from the steam turbine.
+      Compared with AFBC systems, the PFBC furnace has the following drawbacks that must be weighed against
+      its advantages when choosing between the two for a specific application:
+           • Complexity
+           • Erosion and/or corrosion/fouling of gas turbine blades
+           • Low furnace temperatures limit the steam temperature over the range of heat supply
+           • Feeding of fuel and bed materials into the pressurized system
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 58 • Fluidized Bed Combustion                                                                307
+
+
+
+  O BJECTIVE 3
+    Discuss the advantages and disadvantages of fluidized bed combustion.
+
+
+
+
+ADVANTAGES OF FLUIDIZED BED COMBUSTION
+The advantages of fluidized bed combustion include:
+    • Flexibility of fuel choices
+    • Less maintenance
+    • Smaller plant size
+    • Less fuel preparation
+    • Simplified fuel feed
+    • Pressurized combustion chamber
+
+Flexibility of Fuel Choices
+A wide variety of fuels can be burned using just about anything that has suﬃcient heating value to sustain
+steady combustion. FBC units are extremely tolerant of variations in fuel characteristics, so the following
+fuels can be used:
+    • Low grade fuels with high moisture
+    • High ash content of up to 70% (which will not burn successfully in a conventional furnace)
+    • Wood
+    • Heavy oil tar sands
+    • Coal mine tailings
+    • Waste gas refuse
+    • Shredded scrap tires
+
+Less Maintenance
+Slag is eliminated due to the lower operating temperature in the furnace, which eliminates the formation
+of large “clinkers”. Also the dry combustion residue is easier to dispose of than the wet sludge produced by
+normal furnaces as well, soot-blowers are not required, thus eliminating the soot blowing equipment along
+with its associated maintenance and power requirements.
+
+Smaller Plant Size
+The plant is smaller due to the high heat transfer rate in the furnace and the absence of wet exhaust gas
+scrubbing equipment. This means the steam generator can be reduced by up to 25% in overall size, a signifi-
+cant savings in material and construction costs.
+
+Less Fuel Preparation
+The system, as compared to pulverized coal firing, is simplified because there is no need for coal pulver-
+izers.
+
+
+
+
+                                         Fourth Class • Part A2
+                                                              Unit 13 • Chapter 58 • Fluidized Bed Combustion
+308
+
+
+      Simplified Fuel Feed
+      Coal may be added by a spreader stoker which throws the fuel over the bed in a predetermined pattern, us-
+      ing either overbed nozzles or feed through tubes located in the furnace bottom.
+
+      Pressurized Combustion Chamber
+      A pressurized combustion chamber makes cost savings possible because of more compact equipment and
+      the opportunity to use a variety of more eﬃcient energy cycles.
+
+
+      DISADVANTAGES OF FLUIDIZED BED COMBUSTION
+      Disadvantages of fluidized bed combustion include:
+           • High power requirements for combustion air
+           • Carryover
+           • Poor Combustion Control at Low Operating Rates
+
+      High Power Requirements for Combustion Air
+      For a given boiler output, an FD fan on an FBC unit may require as much as three times the power of a stoker
+      fired system.
+
+      Carryover
+      Gradual loss of the fluidized bed, including the fuel (carbon) particles, results in lower eﬃciency and higher
+      cost dust collectors.
+
+      Poor Combustion Control at Low Operating Rates
+      This cannot be avoided without adding expensive control equipment.
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 13 • Chapter 58 • Fluidized Bed Combustion                                                                    309
+
+
+
+  O BJECTIVE 4
+    Discuss two start-up strategies and explain bed expansion.
+
+
+
+
+OPERATION
+Before coal can be burned in an FBC, it is necessary to heat the inert bed material to about 600°C (the ignition
+point of coal) using an auxiliary heating system. Two common methods of heating include:
+    1. Combustion of auxiliary fuel as a flame above the bed fluidized with air.
+    2. Passing hot gas through the bed.
+A typical time to heat the bed to fuel-ignition temperature is one hour.
+One AFBC plant operating at a steam pressure of 17 000 kPa and 540°C has a windbox divided into nine
+independently controlled compartments to allow separate fluidization of the bed for startup and for load
+reduction with either underbed or overbed firing.
+
+
+BED EXPANSION
+Due to the specialized fuel handling system, furnace heat transfer rates, ash removal and flue gas treating
+equipment of an FBC unit compared to a conventional steam generator, its control systems are quite diﬀer-
+ent. For example, the operator must be aware of bed expansion. This is one of the variables that can be suc-
+cessfully manipulated. The expanded bed height is normally at such a level that any boiler furnace tubes are
+covered to get maximum heat exchange. During operation, the working bed height can be adjusted through
+changes in limestone feed rate and bed drain rate.
+
+
+CONCLUSION
+Simple FBC has been available for decades, but the rising price of premium fuel has generated increased
+interest in low grade fuels such as high ash/sulphur coal, sawdust, garbage and other industrial wastes. The
+ability of FBC to handle this wide variety of fuels will ensure its increased use in the future. Full sized com-
+mercial and electric utility plants are now being built based on pilot plant research.
+Although it is a relatively new technology in the generation of large quantities of energy, FBC with its many
+variations seems firmly entrenched. It is probably the most important advance in furnace design since the
+development of combined cycle gas turbine-boiler systems.
+
+
+
+
+                                           Fourth Class • Part A2
+

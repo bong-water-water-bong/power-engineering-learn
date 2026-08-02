@@ -1,0 +1,597 @@
+                                                                           4th Class • Part B2
+
+                                                         CHAPTER 125
+
+
+                  Psychrometric Properties of Air
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the psychrometric properties of air.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Explain the composition of air and define the terms humidity, relative humidity and
+       dewpoint.
+
+    2. Define the terms: dry bulb temperature, wet bulb temperature, wet bulb depression and
+       psychrometer, and state the relationship between these terms and relative humidity.
+
+    3. Define the specific volume and enthalpy of air.
+
+    4. Identify and interpret the psychrometric properties of air on a psychrometric chart.
+
+
+
+
+                                                                                                 341
+                                                        Unit 27 • Chapter 125 • Psychrometric Properties of Air
+342
+
+
+      INTRODUCTION
+      Psychrometry is the study of the behaviour of mixtures of air and water vapour. A basic knowledge of
+      psychrometry is necessary for the building operator to be able to understand the purpose of certain
+      processes in air conditioning and how these processes produce conditions in a building which give the occupants
+      maximum comfort.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 125 • Psychrometric Properties of Air                                                               343
+
+
+
+     O BJECTIVE 1
+     Explain the composition of air and define the terms humidity, relative humidity
+     and dewpoint.
+
+
+
+THE COMPOSITION OF AIR
+Pure dry air is an invisible, odourless, and tasteless mixture of gases that surrounds the earth. It consists
+mainly of oxygen and nitrogen together with traces of carbon dioxide, hydrogen, argon, helium, and some
+other gases. However, these trace gases may be ignored and the composition of dry air is generally taken to
+be 23.2% oxygen and 76.8% nitrogen by mass and 21% oxygen and 79% nitrogen by volume.
+Completely pure and dry air does not exist in nature. Dust, smoke, bacteria, pollen and fumes are some of
+the contaminants most commonly found in the air. Atmospheric air also contains moisture in widely varying
+amounts. Desert air contains little moisture and is thus very dry. On the other hand, the air in some coastal
+areas and in tropical forests is so moist that one can feel the wetness in the atmosphere.
+All these factors are of prime concern in air conditioning. Although the control of the air temperature is a
+major purpose of comfort air conditioning, removal of contaminants and control of moisture are certainly of
+nearly equal importance.
+
+Humidity
+Humidity is the term used to describe the presence of moisture in the air. It should be recognized that
+moisture in the air is not in the form of droplets, but it is water that has been evaporated into vapour, which
+is thoroughly mixed with the air and occupies the same space. Water vapour in the air is thus actually low-
+pressure, low-temperature steam.
+The question can be asked: “How can there be steam at atmospheric pressure while the temperature is well
+below the boiling point of water?” The answer is that while the mixture of air and water vapour is at atmo-
+spheric pressure, the water vapour itself is not. It is actually at an extremely low pressure. It is known that the
+temperature at which water vapourizes gets lower when the pressure is reduced, and water will vapourize
+into steam even at temperatures down to 0°C, provided the pressure is low enough.
+The presence of water vapour in the atmosphere can be explained with Dalton’s Law of Partial Pressures.
+
+Dalton’s Law of Partial Pressures
+Air, being a mechanical mixture of several gases and water vapour, obeys Dalton’s law of partial pressures
+which states:
+         In a space filled with a mixture of two or more gases or vapours, each constituent exerts
+         a partial pressure, which is equal to the pressure that the constituent would exert if it
+         occupied the space alone.
+
+Example 1:
+Assume there is 1 kg of air at 21°C (70°F) and at atmospheric pressure (101.325 kPa or 14.70 psi), and the air
+is saturated with moisture. According to Table 1, the water vapour at that temperature would exert a pres-
+sure of 2.4878 kPa (0.36 psi). Since the total pressure of the air-water vapour mixture is 101.325 kPa (14.7
+psi), what is the partial pressure exerted by the air?
+
+Solution:
+         101.325 kPa - 2.488 kPa = 98.83 7kPa (Ans.)
+or       14.70 - 0.36 = 14.34 psi (Ans.)
+Note:    The values used in the following examples are taken from Table 1.
+
+Absolute or Specific Humidity
+Absolute humidity is the actual mass of moisture present in a specific amount of air. In the SI system, abso-
+lute humidity is expressed in kilograms per kilogram of dry air.
+
+
+
+                                            Fourth Class • Part B2
+                                                        Unit 27 • Chapter 125 • Psychrometric Properties of Air
+344
+
+
+      Relative Humidity
+      Relative humidity is the ratio of the mass of moisture contained in a given amount of air to the maximum
+      amount of moisture this air can contain at that temperature. It is usually expressed as a percentage.
+      For example, assume that there is 1 kg of moist air at 21°C (70°F) and that it contains 0.00519 kg of moisture.
+      Table 1 shows that this air is capable of containing a maximum of 0.015721 kg of moisture. Thus the air only
+      contains 1/3 or 33% of the maximum amount of water vapour it can hold. It is then stated that the relative
+      humidity is 33%.
+      Because the amount of water vapour that air can hold depends on the temperature of the air, changes in
+      temperature will result in changes in relative humidity, provided the absolute humidity remains constant (no
+      moisture is added to or taken away from the air). The relative humidity will decrease when the temperature
+      of the air-water vapour mixture is increased and, conversely, the relative humidity will increase when the
+      temperature is decreased.
+      For example, a sample of air at 21°C (70°F) that has a relative humidity of 50% will contain 50% of the maxi-
+      mum amount it can hold at that temperature, thus there is 50% of 0.015721 kg/kg, or 0.00786 kg of water
+      vapour per kg of dry air.
+      When this sample is cooled down to 12°C (54°F), the relative humidity will rise. Since, at this temperature,
+      the air is able to hold a maximum of 0.008766 kg of moisture per kg of dry air, the relative humidity will now
+      be:
+                 0.00786 x 100 = 89.7%
+                ________
+                0.008766
+
+      If this sample of air is heated to 32°C (90°F), at which temperature the air is capable of holding 0.030793 kg
+      of moisture per kg of dry air, the relative humidity will decrease to:
+                 0.00786 x 100 = 25.5%
+                ________
+                0.030793
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 125 • Psychrometric Properties of Air                                                                                     345
+
+
+Table 1          Thermodynamic Properties of Moist Air
+                                   Specific Volume       Specific Humidity                           Heat Quantities
+                      Pa            Va          Vs
+      Air         Pressure of                Dry air +    Mass of Water Vapour      Sensible Heat      *Enthalpy of       Total Heat of
+ Temperature       Saturated                 Vapour to   for Saturation of 1kg of   Content of Dry    Water Vapour to      (Enthalpy)
+     °C DB          Vapour        Dry Air,   Saturate,         Dry Air, Ws          Air Above 0°C     Saturate Dry Air    Saturated Air
+ (or dewpoint)       kPa           m3/kg       m3/kg          kg/kg Dry Air              kJ/kg        kJ/kg of Dry Air   kJ/kg of Dry Air
+        0              0.6112       0.7734      0.7781          0.003789                    0.000               9.473             9.473
+        1             0.6571        0.7762      0.7813          0.004076                    1.006             10.197             11.203
+        2             0.7060        0.7791      0.7845          0.004381                    2.012             10.970             12.982
+        3             0.7581        0.7819      0.7878          0.004707                    3.018              11.793            14.811
+        4             0.8135        0.7848      0.7911          0.005054                    4.024             12.672             16.696
+        5             0.8725        0.7876      0.7944          0.005424                    5.029             13.610             18.639
+        6             0.9353        0.7904      0.7978          0.005818                    6.036             14.608             20.644
+        7             1.0020        0.7933      0.8012          0.006237                    7.041             15.671             22.713
+        8             1.0729        0.7961      0.8046          0.006683                    8.047             16.805             24.852
+        9             1.1481        0.7990      0.8081          0.007157                    9.053             18.010             27.064
+      10              1.2280        0.8018      0.8116          0.007661                  10.059              19.293             29.352
+       11             1.3128        0.8046      0.8152          0.008197                   11.065             20.658             31.724
+      12              1.4026        0.8075      0.8188          0.008766                  12.071              22.108             34.179
+      13              1.4979        0.8103      0.8225          0.009370                  13.077              23.649             36.726
+      14              1.5987        0.8132      0.8262          0.010012                  14.084              25.286             39.370
+      15              1.7055        0.8160      0.8300          0.010692                  15.090              27.023             42.113
+      16              1.8185        0.8188      0.8338          0.011413                  16.096              28.867             44.963
+      17              1.9380        0.8217      0.8377          0.012178                  17.102              30.824             47.926
+      18              2.0643        0.8245      0.8417          0.012989                  18.108              32.900             51.008
+      19              2.1979        0.8274      0.8457          0.013848                   19.114             35.101             54.216
+      20              2.3389        0.8302      0.8498          0.014758                  20.121              37.434             57.555
+      21              2.4878        0.8330      0.8540          0.015721                  21.127              39.908             61.035
+      22              2.6448        0.8359      0.8583          0.016741                  22.133              42.527             64.660
+      23              2.8105        0.8387      0.8627          0.017821                  23.140              45.301             68.440
+      24              2.9852        0.8416      0.8671          0.018963                  24.146              48.239             72.385
+      25              3.1693        0.8444      0.8717          0.020170                  25.153              51.347             76.500
+      26              3.3633        0.8472      0.8764          0.021448                  26.159              54.638             80.798
+      27              3.5674        0.8501      0.8811          0.022798                  27.165              58.120             85.285
+      28              3.7823        0.8529      0.8860          0.024226                  28.172              61.804             89.976
+      29              4.0084        0.8558      0.8910          0.025735                  29.179              65.699             94.878
+      30              4.2462        0.8586      0.8962          0.027329                  30.185              69.820           100.006
+      31              4.4961        0.8614      0.9015          0.029014                  31.192              74.177           105.369
+      32              4.7586        0.8643      0.9069          0.030793                  32.198              78.780           110.979
+      33              5.0345        0.8671      0.9125          0.032674                  33.205              83.652           116.857
+      34              5.3242        0.8700      0.9183          0.034660                  34.212              88.799           123.011
+      35              5.6280        0.8728      0.9242          0.036756                  35.219              94.236           129.455
+      36              5.9468        0.8756      0.9303          0.038971                  36.226              99.983           136.209
+      37              6.2812        0.8785      0.9366          0.041309                  37.233             106.058           143.290
+      38              6.6315        0.8813      0.9431          0.043778                  38.239             112.474           150.713
+      39              6.9988        0.8842      0.9498          0.046386                  39.246             119.258           158.504
+*Latent heat of water vapour at saturation plus sensible heat of water vapour at the temperature measured from 0°C.
+                                Reprinted by Permission from ASHRAW Handbook - 1985 Handbook
+
+
+
+                                                 Fourth Class • Part B2
+                                                         Unit 27 • Chapter 125 • Psychrometric Properties of Air
+346
+
+
+      Dewpoint
+      If moist air is cooled down to the point where the amount of water vapour contained equals the maximum
+      amount the air will hold at the lower temperature, the mixture has reached its dewpoint. At this point the
+      relative humidity has become 100% and the mixture is said to be saturated. Any further reduction in tem-
+      perature will cause some of the water vapour to condense since the moisture holding capacity of the air
+      decreases as the temperature is reduced.
+              The dewpoint can thus be defined as the temperature at which air subjected to cooling
+              becomes saturated and below which the water vapour will begin to condense out of the
+              moist air.
+      The dewpoint of any mixture of air and water vapour depends entirely on the relative humidity of the air.
+      When the relative humidity is high, the dewpoint will only be a few degrees below the temperature of the
+      mixture; a mixture with a low relative humidity will have a dewpoint well below the temperature of the
+      mixture.
+      For example, referring to Table 1, air at 32°C (90°F) with a relative humidity of 66% holds 0.66 × 0.030793
+      kg/kg = 0.0203 kg of moisture per kg of dry air. As can be seen by extrapolating Table 1, this is the maximum
+      amount of moisture air can hold at 25.1°C (77°F). The dewpoint of this mixture will then be 25.1°C, and low-
+      ering the temperature below this point will result in condensation of part of the moisture.
+      Take another sample of air at the same temperature (32°C) but this time with a relative humidity of 33%. The
+      air will hold 0.33 × 0.030793 = 0.01016 kg of moisture per kg of dry air. Now the temperature of the sample
+      must be dropped to 14.2°C (58°F) before it reaches its dewpoint.
+      A practical application of this principle is found in air conditioning. Suppose outside air drawn into the system
+      at approximately 28°C (82°F) has a relative humidity of 75%. The moisture content of the air is then:
+              0.75 × 0.0242 kg/kg = 0.0182 kg per kg of dry air
+      Assume that this air has to be delivered to various areas of a building at 21°C (70°F) and a relative humidity
+      of 48%. How is this achieved? The solution is quite simple. At 21°C and 48% relative humidity, air contains
+      0.48 × 0.0157 kg/kg = 0.0075 kg of moisture per kg of air. A look at Table 1 shows that at approximately 10°C
+      (50°F), air can hold a maximum of 0.0075 kg of moisture. By cooling the 28°C outside air down to 10°C, a
+      large part of the water vapour will condense out of the air until only 0.0075 kg per kg of air is left (100%
+      relative humidity at 10°C). If the condensate is drained oﬀ so that it cannot get back into the air, and the air
+      is reheated to 21°C, the final condition is 21°C air containing only 0.0075 kg of moisture per kg of air, which
+      corresponds to the 48% relative humidity wanted. This example is typical of the way that air temperatures
+      can be juggled in air conditioning systems in order to lower the relative humidity of the supply air when the
+      outside air is too humid.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 125 • Psychrometric Properties of Air                                                           347
+
+
+
+  O BJECTIVE 2
+    Define the terms: dry bulb temperature, wet bulb temperature, wet bulb depression and
+    psychrometer, and state the relationship between these terms and relative humidity.
+
+
+
+Dry-Bulb Temperature
+When a liquid-in-glass thermometer is used to measure the temperature of the air, the temperature sensi-
+tive element of the thermometer, the bulb, is dry. The temperature of the air measured with an ordinary
+thermometer is called the dry-bulb temperature.
+
+Wet-Bulb Temperature
+Wet-bulb temperature is the temperature indicated by a thermometer having its bulb covered by a water-
+wetted wick, which is exposed to a stream of rapidly moving air. The wet-bulb thermometer therefore, in
+eﬀect, measures the dry-bulb temperature and subtracts from that the cooling eﬀect of evaporation.
+
+Wet-Bulb Depression
+The rate of evaporation of the moisture in the wick depends on the humidity in the air. If the air is dry, and
+thus has a low relative humidity, evaporation will be fast and the wet-bulb thermometer will show a tem-
+perature considerably lower than the dry-bulb temperature. If the air is quite moist, and thus has a high
+relative humidity, evaporation will be slow and the wet-bulb temperature will only be slightly lower than the
+dry-bulb temperature.
+The diﬀerence between the dry-bulb temperature and the wet-bulb temperature is called the wet-bulb
+depression.
+
+Psychrometers
+Psychrometers are instruments used to determine the relative humidity of the air by simultaneous measure-
+ment of the dry-bulb and the wet-bulb temperatures of the air.
+A common instrument used for this purpose is the sling psychrometer shown in Figure 1. It consists of a
+dry-bulb and a wet-bulb thermometer mounted on a wooden or metal back, which pivots on a handle. To
+measure dry- and wet-bulb temperatures, the wick on the wet-bulb thermometer is wetted and the instru-
+ment is rapidly whirled through the air.
+After about 30 seconds, the whirling is stopped and the two thermometers are read. It should then be
+whirled again for another 30 seconds, and again the thermometers should be read. Whirling should be con-
+tinued until two consecutive sets of readings are the same. If the wick becomes partly dry during whirling, it
+may be necessary to dip it into water again and start the procedure over.
+Preferably, distilled water should be used to wet the wick. When tap water is used, it will be necessary to re-
+new the wick frequently since the minerals left by the evaporating water will harden the wick. Coated wicks
+give a higher than actual wet-bulb temperature.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                         Unit 27 • Chapter 125 • Psychrometric Properties of Air
+348
+
+
+      Figure 1          Sling Psychrometer
+
+
+
+
+      Figure 2          Aspirating Psychrometer
+
+
+
+
+      Another type of psychrometer is an aspirating psychrometer (Figure 2) which does not require whirling of
+      the thermometers in order to get the required air flow over the sensitive bulbs. Instead, a built-in battery-
+      operated fan draws the air over the bulbs. The thermometers are illuminated for easier reading.
+      After determining the dry and wet bulb temperatures with a psychrometer, the corresponding relative hu-
+      midity of the air can be found in a table similar to Table 2 or on a psychrometric chart, discussed later in this
+      chapter.
+      For example, if the dry-bulb thermometer indicates 21°C (70°F) and the wet-bulb thermometer 14°C (57°F),
+      the wet-bulb depression will be 7°C (13°F). To find the relative humidity in the table, follow the horizontal 21°C
+      dry-bulb temperature line until it intersects with the vertical 7°C wet-bulb depression line.
+      The value given at this point is the corresponding relative humidity: in this example 46%.
+      The newest version of psychrometer used is an electronic type that automatically gives a reading of the
+      relative humidity, eliminating the need to go to a chart. These units are very compact and much easier to use
+      than the older types.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 27 • Chapter 125 • Psychrometric Properties of Air                                                         349
+
+
+
+  O BJECTIVE 3
+    Define the specific volume and enthalpy of air.
+
+
+
+Specific Volume of Air
+The specific volume of air is the volume of 1kg of air at atmospheric pressure expressed in m3. This volume
+changes with changes in temperature as can be seen in the third and fourth columns of Table 1. An increase in
+temperature will increase the volume per kg of air due to expansion, provided the pressure remains constant.
+Table 2      Relative Humidity in Percent
+  Dry Bulb                          Wet Bulb Depression in °C (Dry Bulb minus Web Bulb)
+     °C        1       2       3        4       5       6       7       8       9         10   11   12
+     0         83      65      48       32      16       1
+     1         84      69      54       38      23       8
+     2         84      70      56       42      28      14
+     3         85      71      57       43      29      15
+     4         86      72      58       44      32      20
+     5         87      73      59       46      34      23
+     6         87      74      61       49      36      23
+     7         88      75      62       50      39      27      17
+     8         88      76      63       50      39      27      17
+     9         89      77      65       53      43      32      22      12
+     10        89      77      66       55      45      35      25      15
+     11        89      78      67       57      47      37      27      18      9
+     12        89      79      69       59      49      39      30      21      12        3
+     13        90      80      70       60      50      41      32      23      15        7
+     14        90      80      71       61      52      43      34      25      17        10
+     15        90      81      72       63      54      45      37      29      21        13   6
+     16        91      82      73       64      55      47      39      31      23        16   9
+     17        91      82      73       64      56      48      40      33      25        18   12   5
+     18        91      82      74       66      58      50      42      34      27        20   14   8
+     19        91      82      74       66      58      51      44      37      29        23   17   10
+     20        92      83      75       67      59      52      45      38      32        25   18   13
+     21        92      84      76       68      60      53      46      40      34        27   21   15
+     22        92      84      76       68      61      54      48      41      35        29   23   17
+     23        92      84      77       70      63      56      49      43      37        31   25   19
+     24        92      84      77       71      64      57      50      44      38        32   27   21
+     25        92      85      77       71      64      57      51      45      39        34   28   23
+     26        92      85      78       71      65      58      52      46      40        35   30   25
+     27        92      86      79       72      65      59      53      47      41        36   32   27
+     28        93      86      79       72      66      60      54      48      43        38   33   27
+     29        93      86      79       73      67      61      55      49      44        38   33   29
+     30        93      86      80       73      67      62      56      50      45        40   35   31
+     31        93      86      80       74      68      62      57      52      46        41   36   32
+     32        93      87      81       75      69      63      57      52      47        42   37   33
+     33        93      87      81       75      69      63      58      52      48        43   38   34
+     34        93      87      81       75      69      63      58      53      48        44   40   36
+     35        94      88      82       76      70      64      59      55      50        45   41   37
+
+
+
+
+                                             Fourth Class • Part B2
+                                                         Unit 27 • Chapter 125 • Psychrometric Properties of Air
+350
+
+      Humidity in the air will also increase the volume. Column 4 in Table 1 shows that the volume of saturated air
+      at a specific temperature is distinctly higher than the volume of dry air at the same temperature as indicated
+      in Column 3.
+      The volume of air is also aﬀected by pressure. The volume per kg of air decreases when the pressure is
+      increased and increases when the pressure is reduced.
+      Since air handling equipment, such as fans, are rated in terms of air volume handled, it is necessary to set
+      a standard value for the temperature and pressure of the air; otherwise equipment with equal air handling
+      capacity could be rated higher or lower when diﬀerent values are used. The standard used is the volume
+      occupied by 1 kg of dry air at 21°C (70°F) and at atmospheric pressure at sea level (101.325 kPa or 14.7 psi).
+      This is called standard air. The table shows that the volume of standard air is 0.833 m3 per kg of dry air.
+      Fan ratings are expressed in litres per second (L/s) or in cubic metres per hour (m3/h) as sometimes published
+      by some fan manufacturers. (Note: L/s × 3.6 = m3/h).
+      In the Imperial system, fan ratings are expressed in cubic feet per minute (CFM) (Note: CFM × 0.472 = L/s).
+
+      Enthalpy of Air
+      An important property of air used in air conditioning calculations is the heat content of air, usually called the
+      enthalpy of the air. Since air consists of a mixture of dry air and water vapour, which are components with
+      diﬀerent thermodynamic properties, the amount of heat in a certain volume of dry air at a specific tempera-
+      ture and the heat in an equal volume of moist air at the same temperature will vary considerably.
+      The heat content of dry air is calculated with 0°C (32°F) as the base. To raise the temperature of this air only
+      sensible heat is required. Since the specific heat of air is approximately 1.006 kJ/kg°C, the heat content of air
+      at 21°C will be 21°C × 1.006 kJ/kg°C = 21.126 kJ/kg (21.127 kJ/kg in Table 1).
+      Humid air contains moisture, which is actually low pressure steam or water vapour. This vapour contains the
+      sensible heat of the liquid plus the latent heat of evaporation, plus the sensible heat (superheat) to raise the
+      temperature of the vapour from its boiling point to the temperature of the air-water vapour mixture.
+      For example, referring to Table 1, the heat content of 1 kg of saturated air at 21°C not only consists of the
+      heat of the dry air, 21.127 kJ/kg, but it also contains the total heat of the water vapour in the mixture. Since
+      1 kg of saturated air at 21°C contains 0.0157 kg of moisture and the total heat of vapour at this temperature is
+      2540 kJ/kg (from steam tables), the heat content of the vapour in the mixture is 0.0157 kg × 2540 kJ/kg =
+      39.878 kJ and the total heat of 1 kg of saturated air at 21°C is the sum of the heat in the dry air plus the heat
+      in the vapour. Thus, 21.127 kJ + 39.878 kJ = 61.006 kJ (61.035 kJ in Table 1). This is more than double the
+      amount of heat in 1 kg of dry air.
+      With the aid of Table 1 the heat content of air at any temperature and with any percent of relative humidity
+      can be calculated.
+
+      Example 2:
+      Find the heat content of moist air with a dry-bulb temperature of 23°C (73.4°F) and a relative humidity of
+      40%.
+
+      Solution:
+      From Table 1, the heat content of the dry air at that temperature is
+              23.140 kJ/kg
+      Also from Table 1, the heat content of the vapour at 100% relative humidity, thus saturated is
+              45.301 kJ/kg.
+      Since the relative humidity is only 40%, the heat content of the vapour in the air is
+              0.40 × 45.301 kJ/kg = 18.12 kJ/kg.
+      Then the total heat of the moist air is
+              23.14 kJ/kg + 18.12 kJ/kg = 41.26 kJ per kg of air (Ans.)
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 125 • Psychrometric Properties of Air                                                               351
+
+
+The table can also be used to calculate the heat that has to be supplied when the air temperature and/or
+relative humidity has to be raised or the heat that has to be removed to lower the temperature and/or rela-
+tive humidity.
+This chapter is meant for operators of air conditioning systems and not for designers, and no attempt will
+be made to teach the student how to calculate the enthalpy changes that take place when temperature and
+relative humidity are changed as the air passes through an air conditioning system. However, the above
+theory is meant to make the student aware of the fact that in an air conditioning system, the heat supplied by
+the boiler during winter operation is not only used to raise the temperature of the air but that a considerable
+amount of this heat is often used to raise the relative humidity of the air to a comfortable level. Also, the total
+heat absorbed by the refrigerating system during summer operation is not only withdrawn from the air by
+lowering its temperature, but that a large part of this heat may have been absorbed from the water vapour,
+causing this vapour to condense in order to remove excess humidity.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                          Unit 27 • Chapter 125 • Psychrometric Properties of Air
+352
+
+
+
+        O BJECTIVE 4
+          Identify and interpret the psychrometric properties of air on a psychrometric chart.
+
+
+
+
+      THE PSYCHROMETRIC CHART
+      On the preceding pages, the various properties of mixtures of dry air and water vapour and some of the
+      methods of calculating the relative humidity, dewpoint and enthalpy of these mixtures have been covered.
+      These calculations are often tedious and time consuming, even with the use of tables. However, with the use
+      of the psychrometric chart, most calculations can be eliminated and determination of unknown values of
+      air-vapour mixtures in relation to known values is made easier and faster.
+      The psychrometric chart is a graphical illustration of the various properties of air-vapour mixtures and their
+      relationships. The chart is invaluable to the design engineer because it will enable air conditioning prob-
+      lems to be solved in a relatively easy way. It is also of value to the building operator in that it will permit the
+      performance of air conditioning systems to be checked under operating conditions.
+      Various psychrometric charts are available. These charts diﬀer slightly in the way the information is pre-
+      sented but basically they are the same. A psychrometric chart is included in the Academic Supplement for
+      the use of the student. At first glance, the complete psychrometric chart seems to be an imposing network
+      of criss-crossing lines, however it provides all the information about the properties of air that are needed to
+      analyze or design an air conditioning system.
+      As far as the building operator is concerned, a thorough knowledge of the plotting process of the chart is not
+      a necessity. Therefore, the interpretation of this chart will be restricted to some of the simpler applications
+      of use to an operator.
+
+      How to Read the Psychrometric Chart
+      In order to be able to use a psychrometric chart properly, a person should first become familiar with the
+      meaning of the various lines and scales on the chart. The following skeleton charts show the lines and scales
+      representing seven properties of air-water vapour mixtures. After studying these charts, the student should
+      have little diﬃculty finding the identical lines and scales on the actual psychrometric chart.
+
+      Dry-Bulb Temperature
+      The dry-bulb temperature is the air temperature as read on an ordinary thermometer. Dry-bulb tempera-
+      tures are plotted as vertical lines extending from the dry-bulb temperature scale along the horizontal axis on
+      the bottom of the chart.
+       Figure 3          Dry-Bulb Temperature Lines
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 27 • Chapter 125 • Psychrometric Properties of Air                                                         353
+
+
+Wet-Bulb Temperature
+This is the air temperature as read on a wet-bulb thermometer placed in a current of air or whirled through
+the air. Wet-bulb temperatures are plotted as lines that originate on the wet-bulb temperature scale, along
+the saturation line, and slope downward to the right.
+Figure 4          Wet-Bulb Temperature Lines
+
+
+
+
+Dewpoint Temperature
+The dewpoint is the temperature of air at saturation or the temperature to which the air must be cooled
+before condensation will begin. The dewpoint is plotted along horizontal lines. The dewpoint temperature
+scale is the same as the wet-bulb temperature scale along the saturation line. On many charts, however, the
+scale is placed along the vertical axis of the chart.
+
+Figure 5          Dewpoint Temperature Lines
+
+
+
+
+Relative Humidity
+Relative humidity is the ratio of the actual amount of water vapour present in the air to the amount of water
+vapour the air can hold when saturated. Relative humidity is plotted on lines curved upwards from the lower
+left to the right side of the chart.
+
+Figure 6          Relative Humidity Lines
+
+
+
+
+                                          Fourth Class • Part B2
+                                                        Unit 27 • Chapter 125 • Psychrometric Properties of Air
+354
+
+
+      Specific Humidity
+      Specific humidity is the actual moisture content of air. It is plotted along horizontal lines. The moisture con-
+      tent scale is along the vertical axis of the chart.
+      Figure 7          Specific Humidity Lines
+
+
+
+
+      Specific Volume
+      Specific volume is the volume of the air-water vapour mixture per unit mass of dry air. The specific volume
+      lines originate on the volume scale along the horizontal axis and they slope steeply upwards to the left of
+      the chart.
+      Figure 8          Specific Volume Lines
+
+
+
+
+      Enthalpy or Total Heat Content
+      The total heat content is the sum of sensible and latent heats of the air and of the moisture contained in it
+      at any given condition. Enthalpy values are found by drawing a line through the required point on the chart
+      parallel to the lines of the enthalpy scale.
+
+      Figure 9          Enthalpy Lines
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 27 • Chapter 125 • Psychrometric Properties of Air                                                             355
+
+
+These seven properties of an air-water vapour mixture can now be combined on a single skeleton chart as is
+illustrated in Figure 10. This chart now shows the relationship of the various properties of a specific air-water
+vapour mixture as indicated by the reference point P.
+Figure 10         Skeleton Psychrometric Chart
+
+
+
+
+Units of Measurement
+The values of the various properties of air-water vapour mixtures graphically presented on the psychrometric
+chart are expressed either in Metric (SI) units or Imperial units; Table 3 shows the units used in each of these
+systems.
+
+Table 3               Units of Measurement on Psychrometric Chart
+Property                        Imperial System                        Metric (SI) System
+
+Dry-bulb Temperature            °F                                     °C
+Wet-bulb Temperature            °F                                     °C
+Dewpoint Temperature            °F                                     °C
+Relative Humidity               %                                      %
+Specific Humidity               Grains/lb of dry air                   g/kg or kg/kg of dry air
+Enthalpy                        Btu/lb of dry air                      kJ/kg of dry air
+Specific Volume                 Cu ft/lb of dry air                    m3/kg of dry air
+
+Thus if the dry-bulb and wet-bulb temperatures of the air are measured in a room, they can be plotted as
+a point on the psychrometric chart. All the other characteristics of the air can be read on the appropriate
+scale.
+
+
+
+
+                                           Fourth Class • Part B2
+

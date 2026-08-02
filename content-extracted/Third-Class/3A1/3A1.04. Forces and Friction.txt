@@ -1,0 +1,1586 @@
+Part A1                                 CHAPTER 4
+
+                 Forces and Friction
+
+
+
+    Here is what you will be able to do when you complete each objective:
+
+       1. Define, coplanar and concurrent vectors, and draw space diagrams for forces
+          and displacements.
+
+       2. Draw a vector diagram and use it to graphically determine the resultant and
+          equilibrant of a force system.
+
+       3. Use trigonometry to resolve forces into components and to calculate the
+          resultant and equilibrant of a force system
+
+       4. Given a coplanar, concurrent force system, calculate any unknown forces.
+
+       5. Define static friction, sliding friction, and coefficient of friction; use the friction
+          formula to calculate coefficient of friction
+
+       6. Explain friction angle and perform friction calculations for forces applied
+          parallel to the horizontal plane.
+
+       7. Calculate the coefficient of friction, object mass, and applied forces for objects
+          moved on a horizontal surface by forces that are NOT parallel to the plane.
+
+
+
+
+                                                                                 129
+                                                             Chapter 4 • Forces and Friction      131
+
+
+
+
+OBJECTIVE
+O JECTIVE 3 1
+Define concurrent, coplanar vectors and draw space diagrams for
+forces and displacements.
+
+
+
+
+SCALAR VERSUS VECTOR QUANTITIES
+
+A scalar quantity has magnitude (that is, size) only and can be adequately
+described using only a number, plus units. Examples are length (for example, 25
+m), volume (for example, 100 m3), and time (for example, 4 hr 10 min).
+
+A vector quantity has both magnitude and direction. An accurate description
+must include a number, plus units, plus direction. The most common vector
+quantities are velocity (for example, 100 m/s north), displacement (for example,
+5 miles northeast), and force (for example, 60 N at 30° east of north)
+
+Vector Representation
+
+A single vector can be represented by an arrow, in which the length of the line is
+drawn to a scale of the magnitude, and the direction that the arrow points
+represents the direction of action. For example, since force is a vector quantity, a
+force with a magnitude of 3 Newtons, acting at a direction 45° north of east
+(from the horizontal) can be represented as shown in Fig. 1.
+
+                                                                                       FIGURE 1
+                                                                                       Force Vector
+
+
+
+
+Using velocity as an example, if an aircraft flies directly west at a speed of 400
+km/h, this velocity can be represented by a vector as shown, on the left, in Fig.
+2.
+                                                                                       FIGURE 2
+                                                                                       Velocity Vector
+      132    A1 •Third Class • SI Units
+
+
+
+                       Yet another example is shown in Fig. 3. If a man walks east from point A to
+                       point B, a distance of 200 m, his displacement can be represented by the vector
+                       shown on the left.
+
+
+FIGURE 3
+Displacement Vector
+
+
+                       Space Diagram for a System of Vectors
+
+                       A space diagram is a single diagram, which shows a number of different
+                       vectors, all originating from a single point. This is referred to as a system of
+                       vectors. Fig. 4 is an example of a space diagram representing three different
+                       forces. The three individual forces are described as:
+
+                               90 N east,
+                               120 N at 30° east of north, and
+                               60 N at 20° east of south
+
+                       To draw the space diagram, first choose a scale to represent the lengths of the
+                       forces. In this case the scale is 1 mm = 3 N. Using a protractor, draw each force,
+                       beginning at the origin, to its scale length and at its specified angle. Note that
+                       when compass directions are used, you should always state which direction is to
+                       be considered as north.
+
+FIGURE 4
+Space Diagram
+
+
+
+
+                       Coplanar Vectors
+
+                       If vectors in a system are all in the same plane, they are called coplanar vectors.
+
+                       Concurrent Vectors
+
+                       Vectors whose lines of action meet at one point are called concurrent vectors.
+                       The forces in Fig. 4 are coplanar, concurrent forces.
+                                                             Chapter 4 • Forces and Friction      133
+
+
+
+
+  JECTIVE
+OBJEC TIVE 32
+Draw a vector diagram and use it to graphically determine the
+resultant and equilibrant of a force system.
+
+
+
+
+THE RESULTANT OF A VECTOR SYSTEM
+
+The resultant of a system of vectors is a single vector that can replace the system
+of vectors and have the same effect. In the force system of Fig. 4, for example, it
+is possible to find a single force that, if applied to the point, would have exactly
+the same effect on the point as the three forces combined. That single force is
+called the resultant.
+
+There are two methods for finding the resultant of a force system. One method
+involves drawing a vector diagram to scale and measuring the resultant. The
+other method, covered in Objective 3, involves the use of trigonometry and
+calculation.
+
+Drawing a Vector Diagram to Find the Resultant
+
+A vector diagram is one that shows each individual vector drawn to scale and
+with its direction plotted accurately. However, the vectors are joined
+progressively, head to tail, with each successive vector starting exactly where
+the preceding one ends. For example, using the space diagram that was
+shown in Fig. 4, a vector diagram can be drawn, as shown in Fig. 5(b)
+
+                                                                                       FIGURE 5
+                                                                                       Vector Diagram
+134   A1 •Third Class • SI Units
+
+
+
+                The resultant is the vector that starts at the beginning of the first vector and ends
+                at the end of the last vector in the system. In Fig. 5(b), the resultant is the dotted
+                vector. The magnitude and direction of this resultant can now be measured
+                directly from the vector diagram, and calculated using the diagram scale
+
+                A full explanation of the procedure involved in drawing the vector diagram and
+                finding the resultant of the three forces in Fig. 5 is as follows:
+
+                        1. Choose a drawing scale, in this case 1 mm = 3 N
+
+                        2. Show which direction is north in your diagram.
+
+                        3. From the start at point O, draw a line at 30° east of north with a
+                           length of 40 mm to represent the 120 N force. Place an arrowhead at
+                           the end of this vector to show the direction. The end of this arrow is
+                           the starting point for the next vector.
+
+                        4. Now, draw a second line, directed to the east, starting from the end
+                           point of the 120 N vector. Make this line 30 mm long to represent 90
+                           N, and draw an arrowhead to show the direction of this force.
+
+                        5. Draw a third line, starting at the arrow of the 90 N vector at an angle
+                           of 20° south of east. Make this line 20 mm long to represent 60 N.
+                           Add an arrowhead to show direction of the force.
+
+                        6. Starting at point O, the beginning of the first vector drawn, draw a
+                           line to the arrow end of the last vector drawn. This line represents
+                           the resultant. Measure the length and multiply by the scale factor to
+                           find the magnitude of the resultant force. In this case length = 59
+                           mm, so the magnitude is 59 x 3 N = 177 N. Use a protractor to
+                           determine the angle of the force in relation to the horizontal or the
+                           vertical. In this case, the direction is 16° north of east. So, the
+                           resultant can be described as a force that is equal to 177 N at 16°
+                           north of east. Alternatively, it could be 177 N at 74° east of north
+
+                It is interesting to note that any one of the vectors may be selected to start the
+                vector diagram and the remaining vectors can be added in any order. As long as
+                the arrows follow head to tail, the resultant will be the same. Thus, there are
+                three variations of the vector diagram in Fig. 5(b), all of which would have
+                produced the same resultant.
+
+                Note: This vector diagram method of finding the resultant is only useful when
+                      the precise magnitude and direction of a resultant is not required, since
+                      accuracy in the plotting of lengths and angles is quite difficult. For
+                      precision results, such as in problem solving, the calculation method
+                      must be used.
+                                                           Chapter 4 • Forces and Friction    135
+
+
+
+
+Self Test Problems
+1. A boat is traveling on a bearing of 25° east of north at a speed of 5 knots
+   (a knot is 1.852 km/h). After traveling for 3 hours, the boat heading is
+   changed to 180° and it travels for a further 2 hours at 5 knots. What is the
+   boat's bearing from its original position?
+                                                      (Ans. 60.4° east of north)
+2. Find the magnitude and direction of the resultant of 4 concurrent coplanar
+   forces of:
+       100 N acting 50° west of north
+       40 N acting west
+       60 N acting 20° east of south
+       15 N acting east
+                                               (Ans. 81 N at 84° west of north)
+
+
+The Equilibrant of a Force System
+An equilibrant is a single force that, when applied to a system of forces, will
+bring the system into equilibrium. Equilibrium means that all the forces acting in
+the system are balanced. The equilibrant is equal in magnitude and opposite
+in direction to the resultant.
+Using a simplified example, what force, E, must be applied to the box in Sketch
+0.1 to bring this system of forces into balance?
+                                                                                     Sketch 0.1
+
+
+
+
+For equilibrium to occur, the net force acting on the box must be zero. The
+applied force, E, must be equal in magnitude, but opposite in direction, to the
+resultant of the 2 N and 4 N forces acting on the box. Since the 2 N and 4 N
+forces act to the right; the resultant force on the box is 6 N to the right.
+Therefore, if the net force exerted on the box is to be zero, then force E must be
+6 N acting to the left. The system in equilibrium if E = 6 N, and E is called the
+equilibrant.
+But how can the equilibrant be determined if forces are applied at angles?
+Consider the force system and vector diagram in Fig.5. The resultant is a force
+of 177 N, applied to the east at an angle of 16° north of east. By our definition,
+the equilibrant must be equal in magnitude, but act in the directly opposite
+direction to this resultant. Therefore, to determine the equilibrant, the same
+vector diagram can be formulated for the system, but the equilibrant will be
+shown, in place of the resultant, with the arrowhead at the opposite end. Thus
+      136     A1 •Third Class • SI Units
+
+
+
+                          the equilibrant has a magnitude equal to the resultant, but in the opposite
+                          direction.
+                          Fig. 6 shows the equilibrant for the forces in Fig. 5.
+
+FIGURE 6
+Vector Diagram with
+Equilibrant
+
+
+
+
+                          This equilibrant can be described as a force of 177 N applied towards O in a
+                          direction from 16° north of east. However, more commonly, we say that the
+                          equilibrant has a magnitude of 177 N in a direction 16° south of west. Whether
+                          shown as a push or a pull, the effect of the equilibrant is the same. Fig. 7
+                          demonstrates the two ways to show the equilibrant.
+
+FIGURE 7
+Equivalent Equilibrants
+
+
+
+
+                          Self Test Problems
+                          3. Find the resultant and the equilibrant for the following system of
+                             concurrent forces.
+                                150 N, 60° north of west
+                                100 N, 45° west of south
+                                200 N, 20° south of east
+                            (Ans. Resultant = 44 N, at 13° south of east; equilibrant = 44 N, at 13° north
+                                                                                                  of west)
+
+                          4. If the following forces are applied to a body, what additional force is
+                             required to keep the body in balance:
+                                  50 N acting 40° east of north
+                                  30 N acting east
+                                  60 N acting 20° north of west
+                                  15 N acting south
+                                                                         (Ans. 44 N, at 8° west of south)
+                                                           Chapter 4 • Forces and Friction        137
+
+
+
+
+  JECTIVE
+OBJEC TIVE 33
+Use trigonometry to resolve forces into components and to calculate
+the resultant and equilibrant of a force system
+
+
+
+
+SOLVING VECTOR AND FORCE SYSTEMS USING
+TRIGONOMETRY
+
+For precision in calculating vector resultants and equilibrants, trigonometry can
+be used. Some problems may be simple enough to allow application of
+Pythagoras’ Theorem for right triangles. Others will require the resolving of each
+vector into components before finding the resultant of all vectors.
+
+Example 1:                                                                           1.4.3 Solving Vectors using
+                                                                                           Pythagoras' Theorem
+
+A man walks 30 m east from point A to point
+B. From point B he walks 40 m north to point
+C. Find the displacement of C from A.
+
+Solution:
+1.     Draw a vector diagram, as follows.
+                                                                                     Sketch 1.1
+
+
+
+
+2.     The resultant vector R is the line joining A to C and represents the
+       displacement from C to A. The movement from A to B to C forms a
+       right triangle, so Pythagoras’ Theorem (c2 = a2 + b2) can be used as
+       follows.
+                             R2   =    (30 m)2 + (40 m)2
+                                  =    900 m2 + 1600 m2
+                                  =    2500 m2
+                       so,   R    =      2500 m
+                                  =    50 m
+     138    A1 •Third Class • SI Units
+
+
+
+                      3.      The displacement angle (θ) can be found using the trigonometric ratio,
+                              tan θ, where:
+
+                                                               opposite side
+                                                   Tan θ   =
+                                                               adjacent side
+                                                               40 m
+                                                           =
+                                                               30 m
+                                                           =   1.3333
+                                                   so, θ   =   53.13º
+
+                      4.      The displacement of C from A is 50 m at 53.13º north of east. (Ans.)
+
+                      Component Method for Several Vectors
+
+                      When a problem involves several vectors, not necessarily at right angles to each
+                      other, the component method must be applied. In this method, each single
+                      vector is first resolved into horizontal and vertical vectors, which together have
+                      the same effect as the original vector. These vectors are called the components
+                      of the original vector and the process of finding them is called resolving vectors
+                      into components.
+
+                      For example, in Fig. 8(a), the vector, 50 N at 37° north of east, may be resolved
+                      into two components of 40 N and 30 N as shown.
+
+FIGURE 8
+Vector Components
+
+
+
+
+                      The single vector is replaced with two components, which are at right angles to
+                      each another. Then the trigonometric ratios for right triangles can be used to
+                      calculate the magnitudes of the two components.
+
+                      Recall that there are three basic trigonometric ratios in a right triangle. For
+                      triangles with one right angle and two acute angles such as that shown in Fig.
+                      8(b), the three basic ratios are:
+
+                                               o                        a                o
+                                     Sin θ =               Cos θ =             Tan θ =
+                                               h                        h                a
+                                                            Chapter 4 • Forces and Friction   139
+
+
+Where ‘o’ is the length of the side opposite the angle θ, ‘a’ is the length of the
+side adjacent to the angle θ, and ‘h’ is the length of the hypotenuse.
+
+Example 2:
+
+Determine the components of a vector with magnitude 100 N, acting at 30°
+north of east.
+
+Solution:
+
+1.     First make a sketch (as shown in Sketch 2.1) showing the vector and its
+       components.
+                                                                                     Sketch 2.1
+
+
+
+
+The component acting towards the east will be X, and the component acting
+towards the north will be Y. The angle between X and Y will be 90°.
+
+2. Find the magnitudes of both X and Y, using trigonometry, as follows:
+
+                           Sin 30°    =   Y/100 N
+                                Y     =   100 N × sin 30°
+                                      =   100 N × 0.5
+                                      =   50 N
+            and:
+                           Cos 30°    =   X/100 N
+                                X     =   100 N × cos 30°
+                                      =   100 N × 0.866
+                                      =   86.6 N
+
+The 100 N force, at 30° north of east, can be replaced by the two components,
+50 N acting to the north and 86.6 N acting to the east and the effect on point
+O would be the same. (Ans.)
+     140     A1 •Third Class • SI Units
+
+
+
+
+                       Self Test Problems
+                       5. A force of 120 N is applied at an angle of 47° to the south of west. What
+                          are the X and Y components of this force?
+                                                                      (Ans. X = 818.8 N; Y = 87.8 N)
+
+                       6. The components of a certain force are 95 N east and 135 N south.
+                          Describe the force.
+                                                                (Ans. 165.1 N at 54.8° south of east)
+
+
+                       Using Components to Calculate the Resultant of Several Vectors
+
+                       When a vector system contains more than one vector, each of the individual
+                       vectors can be resolved into vertical and horizontal components. Then the total
+                       horizontal component of the system can be found by adding together all of the
+                       individual horizontal components and the total vertical component of the system
+                       can be found by adding together all of the individual vertical components. From
+                       these two total components, a resultant vector can be calculated, which
+                       represents the resultant of the overall vector system.
+
+                       When considering components by this method, a sign convention must be
+                       applied to the components, as follows:
+
+                               •   Upward components are positive (+)
+                               •   Downward components are negative (−)
+                               •   Components to the right are positive (+)
+                               •   Components to the left are negative (−)
+
+                       Example 3:
+
+                       Using the components method, find the resultant of the force system shown in
+                       Sketch 3.1.
+
+SKETCH 3.1
+                                                             Chapter 4 • Forces and Friction            141
+
+
+Solution:
+
+1.      Resolve each force separately into its vertical (Y) and horizontal (X)
+        components, as shown in Sketch 3.2.
+
+Note:    XA means - ‘the horizontal component of Force A’
+         YA means - ‘the vertical component of Force A’
+         XB means - ‘the horizontal component of Force B’
+         YB means - ‘the vertical component of Force B’
+
+
+
+
+                                                                                           Sketch 3.2
+
+
+
+
+Resolving the 100 N force (that is, Force A):
+
+                        XA    =    100 N × cos 30°
+                              =    100 N × 0.866
+                              =    86.6 N
+                                   (Since this component acts to the right, it
+                                    will be positive)
+            and:
+                        YA    =    100 N × sin 30°
+                              =    100 N × 0.5
+                              =    50 N
+                                   (Since this component acts upwards it will be
+                                   positive)
+
+Then resolving the 50 N force (that is, Force B):
+
+                        XB    =    50 N × cos 45°
+                              =    50 N × 0.7071
+                              =    35.36 N
+                                   (Since this acts to the left, apply a negative sign.)
+                     so, XB   =    −35.36 N
+       142   A1 •Third Class • SI Units
+
+
+
+                                   and:
+                                               YB    =   50 N × sin 45°
+                                                     =   50 N × 0.7071
+                                                     =   35.36 N
+                                                         (Since this acts downwards, apply a negative
+                                                         sign.)
+                                            so, YB   =   −35.36 N
+
+                       2.      Now, add together the like components of both vectors (where subscript
+                               ‘T’ means ‘total’).
+
+                               Total of the X components:       XT = XA + XB
+                                                                   = 86.6 N − 35.36 N
+                                                                   = 51.24 N
+
+                               Total of the Y components:       YT = YA + YB
+                                                                   = 50 N − 35.36 N
+                                                                   = 14.64 N
+
+                       3.      Find the resultant of these components. Since XT and YT are positive, the
+                               resultant acts upwards and to the right. Draw a diagram and solve for the
+                               resultant.
+
+Sketch 3.3
+
+
+
+
+                               Using Pythagoras’ Theorem:        R2 = (51.24)2 + (14.64)2
+                                                                    = 2625.5 + 214.3
+                                                                 R =    2839.8
+                                                                 R = 53.3 N
+
+                                                               Tan θ = 14.64 N / 51.24 N
+                                                                     = 0.2857
+                                                                   θ = 16º
+
+                            The resultant is 53.3 N directed to the right and 16° above the horizontal
+                            (Ans.)
+
+Sketch 3.4
+                                                           Chapter 4 • Forces and Friction        143
+
+
+Example 4:
+
+A man walks 2 km east from point A to point B, then 3 km in a direction 40°
+north of east to point C (as shown in Sketch 4.1). What is his final position with
+respect to A?
+                                                                                     Sketch 4.1
+
+
+
+
+Solution:
+
+1.     For each vector, designate horizontal components as X, and vertical
+       components as Y:
+
+       - For vector AB (Sketch 4.2): XAB = 2 km and YAB = 0 km
+
+
+                                                                                     Sketch 4.2
+
+
+
+
+       - For vector BC (Sketch 4.3): Separate into vertical (YBC) and horizontal
+           (XBC) components.
+
+                                                                                     Sketch 4.3
+      144    A1 •Third Class • SI Units
+
+
+
+                                          Determine the magnitudes of XBC and YBC.
+
+                                              XBC = 3 km × cos 40° = 3 km × 0.766 = 2.3 km
+                                                     (since X is directed to the right, it is positive)
+
+                                              YBC = 3 km × sin 40° = 3 km × 0.6428 = 1.9 km
+                                                     (since Y is directed upwards, it is also
+                                                     positive.)
+
+                       2. Add the X and Y components of the two vectors:
+
+                                              XT    =   XAB + XBC
+                                                    =   2 km + 2.3 km
+                                                    =   4.3 km
+                                and:
+                                              YT    =   YAB + YBC
+                                                    =   0 + 1.9 km
+                                                    =   1.9 km
+
+                       3.      Draw these new components (Sketch 4.4) and determine the resultant (R)
+                               and angle (θ).
+
+
+Sketch 4.4
+
+
+
+
+                                               R2   =   XT2 + YT2
+                                                    =   (4.3 km)2 + (1.9 km)2
+                                                    =   22.1 km2
+                                               R    =   4.7 km
+                               and:
+                                           Tan θ    =   1.9 km/4.3 km
+                                                    =   0.4419
+                                                θ   =   24°
+                                                           Chapter 4 • Forces and Friction   145
+
+
+
+4.     State the answer: The final position of point C from point A is 4.7 km,
+       24° north of east.
+                                                                                   Sketch 4.5
+
+
+
+
+Example 5:
+
+Using components, find the resultant of the following four forces.
+
+              Force A    =   40 N due north
+              Force B    =   50 N, 30° north of east
+              Force C    =   60 N, 40° south of west
+              Force D    =   20 N, due east
+
+                                                                                   Sketch 5.1
+      146    A1 •Third Class • SI Units
+
+
+
+                       Solution:
+
+                       1.      Resolve each force vector into its individual X and Y components.
+
+                               Resolve Force A:
+
+Sketch 5.2
+
+
+
+
+                                               XA   =    0
+                                               YA   =    40 N
+                                                         (Since YA is directed to the north it is
+                                                         positive.)
+
+                               Resolve Force B:
+
+Sketch 5.3
+
+
+
+
+                                               XB   =    50 N × cos 30°
+                                                    =    50 N × 0.866
+                                                    =    43.30 N
+                                                         (Since this component is directed to the east it
+                                                         is positive.)
+
+                                               YB   =    50 N × sin 30°
+                                                    =    50 N × 0.5
+                                                    =    25 N
+                                                         (Since this component is directed to the north
+                                                         it is positive)
+                                                           Chapter 4 • Forces and Friction        147
+
+
+     Resolve Force C:
+
+
+                                                                                     Sketch 5.4
+
+
+
+
+                     XC    =    60 N × cos 40°
+                           =    60 N × 0.766
+                           =    45.96 N
+                                (This component is to the west or left, so is
+                                negative)
+
+            so,      XC    =    −45.96 N
+
+                     YC    =    60 N × sin 40°
+                           =    60 N × 0.6428
+                           =    38.57 N
+                                (This component is to the south, so is
+                                negative)
+                  so, YC   =    −38.57 N
+
+     Resolve Force D:
+
+                                                                                     Sketch 5.5
+
+
+
+
+                     XD    =    20 N (directed to the east, so is positive.)
+                     YD    =    0N
+
+2.   Now calculate the total of all components in each direction (X and Y).
+
+                     XT    =    XA + XB + XC + XD
+                           =    0 N + 43.30 N − 45.96 N + 20 N
+                           =    17.34 N
+                                (this is positive, so direction is due east, or to
+                                the right.)
+      148    A1 •Third Class • SI Units
+
+
+
+
+                                                YT = YA + YB + YC + YD
+                                                   = 40 N + 25 N − 38.57 N + 0 N
+                                                   = 26.43 N
+                                                      (this is positive, so direction is due north or
+                                                      upwards)
+
+                       3.      Draw the new components (XT and YT) and calculate the resultant (R)
+                               and angle (θ).
+
+
+Sketch 5.6
+
+
+
+
+                       Calculate the magnitude of the resultant vector using Pythagoras’ Theorem:
+
+                                               R2   =    XT2 + YT2
+                                                    =    (17.34 N)2 + (26.43 N)2
+                                                    =    999.2 N2
+                                                R   =    31.61 N
+                               and:
+                                            Tan θ   =    26.43 N / 17.34 N
+                                                    =    1.5242
+                                                θ   =    56.7º
+
+                       4.      The resultant force is equal to 31.61 N at 56.7° north of east. (Sketch
+                               5.7) (Ans.)
+
+Sketch 5.7
+                                                          Chapter 4 • Forces and Friction   149
+
+
+
+
+Self Test Problems
+7. A force system consists of these three forces: 400 N at 30° north of east,
+   250 N at 40° north of west, and 200 N at 60° south of east. Using
+   components, find the equilibrant for this system. Check your calculated
+   answer, using the graphical method (that is, by drawing vector diagram)
+                                           (Ans. 316.6 N, 36.3° south of west)
+
+8. Four forces act on a single point. The forces are defined as: 60 N due
+   north, 125 N at 35° east of south, 75 N at 62° north of east, and 80 N at
+   20° south of west. Find
+    (a) the total horizontal components of the forces
+    (b) the total vertical components of the forces
+    (c) the resultant of these forces
+                          (Ans. a) 31.7 N; b) –3.6 N; c) 31.9 N at 6.48° S of E)
+
+9. Two forces, acting on one point, are designated A and B. The components
+   of force A are XA = − 300 N and YA = 90 N. The components of force B
+   are XB = 220 N and YB = − 60 N. Give a complete description of each
+   force and find their equilibrant.
+                                     (Ans. Force A is 313 N at 16.7° N of W,
+                                             Force B is 228 N at 15.3° S of E
+                                      Equilibrant is 85.44 N at 20.96° S of E)
+      150    A1 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE
+                        O JECTIVE 3 4
+                        Given a coplanar, concurrent force system, calculate any unknown
+                        forces.
+
+
+
+
+                        CALCULATING UNKNOWN FORCES IN A FORCE
+                        SYSTEM
+
+                       For a system of forces to be in equilibrium, the following conditions must exist.
+
+                               •   The sum of the upward forces must equal the sum of the downward
+                                   forces. Another way to state this is “the sum of all the forces in the Y
+                                   (vertical) direction must be zero”.
+
+                               •   The sum of the forces to the left must equal the sum of the forces to
+                                   the right. Another way to state this is “the sum of all the forces in the
+                                   X (horizontal) direction must be zero”.
+
+                       By applying these conditions to systems of forces that are in equilibrium (such as
+                       loads in ropes or cables that are under tension) it is possible to calculate the
+                       unknown forces in the system.
+
+                       Example 6:
+
+                       A load of 100 N is suspended as shown in Sketch 6.1. Determine the tensions in
+                       each of the cables A and B.
+
+
+Sketch 6.1
+                                                             Chapter 4 • Forces and Friction   151
+
+
+Solution:
+
+1.     Redraw the system to show the tensions in the ropes, FA and FB, and the
+       load of 100 N, FC, pulling downwards, as force vectors (see Sketch 6.2).
+
+                                                                                     Sketch 6.2
+
+
+
+
+2.     Now find the horizontal and vertical components of each vector.
+
+       Force A (Sketch 6.3):
+                                                                                     Sketch 6.3
+
+
+
+
+                       XA      =   FA (to the right, so positive)
+                       YA      =   0
+
+       Force B (Sketch 6.4):
+                                                                                     Sketch 6.4
+
+
+
+
+                       XB      =   FB sin 30°
+                               =   0.5 FB (to the left, so negative)
+                               =   −0.5 FB
+
+                       YB      =   FB cos 30°
+                               =   0.866 FB (upwards, so positive)
+      152    A1 •Third Class • SI Units
+
+
+
+Sketch 6.5                     Force C (Sketch 6.5):
+
+
+
+
+                                                  XC    =    0
+                                                  YC    =    100 N (downwards, so negative)
+                                                        =    −100 N
+
+                       3.      For equilibrium the sum of the horizontal components (X) must be zero,
+                               and the sum of the vertical components (Y) must also be zero. So,
+
+                                                  XA + XB + XC      =   0
+
+                                              FA + (−0.5 FB) + 0    =   0
+                                                     FA − 0.5 FB    =   0      Eqn. (1)
+                                 and:
+                                                   YA + YB + YC     =   0
+
+                                           0 + 0.866 FB − 100 N     =   0      Eqn. (2)
+
+                       4.      Solve for FB from Eqn. (2):
+
+                                               0.866 FB − 100 N     =   0
+                                                        0.866 FB    =   100 N
+                                                              FB    =   100 N / 0.866
+                                                                    =   115.5 N
+
+                       5.      Now, substitute FB = 115.5 N into Eqn. 1, to find FA:
+
+                                                      FA − 0.5 FB   =   0
+                                          FA − (0.5 N × 115.5 N)    =   0
+                                                    FA − 57.75 N    =   0
+                                                               FA   =   57.75 N
+
+                       The cable tensions are: Cable A = 57.75 N and Cable B = 115.5 N (Ans.)
+                                                            Chapter 4 • Forces and Friction   153
+
+
+Example 7:
+A 400 N force is supported by two cables as shown below. Calculate the tension
+in each cable.
+                                                                                    Sketch 7.1
+
+
+
+
+Solution:
+1.      Draw the space diagram to show the rope tensions and the load as force
+        vectors (Sketch 7.2):
+
+                                                                                    Sketch 7.2
+
+
+
+
+2.      Now, resolve each vector into X and Y components.
+     Force A: (Sketch 7.3):
+                                                                                    Sketch 7.3
+
+
+
+
+                         XA   =   FA cos 40°
+                              =   0.766 FA (acting to the left)
+                         YA   =   FA sin 40°
+                              =   0.643 FA (acting upwards)
+      154    A1 •Third Class • SI Units
+
+
+
+                               Force B: (Sketch 7.4):
+
+Sketch 7.4
+
+
+
+
+                                                  XB     =    FB cos 60°
+                                                         =    0.5 FB (acting to the right)
+                                                  YB     =    FB sin 60°
+                                                         =    0.866 FB (acting upwards)
+                            Forces due to load:
+                                                  XL     =    0
+                                                  YL     =    400 N (acting downwards)
+                       3.      For equilibrium, forces to the left must equal forces to the right and
+                               upward forces must equal downward forces. So,
+                                                       Forces to left   =   Forces to right
+                                                           0.766 FA     =   0.5 FB
+                                                                  FA    =   0.5 FB/0.766
+                                                                        =   0.653 FB           Eqn. (1)
+                               and:
+                                                Upwards forces          =   Downwards forces
+                                           0.866 FB + 0.6428 FA         =   400 N              Eqn. (2)
+                               Substitute the value of FA from Eqn.1 into Eqn.2. and solve for FB.
+                                 0.866 FB + 0.6428 x (0.6527 FB)        =   400 N
+                                            0.866 FB + 0.420 FB         =   400 N
+                                                        1.286 FB        =   400 N
+                                                              FB        =   400 N/1.286
+                                                                        =   311 N
+                            Substitute this value of FB back into Eqn.1 and solve for FA:
+                                                                  FA    =   .653 FB
+                                                                        =   0.653 x 311 N
+                                                                        =   203 N
+                            Therefore,
+                                             Tension in Cable A         =   203 N (Ans.)
+                                             Tension in Cable B         =   311 N (Ans.)
+                                                       Chapter 4 • Forces and Friction   155
+
+
+
+
+Self Test Problem
+10. A load is suspended by two cables, similar to the system shown in
+    problem 10. However, cable AC makes an angle of 30° below the
+    horizontal and cable BC makes an angle of 50°. If the tensions in AC and
+    BC are 1100 kN and 850 kN respectively, what load is being supported.
+                                                              (Ans. 1201 kN)
+156   A1 •Third Class • SI Units
+
+
+
+
+                 OBJECTIVE
+                 O JECTIVE 3 5
+                 Given a coplanar, concurrent force system, calculate any unknown
+                 forces.
+
+
+
+
+                 FRICTION
+
+                Also called force of friction or frictional force, friction may be defined as the
+                force that opposes the motion of one surface over another. This opposition to
+                motion is due to the irregularities of the two surfaces and the direction of the
+                frictional force is opposite the direction of any force that is trying to move an
+                object.
+
+                Static Friction is the force that resists the initial movement of a body from rest.
+                To start an object moving, this frictional resistance must be overcome.
+
+                Sliding Friction, also called kinetic friction, is the force that resists the
+                continued motion of a body once it is in motion. To keep an object moving at a
+                constant speed a constant force must be applied to overcome this sliding friction.
+
+                Coefficient of Friction
+
+                The coefficient of friction (μ) is the ratio of the force required to move a body to
+                the normal (perpendicular) reaction force between the body and the surface on
+                which it rests. A formula for determining the coefficient of friction can thus be
+                stated as follows:
+
+                                        μ = FF/RN
+
+                    where:         μ     is the coefficient of friction.
+
+                                   FF    is the frictional force (parallel to the surface) that must be
+                                         overcome to start an object moving or to keep an object
+                                         moving at constant speed.
+
+                                   RN    is the reaction force, normal (perpendicular) to the surface.
+                                         RN is opposite in direction and numerically equal to the
+                                         downward force of the object, due to gravity, when dealing
+                                         with horizontal surfaces.
+                                                            Chapter 4 • Forces and Friction      157
+
+
+REVIEW: The downward force of a body, due to its mass, is given by the
+formula,
+
+                               Force = mass × force due to gravity
+
+               Force, in newtons (N) = mass (in kg.) × 9.81 N/kg
+
+From this, the normal force, RN, exerted by a body on a flat surface is equal to
+the mass of the body times 9.81 N/kg.
+
+                                  RN = mass × 9.81 N
+
+Fig. 9 shows the forces acting on a block, on a horizontal surface, under static
+friction conditions. If force FA is less than force FF, then the block will not
+move. When force FA is equal to force FF, then the block will just start to move.
+If force FA is further increased, then the block will accelerate. A similar diagram
+could be shown for the block in motion. In this case the force, FA, would be the
+force required to keep the block in motion at a steady speed, thus overcoming
+the sliding friction, FF.
+
+                                                                                      FIGURE 9
+                                                                                      Forces on a Block
+                                                                                      under Static Friction
+
+
+
+
+Example 8:
+
+Find the coefficient of friction between a 100 kg box and a concrete floor if a
+horizontal force of 460 N is required to start the box moving. What is the
+coefficient of sliding friction if a force of 430 N is required to keep the box
+moving at constant speed?
+      158    A1 •Third Class • SI Units
+
+
+
+                       Solution:
+
+                       First, calculate RN from the 100 kg mass. RN is numerically equal to the
+                       downward force when the surface and applied force are both horizontal.
+                       Therefore:
+
+                                             FW = m g
+                                                = 100 kg × 9.81 N/kg
+                                                = 981 N
+                             Then:
+                                             RN = 981 N
+
+Sketch 8.1
+
+
+
+
+                                 and:
+                                             μs = FF/RN
+                                                  = 460 N/981 N
+                                                  = 0.4689 (Ans.)
+
+                        For sliding friction, with a force of 430 N, the coefficient of sliding friction is:
+
+                                             μk = FF/RN
+                                                  = 430 N/981 N
+                                                  = 0.4383 (Ans.)
+
+                       Note: The subscripts “s” and “k” are not always included with “μ” since the
+                             wording of a problem often indicates whether the frictional forces are
+                             static or kinetic.
+                                                         Chapter 4 • Forces and Friction   159
+
+
+
+
+Self Test Problems
+11. Find the force required to move a pump and the skid on which it rests.
+    The total mass is 2000 kg. The coefficient of static friction between the
+    floor and the skid is 0.26.
+                                                                  (Ans. 5101 N)
+
+12. Find the mass of an object when a horizontal force of 2100 N just starts
+    to move the object along a horizontal surface. The coefficient of static
+    friction is 0.40.
+                                                                (Ans. 535 kg)
+      160        A1 •Third Class • SI Units
+
+
+
+
+                            OBJECTIVE
+                            O JECTIVE 3 6
+                            Explain friction angle and perform friction calculations for forces
+                            applied parallel to the horizontal plane.
+
+
+
+
+                            FRICTION ANGLE
+
+
+                           Referring to Fig. 10, if a force FF is used to keep a block moving at a constant
+                           velocity, there is a reaction force, acting at an angle, between the block and the
+                           surface, shown as R in the space diagram. R is a force vector that is the vector
+                           sum (resultant) of FF and RN. The friction angle, θ, is defined as the angle
+                           opposite FF as shown in Fig. 10.
+
+FIGURE 10
+Friction Angle
+
+
+
+
+                           The friction angle, θ, has a direct relationship to the coefficient of friction, μ.
+
+                                                           tan θ    =    opposite/adjacent
+
+                                                                    =    FF/RN
+                                         however:
+                                                               μ    =    FF/RN
+                                         therefore:
+                                                               μ    =    tan θ
+                                                             Chapter 4 • Forces and Friction     161
+
+
+Example 9:
+
+Find the coefficient of kinetic friction, μK, and the friction angle if a load of 800
+N requires a force of 200 N to slide it across the floor at constant speed.
+
+Solution:
+                           μK    =    200 N/800 N
+                                 =    0.25 (Ans.)
+
+                                                                                        Sketch 9.1
+
+
+
+
+        and:
+                         tan θ   =    opposite/adjacent
+                                 =    200 N/800 N
+                                 =    0.25
+                             θ   =    14° (Ans.)
+
+Example 10:
+
+A 1200 kg load just starts to move when the friction angle is 9.21°. Find the
+applied effort.
+                                                                                        Sketch 10.1
+162   A1 •Third Class • SI Units
+
+
+
+                Solution:
+                                          FW    =   mg
+                                                                      2
+                                                =   1200 kg × 9.81 m/s
+                                                =   11 772 N
+
+                        then:             RN    =   11 772 N
+
+                        and:              μS    =   tan θ
+                                                =   tan 9.21°
+                                                =   0.1621
+
+                        but:              μS    =   FF/RN
+
+                        so:           0.1621    =   FF/11 772 N
+                                          FF    =   0.1621 × 11 772 N
+                                                =   1908 N
+
+                        The required effort will be 1908 N (Ans.)
+
+
+                Self Test Problems
+                13. Find the coefficient of friction between the floor and a 1000 kg concrete
+                    pad if a force of 9000 N is required to move the pad.
+                                                                                    (Ans. 0.92)
+
+                14. Find the mass of a body if a 200 N force moves it at constant speed with
+                    a friction angle of 22°.
+                                                                              (Ans. 50.46 kg)
+
+                15. Find the mass of a plate if a force of 800 N, applied at the friction angle,
+                    causes motion. The coefficient of friction is 0.39.
+                                                                                 (Ans. 224.4 kg)
+                                                             Chapter 4 • Forces and Friction     163
+
+
+
+
+ OBJECTIVE
+ O JECTIVE 3 7
+ Calculate the coefficient of friction, object mass, and applied forces
+ for objects moved on a horizontal surface by forces that are NOT
+ parallel to the plane.
+
+
+ APPLIED FORCE NOT PARALLEL TO THE PLANE
+
+So far we have considered forces that have been parallel to the surface where the
+friction force occurred. A more realistic situation is to push or pull an object with
+an effort (ie. force) that is applied at some angle to the horizontal.
+
+When an effort is pulling an object, the result is a decrease in the downward
+force (RN) of the body by a value equal to the Y-component of the applied effort
+(FA). In other words part of the applied pulling force tends to lift the load, and
+part of the force tends to drag the load across the surface.
+
+When an effort is pushing on an object, the value of RN will be increased by the
+value of the Y-component of FA, since this component aids the force of gravity
+in pushing the surfaces together.
+
+These two situations are shown in the free body diagrams in Fig 11.
+
+                                                                                        FIGURE 11(a)
+                                                                                        Load Being Pushed
+      164      A1 •Third Class • SI Units
+
+
+
+FIGURE 11(b)
+Load Being Pulled
+
+
+
+
+                         The value of FF will equal the value of the X-component of the force FA in both
+                         cases.
+
+                         Note: When a force is applied to a body and is inclined above the horizontal at
+                               an angle, η, to the horizontal, then the force to overcome friction will be
+                               a minimum when η is the same angle as the friction angle. That is, the
+                               force to overcome friction is a minimum when η = θ, where θ is the
+                               friction angle and tan θ = μ, the coefficient of friction.
+
+                         Example 11:
+
+                         A pump is pulled across a floor at constant speed by a force of 1500 N applied at
+                         an angle of 30°. Find the coefficient of friction if the mass of the pump is 1200
+                         kg.
+
+Sketch 11.1
+                                                           Chapter 4 • Forces and Friction   165
+
+
+
+Solution:
+                           μ    =   FF/RN
+
+The values for FF and RN must be calculated since part of the applied force is
+directed upwards, which will overcome part of the downward force of the body,
+and part of the applied force is directed in the horizontal direction.
+
+Start by breaking the applied force (FA) into its horizontal (FAX), and vertical
+(FAY) components.
+
+   Horizontal:           FAX    =   1500 N x cos 30°
+                                =   1500 N x 0.8660
+                                =   1299 N
+
+   Vertical:             FAY    =   1500 N x sin 30°
+                                =   1500 N x 0.5
+                                =   750 N
+
+   and:           Forces left   =   Forces right
+                          FF    =   FAX
+                                =   1299 N
+
+               Upward forces    =   Downward forces
+                   RN + FAY     =   W
+                         RN     =   W - FAY
+                                =   (1200 kg × 9.81 N/kg) - 750 N
+                                =   11 772 N − 750 N
+                                =   11 022 N
+
+   and:                    μ    =   FF/RN
+                                =   1299 N/11 022 N
+                                =   0.1179 (Ans.)
+
+Example 12:
+
+Find the coefficient of friction between the two surfaces if a pulling force of 15
+400 N at 15° to the horizontal is required to move a small turbine having a mass
+of 2700 kg.
+      166     A1 •Third Class • SI Units
+
+
+
+Sketch 12.1
+
+
+
+
+                        Solution:
+
+                        The first step is to resolve the 15 400 N force (FA) into its X and Y components.
+
+                                                  FAX    =   15 400 N × cos 15°
+                                                         =   15 400 N × 0.9659
+                                                         =   14 875 N
+
+                                                  FAY    =   15 400 N × sin 15°
+                                                         =   15 400 N × 0.2588
+                                                         =   3986 N
+
+                        Now calculate the force due to gravity of the turbine:
+
+                                                   W     =   mg
+                                                         =   2700 kg × 9.81 m/s2
+                                                         =   26 487 N
+
+                        To find μ, we must determine the values for FF and RN.
+
+                                           Forces left   =   Forces right
+                                                   FF    =   FAX
+                                                         =   14 875 N
+
+                              and:         Forces up     =   Forces down
+                                           RN + FAY      =   W
+                                                  RN     =   W − FAY
+                                                         =   26 487 N - 3986 N
+                                                         =   22 501 N
+                                                            Chapter 4 • Forces and Friction    167
+
+
+Substitute these values in:
+
+                          μ    =   FF/RN
+                               =   14 875 N / 22 501 N
+                               =   0.66 (Ans.)
+
+Example 13:
+
+Calculate the coefficient of friction between the two surfaces if a 197.45 kg crate
+is pushed along a floor at a constant speed and an effort of 1900 N, applied at
+an angle of 20° is required to keep the crate moving.
+
+                                                                                      Sketch 13.1
+
+
+
+
+Solution:
+
+First find the X and Y components of the applied force:
+
+                        FAX    =   1900 N × cos 20°
+                               =   1900 N × 0.9397
+                               =   1785 N
+
+                        FAY    =   1900 N × sin 20°
+                               =   1900 N × 0.3420
+                               =   650 N
+
+                          FF   =   FAX
+                               =   1785 N
+168   A1 •Third Class • SI Units
+
+
+
+                      and:         Forces up   =   Forces down
+                                          RN   =   W + FAY
+                                               =   (197.45 kg × 9.81 m/s2) + 650 N
+                                               =   2587 N
+
+                therefore:                μ    =   FF /RN
+                                               =   1785 N / 2587 N
+                                               =   0.69 (Ans.)
+
+
+                Self Test Problems
+                16. Find the coefficient of friction between two surfaces if the applied force of
+                    950 N pulls at 28° to the horizontal. The mass being moving by this
+                    applied force is 700 kg.
+                                                                                      (Ans. 0.13)
+
+                17. A push of 600 N is applied to a block at an angle of 45° to the horizontal,
+                    which keeps the block moving along the floor. If the coefficient of
+                    friction between the block and the floor is 0.27, what is the friction angle?
+                                                                                      (Ans. 15.1°)
+
+
+
+
+                 OTHER RELATED PROBLEMS
+
+
+                If the applied force (FA) is not parallel to the horizontal, and either the applied
+                force is unknown or the downward force due to the mass of the body is
+                unknown, the math becomes somewhat more complicated. A step-by-step
+                method of finding these unknown values is shown in Examples 14, 15, and 16.
+
+                Example 14:
+
+                Find the force that must be applied at an angle of 22° if the load being pulled is
+                1400 kg and the coefficient of friction is 0.55.
+                                                            Chapter 4 • Forces and Friction   169
+
+
+
+                                                                                    Sketch 14.1
+
+
+
+
+                                      Sketch 14.1
+
+Solution:
+
+As before, the applied force (FA) must be resolved into its X and Y components.
+
+                               FAX    =    FA × cos 22°
+                                      =    FA × 0.9272
+                                      =    0.9272 FA
+
+                               FAY    =    FA × sin 22°
+                                      =    FA × 0.3746
+                                      =    0.3746 FA
+
+   also:                Forces left   =    Forces right
+                                FF    =    FAX
+                                      =    0.9272 FA
+
+   and:                 Forces up     =    Forces down
+                               RN     =    W - FAY
+                                      =    (1400 kg × 9.81 N/kg) − 0.3746 FA
+                                      =    13 734 N − 0.3746 FA
+
+   we are given that:            μ    =    0.55
+
+   but:                          μ    =    FF/RN
+   so:                        0.55    =    0.9272 FA/(13 734 N − 0.3746 FA)
+      170     A1 •Third Class • SI Units
+
+
+
+                            from which:
+
+                                 0.55 (13 734 N − 0.3746 FA)     =    0.9272 FA
+                                        7553.7 N − 0.2060 FA     =    0.9272 FA
+                                                   7553.7 N      =    0.9272 FA + 0.2060 FA
+                                                   7553.7 N      =    1.1332 FA
+                                                          FA     =    7553.7 N/1.1332
+                                                                 =    6665.8 N (Ans.)
+
+                        Example 15:
+
+                        Calculate the mass of a crate if a pulling force of 1500 N, applied at an angle of
+                        17° above the horizontal, causes the crate to move at constant speed. The
+                        friction angle is the same as the angle of applied force and the crate is being
+                        pulled along a horizontal surface.
+
+                        Solution:
+
+                        Reminder - the coefficient of friction is equal to the tangent of the friction angle.
+
+                                           so:     μ   =    tan θ
+                                                       =    tan 17°
+                                                       =    0.3057
+
+
+
+Sketch 15.1
+
+
+
+
+                                                 FAX=1500 N × cos 17°
+                                                      = 1500 N × 0.9563
+                                                      = 1434 N
+
+                                                 FAY   =    1500 N × sin 17°
+                                                       =    1500 N × 0.2924
+                                                       =    439 N
+                                                          Chapter 4 • Forces and Friction   171
+
+
+    and:                FF   =    FAX
+                             =    1434 N
+
+    also:               RN   =    W − FAY
+                             =    W − 439 N
+
+Substitute into:         μ   =    FF / RN
+
+                    0.3057   =    1434 N/(W − 439 N)
+
+Solve for W:
+
+    0.3057 × (W − 439 N)     =    1434 N
+      0.3057 W − 134.2 N     =    1434 N
+               0.3057 W      =    1568.2 N
+                       W     =    1568.2 N/0.3057
+                             =    5129.9 N
+
+However, the question asked for the mass of the crate:
+
+     since:             W    =    mg
+
+      then:
+                        m    =    W/g
+                             =    5129.9 N / 9.81 N/kg
+                             =    522.9 kg (Ans.)
+
+Example 16:
+
+A pulling force, applied at an angle of 12° keeps a 2400 kg motor skid moving at
+constant speed. If the coefficient of friction between the skid and the floor is
+0.19, calculate the applied force.
+
+                                                                                   Sketch 16.1
+172   A1 •Third Class • SI Units
+
+
+
+                Solution:
+
+                The first step is to resolve the force FA into its X and Y components.
+
+                                                FAX    =   FA × cos 12°
+                                                       =   FA × 0.9781
+                                                       =   0.9781 FA
+
+                                                FAY    =   FA × sin 12°
+                                                       =   FA × 0.2079
+                                                       =   0.2079 FA
+
+                          We know:               FF    =   FAX
+                                                       =   0.9781 FA
+
+                                And:             RN    =   W - FAY
+                                                       =   (2400 kg × 9.81 m/s2) − 0.2079 FA
+                                                       =   23 544 N − 0.2079 FA
+
+                Substitute these values into:     μ    =   FF / RN
+                                                0.19   =   0.9781 FA / (23544 N − 0.2079 FA)
+                Solve for FA:
+
+                    0.19 × (23 544 N − 0.2079 FA)      =   0.9781 FA
+                            4473.36 N − 0.0395 FA      =   0.9781 FA
+                                       4473.36 N       =   1.0176 FA
+                                               FA      =   4473.36 N/1.0176
+                                                       =   4395.99 N (Ans.)
+
+
+                Self Test Problem
+                18. If the coefficient of friction between two surfaces is 0.21 and the mass of
+                    the pump to be pulled along the floor is 800 kg, find the required pulling
+                    force when the force is directed at the following angles to the horizontal.
+                    (a) 5°, (b) 11.9°, (c) 17°.
+                                                       (Ans. (a) 1629 N, (b) 1613 N, (c) 1619 N)
+
+                19. Find the friction angle in question 19.
+                                                                                     (Ans. 11.9°)
+
+                20. What angle of applied force in question 19 will require the least effort?
+                                                                    (Ans. At the friction angle)
+

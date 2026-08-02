@@ -1,0 +1,1207 @@
+Part B1                              CHAPTER 12
+
+                Pump Designs and
+                       Operation
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Explain the principle of operation and describe the components of typical
+          piston and plunger reciprocating pumps.
+
+       2. Explain the designs and operating principles of the external gear, internal
+          gear, sliding vane, lobe, and screw type rotary pumps.
+
+       3. Explain the designs and operating principles of volute and diffuser centrifugal
+          pumps, including impeller designs.
+
+       4. Describe centrifugal pump arrangements, including vertical, horizontal, single
+          and double suction, opposed impellers, multi-staging, split and barrel casings.
+
+       5. Describe the design and applications of axial and mixed flow pumps.
+
+       6. Describe the design and components of a multistage centrifugal pump, clearly
+          stating the purpose and general design of: wearing rings, shaft sleeves, seals,
+          bearings and lubrication components, vents and drains.
+
+       7. Explain design features that eliminate thrust in large centrifugal pumps.
+
+       8. Describe a complete piping system for a multistage centrifugal pump,
+          including the purpose and design of the automatic recirculation (minimum
+          flow) valve.
+
+       9. Explain proper priming, start-up procedures and operating considerations for
+          pumps.
+
+
+
+                                                                          421
+                                                 Chapter 12 • Pump Designs and Operation            423
+
+
+
+
+ OBJECTIVE 1
+ Explain the principle of operation and describe the components of
+ typical piston and plunger reciprocating pumps.
+
+
+
+
+PLUNGER PUMPS
+
+
+The basic design of the plunger type of reciprocating pump is shown in Fig. 1.
+When the plunger starts moving from right to left, the pressure in the cylinder
+drops below that in the suction line and the liquid is drawn into the cylinder via
+the suction ball check. The high pressure in the discharge line keeps the
+discharge ball check firmly on its seat. At the end of its travel the plunger
+reverses direction and starts moving from left to right. This causes the pressure
+in the cylinder to rise above that in the discharge line and the liquid is forced out
+via the discharge ball check, while the suction ball check is forced to close.
+
+                                                                                         FIGURE 1
+                                                                                         Plunger Pump (Single-
+                                                                                         Acting)
+
+
+
+
+The movement of the plunger in one direction is called the stroke of the plunger.
+The distance the plunger moves in and out of the cylinder is the length of the stroke.
+As can be seen in the sketch, only one side of the plunger takes part in the
+pumping action and liquid is only discharged during one out of every two
+strokes. Hence, the pump is called single acting Because of its design a plunger
+pump cannot be double-acting.
+
+Fig. 2 shows a cross-sectional view of a power driven plunger pump. This pump
+is widely used as a chemical feed pump. It has an adjustable stroke for volume
+control and a double set of suction and discharge ball checks in step arrangement
+for high-pressure applications.
+       424       B1 •Third Class • SI Units
+
+
+
+FIGURE 2
+Power Driven Plunger
+Pump Cross-Section
+
+
+
+
+                          Fig. 3 shows a large capacity triplex plunger pump. As the name implies, it has
+                          three cylinders. The pump is single acting and a crankshaft drives its plungers
+                          with three cranks placed 120 degrees apart.
+
+FIGURE 3
+Power Driven Triplex
+Pump
+(Courtesy of Frank
+Wheatly Industries)
+
+
+
+
+                          A plunger has almost the same diameter as its cylinder and it extends beyond the
+                          cylinder. A piston has almost the same diameter as its cylinder but does not
+                          extend beyond the cylinder. Consequently, if a piston rod is used rather than a
+                          connecting rod, the drive end of the cylinder can be closed and work can then be
+                          done on both sides of the piston.
+
+
+                          PISTON PUMPS
+
+
+                          Piston pumps may be either single acting or double acting. The basic operating
+                          principle of a double-acting piston pump is shown in Fig. 4. The pump has two
+                          discharge valves D A, and D B, and two suction valves, S A and S B. When the
+                                               Chapter 12 • Pump Designs and Operation         425
+
+
+piston moves from left to right, (a) the liquid is drawn into the left side of the
+cylinder via suction valve S A. At the same time the piston forces liquid out of
+the right side via discharge valve D B.
+                                                                                     FIGURE 4 (a), (b)
+                                                                                     Double-Acting Piston
+                                                                                     Pump
+
+
+
+
+When the piston reverses direction and moves from right to left, (b) liquid is
+drawn into the right side of the cylinder via suction valve S B and discharged
+from the left side via discharge valve DA. With the above arrangement, both
+sides of the piston take part in the pumping action and liquid is discharged when
+the piston moves in either direction, hence the name “double-acting”.
+
+Diaphragm Pump
+
+The diaphragm pump differs from the piston or plunger types of pumps in that
+the pumped fluid is completely isolated by the diaphragm from the reciprocating
+mechanism thereby eliminating leakage along piston rod, plunger, and/or piston.
+The diaphragm is a flexible membrane, which acts as the liquid displacing
+component. The diaphragm can be made of flexible metal or non-metallic
+materials such as plastic, rubber or neoprene, depending on the fluid being
+pumped.
+
+A cross-sectional view of a mechanically actuated diaphragm pump is shown in
+Fig. 5. The diaphragm D is attached to the piston guide P by the disc B. An
+eccentric is used to produce reciprocating motion of the guide P, causing the
+diaphragm to move to and fro, resulting in pumping action.
+      426     B1 •Third Class • SI Units
+
+
+
+FIGURE 5
+Mechanically Actuated
+Diaphragm
+
+
+
+
+                        The amount of liquid pumped per stroke by a reciprocating pump is determined
+                        by the area of the piston, plunger or diaphragm and the length of the stroke, or
+                        in other words, by the volume displaced per stroke. This amount remains
+                        constant regardless of discharge pressure. For this reason, the reciprocating
+                        pump is classified as a positive displacement pump. The pump capacity depends on
+                        the number of pumping strokes per minute.
+                                                Chapter 12 • Pump Designs and Operation   427
+
+
+
+
+OBJECTIVE 2
+Explain the designs and operating principles of the external gear,
+internal gear, sliding vane, lobe, and screw type rotary pumps.
+
+
+
+
+ROTARY PUMPS
+
+
+The name “rotary pump” is given to those pumps, which consist of a closed
+casing in which gears; lobes, vanes or screws rotate with a minimum of clearance.
+These rotating parts trap the liquid and push it around the casing from suction to
+discharge. Unlike in the reciprocating pump, the flow of the liquid through the
+rotary pump is continuous and the discharge is smooth with minimal pressure
+fluctuations.
+
+Rotary pumps are used for fuel, lubricating and hydraulic oil systems but also for
+many other liquids of various viscosities such as liquefied gases like propane,
+butane, ammonia, and Freon. Rotary pumps are available in many different
+designs. Five common types are shown in Fig. 6 and a description of these
+pumps is given below.
+
+The external gear pump (a) has two gears, which rotate in opposite directions inside
+the casing. Liquid drawn in through the inlet is trapped between the teeth of the
+gears and the casing wall and is carried to the discharge side. The meshing teeth
+in the centre prevent liquid from flowing back to the inlet side.
+
+The internal gear pump (b) has an externally-cut gear which meshes with an
+internally-cut gear on one side and is separated from this gear on the other side
+by a crescent-shaped partition which prevents liquid from passing back from
+discharge to suction side. Liquid from the suction fills the spaces between the
+teeth of both gears when they un-mesh and it is forced out of these spaces into
+the discharge when the gears mesh again.
+
+The sliding-vane pump (c) has a rotor containing vanes within slots. The rotor is
+mounted off-centre in the casing with minimal clearance on one side. The vanes
+are forced out against the casing wall by the centrifugal force. The liquid trapped
+between the vanes is carried around from suction to the discharge. If pump
+speed is low the vanes can be forced out of the rotor by the use of springs
+installed between the blade and the rotor.
+     428       B1 •Third Class • SI Units
+
+
+
+                        The three-lobe pump (d) has two rotors each with three lobes. The rotors are driven
+                        by external gears, which synchronize the lobes. The liquid trapped in the pockets
+                        formed by the lobes and the casing is carried to the discharge.
+
+                        The two-screw pump (e) has two rotors each with two opposing spirals or screw
+                        threads. The liquid is carried between the screw threads of the rotors and is
+                        forced axially towards the discharge as the screws rotate and mesh.
+
+                        Rotary pumps are positive displacement pumps and, therefore, should be
+                        protected against excessive pressures by a relief valve on the discharge side of the
+                        pump.
+FIGURE 6
+Rotary Pumps
+                                                 Chapter 12 • Pump Designs and Operation   429
+
+
+
+
+ OBJECTIVE 3
+Explain the designs and operating principles of volute and diffuser
+centrifugal pumps, including impeller designs.
+
+
+
+
+CENTRIFUGAL PUMPS
+
+
+A centrifugal pump may be defined as a pump, which uses centrifugal force to
+impart energy to a fluid by giving the fluid high velocity and then converting this
+velocity into pressure. Because there are many different designs of centrifugal
+pumps, they can be divided into a number of types according to specific
+characteristics. The main division according to the method of imparting energy
+to the fluid gives us the following types: volute, diffuser, mixed flow, axial flow
+and regenerative.
+
+They can also be divided according to the:
+
+        Number of stages - single or multi-stage
+        Suction inlet - single or double suction
+        Position of shaft - horizontal or vertical
+        Type of casing - horizontal split or vertical split
+        Mounting - in-line or base-mounted
+
+Centrifugal pumps can also be classified according to the application such as:
+boiler feed pump, general-purpose pump, vacuum pump, circulating pump, etc.
+Each application requires a different design of pump.
+
+Volute Pump
+
+Basically, the volute centrifugal pump consists of an impeller made up of a
+number of vanes, which rotates in a volute stationary casing, Fig. 7. The term
+“volute” refers to the gradually increasing cross-sectional area of the spiral
+casing.
+
+The graph in Fig. 8 illustrates the fluid velocity within a volute pump casing. The
+liquid being pumped is drawn into the centre or eye of the impeller. It is picked
+up by the vanes and accelerated to a high velocity. The fluid now contains kinetic
+energy, and is discharged into the casing by centrifugal force. As the liquid travels
+through the volute casing to the discharge, its kinetic energy is converted into
+pressure or potential energy.
+      430       B1 •Third Class • SI Units
+
+
+
+FIGURE 7
+Volute Centrifugal
+Pump
+
+
+
+
+FIGURE 8
+Fluid Velocity Within A
+Volute Pump
+                                               Chapter 12 • Pump Designs and Operation           431
+
+
+Since the liquid between the vanes is forced outward, an area of low pressure is
+created in the eye of the impeller. More liquid is drawn in through the suction
+inlet. As a result, the flow of liquid through the pump is constant. A cross-
+sectional view of the volute pump is shown in Fig. 9.
+
+                                                                                      FIGURE 9
+                                                                                      Single-Stage, Single-
+                                                                                      Inlet Volute Pump
+                                                                                      (Courtesy of Goulds
+                                                                                      Pumps Inc.)
+
+
+
+
+Diffuser Pump
+
+In the diffuser centrifugal pump, the high velocity liquid leaving the impeller
+passes between vanes in a stationary diffuser ring. These vanes are shaped in
+such a way that the channels between them gradually increase in area, Fig. 10. As
+the liquid passes through these channels, its velocity energy is converted into
+pressure energy. The liquid is then discharged either into a concentric casing (A)
+or into a volute casing (B) where further velocity-pressure conversion takes place.
+Since the flow of liquid in volute and diffuser pumps is away from the centre,
+these pumps are often classified as radial flow centrifugal pumps.
+
+                                                                                      FIGURE 10 (a), (b)
+                                                                                      Diffuser Pumps
+
+
+
+
+IMPELLER DESIGNS
+
+Centrifugal pumps are also classified according to their impeller design. There are
+three basic configurations, which are common. The three basic styles are shown
+in Fig. 11. They are (a) open, (b) semi-closed and (c) closed.
+       432       B1 •Third Class • SI Units
+
+
+
+
+FIGURE 11 (a), (b), (c)
+Impeller Designs
+
+
+
+
+                                  •   Open impeller: From the impeller hub, the vanes extend radially,
+                                      without shrouds or cover plates.
+
+                                  •   Semi-open (or Semi-closed) impeller: Vanes extend radially from the
+                                      hub, but one side has a cover plate.
+
+                                  •   Closed impeller: Vanes extend from the hub, and both sides are
+                                      protected by shrouds or cover plates.
+
+                          The open and semi-open impellers are normally used on small centrifugal
+                          pumps, where the liquid being pumped contains some particles or solids. Such
+                          services could be sump pumps, slurry pumps, or even sludge pumps. They allow
+                          larger particles to pass through the impeller, which would become lodged in a
+                          fully closed design. Due to internal leakage and recirculation, these impeller
+                          designs are often less efficient than closed impeller designs. In larger pumps
+                          where the area between the vanes is larger, closed impeller designs are used,
+                          because they are more efficient. Multistage pumps are typically closed impeller
+                          designs.
+                                             Chapter 12 • Pump Designs and Operation       433
+
+
+
+
+OBJECTIVE 4
+Describe centrifugal pump arrangements, including vertical,
+horizontal, single and double suction, opposed impellers, multi-
+staging, split and barrel casings.
+
+
+
+
+VERTICAL PUMPS
+
+
+Centrifugal pumps are also classed according to the arrangement of their
+mechanical parts. The most common arrangements are vertical and horizontal
+pumps. Vertical pumps have a vertical shaft. The motor or turbine is usually on
+the top, with the pump being below. The pump assembly often is immersed in
+the fluid being pumped. They can have one or multiple stages. The vertical pump
+in Fig. 12 is a large mixed flow type.
+
+                                                                                  FIGURE 12
+                                                                                  Vertical Pumps
+      434      B1 •Third Class • SI Units
+
+
+
+
+                          HORIZONTAL PUMPS
+
+
+                          Horizontal pumps are the most common, with the motor, shaft and pump
+                          running horizontal to the mounting surface. Fig. 13 shows a typical horizontal
+                          pump arrangement.
+
+FIGURE 13
+Horizontal Single Stage
+Centrifugal with Ball
+Bearings
+
+
+
+
+                          SINGLE AND DOUBLE SUCTION
+
+
+                          The single suction pump as the name implies has a single suction as in the pump
+                          above in Fig. 13. Any imbalance of thrust is taken care of by mechanical means,
+                          such as a thrust bearing. A double suction pump has two suctions, as in Fig.14.
+                          The symmetry of suction and discharge passages balances out most axial forces.
+                          A small thrust bearing absorbs the remaining imbalance in thrust.
+                                            Chapter 12 • Pump Designs and Operation       435
+
+
+
+                                                                                FIGURE 14
+                                                                                Double Suction Pump
+
+
+
+
+OPPOSED IMPELLERS
+
+
+Pumps such as the two stage volute pump in Fig. 15 can have impellers mounted
+opposed to each other to balance out thrust forces.
+
+                                                                                FIGURE 15
+                                                                                Two-Stage Volute
+                                                                                Pump with Opposed
+                                                                                Impellers
+                                                                                (Courtesy of Goulds
+                                                                                Pumps Inc.)
+      436      B1 •Third Class • SI Units
+
+
+
+
+                        MULTI-STAGE PUMPS
+
+
+                        The pressure developed by a centrifugal pump with a single impeller is limited to
+                        about 1000 kPa. Many pumps, such as boiler feedwater pumps, are required to
+                        deliver much higher discharge pressures. To obtain the higher pressures,
+                        centrifugal pumps are equipped with two or more impellers operating in series.
+                        The discharge of one impeller is connected to the suction of the next impeller.
+                        These pumps are classed as multi-stage pumps. The unit in Fig. 16 is a five-stage
+                        volute pump.
+
+FIGURE 16
+Five-Stage Volute
+Pump
+
+
+
+
+                        SPLIT CASINGS
+
+
+                        Centrifugal pump casings may be split horizontally, vertically or diagonally. A
+                        horizontally split casing, also called an axially split casing, is shown in Fig. 17.
+                        The suction and discharge nozzles are usually in the lower half of the casing. The
+                        upper half can be easily lifted for inspection.
+                                               Chapter 12 • Pump Designs and Operation         437
+
+
+
+                                                                                     FIGURE 17
+                                                                                     Volute Pump With
+                                                                                     Horizontally Split
+                                                                                     Casing
+
+
+
+
+BARREL CASINGS
+
+For multi-stage pumps of the volute or diffuser type with discharge pressures
+above 10 000 kPa barrel casings are used to avoid the difficulty in maintaining a
+tight joint between the halves of a horizontally split casing and the sections of
+radially split casings.
+
+The barrel casing consists of an inner casing fitted in an outer casing. The space
+between the two casings is subjected to discharge pressure, which tends to hold
+the sections of the inner casing together. The inner casing may be made up of
+two halves, horizontally joined, or a number of sections with circumferential
+joints. The outer casing, the barrel, has no horizontal joints. It has removable
+heads at each end.
+                                                                                     FIGURE 18
+                                                                                     High Pressure Nine-
+                                                                                     Stage Barrel-Type Feed
+                                                                                     Pump
+      438     B1 •Third Class • SI Units
+
+
+
+                       A cross-sectional view of a barrel type boiler feed pump is shown in Fig. 18. The
+                       inner casing is made up of circumferentially joined ring sections. It is fitted into
+                       the outer casing through one end, which is then closed by a head.
+FIGURE 19
+Barrel Pump Casing
+Arrangement
+
+
+
+
+                       The general arrangement of the two casings is shown in Fig. 19. It has an inner
+                       casing contained within an outer barrel casing, which has suction and discharge
+                       nozzles welded into place. The inner casing, which contains the rotor and
+                       diffusers, is made up of casing rings. The rings are held together by means of tie
+                       rods and can be removed from the outer barrel as a unit without disturbing the
+                       driver or the piping. Barrel pumps are well suited to multistage, high- pressure
+                       applications.
+                                                Chapter 12 • Pump Designs and Operation           439
+
+
+
+
+ OBJECTIVE 5
+Describe the design and applications of axial and mixed flow pumps.
+
+
+
+
+AXIAL FLOW PUMP
+
+
+The axial flow pump, Fig. 20, often called a propeller pump, uses an impeller
+with vanes similar to a ship's propeller. The pump develops its head by the
+propelling or lifting action of the vanes on the liquid and the flow of the liquid is
+through the casing, parallel to the shaft. It is usually of vertical design but
+horizontal units are available. As compared to a radial flow pump, the axial pump
+has a low suction lift and develops a relatively low discharge head, but it has a
+large flow capacity.
+                                                                                        FIGURE 20
+                                                                                        Vertical Axial Flow
+                                                                                        Pump
+     440     B1 •Third Class • SI Units
+
+
+
+                      Axial flow pumps have the advantages of compact size and the ability to operate
+                      at high speeds. Their disadvantages include low suction lift capacity and a
+                      relatively low discharge head capability. They are used mainly for low head, high
+                      capacity applications and are available in the single stage design or the multistage
+                      design as shown in Fig. 20.
+
+
+                      MIXED FLOW PUMP
+
+
+                      The mixed flow pump, Fig. 21 combines some of the characteristics of the radial
+                      flow and axial flow pumps. It develops its discharge head by using both
+                      centrifugal force and lift of the vanes on the liquid.
+
+FIGURE 21
+Mixed Flow Pump
+
+
+
+
+                      The mixed flow pump shown in Fig. 21 has a single inlet impeller with the flow
+                      entering the pump in an axial direction and leaving the pump in a direction
+                      somewhere between axial and radial. Although the mixed flow pump in Fig. 21 is
+                      arranged horizontally, this type of pump, like the axial flow type, is frequently
+                      arranged for vertical operation. With the vertical arrangement the pump can be
+                      placed directly in the suction well and thus be primed at all times.
+
+                      Like the axial flow pump, the mixed flow type is used mainly on low head, high
+                      capacity service and like the axial flow pump it may be fitted with variable pitch
+                      impeller vanes.
+                                                Chapter 12 • Pump Designs and Operation           441
+
+
+
+
+OBJECTIVE 6
+Describe the design and components of a multistage centrifugal
+pump, clearly stating the purpose and general design of: wearing
+rings, shaft sleeves, seals, bearings and lubrication components,
+vents and drains.
+
+
+
+WEARING RINGS
+
+
+The rotating impeller of the centrifugal pump must be sealed in the stationary
+casing with a minimum of clearance in order to keep leakage from discharge to
+suction as small as possible. This seal is provided by the flat joint formed by the
+rim around the impeller eye and a matching flat circular surface in the casing, as
+shown in Fig. 22 (a). However, during operation, the continuous leakage of the
+liquid through the joint will slowly wear away the surfaces of this joint and pump
+efficiency will drop off. When the clearance becomes too large, restoration of the
+original clearance will be necessary, either by building up the worn surfaces or by
+replacing the casing and impeller. This, however, will be quite costly for all but
+the smallest of pumps.
+
+The cost of restoration can be considerably reduced by installation of wearing
+rings on the impeller, the casing, or both. The wearing rings are renewable and
+can be replaced at a relatively low cost.
+
+                                                                                        FIGURE 22(a), (b), (c),
+                                                                                                 (d)
+                                                                                        Wearing Rings
+
+
+
+
+When a wearing ring is mounted only on the impeller, Fig. 22 (b), it is made of a
+softer material than that of the casing so that practically all wear is on the ring.
+Similarly, when a ring is mounted in the casing only (c), its material will be softer
+than that of the impeller. Most large pumps are equipped with wearing rings on
+the impeller as well as in the casing (d). A cross-sectional view of a centrifugal
+pump with a double inlet impeller having wearing rings on the impeller and in
+the casing is shown in Fig. 23.
+       442       B1 •Third Class • SI Units
+
+
+
+                          Wearing rings are often made of bronze or cast iron since these materials tend to
+                          wear in a smooth manner. They are installed on the rim of the impeller by either
+                          threading or shrinking. Setscrews are used to prevent them from working loose.
+                          Casing wearing rings consist of either a continuous ring used in vertically split
+                          casings, or of two half rings for horizontally split casings. Split rings can be fitted
+                          onto a ridge or into a groove of the casing which will prevent any axial
+                          movement should the ring work loose.
+
+FIGURE 23
+Impeller and Casing
+Wearing Rings
+(Courtesy of Allis-
+Chalmers Mfg. Co.)
+
+
+
+
+                          Pump Shaft Sealing
+
+                          In order to minimize leakage around the pump shaft where it passes through the
+                          casing, the following means are used:
+
+                                  1. Stuffing boxes
+                                  2. Mechanical seals
+
+                          Stuffing Boxes
+
+                          A stuffing box consists of a cylindrical recess around the shaft that holds a
+                          number of rings of packing, which provide a seal between the casing and shaft.
+                          The packing is held in place by a gland that can be adjusted to compress the
+                          rings. The desired fit is obtained by tightening the adjusting nuts. The bottom or
+                          inside end of the stuffing box may be formed by either the pump casing itself or
+                          by a bottom bushing. The basic construction of a stuffing box with five rings of
+                          packing is shown in Fig. 24.
+                                               Chapter 12 • Pump Designs and Operation         443
+
+
+
+                                                                                      FIGURE 24 (a)
+                                                                                      Stuffing Box with
+                                                                                      Packing
+
+                                                                                      FIGURE 24 (b)
+                                                                                      Stuffing Box with
+                                                                                      Lantern Ring
+
+
+
+
+Packing rings are made of pliable, yet durable materials such as nylon, flax or
+Teflon. Metals such as lead, copper or aluminum are also used. They are wound
+as a foil around an asbestos or plastic core. The packing is usually impregnated
+with a lubricant, which makes the packing self-lubricating during the startup
+period. Packing is supplied in continuous coils of square cross-section, or in
+preformed die-moulded rings.
+
+Packing in stuffing boxes should never be compressed so tightly that leakage is
+completely stopped. The resulting friction would cause excessive heat build-up,
+the packing would burn up and the shaft could be severely damaged by scoring.
+Instead, a slight leakage of liquid should be allowed to provide lubrication
+between packing and shaft.
+
+When a pump operates with a negative suction pressure, a fully-packed stuffing
+box as in Fig. 24(a) will not provide proper sealing since air would be drawn into
+the casing along the shaft stopping the required leakage of liquid. To provide
+proper sealing, the stuffing box is then fitted with a lantern ring and a sealing
+water connection as shown in Fig. 24(b).
+
+The lantern ring (also called seal cage) is a metal ring with channels machined in
+its inside and outside perimeter, connected by radially drilled holes. It serves to
+distribute sealing liquid under pressure to the packing thus preventing air
+infiltration and providing lubrication. This sealing liquid is usually provided by
+the high-pressure section of the pump casing, either through an external
+connection, Fig. 25, or through an internally drilled passage in the casing.
+
+Lantern rings are also used on pumps handling liquids containing sand, grit or
+other abrasive particles, which could damage the shaft and shorten the life of the
+packing when allowed to enter the stuffing box. Clean sealing liquid provided by
+a separate source or by the discharge side of the pump via a filter or separator
+will then keep the gritty substances out of the stuffing box.
+      444      B1 •Third Class • SI Units
+
+
+
+FIGURE 25
+Pumped Liquid to
+Seals
+
+
+
+
+                        SHAFT SLEEVES
+
+
+                        Shafts are subjected to corrosion, erosion and wear at the stuffing boxes, which
+                        will affect their strength and make effective sealing with packing rings difficult.
+                        Shafts of smaller pumps are usually made of corrosion and wear-resistant
+                        materials for longer life. Renewable sleeves usually protect large pump shafts, as
+                        shown in Fig. 26. The sleeve is secured on the shaft by the shaft nut. Rotation of
+                        the sleeve is prevented by a key, which joins the shaft and the sleeve.
+
+FIGURE 26
+Shaft Sleeve
+
+
+
+
+                        MECHANICAL SEALS
+
+                        Leakage from stuffing boxes is objectionable on pumps handling liquids such as
+                        gasoline, acids, and ammonia. Instead, these pumps are equipped with
+                        mechanical seals, which reduce leakage to a minute amount. They are also used
+                        on pumps where stuffing boxes cannot offer adequate leak protection such as
+                        high-pressure pumps.
+                                                 Chapter 12 • Pump Designs and Operation           445
+
+
+Basically a mechanical seal consists of two flat rings each with a polished flat
+sealing surface. The rings are perpendicular to the pump shaft and the sealing
+faces rotate on each other. One of the rings is called the sealing ring. It is made
+of a carbonaceous (carbon based) material such as graphite, and it is held in
+position by a spring. The other ring, its face in contact with that of the sealing
+ring, is called the mating ring. It is made of hard material such as stellite, ceramic,
+and so on. Mechanical seals may be divided into two general types: the rotating
+seal has a rotating seal ring and the stationary seal has a stationary seal ring.
+
+Rotating Mechanical Seal
+
+A cut-away view of a rotating mechanical seal is shown in Fig. 27. In this seal,
+leakage between sealing ring and shaft is prevented by a Teflon wedge ring;
+between mating ring and seal housing coved by a flat Teflon ring. The seal
+housing is provided with a quenching liquid inlet as required on pumps operating
+with a negative suction pressure. The liquid supplied to the seal prevents air
+infiltration and provides lubrication and cooling. If the liquid pumped is clear,
+the quenching liquid can be drawn directly from the pump discharge but if the
+liquid contains particles of foreign matter, a separator should be installed in the
+quenching line.
+
+                                                                                          FIGURE 27
+                                                                                          Rotating Seal
+                                                                                          (Courtesy of John
+                                                                                          Crane Co.)
+
+
+
+
+                                                                                          FIGURE 28
+                                                                                          Rotating Seal
+      446         B1 •Third Class • SI Units
+
+
+
+                           In the rotating seal sketched in Fig. 28, the sealing ring and spring are held in
+                           place by a shell, which is fastened to the pump shaft with a setscrew. Therefore
+                           the sealing ring will turn with the shaft. The mating ring, however, is held
+                           stationary within the pump casing.
+                           As the pump shaft turns, the rotating sealing ring is forced against the mating
+                           ring, thus preventing leakage between the faces. “O” ring type seals prevent
+                           leakage between the casing and the mating ring and between the shaft and the
+                           sealing ring.
+
+                           Stationary Mechanical Seal
+
+                           In this type of seal, the shell containing the springs and sealing ring is held
+                           stationary in the annular space of the pump housing, as sketched in Fig. 29. The
+                           mating ring is fastened rigidly to the shaft, usually against a shoulder, so that it
+                           rotates with the shaft. The springs force the sealing ring against the mating ring
+                           so leakage between the faces is prevented. “O” rings are used to prevent leakage
+                           between the sealing ring and the shell and between the mating ring and the shaft.
+
+FIGURE 29
+Stationary Seal
+
+
+
+
+                           The choice of materials used for sealing and mating rings depends on many
+                           factors such as type of liquid pumped, temperature, pump speed and seal design.
+                           The friction between the faces of these rings should be kept as small as possible.
+                           Materials commonly used are bronze, carbon graphite, ceramics, stellite and
+                           tungsten carbide.
+
+                           When a pump is equipped with mechanical seals, the following precautions
+                           should be taken before and during operation:
+
+                                   1. Never run the pump unless it is completely filled with liquid.
+
+                                   2. Vent all air out of the seal housings before start up.
+
+                                   3. Make sure an adequate flow of quenching or cooling liquid is flowing
+                                      to the seals.
+                                                 Chapter 12 • Pump Designs and Operation   447
+
+
+It is extremely important that the seals never run in a dry condition because this
+causes the faces to score and become grooved. Dry running seal faces are often
+indicated by a squealing sound. Absence of this sound should not be interpreted
+as an indication that sufficient liquid is supplied to the seals. A leaking seal may
+be caused by:
+
+        1. Seal faces that are scored or grooved.
+
+        2. Distortion of the rings due to unevenly tightened bolts of the seal
+           housing gland.
+
+        3. “O” ring seals or other gaskets that are cut or nicked during
+           installation.
+
+        4. Misalignment of piping resulting in distortion of pump parts.
+
+        5. Excessive pump shaft vibration.
+
+
+PUMP BEARINGS
+
+The functions of the bearings of a centrifugal pump are: (1) to support the shaft
+carrying one or more impellers, (2) to allow the shaft to rotate with a minimum
+of friction, and (3) to keep the rotating shaft and impellers in correct position
+within the stationary parts of the pump. Pump bearings can be divided into two
+basic types: sleeve and shell bearings, and ball and roller bearings.
+
+Sleeve And Shell Bearings
+
+The bearings of small pumps usually consist of bronze bushings or sleeves fitted
+around the shaft with a small clearance, and held in place by the bearing brackets
+attached to the casing. On larger pumps the sleeve-type bearing consists of two
+half-shells made of cast-iron or steel and lined with babbitt, shown in Fig. 30.
+This bearing is usually self-aligning so that it adjusts itself automatically to small
+changes in shaft position.
+
+Sleeve and shell bearings are usually oil-lubricated. On small pumps drip
+lubricators supply the oil to the bearings. Medium-sized pumps use the lower
+part of the bearing housing as an oil reservoir and the oil is supplied to the
+bearing by endless chains or rings riding on the shaft, as shown in Fig. 28. Large
+pumps are usually equipped with a shaft-driven oil pump, which supplies the
+bearings with oil under pressure. The system usually has an oil tank as well as oil
+filters and coolers. A standby pump may also be supplied.
+      448       B1 •Third Class • SI Units
+
+
+
+FIGURE 30
+Self-Aligning Shell
+Bearing
+
+
+
+
+                         Ball And Roller Bearings
+                         Ball and roller bearings, also called anti-friction bearings, have replaced sleeve
+                         bearings in many modern pump designs. Ball bearings of single- or double-row
+                         design are mostly used on small and medium sized shafts; roller bearings are
+                         widely used on larger shafts. Anti-friction bearings may be lubricated either by oil
+                         or grease. Fig. 31 shows a single-stage centrifugal pump fitted with oil lubricated,
+                         single-row ball bearings.
+
+FIGURE 31
+Single-Stage
+Centrifugal Pump with
+Ball Bearings
+
+
+
+
+                         VENTS AND DRAINS
+
+                         All centrifugal pumps are fitted with a drain line to allow the casing to be drained
+                         of the operating fluid. The drain line is fitted with an isolation valve as near the
+                         pump casing as is practical. A vent line is also connected to the top of the casing,
+                         also with an isolation valve. The vent valve can be opened when the drain valve
+                         is open to enable the pump casing to completely drain. The drain valve can be
+                         closed and the suction valve opened, when filling the pump again. The vent valve
+                         is closed when liquid reaches that point. The vent and drain piping is a very
+                         necessary part of any pumping system.
+                                                Chapter 12 • Pump Designs and Operation         449
+
+
+
+
+ OBJECTIVE 7
+Explain design features that eliminate thrust in large centrifugal
+pumps.
+
+
+
+
+AXIAL THRUST
+
+
+During operation a single-inlet impeller is subjected to hydraulic forces, which
+create an axial unbalance. This is illustrated in Fig. 32, which shows that the area
+of the eye of the impeller is subjected to suction pressure while the partial shroud
+on that side and the full shroud on the opposite side are subjected to discharge
+pressure. The resulting imbalance causes an axial thrust towards the suction that
+tends to move the impeller out of its proper position in the casing.
+
+                                                                                       FIGURE 32
+                                                                                       Unbalanced Axial
+                                                                                       Thrust
+
+
+
+
+On low capacity, single-stage pumps, axial movement of the impeller is usually
+prevented by installation of a thrust bearing on the shaft. On larger capacity,
+single-stage pumps, however, the axial imbalance is eliminated by one of the
+following methods.
+
+Single-Inlet Impeller with Backside Wearing Ring and Balancing
+Holes
+
+As shown in Fig. 31, the single-inlet impeller is equipped with a wearing ring on
+its backside with the same diameter as the one on the suction side. By connecting
+the space inside this ring to the suction side by means of balancing holes, axial
+balance is achieved.
+      450      B1 •Third Class • SI Units
+
+
+
+                        Double-Inlet Impeller
+
+                        By using a double-inlet impeller the forces on the impeller are theoretically
+                        balanced, as shown in Fig. 33. In practice, the flow to each eye is not always
+                        equal so a light thrust bearing is still required.
+FIGURE 33
+Balanced Axial Thrust
+
+
+
+
+                        Opposing Single-inlet Impellers
+
+                        On multi-stage pumps with single-inlet impellers, the axial thrust can be
+                        eliminated by the use of opposed impellers. The inlets of one half of the
+                        impellers face in one direction, the other half in opposite direction, Fig. 13 and
+                        14. With this arrangement, axial thrust on the first half of the impellers is
+                        counter-acted by the opposing axial thrust on the second half.
+
+                        On multi-stage pumps having the single-inlet impellers all facing in one direction,
+                        the axial thrust toward the suction end of the pump will be theoretically equal to
+                        the sum of the individual impeller thrusts. This total thrust is partially or fully
+                        counter-acted by one of the following hydraulic balancing devices: a balancing
+                        drum, a balancing disc or a combination of drum and disc.
+
+                        Balancing Drum
+
+                        A balancing drum, illustrated in Fig. 34, is installed on the shaft between the last
+                        impeller and the balancing chamber, which is connected to the suction side of
+                        the pump. The drum rotates inside the stationary member of the balancing
+                        device, the balancing drumhead. The drum and the head are separated by a small
+                        clearance allowing some leakage from the high-pressure side of the pump to the
+                        low-pressure chamber.
+
+                        The drum is subjected to two forces: the discharge pressure acting on area B and
+                        the suction pressure acting on area C. Since the first force is greater than the
+                        second, an axial thrust is produced toward the discharge side of the pump. This
+                        thrust counter-acts the axial thrust exerted on the impellers.
+                                             Chapter 12 • Pump Designs and Operation        451
+
+
+
+                                                                                   FIGURE 34
+                                                                                   Balancing Drum
+
+
+
+
+Balancing Disc
+
+The simple balancing disc consists of a disc mounted on, and rotating with the
+shaft. It is separated from the balancing disc head attached to the casing by a
+small axial clearance. The leakage from the high pressure side of the pump flows
+through this clearance into the low pressure balancing chamber and from there
+to the suction of the pump via a restricting orifice that normally keeps the
+pressure in the balancing chamber well above the suction pressure. A simple
+balancing disc is shown in Fig. 35.
+
+                                                                                   FIGURE 35
+                                                                                   Simple Balancing Disc
+452   B1 •Third Class • SI Units
+
+
+
+               The back of the disc is subjected to the balancing chamber back pressure while
+               the centre part of the front of the disc is subjected to full discharge pressure and
+               the ring area facing the head, to a pressure gradually dropping from discharge
+               pressure to balancing chamber back pressure. The difference in forces acting on
+               the front and back of the disc produces an axial thrust, which balances the axial
+               thrust on the single-inlet impellers. When the thrusts are balanced, the clearance
+               between disc and head will be a specific amount and the backpressure will be
+               maintained at a specific value.
+
+               Should, during operation, the axial thrust on the impellers increase and exceed
+               the thrust acting on the disc, the shaft would move slightly over toward the
+               suction side of the pump causing the clearance between disc and head to be
+               reduced. This will reduce the liquid leakage resulting in a drop in back pressure
+               on the disc, which, in turn, causes the thrust on the disc to increase so that it
+               moves away from the head, increasing the clearance again. The increased leakage
+               builds up the backpressure again until equilibrium in thrusts is reached. The
+               opposite will happen when the thrust on the impellers decreases below the thrust
+               on the disc.
+
+               While the balancing drum provides only counter-thrust, the balancing disc
+               provides not only counter-thrust but it also restores automatically, the position of
+               shaft and impellers if it changes position due to variations in axial thrust. The use
+               of a simple balancing disc, however, has certain disadvantages and it is therefore
+               seldom used. Most multi-stage pumps are now equipped with a combination of
+               balancing drum, and disc. This combination has all the advantages of both
+               hydraulic devices without their disadvantages.
+                                             Chapter 12 • Pump Designs and Operation       453
+
+
+
+
+ OBJECTIVE 8
+Describe a complete piping system for a multistage centrifugal
+pump, including the purpose and design of the automatic
+recirculation (minimum flow) valve.
+
+
+
+CONTROL VALVE SYSTEM
+
+
+It is imperative that the flow thorough a multistage pump be kept above a
+minimum flow rate. The manufacturer of the pump sets the flow rate. Flows
+below this minimum flow result in overheating of the fluid being pumped and
+eventually overheating and damage to the pump components. As it is critical to
+maintain this minimum flow, piping designs incorporate valve arrangements to
+guarantee the minimum flow will be met.
+
+The standard method is to have a separate recirculation control valve, which
+allows for liquid to flow back to the pump suction drum. It is called a control
+valve or control loop system. For a boiler feed pump it means a recirculation
+line returning to the deaerator. A typical arrangement is shown in Fig. 36. The
+flow-sensing orifice on the suction of the pump sends a signal to the FIC (flow
+controller). The FIC will open the regulation control valve if the flow drops
+below the FIC set point. The control valve allows liquid to be returned to the
+deaerator, or recirculated. When the flow is above the set point of the FIC the
+control valve will be closed.
+
+The total flow will be sent to the boiler.
+
+                                                                                  FIGURE 36
+                                                                                  Pump With Check
+                                                                                  Valve and Separate
+                                                                                  Recirculation Control
+                                                                                  Valve
+     454      B1 •Third Class • SI Units
+
+
+
+                       Automatic Recirculation Valve System
+
+                       Another way of accomplishing the same thing is shown in Fig. 37. It uses an
+                       automatic recirculation valve. This is a combination check valve and minimum
+                       flow valve in one unit. Below the pump minimum flow, the check valve (disc) is
+                       closed and the bypass valve is open. When the check valve opens, the bypass
+                       element gradually shuts. Thus the pump’s minimum flow is always maintained.
+                       The ARC valve is sized specifically to match the flow rate of the pump.
+
+FIGURE 37
+Pump With Automatic
+Recirculation Valve
+
+
+
+
+                       Fig. 38 shows a cutaway of an automatic recirculation valve. This view shows the
+                       valve in the recirculation position, with the main flow disc closed and the
+                       recirculation or bypass valve open.
+
+
+FIGURE 38
+ARC Valve Cutaway
+                                               Chapter 12 • Pump Designs and Operation        455
+
+
+
+
+ OBJECTIVE 9
+Explain proper priming and start-up procedures and considerations
+for pumps.
+
+
+
+
+PRIMING OF PUMPS
+
+
+The term “priming,” as used in connection with pumps, simply means the filling
+of pump casing and suction line with the liquid to be pumped, before the pump
+is started. Positive displacement pumps, reciprocating and rotary, are self-priming
+for total suction lifts up to about eight metres at sea level when in perfect
+condition. But with long suction lines, high lifts, or poor mechanical condition,
+they must be primed.
+
+Centrifugal pumps are not self-priming. They must be primed before start-up
+otherwise the impeller will simply churn air and no suction will be produced.
+Also, when the pump is started without proper priming, the mechanical seals will
+run dry causing the seal faces to score or, if stuffing boxes are used, shaft and
+packing rings may wear. Some of the methods used to prime a centrifugal pump
+are shown in Fig. 39.
+                                                                                      FIGURE 39
+                                                                                      Pump Priming Methods
+
+
+
+
+During priming of a centrifugal pump, the discharge valve is closed. When the
+pump is below the source of supply, as in Fig. 39A, the pump has positive
+suction head. It is primed by opening the air vent valves on the pump casing,
+then slowly opening the suction valve. The incoming liquid forces the air out of
+the casing. When the liquid flows through the vents, they can be closed. The
+pump is then primed and ready to be started.
+456   B1 •Third Class • SI Units
+
+
+
+               When the pump is located above the source of supply, (pump has suction lift),
+               various methods of priming can be used. The suction line should be equipped
+               with a foot valve, a flap-type valve attached to the lowest part of the suction line.
+               The foot valve acts as a check valve. The foot valve allows the liquid to enter the
+               line but prevents liquid from draining out of the line.
+
+               Fig. 39 B shows how the pump can be primed by filling suction line and casing
+               with liquid supplied through a bypass around the discharge valve. Vents are kept
+               open until the liquid escapes. In C, the suction line and casing are filled by liquid
+               supplied through an auxiliary line. In D, a separate priming pump is used to draw
+               the air from the casing, creating a vacuum, which draws the liquid in through the
+               foot valve. The same result can be achieved by the use of an ejector as shown in
+               E.
+
+               Capacity Regulation of Pumps
+
+               Reciprocating and rotary pumps are classified as positive displacement pumps,
+               which means that, at a constant speed, they move a specific amount of liquid
+               regardless of pump head. Varying their speed usually regulates the capacity or
+               flow rate through these pumps. The capacity of centrifugal pumps, however,
+               changes when the pump head is changes. Hence, this pump is not a positive
+               displacement pump. When the head is increased, the capacity of the pump
+               decreases and when the head is lowered, the capacity increases. When the head is
+               increased so much that it exceeds the design head of the pump, the output drops
+               to zero.
+
+               Varying the speed can regulate the capacity of a centrifugal pump but this
+               requires a pump driver capable of varying its speed (steam turbine, internal
+               combustion engine, variable speed electric motor (VFD), etc. Most centrifugal
+               pumps are driven by a constant speed electric motor.
+
+               When driven by a constant speed electric motor, the capacity of volute and
+               diffuser pumps (the radial flow type) can be regulated by adjusting the discharge
+               valve. Throttling the discharge valve increases the flow resistance, thus enlarging
+               the friction head, and reducing the flow. The discharge pressure of the pump
+               will increase moderately, but not enough to endanger the pump as with positive
+               displacement pumps. Even with the discharge valve completely closed, the
+               pressure increase will be well within safe limits.
+
+               When the flow is throttled, the power requirement of the radial flow centrifugal
+               pump is also reduced, even with the resulting pressure increase. Advantage is
+               taken of this fact by starting large, electrical motor-driven centrifugal pumps with
+               closed or nearly closed discharge valve. Since the no-flow power requirement is
+               relatively small, excessive power surging during start-up can be avoided.
+                                               Chapter 12 • Pump Designs and Operation   457
+
+
+The power requirement of axial and mixed flow centrifugal pumps, when
+operated at low capacity, is actually higher than at full capacity. These pumps
+should always be started with the discharge valve wide open.
+
+Caution
+
+Never run a centrifugal pump continuously with the discharge valve completely
+closed. The mechanical power applied to the impeller is dispelled as friction to
+the water trapped and churned about in the casing. This friction causes
+overheating of the water to the point where it turns into steam, which may result
+in damage to the pump. This is known as cavitation due to friction.
+
+Always operate a centrifugal pump with its suction valve wide open. Never use
+the suction valve for flow control. Throttling or closing of the suction valve
+starves the impeller of its supply of water. The casing becomes partially empty
+resulting in excessive vibrations, which may ruin the bearings. The lack of liquid
+may also damage mechanical seals and stuffing boxes. If the water temperature
+is high enough, this reduction in pressure can cause cavitation to occur.
+

@@ -1,0 +1,1382 @@
+Part B1                             CHAPTER 6
+
+             Burner Designs and
+                Supply Systems
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Describe a complete fuel gas supply system from fuel gas header to burner
+          and explain the function of each component, including control and shut-off
+          valves, auto-vents, and instruments. State the typical operating pressures.
+
+       2. Describe the design and operation of spud and ring burners, and explain high-
+          efficiency, low NOx designs.
+
+       3. Describe a complete fuel oil supply system from storage tanks to burners and
+          explain the function of each system component.
+
+       4. Describe the design and operation of air, steam, and mechanical atomizing
+          burners.
+
+       5. Describe a coal supply system from stockpiles to burners for a typical
+          pulverized coal furnace.
+
+       6. Describe the design and operation of a pulverized coal burner and explain
+          turbulent vertical, tangential, and cyclone furnaces.
+
+       7. Describe the design and operation of impact, ball, ball-race, and bowl mill
+          pulverizers.
+
+       8. Describe the designs and operation of underfeed, crossfeed, and overfeed
+          furnaces for burning solid fuels.
+
+
+
+
+                                                                          189
+                                         Chapter 6 • Burner Designs and Supply Systems          191
+
+
+
+
+ OBJECTIVE 1
+Describe a complete fuel gas supply system from fuel gas header to
+burner and explain the function of each component, including control
+and shut-off valves, auto-vents, and instruments. State the typical
+operating pressures.
+
+
+
+GAS FIRING SYSTEM
+
+
+The natural gas piping arrangement for a steam generator is illustrated in Fig. 1.
+The gas enters the plant at a pressure of approximately 280 kPa. There is a
+manually operated shutoff valve at the point of entry to the plant where the gas
+supply can be shut off completely in case of fire or other emergency.
+                                                                                     FIGURE 1
+                                                                                     Natural Gas Piping
+                                                                                     Arrangement
+
+
+
+
+A gas flow meter is installed downstream from the manual shutoff valve in order
+to measure the flow of gas to the burners. The gas then flows through an
+automatic shutoff station, which has two automatic shutoff valves and an
+automatic vent valve, commonly termed "double block and bleed" arrangement.
+If abnormal conditions occur, such as low gas pressure or loss of combustion air
+supply, the automatic shutoff valves will close and the vent will open.
+      192     B1 •Third Class • SI Units
+
+
+
+                       Situated between the two shut-off valves are the pilot burner takeoff line and, in
+                       this case, the main burner flow control valve. The main burner control valve
+                       varies the amount of gas flowing to the burners in accordance with the boiler
+                       load. Each main burner is equipped with a shutoff cock immediately at the
+                       burner to enable individual burners to be put into or taken out of service as
+                       required.
+
+                       The pilot burner takeoff line is equipped with a pressure reducing station where
+                       the pressure of the gas flowing to the pilot burners is reduced from 280 kPa to
+                       20 kPa. The pilot gas then flows through a remotely controlled shutoff station
+                       consisting of a double block and bleed arrangement. It has two shutoff valves
+                       and a vent valve. The vent valve is arranged to open when the pilot burner valves
+                       on that particular burner deck close. The other burner decks (not shown in Fig.
+                       1) are each equipped with a similar remote shutoff station for their pilot burners.
+                       In addition, there is a manual pilot cock at each individual pilot burner.
+
+                       The main burner flow control valve varies the main burner gas pressure from 7
+                       to 70 kPa, depending on the boiler load; that is, at full load the main burner
+                       pressure is 70 kPa.
+
+                       The actual controls furnished with a gas-fired boiler combustion system may vary
+                       depending upon insurance carrier requirements and the manufacturer’s
+                       specifications for that model of boiler. A typical gas train for safety and control
+                       of a gas-fired boiler is shown in Fig. 2. Only one main gas valve is required since
+                       this is a low-pressure, heating boiler.
+FIGURE 2
+Gas Supply Train
+                                         Chapter 6 • Burner Designs and Supply Systems           193
+
+
+The picture in Fig. 3 illustrates a gas supply train with additional main gas cock,
+the main gas valve operated by a motorized mechanism rather than a diaphragm-
+solenoid type and a gas line vent valve.
+                                                                                      FIGURE 3
+                                                                                      Gas Supply Train
+
+
+
+
+This solenoid vent valve is normally open for venting gas, should any be present
+in the main gas line, when the gas valves are de-energized. The vent valve closes
+when the main gas valves are energized, it being a normally open solenoid valve.
+
+Safety devices and fittings are common to each of the gas supply trains
+illustrated. They are as follows:
+
+       1. The gas pilot pressure regulator reduces the incoming header gas
+          pressure. To ensure a satisfactory pilot flame, the downstream gas
+          pressure is held constant by this regulator.
+
+       2. The main gas pressure regulator controls the gas pressure at a higher
+          setting than the pilot regulator, which produces a steady flame
+          yielding the highest combustion efficiency.
+
+       3. A low gas pressure cutoff switch prevents the burner from operating
+          when the gas pressure in the supply line drops below the pressure
+          necessary to maintain a stable flame at the burner. Should the gas
+          pressure drop below the switch setting, contacts will open to break a
+          circuit, which causes the main gas valves to close. This switch is a
+          normally open switch and usually has a manual reset.
+
+       4. The high gas pressure switch contacts are normally closed whenever
+          the main gas line pressure is below a preset pressure. Should the
+          pressure rise above this setting, the switch contacts will open,
+          breaking a circuit causing the main gas valves to close. This safety
+          device ensures stable combustion and correct air-fuel ratio during
+          operation of the boiler. The switch is usually a manual reset type.
+194   B1 •Third Class • SI Units
+
+
+
+                       5. The main gas valves are ON/OFF, normally closed, single-seated gas
+                          valves. When the electric motors on the valves are energized, the
+                          valves are opened and fuel is provided to the burners. These valves
+                          operate automatically as directed by the boiler programming control.
+
+                       6. The butterfly valve, under the control of the damper motor, regulates
+                          the rate of gas flow to the burner at all loads. The mechanical linkage
+                          for this valve can be seen in Figs. 2 and 3, just above the butterfly
+                          valve. The linkage is connected to the same motor that opens and
+                          closes the air dampers, controlling the amount of combustion air to
+                          the boiler. Larger boilers will use air operated control valves to
+                          achieve this type of control.
+                                         Chapter 6 • Burner Designs and Supply Systems          195
+
+
+
+
+OBJECTIVE 2
+Describe the design and operation of spud and ring burners, and
+explain high-efficiency, low NOx designs.
+
+
+
+
+GAS BURNER TYPES
+
+
+Since natural gas is already in an atomized state, there is no need for further
+atomization at the burner. However, the burner must be able to control the
+amount of air admitted to burn the gas and also must be able to cause turbulent
+mixing of the gas and air. Most burners have the fuel entering the combustion
+air stream at or near a right angle to promote good mixing. There are several
+different designs of gas burners in use for steam generation and three common
+types are discussed briefly in this module.
+
+Multi-Spud Burner
+
+This burner has eight spuds or jets connected to a circular manifold. Fig. 4 shows
+the multi-spud gas burner.
+
+                                                                                     FIGURE 4
+                                                                                     Multi-Spud Gas Burner
+                                                                                     (Courtesy of Coen
+                                                                                     Company, Inc.)
+       196      B1 •Third Class • SI Units
+
+
+
+                         Gas is supplied to a circular manifold through the windbox to the burner throat.
+                         The ends of these spuds are drilled with small holes through which jets of gas
+                         issue. Combustion air from the windbox to the burner is controlled by means of
+                         register doors or louvres. Each spud is equipped with a shutoff valve so that it
+                         may be removed for cleaning, leaving the other spuds in operation. The burner
+                         may also be equipped with a centrally located oil gun for the burning of oil when
+                         desired.
+
+                         A view of the multi-spud burner showing the burner throat, the position of the
+                         spuds, and the impeller is shown in Fig. 5. The impeller is used to give the proper
+                         flame distribution around the burner throat. The impeller may also be called a
+                         swirl plate, depending upon the burner manufacturer.
+FIGURE 5
+View of Multi-Spud
+Burner From Furnace
+
+
+
+
+                         Fig. 6 illustrates the airflow and flame pattern of a typical multi spud burner. This
+                         burner also has a recirculating flame pattern for low nitrogen oxides (NOx)
+                         emissions.
+
+FIGURE 6
+Operation of Spud
+Type Burner Coen DAF
+Type
+(Courtesy of Coen
+Company, Inc.)
+                                          Chapter 6 • Burner Designs and Supply Systems           197
+
+
+
+Ring Type Burner
+
+In this type, gas is supplied to a ring type manifold, which has numerous gas
+outlets drilled in it. Air is admitted by means of louvres and passes through the
+center of the ring. There it mixes with the gas issuing from the ring outlets. This
+type may also be equipped with a centrally located oil burner. A ring type gas
+burner with removable oil gun is shown in Fig. 7.
+
+                                                                                       FIGURE 7
+                                                                                       Ring Type Gas Burner
+                                                                                       (Courtesy of Erie City Iron
+                                                                                       Works)
+
+
+
+
+High Efficiency Low NOx Burners
+
+Nitrogen oxides (NOx) are emissions, which are formed by combustion at high
+temperatures. The NOx is formed by two methods:
+
+       1. Thermal NOx - The nitrogen and oxygen in the combustion air react
+          at high temperatures to form NOx. The thermal NOx reaction occurs
+          rapidly above 1535°C.
+
+       2. Fuel NOx – The nitrogen in the fuel reacts with the oxygen in the
+          combustion air to form NOx. Natural gas normally has a low nitrogen
+          content. Therefore thermal NOx is the main source of NOx emissions
+          in natural gas firing.
+
+Pollution concerns and high fuel prices have made it necessary to make burners
+more efficient, that use less oxygen and produce less NOx. To use less oxygen,
+very thorough mixing of air and fuel is required. Burner manufacturing
+companies have different ways of achieving these results. Some popular burners
+use mixers or spin plates, separate air zones, as well as feeding the air in stages.
+      198       B1 •Third Class • SI Units
+
+
+
+                         To achieve lower NOx the flame temperature must be kept as low as possible.
+                         This is achieved by using some form of flue gas recirculation. Flue gas
+                         recirculation means mixing of partly burned flue gas with the main flame. Air
+                         staging is also used. The combustion air is fed in several stages, separating the
+                         primary and secondary air to slow combustion. The fuel feed position can be
+                         adjusted to change the flame pattern. Low NOx burners may appear to have a
+                         longer, more orange flame (using natural gas). The flue gas recirculation required
+                         results in a slower burning and cooler flame.
+
+                         Examples of Low NOx Burners
+
+                         The ASR (axial, staged, return flow) Burner, by Babcock Borsig Power, Inc.,
+                         feeds the combustion air in several stages. This separates the primary air and
+                         secondary air to slow combustion. Fig. 8 is an ASR Burner.
+
+FIGURE 8
+ASR Burner
+(Babcock Borsig Power,
+Inc.)
+
+
+
+
+                         The Coen Company DAF (distributed air flow) Burner as in Fig. 6 uses an
+                         isokinetic spinner or swirl plate to generate a recirculation zone. The
+                         recirculation zone results in recirculation of combustion products into the
+                         flames, reducing the flame temperature. The result is a lower O2 content of the
+                         flue gas and lower NOx emissions.
+                                      Chapter 6 • Burner Designs and Supply Systems        199
+
+
+The chart in Fig. 9 reveals the NOx reduction possible using Coen’s DAF
+Technology. The graph compares NOx levels of different DAF burners to a
+standard gas burner on a package boiler. The standard burners run in the 100-
+200 ppm range, while the low NOx designs run in the 25-80 ppm range.
+
+                                                                                FIGURE 9
+                                                                                NOx Reduction
+                                                                                (Courtesy of Coen
+                                                                                Company, Inc.)
+200   B1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 3
+                Describe a complete fuel oil supply system from storage tanks to
+                burners and explain the function of each system component.
+
+
+
+
+               FUEL OIL HANDLING
+
+
+               The handling of heavy fuel oil involves the storage, heating, pumping, and
+               burning of the oil while the handling of the lighter oils involves the same
+               operations with the exception of heating.
+
+               Storage Tanks
+
+               The amount of storage capacity required at any particular plant will depend
+               primarily on the reliability and the rapidity of the oil delivery from the supplier to
+               the plant. If the plant is located in an urban industrial area then storage capacity
+               equal to one week’s supply at maximum consumption should be sufficient.
+               However if the plant is located in a remote area it may be necessary to install
+               storage capacity equal to three weeks’ supply or more at maximum consumption.
+
+               Storage tanks may be installed either above-ground or below-ground. The
+               above-ground storage costs less and creates fewer pumping problems. In
+               addition, all equipment is accessible for maintenance. However, this method of
+               storage requires a good deal of space and the cost of an earth or concrete dyke
+               around the tank or tanks must be considered. This dyke must be of such a size as
+               to contain the total volume of oil stored plus one third. On the other hand,
+               underground storage tanks, which may be of either steel or concrete, allow
+               storage in confined areas and permit the fuel to be stored close to the boiler
+               room.
+
+               An oil storage tank for heavy fuel oil showing the necessary connections appears
+               in Fig. 10. In regard to the piping to or from the tank, it should be noted that
+               galvanized pipe should not be used for oil as sulphur in the oil will react with the
+               galvanizing zinc causing sludge.
+
+               Referring to Fig. 10, the fill line should either extend below the level of the
+               suction inlet or it should be fitted with a loop seal type of trap at the bottom so
+               that it cannot act as a vent for oil vapors when the oil level in the tank is low.
+               The vent pipe should be arranged to drain to the tank and the lower end should
+               not extend more than 25 mm below the uppermost part of the tank. It should be
+                                         Chapter 6 • Burner Designs and Supply Systems         201
+
+
+visible from the fill connection, weatherproof, and clog-proof. Vents on
+above-ground tanks should be fitted with flame arresters.
+
+The scavenging line is used for scavenging an empty tank with air. Plant
+personnel do this before vessel entry. The sludge pump connection allows the
+removal of sludge and water from the tank and the steam smothering line is used
+in the event of fire.                                                           FIGURE 10
+                                                                                      Oil Storage Tank
+
+
+
+
+The manhole is a bolted type with a gasket and should not be used for any
+connections such as return lines or any purpose except inspection, repair and
+cleaning of the tank.
+
+The return line should extend below the level of the suction inlet or it should be
+fitted with a loop seal trap at the bottom so that it cannot act as a vent when the
+oil level in the tank is low.
+
+The heating coil is attached to a removable cover to facilitate removal and repair.
+The amount of steam passing to the coil is regulated by a thermostatic control
+valve according to the temperature of the oil in the suction line. The condensate
+from this coil is discharged through a trap to the sewer.
+
+There are two suction connections with the lower one normally used. The upper
+suction line is only used in emergencies when water collects in the tank up to the
+level of the lower suction line or the lower suction line begins to draw sludge
+from the tank. This is indicated by pump suction filters/strainers becoming
+prematurely restrictive. Sludge is more commonly in heavy oil systems.
+202   B1 •Third Class • SI Units
+
+
+
+               Oil Heating
+
+               The heating of heavy fuel oil takes place in two stages. The first stage is necessary
+               to heat the oil to facilitate pumping and the second stage is necessary to further
+               heat the oil to a temperature high enough to allow atomization in the burners.
+
+               To heat the oil for pumping, a suction heater is used which is installed within the
+               storage tank. This usually consists of a pipe coil through which steam or hot
+               water is passed. If steam is used it should not be above 170 kPa as higher
+               pressures will result in high pipe surface temperatures which will tend to
+               overheat and carbonize the slow circulating oil.
+
+               The condensate from the heating coil should be piped to waste to prevent the
+               possibility of oil entering the boiler feed water system. A closed system of
+               circulating hot water may also be used in the suction heater. Steam coils or
+               electricity heats the hot water and this system prevents both overheating of the
+               oil and contamination of the steam.
+
+               The use of electric heaters installed directly in the tank is not generally approved.
+               The oil temperature required for pumping is usually in the range of from 30°C to
+               55°C.
+
+               The second stage of heating, to allow atomization of the oil, involves heating the
+               oil to between 70°C and 100°C depending on the oil and the burner design. The
+               heaters used for this purpose should be installed in duplicate as close as possible
+               to the burners. They are usually of the shell and tube design using steam as the
+               heating medium as in the tank suction heater.
+
+               Oil Piping Systems
+
+               The piping system includes the storage tank, the piping to and from the burners,
+               and the necessary related equipment such as heaters, pumps, strainers, and
+               control and measuring devices.
+
+               The suction line is equipped with duplex strainers installed before each pump.
+               This type of strainer allows one filter basket to be serviced while the other one is
+               in use.
+
+               The oil preheater in the supply line to the burners raises the temperature of the
+               oil to that required for atomization and a thermostatic control valve controls the
+               steam supply.
+
+               In the event of too high return oil temperature, a thermal overload valve will
+               close and a portion of the oil will bypass the preheater and return directly to the
+               tank. Similarly, oil will be bypassed to the tank if the pressure in the supply line
+               becomes excessive.
+                                         Chapter 6 • Burner Designs and Supply Systems         203
+
+
+
+Oil Pumps
+Mechanical atomization uses oil pressure to break down the oil. The pressure
+required will depend upon the sprayer plate used in the oil burner nozzle and
+upon the quantity of oil needed for the boiler load; typical pressures are from 345
+to 1725 kPa.
+The system in Fig. 11 has two gear type oil pumps, one driven by a steam turbine
+and one electric drive. The steam driven pump is the duty pump with the electric
+being the standby. Each pump is a positive displacement type, which requires a
+pressure relief valve at its discharge. Two pumps are installed in order to prevent
+shutdown in the event that repairs are necessary to the pump in service.
+
+                                                                                      FIGURE 11
+                                                                                      Oil-Handling System
+
+
+
+
+Suction strainers insure clean oil to the pump suctions. Downstream of the
+pumps are heaters and more strainers. The oil is now at operating pressure and
+has been filtered in two steps to remove any contamination.
+The oil now flows to the burners. Control valves open the oil supply to maintain
+the desired flow to the burners. At low flow rates the constant flow cycle control
+valves open and maintain a flow through the system by recycling back to the
+tank. At higher firing rates a smaller flow returns to the tank. Steam-atomizing
+burners use a lower oil pressure; this may range from 15 to 860 kPa.
+      204     B1 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 4
+                        Describe the design and operation of air, steam and mechanical
+                        atomizing burners.
+
+
+
+
+                       OIL BURNER TYPES
+
+
+                       The principal functions of an oil burner are to change the liquid oil into a fine
+                       mist or vapor-like state and then to thoroughly mix this “vapor” with air so that
+                       combustion can take place quickly and efficiently.
+
+                       Mechanical Atomizing Burners
+
+                       This type of burner makes use of the fact that when oil is forced under pressure
+                       through a small orifice into an area of lower pressure; it tends to break into a
+                       spray of fine droplets. The construction of this type of burner is illustrated in
+                       Fig. 12.
+
+FIGURE 12
+Mechanical Atomizing
+Burner
+
+
+
+
+                       Referring to Fig.12, the oil is delivered to the burner nozzle under high pressures
+                       ranging from 480 to 2100 kPa. In the nozzle, the oil is passed through narrow
+                       slots tangent to a swirl chamber, the slots being arranged so that the oil is made
+                       to revolve rapidly in the swirl chamber. The oil is then forced through the nozzle
+                       orifice and leaves as a cone-shaped spray of fine droplets. This type of burner
+                       may be used for any grade of fuel oil, provided that, in the case of the heavier
+                       grades, the oil is preheated to the correct viscosity. Fig. 13 is a sketch of another
+                       mechanical atomizing burner showing the nozzle parts disassembled.
+                                         Chapter 6 • Burner Designs and Supply Systems         205
+
+
+
+                                                                                     FIGURE 13
+                                                                                     Mechanical Atomizer
+                                                                                     With Air Diffuser
+
+
+
+
+1.   Oil inlet      5.   Clamping nut 9. Support yoke         13. Setscrew
+2.   Strainer       6.   Burner tip    10. Clamp screw        14. Support sleeve
+3.   Burner pipe    7.   Atomizer disk 11. Air diffuser       15. Setscrew
+4.   Oil channels   8.   Atomizer nut 12. Adjusting pipe
+
+Steam or Air Atomizing Burners
+
+The steam or air atomizer type burners are widely used. In general, they operate
+on the principle of producing a steam-fuel (or air-fuel) emulsion that atomizes
+the oil through the rapid expansion of the steam when released into the furnaces.
+
+In the steam or air-atomizing burner, the oil is pumped through an orifice and
+then blasted by a jet of high-pressure air or steam. Contact between the oil and
+the steam or air may occur inside or outside the burner tip, depending upon the
+design. Fig. 14 shows the construction of the internal mixing type, also called an
+emulsion atomizer. The oil and the steam are admitted to a mixing chamber and
+the mixture passes through the emulsion tube to the nozzle at the end where it
+emerges as an atomized spray into the furnace.
+
+                                                                                     FIGURE 14
+                                                                                     Steam Atomizer
+                                                                                     Burner, Internal Mixing
+                                                                                     Type
+      206       B1 •Third Class • SI Units
+
+
+
+                          In the external mixing burner shown in Fig. 15, the oil is pumped under pressure
+                          to the central tube of the burner. Compressed air or steam is admitted to the
+                          annular space surrounding the central tube. The air or steam comes in contact
+                          with the oil at the burner tip where atomization takes place.
+
+FIGURE 15
+Steam or Air Atomizing
+Burner, External Mixing
+
+
+
+
+                          The external mixing burner is considered to be easier to clean and less likely to
+                          clog than the internal type, while the internal type gives better flame control.
+                          Pressures required for steam or air atomizing burners range from 140 to 550 kPa
+                          for the oil and from 690 to 1050 kPa for the steam or air.
+
+                          The atomizing steam must be dry, because moisture causes pulsations, which can
+                          lead to loss of ignition. The steam atomizer performs more efficiently over a
+                          wider load range than other types. It normally atomizes the fuel properly down
+                          to 20 percent of rated capacity.
+
+                          The compressed air is supplied in an emergency and on cold start-ups to
+                          substitute for the steam and atomize the oil.
+
+                          Air Atomizing Burner
+                          There is another type of air atomizing burner, which is commonly used in
+                          packaged boilers. This is the low-pressure air-atomizing burner, which uses air
+                          from 7 to 14 kPa and oil at about 35 kPa. A sectional sketch of this burner
+                          appears in Fig. 16.
+
+FIGURE 16
+Air Atomizing Oil
+Burner
+                                           Chapter 6 • Burner Designs and Supply Systems           207
+
+
+A small compressor, which is often belt driven from the forced draft fan motor,
+supplies atomizing, or primary air to atomize the light oil. The oil travels up a
+centre tube and the primary air moves up the outer tube. The air blows the oil
+through an atomizer into a fine spray and swirls the oil mist into the furnace.
+The fuel enters the atomizing stream at or near right angles thus creating a
+shearing action on the fuel as it enters the atomizing stream.
+
+The combustion air, which is also called the secondary air, is blown into the
+furnace by the forced draft fan. The combustion air is swirled in the opposite
+direction to the oil mist and thus the two intermix for good turbulent
+combustion.
+
+Rotary Cup Oil Burner
+
+In the rotary cup burner, as illustrated in Fig. 17, the oil is delivered to a rotating
+cup and centrifugal force then throws the oil from the lip of the cup in the form
+of a conical sheet of liquid which quickly breaks into a spray. Primary air is
+supplied through an annular space around the cup, which is rotating at about
+3500 r/min. The oil pressure required need only be enough to bring sufficient oil
+to the burner, as atomization in this type of burner does not depend upon
+pressure.
+
+The rotary cup oil burner in Fig. 17 is designed for large packaged boilers using
+No. 2 fuel oil.
+                                                                                          FIGURE 17
+                                                                                          Rotary Cup Oil Burner
+208   B1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 5
+                Describe a coal supply system from stockpiles to burners for a
+                typical pulverized coal furnace.
+
+
+
+
+               COAL HANDLING SYSTEMS
+
+
+               Present-day coal handling is highly mechanized or even remotely controlled in
+               some cases; together with the ash removal plant it accounts for a considerable
+               part of the investment cost and is very often the major maintenance item.
+
+               The purpose served by the coal plant is to receive the incoming coal supply,
+               place it on stock, and then transport it from stock to boilers at the time and in
+               the form required. Coal delivery to site could be by water, rail or road, or the
+               power plant may have been located at the source of the coal supply.
+
+               Fig. 18 illustrates a typical coal-handling layout. In side view (a) the subsystems
+               for unloading cars (track hopper) and the reclaim system at the bottom of the
+               pile can be seen. In side view (b), note the sequence of events. The coal is
+               reclaimed and crushed to the proper size in the crusher house.
+
+               The coal is then fed to the surge bin, where in-line magnets remove any metal.
+               The surge bin also has load cells to track tonnage. Samplers are also incorporated
+               for quality checks. From the surge bin the coal is taken by conveyor belt to the
+               in-plant silos, or coal- bunkers.
+
+               The bunkers also have load cells for monitoring levels. Each bunker has a coal
+               feeder, which feeds a pulverizer. The pulverized coal is now in the form of coal
+               dust and is piped into the steam generator for combustion.
+
+               Plan view (c) is an overhead view of the coal handling operation. Note the flow
+               of coal from the track hoppers to the storage pile, the reclaiming system, the
+               crusher house, and the belt feeding system into the plant silos.
+                                       Chapter 6 • Burner Designs and Supply Systems       209
+
+
+
+                                                                                 FIGURE 18
+                                                                                 Views of Coal Handling
+                                                                                 Layout
+                                                                                 (Courtesy of Babcock and
+                                                                                 Wilcox)
+
+
+
+
+Fig. 19 is a photograph of a coal pile, showing the crusher house and conveyor
+belts.
+      210       B1 •Third Class • SI Units
+
+
+
+FIGURE 19
+Coal Storage and
+Handling Area
+(Courtesy of Babcock and
+Wilcox)
+
+
+
+
+                           Fig. 20 shows a layout plan of a power plant coal-handling scheme with the coal
+                           supplies coming in by water or by rail. The coal arrives by rail and is discharged
+                           by a rotary car dumper (or wagon tippler) as shown in Fig. 21. It incorporates a
+                           weigher.
+
+                           The coal arriving by barge is unloaded by crane, Fig. 22, discharged to a belt
+                           conveyor and weighed by a belt scale, Figs. 23 and 24. This operates by
+                           measuring the speed of the belt and the weight on a suspended section of the
+                           carrying run. An integrator relates running weights to belt travel and records the
+                           tonnage of coal handled.
+Chapter 6 • Burner Designs and Supply Systems         211
+
+
+
+                                         FIGURE 20
+                                         Plan of Power Plant
+                                         Coal Handling
+
+
+
+
+                                         FIGURE 21
+                                         Rotary Car Dumper
+
+
+
+                                         FIGURE 22
+                                         Coal Tower with
+                                         Clamshell
+
+
+
+                                         FIGURE 23
+                                         Belt Scale
+      212     B1 •Third Class • SI Units
+
+
+
+FIGURE 24
+Belt Weighing Machine
+
+
+
+
+                        Coal can be fed onto a belt conveyor at any point and can be discharged where
+                        required using a moveable tripper, or by discharge over the head pulley as seen in
+                        Fig. 25. Belt conveyors are the most suitable means of handling the large
+                        quantities of coal required in modern power plants. They can be built to carry
+                        1200 tonnes/h, running at 4.25 m/s and with a maximum incline of about 18°
+                        depending upon the coal handled. The belts used are a composition of rubber
+                        and canvas. This composition has good tensile strength and is resistant to
+                        abrasion and corrosion.
+                                              Chapter 6 • Burner Designs and Supply Systems      213
+
+
+
+                                                                                        FIGURE 25
+                                                                                        Head Pulley Discharge
+
+
+
+
+                                          e
+
+When the incoming coal has reached the main supply conveyor it may then
+either be delivered direct to the boiler bunkers or sent to the stockpile, to be
+recovered when required. Usually the incoming coal will be routed direct to the
+boiler bunkers until these are full and then the remainder sent out to a storage or
+stockpile.
+
+It is essential that the stockpile is large enough to provide a supply of coal to the
+boilers during breaks in the flow of coal delivered to the station. These breaks
+will obviously be frequent and sometimes of long duration. It is usual to operate
+the coal-handling plant only in daylight hours (except in emergencies) and to shut
+down at weekends. Further, the possibilities of coal-supply delays due to bad
+weather or other transport troubles must be taken into account.
+
+Magnetic separators are fitted to the belts discharging into the bunkers to extract
+any tramp iron carried in with the coal from the mine or transport machinery.
+These separators take the form of electromagnets suspended over the moving
+coal or fitted to the discharge pulley on the conveyor belt, as shown in Fig. 26.
+The magnetic material tends to hold to the belt pulley long enough to make it
+discharge separately from the coal so that it can be collected in a separate
+hopper. Screens are fitted in the coal route to the bunkers also to remove timber,
+stone, and oversize coal so that the supply to the pulverizing mills is kept free.
+      214      B1 •Third Class • SI Units
+
+
+
+                         Bunkers are designed to contain fuel for about 12 hours of full-load running and
+                         must be made to resist erosion and also to ensure free flow of coal. Coal will
+                         stick, hang up, or produce “pipe holes” when damp or if the bunker walls have
+                         high friction. Fig. 27 shows this occurring in a supply chute.
+
+                         Bunker walls may be protected against erosion by cladding with sheets of
+                         stainless faced steel (which is expensive) or by covering with a hard facing of
+                         concrete. Sticking coal can be minimized by proper design shape of bunkers and
+                         the use of vibrators.
+
+
+FIGURE 26
+Magnetic Pulley for
+Belt Conveyor
+
+
+
+FIGURE 27
+Rat-Holing and Arching
+In Coal Bunkers
+
+
+
+
+                         Coal Stocking
+
+                         Coal storage may be either active storage, from which firing equipment feeds
+                         directly, or reserve storage to guard against delays in shipment, etc. In the first
+                         place the major requirement is easy access – the shape and depth of the stock is
+                         not important. In the second case the access is not so important but the stock
+                         must be most carefully put down in order to minimize the danger of
+                         spontaneous combustion and to reduce losses due to weathering.
+
+                         Active coal storage may be achieved through the use of a drag scraper. Fig. 28
+                         shows various drag scraper layouts.
+
+                         In stocking, coal is discharged from a conveyor on to one part of the stock area,
+                         and then the scraper bucket is used to distribute it evenly. In reclaiming, the
+                         scraper bucket is unhitched and reversed and then used to scrape the coal back
+                         into an underground receiving hopper.
+
+                         Active storage is also often carried out using traveling conveyors, or traveling
+                         bridges (spanning the stock) with conveyors and reclaiming cranes.
+                                         Chapter 6 • Burner Designs and Supply Systems        215
+
+
+
+                                                                                     FIGURE 28
+                                                                                     Drag Scraper Layouts
+
+
+
+
+Finally a very flexible system can be operated using mobile equipment in the
+form of bulldozers and scrapers such as in Fig. 29. This system can be used for
+active coal storage and also to lay down reserve coal storage. Coal stocks of
+above 3 m will require some compacting to exclude air and the coal density then
+increases.
+
+Reserve Storage - when coal is stocked for extended periods in the open air it
+will deteriorate (lose heating value) by weathering and also there is an
+ever-present danger of spontaneous combustion. Coal when exposed to
+atmospheric air oxidizes slowly. Gases are released, the loss of which reduces the
+heat value of the coal - an average heat loss will be about 1% per year.
+
+                                                                                     FIGURE 29
+                                                                                     Coal Handling With
+                                                                                     Mobile Equipment
+      216       B1 •Third Class • SI Units
+
+
+
+                         The aim when putting down reserve coal stock is to exclude air and moisture as
+                         long as possible. This is best accomplished by packing the coal tightly, using a
+                         mixture of fines with rough coal to fill up all possible air spaces. Fig. 30 shows
+                         how coal piles are layered and packed.
+
+                         The temperature of the stock should be watched, using thermometers set in
+                         pipes in the stock or probes, and the figures recorded. Temperatures of 70°C and
+                         above indicate the threat of fire. Preventive measures are: re-compacting to try to
+                         seal off the air supply if combustion has not yet begun, injection of CO2 as an
+                         extinguishing medium, or digging out the affected coal.
+FIGURE 30
+Layering of Coal Piles
+
+
+
+
+                         Four substances in the coal seem to contribute most to the reactions involved in
+                         weathering, heating, and spontaneous combustion. These are: iron pyrites, water,
+                         oxygen and some of the hydrocarbons. The iron pyrites, water and oxygen
+                         combine to form iron sulphate and sulphuric acid, this in turn triggers carbon
+                         and hydrocarbon reactions with oxygen to produce methane gas.
+
+                         It is impractical to attempt selection of coals low in iron pyrites to improve the
+                         stocking qualities. The practical solution is to use proper storage methods to
+                         exclude the water and oxygen.
+                                          Chapter 6 • Burner Designs and Supply Systems          217
+
+
+
+
+OBJECTIVE 6
+Describe the design and operation of a pulverized coal burner and
+explain turbulent vertical, tangential, and cyclone furnaces.
+
+
+
+
+PULVERIZED COAL BURNERS
+
+
+After the coal has been pulverized, the coal-air mixture passes through suitable
+piping to the burners located at the furnace. The air carrying the coal is known as
+primary air and ranges from 0 to 20 % of the total air requirements. The other
+80-90% is called secondary air and it combines with the primary air and coal at
+the burner. There are three general firing arrangements: horizontal firing, vertical
+firing, and tangential firing.
+
+Horizontal Firing
+
+A horizontal arrangement is shown in Fig. 31. The burner or burners are located
+in the front wall and flame travels horizontally across the furnace.
+
+                                                                                       FIGURE 31
+                                                                                       Horizontal Firing
+
+
+
+
+Other horizontal firing arrangements may have the burners located in the rear
+furnace wall. Burners may be located in both the front and rear walls.
+
+The burner shown in Fig. 32 is used for horizontal firing. It has a central coal
+nozzle with internal ribs, into which the mixture of coal and primary air enters.
+The spiral internal ribs provide uniform distribution and mixture at the burner
+outlet.
+
+The secondary air is admitted to the burner housing surrounding the central
+nozzle through adjustable vanes. This provides turbulence and thorough mixing
+of the secondary air with the coal and air mixture at the nozzle outlet.
+       218        B1 •Third Class • SI Units
+
+
+
+FIGURE 32
+Pulverized Coal Burner
+for Horizontal Firing
+(Courtesy of Combustion
+Engineering –Superheater
+Co.)
+
+
+
+
+                           Vertical Firing
+
+                           In a vertical firing arrangement the burners are located in the furnace arch (top)
+                           and fire vertically downward. The flame then makes a U turn upward, thus
+                           obtaining a longer travel and more time for complete combustion. This is shown
+                           in Fig. 33.
+
+                           Vertical firing was developed initially for the slag-tap furnace to fire downward
+                           on the slag pool to keep it in a molten condition. Subsequently this method has
+                           been successfully used in dry ash removal furnaces as well.
+
+FIGURE 33
+Vertical Firing
+Arrangement
+                                         Chapter 6 • Burner Designs and Supply Systems          219
+
+
+Fig. 34 is a sketch of a multi-tip burner used in the vertical firing arrangement.
+This type uses high velocity secondary air to mix with the lower velocity primary
+air and coal to achieve good combustion.
+
+                                                                                      FIGURE 34
+                                                                                      Burner for Vertical
+                                                                                      Firing
+
+
+
+
+Tangential Firing
+
+The tangential firing arrangement shown in Fig. 35 has burners installed in each
+of the corners of the furnace. The flames from these burners are directed
+tangentially to the center portion of the furnace. As the flames impinge upon
+each other, turbulence is produced and any unburned combustibles in the tail of
+one flame is caught up in the next flame. The tangential burner in Fig. 36
+features two sets of coal nozzles and in addition, has provision for burning gas or
+oil.
+                                                                                      FIGURE 35
+                                                                                      Tangentially Fired
+                                                                                      Furnace
+      220       B1 •Third Class • SI Units
+
+
+
+FIGURE 36
+Tangential Burner
+(Courtesy of Combustion
+Engineering)
+
+
+
+
+                          Cyclone Furnaces
+
+                          The cyclone furnace, shown in Fig. 37, is an arrangement whereby crushed coal
+                          up 6mm size, rather than pulverized coal, is burned. It consists of a water-cooled
+                          horizontal cylinder, which receives crushed coal and primary air at one end. The
+                          primary air enters near the end of the cylinder in a tangential manner and imparts
+                          a whirling motion to the coal.
+
+                          Secondary air with a velocity of about 90 m/s (about 320 km/h) enters the barrel
+                          of the cylinder also in a tangential manner increasing centrifugal action to the
+                          coal particles. As the coal burns the ash is melted into a slag, forming a layer on
+                          the walls of the cyclone. As the coal enters it is thrown against the cyclone walls
+                          by centrifugal force and is scrubbed by the secondary air. Molten slag in excess
+                          of the layer on the cyclone walls drains from the cyclone into the main boiler
+                          furnace and is moved into a slag tank.
+
+                          In this type of firing the greater part of the ash content of the coal is retained, as
+                          liquid slag and fly ash emission from the boiler stack is negligible. Another
+                          advantage of the cyclone furnace compared to pulverized coal firing is the low
+                          power requirement for crushing versus the high power requirement for crushing
+                          and pulverizing.
+                                          Chapter 6 • Burner Designs and Supply Systems           221
+
+
+
+                                                                                        FIGURE 37
+                                                                                        Cyclone Furnace
+                                                                                        (Courtesy of Babcock and
+                                                                                        Wilcox)
+
+
+
+
+The details of a cyclone furnace are shown in Fig. 38, while Fig. 39 illustrates
+three different arrangements of cyclones in relation to boiler furnaces.
+
+                                                                                        FIGURE 38
+                                                                                        Cyclone Furnace
+                                                                                        Details
+                                                                                        (Courtesy of Babcock and
+                                                                                        Wilcox)
+
+
+
+
+Cyclone furnaces may be either bin-fired or direct-fired. In the bin fired system
+the coal is crushed to proper size and then stored in a bin and fed from the bin
+to the cyclone. In the direct- fired system the coal is fed directly from the crusher
+to the cyclone.
+      222     B1 •Third Class • SI Units
+
+
+
+FIGURE 39
+Cyclone Furnace Types
+                                           Chapter 6 • Burner Designs and Supply Systems             223
+
+
+
+
+ OBJECTIVE 7
+ Describe the design and operation of impact, ball, ball-race, and
+ bowl mill pulverizers.
+
+
+
+
+PULVERIZERS
+
+
+A wide variety of devices have been designed to pulverize coals. Each design is
+particularly suitable for a type of coal and application. These pulverizers are
+commonly called mills, and the most common designs are described as follows.
+Tube (or Ball) Mill
+A tube (or ball) mill is a hollow, horizontal cylinder, which rotates on its axis at a
+speed of 18 to 35 r/min. The inside of the cylindrical shell is fitted with heavy
+cast liners and is filled, approximately half full, with forged steel or cast alloy
+balls, ranging in diameter from 25 mm to 51 mm. See Fig. 40.
+
+                                                                                         FIGURE 40
+                                                                                         Tube Mill
+
+
+
+
+The coal is fed into the rotating cylinder and intermingles with the balls.
+Pulverization, through continual cascading of the mixture, results from:
+        •   Impact, as the balls fall on the large pieces of coal.
+        •   Attrition, as particles slide over each other as well as over the liners.
+        •   Crushing, as balls roll over each other and over the liners with coal
+            particles between them.
+      224   B1 •Third Class • SI Units
+
+
+
+                     Referring to Fig. 41, coal enters the air-swept tube mill through the feeder at the
+                     upper left, and is carried out of the mill with the airflow created by the exhauster
+                     at the upper right of the mill.
+
+FIGURE 41
+Tube Mill
+
+
+
+
+                     Hot air is passed through the mill to dry the coal and remove the powdered coal.
+                     The coal from the tube mill is passed through a classifier to regulate the size, or
+                     degree of fineness, of the pulverized coal leaving the mill. The oversized particles
+                     are returned to the grinding zone for re-grinding. This type of mill is particularly
+                     suitable for grinding anthracite and coke.
+
+                     Impact Mill
+
+                     High-speed impact pulverizers (turning at 1200 to 1800 r/min) consist of a series
+                     of hinged or fixed hammers revolving in a chamber that is lined with wear-
+                     resistant, metal plates, as shown in Fig. 42 and Fig. 43.
+
+                     The raw coal is fed into the mill and grinding results from a combination of
+                     impact of the hammers on the larger particles and attrition of the small particles
+                     on each other and across the grinding surfaces. The powdered coal is carried
+                     through the mill by a stream of hot air that is induced by an exhauster fan.
+                                         Chapter 6 • Burner Designs and Supply Systems        225
+
+
+
+                                                                                     FIGURE 42
+                                                                                     C-E Raymond Impact
+                                                                                     Mill
+
+
+
+
+                                                                                     FIGURE 43
+                                                                                     Impact Pulverizer
+
+
+
+
+Ball Race Mill
+
+The ball race pulverizer, as shown in Fig. 44, is a medium speed mill and uses
+mainly crushing and attrition to reduce the size of the coal. These mills are used
+for grinding all grades of coal. The grinding action takes place between two
+grinding rings and a set of steel balls, which are 152 - 300 mm in diameter.
+      226       B1 •Third Class • SI Units
+
+
+
+FIGURE 44
+Ball Race Pulverizer
+
+
+
+
+FIGURE 45
+Diagram of Ball Race
+Mill
+
+
+
+
+                         The upper grinding ring is prevented from rotating and is pressed down upon
+                         the balls by a set of tension springs (Fig. 45). The lower ring is rotated by gears,
+                         which are connected to the mill rotor. Referring to Fig. 44, coal is fed in from the
+                         top and air enters below the pulverizer table and floats the pulverized coal
+                         particles up into the classifier.
+
+                         Bowl Mill
+
+                         The bowl mill pulverizer shown in Fig. 46 is a medium speed mill used for
+                         grinding all grades of bituminous coal. The rollers grind the coal between
+                         themselves and a slowly rotating horizontal table or “bowl”. Bowl mills and ball
+                         race mills work on somewhat similar principles, and are very popular in power
+                         plant applications burning coal.
+Chapter 6 • Burner Designs and Supply Systems      227
+
+
+
+                                         FIGURE 46
+                                         Raymond Bowl Mill
+                                         (Courtesy of Combustion
+                                         Engineering)
+      228     B1 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 8
+                        Describe the designs and operation of underfeed, crossfeed, and
+                        overfeed furnaces for burning solid fuels.
+
+
+
+
+                       UNDERFEED STOKER
+
+
+                       Stokers are classified as overfeed, underfeed, or crossfeed type, depending on
+                       whether the coal is fed into the furnace from above, below, or the side of the
+                       fuel bed.
+
+                       The underfeed method is based on the upward, parallel flow of fuel and air.
+                       Since fresh coal is admitted beneath the burning fuel bed, volatile matter,
+                       moisture, and air pass through the active burning zone, and less soot and smoke
+                       are produced than with overfeed firing. Referring to Fig. 47, the underfeed fuel-
+                       bed section receives fresh coal fed upward between the two tuyeres. The ignition
+                       plane lies between the green coal and incandescent coke.
+
+FIGURE 47
+Underfeed Stoker
+
+
+
+
+                       The underfeed stoker may be of the single retort type or the multiple retort type.
+                       With the single retort type, the coal is fed to the underside of the fuel bed by
+                       means of a ram or a screw. The coal moves along a channel known as a retort,
+                       which extends into the furnace. As the ram fills the retort, the coal spills over on
+                       each side to feed the fuel bed.
+                                         Chapter 6 • Burner Designs and Supply Systems         229
+
+
+The air for combustion is supplied to a chamber on either side of the retort
+below the grates, and then passes through openings in the tuyeres on each side of
+the retort. During the process of combustion, the coal rises in the retort and is
+heated. The volatile compounds contained in the coal are distilled off, and burn
+as they pass through the incandescent portion of the fuel bed at the top. The
+carbon remaining ignites and burns on the side grates. Figs. 48 and 49 illustrate
+the single retort underfeed stoker.
+                                                                                     FIGURE 48
+                                                                                     Single Retort
+                                                                                     Underfeed Stoker
+                                                                                     (Courtesy of Babcock and
+                                                                                     Wilcox)
+
+
+
+
+                                                                                     FIGURE 49
+                                                                                     Single Retort Stoker
+
+
+
+
+The multiple retort stokers feature several retorts, which are inclined from the
+front of the furnace to the rear. Each retort is supplied with coal by a ram and
+the coal moves along the inclined retorts to the rear of the furnace where the ash
+is discharged.
+
+Fig. 50 shows a view of a Detroit Stoker Co. Underfeed Stoker. This stoker, with
+its deep sectional retort and large grate area, is viewed from the furnace.
+      230     B1 •Third Class • SI Units
+
+
+
+FIGURE 50
+Underfeed Stoker
+
+
+
+
+                       Overfeed Stocker
+
+                       An overfeed stoker, shown schematically in Fig. 51, uses the countercurrent flow
+                       of fuel and air, with fuel flowing downward and air flowing upward. The freshly
+                       charged fuel is heated by the burning coal on the grate and by hot combustion
+                       gases rising from the grate. Anthracite and bituminous coals are suitable for this
+                       type of firing.
+
+                       Referring to Fig. 51, the overfeed fuel-bed section receives fresh (green) coal on
+                       the top surface. The ignition plane lies between the green coal and the
+                       incandescent coke.
+FIGURE 51
+Overfeed Fuel-Bed
+                                           Chapter 6 • Burner Designs and Supply Systems           231
+
+
+
+Spreader Stoker
+
+The spreader stoker is the most versatile overfeed method for burning solid
+fuels. A distributor projects the coal through the front wall, which can be a series
+of paddles attached to a rotating shaft below the hopper and distributor.
+Alternatively, jets of air or steam may propel the fuel. Much of the coal is ignited
+in suspension, because most of the volatile matter is distilled off before the coal
+reaches the grates.
+
+To obtain uniform distribution of fuel, advantage is taken of the fact that the
+energy imparted to pieces of coal when stuck by the distributor paddles, varies
+with the size of the particles. The larger pieces fly to the back, the smaller pieces
+fall towards the front.
+
+The grates used can be the stationary, dumping, or continuous discharge
+(traveling) type. The continuous discharge spreader stoker has the advantage of
+higher burning rates than the dumping type, and eliminates periodic dumping of
+ash. Fig. 54 illustrates a spreader stoker. It distributes the coal onto the surface of
+a traveling grate with ash discharged at the front of the furnace.
+
+Fig. 52 illustrates the spreader stoker distributor, or fuel feed, unit. The coal
+leaving the hopper is pushed by a reciprocating feed plate or pusher plate over
+the edge of a spill plate onto the revolving paddles of the rotor. The length of
+stroke of the feed plate may be varied to change the amount of coal entering the
+furnace.
+                                                                                          FIGURE 52
+                                                                                          Spreader Stoker
+                                                                                          Feeder and Rotor
+      232      B1 •Third Class • SI Units
+
+
+
+                         Altering the position of the spill plate or the speed of the rotor changes the
+                         distance the coal is thrown. Moving the spill plate back allows the coal to fall on
+                         the rotor blades sooner; therefore, the blades will throw the coal further into the
+                         furnace. Likewise, increasing the rotor speed will cause the coal to be struck with
+                         greater force by the rotor blades and to travel further into the furnace.
+
+                         Spreader stokers are characterized by rapid response to load changes and the
+                         ability to burn a wide variety of coals.
+
+                         Crossfeed Stocker
+
+                         The crossfeed stoker or traveling grate stoker (Fig. 53) consists of a moving
+                         endless belt, which extends into the furnace from the boiler front. The fuel is fed
+                         by gravity from a hopper onto the front portion of the belt-like grate and burns
+                         as it is carried to the rear of the furnace. By the time the fuel reaches the back
+                         end of the furnace it is completely burned.
+
+FIGURE 53
+Crossfeed or Traveling
+Grate-Stoker
+
+
+
+
+                         The ash is discharged into an ash pit located below the back end of the moving
+                         grate. The grate is driven by means of sprockets and moves slowly (approx. 5
+                         mm/s). The thickness of the fuel bed carried on the grate is established by means
+                         of an adjustable gate, which varies the height of the discharge opening from the
+                         hopper. Air for combustion is supplied by a forced draft fan and passes up
+                         through openings in the grate to the fuel. Frequently, overfire air is supplied
+                         above the grate and this aids in the burning of the volatile compounds that have
+                         been driven off from the fuel.
+
+                         Fig. 54 illustrates the arrangement of the crossfeed stoker. The driving sprocket
+                         is located at the furnace front and the sprocket at the rear is an idler. A constant
+                         speed motor or a steam turbine may be used as the power unit for the drive. A
+                         large portion of the combustion air is supplied at the side of the stoker and
+                         passes up through the grate to the fuel bed. Dampers are used to regulate the
+                         amount of air passing to different sections or zones of the grate. The sections
+                         near the front, where the fuel bed is thick, will require more air than the sections
+                         near the rear where the fuel is almost completely burned. In addition to the air
+                         supplied under the fuel bed, some air is supplied above the grate by means of the
+                         overfeed jets.
+                                          Chapter 6 • Burner Designs and Supply Systems          233
+
+
+
+                                                                                       FIGURE 54
+                                                                                       Crossfeed Stoker
+                                                                                       Arrangement
+
+
+
+
+The traveling-grate stoker, illustrated in Fig. 55, moves like an endless belt at a
+slow speed, carrying the fuel bed from right to left. A coal gate at the back of the
+coal hopper controls the fuel-bed thickness.
+                                                                                       FIGURE 55
+                                                                                       Traveling Grate or
+                                                                                       Crossfeed Stoker
+
+
+
+
+Types of Grates
+
+The terms “chain grate” and “bar grate” merely describe the surface, which
+carries fuel, supports it throughout combustion, and deposits the refuse in the
+ash pit.
+
+The chain grate surface consists of a series of links strung on rods in a staggered
+arrangement. The grate is moved by sprockets turning at variable speeds, in
+conformity with the load on the boiler. As the links travel over the sprockets
+they have a scissor-like action, which tends to loosen any ash clinkers adhering to
+the grate surface.
+      234       B1 •Third Class • SI Units
+
+
+
+                           Furnace arches, located over the fire, as shown in Fig. 56, are necessary in stoker
+                           firing. The arches cause mixing of gases from the rear of the grate with excess air
+                           from the front. The arches also maintain sufficient temperature to support
+                           combustion and radiate heat to the front of the fuel bed to ignite entering fuel
+                           and distill volatile matter off.
+FIGURE 56
+Jet-Ignition Chain-
+Grate Stoker
+(Courtesy of Babcock and
+Wilcox)
+
+
+
+
+                           The bar grate shown in Fig. 57 consists of rows of keys strung on bars which are
+                           in turn carried by sprocket-driven chains.
+
+FIGURE 57
+Traveling Bar Grate
+Surface
+

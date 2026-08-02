@@ -1,0 +1,416 @@
+                                                                         4th Class • Part A1
+
+                                                         CHAPTER 10
+
+
+                                                     Forces & Moments
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Perform calculations using forces and moments, and determine whether or not a system is
+    in equilibrium.
+
+
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Define the moment of a force and its units.
+
+    2. Determine the direction and calculate the magnitude of the moment of a force.
+
+
+
+
+                                                                                               131
+                                                                         Unit 2 • Chapter 10 • Forces & Moments
+132
+
+
+      INTRODUCTION
+      When a force is applied to an object that is either stationary or in motion, the force will change its motion. It
+      may or may not change the direction of motion as well.
+      The term “moments” means the product of a force times the distance from a centre point.
+      This chapter deals with the forces producing moments on beams that are fixed at some point so they will
+      rotate.
+      Students should refer to the chapter Scalars and Vectors, for additional information on forces moving objects
+      in a specific direction.
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 2 • Chapter 10 • Forces & Moments                                                                           133
+
+
+
+  O BJECTIVE 1
+    Define the moment of a force and its units.
+
+
+
+
+FORCE
+A force is the pull or push exerted on a body; it may make a body move or bring it to rest.
+For example, the pulling force of a locomotive on a string of boxcars causes the train to move, whereas the
+pushing force exerted by the brake pads on the rotating wheels causes it to stop.
+When several balanced forces act on a body, no change in movement will take place and the body and system
+of forces is said to be in equilibrium.
+Figure 1 shows a simple pivot type balance with bodies of equal mass W on each side. The system is in equi-
+librium and the cross arm remains horizontal. Each mass exerts a turning eﬀect about the pivot. The mass on
+the right exerts a clockwise turning eﬀect, while that on the left exerts a counterclockwise eﬀect as shown by
+the dotted lines in the diagram. The magnitude of this twisting or turning eﬀect depends upon the:
+     • size of the masses
+     • distance of the suspension points from the pivot or fulcrum
+
+Figure 1          Simple Pivot Type Balance
+
+
+
+
+Moment of Force
+A force, acting at any distance from a point, will tend to produce a rotation around that point. The moment
+or turning moment of a force around a point is equal to the force multiplied by the perpendicular distance
+from the line of force to the point.
+In Figure 2, the moment of force F about point A is F x d. Force is measured in newtons (or kN) and the dis-
+tance in metres. Therefore, the moment of a force will be measured in newton metres (Nm) or kilonewton
+metres (kNm). The moment has a rotational direction also applied to it. This may or may not be required as
+a measure.
+Figure 2          Moment of Force
+
+
+
+
+                                          Fourth Class • Part A1
+                                                                   Unit 2 • Chapter 10 • Forces & Moments
+134
+
+      Example 1:
+      A force of 300 N acts at a perpendicular distance of 2 m from a point. What will be the turning moment
+      produced? What is its direction?
+
+      Solution:
+              Force will produce a clockwise rotation.
+              Moment = Force x Perpendicular distance
+                       = 300 N x 2 m
+                       = 600 Nm clockwise (Ans.)
+
+      Example 2:
+      A force of 200 N acts in the direction shown in Figure 3. What would be the turning moment of this force
+      about point A?
+
+      Figure 3         Directional Force
+
+
+
+
+      Solution:
+              Moment = Force x Perpendicular distance
+                       = 200 N x 2 m
+                       = 400 Nm (Ans.)
+
+
+
+
+                                               Fourth Class • Part A1
+Unit 2 • Chapter 10 • Forces & Moments                                                                            135
+
+
+
+  O BJECTIVE 2
+    Determine the direction and calculate the magnitude of the moment of a force.
+
+
+
+
+DIRECTION OF A MOMENT OF FORCE
+A force, acting at a distance from a point, will produce or tend to produce rotation about a point, with the
+point as centre. This rotation will either be in a clockwise or counterclockwise direction, as shown in Figure
+4. This direction can be determined by imagining what would happen if the force were free to rotate about
+the point.
+Figure 4          Moment Directions
+
+
+
+
+The bar shown in Figure 5 is pivoted at point P. The only forces applied are A and B at point E; they are equal
+in magnitude, but opposite in direction of action. Under this form of loading, the bar will be in equilibrium.
+
+Figure 5          Rotational Equilibrium - Equal Forces
+
+
+
+
+In Figure 6, the forces A and B are equal in magnitude and opposite in direction of action. The forces are
+acting at diﬀerent distances from the pivot point. The moments that the forces are producing are not the
+same. The moment of force A about the pivot point is d1 x A which will be less than the moment of force B
+about the pivot point which is d2 x B. Therefore, the bar is not in equilibrium and will rotate in a counter-
+clockwise direction.
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                       Unit 2 • Chapter 10 • Forces & Moments
+136
+
+
+      Fulcrum
+      A single support about which a bar is free to rotate is called a fulcrum. In Example 3, the support at A would
+      be the fulcrum.
+
+      Equilibrium
+      If the forces and moments of force are such that there is no rotation of the bar, the system is said to be in
+      equilibrium.
+      The conditions for equilibrium are:
+           • upward forces = downward forces
+           • forces acting sideways to the right = forces acting sideways to the left
+           • clockwise moments = counterclockwise moments
+
+
+      Figure 6          Rotational Equilibrium – Unequal Forces
+
+
+
+
+      Figure 7 shows a bar of the same dimensions as that in Figure 6 but the value of the forces A and B have been
+      changed. The moments of the forces taken about the pivot are equal, so the bar is in equilibrium.
+              1 m x 200 N = 200 Nm clockwise moment, due to force A
+              2 m x 100 N = 200 Nm counterclockwise moment, due to force B
+
+      Figure 7          Rotational Equilibrium – Unequal Forces
+
+
+
+
+      Example 3:
+      A bar of negligible mass is supported at A and loaded as shown in Figure 8. What are the clockwise and
+      counterclockwise moments of force at the pivot point, and in which direction will the bar rotate?
+
+      Figure 8          Supported Bar
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 2 • Chapter 10 • Forces & Moments                                                                          137
+
+Solution:
+Taking moments about A:
+        Clockwise moment = 40 N x 2 m
+                            = 80 Nm (Ans.)
+Counterclockwise moment = 100 N x 1 m
+                            = 100 Nm (Ans.)
+Since the counterclockwise moment is greater than the clockwise moment, the bar would rotate in a
+counterclockwise direction. (Ans.)
+
+
+Example 4:
+A bar of negligible mass (Figure 9) is supported on a fulcrum as shown in the sketch. What force (F) is re-
+quired at the right hand side for equilibrium?
+Figure 9          Negligible Mass Bar
+
+
+
+
+Solution:
+Taking moments about the fulcrum, for equilibrium:
+        Clockwise moments = Counterclockwise moments
+                 F x 2 m = 50 N x 1 m
+                        F = 50 Nm
+                            ______
+                             2m
+                          = 25 N (Ans.)
+A downward force of 25 N at the right hand end of the bar is required for equilibrium.
+It should also be noted that there must be an upward force of 50 N + 25 N = 75 N at the fulcrum, since upward
+forces must equal downward forces. Since there are no forces acting sideways to the left or right, the system
+is in equilibrium, because all the conditions for equilibrium are met.
+Note:   In solving moment problems, you should always:
+     • state that you are taking moments about the fulcrum
+     • state that clockwise moments = counterclockwise moments
+     • substitute known values and solve for the unknown value
+
+
+
+
+                                          Fourth Class • Part A1
+                                                                         Unit 2 • Chapter 10 • Forces & Moments
+138
+
+
+      BEAMS
+      A beam may be defined as a rigid member or bar supported in some way so that it is capable of carrying a
+      load or system of loads.
+
+      Simply Supported Beams
+      If the beam rests on supports so that it is free to bend without restriction from the supports, it is called sim-
+      ply supported, as shown in Figure 10.
+
+      Figure 10          Simply Supported Beam
+
+
+
+
+      Point Loads
+      If the loads on the beam can be considered to be concentrated at various points, they are called point
+      loads.
+
+      Conditions for Equilibrium
+      For the beam to be at rest (i.e. in equilibrium), the following conditions must be achieved:
+           • Upward forces = downward forces
+           • Forces acting sideways to right = forces acting sideways to left
+           • Clockwise moments = counterclockwise moments
+
+      Reaction at Supports
+      For equilibrium, the external forces on the beam must be resisted by forces or reactions at the supports.
+
+      Example 5:
+      A 6 m beam is simply supported at each end and carries point loads as shown in Figure 11. Calculate the
+      reactions at each support to achieve equilibrium of the beam.
+      Figure 11         Supported Beam
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 2 • Chapter 10 • Forces & Moments                                                                         139
+
+Solution:
+The end reactions may be considered as upward forces to resist the downward forces; it is normal practice to
+draw the free body diagram (Figure 12), where R1 = reaction at left and R2 = reaction at right.
+Figure 12            Free Body Diagram of Beam
+
+
+
+
+To find R1 and R2:
+Take moments either about R1 or R2. As the moment of force is the product of the force and its perpendicular
+distance from the point about which moments are taken, R1 or R2 or can be eliminated by selecting one or
+the other as the point about which moments are taken, so that the other can be calculated.
+Taking moments about R1:
+The 100 N force is 1 m from R1, so its moment about R1 is 100 N x 1 m = 100 Nm. If the beam were free to
+move about R1, the 100 Nm moment would cause a clockwise rotation.
+The 50 N force is 4 m fromR1, so its moment about R1 is 50 N x 4 m = 200 Nm.
+The reaction force R2 is 6 m from R2 so that its moment about R1 is R2 x 6 m = 6 R2Nm .
+This moment would tend to cause a counterclockwise rotation of the beam about R1.
+For equilibrium:
+         Clockwise moments = Counterclockwise moments
+             100 Nm + 200 Nm = 6 R2Nm
+                     300 Nm = 6 R2Nm
+                             = 300 Nm
+                               _______
+                                 6m
+                             = 50 N (Ans.)
+R1 can now be found by equating upward and downward forces or by taking moments about R2.
+For equilibrium:
+         Upward forces = Downward forces
+            R1 + R2 = 100 N + 50 N
+         R1 + 50 N = 150 N
+                R1 = 150 N - 50 N
+                     = 100 N (Ans.)
+Check:
+Taking moments about R2:
+         Clockwise moments = Counterclockwise moments
+                        R1 x 6 m = (100 N x 5 m) + (50 N x 2 m)
+                                = 500 Nm + 100 Nm
+                                = 600 Nm
+                                = 600 Nm
+                                  _______
+                                    6m
+                                = 100 N (Ans.)
+
+
+
+
+                                             Fourth Class • Part A1
+                                                                        Unit 2 • Chapter 10 • Forces & Moments
+140
+
+      Example 6:
+      A beam 20 m long (Figure 13) is simply supported at each end and carries a load of 10 000 N at the centre of
+      the span. Calculate each reaction by taking moments.
+
+      Figure 13         20 m Beam
+
+
+
+
+      In this case, it is advisable to work in so that the numbers are smaller (1 kN = 1000 N).
+      Taking moments about R1:
+              Clockwise moments = Counterclockwise moments
+                      10 kN x 10 m = R2 x 20 m
+                          100 kNm = R
+                          ________
+                            20 m       2
+                                 R2 = 5 kN (Ans.)
+      Taking moments about R1:
+              Clockwise moments = Counterclockwise moments
+                             R1 x 20 m = 10 kN x 10 m
+                                       = 100 kNm
+                                       = 100 kNm
+                                         ________
+                                           20 m
+                                       = 5k N (Ans.)
+      R1 could have been found by equating upward and downward forces:
+              Upward forces = Downward forces
+                       R1 + R2 = 10 kN
+                     R1 + 5 kN = 10 kN
+                               R1 = 10 kN - 5 kN
+                                 = 5 kN (Ans.)
+      It should also be noted that as the 10kN load is in the centre of the span, its support would be shared equally
+      by R1 and 10 kNR, so that:
+              R 1 = R2
+                  = 10  kN
+                    _____
+                       2
+                  = 5 kN
+              R2 = 5 kN
+
+
+
+
+                                                   Fourth Class • Part A1
+Unit 2 • Chapter 10 • Forces & Moments                                                                         141
+
+Example 7:
+A beam 3 m long is simply supported at each end and carries loads as shown in Figure 14. Calculate the reac-
+tions.
+Figure 14         3 m Beam
+
+
+
+
+Solution:
+Taking moments about R1:
+                           Clockwise moments = Counterclockwise moments
+(400 N x 0.75 m) + (200 N x 1.5 m) + (120 N x 2.5 m) = R2 x 3 m
+                       300 Nm + 300 Nm + 300 Nm = 3 R2m
+                                            900 Nm = 3 R2m
+                                                          Nm m
+                                                 R2 = 900 ____
+                                                           3
+                                                    = 300 N (Ans.)
+
+
+                                  Upward force = Downward forces
+                                         R1 + R2 = 400 N + 200 N + 120 N
+                                     R1 + 300 N = 720 N
+                                                R1 = 720 N - 300 N
+                                                  = 420N (Ans.)
+
+Check:
+Taking moments aboutR2:
+         Clockwise moments = Counterclockwise moments
+                     R1 x 3 m = (400 N X 2.25 m) + (200 N + x 1.5 m) + (120 N + x 0.5 m)
+                       3 R1m = 900 Nm + 300 Nm + 60 Nm
+                               = 1260 Nm
+                            R2 = 1260 Nm
+                                 ________
+                                   3m
+                               = 420 N (Ans.)
+
+
+
+
+                                          Fourth Class • Part A1
+

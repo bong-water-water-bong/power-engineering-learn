@@ -1,0 +1,1227 @@
+Part B2                            CHAPTER 8
+
+   Compressor Theory and
+                 Designs
+
+
+    Here is what you will be able to do when you complete each objective:
+
+
+       1. Explain compressor terminologies, including compression ratio, capacity,
+          staging, intercooling and aftercooling. Explain the effects of moisture in
+          compressed gases. Explain the effects of altitude on the compression
+          process.
+
+       2. Describe the operation and common arrangements of reciprocating
+          compressors, including single-acting, double-acting, tandem arrangements
+          and free piston.
+
+       3. Identify the components of a reciprocating compressor and describe the
+          operation of plate and channel valves.
+
+       4. Describe internal and external lubrication systems for reciprocating
+          compressors.
+
+       5. Describe the design and explain the operating principles of rotary
+          compressors, including sliding vane, rotary lobe, and rotary screw.
+
+       6. Identify the components and controls for a packaged industrial screw
+          compressor.
+
+       7. Describe designs and principles of centrifugal compressors/blowers,
+          including single and multi-stage designs.
+
+       8. Describe designs and principles of axial compressors/blowers.
+
+                                                                      269
+                                             Chapter 8 • Compressor Theory and Designs   271
+
+
+
+
+ OBJECTIVE 1
+Explain compressor terminologies, including compression ratio,
+capacity, staging, intercooling, and aftercooling. Explain the effects
+of moisture in compressed gases. Explain the effects of altitude on
+the compression process.
+
+
+
+COMPRESSOR TERMINOLOGY
+
+
+Compression Ratio
+
+Compression ratio is the ratio of discharge pressure to intake pressure. Both
+must be absolute pressures.
+
+Capacity
+
+Capacity is the quantity of air compressed and delivered by the compressor. This
+is expressed in terms of m3/min of free air. It is also known as free air delivered
+(F.A.D.) or free air capacity.
+
+Staging
+
+A high compression ratio in a single cylinder results in a correspondingly low
+volumetric efficiency and a high discharge temperature. To overcome these
+undesirable features, compression may be carried out in two or more cylinders
+successively. This permits a more moderate compression ratio in each cylinder,
+or stage. This results in an improved volumetric efficiency, but not in a lower
+discharge temperature unless the air is cooled between the stages.
+
+Compressor Displacement
+
+Compressor displacement is the volume swept out by the piston and is expressed
+in cubic metres per minute. If the compressor has more than one stage, the
+displacement is the volume swept out by the first stage piston only as the same
+air passes through all stages in series.
+
+Intercoolers
+
+Intercoolers are used to cool the compressed air between the stages of a multi-
+stage compressor. They are installed to bring the temperature of the compressed
+air below the atmospheric temperature. They condense and remove any
+moisture vapour from the air before it passes to the next stage, which decreases
+the amount of power required to compress the air.
+272   B2 • Third Class • SI Units
+
+
+
+               Cooling the air during compression causes the compression to follow the
+               isothermal process rather than the adiabatic. The work required for an isothermal
+               compression is less than that required for an adiabatic compression. The use of
+               an intercooler to cool the air between stages of compression reduces the power
+               required for compression by 15%, thus increasing the overall capacity of the
+               compressor system.
+
+               Aftercoolers
+
+               Aftercoolers are used to cool the compressed air before it is delivered either to
+               the point of use or to the receiver. The temperature of the compressed air is
+               decreased to below that of the existing atmospheric temperature. This facilitates
+               the removal of moisture and oil vapour from the compressed air stream. If the
+               oil vapor is not condensed and removed, it will have a detrimental effect on air-
+               operated instruments any build up deposits in pipes and reservoirs, which may
+               ignite and explode.
+
+
+                EFFECT OF MOISTURE
+
+
+               Free or atmospheric air always carries moisture as water vapor. The amount
+               depends upon the temperature of the air. Air carrying the maximum amount of
+               water at a certain temperature is said to be saturated. Saturated air, at normal
+               temperature and atmospheric pressure, contains about 0.5 kg of moisture for
+               every 28 m3 of air. This moisture will be carried into the compressor with the air.
+               When the volume of the air is reduced by compression some of the moisture is
+               deposited. The water must be removed from the air because it has a detrimental
+               effect on air-operated instruments and tools and may also freeze in the airlines.
+
+
+                EFFECT OF ALTITUDE
+
+               As the height above sea level or altitude increases, the atmospheric pressure
+               decreases. This means that a compressor installed at a high altitude will require a
+               higher compression ratio to produce the same discharge pressure as would a
+               machine installed at sea level. Furthermore, due to the fact that one kilogram of
+               air occupies a greater volume at higher altitudes than at sea level, a compressor
+               will deliver a lesser mass of air when operated in locations above sea level.
+                                            Chapter 8 • Compressor Theory and Designs   273
+
+
+
+
+OBJECTIVE 2
+Describe the operation and common arrangements of reciprocating
+compressors, including single-acting, double-acting, tandem
+arrangements and free piston.
+
+
+
+RECIPROCATING COMPRESSORS
+
+
+A reciprocating compressor is one in which the air is compressed by a piston
+moving in a reciprocating manner within a cylinder. The cylinder is equipped
+with intake and discharge valves to control the flow of air entering and leaving.
+This type of compressor is used in a wide variety of applications including power
+plant service and commercial, industrial, and mining installations. It is suitable
+for all ranges of pressure.
+
+Reciprocating compressors are made in a variety of designs or arrangements and
+are divided into types according to whether they are:
+
+       •   Single-acting
+       •   Double-acting
+       •   Single-stage
+       •   Two-stage
+       •   Tandem
+       •   Free piston
+
+Single-Acting Compressors
+
+In the single-acting type, compression takes place at one end of the cylinder,
+which gives only one compression stroke for every crankshaft or flywheel
+revolution. In this single-acting compressor, the air is compressed during the
+upward stroke of the piston. During the downward stroke, more air is drawn
+into the cylinder. A single-acting compressor is illustrated in Fig.1.
+       274          B2 • Third Class • SI Units
+
+
+
+FIGURE 1
+Single-Acting
+Compressor
+(Courtesy of Colt
+Industries)
+
+
+
+
+                             Referring to Fig. 1, the numbered parts are as follows:
+
+                                  1.   plate type valve                   6.   crankcase
+                                  2.   cylinder                           7.   crankcase door
+                                  3.   cylinder water jacket              8.   crankshaft counterweight
+                                  4.   automotive type piston             9.   oil screen
+                                  5.   connecting rod.                   10.   low oil pressure alarm
+                                            Chapter 8 • Compressor Theory and Designs           275
+
+
+
+Double-Acting Compressors
+
+Fig. 2 shows the arrangement of a double-acting compressor cylinder. When the
+piston moves to the left, a partial vacuum is formed in the right end of the
+cylinder and air is drawn in through the right hand suction valve. At the same
+time, air is being compressed by the piston and forced out through the left hand
+discharge valve. When the piston reverses and moves to the right, it will
+compress the air to the right of it and force the air through the right hand
+discharge valve. At the same time, air will be drawn into the cylinder through the
+left hand suction valve. Compression and discharge occur on both sides of the
+piston. Therefore, there are two compression strokes per revolution.
+
+                                                                                     FIGURE 2
+                                                                                     Double-Acting
+                                                                                     Compressor Cylinder
+                                                                                     (Courtesy of Worthington
+                                                                                     Corporation)
+
+
+
+
+Single-Stage Compressors
+
+A single-stage compressor may have one or more cylinders, as shown in Fig. 3.
+For compressed air pressure up to 850 kPa or possibly 1000 kPa, the air is
+compressed to the desired pressure in one cylinder, which may be either single-
+acting or double-acting. This arrangement is referred to as single-stage
+compression. If more than one cylinder is used, each cylinder will be the same
+size as the others. The function of each cylinder is to compress air from the
+surrounding atmosphere to the desired final pressure.
+      276      B2 • Third Class • SI Units
+
+
+
+FIGURE 3
+Single-Stage
+Compressor Variations
+
+
+
+
+                        Fig. 4 is a single-stage, double-acting water cooled compressor that is designed
+                        for heavy duty. Cushioned ring-plate valves are used, the suction valves being
+                        provided with diaphragm-operated valve lifters for unloading. Either constant-
+                        speed free-air control or automatic start-and-stop control, or a combination of
+                        the two, are used for the regulation of compressor output. Cylinders and heads
+                        are provided with liberal water jackets. Shaft and rod seals and tight covers on all
+                        crankcase openings protect against leakage of oil and the entrance of dust and
+                        other contaminants.
+
+FIGURE 4
+
+Consolidated
+Pneumatic, Type T,
+Single-Stage
+Compressor
+                                            Chapter 8 • Compressor Theory and Designs          277
+
+
+
+Two-Stage Compressors
+
+A two-stage compressor consists of two or more cylinders with the first stage
+being larger in diameter than the second. For pressures from 1000 kPa to about
+6900 kPa, the air is compressed first in a low-pressure cylinder and then further
+compressed to the final pressure in a high-pressure cylinder. This arrangement is
+known as two-stage compression. The cylinders may be either single-acting or
+double-acting for sizes below 150 kW. Above this size, the cylinders are usually
+double-acting type.
+
+Fig. 5 shows two variations in a two-stage compressor design. Fig. 5(a) shows a
+two-stage, two-cylinder air compressor. Atmospheric air is drawn through a
+filter into the first stage to be compressed to its initial pressure. It is then
+discharged into the inlet of the second stage, where it is compressed to its final
+pressure and discharged into a storage tank. A finned intercooler is installed
+between the two stages to reduce the air temperature. When a larger volume of
+compressed air at a moderate pressure is required, two low-pressure cylinders
+(both first stage) may discharge into a single high pressure or second stage, as
+indicated in Fig. 5(b).
+                                                                                     FIGURE 5 (a), (b)
+                                                                                     Two-Stage Air
+                                                                                     Compressor Variations
+
+
+
+
+Fig. 6 shows a more detailed section of a three-cylinder, two-stage compressor,
+which is equipped with an intercooler between the two stages. The three
+cylinders are set at 60° between each pair, making a compact unit. After initial
+compression in two identical low-pressure cylinders, the air passes into
+independent intercoolers where the temperature of compression is reduced.
+Then the air passes to the high-pressure cylinder for final compression.
+     278      B2 • Third Class • SI Units
+
+
+
+FIGURE 6
+Two-Stage Three-
+Cylinder Compressor
+
+
+
+
+                       Tandem Compressors
+
+                       Fig. 7 shows a three-stage tandem compressor design in which the first-stage
+                       cylinder is double acting, while the second and third stage cylinders are single
+                       acting. This results in almost evenly divided load between the outward and
+                       return strokes, which, in turn, results in smooth operation. With the arrangement
+                       of cylinders used, only one piston-rod stuffing box is required.
+
+                       The first- and second-stage intercooler tubes are enclosed in a common shell. In
+                       each case, means have been provided for the separation and draining of
+                       condensed moisture to prevent it being drawn into the succeeding cylinders. Oil
+                       is supplied directly to the walls of the cylinders and to the stuffing box when
+                       required by means of a force-feed lubricator, which is driven from the crosshead.
+                                            Chapter 8 • Compressor Theory and Designs           279
+
+
+
+                                                                                     FIGURE 7
+                                                                                     Consolidated
+                                                                                     Pneumatic, Horizontal
+                                                                                     Tandem, Three-Stage
+                                                                                     Compressor
+
+
+
+
+Free Piston Compressor
+
+This is a special type of reciprocating compressor featuring a central combustion
+chamber of the diesel type containing opposed pistons each of which drives
+another piston within an air cylinder. One of these air cylinders acts as an air
+cushioning section while the other air cylinder acts as a compressed air producing
+section.
+
+Fig. 8 illustrates the principle of operation of the free piston machine. In Fig.
+8(a), the two opposed diesel pistons move inwardly, compressing the charge of
+air trapped between them. At the same time, the inner side of the large
+compressor piston is forcing air into the scavenge air box below the piston rod.
+At the same time, air is being drawn into the compressor cylinder on the outer
+side of the compressor piston. Near the end of the compression stroke, fuel is
+injected and the power stroke begins.
+       280       B2 • Third Class • SI Units
+
+
+
+                             In Fig. 8(b), the power stroke is taking place, in which the diesel pistons are
+                             forced apart. This causes the large compressor piston to compress the air in the
+                             compressor cylinder and deliver it to the air receiver. At the same time, scavenge
+                             air is being drawn into the cylinder on the inner side of the compressor piston.
+                             At the other end of the machine, the cushion piston is compressing the air in the
+                             cushion cylinder. This compressed air acts as a flywheel to force the pistons
+                             together again.
+
+                             Fig. 8(c) shows the end of the power stroke with the inlet port and the exhaust
+                             port for the diesel cylinder both uncovered. Scavenge air flows from the
+                             scavenge air box into the diesel cylinder and the exhaust gases are expelled
+                             through the exhaust port. The compressed air in the cushion cylinder now
+                             forces the pistons together, again, as shown in (a) and the cycle is repeated.
+FIGURE 8 (a), (b), (c)
+Free Piston Engine
+Principle of Operation
+(Courtesy of Mackay
+Industrial Equipment Ltd.)
+                                            Chapter 8 • Compressor Theory and Designs   281
+
+
+
+ OBJECTIVE 3
+Identify the components of a reciprocating compressor and describe
+the operation of plate and channel valves.
+
+
+
+
+RECIPROCATING COMPRESSOR COMPONENTS
+
+
+Cylinders
+
+Compressor cylinders are made from cast iron for pressures up to 1000 kPa or
+cast steel for pressures up to 6900 kPa. Above this pressure, the material used is
+usually forged steel.
+
+When the compressor is in operation, the cylinder is heated due to the heat of
+compression and the friction of the piston rings. It is necessary, therefore, to
+remove this heat and to maintain the cylinder at the manufacturers
+recommended operating temperature. This is done by means of water-cooling or
+by air-cooling.
+
+For water-cooling, the cylinder has a chamber or water jacket surrounding the
+cylinder barrel through which cooling water is circulated. A cross-section of a
+water-jacketed cylinder is shown in Fig. 9. For air-cooling, the cylinder has
+integral cast fins, which provide an increased radiating area.
+
+Water-cooling is more efficient than air-cooling.      However, the air-cooled
+machine, has the following advantages:
+
+       •   Simple construction
+       •   Less piping requirements
+       •   No freezing hazard
+      282      B2 • Third Class • SI Units
+
+
+
+FIGURE 9
+Water Cooled Cylinder
+
+
+
+
+                        Pistons
+
+                        Pistons are constructed of steel, cast iron, or aluminum. Trunk type (automotive
+                        type) pistons are used for single-acting compressors. Double-acting compressor
+                        pistons may be solid or hollow. They are normally fitted on the piston rod with
+                        a taper fit against a machined shoulder on the rod and are locked in place by
+                        means of a nut. If the cylinder is lubricated, the piston rings are made of cast
+                        iron. If oil-free operation is desired, the piston rings are Teflon or carbon. Fig.
+                        10 illustrates two types of compressor pistons, the single-acting trunk type and
+                        the double-acting type.
+                                            Chapter 8 • Compressor Theory and Designs         283
+
+
+With the single-acting piston, the connecting rod serves as a piston rod as well,
+as shown in Fig. 10, while the double-acting piston is attached to a crosshead by
+means of a steel piston rod.
+                                                                                     FIGURE 10
+                                                                                     Single-Acting Piston
+
+
+
+
+                                                                                     FIGURE 10
+                                                                                     Double-Acting Piston
+
+
+
+
+Crosshead
+
+The crosshead is made of steel with upper and lower bearing surfaces, which
+contact the crosshead guides. The piston rod fits into the threaded hole in one
+end of the crosshead. The crosshead pin, to which the connecting rod is
+attached, is usually held rigid in the connecting rod. It moves within bearings or
+bushings in each side of the crosshead. However, in some designs, the crosshead
+pin is securely fastened in the crosshead. The bearing or bushing is in the
+connecting rod end. Fig. 11 illustrates the construction of a compressor
+crosshead.
+                                                                                     FIGURE 11
+                                                                                     Compressor
+                                                                                     Crosshead
+
+
+
+
+Connecting Rods
+
+Compressor connecting rods are constructed of forged steel and have a crankpin
+bearing at one end and an opening for the crosshead pin (or for the piston pin of
+a trunk type piston) in the other end. Fig. 12 shows two designs of connecting
+rod.
+     284     B2 • Third Class • SI Units
+
+
+
+FIGURE 12
+Compressor
+Connecting Rods
+
+
+
+
+                      Fig. 13 illustrates a connecting rod attached to the crosshead pin within the
+                      crosshead.
+
+FIGURE 13
+Crosshead and
+Connecting Rod
+
+
+
+
+                      Compressor Crankshafts
+
+                      Compressor crankshafts are of forged steel and are usually made from a single
+                      forging, which has been machined and ground to precision limits. They are
+                      drilled to provide oil passages for positive pressure lubrication. In order to
+                      balance reciprocating and rotating forces, the crankshaft may be made with
+                      counterweights, as shown in Fig. 14. The crankshaft may be the type shown in
+                      Fig. 15, which has opposing crank throws to provide balance.
+                                             Chapter 8 • Compressor Theory and Designs          285
+
+
+
+                                                                                      FIGURE 14
+                                                                                      Counterweighted
+                                                                                      Crankshaft
+                                                                                      (Courtesy of Worthington
+                                                                                      Corporation)
+
+
+
+
+                                                                                      FIGURE 15
+                                                                                      Crankshaft With
+                                                                                      Opposed Crank
+                                                                                      Throws
+
+
+
+
+Compressor Valves
+
+Compressor valves are usually the automatic type which open and close on a
+pressure difference. Two commonly used designs are the:
+
+       •   Plate type
+       •   Channel type
+
+1. Plate Disc Type
+
+In the plate type valve in Fig. 16, the air entering through the ribbed upper body,
+forces the valve discs down against the cushioning action of the spring. The air
+then passes through between the valve discs and the valve seats and then out
+through the ribbed lower valve body.
+      286      B2 • Third Class • SI Units
+
+
+
+FIGURE 16
+Plate Type Valve
+
+
+
+
+                        2. Channel Type
+
+                        In the channel type valve shown in Fig. 17, the port plate and the seat plate fit
+                        together with their passages or openings corresponding. The valve channels fit
+                        over these openings and are held down against the seat plate by the valve springs.
+                        The valves springs fit inside the channels and are held in place by the stop plate.
+                        The air, entering through the port plate, pushes the channels up off the seat plate
+                        against the springs. The air then passes through the openings in the stop plate.
+                        Strips of self-lubricating material are placed within the channels to prevent metal-
+                        to-metal contact between the channels and the valve springs.
+Chapter 8 • Compressor Theory and Designs     287
+
+
+
+                                     FIGURE 17
+                                     Channel Type Valve
+288   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 4
+                Describe internal and external lubrication systems for reciprocating
+                compressors.
+
+
+
+
+               COMPRESSOR LUBRICATION
+
+
+               Lubricating oil is necessary in a reciprocating compressor to perform the
+               following functions:
+
+                       •   Prevent wear by providing a film between surfaces
+
+                       •   Reduce friction and the resulting power loss by providing a film
+                           between surfaces
+
+                       •   Remove the heat produced by friction
+
+                       •   Reduce corrosion by providing a coating for metal surfaces
+
+                       •   Provide sealing around piston rings, vanes, and valves
+
+               External Lubrication
+
+               External lubrication is the lubricating of moving parts that are external to the
+               compressor cylinder or casing. These parts include crankshaft bearings,
+               connecting rod bearings and crosshead on reciprocating compressors. A pump
+               driven from the compressor shaft delivers oil to the crankshaft and connecting
+               rod bearings. The oil is pumped from the crankcase to the bearings and then
+               drains back to the crankcase.
+
+               For small single-acting reciprocating compressors, splash lubrication system is
+               used. The oil is splashed, due to the movement of the crankshaft, onto the
+               various bearings. This method provides internal lubrication at the same time as
+               some oil is splashed to the cylinder walls.
+
+               Internal Lubrication
+
+               Internal lubrication provides lubricating oil to the cylinder walls and pistons of
+               reciprocating compressors.
+                                            Chapter 8 • Compressor Theory and Designs   289
+
+
+A mechanical lubricator, which is driven from the crankshaft or crosshead, feeds
+lubricating oil directly to the cylinder walls. Each cylinder has one or more
+points to which the oil is pumped. After the oil enters the cylinder through these
+feed points, the compressor piston spreads the oil over the cylinder walls. In a
+single-acting compressor with the bottom of the cylinder open to the crankcase,
+oil splashed from the crankcase to the cylinder walls provides lubrication.
+290   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 5
+                Describe the design and explain the operating principles of rotary
+                compressors, including sliding vane, rotary lobe, and rotary screw.
+
+
+
+
+                ROTARY COMPRESSORS
+
+
+               All rotary compressors have the following features in common.
+
+                       •   They provide energy to the fluid being compressed through the input
+                           shaft of one or more rotating elements or rotors.
+
+                       •   They are different from reciprocating compressors because they do
+                           not employ inlet or discharge valves.
+
+               Rotary compressors are classed as positive displacement.         Several different
+               designs are in use, the most common are the:
+
+                       •   Sliding vane
+                       •   Rotary lobe
+                       •   Rotary screw
+
+               Sliding Vane Compressor
+               A sliding vane compressor, shown in Fig. 18, consists of a cylindrical rotor in
+               which flat, sliding vanes fit into radial slots. The rotor is contained within a
+               water jacketed cylinder or casing. It is supported by bearings so that it is
+               eccentric to the casing. As the rotor turns, the sliding vanes move out against the
+               casing wall due to centrifugal force. Pockets of gas are trapped between the
+               vanes and the wall. Due to the eccentricity, these pockets decrease in volume,
+               thus compressing the gas, as the vanes move around the casing from the intake
+               to the discharge. In this way, the air is compressed.
+                                           Chapter 8 • Compressor Theory and Designs        291
+
+
+
+                                                                                   FIGURE 18
+                                                                                   Sliding Vane
+                                                                                   Compressor, Sectional
+                                                                                   View
+
+
+
+
+Fig. 19 shows a side view of a large sliding vane compressor. Notice the cooling
+water jacket surrounding the casing and the lube oil supply to the bearings.
+
+                                                                                   FIGURE 19
+                                                                                   Side View Cutaway of
+                                                                                   Large Sliding Vane
+                                                                                   Compressor
+
+
+
+
+Sliding vane compressors are often arranged in two stages. The gas is first
+compressed in a low-pressure casing, which discharges it through a shell and
+tube intercooler to a high-pressure casing. The two casings have separate screw
+elements and the shafts are connected by a flexible coupling, so they share a
+common drive motor.
+
+Rotary compressors operate at speeds up to 3000 r/min. Discharge pressures
+may be as high as 1000 kPa.
+      292     B2 • Third Class • SI Units
+
+
+
+                       Rotary Lobe Compressor
+
+                       A rotary lobe compressor, shown in Fig. 20, has two rotors, with a figure eight
+                       cross-section, revolving in opposite directions within a casing. They rotate in
+                       opposite directions and always intermesh so that no airflow can occur between
+                       them. Timing gears are used to maintain the rotor positions relative to each
+                       other. One rotor is driven directly by the driver and the other is driven through
+                       the timing gears. As each lobe sweeps past the inlet, a pocket of air is trapped
+                       between the lobe and the casing wall. It is then carried around to the discharge
+                       on the opposite side of the casing.
+
+                       Casing lubrication is not required, since the rotors do not touch each other or the
+                       casing. Rotary lobe compressors operate at speeds up to about 1750 r/min.
+                       Discharge pressures are relatively low, about 100 kPa for single-stage, and 200
+                       kPa for two-stage.
+
+                       The lobe compressor has the advantages of being compact. They require no inlet
+                       or discharge valves and produce an even flow of oil free air.
+
+FIGURE 20
+Rotary Lobe
+Compressor
+
+
+
+
+                       Rotary Screw Compressor
+
+                       A rotary screw compressor consists of two intermeshing rotors, machined in the
+                       form of an axial screw and enclosed in a close-fitting casing. The male rotor has
+                       four convex lobes and the female rotor has six concave flutes. The rotors do not
+                       come in contact with each other or with the casing, thus internal lubrication is
+                       not required. The male rotor is usually the driven one and, in turn, drives the
+                       female rotor by means of timing gears.
+                                             Chapter 8 • Compressor Theory and Designs          293
+
+
+Fig. 21 shows the principle of operation. The male rotor has four convex lobes
+and the female has six concave flutes. The two rotors trap and smoothly
+compress the air until it passes the discharge outlet. Continuous compression
+takes place and pulse-free delivery is assured by having another lobe-flute space
+reach the outlet before the previous space has completely emptied. The male
+rotor, being smaller, turns faster than the female. Power is usually applied to the
+male rotor, the female serving primarily as a rotary sealing medium.
+
+Referring to Fig. 21, air is drawn in through the compressor inlet into the inter-
+lobe space, as shown in (a). Further rotation seals the space off from the inlet
+(b). As rotation proceeds, the male lobe occupies more space in the female flute
+so compressing the air (c). Continued rotation brings the compressed air to the
+outlet port (d), which is shown by the dotted lines.
+
+The advantages of the rotary screw compressor are similar to those of the rotary
+lobe type. They include compactness, vibration free operation, smooth flow, oil-
+free air, and no suction or discharge valves are required. However, like other
+rotating types, its efficiency is less than that of a reciprocating type.
+
+The rotary screw compressor is suitable for compressed air requirements
+involving a large capacity of air at low pressure or a small capacity, at high
+pressure. They are available for discharge pressures up to 700 kPa, for single-
+stage machines. Multi-stage machines give higher discharge pressures. Rotary
+screw compressors can produce up to 700 m3/min. Operating speeds vary from
+1500 to 12 000 r/min.
+
+                                                                                      FIGURE 21
+                                                                                      Principle of Operation
+                                                                                      of Rotary Screw
+                                                                                      Compressor
+       294        B2 • Third Class • SI Units
+
+
+
+
+                            OBJECTIVE 6
+                            Identify the components and controls for a packaged industrial
+                            screw compressor.
+
+
+
+
+                           COMPONENTS
+
+
+                           The packaged skid mounted industrial screw compressor, shown in Fig. 22, is
+                           manufactured by Sullair Corporation. It is made up of the following
+                           components:
+
+                                   •   Compressor driver
+                                   •   Air intake filter
+                                   •   Air inlet butterfly valve control
+                                   •   Spiral valve
+                                   •   Air compressor
+                                   •   Air/fluid separator
+                                   •   Fluid cooler/air after cooler
+                                   •   Moisture separator
+                                   •   Water/oil separator
+                                   •   Prefilters
+                                   •   Air dryer
+                                   •   After filters
+FIGURE 22
+Packaged Industrial
+Screw Compressor
+(Courtesy of Sullair
+Corporation)
+                                              Chapter 8 • Compressor Theory and Designs            295
+
+
+Fig. 23 shows the basic compressor flows.
+                                                                                        FIGURE 23
+                                                                                        Basic Compressor
+                                                                                        Flows
+                                                                                        (Courtesy of Sullair
+                                                                                        Corporation)
+
+
+
+
+Compressor Driver
+
+The driver usually consists of an electric motor, but could be a diesel engine or a
+steam turbine.
+
+Air Intake Filter
+
+The air intake filter is required to prevent dust and dirt from contaminating the
+compressor lubricating fluid. The air intake filter is a two stage heavy duty, dry
+type.
+
+Air Inlet Butterfly Valve Control
+
+The air inlet butterfly valve is part of the variable capacity control system for the
+compressor. The Sullicon control system regulates the amount of air to the
+compressor unit according to service air demand.
+
+Spiral Valve
+
+The spiral valve is used to open and close by-pass ports in the stator, which in
+turn, varies the volume of compressed air produced. This action returns air to
+the suction rather than compressing it.
+296   B2 • Third Class • SI Units
+
+
+
+               Air Compressor
+
+               Sullair Tandem Air Compressors feature a two stage, positive displacement, fluid
+               lubricated type compressor. This unit provides continuous pulse free air
+               compression at a maximum output pressure of 793 kPa. The only major moving
+               parts are the two lobe profile rotors in each stage. Tandem compressors achieve
+               high efficiencies by using two sets of rotors to stage compression. Rotors turn in
+               a flood of lubricating fluid allowing contact only on a lubricated pitch line, so
+               wear is virtually eliminated.
+
+               Air/Fluid Separator
+
+               As atmospheric air is drawn into the compressor, a silicone-based fluid is injected
+               into the rotor cavity. In flooded rotary screw compressors, the fluid is necessary
+               to lubricate, seal rotor clearances, and to remove the heat of compression. This
+               entrained fluid is then removed from the air in the air fluid/air separator.
+
+               Fluid Cooler/Air After Cooler
+
+               This system consists of a radiator type cooler accompanied with an electric
+               powered fan for cooling. The radiator type cooler is split in two sections.
+               Compressor fluid is circulated and cooled in one half of the cooler. Discharged
+               compressed air is cooled in the other half. The air-cooling fan moves air across
+               both sections, at the same time. This cooler is required to remove the heat of
+               compression from both the air and the compressor fluid.
+
+               Moisture Separator
+
+               Compressed air leaving the air cooler passes into the moisture separator. Any
+               entrained moisture is removed via centrifugal force due to air path changes. The
+               condensate recovered flows to the water/ oil separator and the compressed air to
+               the prefilters. The moisture separator will remove the bulk of any moisture in
+               the compressed air and take the load off the prefilters.
+
+               Water/Oil Separator
+
+               The water/oil separator is constructed of polyethylene with a 144 litre holding
+               capacity. A translucent 5 litre capacity oil reservoir is also included. Inputs to
+               the separator come from the moisture separator and the two prefilter drains. Oil
+               is collected in the 5 litre reservoir and clean water is discharged to sewer. An
+               adjustable oil funnel is specially designed to allow the oil to be continuously
+               skimmed off the surface.
+                                               Chapter 8 • Compressor Theory and Designs   297
+
+
+
+Prefilters
+
+Two prefilters, in series, are located on the inlet of the air dryer. Both of these
+filters are the coalescing type. Coalescing, by definition, means to come together
+and form one mass. Fine oil and water aerosols, entrained in the compressed air,
+collect within the microfibre filter media of the filter element. They agglomerate
+(coalesce) to form drops of continuously increasing size, which fall inside the
+filter bowl to be subsequently drained away.
+
+The first filter is a coalescing oil filter and will remove particles down to 1
+micron including entrained liquid water and oil, providing a maximum remaining
+oil aerosol content of 0.5 ppm at 21ºC.
+
+The second filter is a high efficiency coalescing oil filter and will remove particles
+down to 0.01 micron including water and oil aerosols, providing a maximum
+remaining oil aerosol content of 0.01 ppm at 21ºC.
+
+Electronic condensate drain valves dump any collected liquids from both
+prefilters to the water/oil separator.
+
+Air Dryer
+
+This assembly consists of the air dryer, a dew point analyzer and associated
+electric and pneumatic controls. Dryers are of a modular construction and are
+filled with a high performance zeolite molecular sieve desiccant.
+
+Compressed air enters the dryer and is directed by the inlet valve into one of the
+chambers in the lower manifold. From the lower manifold, the air passes up one
+side of the columns and is dried through contact with the desiccant material
+contained in the columns. The dried air then enters the upper manifold and is
+directed via a check valve, via the outlet housing into the after filter. The
+afterfilter will remove any dust particles should the desiccant break down. The
+dry, clean air passes now to the air receiver and the distribution system.
+
+After Filter
+
+The purpose of the after filter is to remove any dust particles should the
+desiccant in the dryer break down.
+       298        B2 • Third Class • SI Units
+
+
+
+
+                            CONTROL PANEL
+
+
+FIGURE 24
+Rotary Screw Air
+Compressor Control
+Panel
+(Courtesy of Sullair
+Corporation)
+
+
+
+
+                           The following is a description of the touch keys that are on the control panel
+                           shown in Fig. 24.
+                           1. Liquid crystal display readout           7. Used to change numbers or
+                           2. Help key, used to display possible           text, or scroll
+                              causes and correction for an alarm       8. Used to select an item from
+                              or fault                                     a menu
+                           3. Return to main display                   9. Stops machine. Clears moves
+                           4. Used to edit text or numbers,                faults and warnings if machine
+                              cursor left                                  is stopped
+                           5. Used to edit text or numbers, moves      10. Starts machine. Clears warning
+                              cursor right                                 if machine is running
+                           6. Used to change numbers or text,          11. Toggles auto mode
+                              or scroll                                12. Toggles local/remote mode
+                                              Chapter 8 • Compressor Theory and Designs    299
+
+
+Referring to Fig. 24, the points identified on the basic compressor unit flow, are:
+
+1M – Drive motor windings temperature.          dP1 – Air/fluid separator
+      differential pressure
+P1 – Compressor discharge pressure              P3 – Fluid injection pressure
+T1 - Compressor discharge temperature           T3 – Fluid injection temperature
+P2 – Unit discharge pressure                    dP2 – Fluid filter differential pressure
+T2 – Unit discharge temperature                 P4 – Fluid filter inlet pressure
+
+
+ CONTROLS
+
+
+Start Mode (0 to 345 kPa)
+
+Referring to Fig. 23, when the compressor start pad is depressed, the sump
+pressure will quickly rise from 0 to 345 kPa. During this period, both the
+pressure regulator and the solenoid valve are closed and the Sullicon control is
+inoperative. The spring on this control holds the butterfly valve fully open. The
+spiral valve is fully closed (maximum) position and the compressor pumps at full
+rated capacity. The rising compressor air pressure is isolated from the service
+line in this phase by the minimum pressure valve, which is set at approximately
+345 kPa. To prevent motor overload, the inlet butterfly valve is held closed for
+six seconds at start-up to reduce the starting current load.
+
+Full Load Mode (345 kPa to 690 kPa)
+
+When the compressed air pressure in the sump rises above 345 kPa, the
+minimum pressure valve opens, allowing compressed air to flow into the service
+line. The Supervisor continually monitors the line air pressure. The pressure
+regulator and the solenoid valve remain closed during this phase, keeping the
+Sullicon Control inactive. Both the spiral valve, as well as the inlet butterfly
+valve, remains in the full load position as long as the compressor is running at
+690 kPa, or below. The spiral valve solenoid is energized when the compressor
+is running. The spiral valve is modulated by the spiral valve differential pressure
+regulator, and is not affected by the loading control solenoid, the inlet valve, or
+the loading pressure settings.
+
+Modulation (690 kPa to 793 kPa)
+
+As air demand drops below the rated capacity of the compressor, the line
+pressure (P2) will rise above 690 kPa. As a result, the differential pressure
+regulator for the spiral valve gradually opens, applying air pressure to the spiral
+valve actuator. Air pressure at the actuator expands the diaphragm. The rack, in
+turn, engages with the pinion mounted on the spiral valve shaft assembly. This
+results in a rotary motion. As the spiral valve rotates, it starts opening the bypass
+ports gradually. Excess air is then being returned back internally to the suction
+300   B2 • Third Class • SI Units
+
+
+
+               end of the compressor unit. The compressor is now fully compressing only that
+               amount of air that is being used. As air demand drops, the spiral valve opens
+               further until all the bypass ports are fully open. At this point, the spiral valve has
+               moved into the unload (minimum) position.
+
+               The spiral valve provides a modulation range from 100 to 50%. During this
+               period, the pressure rises from 690 to 738 kPa.
+
+               As the air pressure exceeds 738 kPa, the differential pressure regulator
+               controlling the Sullicon Control opens. This allows the air pressure to expand
+               the diaphragm chamber of the Sullicon Control, which starts partially closing the
+               inlet butterfly valve. The inlet butterfly valve provides modulation range from
+               50% to 40%. During this period, the pressure rises approximately from 738 to
+               793 kPa. During this range, the spiral valve remains in the unload position.
+
+               Unload Mode (Excess of 793 kPa)
+
+               When a relatively small amount or no air is being used, the service line pressure
+               continues to rise. When the line pressure exceeds 793 kPa, the Supervisor de-
+               energizes the solenoid valve. When de-energized, the loading solenoid valve
+               bypasses the inlet valve differential pressure regulator. This applies line pressure
+               directly to the inlet valve and the blowdown valve to unload the compressor.
+               The blowdown valve opens the sump to the atmosphere. This reduces the sump
+               pressure to approximately 207 - 345 kPa, which results in low horsepower
+               consumption. The check valve in the air service line prevents line pressure from
+               returning to the sump while the compressor is running in the unloaded mode.
+               The butterfly valve will remain in the unload position. The spiral valve will also
+               be in its unload position but will modulate as air header pressure changes.
+
+               When the line pressure drops back to 690 kPa, due to an increase in the air
+               demand, the supervisor energises the solenoid valve. This action allows the air
+               pressure behind the Sullicon control to be vented through the solenoid valve
+               exhaust port. The blowdown valve closes, and the inlet butterfly valve opens.
+               The air pressure at the spiral valve actuator diaphragm is also reduced through a
+               vent hole at the spiral valve differential pressure regulator. A spring in the
+               actuator causes the spiral valve to return to the full load (maximum) position.
+                                             Chapter 8 • Compressor Theory and Designs   301
+
+
+
+ OBJECTIVE 7
+Describe designs and principles of centrifugal compressors/blowers,
+including single and multi-stage designs.
+
+
+
+
+CENTRIFUGAL COMPRESSOR
+
+
+This type of compressor is similar in operation and construction to a centrifugal
+pump. It consists of an impeller, which rotates at high speed. The impeller is
+equipped with a number of radial or backward-curved blades, surrounded by a
+shroud on one or both of the front and rear sides.
+
+Air is drawn in at the centre or eye of the impeller and is discharged at the
+impeller periphery with high velocity due to centrifugal force. The impeller is
+surrounded by a volute shaped casing and, in many cases, by a ring of diffuser
+vanes in addition to the casing. As the impeller spins in the compressor casing,
+gas is forced outward between the blades. As the gas moves radially outward,
+away from the center of the impeller, energy is transferred from the impeller
+blades to the gas in the form of both velocity and pressure.
+
+Only part of the velocity energy in the gas is converted to pressure in the blades.
+The balance of the velocity energy is converted upon leaving the tip of the
+impeller. The portion of the velocity to pressure conversion, which takes place as
+the gas moves through the impeller, is a function of the degree of curvature of
+the impeller blades. The straighter the blades, the less pressure is converted in
+the impeller.
+
+On leaving the impeller, the high velocity air passes through the diffuser vanes
+attached to the casing where some of the air velocity is converted to pressure.
+The air then passes through the volute shaped casing where a further conversion
+of velocity into pressure takes place.
+
+Fig. 25(a) show the arrangement of a compressor having a volute casing only,
+while Fig. 25(b) has both a volute casing and diffuser vanes.
+       302           B2 • Third Class • SI Units
+
+
+
+FIGURE 25
+Volute and Diffuser
+Arrangements
+
+
+
+
+                              Single Stage Centrifugal Compressors
+
+                              A single-stage centrifugal compressor, having a volute casing with a single
+                              impeller but no diffuser vanes, is illustrated in Fig. 26. This type of compressor
+                              is able to compress atmospheric air to a discharge pressure of 350 kPa.
+
+FIGURE 26
+Single-Stage Volute
+Compressor
+(Courtesy of Allis
+Chalmers)
+                                                Chapter 8 • Compressor Theory and Designs      303
+
+
+The parts, illustrated in Fig. 26, are as follows:
+
+        1.   Inlet nozzle               6.   Locknut and washer
+        2.   Casing                     7.   Lead sealing strips
+        3.   Impeller                   8.   Extended motor shaft
+        4.   Back plate                 9.   Base plate
+        5.   Shroud                    10.   Motor
+
+Fig. 27 shows a single-stage compressor having both diffuser vanes and a volute
+casing. The impeller is the over-hung type that is mounted on the shaft end and
+only requires one shaft seal. The diffuser vanes are adjustable in order to change
+the operating characteristics of the compressor, when required. In addition,
+adjustable inlet vanes are provided in order to control the amount of air flowing
+to the impeller and thus the capacity of the unit. The impeller itself is equipped
+with vanes at the eye. These are shaped to provide shock less entry to the
+impeller.
+                                                                                     FIGURE 27
+                                                                                     Centrifugal
+                                                                                     Compressor With
+                                                                                     Diffuser Vanes
+                                                                                     (Courtesy of Worthington
+                                                                                     Corporation)
+      304      B2 • Third Class • SI Units
+
+
+
+                        Two-Stage Centrifugal Compressor
+
+                        Fig. 28 shows a sectional view of a two-stage centrifugal compressor.
+
+FIGURE 28
+Two-Stage Centrifugal
+Compressor
+
+
+
+
+                        Multi-Stage Centrifugal Compressors
+
+                        A diffuser type compressor, with nine stages producing air at 1500 kPa and 4000
+                        m3/min, is shown in Fig. 29. The compressor is water cooled by circulating
+                        water in the diaphragms holding the diffusers.
+                                           Chapter 8 • Compressor Theory and Designs      305
+
+
+
+                                                                                FIGURE 29
+                                                                                Multistage Centrifugal
+                                                                                Compressor with
+                                                                                Horizontally Split
+                                                                                Casing
+
+
+
+
+Centrifugal Compressors Advantages
+
+Advantages of the centrifugal compressor are:
+
+       •   Large volumes of oil-free air
+       •   Simple, rugged construction
+       •   Low maintenance requirements
+
+Centrifugal Compressors Disadvantages
+
+Disadvantages of the centrifugal compressor are:
+
+       •   Lower efficiencies than positive displacement types
+       •   Unsuitability for low capacity work
+306   B2 • Third Class • SI Units
+
+
+
+
+                OBJECTIVE 8
+                Describe designs and principles of axial compressors/blowers.
+
+
+
+
+               AXIAL FLOW COMPRESSOR
+
+
+               The principle of the axial compressor is entirely different from that of the sliding
+               vane, rotary lobe type or centrifugal compressors. In axial compressors, the gas
+               travels in an axial direction from inlet to discharge along the length of the shaft.
+
+               In basic design, the axial flow compressor is similar to a reaction turbine with
+               moving blades attached to the rotor, alternating with fixed blades attached to the
+               casing. The multi-bladed impeller rotating at high speed between rows of fixed
+               blades operates like a turbine in reverse. As the rotor turns, the velocity and
+               pressure of the air is increased in the moving blades. When the air passes
+               through the fixed blades its pressure is further increased by the conversion of
+               velocity energy to pressure energy.
+
+               The energy from the rotating shaft of the compressor is transferred to the gas by
+               a series of unshrouded blades. A set of stationary or stator blades is located
+               between each set of rotating blades. The gas passes through a set of stator
+               blades, then a set of moving blades, followed by another set of stator blades, as it
+               passes along the complete gas pass between inlet and discharge.
+
+               Each pair of moving and fixed blades constitutes a stage. Since the pressure rise
+               per stage is small, a large number of stages are required in order to attain high
+               discharge pressures.
+
+               The sketch in Fig. 30 shows a sectional view of an axial flow compressor.
+                                            Chapter 8 • Compressor Theory and Designs         307
+
+
+
+                                                                                    FIGURE 30
+                                                                                    Axial Flow Compressor
+
+
+
+
+Fig. 31 shows a partial cutaway of one type of axial design, with the rotor
+assembly shown slightly lifted from the casing. The rotors are individual units
+and are fitted tightly to each other on the shaft. The diameter of the casing is
+constant over its length.
+
+                                                                                    FIGURE 31
+                                                                                    Split Casing Axial Flow
+                                                                                    Compressor
+
+
+
+
+Axial compressors are particularly suitable for supplying large volumes of air at
+medium pressures. They are also suitable for high-speed operation, up to 20 000
+r/min. They can be directly coupled to high-speed motors and turbines. The
+free air capacities of axial compressors range from 2.8 m3 to 3700 m3/min.
+
+Axial flow compressors have the advantage of higher efficiency, 10% greater
+than centrifugal compressors. However, the axial flow compressor blades are
+subject to corrosion and erosion to a greater extent than the impellers of the
+centrifugal type.
+

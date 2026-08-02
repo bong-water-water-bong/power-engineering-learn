@@ -1,0 +1,426 @@
+                                                                         4th Class • Part B2
+
+                                                      CHAPTER 109
+
+                                        Electronic Controls for
+                                              Heating Systems
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe and explain the function of the various components of an electronic
+    control circuit.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Define the various terms associated with electronic control systems.
+
+    2. Describe a simple electronic control system.
+
+    3. Describe the common types of sensors used in HVAC electronic control systems.
+
+    4. Describe the types and functions of controllers used in HVAC electronic control
+       systems.
+
+    5. Describe the output and indicating devices in an HVAC electronic control system,
+       including interfacing with other systems.
+
+
+
+
+                                                                                               73
+                                             Unit 23 • Chapter 109 • Electronic Controls for Heating Systems
+74
+
+
+     INTRODUCTION
+     Electronic control systems use very low voltages and currents for sensing and transmitting. This relatively
+     weak signal is then amplified at the controlled device to provide the power required to operate the device.
+     An electronic control system consists of a sensor, a controller and a final control element. The sensors are
+     simple, low mass devices that provide stable, wide range, linear fast response. The electronic controller is a
+     solid state device that provides control over a discrete portion of the sensor range and generates an ampli-
+     fied correction signal to operate the final control element. Electronic controllers can provide two-position,
+     proportional or proportional integral types of control.
+     Some of the advantages of electronic control systems are as follows:
+          • Controllers can be located remotely from the sensors and actuators
+          • Controllers can accept a wide variety of inputs
+          • Remote adjustments for multiple controls can be located on a single panel, even though the sensors
+            and actuators are not
+          • Electronic control systems can be equipped with complex controls and override schemes
+          • Electronic control systems can have universal type outputs which can interface with many diﬀerent
+            actuators
+
+
+
+
+                                               Fourth Class • Part B2
+Unit 23 • Chapter 109 • Electronic Controls for Heating Systems                                                     75
+
+
+
+  O BJECTIVE 1
+    Define the various terms associated with electronic control systems.
+
+
+
+
+GLOSSARY OF TERMS
+Authority (or Compensation Authority): A setting that indicates the relative eﬀect a compensating sensor
+input has on the main setpoint. It is usually expressed in percent (%).
+Compensation Control: A process of automatically adjusting the control point of a given controller to com-
+pensate for changes in a second measured variable such as outdoor air temperature.
+Compensation Change Over: The point at which the compensation eﬀect is reversed in action and changes
+(i.e. from summer to winter or vice versa).
+Compensation Sensor: The system element that senses a variable other than the controlled variable and
+resets the control point.
+Controller: A solid state device usually consisting of a power supply, a sensor amplification circuit, a process/
+comparing circuit, an output driver section and various components that sense changes in the controlled
+variable and derive a control output which provides a specific control function.
+Control Point: The actual value of a controlled variable.
+Deviation: The diﬀerence between the setpoint and the value of the controlled variable at any moment
+(also called oﬀset).
+Direct Acting: A direct acting controller increases its output signal on an increase in input signal.
+Final Control Element: A device, such as a valve or damper, that changes the value of the controlled vari-
+able.
+Integral Action: An action in which there is a continuous linear relationship between the rate of increase or
+decrease in the output to the final control element and the deviation of the control point.
+Limit Sensor: A device that senses a variable that may be other than the controlled variable and overrides
+the main sensor at a preset limit.
+Main Sensor: A device or component that measures the variable to be controlled.
+Negative (Reverse) Compensation: A compensation action where a decrease in the compensation variable
+has the same eﬀect as an increase in the controlled variable.
+Oﬀset: A sustained deviation between the control point and the setpoint of a proportional control system
+under stable operating conditions.
+Proportional Band (Throttling Range): The control point range in a proportional controller through which
+the controlled variable must pass to drive the final control element through its full operating range.
+Proportional Control: A control algorithm (or method) in which the final control element moves to a position
+proportional to the deviation of the value of the controlled variable from the setpoint.
+Proportional Integral Control: A control algorithm that combines the proportional (proportional response)
+and integral (reset response) control algorithms.
+Remote Setpoint: A means for adjusting the controller setpoint from a remote location in lieu of adjusting it
+at the controller itself.
+Reverse Acting: A reverse acting controller decreases its output signal on an increase in input signal.
+Setpoint: The value on the controller scale at which the controller is set, such as the desired room tempera-
+ture set on a thermostat.
+Transducer (Transmitter): A device that converts one energy form to another or amplifies an input or output
+signal.
+
+
+
+
+                                           Fourth Class • Part B2
+                                              Unit 23 • Chapter 109 • Electronic Controls for Heating Systems
+76
+
+
+
+       O BJECTIVE 2
+         Describe a simple electronic control system.
+
+
+
+
+     BASIC ELECTRONIC CONTROL SYSTEM
+     Electronic controls are well suited to the highly automated processes used in most heating, ventilating and
+     air conditioning (HVAC) systems. Figure 1 shows a schematic of a simple electronic control system with a
+     controller that regulates supply water temperature by mixing return water with water from the boiler. The
+     main temperature sensor is located in the hot water supply from the valve. To increase eﬃciency and en-
+     ergy savings, the controller varies the supply water temperature setpoint as a function of the outdoor air
+     temperature. The controller analyzes the sensor data and sends a signal to the valve actuator to regulate the
+     mixture of hot water to the unit heaters.
+     An electronic control system includes:
+          • Sensors
+          • Controllers
+          • Output devices, such as actuator and relays
+          • Final control elements, such as valves and dampers
+          • Indicating, interfacing and accessory devices
+
+     Figure 1          Simple Electronic Control System
+
+
+
+
+                            (Courtesy of Honeywell)
+
+
+
+
+                                               Fourth Class • Part B2
+Unit 23 • Chapter 109 • Electronic Controls for Heating Systems                                                 77
+
+
+
+  O BJECTIVE 3
+    Describe the common types of sensors used in HVAC electronic control systems.
+
+
+
+
+SENSORS
+A sensing element provides a controller with information concerning changing conditions. There are two
+types of sensor commonly used: the analog sensor, for continuously changing conditions and the digital
+sensor, for fixed state conditions.
+Types of sensors and related equipment used for electronic control systems include:
+     • Temperature
+     • Relative humidity
+     • Pressure
+     • Transmitters
+
+Temperature Sensors
+For electronic control, temperature sensors are classified into three groups:
+     • Resistance Temperature Devices (RTD’s)
+     • Thermistors
+     • Thermocouples
+Resistance Temperature Devices (RTD’s)
+RTD’s are devices which change resistance with varying temperatures. They have a positive temperature
+coeﬃcient which means resistance increases with temperature. A commonly used RTD sensor is a BALCO
+type which is constructed using a BALCO wire. BALCO is an annealed resistance alloy with a nominal composi-
+tion of 70% nickel and 30% iron. A BALCO 500 ohm resistance element provides a relatively linear resistance
+variation from -40 to 120 °C. This sensor is a small device and responds quickly to changes in temperature.
+Another type of RTD sensor used is a platinum element type. It has a linear response and is stable over time.
+In some applications, a short length of wire is used to provide a nominal resistance of 100 ohms. However,
+with a low resistance value, the element can be aﬀected by self-heating and sensor lead wire resistance.
+Additionally, due to the small amount of resistance change of the element, additional amplification must be
+used to increase the signal level which can cause inaccuracy in the control.
+
+
+
+
+                                          Fourth Class • Part B2
+                                                Unit 23 • Chapter 109 • Electronic Controls for Heating Systems
+78
+
+     Figure 2 illustrates a platinum element type RTD.
+     Figure 2          Platinum Element RTD Sensor
+
+
+
+
+                      (Courtesy of Honeywell)
+
+     Thermistors
+     Thermistors are solid state discrete sensors with a negative temperature coeﬃcient. They are typically en-
+     closed in very small cases similar to a glass diode or small transistor (Figure 3) and provide quick response. As
+     temperature increases, the resistance of the thermistor decreases, as illustrated in Figure 4.
+     Figure 3          Thermistor (Solid State)
+                       Temperature Sensor
+
+
+
+
+                (Courtesy of Honeywell)
+
+     Figure 4          Resistance vs. Temperature Relationship for Thermistors
+
+
+
+
+                                 (Courtesy of Honeywell)
+
+
+                                                 Fourth Class • Part B2
+Unit 23 • Chapter 109 • Electronic Controls for Heating Systems                                                  79
+
+
+Thermocouples
+A thermocouple has two dissimilar metals, such as iron and constantan welded together at one end to form a
+thermocouple junction, as shown in Figure 5. When this junction is exposed to heat, a voltage in the millivolt
+range is generated across the open end of the two metals. This voltage can be measured by the input circuits
+of an electronic controller. The amount of voltage generated is directly proportional to the temperature.
+Because the voltage generated by a thermocouple at room temperature is so small, thermocouples are not
+often found in HVAC applications.
+Figure 5          Thermocouple Junction
+
+
+
+
+Relative Humidity Sensors
+Various sensing methods are used to determine the percentage of relative humidity, including the measure-
+ment of changes in resistance, capacitance, impedance and frequency. One method that uses resistance to
+determine relative humidity depends on a layer of hygroscopic salt such as lithium chloride or carbon pow-
+der, deposited between two electrodes (Figure 6). The material absorbs and releases moisture as a function
+of relative humidity, causing a change in resistance of the sensor. An electronic controller connected to this
+sensor detects the change in resistance which it can use to provide control of relative humidity.
+
+Figure 6          Strain Gauge
+
+
+
+
+                                          Fourth Class • Part B2
+                                               Unit 23 • Chapter 109 • Electronic Controls for Heating Systems
+80
+
+
+     Pressure Sensors
+     An electronic pressure sensor is usually a transmitter that converts pressure changes into a variable, such as:
+     a voltage, current or resistance that can be used by an electronic controller.
+     One method of measuring pressure is by detecting changes in resistance by using a small flexible diaphragm
+     and a strain gauge assembly (Figure 7). The strain gauge assembly includes very fine serpentine wire or a thin
+     metallic film deposited on a nonconductive base. The strain gauge assembly is stretched or compressed (like
+     a diaphragm) when the measured pressure varies. This stretching or compressing of the strain gauge changes
+     the length of its fine wire/thin film metal, which changes the total resistance. The resistance can then be de-
+     tected and amplified. The changes in resistance are small so an amplifier is provided in the sensor assembly
+     to amplify and condition the signal so that the level sent to the controller is less susceptible to external noise
+     interference. The sensor thus becomes a transmitter.
+
+     Figure 7          Resistance Type Pressure Sensor
+
+
+
+
+                              (Courtesy of Honeywell)
+
+
+
+     Transmitters (Transducers)
+     The input circuits for many electronic controllers can accept a voltage range of 0 to 10 volts DC or a current
+     range of 4 to 20 milliamps. The inputs to these controllers are classified as universal inputs because they can
+     accept any sensor having a correct output. These sensors are often referred to as transmitters or transducers
+     because their outputs are an amplified or conditioned signal. The primary requirement of these transmit-
+     ters/transducers is that they produce the required voltage or current level for an output to a controller over
+     the desired sensing range.
+     Transmitters/transducers measure various conditions, such as: temperature, relative humidity, air flow, wa-
+     ter flow and air velocity. Because electronic circuits require DC power supplies, simple transformers cannot
+     be used to adjust current or voltage levels; more sophisticated circuitry is needed.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 23 • Chapter 109 • Electronic Controls for Heating Systems                                                    81
+
+
+
+  O BJECTIVE 4
+    Describe the types and functions of controllers used in HVAC electronic control systems.
+
+
+
+
+CONTROLLERS
+The electronic controller receives a sensor signal, amplifies and/or conditions it, compares it with a set point
+and derives a correction, if necessary. The output signal typically positions an actuator. Electronic controller
+circuits allow a wide variety of control functions and sequences from very simple to multiple input circuits,
+with several sequential outputs.
+
+Temperature Controllers
+Temperature controllers typically require a specific type or category of input sensors. Some have input cir-
+cuits to accept RTD sensors, such as BALCO or platinum elements, while others contain input circuits for
+thermistor sensors. These controllers have setpoints and throttling range scales labeled in degrees C.
+
+Relative Humidity Controllers
+The input circuits for relative humidity controllers typically receive the sensed relative humidity signal al-
+ready converted to a DC voltage signal of 0 to 10 volts, or to a current signal of 4 to 20 milliamps. Setpoints
+and scales for these controllers are in percentage of relative humidity.
+
+Enthalpy Controllers
+Enthalpy controllers are specialized devices that use specific sensors for inputs. In some cases, the sensor
+may combine temperature and humidity measurement and convert them to a single voltage representing
+the enthalpy of the sensed air. In other cases, individual dry bulb temperature sensors and separate wet bulb
+or relative humidity sensors provide inputs and the controller calculates enthalpy.
+
+Universal Controllers
+The input circuits of universal controllers can accept one or more of the standard transmitter/transducer
+signals. The most common input ranges are 0 to 10 volt DC and 4 to 20 milliamps. Other input ranges in this
+category include a 2 to 10 volt DC and a 0 to 20 milliamp signal. Because these inputs can represent a variety
+of sensed variables (i.e., a pressure range of 0 to 20 700 kPa or current of 0 to 15 A), the settings and scales
+are often expressed as a percentage of full scale only.
+
+Control Modes
+The control modes of some electronic controllers can be selected to suit the application requirements. Con-
+trol modes include two positions, proportional and proportional integral. Other control features include the
+addition of a compensation sensor, as well as remote setpoint or reset capability and override or limit control.
+
+
+
+
+                                           Fourth Class • Part B2
+                                              Unit 23 • Chapter 109 • Electronic Controls for Heating Systems
+82
+
+
+
+       O BJECTIVE 5
+         Describe the output and indicating devices in an HVAC electronic control system,
+         including interfacing with other systems.
+
+
+
+     OUTPUT CONTROL
+     Electronic controllers provide outputs to a relay or actuator for the final control element. The output is not
+     dependent on the input type or control method. The simplest form of output is two positions where the final
+     control element can be in one of two states (i.e. a supply air fan which can be turned either “on” or “oﬀ ”).
+
+     Output Devices
+     Actuators, relays and transducers are output devices that use the controller output signal (voltage, current
+     or relay contact) to perform a physical function on the final control element (i.e. starting a fan or adjusting a
+     valve). Output devices consist of the following:
+          • Two-position
+          • Modulating
+          • Transducers
+     Two-Position
+     Two position devices, such as relays, motor starters and solenoid valves, have only two discrete states (i.e. on
+     or oﬀ, open or closed, or high or low). These devices interface between the controller and the final control
+     element. For example, when a solenoid valve is energized, it allows steam to enter a coil which heats a room
+     (Figure 8). The solenoid valve provides the final action on the controlled medium: steam. Damper actuators
+     can also be designed to be two position devices.
+     Figure 8          Two-Position Control
+
+
+
+
+                    (Courtesy of Honeywell)
+
+
+     Modulating
+     Modulating actuators use a varying control signal to adjust the final control element. For example, a modulat-
+     ing valve controls the amount of chilled water entering a coil so that cool supply air is just suﬃcient to match
+     the load at a desired setpoint (Figure 9). The valve can be anywhere within a throttling range; it is not just
+     fully open or fully closed like the solenoid valve in Figure 8.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 23 • Chapter 109 • Electronic Controls for Heating Systems                                                      83
+
+
+Figure 9          Modulating Control
+
+
+
+
+                  (Courtesy of Honeywell)
+
+
+Transducers
+In some applications, a transducer converts a controller output to a signal that is usable by the actuator. For
+example, Figure 10 shows an electric to pneumatic (E/P) transducer that converts a modulating 2 to 10 V
+DC signal from the electronic controller to a pneumatic proportional modulating 0 to 90 kPa signal used by
+a pneumatic actuator.
+Figure 10         Electric to Pneumatic (E/P) Transducer
+
+
+
+
+INDICATING DEVICES
+An electronic control system can be enhanced with visual displays that show system status and operation.
+Many electronic controllers have built in indicators that show power, input signal, deviation signal and out-
+put signal. Some types of visual displays are indicator lights that show on/oﬀ status or, if driven by controller
+circuits, the brightness of a light can show the relative strength of a signal. If a system requires an analog or
+digital indicating device and the electronic controller does not include this type of display, separate indicating
+devices can be provided.
+
+
+INTERFACE WITH OTHER SYSTEMS
+It is often necessary to interface an electronic control device to a system, such as a microprocessor-based
+building management system. An example is an interface that allows a building management system to reset
+the set point or compensation for a specific controller. Compatibility of the two systems must be verified
+before they can be interconnected.
+
+
+
+
+                                            Fourth Class • Part B2
+

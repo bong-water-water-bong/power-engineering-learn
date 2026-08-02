@@ -1,0 +1,995 @@
+Part B1                              CHAPTER 4
+
+             Boiler Heat Transfer
+                    Components
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Describe baffle designs and locations and explain their significance to boiler
+          heat transfer.
+
+       2. Describe the designs of integral furnace sidewall and header arrangements,
+          including tube-and-tile, tangent tube, and membrane.
+
+       3. Define primary, secondary, convection, radiation, platen, and pendant as they
+          apply to superheaters. Describe the locations of superheaters within a steam
+          generator and state the operating characteristics of convection and radiant
+          superheaters.
+
+       4. Explain the purpose and design of a separately-fired superheater.
+
+       5. Explain the purpose and describe the locations of reheaters. Explain the
+          position of and flow through the reheater in relation to the superheaters.
+
+       6. Describe designs and locations for integral and separate economizers.
+
+       7. Describe the designs, operation, and location of plate, tubular, and rotary
+          regenerative air heaters.
+
+       8. Explain operating care and considerations that must be given to the various
+          heat transfer sections of the boiler.
+
+       9. Explain a typical water and gas temperature profile through a large steam
+          generating unit.
+
+
+
+                                                                          101
+                                            Chapter 4 • Boiler Heat Transfer Components          103
+
+
+
+
+ OBJECTIVE 1
+Describe baffle designs and locations and explain their significance
+to boiler heat transfer.
+
+
+
+
+FURNACE BAFFLES
+
+
+In order to direct the flow of combustion gas over the tubes in a watertube
+boiler, it is necessary to use baffles. These baffles are arranged to guide the gas
+through the furnace to provide the required number of passes through the boiler.
+
+Baffles can be placed so as to cause the gases to flow at right angles to the tube
+length, in which case they are called cross baffles. They may be placed so as to
+cause the gases to flow parallel to the tubes, in which case they are called
+longitudinal baffles.
+
+Baffles are usually constructed of refractory material and may be made up of
+individual bricks or tiles fitted into place around the tubes, or formed in place
+using castable refractory. Tube walls may also be used to form baffles.
+
+Curved or streamlined baffles have the advantage of having no sharp turns to
+cause eddy currents, increase friction, or form pockets for ash accumulation. A
+baffle arrangement in a four-drum boiler is shown in Fig.1 while Fig. 2 illustrates
+an arrangement in a three-drum boiler.
+
+                                                                                      FIGURE 1
+                                                                                      Four-Drum Boiler
+                                                                                      Baffling Arrangement
+      104     B1 •Third Class • SI Units
+
+
+
+FIGURE 2
+Three-Drum Boiler
+Baffling Arrangement
+
+
+
+
+                       Fig.3 shows the path of the combustion gases through the tube banks and
+                       around the baffles in a two-drum integral furnace unit. The furnace walls feature
+                       tangent tube construction.
+
+FIGURE 3
+Two-Drum Integral
+Furnace Baffling
+Arrangement
+                                            Chapter 4 • Boiler Heat Transfer Components          105
+
+
+
+
+OBJECTIVE 2
+Describe the designs of integral furnace sidewall and header
+arrangements, including tube-and-tile, tangent tube, and membrane.
+
+
+
+
+FURNACE SIDEWALL ARRANGEMENTS
+
+
+In the watertube boiler, water-cooling of the furnace is achieved by arranging
+tubes to form all or part of the furnace walls. Various types of construction are
+used and some of these are illustrated and described.
+Fig. 4 illustrates a tube and brick wall consisting of tubes spaced apart and
+backed by firebrick, which is shaped to fit the contour of the tubes. A thick layer
+of block insulation, held in place by metal lath, is reinforced with chicken wire.
+Another layer of thinner block insulation, and a coating of sealing compound,
+completes the wall. The steel casing on the outside of the block insulation is
+needed to make this design gas tight.
+
+                                                                                      FIGURE 4
+                                                                                      Screen Tube and Brick
+                                                                                      Wall
+      106      B1 •Third Class • SI Units
+
+
+
+                           In the wall shown in Fig. 5, metal fin bars are welded to adjacent tubes, forming
+                           a continuous surface and a pressure-tight wall. Block insulation and an outer steel
+                           casing cover the outsides of the welded tubes. This wall is referred to as a welded
+                           fin tube wall or a membrane wall. It is very durable a forms a gas tight seal.
+
+FIGURE 5
+Welded Fin Tube
+(Membrane) Waterwall
+
+
+
+
+                           A wall suitable for severe service is illustrated in Fig 6. Here the tubes are side by
+                           side and touching each other (tangent) to form a continuous water-cooled
+                           envelope around the furnace. The tubes are backed by plastic refractory with an
+                           inner steel casing. Block insulation is then applied, and finally an outer casing.
+                           The inner steel casing provides the air- tight seal in this design.
+
+FIGURE 6
+Tangent Tube Wall
+(Courtesy of Babcock and
+Wilcox)
+
+
+
+
+                           A flat stud tube wall appears in Fig. 7. Flat plates or studs are welded to each side
+                           of the tubes. When the tubes are installed, these studs fill the space between the
+                           tubes, providing an almost continuous metal surface.
+                                              Chapter 4 • Boiler Heat Transfer Components           107
+
+
+On the outside of the tubes there is an inner casing, a layer of insulation, and an
+outside casing. The inner casing provides the gas tight seal in this design.
+
+                                                                                         FIGURE 7
+                                                                                         Flat Stud Tube Wall
+                                                                                         Construction
+                                                                                         (Courtesy of Babcock and
+                                                                                         Wilcox)
+
+
+
+
+The membrane wall shown in Fig. 8 is lined with refractory material. The
+refractory and tubes are kept together with cylindrical (pin) studs, welded at short
+intervals to the tubes along their length. Insulation is applied directly to the tubes
+and metal lagging is attached to the outside. As the tubes and membranes are
+welded together, a gas tight seal is formed, requiring no metal seal casing.
+
+                                                                                         FIGURE 8
+                                                                                         Fully Studded
+                                                                                         Membrane Wall
+                                                                                         (Courtesy of Babcock and
+                                                                                         Wilcox)
+108   B1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 3
+                Define primary, secondary, convection, radiation, platen, and
+                pendant as they apply to superheaters. Describe the locations of
+                superheaters within a steam generator and state the operating
+                characteristics of convection and radiant superheaters.
+
+
+                SUPERHEATERS
+
+
+               The purpose of a superheater is to raise the temperature of steam generated in
+               the boiler above the saturation temperature. Saturated steam is taken from the
+               steam drum, passed through a superheater located at the furnace outlet, and
+               heated to the desired temperature.
+
+               Steam produced from water in a boiler is at saturation temperature and contains
+               a certain amount of moisture. This means the steam is termed "wet" or
+               "saturated" steam. If this steam is passed through a superheater, any moisture
+               present will be evaporated and then the temperature of the now "dry" or
+               "superheated" steam will be increased. Initially, the superheater will add latent
+               heat and once the steam becomes dry the superheater will begin to add sensible
+               heat to the steam.
+
+               The increased temperature of the steam means increased energy per kg of steam
+               and therefore the ability to do more work per kg. In addition, the increase in
+               steam temperature means the steam will not condense as quickly and therefore
+               the amount of moisture contained in the steam after expanding through a turbine
+               is reduced. This is a great advantage as moisture in the steam rapidly erodes
+               turbine blades and also reduces turbine efficiency.
+
+               Superheaters vary in design. A simple superheater has a single stage comprising a
+               few loops of tubes. The early designs of superheaters increased the temperature
+               of the steam to compensate for temperature losses in transport lines, and
+               ensured dry steam to the process.
+
+               More complex superheaters were designed to increase the temperature of the
+               steam to as high as 540°C, and are now used where power generation is involved.
+               These superheaters are normally designed in two stages, primary and secondary.
+               Interstage attemperation or desuperheaters allows steam temperatures to be
+               maintained relatively constant over a wide load range for more efficient power
+               generation. Superheater arrangements vary with the boiler design and the fuel or
+               fuels being burned. A typical two-stage superheater is shown in Fig. 9.
+Chapter 4 • Boiler Heat Transfer Components       109
+
+
+
+                                       FIGURE 9
+                                       Boiler with Two-Stage
+                                       Pendant Superheater
+                                       (Courtesy of Babcock and
+                                       Wilcox)
+     110      B1 •Third Class • SI Units
+
+
+
+                       Some common terms used to classify superheaters are:
+
+                               •    Pendant type: In these superheaters, tubes are suspended in a
+                                    vertical manner. Pendant superheaters are usually of the radiant type
+                                    at the top of the furnace.
+
+                               •    Horizontal type: The tubes run horizontally, normally in a duct.
+                                    Convection superheaters are often of the horizontal type.
+
+                               •    Integral: Integral superheaters are a part of the boiler setting, and are
+                                    also an integral part of the boiler or steam generator.
+
+                               •    Separately Fired: The separately fired superheater is located in a
+                                    furnace, apart from the main steam generator and is independent of
+                                    the steam generator operating conditions.
+
+                               •    Platen: Platen refers to how the tubes are arranged. A platen is an
+                                    assembly of tubes set into a pattern of a gastight band, with inlet and
+                                    outlet headers. They can be arranged horizontally or vertically with a
+                                    spacing of 500-1000 mm between them. Fig.10 is a schematic of a
+                                    platen tube arrangement. Platen tubes in a fabrication shop are
+                                    shown in Fig. 11.
+
+FIGURE 10
+Platen Tube
+Arrangement
+                                     Chapter 4 • Boiler Heat Transfer Components         111
+
+
+
+                                                                                FIGURE 11
+                                                                                Platen Tube
+                                                                                Assemblies
+
+
+
+
+•   Convection Superheater: If the superheater is shielded from the
+    radiant heat of the furnace and is located within the path of the hot
+    combustion gases from the furnace then it is classed as a convection
+    superheater. Convection superheaters may be of the horizontal or the
+    pendant type, and may be classified as either integral type or
+    separately fired types.
+
+    The convection superheater has a rising steam temperature
+    characteristic, which means that the superheated steam temperature
+    will rise as the firing rate or boiler output increases. At low loads the
+    steam temperature will be low and at high loads the steam
+    temperature will be high. The reason for this is at high loads,
+    although there is an increase in steam flow through the superheater,
+    there is also an increase in combustion gas flow and combustion gas
+    temperature due to the higher firing rate and this causes a rise in the
+    steam temperature.
+
+    With this arrangement some means of reducing this temperature is
+    often employed
+
+    The steam generator shown in Fig. 12 has a convection superheater
+    only. The superheater tubes are suspended (pendant type) in the gas
+    path from inlet and outlet headers.
+      112     B1 •Third Class • SI Units
+
+
+
+FIGURE 12
+Steam Generator with
+Convection
+Superheater
+
+
+
+
+                               •    Radiant Superheater: If the superheater is exposed to the radiant
+                                    heat of the furnace then it is classed as a radiant superheater. The
+                                    radiant superheater has a falling steam temperature characteristic,
+                                    which means that the superheated steam temperature will be high at
+                                    low loads and will drop as the load increases. This is because the
+                                    furnace temperature does not increase as rapidly as the steam flow
+                                    does as the load increases.
+
+                               •    Combination Superheater: A combination superheater has a
+                                    section exposed to the radiant heat of the furnace, and a section
+                                    located away from the radiant heat but in the hot combustion gas
+                                    path. Combination superheaters are located on the top area of the
+                                    furnace, and are situated partly in the flue gas duct between the
+                                    conductive and radiant heating surfaces. The combination
+                                    superheater combines the characteristics of the convection
+                                    superheater and the radiant superheater. This results in a fairly steady
+                                    steam temperature (Fig. 13).
+
+                       Frequently steam generators have a radiant superheater in series with a
+                       convection superheater. In this way the flat characteristic curve of a combination
+                       superheater may be obtained. Fig.14 shows this superheater arrangement. The
+                       steam from the drum travels to the inlet header of a radiant superheater, the
+                       tubes of which are suspended in the furnace proper.
+                                           Chapter 4 • Boiler Heat Transfer Components       113
+
+
+
+                                                                                   FIGURE 13
+                                                                                   Superheater
+                                                                                   Characteristic Curves
+
+
+
+
+After passing through these tubes to the outlet header, the steam passes to the
+inlet header of a convection superheater. The tubes are suspended in the path of
+the combustion gases. Both of these superheaters in Fig. 14 are called pendant
+superheaters as the tubes are suspended in a vertical manner.
+                                                                                   FIGURE 14
+                                                                                   Superheaters in Series
+                                                                                   (Courtesy of Combustion
+                                                                                   Engineering Inc.)
+      114      B1 •Third Class • SI Units
+
+
+
+
+                         OBJECTIVE 4
+                         Explain the purpose and design of a separately-fired superheater.
+
+
+
+
+                         SEPARATELY-FIRED SUPERHEATER
+
+
+                        The integral superheater is contained within the boiler setting and is an integral
+                        part of the boiler or steam generator. The separately fired superheater is located
+                        in a furnace apart from the main steam generator and is independent of the
+                        steam generator operating conditions. Fig. 15 is an illustration of a separately-
+                        fired superheater, contained within the furnace and with its own burner for
+                        steam temperature control.
+
+FIGURE 15
+Schematic of
+Separately-Fired
+Superheater
+
+
+
+
+                        The separately-fired arrangement has a higher first cost, a lower operating
+                        efficiency, and requires more space. However, it does provide a wider range of
+                        temperature control than the integral type. This design is limited to special
+                        industrial processes where carefully controlled and very high steam temperatures
+                        are required.
+                        Fig. 16 shows a twin furnace arrangement. The superheater is separately fired. By
+                        varying the firing rate of the individual furnaces, the temperature of the steam
+                        may be controlled independently from the saturated steam generated.
+Chapter 4 • Boiler Heat Transfer Components     115
+
+
+
+                                       FIGURE 16
+                                       Twin Furnace
+                                       Separately-Fired
+                                       Superheater
+      116     B1 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 5
+                        Explain the purpose and describe the locations of reheaters. Explain
+                        the position and flow through reheaters in relation to superheaters.
+
+
+
+
+                        REHEATERS
+
+
+                       A reheater is similar in construction and purpose to a superheater. Both are
+                       constructed of alloy steel tubing. The ends of the reheat coils are connected to
+                       inlet and outlet headers by means of welded attachments.
+
+                       The reheater receives steam, which has already expanded through a portion of
+                       the turbine, and as a result of this expansion has dropped in pressure and in
+                       temperature. In the reheater, the steam has its temperature raised to about the
+                       same temperature as was initially provided by the superheater. The reheat steam
+                       is then returned to the turbine for further expansion through the remaining
+                       turbine stages.
+
+                       Fig. 17 is an illustration of a steam generator with a superheater and a reheater.
+                       The steam path, from the superheater to the turbine, back to the reheater, then
+                       to the turbine again, is shown.
+
+FIGURE 17
+Superheater and
+Reheater
+                                            Chapter 4 • Boiler Heat Transfer Components   117
+
+
+The reasons for reheating the steam to near original superheat temperature are:
+
+       •   To prevent excessive condensation of the steam in the low pressure
+           stages of the turbine
+
+       •   To increase the cycle efficiency to some extent by increasing the
+           proportion of available energy per kilogram of steam.
+
+Reheaters are located in the furnace in areas of relatively high gas temperatures.
+They are often located, as shown in Fig. 17, between the radiant superheater and
+the convection superheater. They receive radiant heat from the furnace and
+convection heat from the flue gases leaving the furnace. Therefore, their outlet
+temperature profile is similar to that of a combination superheater, which is close
+to a straight line.
+
+The steam flow through the reheater changes as the turbine steam flow changes.
+It also changes as does the superheated steam flow changes. The temperature
+control methods used for reheater temperature control are the same as those
+used for superheater temperature control.
+
+For example, blowing soot from the wall tubes will decrease the reheat
+temperature, as the wall tubes remove more heat. Blowing soot from the
+superheater and reheater sections will increase the reheat temperature.
+118   B1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 6
+                Describe designs and locations of integral and separate
+                economizers.
+
+
+
+
+                THE ECONOMIZER
+
+
+               A component of a steam generator that absorbs heat from the furnace gases after
+               the gas has passed through the furnace, superheater, and reheat sections is called
+               an economizer.
+               An economizer is a forced-flow, once through convection heat transfer
+               component to which feedwater is supplied at a pressure above that in the steam-
+               generating section and at a rate corresponding to the steam output of the unit.
+               The economizer is, in effect, a feedwater heater, receiving water from the boiler
+               feed pump and delivering the water at a higher temperature to the steam
+               generator or boiler.
+               Economizers are used instead of additional steam-generating surface area
+               because the feedwater, and consequently the heat transfer surface, is at a
+               temperature below that corresponding to the saturated steam temperature. The
+               economizer further lowers the flue gas temperature by recovering additional heat.
+
+               Integral Economizers
+               The integral economizer, as its name implies, forms an integral part of the boiler.
+               It consists of vertical banks of carbon steel tubes, which run either between the
+               boiler steam drum and an economizer water drum or between two economizer
+               water drums. These tubes are usually located in the last combustion gas pass of
+               the boiler, as shown in Figure 18.
+                                          Chapter 4 • Boiler Heat Transfer Components      119
+
+
+
+                                                                                 FIGURE 18
+                                                                                 Integral Economizers
+                                                                                 (Courtesy of Babcock and
+                                                                                 Wilcox)
+
+
+
+
+Referring to Figure 19(a), which has two drums for the economizer, feedwater
+enters one side of the top divided drum and flows downward through one half
+of the economizer tubes to the bottom drum. It then rises up the other half of
+the tubes to the top drum again and then to the boiler steam drum.
+                                                                                 FIGURE 19 (a), (b), (c)
+                                                                                 Integral Economizer
+                                                                                 Arrangements
+
+
+
+
+Figure 19 (b) shows an economizer that has only one drum. The feedwater enters
+the lower drum and flows upward through the tube bank, making one pass, and
+then is discharged directly to the boiler drum.
+
+Figure 19 (c) shows another two-drum, integral economizer arrangement with a
+divided top drum. The feedwater flow is similar to that in Figure 19 (a).
+      120      B1 •Third Class • SI Units
+
+
+
+                           Crossflow baffles have been employed in this design to increase the number of
+                           times the flue gases pass over the economizer tubes.
+
+                           Separate Economizer
+
+                           The separate economizer, which is the more commonly used type, features rows
+                           of horizontal steel tubes located outside the furnace proper, as shown in Fig. 20
+                           and Fig. 21. The combustion gases, after leaving the furnace are directed over the
+                           surface of the economizer tubes and transfer heat to the feedwater flowing inside
+                           the tubes.
+
+FIGURE 20
+Separate Economizer
+(Courtesy of Babcock and
+Wilcox)
+Chapter 4 • Boiler Heat Transfer Components      121
+
+
+
+                                       FIGURE 21
+                                       Steam Generating Unit
+                                       (Courtesy of Babcock and
+                                       Wilcox)
+      122    B1 •Third Class • SI Units
+
+
+
+                      The economizers in Fig. 22 and Fig. 23 are of the bare tube design. They do not
+                      have extended surfaces, such as fins. The design in Fig. 22 has an inlet header. It
+                      discharges directly to the boiler drum. The economizer shown in Fig. 23 has
+                      continuous tubes looped between headers.
+
+FIGURE 22
+Return Bend Loop
+Tube Economizer
+
+
+
+
+FIGURE 23
+Continuous Tube
+Economizer
+
+
+
+
+                      Fig. 24 shows another continuous tube economizer, in cutaway fashion.
+
+                      Tubes with fins are said to have extended surfaces. The fins increase the effective
+                      heating surface of the tube. Thus the size of an economizer can be decreased
+                      with the same heating surface. Fig. 25 shows the location of a finned-tube, or
+                      extended surface, economizer in a large watertube boiler.
+                                              Chapter 4 • Boiler Heat Transfer Components         123
+
+
+Fig. 26 shows the tube bundle arrangement of a utility boiler economizer. It is
+also a continuous coil design, but because of the large size, it is built in sections.
+
+                                                                                         FIGURE 24
+                                                                                         Continuous Tube
+                                                                                         Economizer
+
+
+
+
+                                                                                         FIGURE 25
+                                                                                         Fin Type Economizer
+       124       B1 •Third Class • SI Units
+
+
+
+FIGURE 26
+Utility Boiler
+Economizer
+(Courtesy of Babcock and
+Wilcox)
+                                              Chapter 4 • Boiler Heat Transfer Components   125
+
+
+
+
+ OBJECTIVE 7
+ Describe the designs, operation, and location of plate, tubular, and
+ rotary regenerative air heaters.
+
+
+
+
+AIR HEATERS
+
+
+An air heater is usually the final stage of heat recovery from the boiler. The air
+heater, often called an air preheater, consists of a heat exchange surface located
+in the path of the combustion gases usually between the economizer and the
+stack. In the air heater, the flue gases travelling to the stack heat the air required
+for combustion on its way to the burners, thereby improving and stabilizing the
+combustion process. The combustion efficiency is improved due to the heated
+air, and the overall boiler efficiency is increased.
+
+Recuperative Air Heaters
+
+Air heaters are classed according to their operating principles into two divisions:
+recuperative heaters, and regenerative heaters.
+
+In the recuperative design, heat is transferred directly from the heating medium
+on one side of the heating surface to the air on the other side of the heating
+surface.
+
+Plate Air Heater
+
+A plate air heater is a recuperative design and is composed of welded envelopes
+complete with air inlet and outlet, airside spacers, and gas side spacers. The air
+passes through the envelopes. When stacked side by side in the casing, the gas
+passages are formed by the spaces between the adjacent envelopes. The flue gas
+and the air pass through alternate passages in opposite directions and the heat
+from the flue gas passes through the plate metal to the air in contact with the
+other surface of the plate.
+
+The general construction of the plate air heater is shown in Figure 27. The hot
+gases from the boiler flow down through the unit in a single pass. The airflow
+from the forced draft fan enters the bottom section of the air heater at right
+angles to the airflow. The air makes a U-type flow and exits above the air inlet.
+There are many variations available to fit into various sizes of ducts. The size of
+the air heater depends upon the area of heat transfer surface required.
+      126      B1 •Third Class • SI Units
+
+
+
+FIGURE 27
+Plate Air Heater
+(Courtesy of Babcock and
+Wilcox)
+
+
+
+
+                           Tubular Air Heaters
+
+                           The tubular air heater is also a recuperative air heater constructed of long straight
+                           steel or cast iron tubes, which may be arranged either horizontally or vertically
+                           within the heater casing.
+
+                           The vertical tube design shown in Figure 28, has the air required for combustion
+                           passing four times over the outside surfaces of the tubes and the hot flue gases
+                           passing through the tubes. The by-pass damper is used to keep the final outlet
+                           air temperature below a pre-determined value.
+                                            Chapter 4 • Boiler Heat Transfer Components        127
+
+
+
+                                                                                     FIGURE 28
+                                                                                     Tubular Air Heater
+                                                                                     (Courtesy of Babcock and
+                                                                                     Wilcox)
+
+
+
+
+The horizontal tube design has the air required for combustion passing through
+the tubes while the hot gases pass over the outside of the tubes.
+
+Fig. 29 illustrates several designs of tubular air heaters having various
+arrangements of gas and airflows. In these heaters, the metal parts are stationary
+and form a separating boundary between the heating and cooling fluids; heat
+passes by conduction through the metal wall and by convection within the two
+fluids.
+      128      B1 •Third Class • SI Units
+
+
+
+                           Air Heater Corrosion
+
+                           Boiler fuels usually contain some amount of sulphur. The sulphur in the fuel is
+                           first oxidized to sulphur dioxide and then partially oxidized to sulfur trioxide.
+                           Sulphur dioxide in the presence of water vapor forms sulphurous acid and sulfur
+                           trioxide in the presence of water vapor produces sulphuric acid. Both of these
+                           acids will attack steel.
+
+                           This corrosion will occur at the cold end of the air heater, which is the gas outlet
+                           - air inlet end in a counter flow unit. To eliminate or reduce this corrosion, the
+                           temperature of the gas leaving the air heater must be kept above the dew point
+                           so moisture will not condense on the air heater surfaces. Steam coils on the
+                           airside, or by-pass air mixing with the heated air at the heater outlet (see Fig. 29),
+                           are methods used to reduce the amount of corrosion.
+
+FIGURE 29
+Tubular Air Heater
+Arrangements
+(Courtesy of Babcock and
+Wilcox)
+
+
+
+
+                           The steam generator illustrated in Figure 30 has a tubular air heater with the flue
+                           gas passing through vertical tubes. This air heater features a two-pass
+                           arrangement for the flue gases. The flue gases leave the economizer section, pass
+                           downward through one set of air heater tubes and then reverse and pass upward
+                           through another set of air preheater tubes. The air travels in a horizontal
+                           direction across the surface of the tubes. The heated combustion air travels via
+                           ducting to the boiler windbox and burners.
+Chapter 4 • Boiler Heat Transfer Components      129
+
+
+
+                                       FIGURE 30
+                                       Steam Generator With
+                                       Tubular Air Heater
+                                       (Courtesy of Babcock and
+                                       Wilcox)
+      130      B1 •Third Class • SI Units
+
+
+
+                           Regenerative Air Heaters
+
+                           A regenerative air heater depends upon transfer of heat from the gas stream to a
+                           metal, or other solid surface, and then transfer of heat from this same surface to
+                           the combustion air.
+
+                           In the rotary regenerative air heater, shown in Figure 31, the heat-transfer
+                           surfaces are moved alternately through the gas and air streams thus undergoing
+                           repetitive heating and cooling cycles.
+
+FIGURE 31
+Rotary Regenerative
+Air Heater
+(Courtesy of Babcock and
+Wilcox)
+
+
+
+
+                           Heat is transferred to or from the thermal storage elements, which are baskets
+                           containing sheets or plates of corrugated metal, which form the heat transfer
+                           medium. Referring to Figure 32, the rotor revolves slowly (2 or 3 r/min.),
+                           exposing the corrugated metal plates alternately to the hot gases and the cold air
+                           streams The cutaway view in Fig. 33 illustrates the construction an air heater,
+                           which sits in a horizontal position in the ducting.
+                                             Chapter 4 • Boiler Heat Transfer Components         131
+
+
+
+                                                                                       FIGURE 32
+                                                                                       Rotary Air Heater
+                                                                                       (Courtesy of Babcock and
+                                                                                       Wilcox)
+
+
+
+
+                                                                                       FIGURE 33
+                                                                                       Horizontal
+                                                                                       Regenerative Air
+                                                                                       Heater
+
+
+
+
+The rotary regenerative air heater may be arranged in either a vertical or
+horizontal manner. Figure 34 shows a steam generator with the air heater
+arranged in a horizontal position, so that the flow of gas and air are in a vertical
+direction.
+      132      B1 •Third Class • SI Units
+
+
+
+FIGURE 34
+Steam Generator With
+Rotary Air Heater
+(Courtesy of Babcock and
+Wilcox)
+                                              Chapter 4 • Boiler Heat Transfer Components   133
+
+
+
+
+OBJECTIVE 7
+Explain operating care and considerations that must be given to the
+various heat transfer sections of the boiler.
+
+
+
+
+HEAT TRANSFER
+
+
+The condition of heat transfer sections of a boiler must be monitored regularly.
+Any change in operating conditions must be documented and watched closely.
+The following section is an overview of steam generator heat transfer sections
+and the basic operating conditions to monitor.
+
+Furnace Walls
+
+Furnace wall tubes need to be monitored for overheated tubes. They can appear
+as glowing deposits on the tubes. This is a slag buildup and can be removed by
+sootblowers. If a sootblower is not adjacent to the buildup, a change of firing
+pattern may work. Hot spots on tubes not caused by slag are a more serious
+problem. They indicate poor heat transfer through the tube walls. This may be
+due to deposits or lack of circulation on the waterside of the tube. Hot spots on
+tubes should be closely monitored and reported.
+
+Wet tubes on startup of the boiler are a normal occurrence, caused by
+condensation on the tube walls. As the boiler comes up to temperature,
+condensation will disappear. Tube leaks that develop will increase in size quickly.
+Due to the high pressures involved, water cuts the metal as it escapes. Report
+leaks immediately as the unit may have to be taken out of service for repair.
+
+Superheater Tubes
+
+Superheater tubes run hotter than wall tubes, as they are cooled by steam flow,
+not water flow. The condition of the tubes should be monitored for slag buildup,
+hot spots and sagging tube bundles. Slag deposits can be controlled by blowing
+soot or by changing firing patterns. Hot spots are serious and indicate tube
+overheating. The temperature of the tube may be taken using handheld
+pyrometers. Sagging tubes are a condition that develops over a long period of
+time, but should be measured on a regular basis.
+
+The steam temperature out of the superheater sections should be monitored
+closely. Do not operate over the design outlet temperature of the superheater.
+This will reduce the life of the tube metal substantially. When starting up a boiler,
+134   B1 •Third Class • SI Units
+
+
+
+               a steam flow is needed through the tubes for cooling. This is accomplished by
+               venting through a superheater vent. The venting can be stopped after the boiler
+               steam flow to the turbine or process is adequate for cooling.
+
+               If tubes develop leaks, they should be closely monitored. Leaks should be
+               repaired as soon as possible.
+
+               Reheater Tubes
+
+               Reheater tubes are operated the same as superheater tubes. They are monitored
+               for hot spots and for slag buildup. As the tubes also run very hot, tube sagging
+               can occur over a long period of time. There is no steam flow through the
+               reheater tubes before the steam turbine has a steam flow through it. Be careful
+               not to increase boiler firing too rapidly and overheat the reheat tubes, during
+               startup.
+
+               Economizer Tubes
+
+               Economizer tubes cannot be visually monitored, while the steam generator is on
+               line. Pressure drops on the gas side can be monitored. Inlet and outlet boiler feed
+               water temperatures can also be monitored. These delta P’s and delta T’s give an
+               indication of gas side fouling and water side fouling respectively. Leaks can be
+               detected by water in the flue gas or dripping out of the ducting.
+
+               When starting the boiler, it may be necessary to keep a flow of BFW through the
+               economizer tubes to prevent overheating and fouling. If the boiler has an
+               economizer recirculation line, it must be opened on startup and shutdown
+               situations. Both internal and external surfaces of the economizer must be kept
+               clean to provide desired efficiencies.
+
+               Air Preheaters
+
+               Air preheaters can be subject to fouling or corrosion. This is caused by
+               condensation of vapours in the flue gases. The liquids formed are acidic and
+               cause serious corrosion problems. The temperatures of the flue gas leaving the
+               preheater must be kept above the dewpoint to avoid condensation. Some
+               condensation is unavoidable during startups and shutdowns. Low ambient
+               temperatures can also cause condensation. Steam coils on the airside or by-pass
+               air mixing with the heated air at the preheater outlet are often used to keep the
+               flue gases above the dew point.
+
+               Regenerative Air Preheaters
+
+               As regenerative air preheaters have moving parts, there is some leakage between
+               the inlet air and the flue gases. This leakage can be monitored by analyzing flue
+               gas samples for oxygen content. It may also be evident by a loss of fan capacity.
+                                             Chapter 4 • Boiler Heat Transfer Components   135
+
+
+The drive motors of air preheaters need to be monitored closely. If the preheater
+element stops, it causes a large upset in boiler operating conditions and the boiler
+may need to be cutback in load or shut down. Therefore, there are usually
+backup drives for the main drive. The backup drives need to be tested
+periodically to make sure they will function when required.
+
+When the boiler is shut down, the air preheater should be inspected for signs of
+corrosion. Elements (sections of the air preheater) can be easily replaced in
+sections if required. The pressure drop through the airside and the gas side
+should be monitored. A rising pressure drop is a sign that fouling or corrosion
+may be occurring.
+136   B1 •Third Class • SI Units
+
+
+
+
+                OBJECTIVE 9
+                Explain a typical water and gas temperature profile through a large
+                steam generating unit.
+
+
+
+
+                WATER TEMPERATURE PROFILE
+
+
+               The steam generator in Fig. 35 is a pulverized coal fired unit, which operates at
+               17.37 mPA, with a superheater outlet temperature of 538°C. The reheat
+               temperature is also 538°C. Fig. 35 illustrates the power plant cycle, showing
+               where the steam generator fits into the cycle.
+
+               The steam generator water temperature profile is shown in more detail in Fig. 36.
+               Water is pumped to the economizer at 254°C. Picking up heat from the flue
+               gases downstream of the primary superheater, the water is heated to 280°C. The
+               water from the economizer is piped to the steam drum. The temperature of the
+               steam and water mixture in the steam drum is 320°C.
+
+               The water temperature of the economizer exit is always below that of the steam
+               drum to prevent steaming in the economizer. This results in lower temperature
+               water in the boiler downcomers. The cooler water in the downcomers is denser
+               than the water in the risers, assisting circulation.
+
+               The water and water/steam mixture in the steam generation tubes is at saturation
+               temperature, in this case 320°C. The steam temperature of the saturated steam
+               going to the primary superheater is also 320°C. The temperature of the steam is
+               raised in the superheater sections to 538°C. In this case the steam is heated in a
+               convection superheater and then a radiant secondary superheater.
+
+               The reheater increases the temperature of the steam from the H.P. turbine back
+               up to 538°C. The steam exit the reheater is then piped back to the intermediate
+               pressure turbine. Here it expands through the I.P. turbine blades, and the L.P.
+               turbine blades before entering the surface condenser. The condensate from the
+               surface condenser is pumped through a series of feedwater heaters before going
+               back to the economizer and steam drum (Fig. 35).
+                                             Chapter 4 • Boiler Heat Transfer Components   137
+
+
+
+Gas Temperature Profile
+
+The gas temperatures through the coal fired steam generator are illustrated in
+Fig. 36. The F.D. fan takes ambient air at 28°C and delivers it to the air preheater
+where it is heated to 280°C. Some of the preheated air is then delivered through
+ducting to burners. The remainder of the air goes to the coal pulverizers where it
+will carry pulverized coal to the furnace.
+
+The temperature of the furnace in a coal-fired boiler depends on the design of
+the furnace and upon the type and quality of the coal being fired. For this
+example we have used 1650°C in the furnace. The radiant superheater and
+reheater are exposed to radiant heat at the top of the furnace. The temperature
+of the flue gases downstream of the primary superheater is 1100°C. More heat is
+transferred to the reheater. The flue gas temperature exit the reheater is 843°C.
+
+The flue gas then enters the economizer, where more heat is transferred to the
+incoming boiler feed water. The flue gas temperature exit the economizer is
+380°C. The flue gas then enters the air preheater, where it heats the incoming
+combustion air. The temperature exit the air heater is 170°C. The flue gas passes
+through the electrostatic precipitators before going to the stack.
+     138     B1 •Third Class • SI Units
+
+
+
+FIGURE 35
+Water and Steam
+Temperatures Through
+a Power Plant Cycle
+Chapter 4 • Boiler Heat Transfer Components     139
+
+
+
+                                       FIGURE 36
+                                       Gas Temperature
+                                       Profile through a
+                                       Steam Generator
+

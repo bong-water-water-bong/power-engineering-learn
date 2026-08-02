@@ -1,0 +1,444 @@
+                                                                          4th Class • Part A2
+
+                                                           CHAPTER 59
+
+
+                                           Safety & Relief Valves
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Discuss the design and operation of safety valves for power and heating boilers.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+
+    1. Describe the ASME code requirements and the construction and operation of high
+       pressure safety valves.
+
+    2. Describe the ASME code requirements and the construction and operation of low
+       pressure heating boiler safety and safety relief valves.
+
+    3. Describe the testing and repair of safety valves.
+
+    4. Describe the construction and operation of a temperature relief device.
+
+
+
+
+                                                                                                313
+                                                                   Unit 13 • Chapter 59 • Safety & Relief Valves
+314
+
+
+      INTRODUCTION
+      Each boiler is designed to operate below a specific maximum pressure. The basic function of safety valves is
+      to protect boilers against overpressure.
+      Certain conditions, such as sudden loss of load or failure of automatic controls, can cause the boiler pressure
+      to rapidly exceed the operating pressure. To prevent bursting of the boiler drum or other pressure parts due
+      to this excessive pressure, at least one pressure operated safety valve must be installed on each boiler. When
+      the pressure in the boiler approaches its maximum allowable value, the safety valve will open and release
+      steam to the atmosphere thus preventing any further increase in pressure.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 59 • Safety & Relief Valves                                                                         315
+
+
+
+  O BJECTIVE 1
+    Describe the ASME code requirements and the construction and operation of high
+    pressure safety valves.
+
+
+
+
+ASME CODE REQUIREMENTS
+The ASME Code states that each steam boiler shall have at least one safety valve; if the boiler has over 47 m2
+(500 ft2) of water heating surface, then two or more safety valves shall be installed.
+All boilers must be fitted with an approved type of pop safety valve of suﬃcient capacity to discharge all
+the steam that the boiler can evaporate, without permitting the pressure to rise more than 6% above the
+maximum allowable working pressure (MAWP.) (See ASME Section I).
+This chapter contains extensive references to ASME Section I, ASME Section IV and ASME Section VII. The
+specified sections of these codes should be referenced while reading this chapter. The regulations governing
+safety valves are covered in detail in the ASME Code Section I.
+
+
+CONSTRUCTION
+A safety valve is held shut by means of a spring which holds the safety valve disc tightly against its seat. When
+the boiler pressure reaches the point at which the valve is set (popping pressure), the disc will be raised
+slightly from its seat and steam will begin to escape.
+Figure 1 shows a safety valve of an approved design which has a cast steel body and flange connections.
+
+ Figure 1          Cast Steel Safety Valve
+
+
+
+
+Figure 2 illustrates the construction of a safety valve. Referring to Figure 2, the safety valve is attached to the
+drum at the top of the steam space. The valve disc “D” is held firmly on its seat by the pressure of the heavy
+coil spring “J”. The point at which the valve will lift and relieve the pressure is adjusted by screwing the nut
+“L” up or down, thereby decreasing or increasing the compression of the spring “J”. The nut “L” is prevented
+from shifting after adjustment by the lock nut “N”. When the valve has been set by adjusting nut “L” the cap
+“B” is put in place and the Inspector attaches his seal to a wire passing through the hole “O” thus preventing
+access to the adjusting nut “L”.
+
+
+
+
+                                             Fourth Class • Part A2
+                                                                    Unit 13 • Chapter 59 • Safety & Relief Valves
+316
+
+      The valve can be manually lifted by the lever which raises the valve spindle connected to the valve disc
+      provided that the valve is subjected to a pressure of at least 75% of boiler operating pressure. This ensures
+      that the valve cannot be opened with the try lever if there is no pressure on the boiler. If the safety valve is
+      opened and there is no pressure in the boiler, any scale or debris in the safety valve discharge line could fall
+      into the valve, preventing it from closing. (ASME Code Section I).
+      In order to ensure consistent operation, tightness and proper seating of the disc, the valve disc is equipped
+      with guides at the bottom and top to allow the valve disc to move only in a vertical direction, with no hori-
+      zontal shifting.
+      Figure 2          Safety Valve Construction
+
+
+
+
+      OPERATION OF SAFETY VALVES
+      The pop valve is provided with a lip or skirt (E, shown in Figure 3), which forms a popping chamber that
+      becomes filled with steam when the valve starts to open, thereby increasing the eﬀective area of the disc.
+      As illustrated in Figure 3, the safety valve disc is slightly oﬀ its seat and steam is entering this chamber below
+      the valve lip.
+      As soon as the valve lifts, the pressure of the steam acts on this increased area of the disc, resulting in a
+      greater force applied against the spring, which causes the valve to pop wide open. Once open, the valve will
+      remain so until the pressure drops below the popping pressure.
+
+
+
+
+                                                  Fourth Class • Part A2
+Unit 13 • Chapter 59 • Safety & Relief Valves                                                                    317
+
+
+Figure 3           Pop Type Safety Valve
+
+
+
+
+Figure 4 indicates that, as the valve begins to lift, steam rushes into the pop chamber, acts on an increased
+area as indicated by the shaded ring and causes the valve to suddenly lift, or “pop”, to its full opening.
+The lifting force exerted on the disc by the boiler pressure is dependent on the area of the disc exposed to
+the pressure and on the freedom with which the steam can escape from under the skirt, or lip.
+Referring to Figures 3 and 5, the “huddling chamber”, or “pop chamber”, is provided with adjustable outlet
+ports (F) to allow steam to escape from under the skirt. If the huddling chamber outlet is closed, the pres-
+sure under the lip will be greater and the boiler pressure must drop quite low before the spring can close the
+valve. If the huddling or pop chamber outlet is wide open, the pressure in it, and therefore under the skirt,
+will be small and the valve will close with very little drop of boiler pressure.
+It was previously explained how the eﬀect of the skirt or lip (E) will cause the valve to open wide very soon
+after starting to open. When closing, this action is reversed. When the boiler pressure drops suﬃciently to
+allow the spring to begin closing the valve, the pressure under the skirt drops and allows the spring to close
+the valve faster. Because these valves open and close quickly, they are called “pop” valves.
+
+Figure 4          Construction and Operation of a Pop Valve
+
+
+
+
+                                           Fourth Class • Part A2
+                                                                    Unit 13 • Chapter 59 • Safety & Relief Valves
+318
+
+
+      REGULATING THE BLOWDOWN
+      The diﬀerence between the pressure at which the valve opens and closes is called the blowdown of the
+      safety valve. The blowdown, according to ASME Section I, must be a minimum of 14 kPa, and the maximum
+      blowdown will allow the safety valve to close at a pressure not lower than 96% of the set pressure of the
+      safety valve.
+      A threaded adjustable angular ring (G) may be screwed up or down to vary the amount of port opening (F),
+      as shown in Figure 3.
+      If the angular ring is screwed up toward the port holes, the blowdown will be longer. The raising of the adjust-
+      ing ring decreases the area of the escape ports, directing more steam against the lip. The resulting increase in
+      the lifting force acting on the disc causes the valve to stay open longer, and close at a lower steam pressure.
+      Conversely, if the ring is screwed downwards, the blowdown will be shorter because the ring increases the
+      area of the ports, causing less steam to contact the lip and closing the valve sooner.
+      The adjustment of the blowdown ring can be made by removing the cap screw, inserting a screwdriver that
+      will catch in notches or ribs on the outside of the adjusting ring, and turning the adjusting ring in the desired
+      direction. When the adjusting ring is set in the desired position, it is locked in place by the set screw (H).
+      To prevent unauthorized persons from tampering with this adjustment, a cap screw is installed and held in
+      place by a seal installed by the Boiler Inspector to prevent any further adjustments. The cap screw is visible
+      in Figure 5. Refer to ASME Section I.
+
+      Figure 5          Disc and Seat Details of Pop Safety Valve
+
+
+
+
+      ADJUSTMENT OF POPPING PRESSURE
+      The safety valve springs are designed for a certain opening pressure, or “popping” pressure, which may be
+      increased or decreased by five percent (5%) by changing the compression of the spring, as per ASME Code
+      Section I.
+      Before adjusting the pressure at which the safety valve opens, the lock nut, on the adjusting nut screwed on
+      the spindle above the spring, must be backed oﬀ.
+      To increase the blowoﬀ pressure, screw the adjusting nut down, thus compressing the spring. To decrease
+      the blowoﬀ pressure, screw the adjusting nut upwards, releasing some of the pressure on the spring.
+      Note:   Adjustment of the safety valve setting may only be done with the permission of an authorized
+              Boiler Inspector.
+      The regulations governing safety valve design, material selection, capacity, testing, adjustments and sealing
+      are covered in the ASME Code Section I.
+      Figure 6 shows a cast-iron safety valve suitable for boilers operating at pressures up to 1720 kPa and steam
+      temperatures up to 232°C. Cast-iron valves are not used on superheaters.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 59 • Safety & Relief Valves                                                                      319
+
+
+Figure 6          Pop Safety Valve with Adjustable Popping Pressure
+
+
+
+
+SAFETY VALVE DISCHARGE PIPING
+The safety valves on the drum, superheater, reheater inlet and outlet headers should be placed in an upright
+position with the spindle vertical. They must be connected to the boiler independent of any other steam
+connection and located as close as possible to the boiler without any unnecessary intervening pipe or
+fitting, as stated in ASME Code Section I. It should be provided for safety valve outlets as stated in ASME Code
+Section I. The discharge pipe should be separately supported, leaving ample room for expansion so that no
+force is exerted on the valve.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                                    Unit 13 • Chapter 59 • Safety & Relief Valves
+320
+
+      Figure 7 shows the discharge piping arrangement and dimensions for a typical safety valve per ASME Code
+      Section I.
+      Figure 7          Discharge Piping Details
+
+
+
+
+      The superheater safety valve shown in Figure 1 has an exposed spring to prevent the high temperature of the
+      superheated steam from destroying the mechanical properties of the spring.
+      The superheater and reheater safety valves are set to pop open before and to close after the drum safety
+      valves. In this way overheating of the superheater and reheater is avoided, as there will be a flow of steam
+      maintained through the tubes until the fires can be shut down or the pressure reduced. ASME Code Section
+      I states the rules governing superheater and reheater safety valves.
+
+      Recommended Rules
+      The ASME Code Section VII provides recommendations for the testing, operation and maintenance of safety
+      valves.
+
+      Torsion Bar Safety Valve
+      The torsion bar safety valve, shown in Figure 8, is designed for use on boilers operating at 8000 kPa or higher.
+      Its operation is similar to the conventional types of safety valves except that torsion bars are used to hold the
+      valve closed instead of a heavy spring. Its main advantage is that the torsion bars can be machined to much
+      finer specifications than can a coil type spring.
+
+      Figure 8          Torsion Bar Safety Valve
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 59 • Safety & Relief Valves                                                                      321
+
+
+
+  O BJECTIVE 2
+    Describe the ASME code requirements, and the construction and operation of low
+    pressure heating boiler safety and safety relief valves.
+
+
+
+HEATING BOILER SAFETY                           SAFETY RELIEF
+ASME Code Requirements
+The ASME Code states that each steam heating boiler shall have one or more oﬃcially rated safety valves of
+the spring pop type, adjusted and sealed to discharge at a pressure not to exceed 103 kPa. The safety valve
+must not be smaller than 13 mm or larger than 110 mm seat diameter.
+The safety valve capacity shall be such that, with the fuel burning equipment installed and operated at
+maximum capacity, the pressure cannot rise more than 34 kPa above the maximum allowable working
+pressure when all steam outlets are closed.
+The safety valve shall be equipped with a body drain connection below the seat level which shall not be
+plugged after installation of the boiler. This will prevent the collection of condensate around valve and seat
+which could result in sticking of the valve due to corrosion.
+
+Mounting the Safety Valve
+ASME Code, Section IV, sets the following requirements for mounting of safety valves on heating boilers:
+    1. The safety valve shall be installed in a vertical position and located in the highest practicable part of
+       the boiler proper.
+    2. It shall be connected directly to a tapped or flanged opening in the boiler, to a fitting connected to
+       the boiler by a short nipple, to a Y base, or to a valveless header connecting steam or water outlets
+       on the same boiler.
+The opening or connection between boiler and safety valve shall have at least the same area as the valve
+inlet and no shut oﬀ valve may be installed between safety valve and boiler.
+    3. The safety valve shall not be connected to an internal pipe in the boiler.
+    4. The discharge pipe of the safety valve shall be as short and straight as possible to avoid undue stress
+       on the valve. Its internal cross-sectional area shall not be less than the full area of the valve outlet.
+       No shut-oﬀ valve shall be placed in the discharge. The discharge piping shall be properly drained
+       to prevent collection of water. The discharge shall be so arranged that there will be no danger of
+       scalding the operator.
+Should a long vertical discharge pipe be required, then it may be necessary to install a flexible joint near the
+safety valve so that the expansion of the pipe will not place any stresses on the safety valve.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                                   Unit 13 • Chapter 59 • Safety & Relief Valves
+322
+
+
+
+        O BJECTIVE 3
+          Describe the testing and repair of safety valves.
+
+
+
+
+      TESTING THE SAFETY VALVE
+      Safety valves should be kept in good working condition at all times. To assure their proper operation, the
+      operator can employ one of the following testing methods:
+           • Try lever
+           • Pop
+
+      Try Lever Test
+      Pull the try lever on the safety valve to the wide open position and allow the steam to escape for 5 to 10
+      seconds. Release the lever, allowing the spring to snap the disc to the closed position. This test determines
+      whether or not the valve is free to operate. However, it does not determine whether or not the valve will
+      open at its set pressure.
+      On low pressure boilers, this test should not be used unless the pressure is up to at least 35 kPa, to ensure
+      that any loose deposits or foreign material will be blown away when the valve opens and will not lodge be-
+      tween the valve and seat. Should the valve simmer after the test, operate the try lever two or three times to
+      allow the disc to seat properly. If the valve continues to simmer, it must be replaced or repaired. The ASME
+      Code recommends that this test be performed on a monthly basis and then be recorded in the boiler log.
+
+      Pop Test
+      By raising the steam pressure in the boiler to the value at which the safety valve is set to open, the operation
+      of the safety valve and the exact pressure at which it opens can be checked. This procedure is called the “pop
+      test”.
+      Prior to performing this test, the steam discharge and feedwater supply valves should be closed and the
+      accuracy of the pressure gauge should be checked. On automatically fired boilers, it will also be necessary
+      to bypass the operating control as well as the high limit control, which normally shuts the boiler down well
+      before the popping pressure is reached.
+      The controls are bypassed by placing jumper wires on their electrical terminals. Operators not familiar with
+      or unsure of this procedure are strongly advised to call in a qualified tradesman to assist them. When the
+      boiler is set up for the test, start the burner and raise the steam pressure.
+      The safety valve should open at 103 kPa, but a variation of plus or minus 14 kPa is acceptable. Just before
+      the valve pops open, a simmering action will be noticed. When the safety valve opens, shut oﬀ the burner.
+      Observe the pressure gauge to note the pressure at which the valve opens and the pressure at which it closes
+      again. Record these pressures in your boiler log book.
+      Should the valve fail to open at 117 kPa, shut the burner oﬀ and release the pressure slowly either to atmo-
+      sphere through the vent valve or into the steam header. When the pressure has fallen below the popping
+      pressure, apply the try lever test a few times to ensure that the valve is free to move, then repeat the pop
+      test. If the valve still fails to open, it must be repaired or replaced.
+      Note:   Never try to free a stuck safety valve by hammering or striking the valve body.
+      It is recommended that the pop test be conducted at least once a year, preferably at the beginning of the
+      heating season even if the boiler is used only for space heating purposes.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 59 • Safety & Relief Valves                                                                        323
+
+
+REPAIR OF A SAFETY VALVE
+The ASME Code recommends that the repair of safety and safety relief valves be done by the manufacturer
+or its authorized repair representative. In Canada, provincial regulations allow a boiler operator to repair
+safety valves, but only if fully qualified to do so and authorization in writing from the Chief Inspector has been
+obtained.
+Low pressure steam heating boilers are designed to operate at a pressure not higher than 103 kPa. A safety
+valve especially designed for a low pressure steam heating boiler is shown in Figure 9.
+The valve housing consists of two main parts: the valve body, directly connected to the boiler, and the bon-
+net, threaded and locked onto the valve body. The bonnet has an outlet opening to atmosphere. A valve
+disc closes the opening in the upper part of the valve body, and is tightly held down upon its seat by a heavy
+spring. The adjusting cap in the upper part of the bonnet compresses the spring, and is held in position by a
+locking screw.
+
+Figure 9          Cross-Section of Safety Valve
+
+
+
+
+Safety Relief Valve
+ASME Section IV states that each hot water heating boiler shall have at least one oﬃcially rated pressure
+relief valve set to relieve at or below the maximum allowable working pressure of the boiler. The valve shall
+have pop action when tested by steam.
+The design of the safety relief valve is basically the same as that of the pop safety valve used for steam boil-
+ers, except that it is not fitted with a blowdown adjustment ring and bottom guides are not permitted.
+The relief valve opens partially when boiler pressure exceeds the valve setting slightly; however, the slight
+flow of the escaping water does not have the same lifting eﬀect on the valve lip as steam has, so there is no
+immediate popping action. On further pressure rise the valve pops wide open.
+The pressure relief valve may be installed anywhere in the hot water system reasonably close to the heater,
+or tank. Frequently, the relief valve is installed in the cold water supply line or in the hot water discharge
+line. There must not be any valve (shut-oﬀ, check or any other type) installed between the relief valve and
+the heater.
+The drain, or drip line, from the relief valve should be piped to some point over a fixture or floor drain and
+kept above the top rim of said fixture. It must never be connected directly to any drain or vent pipe.
+
+
+
+
+                                            Fourth Class • Part A2
+                                                                    Unit 13 • Chapter 59 • Safety & Relief Valves
+324
+
+      Frequent opening or spilling of the relief valve may be due to the following causes:
+          1. Scale has accumulated on the valve seat preventing it from closing tightly.
+              If the water is hard, then scale will form if the temperature of the heater is carried above 65°C.
+          2. Pressure in the supply line varies and at times exceeds the setting of the valve.
+          3. The relief valve is defective or designed for the wrong pressure range.
+          4. The hot water system has become water logged. During operation a hot water heating system is
+             completely filled with water except for the expansion tank which holds a pad of air (or nitrogen)
+             above the surface of the water. When the burners come on, the water expands and the air in the
+             expansion tank is compressed slightly. If this pad of air is lost and the expansion tank becomes filled
+             with water, whenever the burner comes on, the pressure will increase dramatically, since water is
+             not compressible. This will cause water to weep out the relief valve. Then, when the burner shuts
+             oﬀ and the water cools, makeup water will be added keeping the system water logged.
+      If the relief valve does open frequently, the cause must be found and remedied. Never, under any condition,
+      attempt to plug the outlet of the relief valve.
+      If the system is water logged, the expansion tank should be isolated from the boiler and drained. Once filled
+      with air, the tank is closed up and the valve to the boiler is opened. The water can enter the tank until the air
+      in the tank is compressed to operating pressure and an air pad is re-established.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 13 • Chapter 59 • Safety & Relief Valves                                                                   325
+
+
+
+  O BJECTIVE 4
+    Describe the construction and operation of a temperature relief device.
+
+
+
+
+TEMPERATURE RELIEF DEVICE
+The temperature relief device protects a domestic hot water system from dangerously high water tempera-
+tures. It accomplishes its purpose by opening when the water temperature rises to about 99°C which allows
+hot water to escape from the system. Cold water from the supply then enters and reduces the tempera-
+ture.
+Various types of temperature relief devices are used. One type employs a fusible plug which melts at 99°C
+and allows the hot water to escape. The water continues to flow until the device is replaced. Another type
+uses the expansion and contraction of a rod and tube arrangement to open the device at 99°C and close it
+at 71°C.
+Figure 10 shows a combination pressure and temperature relief valve which will open due to either high
+pressure or high temperature.
+With this type, if the pressure in the system rises, it will open the valve at the preset spring pressure. In
+addition, if the pressure remains normal but the water temperature rises, the wax filled sensor probe will
+expand and open the valve by means of the piston at approximately 99°C.
+Figure 10         Combination Pressure-Temperature Relief Valve
+
+
+
+
+                                          Fourth Class • Part A2
+

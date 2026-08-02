@@ -1,0 +1,1210 @@
+Part A1                              CHAPTER 13
+
+                              Metallurgy and
+                                    Materials
+
+
+   Here is what you will be able to do when you complete each objective:
+
+      1. Define and explain the importance and application of the following mechanical
+         properties of a material: brittleness, hardness, ductility, malleability, plasticity,
+         elasticity, and toughness.
+
+      2. Describe the following material tests: tension test, Brinell and Rockwell
+         hardness tests, Charpy and Izod impact tests.
+
+      3. Describe the blast furnace and cupola furnace methods for iron production,
+         and compare the characteristics of gray, white, malleable, and ductile cast
+         iron.
+
+      4. Define steel and explain the compositions and characteristics of low carbon,
+         medium carbon and high carbon steels.
+
+      5. Define alloy steels, and explain the benefits of each of the following alloying
+         elements: nickel, chromium, molybdenum, vanadium, copper, lead,
+         manganese and tungsten.
+
+      6. Explain the purposes for hot working, cold working and heat treating of metals.
+
+      7. Describe the production of carbon and alloy steel, using the open hearth,
+         basic oxygen and electric-arc furnace processes.
+
+      8. Describe the properties and applications of non-ferrous metals and alloys.
+
+      9. Explain the basic structure, properties and applications of polymers, ceramics
+         and composites.
+
+
+                                                                             515
+                                                    Chapter 13 • Metallurgy and Materials   517
+
+
+
+
+OBJECTIVE 1
+Define and explain the importance and application of the following
+mechanical properties of a material: brittleness, hardness, ductility,
+malleability, plasticity, elasticity, and toughness.
+
+
+
+
+MECHANICAL PROPERTIES
+
+
+The mechanical properties of a material will depend upon:
+      • the specific atoms, molecules and elements that make up the material
+         and
+      • the way in which those specific molecules are arranged within the
+         material, called the grain structure.
+
+It is very important to have a detailed understanding of all the mechanical
+properties when determining the suitability of a specific material for a specific
+use within a process or a facility. Ultimately, safety and serviceability are the key
+criteria that drive a material selection for a specific application and the
+knowledge of available material types, predicted performance and expected life
+cycle is essential. Once the detailed mechanical properties of a material are
+known then it can be selected for use in a specific process with the assurance
+that it will meet all requirements.
+
+Brittleness
+
+Materials that break rather than bend, even though a great force may be required
+to break them, are brittle. They break instantaneously with a clean short fracture
+without any intermediate stage of bending. An example of a brittle material is
+cast iron.
+
+A brittle material usually develops little strength under tensile loading; but may
+be safely used in compression. Brittle metals show very little shock or impact
+strength and fail without any warning of impending failure.
+
+Hardness
+
+Hardness is a materials resistance to wear, abrasion and penetration. In a hard
+material, the molecules are strongly bonded and resist any movement relative to
+each other. Examples of hard materials are carbon tool steel, stellite (an alloy of
+chromium, cobalt and tungsten) and diamonds.
+      518     A1 •Third Class • SI Units
+
+
+
+                        Ductility
+
+                        Ductility describes a material’s ability to be deformed under tension without
+                        rupturing while sustaining appreciable load. In other words a ductile material is
+                        able to withstand great deformation above the elastic limit in tension without
+                        failure. The concern with ductile materials is that they may fail suddenly without
+                        any visible deformation. Two examples of ductile materials are mild steel and
+                        copper. To evaluate the degree of ductility a material possesses you can develop a
+                        scale with ductility at one end of the scale and brittleness at the opposite end.
+                        The less ductile a material is the more it will move towards the brittleness end of
+                        the scale.
+
+                        The graph in Fig. 1 represents the behaviour of three materials that were
+                        subjected to identical tensile strength tests. As the load is being increased over
+                        the first part of the test the three material specimens behaved quit similarly.
+                        Through this portion of the test ductility can be described as the measure of the
+                        percentage of elongation compared to the reduction of surface area. As the load
+                        continues to be increased on the three materials they begin to exhibit very
+                        different behaviours. The capital letters A, B and C designate the different
+                        materials and their respective failure points.
+
+                                •   Material “A” which is the quenched steel, is the least ductile and the
+                                    most brittle. It will sustain the greatest force without deformation
+                                    (has high strength) but will then fail suddenly without signs of
+                                    stretching (brittle).
+                                •   Material “B” which is the mild steel, is the most ductile material and
+                                    will show strain by stretching and loosing surface area quite
+                                    significantly while the load is being increased before failure.
+                                •   Material “C” which is the grey cast iron shows it is both weak in
+                                    tension and brittle.
+
+FIGURE 1
+
+Stress-Strain Diagram
+                                                       Chapter 13 • Metallurgy and Materials   519
+
+
+
+Malleability
+
+Malleability is the ability of a material to withstand great deformation above the
+elastic limit, while under compression, without failure. Copper, which was given
+as an example of a ductile material, is also malleable because it can be hammered
+or beaten into various shapes. Malleable metals respond well to cold working.
+This means that they can handle being hammered and/or being rolled into thin
+sheets without any extra heat being added. The malleability of most materials
+increases when the material is heated as when iron or steel is heated before
+forging.
+
+Plasticity
+
+A material is said to possess plasticity or to be “plastic” if it is very soft and easily
+deformed. Examples include wax, lead, and babbit. Plastic materials have very
+little elasticity; that is they do not return to their original shape after the
+deforming force has been removed.
+
+Elasticity
+
+Elasticity is a materials ability to resist a force tending to change its shape and
+then return to its original shape when the force is removed. The property of
+elasticity is one of the most important from the engineering point of view as it
+helps to determine the behavior of the material under a load.
+
+Toughness
+
+Toughness determines whether a material will break or stand up under a sudden
+impact or hard blow. This property is also referred to as “impact strength” and
+impact tests are used to determine the toughness of a material.
+       520    A1 •Third Class • SI Units
+
+
+
+
+                         OBJECTIVE 2
+                         Describe the following material tests: tension test, Brinell and
+                         Rockwell hardness tests, Charpy and Izod impact tests.
+
+
+
+
+                         TENSION TEST
+
+
+                         The tension test determines the mechanical behaviour of materials under static
+                         loading conditions. It provides measurements on both elastic and plastic
+                         properties of the materials.
+
+                         For this test, a flat specimen with plain ends, or a round specimen with threaded
+                         ends, as shown in Fig. 2, is used. The specimen is gripped at the ends in the test
+                         machine. One end is fixed and the other is moved, either hydraulically or
+                         electromechanically, to exert a tensile force on the specimen. In the test, the
+                         variation of load with elongation is recorded. Note that the elongation is
+                         determined by measuring the changing distance between two gauge points
+                         marked on the central portion of the specimen. These points are normally 5 cm
+                         apart in the unstressed specimen. When a round test sample is used, the smallest
+                         diameter between the gauge points is sometimes recorded.
+
+FIGURE 2
+Tensile Test Specimens
+
+
+
+
+                         Note: Nominal stress is defined as the ratio of the applied load to the original
+                               cross-sectional area of the specimen. Nominal strain is defined as the
+                               ratio of the elongation to the original length.
+
+                         Referring to Fig. 3, as the load is applied, the stress-strain diagram is almost a
+                         straight line. In this region, the deformation is said to be elastic. Once the
+                         elastic limit is reached, plastic deformation starts. This point is called the yield
+                         point.
+                                                     Chapter 13 • Metallurgy and Materials           521
+
+
+
+                                                                                          FIGURE 3
+                                                                                          Typical Stress-Strain
+                                                                                          Curve
+
+
+
+
+The stress at any particular point is called a strength. For example, the stress at the
+yield point is often referred to as the yield strength, and the stress at the
+maximum applied load is called the ultimate tensile stress or ultimate
+strength.
+
+After reaching the maximum load, deformation becomes localized in one region
+of the specimen, where the cross-sectional area reduces or necks. At this point
+the nominal stress starts to decrease. Nominal stress is the ratio of the load
+applied to the original cross-sectional area. Because necking is occurring, the
+area is decreasing, which means the actual stress is still increasing. Deformation
+continues up to fracture.
+
+
+HARDNESS TESTS
+
+Hardness is a material’s ability to resist wear, abrasion, cutting and indentation.
+It may be a surface condition of a metal such as in case hardening, or it may be
+uniform throughout the metal. Resistance to indentation is the basis for a
+number of hardness tests. The most commonly used tests are the Brinell and
+Rockwell tests.
+
+Brinell Hardness Test
+
+In the Brinell hardness test, a hardened steel, or tungsten carbide ball, under a
+specified load, is pressed into the surface of the test material. The diameter of
+the indentation is measured and converted by a formula into a Brinell hardness
+      522      A1 •Third Class • SI Units
+
+
+
+                         number (BHN). The harder the material, the higher will be its Brinell number.
+                         For example, steel might have a BHN of 200 while an aluminum alloy, which is
+                         much softer than steel, might have a BHN of 40.
+
+TABLE 1                                      Typical Materials                            Load
+                              Soft metals such as copper, brass and thin stock           500 kg
+Loads for Brinell
+                              Aluminum castings                                          1500 kg
+Tests
+                              Iron and steel                                             3000 kg
+
+
+                         The Brinell ball makes a deeper and wider indentation than any of the other
+                         hardness tests, so the test averages the hardness over a greater area. This more
+                         accurately accounts for any variations in grain structure, and for any irregularities
+                         in the uniformity of the material.
+
+                         Fig. 4 is a schematic of a Brinell hardness testing machine. The test specimen is
+                         placed on top of the jackscrew and raised until it touches the ball. By means of a
+                         pump, oil is forced above the plunger to press the ball into the test specimen.
+                         The pressure gauge gives an approximate condition of the load. To assure no
+                         overload, the masses act as a pressure relief system by absorbing pressure. The
+                         ball, 10 mm in diameter, is forced into the piece being tested by a specified load
+                         for 10 to 15 seconds.
+
+                         The ball makes a circular indentation, which is measured by a low powered
+                         microscope to plus or minus 0.05 mm. Two diameters at right angles to each
+                         other are measured, and the mean diameter is used for calculations. The
+                         diameter may be used to calculate a surface area of the mark and the Brinell
+                         Hardness is found from:
+
+                                                                      Load (kg)
+                                            Brinell hardness No. =
+                                                                     Area of mark
+
+                         The area of the indentation is not calculated; instead the diameter of depression
+                         is measured in mm and is read from a chart. A Brinell hardness number
+                         indicates the test conditions. For example, "40 HB 10/500/20" means that a
+                         Brinell Hardness of 40 was obtained using a 10 mm diameter hardened steel ball
+                         with a 500 kilogram load applied for a period of 20 seconds.
+                                                  Chapter 13 • Metallurgy and Materials         523
+
+
+
+                                                                                     FIGURE 4
+                                                                                     Brinell Hardness Tester
+
+
+
+
+Rockwell Hardness Test
+The Rockwell hardness test is the most used and versatile of the hardness tests.
+Two different loads are applied:
+
+       •   The first creates a minor indentation and removes any effects from
+           surface irregularities
+
+       •   The second load increases the depth of the indentation
+The difference in the depth of the indentations between the first and second
+loads provides the Rockwell Hardness Number. A properly specified Rockwell
+designation will have a hardness number followed by HR (Hardness Rockwell),
+plus another letter which indicates the specific Rockwell scale used.
+For relatively soft materials like soft steel, malleable iron, aluminum or copper
+alloys, a 10 kg load is used to cause an initial indentation and to hold a 1.6 mm
+ball on the piece being tested. The instrument dial is then set to zero. Another
+90 kg load (100 kg in all) is then applied to make the final impression. The 90 kg
+is taken off, and the 10 kg left on. The dial of the instrument measures the depth
+of the mark to 0.002 mm and converts the depth to a hardness reading, which is
+simply read off the dial. The result from this test is a Rockwell “B” reading.
+
+For hard materials, such as cast iron and many steel alloys, which are materials
+with a hardness greater than 100 HRB, a diamond cone is used and the total load
+is 150 kg. The result from this test is a Rockwell C reading. The Rockwell B,
+and Rockwell C are the common scales. However, there are several other
+Rockwell scales that may use different sizes of indenters, and are for different
+materials.
+      524    A1 •Third Class • SI Units
+
+
+
+
+                        IMPACT TESTS
+
+
+                       Toughness describes the way a material reacts under sudden impacts. The
+                       Charpy test and the Izod test are two common tests used to measure toughness.
+                       In toughness tests, the energy of a moving mass is transferred to a test specimen
+                       by impact. A round or square specimen is notched and broken by an impact
+                       from a pendulum. The test samples used in these tests are notched, with the
+                       location and shape of the notch meeting specified standards.
+
+                       Charpy Test
+
+                       A Charpy impact test is relatively simple to perform, and is a good method to
+                       compare the relative performance of different materials. In the Charpy test the
+                       specimen is held horizontally but not clamped. The Charpy Test, as shown in
+                       Fig. 5, uses either a V-notch or a keyhole notch, and a pendulum with an energy
+                       force of 280 J. The specimen is struck when the pendulum is at the bottom of
+                       its swing, and struck in such a way that the notch is opened. The amount of
+                       energy used in breaking the specimen is measured by noting the height to which
+                       the pendulum rises after the break. The results are given as the number of joules
+                       of energy absorbed. These tests are valuable for checking the notch-sensitivity
+                       of materials. Brittle materials have low values for elongation in the tension test.
+                       Many steels become notch sensitive when the temperature is lowered, as do alloy
+                       steels containing chromium if they are not properly heat-treated. It is therefore
+                       common to specify these tests for low temperatures, for example 20 J at -45°C.
+
+                       The values obtained in these tests are often said to measure “toughness” but it is
+                       probably better to use the terms “notch-toughness” or “notch-sensitivity.”
+                       These values are not used for design purposes, but low values indicate the danger
+                       of brittle failure, that is, a failure in which not much energy is absorbed.
+
+FIGURE 5
+Charpy Impact Tester
+                                                   Chapter 13 • Metallurgy and Materials         525
+
+
+
+Izod Test
+
+In the Izod test, the specimen is held in a vertical position by clamping it at its
+lower end. The pendulum of known mass, as shown in Fig. 6, falls through a
+measured distance and strikes the free upper end of the specimen while moving
+horizontally (that is, at the lowest point of the pendulum's swing). The height to
+which the pendulum rises after impact is recorded in order to calculate the
+energy absorbed in the impact. The specimen is usually notched close to the
+clamp in the face struck by the pendulum.
+
+                                                                                      FIGURE 6
+                                                                                      Principle of Izod Impact
+                                                                                      Test
+526   A1 •Third Class • SI Units
+
+
+
+
+                 OBJECTIVE 3
+                 Describe the blast furnace and cupola furnace methods for iron
+                 production, and compare the characteristics of gray, white,
+                 malleable, and ductile cast iron.
+
+
+
+
+                 BLAST FURNACE
+
+
+                The useful forms of iron are steel and cast iron. However, it is not economical to
+                produce them directly out of ore. A two-stage process is used. First ore is
+                converted into a crude form of iron called pig iron. Next, the pig iron is further
+                refined to produce cast iron or steel as needed.
+
+                Pig iron is produced in a blast furnace, which is shown in Fig. 7. This is a tall,
+                cylindrical steel vessel lined with refractory brick. The purpose of a blast furnace
+                is to reduce iron oxides into molten iron. Iron ore is dumped into the top of the
+                furnace together with coke for fuel, and limestone that combines with impurities
+                to form slag. The raw materials require 6 to 8 hours to descend to the bottom of
+                the furnace, becoming liquid slag and liquid iron. A blast of hot air is blown in at
+                the bottom and rises to the top in 6 to 8 seconds after going through numerous
+                chemical reactions. The burning coke provides heat and the temperature rises to
+                1600°C, or higher. At this temperature, the main product of combustion is
+                carbon monoxide. As this carbon monoxide rises to the top of the furnace, it
+                robs the iron ore of its oxygen, converting it to elemental iron.
+
+                The molten iron trickles down through the furnace, dissolving carbon along the
+                way. The limestone fluxes off the impurities and produces a slag that floats on
+                top of the molten iron. The molten iron and slag are then tapped off separately
+                at regular intervals. The molten iron, called pig iron, has a carbon content of
+                about 4 percent, and is used to produce cast iron, wrought iron, and steel. The
+                pig iron may be poured into small moulds mounted on an endless conveyor
+                chain, and the solidified bars, called pigs, are stockpiled for shipping to foundries
+                at a later date. In many facilities, the molten pig iron may be poured into hot
+                metal cars (torpedo cars) that carry it to mixers. Steel making furnaces are then
+                supplied, as required, with molten pig iron from these mixers. The mixers are
+                heated to keep the pig iron molten.
+
+                The operation of a blast furnace is most efficient when it is continuous. Once a
+                blast furnace is started, it may only be shut down for relining at intervals varying
+                from three to fifteen years.
+                                                   Chapter 13 • Metallurgy and Materials          527
+
+
+
+                                                                                       FIGURE 7
+                                                                                       Blast Furnace
+
+
+
+
+The chemical changes taking place in the blast furnace may be summarized as
+follows:
+
+       •   Air + Coke             Carbon Monoxide + Heat
+       •   Ore + Carbon Monoxide           Iron + Carbon Dioxide
+       •   Limestone + Impurities          Slag
+
+The approximate composition of pig iron by mass is shown in Table 2
+                                                                                       TABLE 2
+           Component                          Mass Percent
+           Carbon -                           3.5 to 4.25%                             Typical Composition of
+           Manganese                          0.9 to 2.5%                              Pig Iron
+           Silicon                            0.5 to 2.0%
+           Sulphur                            0.04%
+           Phosphorus                         0.06 to 3.00%
+           Iron                               Remainder
+
+
+It can be seen that this is a rather impure form of iron. The analysis depends on
+both the chemical composition of the raw materials and the conditions under
+which the furnace is operated. Later it will also be seen that the average cast iron
+composition differs only slightly from pig iron. Therefore, pig iron needs only a
+small amount of refining to convert it into cast iron.
+     528     A1 •Third Class • SI Units
+
+
+
+
+                        CUPOLA FURNACE
+
+
+                       Cast iron is produced by melting pig iron together with some scrap iron in a
+                       cupola furnace, which is similar to a small blast furnace. The resulting molten
+                       iron contains from 2 - 4% carbon. Fig. 8 illustrates the general construction of a
+                       cupola. The size of the cupola will vary with the type and volume of work being
+                       done. In general, the diameter of the furnace ranges from 1 m to 2 m and the
+                       height is usually 4 to 5 times the diameter.
+
+
+FIGURE 8
+Cupola Furnace
+
+
+
+
+                       A small cupola will melt approximately 2 t of iron per hour, and will use from 45
+                       to 115 kg of coke per tonne of iron, and about 3-5 kg of limestone per tonne of
+                       iron will be needed for fluxing.
+
+                       To start the cupola, a coke fire is lit in the bottom of the furnace and, when this
+                       is well established, alternate layers of coke, pig iron, and a small amount of
+                       limestone are added at the top through the charging door. The pig iron is mixed
+                                                    Chapter 13 • Metallurgy and Materials   529
+
+
+with a predetermined amount of scrap cast iron and some steel, depending on
+the quality of cast iron desired. The addition of scrap steel, for example, lowers
+the overall carbon content of the cast iron. An hour or two is allowed to get
+combustion well established, and the cupola is then closed and the air blast
+increased. The iron melts and flows to the bottom of the cupola. The limestone
+melts and combines with the sand on the outside of the pig iron and with the ash
+residue of the coke. The limestone also flows to the bottom where it floats on
+the surface of the cast iron. The cast iron runs out of the furnace bottom into a
+ladle. Large cupolas may be tapped like a blast furnace.
+
+
+GRAY CAST IRON
+
+For gray cast iron, carbon, in graphite form, is mechanically mixed in the iron, as
+shown in Fig. 9. It is produced by cooling the molten material slowly thus
+allowing the carbon to disassociate and form graphite within the iron. The dark
+areas in this picture are graphite, which is always present in gray cast iron. The
+graphite is long, in the form of flakes and the iron is weak in tension, but strong
+in compression.
+
+Gray cast iron is softer than white cast iron and is more easily machined. It is
+widely used for machinery bases and supports. Gray cast iron has good
+compressive strength, which makes it a good choice for machinery bases and
+supports. Its main advantages are:
+
+       •   It is a rigid material, and having no ductility it does not take a
+           permanent bend or set before breaking
+
+       •   It is relatively inexpensive to produce and is easily cast
+
+       •   It is easily machined once the outer crust is penetrated, and
+           withstands lubricated friction very well, because the flakes of graphite
+           tend to act as a lubricant
+
+       •   It withstands heat better than steel
+
+       •   It dampens vibration and sound well
+
+       •   It is strong in compression and shear, but weak in tension
+      530        A1 •Third Class • SI Units
+
+
+
+FIGURE 9
+Gray Cast Iron
+Showing Flake
+Graphite
+
+
+
+
+                            WHITE CAST IRON
+
+                           White cast iron possesses what is known as combined carbon in which the
+                           carbon is chemically combined with the iron. A fractured piece of white cast
+                           iron will disclose a fine, silvery white, silky, crystalline formation. It is produced
+                           by cooling the molten material rapidly in a mould, thereby keeping the carbon
+                           combined with the iron in the form of iron carbide or cementite. Fig. 10 shows
+                           white cast iron grain structure magnified 250 times. It is used primarily for the
+                           production of malleable cast iron.
+
+                           The advantages of white cast iron are:
+
+                                   •   It is a hard material with a Brinell hardness number of > 400
+
+                                   •   It has good wearing resistance and is used in the manufacture of
+                                       grinding mills
+
+                           The disadvantages of white cast iron are:
+
+                                   •   It is brittle
+
+                                   •   It is difficult to machine
+                                                     Chapter 13 • Metallurgy and Materials        531
+
+
+
+                                                                                         FIGURE 10
+                                                                                         White Cast Iron –
+                                                                                         Typical Microstructure
+
+
+
+
+MALLEABLE CAST IRON
+
+
+Another type of cast iron is malleable cast iron, which is produced by giving
+white iron castings a long heat treatment at about 925°C, followed by very slow
+cooling (an annealing process). This causes iron carbide to break up into iron
+and carbon. The carbon is in the form of rounded particles of graphite, called
+temper carbon. The temper carbon is surrounded by a matrix of pure iron
+containing no carbon, which is called ferrite, as shown in Fig. 11. The carbon is
+more evenly distributed than the flaky graphite carbon of gray cast iron. The
+resulting product has increased ductility, or ability to bend or twist without
+breaking. It is tough and is used as materials in the manufacture of some farm
+implements, automobile parts, pipefittings and tools. When malleable cast iron
+is heated to or above its critical temperature (full red), it loses all ductility. The
+advantages of malleable cast iron are:
+
+        •   The high fluidity of malleable cast iron in the molten state makes it
+            possible to produce intricate, thin walled castings with excellent
+            surface finish and tight tolerances
+
+        •   It's relatively high tensile strength and impact resistance, which allows
+            its use in areas where brittle failure is a problem
+
+        •   The superior machine ability of malleable cast iron is widely
+            recognized and castings of this material lend themselves to cost
+            effective production machining
+
+        •   Electroplating, cadmium, zinc adherence is very good due the
+            consistency of the metal characteristics
+       532     A1 •Third Class • SI Units
+
+
+
+
+                          DUCTILE IRON
+
+
+                          Ductile, or nodular, iron is produced by adding magnesium or cerium. These
+                          alloying elements cause carbon to precipitate as tiny spheres. Ductile iron, as
+                          illustrated in Fig. 11, has higher tensile strength and greater ductility than gray
+                          cast iron, and has excellent machinability, shock resistance, rigidity, and thermal
+                          shock resistance. Examples of use are for:
+
+                                 •   Automotive engine parts
+                                 •   Pressure-containing parts for use at elevated temperatures
+                                 •   Paper mill dryer rolls
+
+FIGURE 11
+Ductile Cast Iron
+Showing Spheroidal
+Graphite in a Matrix of
+Ferrite
+                                                  Chapter 13 • Metallurgy and Materials   533
+
+
+
+
+OBJECTIVE 4
+Define steel and explain the compositions and characteristics of low
+carbon, medium carbon and high carbon steels.
+
+
+
+
+STEEL
+
+
+Steel is an alloy of iron and carbon, containing less than 2% carbon. If the
+carbon content is greater than 2%, then the alloy is cast iron. Steels may be
+divided further into plain carbon and alloy steels. Plain carbon steels are alloys
+of iron and carbon only. Alloy steels contain, in addition to carbon, other
+elements such as nickel and chromium.
+
+Carbon Steel
+Carbon steels are grouped according to their carbon content; that is, low,
+medium, high and very high carbon. Hardness and strength increase with an
+increased carbon content. Impurities, such as phosphorus or sulphur, will lower
+the ductility, malleability and welding qualities of steel.
+
+Low Carbon Steels
+Low carbon steels, with a carbon content between 0.05 and 0.3%, are called mild
+steel. Low carbon steels are tough, ductile and easily formed, machined and
+welded.
+
+Medium Carbon Steels
+Medium carbon steels have a carbon content between 0.3 - 0.45%. They are
+strong and hard, but not easily welded. Whenever the carbon content exceeds
+0.35%, the steel becomes increasingly difficult to weld, due to a greater tendency
+toward brittleness.
+
+High Carbon Steels
+High carbon steels have a carbon content from 0.45 to 0.75%. They are very
+strong and respond well to heat treatments. Hardness and strength
+characteristics improve with an increase in the carbon content. Impurities,
+such as phosphorus or sulphur, will lower the ductility, malleability and
+welding qualities of steel. High and very high carbon steels respond well to
+heat treatments. Most of these materials may, in the annealed state, be readily
+machined.
+534   A1 •Third Class • SI Units
+
+
+
+
+                 OBJECTIVE 5
+                 Define alloy steels, and explain the benefits of each of the following
+                 alloying elements: nickel, chromium, molybdenum, vanadium,
+                 copper, lead, manganese and tungsten.
+
+
+
+                 ALLOY STEEL
+
+
+                Alloy steel is carbon steel to which has been added certain elements; such as
+                manganese, nickel, chromium, tungsten, molybdenum, vanadium and copper.
+                Each of these elements improves certain qualities, such as:
+
+                        •   Resistance to corrosion
+                        •   Improved properties at high and low temperatures
+                        •   Low coefficient of expansion
+
+                Some of these alloying elements combine with the carbon to form compounds,
+                while others do not form compounds but remain in solution in the ferrite. In
+                solution means that the elements do not combine with other elements but are
+                held suspended as crystals in the basic ferrite.
+
+                The main advantages of alloy steels are their ability to respond to heat treatment,
+                improved corrosion resistance, and combination of high strength with good
+                ductility.
+
+                Most alloy steels can be welded provided the carbon content is within welding
+                range. Alloy steels require heating before, during, and after welding to avoid
+                leaving residual stresses.
+
+                An example of an alloy steel is Specification SA335 - P22, which is a chrome
+                molybdenum steel used for high temperature steam piping. It is suitable for
+                severe service because of its high creep strength and resistance to oxidation and
+                corrosion at high temperatures (above 500°C).
+
+                Alloy steel is also used for tool production and although it is more expensive
+                than carbon steel, it has superior properties such as increased wear resistance and
+                toughness. A special type of alloy steel used for tool making is called high-
+                speed steel. In this type of steel the alloying elements of tungsten or
+                molybdenum increase the cutting performance of the steel, and the steel can
+                retain its strength and hardness at temperatures up to 590°C.
+                                                   Chapter 13 • Metallurgy and Materials   535
+
+
+
+ALLOYING ELEMENTS
+
+
+Some of the important elements that are added to steel to produce alloy steel are
+listed below with their effect on the properties of the steel.
+
+Nickel
+
+Nickel is a tough silvery alloy of about the same density as copper. It has
+excellent resistance to corrosion and oxidation even at high temperatures, and
+improves toughness and prevents brittleness at low temperatures. The addition
+of nickel will increase the strength of the steel without adversely affecting the
+toughness. The most general quantity addition is from 1 - 4%, although for
+certain applications, percentages as high as 36% are used. However, in some
+cases the addition of nickel promotes embrittlement of the alloy steel when
+heated. Steels containing nickel usually have more impact resistance, especially at
+low temperatures.
+
+Nickel steels are especially suitable for the case hardening process for such
+applications as roller bearings and gears. They provide strong, tough cases that
+are resistant to wear and fatigue.
+
+Chromium
+
+Chromium resists oxidation caused by hot gases, maintains high strength at
+elevated temperatures, and increases hardness and abrasion resistance without
+increasing brittleness. Chromium increases response to heat treatment. It also
+increases depth of hardness penetration. Most chromium-bearing alloys contain
+0.50 – 1.5% chromium. When chromium is present in amounts in excess of
+4.0%, corrosion resistance is greatly promoted. With 12% chromium, the steel
+does not tarnish in air and is called stainless steel. It is used either alone in
+carbon steel or in combination with other elements such as nickel, vanadium,
+molybdenum or tungsten.
+
+Molybdenum
+
+Molybdenum increases hardness and endurance limits of steel and decreases the
+tendency towards high temperature creep. Creep is the slow stretching of steel
+under stress at elevated temperatures. Molybdenum is generally used in small
+quantities ranging from 0.10 – 0.40%. It also increases the corrosion resistance
+of stainless alloys, and helps prevent temper embrittlement of low-chrome alloys.
+536   A1 •Third Class • SI Units
+
+
+
+                Vanadium
+
+                Vanadium produces a fine grain structure during heat treatment, promotes
+                hardenability and increases ductility and toughness. Vanadium, usually in
+                quantities from 0.15 to 0.20%, retards grain growth, even after hardening from
+                high temperatures or after periods of extended heating. Tool steels containing
+                vanadium seem to resist shock better than those that do not contain this
+                element.
+
+                Copper
+
+                Copper readily combines with many other elements, and improves the
+                atmospheric corrosion resistance qualities of the steel, as well as increasing the
+                strength. Copper is normally added in amounts of 0.15 – 0.25%.
+
+                Lead
+
+                Lead in steel greatly improves its machinability. When the lead is finely divided
+                and uniformly distributed, it has no known effect on the mechanical properties
+                of the steel. Lead is usually added in amounts from 0.15 – 0.35%.
+
+                Manganese
+
+                Manganese is next in importance to carbon. It is normally present in all steel and
+                functions both as a deoxidizer and also to impart strength and responsiveness to
+                heat treatment. Manganese is usually present in quantities from 0.5 – 2%, but
+                certain special steels are made in the range of 10 – 20%. Manganese increases
+                hardness, provides high impact strength and excellent resistance to wear from
+                abrasion. Deformation of an alloy with manganese causes surface hardening
+                while material below surface area remains ductile.
+
+                Tungsten
+
+                Tungsten is used as an alloying element in tool steel and produces a fine, dense
+                grain and keen cutting edge when used in relatively small quantities. When used
+                in amounts of 17 - 20%, tungsten forms alloy steels that retain their hardness and
+                strength at high temperatures (tool steels). Tungsten is also used in certain heat
+                resisting steel where the retention of strength at high temperature is important.
+                It is usually used in combination with chrome or other alloying elements.
+                                                   Chapter 13 • Metallurgy and Materials   537
+
+
+
+
+OBJECTIVE 6
+Explain the purposes for hot working, cold working and heat treating
+of metals.
+
+
+
+
+INTRODUCTION
+
+
+The characteristics of a metal depend on the atoms making up the metal and the
+arrangement of the atoms, or space lattice, within the metal. The space lattices
+form the internal structure of the metal crystals, or grains, and the atoms within
+the grain are held at a definite distance from adjacent atoms. The grains develop
+in a metal along three-dimensional lines, primarily in a direction perpendicular to
+a chilled surface. Each grain will grow until it meets another grain. If the grains
+are oriented in the same plane, they will combine to form a single large grain. If
+they are oriented in different planes, they will remain as individual grains
+separated by an irregular grain boundary. Initially grains formed will be small but
+the longer the material is held at high temperatures, the larger the grains. As a
+general guideline, smaller grain sizes in a metal result in increased tensile and
+impact strength.
+
+
+COLD WORKING
+
+Cold working, such as stretching, drawing, or pounding, causes the grains to yield
+by internal slippage. Once slippage has occurred, the atoms are bonded more
+tightly in the new plane. This causes an increase in the tensile strength of the
+metal. For example the tensile strength of cold worked copper is about 345 MPa
+compared to a value of about 207 MPa before cold working. The hardness of
+the metal is also increased in this process, and sometimes the hardening is
+extreme enough to make the material brittle. An example would be when a very
+ductile substance like aluminum is subjected to excessive cold working it will
+loose its ductility to the point of brittle failure under very light loadings.
+538   A1 •Third Class • SI Units
+
+
+
+
+                 HOT WORKING
+
+
+                Any kind of hot working, such as forging, or rolling, reduces the grain size. This
+                increases the strength of the material without the embrittlement that may occur
+                with cold working. Fine-grained steel has much higher impact strength than
+                coarse-grained steel.
+
+
+                 HEAT TREATING
+
+                Heating initially causes a realignment of the grains that relieves unequal stresses
+                in a metal. These stresses may be present due to cold working (for example,
+                cold-formed parts), or because of welding procedures.
+
+                Further heating causes a recrystallization of the grains forming the metal. Small
+                grains of uniform size, but irregular shape, replace the stretched and distorted
+                grains resulting from cold working. Increased temperatures or heating times
+                allow these small crystals to combine and become larger. This means that the
+                effects of cold working, such as increased tensile strength, or increased hardness,
+                may be removed by heating the material.
+
+                Examples of heat-treating are stress relieving, annealing, quenching, case
+                hardening, and tempering. The rate of heating, the rate of cooling, the
+                temperatures to which the material is heated, and the length of time that the
+                material is at the elevated temperature all affect the properties of the heat-treated
+                material.
+                                                   Chapter 13 • Metallurgy and Materials       539
+
+
+
+
+ OBJECTIVE 7
+Describe the production of carbon and alloy steel, using the open-
+hearth, basic oxygen and electric-arc furnace processes.
+
+
+
+
+OPEN-HEARTH PROCESS
+
+
+The open-hearth furnace is charged with scrap iron, pig iron and ore. The heat is
+supplied by the combustion of gas or oil with preheated air and the refining
+process takes five to nine hours. The very hot burnt gases pass from the furnace
+through a brickwork checker chamber at one end of the furnace, while the air for
+combustion enters through another brickwork checker chamber at the other end
+of the furnace. Every 15 minutes, the gas and airflows are reversed with the air
+being heated as it passes through the checker chamber, which in the previous 15
+minutes had been exposed to the hot burnt gases.
+
+As the charge in the furnace is heated and melted, the carbon content is reduced
+to the proper point by oxidation and in this way carbon steel is produced. If
+alloy steel is desired, then the required alloying materials are added to the molten
+carbon steel. Special high alloy steel is frequently produced in electric furnaces
+where the heat is furnished by electrical arcs. Fig 12 illustrates the process.
+                                                                                       FIGURE 12
+                                                                                       Open Hearth Furnace
+     540     A1 •Third Class • SI Units
+
+
+
+
+                        BASIC OXYGEN PROCESS
+
+
+                       The basic oxygen furnace is a pear-shaped vessel, lined with refractory bricks,
+                       that refines molten iron from the blast furnace and scrap into steel. Scrap is
+                       dumped into the furnace vessel, followed by the hot metal (molten pig iron)
+                       from the blast furnace. A water-cooled nozzle is lowered. A high-pressure
+                       stream of oxygen is blown through the nozzle downward onto the molten pool
+                       surface to cause chemical reactions that separate impurities as fumes or slag.
+                       Because the oxygen reacts with the carbon in the pig iron, temperatures as high
+                       as 2500°C are reached. This high temperature (with no fuel added) allows for
+                       the addition of as much as 30% scrap iron. Once refined, the liquid steel and
+                       slag are poured into separate containers. This process can refine a heat (batch)
+                       of steel in less than forty-five minutes, compared to the five to nine hours that
+                       open-hearth furnaces require to process the metal. The rapid operation, lower
+                       cost and ease of control give the basic oxygen furnace a distinct advantage over
+                       other methods of steel production.
+
+                       Directly under the oxygen nozzle the concentration and specific gravity of the
+                       refined metal differs from the rest causing it to settle downward. This carries
+                       some oxygen with it and creates a circulation of the molten metal within the
+                       vessel, as shown in Fig. 13. This insures good mixing and speeds up the
+                       reactions between the metal and slag. The high heat causes the formation of a
+                       reactive slag, and lowers the oxygen content. Sulphur and phosphorus content is
+                       relatively low, and the strength is good. Many types of steel produced this way
+                       have been accepted for welded construction of bridges, boilers and ships.
+
+FIGURE 13
+Basic Oxygen Process
+                                                    Chapter 13 • Metallurgy and Materials        541
+
+
+
+ELECTRIC ARC FURNACE
+
+
+The electric arc furnace, as shown in Fig. 14, is a steel-making furnace where
+scrap is generally 100% of the charge. Heat is supplied from electricity that arcs
+from graphite electrodes to the metal bath. Furnaces may use either an
+alternating current (AC) or direct current (DC). DC units consume less energy
+and have fewer electrodes, but are more expensive.
+
+                                                                                        FIGURE 14
+                                                                                        Electric Arc Furnace
+
+
+
+
+Steels of the highest grades are produced in the electric furnace. This group
+includes materials such as deep drawing steels for automotive bodies, bearings,
+magnets, valves, tools, stainless steels, heat-resisting steels and aircraft steels.
+The main advantage is that electric current is the only source of heat, which is
+very rapid, clean, and easily controlled.
+
+Since no oxygen is required for combustion, the atmosphere inside the furnace is
+easily controlled. This eliminates the possibility of gas occlusions, and results in
+high purity and quality steel being produced. To control the atmosphere in the
+furnace, it must be fitted with a door. Steels used in the electric furnace are basic
+in nature.
+
+Removal of phosphorus, sulphur, aluminum, silicon, manganese and carbon
+from the molten metal is necessary to produce steel of acceptable quality.
+Refining operations are dependent on the availability of oxygen. Oxygen is
+lanced into molten metal to lower the carbon content to the desired level for
+tapping. Most of the substances which need to be removed during refining have
+a higher affinity for oxygen than the carbon. Thus, the oxygen reacts with these
+elements to form oxides that float out of the steel and into the slag.
+542   A1 •Third Class • SI Units
+
+
+
+
+                 OBJECTIVE 8
+                 Describe the properties and applications of non-ferrous metals and
+                 alloys.
+
+
+
+
+                 NONFERROUS METALS
+
+
+                Nonferrous metals do not have iron as their main constituent. Examples are
+                copper, copper alloys, aluminum and white metal. The nonferrous materials
+                most commonly used in engineering are briefly discussed in the following
+                sections.
+
+                Copper
+
+                Copper is obtained from copper ore that is smelted and further refined by
+                electrolysis. It is then made into castings, wire, bars, sheets, plates, tubes, etc.
+                The properties that make copper desirable as an engineering material are its:
+
+                        •   High electrical conductivity
+                        •   High conductor of heat
+                        •   High resistance to corrosion
+                        •   High ductility
+                        •   Toughness
+
+                In a power plant, it is used primarily for electrical equipment and as a copper
+                alloy in heat exchanger tubes, valves and fittings.
+
+                Copper Alloys
+
+                If copper is mixed with other metals, the resulting alloy has superior properties
+                to pure copper. For example, copper alloys are stronger, easier to machine and
+                have better corrosion resistance. The most commonly used copper alloys are
+                various brasses and bronzes, which are often used for condenser tubes, piping,
+                valves, fittings, and bearing shells.
+
+                Brass
+
+                Brass is an alloy made of copper and zinc (up to 40%). Frequently, small
+                amounts of other metals such as lead, tin, nickel, aluminum and manganese are
+                also included in the mixture.
+                                                   Chapter 13 • Metallurgy and Materials   543
+
+
+
+Bronze
+Bronze, a cast alloy of copper and tin, may also contain zinc to ensure
+nonporous castings and lead to improve machining qualities. Additions of up to
+1% phosphorus produce phosphorus bronzes, or bearing bronzes, which are
+hard but non-abrasive. Bronze has a resistance to corrosion about equal to that
+of copper.
+Aluminum Bronzes
+Aluminum bronzes, containing 5 to 8 % aluminum, are very corrosion resistant
+and strong.
+Silicon Bronzes
+Silicon bronzes are readily shaped and welded into intricate patterns and are
+often used for chemical process vessels.
+Aluminum
+Aluminum is produced by electrolysis from bauxite ore. One of its most
+important properties is its low density. It is only one third as heavy as iron or
+steel. In its pure form it has a low tensile strength, and will work harden very
+quickly, which leads to a brittle failure. It is very malleable and ductile and is a
+good conductor of electricity. In addition, it is an excellent conductor of heat
+and has a good resistance to corrosion.
+Aluminum is alloyed with other metals such as copper, silicon, manganese, zinc,
+nickel, magnesium and chromium in order to improve its properties. For
+example, an aluminum alloy may contain 4% copper and ½ % each of
+manganese and magnesium. Aluminum alloys are used for internal combustion
+engine parts, aircraft parts, cooking utensils, tubing and water jackets.
+Aluminum, in its pure form, is used for electrical conductors.
+White Metal
+White metal is an alloy made primarily of lead and tin and, in some cases, small
+amounts of other elements such as antimony, bismuth, silver and zinc. They are
+chiefly used for bearing materials because they are easily melted and cast in the
+bearing shell, and they have sufficient strength and ductility not to crack or
+squeeze out under heavy loads. As well, they are soft enough to wear sufficiently
+to conform to the shape of the shaft, and they have good thermal conductivity to
+conduct heat away from the bearing surface.
+Different combinations of the alloying elements are used to produce white
+metals suitable for various applications. For example, tin-based white metal, also
+known as babbit, is composed of 89% tin, 7.5% lead and 3. 5% copper and is
+used for high speed and light load applications. A lead-based white metal used
+for slower speeds and heavier loads is composed of 10% tin, 15% antimony, and
+75% lead.
+544   A1 •Third Class • SI Units
+
+
+
+
+                 OBJECTIVE 9
+                 Explain the basic structure, properties and applications of polymers,
+                 ceramics and composites.
+
+
+
+
+                 POLYMERS
+
+
+                Polymers are characterized by long chains of repeated molecular units. These
+                long chains intertwine to form the bulk of the polymer, or plastic. The ways in
+                which the chains intertwine determine the plastic's macroscopic properties.
+                The polymer chain orientations are random and give the plastic an amorphous
+                structure, which results in good impact strength and toughness. Some examples
+                of amorphous plastics are acrylonitrile-butadiene-styrene (ABS), polyvinyl
+                chloride (PVC), polycarbonate, and polystyrene.
+                Some plastics have the polymer chains in an orderly, densely packed
+                arrangement. These plastics will have lower elongation and flexibility than
+                amorphous plastics. Some examples are polyethylene, polypropylene, and
+                polyester.
+                Most plastics can be classified as either thermoplastic or thermoset; which
+                describes the strength of the bonds between adjacent polymer chains within the
+                structure.
+                In thermoplastic materials, the polymer chains are weakly bonded to one
+                another, allowing the chains to slide past one another when sufficient thermal
+                energy is supplied. This means that the plastic softens with heat, so that it can be
+                formed, and recycled.
+                In thermoset materials, two or more components react to strong cross-links
+                form between adjacent polymer chains. These cross-links prevent the polymer
+                chains from slipping past one another. Thermoset plastics cannot be softened
+                once they are cured (that is, once the cross links form). Instead, thermoset
+                plastics will suffer chemical degradation (denaturing) if reheated excessively.
+                Another commonly used term is elastomers, which refers to soft, pliable
+                polymers such as synthetic rubber and neoprene.
+                In applications where polymers have suitable physical properties, parts and
+                products using polymers tend to have lower production cost than materials that
+                like steel or other metals.
+                                                  Chapter 13 • Metallurgy and Materials   545
+
+
+
+CERAMICS
+
+
+Ceramics include inorganic silica-based glasses, crystalline ceramics, glass-
+ceramics, intermetallics and carbon. A common property of all these materials is
+that they are fairly high-temperature structural materials. Advanced (high-
+performance) ceramic materials include oxides, nitrides and carbides of silicon,
+aluminum, titanium and zirconium. The important characteristics of advanced
+ceramics include high strength, hardness, excellent high service temperature
+capability, chemical inertness, wear resistance, and low density.
+
+Ceramics have higher hardness and stiffness than metals and polymers, and
+lower density, thermal and electrical conductivity than metals. The drawback of
+ceramics in comparison with metals is their very low tolerance of crack-like
+flaws.
+
+The term ceramics includes ceramic matrix composites (CMC’s). In CMC’s, the
+ceramic matrix includes various glasses, glass-ceramics and ceramics, such as
+carbon, silicon carbide, silicon nitride, aluminides and oxides.
+
+The reinforcements in the form of fibers, whiskers and particles can include
+carbon, silicon carbide, titanium diboride, silicon nitride and alumina. They
+typically have high melting points, low density, and high strength.
+
+Applications of CMC’s include dies and tool bits, medical implants, and land-
+based power and transport engines.
+
+In heat exchangers, ceramics or CMCs are cost-effective because of their high-
+temperature capability. The waste heat from the furnace exhaust is used to
+preheat the inlet combustion air and therefore, reducing the fuel consumption.
+Heat exchangers can are used in industrial furnaces, gas turbines and fluidized
+bed combustion units.
+
+Ceramics and CMC’s are fuel efficient in heat engines because of higher
+operating temperatures, and reduction or elimination of cooling systems.
+
+
+COMPOSITES
+
+A composite material is composed of at least two substances working together to
+produce properties that are different from the properties of those substances on
+their own. Most composites consist of a bulk material, or matrix that exists as a
+continuous phase, and a reinforcement added primarily to increase the strength
+and stiffness of the matrix. This reinforcement is usually in the form of long or
+546   A1 •Third Class • SI Units
+
+
+
+                short fibers, but particles, and other forms are used. Composite materials are
+                designed for specific needs.
+
+                The most common man-made composites are in a broad classification called
+                Polymer Matrix Composites, or Fiber Reinforced Polymers (FRP). Fiber
+                reinforced polymers use a polymer (plastic) resin for the matrix, and fibers such
+                as glass, carbon, or aramid, for reinforcement. Aramid is the generic name of an
+                organic polymer known as Kevlar®, a registered trademark of E.I. Dupont de
+                Nemours, Inc.
+
+                Resins, such as epoxies and polyesters, have limited use for the manufacture of
+                structures on their own, because their mechanical properties are not high when
+                compared to most metals. However, they do have desirable properties, most
+                notably their ability to be easily formed into complex shapes.
+
+                Materials such as glass, aramid and boron have extremely high tensile and
+                compressive strength, but these properties are not readily apparent. When they
+                are stressed, random surface flaws will cause each material to crack and fail well
+                below its theoretical breaking point. If the material is produced as a fiber, the
+                same number of random flaws occurs, but they are restricted to a small number
+                of fibers with the remainder exhibiting the material's theoretical strength.
+                Therefore, a bundle of fibers reflect the optimum performance of the material.
+                However, fibers alone can only exhibit tensile properties along the fiber's length,
+                in the same way as fibers in a rope.
+
+                When the resin systems are combined with reinforcing fibers such as glass,
+                carbon and aramid, the desired properties are obtained. The resin matrix spreads
+                the load applied to the composite between each of the individual fibers, and
+                protects the fibers from damage caused by abrasion and impact. High strength,
+                stiffness, ease of moulding complex shapes, high environmental resistance, and
+                low density, make the resultant composite superior to metals for many
+                applications.
+
+                Because polymer matrix composites combine a resin system and reinforcing
+                fibers, the properties of the resulting composite will be a combination of the
+                properties of the resin and the fibers. The composite's properties are affected by
+                the ratio of fiber to resin and by the geometry and orientation of the fibers. The
+                mechanical properties of the composite are likely to be different when tested in
+                different directions.
+
+                Metal Matrix Composite is used in the automotive industry. It combines a metal,
+                such as aluminum, for the matrix, and fibers such as silicon carbide for
+                reinforcement. Composites are used for wear parts such as seals, nozzles, pads,
+                liners, grinding wheels and brakes. For example, carbon fiber reinforced
+                composites are used in aircraft brakes.
+

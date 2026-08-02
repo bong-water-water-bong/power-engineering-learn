@@ -1,0 +1,493 @@
+                                                                           4th Class • Part B2
+
+                                                       CHAPTER 105
+
+                                                      Heating Boiler
+                                                  Operating Controls
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Name and describe the various operating controls found on low-pressure heating boilers.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the operation of the on-off control, the high-low fire control, the modulating
+       control and the high limit control found on low-pressure steam boilers and hot water
+       heating boilers.
+
+    2. Explain the operation of the common control switches found on a low-pressure
+       heating boiler.
+
+    3. Describe the operation of the safety switches found on the fuel supplies of low-pressure
+       heating boilers.
+
+    4. Explain the required testing and maintenance of boiler controls.
+
+
+
+
+                                                                                                  19
+                                                   Unit 23 • Chapter 105 • Heating Boiler Operating Controls
+20
+
+
+     INTRODUCTION
+     The safe operation of heating boilers is ensured by the many controls put on them. There are operating
+     controls which control the firing of the boiler, control switches which can be operated manually or used
+     by safety devices to prevent an unsafe condition, and high and low limit cut-oﬀ switches which control the
+     combustion of the fuel heating the boiler. This chapter will describe the operation of the most common of
+     these controls used on heating boilers, as well as the testing and maintenance required to keep them in safe
+     working order.
+
+
+
+
+                                              Fourth Class • Part B2
+Unit 23 • Chapter 105 • Heating Boiler Operating Controls                                                          21
+
+
+
+  O BJECTIVE 1
+    Discuss the ivarious operating controls for low-pressure t
+                                      t                     steam and hot water
+    heating boilers.
+
+
+
+
+OPERATING CONTROLS FOR STEAM BOILERS
+The operation of a heating boiler, and thus the operation of the firing equipment, is controlled by an operat-
+ing control that senses changes in boiler pressure and adjusts the burner operation accordingly.
+There are four distinct methods of burner operation control:
+     • On-oﬀ
+     • High-low
+     • Modulating
+
+On-Off Control
+The pressure control is the device used on steam boilers to sense the boiler pressure and start and stop the
+operation of the burner to maintain the pressure within set limits. Thus, the burner operates on an on-oﬀ
+cycle. This type of control is the simplest and is commonly used on low capacity boilers. However, its disad-
+vantages include pressure or temperature swings between the upper and lower set limits, and an inability of
+the boiler to operate at maximum eﬃciency unless fired continuously.
+A cut-away view of this control, showing the internal parts, is illustrated in Figure 1. A simplified diagram of
+the same control is shown in Figure 2.
+
+Figure 1          Pressure Control
+
+
+
+
+                                           Fourth Class • Part B2
+                                                      Unit 23 • Chapter 105 • Heating Boiler Operating Controls
+22
+
+
+      Figure 2          Simplified Diagram of Pressure Control
+
+
+
+
+     This device consists essentially of a glass tube mercury switch operated by a lever system actuated by a bel-
+     lows or diaphragm. In Figures 1 and 2, the switch is tilted down to the right and the mercury has closed the
+     burner circuit. With the burner in operation, the steam pressure increases, causing the bellows to expand. It
+     pushes against one end of the operating lever, but this movement is opposed by the large spring attached to
+     the opposing end. When the pressure becomes high enough to overcome the spring tension, the lever starts
+     turning on its pivot and the glass tube of the mercury switch assumes a more horizontal position. When the
+     pressure increases still more, the lever will move so far over that the glass tube starts tilting to the left, caus-
+     ing the mercury to flow to the left end of the tube. This action breaks the electrical circuit to the fuel valve;
+     the valve closes and the bellows contract until the switch is tilted to the right suﬃciently to allow the mercury
+     to flow back and close the circuit, thus starting the light-up sequence for the boiler.
+     The operating pressure of the boiler is controlled by the tension of the large spring in the pressure control.
+     Increasing the spring tension will raise the operating pressure. Decreasing the tension will lower it. However,
+     when a control is equipped with only a single spring, the pressures at which the control starts the boiler (the
+     cut-in point) and stops the boiler (the cut-out point) will be fairly close together. The diﬀerence may be less
+     than 5 kPa. Under certain load conditions, the small pressure diﬀerence may result in frequent starting and
+     stopping of the burner, called cycling, which is undesirable and should be prevented.
+     To reduce cycling by obtaining a larger spread between the cut-in and cut-out points, the control is equipped
+     with a second spring, called the diﬀerential spring. It has limited action, obtained by using a stop on the spring
+     movement (see Figure 2). When the control cuts in, energizing the burner circuit, the boiler pressure builds
+     up. The left end of the lever starts to move downwards by the action of the bellows against the restraining
+     force of the pressure spring only. However, when the lever has travelled about half way between its stops, the
+     diﬀerential lever and spring become engaged as well.
+     As a result, the opposing force to the lever movement is increased and more pressure is required before the
+     switch can reach the cut-out point. The larger the tension of the diﬀerential spring, the greater the spread or
+     diﬀerential will be between the cut-in and cut-out points. Thus, the cut-in point of this control can be varied
+     by the pressure adjustment, while the cut-out point is controlled by the diﬀerential adjustment.
+     The control has two scales with pointers on the outside of its housing. One indicates the setting of the pres-
+     sure adjustment, which is the cut-in pressure of the boiler. The other scale indicates the diﬀerential, which is
+     the diﬀerence in pressure between cut-in and cut-out points.
+     For example, the scale of the pressure adjustment in Figure 2 shows a cut-in pressure of 10 psi (69 kPa) and
+     the diﬀerential scale shows 3 psi (20.7 kPa). The burner will then be lit when the boiler pressure has dropped
+     to 10 psi (69 kPa) and it will stop firing when the pressure reaches 13 psi (89.7 kPa).
+     Note:    On some pressure controls, the pull of the diﬀerential spring is applied opposite to the way
+              described above by a change in the lever system. As a result, the cut-out pressure is then controlled
+              by the large spring, while the diﬀerential spring now controls the cut-in pressure.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 23 • Chapter 105 • Heating Boiler Operating Controls                                                             23
+
+
+To avoid confusion, most controls give directions for adjustment on the outside of the cover. The operator is
+well advised to check these instructions before making any adjustments.
+In order to have the pressure control operate accurately at the settings shown on the control indicator scales,
+it should be mounted in a perfectly vertical position. To aid the mounting of the control in this position, a
+levelling indicator is fitted inside the housing. The pointer should be exactly in line with the mark in the back
+of the housing as shown in Figures 1 and 2.
+The control should always be connected to the steam space of the boiler with a syphon between the control
+and boiler to protect the bellows or diaphragm against the high steam temperature or corrosive vapours in
+the steam. The syphon should be connected with the loop “edge” facing the front of the control. If the loop
+is open to the front of the control, as the syphon heats up it will bend and throw the control to one side thus
+reducing the accuracy by tilting the mercury oﬀ centre.
+
+High-Low Fire Control
+Boilers equipped with multiple nozzle burners for high-low firing require two pressure controls similar to the
+on-oﬀ control described above. One control, called the operating limit pressure control, starts and stops the
+burner, but only controls the low fire nozzle. The second, the high-low fire control, is used to change the
+firing rate of the burner from low to high by engaging the high fire nozzle(s) and vice-versa, depending on
+steam demand, but does not control the operation of the low fire nozzle. Operation with this type of control
+is more eﬃcient than with the on-oﬀ control, as pressure fluctuations are smaller.
+The diagram in Figure 3 gives an example of how the cut-in and cut-out points of these controls may be set
+to maintain a fairly constant boiler pressure during operation and ensure burner start-up on low fire only.
+Keep in mind that this is only an example; actual control settings on heating boilers may diﬀer depending on
+operating pressure and pressure fluctuations allowed.
+
+ Figure 3          Cut-In and Cut-Out Points of Operating Limit
+                   and High-Low Fire Controls
+
+
+
+
+Referring to the settings shown in Figure 3 of the operating limit pressure control and the high-low fire con-
+trol, the operation of the burner is as follows. When the steam demand is lower than the amount of steam
+produced by firing the low fire nozzle, the burner is strictly controlled by the operating limit control on an
+on-oﬀ cycle. The boiler pressure will vary between 76 kPa (11 psi), the cut-in point of the control, and 90 kPa
+(13 psi), the cut-out point.
+When steam demand is higher than the amount of steam produced by firing the low fire nozzle, the operat-
+ing limit control will keep the low fire nozzle in continuous operation, but the high-low fire control will now
+come into action and start the high fire nozzle(s) when pressure drops to 72 kPa (10.5 psi), the cut-in point
+of this control. The pressure will then rise until it reaches 86 kPa (12.5 psi), the cut-out point, where fuel
+supply to the high fire nozzle(s) is shut oﬀ again. Thus, at higher loads, the low fire nozzle is in operation con-
+tinuously, but the high fire nozzle(s) will be on on-oﬀ cycle and the operating pressure will vary between 72
+kPa (10.5 psi) and 86 kPa (12.5 psi). The high fire nozzle(s) will only be in continuous operation when steam
+demand equals or exceeds maximum boiler output.
+When the boiler is started up with an initial internal pressure below 72 kPa (10.5 psi), (for example, when
+starting up a cold boiler), the high-low fire control will be on high fire setting. Since starting on high fire is
+undesirable for safety reasons, a manual electric “high-low” switch placed on the control panel should be
+switched to “low.” This setting prevents the operation of the high fire nozzle(s.) Once the boiler is suﬃciently
+warmed up and water circulation is established, the switch may be moved to “high”, allowing the high-low
+fire control to take control of the burner again.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                     Unit 23 • Chapter 105 • Heating Boiler Operating Controls
+24
+
+     The air supply to the furnace must be adjusted in direct proportion to the firing rate of the burner to maintain
+     the proper fuel-air ratio. A description of the method used to regulate the amount of combustion air will be
+     given later in this chapter, under Damper Positioning Switch.
+
+     Modulating Control
+     To maintain a steady boiler pressure at all loads, a controller is needed to adjust or modulate the amount of
+     fuel and combustion air according to steam demand. A modulating control is illustrated in Figure 4. It oper-
+     ates in conjunction with a modulating damper motor, which simultaneously adjusts the fuel supply to the
+     burner and the air supply to the furnace.
+
+     Figure 4          Modulating Pressure Control
+
+
+
+
+     The operation of the control is quite similar to that of an on-oﬀ pressure control. However, it does not oper-
+     ate a switch. Variations in boiler pressure will cause the bellows to contract or expand. The movement of the
+     bellows is transmitted to an operating lever which moves sliding contacts over electric resistance coils, vary-
+     ing the resistance of these coils. This change in resistance will cause an electric current that flows to a modu-
+     lating motor which then adjusts the fuel and air supply to the burner, changing the firing rate. An increase in
+     boiler load will drop the pressure; the modulating control will sense this drop and increase the firing rate. A
+     decrease in steam demand will increase the boiler pressure; the firing rate will be reduced accordingly. The
+     operating pressure of the modulating control, as well as the modulating range, can be adjusted in a manner
+     similar to that used on the on-oﬀ pressure control, as indicated in Figure 4.
+     As with the high-low fire control, the modulating control should be used in conjunction with an operating
+     limit control to start and stop the operation of the burner. The control panel is also equipped with an auto-
+     manual switch and a flame control switch which make it possible to override the signal of the modulating
+     control and control the firing rate manually at a number of stages between high and low.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 23 • Chapter 105 • Heating Boiler Operating Controls                                                         25
+
+
+High Limit Control (High Steam Pressure Fuel Cut-Off)
+This control is used to shut down the fuel supply in the event of an elevated steam pressure, which will help
+prevent a possible explosion.
+The ASME Boiler and Pressure Vessel Code requires that automatically fired steam heating boilers not under
+constant supervision must be equipped with a high limit pressure control that shuts oﬀ the fuel supply at a
+boiler pressure not to exceed 100 kPa (15psi).
+This control must be connected to the boiler without any shut-oﬀ valves, and also must be protected by a
+syphon or a similar means of maintaining a water seal to prevent steam from entering the control.
+The purpose of the high limit control is to shut oﬀ the firing equipment should the operating limit pressure
+control fail to shut oﬀ the burner when it reaches its cut-out point and pressure continues to rise.
+The high limit control thus acts as a safeguard to prevent excessive boiler pressure and prevents the pressure
+from rising to the point at which the safety valves would open up and release the steam to atmosphere.
+In design and operation the high limit control is quite similar to the on-oﬀ pressure control, but as it is not
+equipped with a diﬀerential spring, the cut-out and cut-in points of the control are very close together. Also,
+the control, after having shut oﬀ the burner on reaching its cut-out point, locks out and does not automati-
+cally start the burner up again when the pressure drops. Instead, it has to be manually reset by a reset lever
+or button on the outside of the control before the boiler can be started again. The reason for this arrange-
+ment is to indicate to the Power Engineer that the operating control is malfunctioning, and must be repaired
+or replaced immediately.
+It is recommended to set the cut-out pressure of the high limit control suﬃciently above the cut-out pres-
+sure of the operating limit control to avoid unnecessary lock-outs should the operating control be slightly out
+of calibration. Ideally, the cut-out pressure of the high limit control should not exceed ninety percent of the
+safety valve setting.
+
+OPERATING CONTROLS FOR HOT WATER BOILERS
+Hot water boilers are equipped with operating controls similar in construction and application to those used
+on steam boilers, except that the bellows of these controls are not actuated by steam pressure, but by pres-
+sure fluctuations caused by expansion and contraction of a liquid in a thermal element due to increases or
+decreases in the water temperature.
+An operating control commonly used on hot water boilers may be designed either for on-oﬀ, hi-lo fire or
+modulating operation. The bottom of the bellows is connected to a sensing bulb by means of a capillary tube
+(a tube with a very slender or hair-like bore). Bellows, tube and sensing bulb form a sealed unit (thermal
+element) filled with liquid. The sensing bulb is inserted in a thermowell (a sealed closed cylinder) mounted
+within the hot water outlet piping of the boiler. The control box is mounted at an easily accessible location
+away from the point of temperature sensing.
+The temperature of the liquid in the sensing bulb will closely follow the temperature of the water leaving
+the boiler. When the water temperature rises, the liquid in the bulb will expand. The excess liquid passes
+through the capillary tube to the bellows which, expands, moving the lever of the control. Depending on the
+type of control mechanism used, the lever will either open the control switch when the cut-oﬀ temperature
+is reached, or it will reduce the firing rate by adjusting the setting of the modulating motor controlling the
+fuel and combustion air supply. The opposite happens when the temperature of the water leaving the boiler
+drops.
+The temperature controls on a hot water heating boiler are set in a similar manner as the controls on a steam
+heating boiler.
+
+
+
+
+                                          Fourth Class • Part B2
+                                                    Unit 23 • Chapter 105 • Heating Boiler Operating Controls
+26
+
+     Assuming the hot water leaving the boiler has a maximum operating temperature of 82°C, then control set-
+     tings may be approximately:
+              1. High limit control:            cut-out at 88°C (190°F)
+              2. Operating limit control:       cut-out at 82°C (180°F)
+                                                cut-in at 77°C (170°F)
+              3. High-low fire control:         cut-out at 79.5°C (175°F)
+                                                cut-in at 74°C (165°F)
+              4. Modulating control:            minimum firing rate 74°C (165°F)
+                                                maximum firing rate 79.5°C (175°F)
+
+     A hot water boiler control often used on smaller capacity boilers is shown in Figure 5; it has on-oﬀ action and
+     is known as an aquastat. Its sensing bulb is directly connected to the bellows (no capillary tube) which makes
+     it necessary to mount the control at the point where the water temperature is sensed. Although diﬀerent in
+     design, the aquastat controls the burner circuit in the same manner as the control described previously.
+     As on a low-pressure steam heating boiler, the Code requires a high limit control on hot water boilers. This
+     control must cut oﬀ the fuel supply before the maximum allowable temperature of 121°C (250°F) is reached
+     at the boiler outlet.
+
+     Figure 5          Aquastat
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 23 • Chapter 105 • Heating Boiler Operating Controls                                                           27
+
+
+
+  O BJECTIVE 2
+    Describe the operation of the control and safety switches found on the fuel supplies of
+    low-pressure heating boilers.
+
+
+
+
+CONTROL SWITCHES
+Depending on the type of operating control used on automatically fired heating boilers, the control panel is
+equipped with one or more of the following switches:
+     • Burner (on-oﬀ)
+     • Damper positioning
+     • Automatic-manual selector
+     • Flame control
+     • Low fire
+     • High fire switch
+
+Burner Switch (On-Off)
+All boilers are equipped with a manually operated start-stop switch that is used to start and stop the opera-
+tion of the boiler.
+
+Damper Positioning Switch
+Boilers equipped with a high-low fire burner or modulating burner require a damper motor which positions
+the air damper by means of a linkage system to provide the right amount of combustion air to maintain the
+proper fuel-air ratio for each specific firing rate.
+For a high-low fire burner, a two-position motor is used. It is regulated by the high-low fire control which also
+controls the fuel valves for the high and low fire burners. A modulating damper motor is used in conjunction
+with a modulating type burner. This motor simultaneously adjusts the air supply to the burner in relation to
+the amount of fuel supplied to the burner nozzle and is controlled by a modulating pressure control.
+A damper positioning switch is used on boilers with a high-low fire control. The switch has three positions:
+automatic, high and low. When set on automatic, the high-low fire control controls the operation of burner
+and air damper. When set on either high or low, the switch overrides the signal of the high-low fire control
+and burner operation will be continuous at the rate selected.
+
+Automatic-Manual Selector Switch
+On boilers equipped with a modulating control, an automatic-manual switch is provided which overrides the
+signal of the modulating control and allows the firing rate to be controlled manually by means of a flame
+control switch.
+
+Flame Control Switch
+This switch is used in conjunction with the automatic-manual selector switch on boilers controlled by a
+modulating control. When the selector switch is set on manual, the firing rate of the burner and the corre-
+sponding setting of the air damper are manually set, by means of the flame control switch, at any rate varying
+from low, through a number of intermediate rates, to high.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                    Unit 23 • Chapter 105 • Heating Boiler Operating Controls
+28
+
+
+     Low Fire Switches
+     Boilers controlled by a high-low fire or modulating control equipped with a damper motor usually have a low
+     fire switch attached to the damper motor shaft that is closed when the damper is in low fire position.
+     On these boilers, the burner is lit on low fire and the air damper must be in low position to ensure proper
+     lighting. The switch forms part of the starting circuit and will prevent start-up when contacts are open due to
+     an improperly positioned damper.
+
+     High Fire Switch
+     On boilers with a high-low burner, the damper motor shaft also operates a high fire switch actuated when
+     the damper is moving toward the high fire position in preparation for the lighting of the high fire nozzle. This
+     switch acts as an interlock preventing the high fire fuel valve from being opened when the amount of com-
+     bustion air is insuﬃcient for firing at the high rate.
+
+     SAFETY SWITCHES
+     The safety switches used on all boilers equipped with a forced draft fan or blower are as follows:
+          • Low air pressure fuel cut-oﬀ
+          • Low gas pressure fuel cut-oﬀ
+          • High gas pressure fuel cut-oﬀ
+
+     Low Air Pressure Fuel Cut-Off Switch
+     This device is used to prevent burner operation when the amount of combustion air supplied to the furnace
+     is insuﬃcient to provide safe combustion of the fuel. A basic sketch of this device is shown in Figure 6.
+
+     Figure 6          Low Air Pressure Cut-off Switch
+
+
+
+
+     The device consists of a sealed housing divided in two by a flexible diaphragm connected to a switch control-
+     ling the power supply to the fuel valve. One side of the housing is open to atmosphere, while the other is
+     connected to the discharge side of the forced draft fan. When the fan is not in operation or when it develops
+     insuﬃcient air pressure, the spring acting on the diaphragm will keep the switch open, shutting oﬀ the power
+     supply to the fuel valve.
+     When the fan is started and comes up to speed, suﬃcient air should be forced into the furnace to build up
+     enough pressure for the air entering the control to move the diaphragm against the force of the spring and
+     close the switch, allowing the fuel valve to be energized and the burner to be lit. If, during operation, the
+     amount of combustion air supplied drops below the safe minimum required due to a malfunction of the fan,
+     the pressure of the air will drop as well. The cut-oﬀ switch will open, de-energizing the fuel valve and causing
+     the burner to cease firing.
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 23 • Chapter 105 • Heating Boiler Operating Controls                                                        29
+
+
+Low Gas Pressure Fuel Cut-Off Switch
+This safety control device works on the same principle as the low air pressure cut-oﬀ. If, for any reason, the
+pressure of the gas supplied to the burner drops below a minimum value, which indicates insuﬃcient gas for
+safe combustion, the switch opens up and the fuel supply is cut oﬀ.
+The switch in Figure 7 consists of a diaphragm or bellows with pressure from the fuel acting on its lower side
+and the opposing force of the spring acting on its upper side. If the pressure of the fuel drops below a safe
+level, the leaf spring will drop, opening the switch to the solenoid operating the gas valve. The valve then
+closes, shutting down the burner and preventing an explosive condition in the boiler due to an unstable
+flame.
+
+Figure 7          Pressure Actuated Switch
+
+
+
+
+High Gas Pressure Fuel Cut-Off Switch
+This safety device works on the same principle as the low gas pressure fuel cut-oﬀ switch. If for any reason
+the gas pressure supplied to the burner increases beyond the maximum required for safe combustion, the
+switch will open up and the fuel supply will be cut oﬀ.
+
+
+
+
+                                          Fourth Class • Part B2
+                                                     Unit 23 • Chapter 105 • Heating Boiler Operating Controls
+30
+
+
+
+       O BJECTIVE 3
+         Explain the required testing and maintenance of boiler controls.
+
+
+
+     TESTING             MAINTENANCE OF BOILER CONTROLS
+     The controls used on automatically operated boilers are reliable devices that play a vital role in safeguarding
+     the boiler. They will do the job for which they are designed, but they do require regular attention in order to
+     keep them in good operating condition.
+     The operator should check, at regular intervals, that the controls are working properly. For this purpose, the
+     following tests are strongly recommended:
+
+     Testing Operating and High Limit Controls
+     The pressure and temperature controls which regulate the operation of the burner do not require any special
+     testing. However, the operator should observe the cut-in and cut-out pressure or temperatures of these de-
+     vices at regular intervals. Any deviation from the control setting may be an indication of developing trouble.
+     The pressure and temperature high limit controls cannot be tested during normal boiler operation since they
+     only operate above the cut-out point of the operating control. To test the high limit control, disconnect the
+     power to the boiler controls and place a test lead (jump wire) across the terminals of the operating control.
+     Check the setting of the high limit control. Restore power to the controls and start the boiler. Allow the
+     boiler to fire until the steam pressure or water temperature reaches the setting of the high limit control. The
+     control should operate at this point and shut down the firing equipment. If the test is successful, disconnect
+     the power and remove the test lead (jump wire). Reset the high limit control and put the boiler back into
+     operation.
+     The high limit control of a low-pressure steam heating boiler should open at a pressure higher than the
+     cut-out pressure of the operating control, but lower than the popping pressure of the safety valve. On low-
+     pressure hot water boilers the cut-out temperature of the high limit control should be set above the cut-out
+     setting of the operating control, but never higher than the maximum allowable water temperature for the
+     boiler.
+     Generally, the maintenance on operating and limiting controls only requires visual inspection of the device
+     for evidence of wear, corrosion, etc. If the switch is a mercury bulb type, the bulb should also be checked.
+     If the limit control is found to be defective, do not attempt to repair it, replace it. If the device is a mercury
+     bulb type, the mercury bulb switch must be disposed of properly and the replacement switch must be ca-
+     pable of the same function as the old one.
+     The modulating control should be blown clean at regular intervals with compressed air. The modulating
+     motor is a sealed unit and maintenance should never be attempted. Should either one of the units develop
+     trouble, call your service company. It will supply you with an exchange unit and return the defective unit to
+     the factory for repair
+
+     Testing Safety Switches
+     The low gas pressure cut-oﬀ can be tested during the operation of the boiler by slowly closing the main gas
+     cock , before the low gas pressure switch. Observe the pressure gauge on the gas line. When the pressure in
+     the line drops to the cut-oﬀ point, the burner valves should shut automatically.
+     The high gas pressure fuel cut-oﬀ switch can be tested during the operation of the boiler by quickly closing
+     the main burner shut-oﬀ cock which should increase the pressure enough to move this switch to the open
+     position; the burner should automatically shut down.
+     The testing of the low air pressure cut-oﬀ is more complicated. It is necessary to take manual control of the
+     programmer, if possible. A test light with power source should be attached to the terminals of the control.
+     With the fan in operation and the burner damper in wide open position for maximum air flow and minimum
+     pressure, the contacts of the cut-oﬀ should be closed and the light lit. By restricting the air intake to the fan,
+     the cut-oﬀ point of the control can be found.
+     Note:   Always consult the manual supplied by the boiler manufacturer regarding the proper procedures for
+             testing and maintenance of the controls. They may diﬀer from the guidelines given above.
+
+
+
+                                                 Fourth Class • Part B2
+

@@ -1,0 +1,308 @@
+                                                                       4th Class • Part A2
+
+                                                        CHAPTER 63
+
+                                                Continuous &
+                                       Intermittent Blowdown
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the purposes, equipment and operation of continuous and intermittent blowdown.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the equipment and processes involved in continuous and intermittent
+       blowdown systems.
+
+
+
+
+                                                                                              371
+                                                   Unit 14 • Chapter 63 • Continuous & Intermittent Blowdown
+372
+
+
+      INTRODUCTION
+      The term blowdown refers to the removal of dissolved and suspended solids from boiler water. As the name
+      suggests, continuous blowdown is usually an ongoing process, whereas intermittent blowdown is performed
+      on an as needed basis.
+      The type of blowdown system used in a plant depends to a large extent on the type of external water
+      treatment system. The choice of water treatment is generally related to the operating pressure of the boiler.
+      Boilers that operate above roughly 5000 kPa tend to use demineralized water from a cation-anion exchange
+      system, reverse osmosis or an evaporator. In these cases, the water will be very pure and the blowdown
+      requirements will be marginal. Large central station steam generators may require both continuous and
+      intermittent blowdown only in special circumstances, such as start-up. Utility boilers operating below
+      5000 kPa, often use sodium zeolite and/or hot or cold lime softening. In this case, continuous blowdown will
+      be in constant operation and intermittent blowdown will be performed once per day.
+      The operation of the blowdown system is an important part of routine boiler care; specific guidelines are
+      described in Section VII of the ASME Boiler and Pressure Vessel Code, the ASME B31.1 Code on Power Piping
+      and the CSA B51 code. These guidelines will be referred to in this module.
+
+      Terminology
+      The terms blowdown and blow-oﬀ are sometimes used interchangeably. The ASME code uses both terms,
+      but in slightly diﬀerent contexts. Blowdown is used to describe the process of removal and/or the water-
+      sludge solution itself. For example, reference is made to the continuous blowdown line or the removal of the
+      blowdown from the boiler. Blow-oﬀ is usually applied to the actual equipment. For example, both the CSA
+      and ASME codes use the terms blow-oﬀ valves and blow-oﬀ tank, rather than blowdown valves or blowdown
+      tank. However, this is not a hard and fast rule. For example, the ASME B31.1 Code on Power Piping refers to
+      both blowdown piping and blow-oﬀ piping in the same sections.
+      Unfortunately, the term blowdown also refers to the diﬀerence between the opening and closing pressures
+      of a safety valve. However, the context of this usage is quite diﬀerent from the removal of solids from boiler
+      water and should not result in any confusion.
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 14 • Chapter 63 • Continuous & Intermittent Blowdown                                                             373
+
+
+
+  O BJECTIVE 1
+    Describe the equipment and processes involved with continuous and intermittent
+    blowdown systems.
+
+
+
+CONTINUOUS BLOWDOWN
+As steam is produced from the boiler water and drawn oﬀ for use, most of the impurities in the water remain
+behind. These consist of dissolved and some suspended solids left over from the external water treatment
+and from chemicals injected into the boiler as part of internal water treatment. The water in the boiler be-
+comes highly concentrated with these impurities, and this concentration steadily rises as long as steam is
+being produced and drawn oﬀ. If this concentration is not reduced by some means, then foaming and carry-
+over of impurities with the steam will occur, as well as the formation of sludge deposits within the boiler.
+Continuous blowdown (CBD) refers to the removal of the dissolved solid element of these impurities.
+Since steam separates from water in the steam drum, it is reasonable to assume this is the region where dis-
+solved solids will concentrate. This is in fact the case; a narrow zone of water just below the normal operating
+level is the region of highest concentration. At this location, a long collection tube with inlet holes runs inside
+the steam drum, usually along its whole length. This tube is connected by external piping to a blow-oﬀ tank
+or pond, so that boiler water with a high level of total dissolved solids (TDS) can be removed.
+The continuous blowdown rate depends on the TDS level in the boiler water. Routine water tests must be
+conducted and the continuous blow-oﬀ valve adjusted accordingly. This valve usually consists of a needle
+valve with an external valve position indicator, sometimes referred to as a vernier valve. On very high pres-
+sure systems, more than one valve may be needed to accurately control the flow, as the discharge is at
+atmospheric pressure. A typical adjustment would be only a portion of a turn. If the valve is not opened
+suﬃciently, the TDS will rise and foaming conditions and/or carryover could occur. If the valve is opened too
+much, the TDS will be low; this is not a problem in itself, but if the boiler is meant to operate with high TDS
+water, expensive treated water will be wasted with no advantage.
+On boilers using demineralized water, the CBD line may be almost (or completely) closed under normal
+operation. On other boilers, it is typical to have a flow rate in the CBD line equal to 1% or more of the overall
+boiler steam flow rate.
+
+Heat Recovery
+The flow of CBD water from the boiler causes a slight decrease in overall steam system eﬃciency, as this
+water absorbs heat provided by the furnace. If this heat loss is suﬃciently high, a heat recovery system may
+be used. Figure 1 shows the basic equipment layout used to accomplish heat recovery.
+Hot blowdown water flows from the boiler through the continuous blowdown line to the heat exchanger.
+Inside the exchanger, this water gives up its heat as it flows through tubes. Incoming feedwater from the
+water treating system flows over the hot tubes in the heat exchanger, absorbing the heat from the CBD. The
+cooled CBD then exits to the sewer system by way of the blow-oﬀ tank. The feedwater continues on its way
+to the deaerator and boiler, along with the heat recaptured from the CBD.
+
+
+
+
+                                            Fourth Class • Part A2
+                                                     Unit 14 • Chapter 63 • Continuous & Intermittent Blowdown
+374
+
+
+      Figure 1          Continuous Blowdown with Heat Recovery
+
+
+
+
+      INTERMITTENT BLOWDOWN
+      The purpose of intermittent blowdown is to remove undissolved (or suspended) solids from the boiler.
+      Although small amounts of these solids are dispersed throughout the boiler, the greatest concentration
+      occurs in the bottom points of the water space. On packaged watertube boilers, this concentration will be
+      at the bottom of the mud drum(s). On firetube boilers, it will be at the bottom of the boiler shell. On large
+      steam generators, there may be several such locations, such as the bottom of each waterwall section. In all
+      cases, the intermittent blow-oﬀ connection is made at the lowest part of the boiler water space; the term
+      bottom blowdown is sometimes used instead of intermittent blowdown. The intermittent blow-oﬀ connec-
+      tion also serves as a place where the waterside of the boiler can be drained.
+      As discussed under continuous blowdown, the amount and frequency of intermittent blowdown depends on
+      the quality of the boiler water. On utility boilers, it may be a routine daily task to open the blow-oﬀ line for
+      a short period of time. On large steam generators, this line is usually opened only during initial start up or
+      when shutting down and draining the boiler. In particular, if it is a very high pressure boiler operating at close
+      to the practical upper limit of natural water circulation, the blow-oﬀ valves may not be opened under normal
+      working conditions. To do so might cause a temporary loss of water circulation in that section of waterwall
+      tubing and expose the tubes to failure from overheating.
+      The overall intermittent blowdown system consists of several important components, including the:
+           • Blow-oﬀ tank (drum or vessel)
+           • Blow-oﬀ piping
+           • Blow-oﬀ valves
+
+      Blow-Off Tank
+      Intermittent blowdown involves hot, high pressure water flowing for short periods of time. When this water
+      is reduced to atmospheric pressure, it will partially vapourize. The combination of pressure, vapourization
+      and high temperature would result in extensive damage to sewer piping if the blowdown entered the sewer
+      directly from the boiler. To prevent this problem, the blow-oﬀ lines are routed through a blow-oﬀ tank before
+      entering the sewer piping. Figure 2 shows a typical blowdown tank.
+      The blow-oﬀ tank provides a space for flash vapours to separate and vent, and for the water to cool. The inlet
+      line from the boilers is positioned beneath the water level so that incoming hot water is submerged in the
+      cooler tank water.
+      Incoming water also agitates the water in the tank so that sludge is kept dispersed. As new water enters, the
+      tank overflows to the sewer, carrying the sludge along with the water.
+
+
+
+
+                                                  Fourth Class • Part A2
+Unit 14 • Chapter 63 • Continuous & Intermittent Blowdown                                                      375
+
+
+CSA Code B51 requires the installation of a blow-oﬀ tank for all boilers operating at or above 103 kPa, dis-
+charging to a sewer system. The tank is not required if the boiler is low pressure (operating below 103 kPa
+gauge), or if the boiler discharges to a separate pond, such as often occurs in large, remote thermal sta-
+tions. The water temperature at the blow-oﬀ tank outlet may not exceed 65°C. Code B51 also specifies the
+required:
+    • Vessel and piping thicknesses
+    • Design pressures
+    • Corrosion allowance for thickness
+    • Inspection and cleaning access
+Figure 2         Blow-Off Tank
+
+
+
+
+Blow-Off Piping
+The piping leading to the blow-oﬀ tank from the boiler is subject to short duration flows, which means it
+will experience rapid changes in temperature when the blowdown occurs. Allowance must be made for this
+piping to expand and contract during these temperature changes. If this allowance is not made, the piping
+will become stressed due to restricted thermal expansion. Worse yet, it would attempt to expand against the
+mud drum or water walls of the boiler, placing heavy stresses on boiler parts already working at high pres-
+sure and temperature.
+Therefore, the piping must be anchored in such a fashion that this type of motion cannot be transmitted back
+to the boiler. Provision must also be made so the piping can be inspected for leakage.
+ASME B31.1 Code on Power Piping specifies the materials, pressure ratings and required sizes for blowdown
+piping.
+
+
+
+
+                                          Fourth Class • Part A2
+                                                       Unit 14 • Chapter 63 • Continuous & Intermittent Blowdown
+376
+
+
+      Blow-Off Valves
+      The boiler is isolated from the blow-oﬀ tank by the blow-oﬀ valves, which are specially designed to handle
+      the pressure drop from boiler operating pressure to atmospheric pressure and to provide a safe means of
+      controlling the flow of the hot water and sludge under these conditions. There are several possible valve
+      types and arrangements, each of which has a specific valve opening and closing sequence which must be
+      followed to ensure safe operation and to protect the piping and valves. ASME B31.1 Code specifies the types
+      of valves that can be used for particular boilers.
+      Every high-pressure steam boiler must be equipped with two approved blowoﬀ valves, one of which should
+      be of a slow opening type: one which requires at least five 360° turns of the operating mechanism to change
+      from full closed to full open and vice-versa. Figures 3 and 4 show some typical slow opening blow-oﬀ valve
+      designs. One of the special features of these valves is that they do not allow sediment to collect under the
+      valve seat.
+
+      Figure 3          Slow Opening Y Type Blow-Off Valve
+
+
+
+
+                 (Courtesy of Everlasting Valve Co.)
+
+
+
+      Figure 4          Slow Opening Angle Type Blow-Off Valve
+
+
+
+
+                     (Courtesy of Everlasting Valve Co.)
+
+      Boilers are often equipped with one slow opening valve and one quick opening valve, or they may be equipped
+      with two slow opening valves. In the latter arrangement, these valves may be of the hard seat or seatless
+      variety. The opening and closing sequence of these valves depends on the valve type and arrangement.
+      In general, reference is made to the following common combinations of blow-oﬀ valves:
+          • One slow and one quick opening
+          • Two slow opening of the seatless type
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 14 • Chapter 63 • Continuous & Intermittent Blowdown                                                          377
+
+
+Quick and Slow Opening Valves
+A quick opening valve is one opened or closed by moving a lever or wrench through a small arc. Figure 5
+shows a typical design.
+
+Figure 5          Quick Opening Blow-Off Valve
+
+
+
+
+             (Courtesy of Everlasting Valve Co.)
+
+If a quick opening valve is used with a slow opening one, then the quick opening one should be installed
+nearest the boiler. It then acts as a sealing (or guard) valve, and the slow opening valve is the blowing oﬀ
+valve. Figure 6 shows a typical arrangement.
+
+Figure 6          Quick and Slow Opening Blow-Off Valve
+
+
+
+
+                     (Courtesy of Everlasting Valve Co.)
+
+The sealing or guard valve should be opened first and closed last; the blowing-oﬀ valve is opened last and
+closed first. In this way, the blowing valve will be subjected to wear due to the flow of abrasive water through
+it when starting to open and just before it closes. On the other hand, the guard valve will not wear as there
+is no flow through it when being opened or closed.
+This arrangement means that there will always be a tight valve next to the boiler allowing the blowing valve
+to be repaired while the boiler is in operation.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                    Unit 14 • Chapter 63 • Continuous & Intermittent Blowdown
+378
+
+      Figure 7 shows the correct valve sequence for these types of valves.
+
+      Figure 7          Opening and Closing Sequence for One Slow and One Quick Valve
+
+
+
+
+                                      (Courtesy of Everlasting Valve Co.)
+
+
+      The fact that the blowing valve is slow opening reduces the possibility of water hammer and subsequent
+      damage to pipe and fittings when the blow-oﬀ is begun or ended. In addition, as in the case of opening or
+      closing any valve under pressure, the slow opening valve must be opened and closed slowly to further pre-
+      vent the possibility of water hammer.
+
+      Two Seatless Slow Opening Valves
+      This type of valve uses a cylindrical piston as the valve element. This piston has a hard surface, ideally suited
+      to withstand the abrasive eﬀect of blowdown water. As the piston descends into the valve body, it displaces
+      water in the valve.
+      If the water in the valve has nowhere to go, the piston will compress it as it closes, which could cause the
+      valve body to crack. The correct closing sequence is designed to prevent this cracking.
+      In this case, the valve furthest from the boiler is opened first and closed last. If it were closed first, water
+      would become trapped between the closest and furthest valves, so that when the closest valve is closed, the
+      compression problem described above could occur.
+      Of course, this system dictates that the valve closest to the boiler is now no longer protected. If this valve
+      begins to leak due to the abrasion of the water, the boiler would have to be shut down to replace it. For this
+      reason, this system of two slow opening valves often incorporates a third gate valve, located immediately
+      next to the boiler. This valve is usually kept wide open so that it experiences no wear on the valve disk. It is
+      only closed in the event the boiler is being shutdown and isolated, or if the first slow opening valve requires
+      repair or replacement.
+      When blowing down a boiler, one person should watch the gauge glass level while another operates the
+      blow-oﬀ valves. The valve operator should remain beside the valves until the procedure is complete.
+      When there are several boilers in a battery or header arrangement, the valves and boilers should be visibly
+      numbered or identified, so there is no chance of blowing down the wrong boiler.
+
+
+
+
+                                                 Fourth Class • Part A2
+

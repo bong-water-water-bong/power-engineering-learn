@@ -1,0 +1,730 @@
+                                                                          4th Class • Part A1
+
+                                                          CHAPTER 34
+
+                  Handling of Hydrocarbon Fluids
+
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the safe procedures for the loading, storage, unloading and transportation of
+    hydrocarbon fluids.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the significant properties of the most common hydrocarbon fluids.
+
+    2. Describe the sources of ignition for a hydrocarbon.
+
+    3. List the safety requirements for the loading and unloading of hydrocarbon fluids.
+
+    4. Describe the general safety issues associated with the storage and gauging of
+       hydrocarbon liquids.
+
+    5. Describe the important health and safety guidelines associated with bulk sour
+       oilfield products.
+
+
+
+
+                                                                                                475
+476                                                      Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids
+
+
+      INTRODUCTION
+      To safely handle hydrocarbons, it is necessary to know their properties. This chapter will deal only with the
+      properties that are important to persons responsible for the loading, unloading, storage and transportation
+      of hydrocarbon fluids.
+      Note:   In the Appendix at the end of this chapter is a pertinent Bulletin from Alberta Occupational Health
+              and Safety. The student should read this bulletin carefully as a supplement to this chapter.
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids                                                                 477
+
+
+
+  O BJECTIVE 1
+    Describe the significant properties of the most common hydrocarbon fluids.
+
+
+
+
+SIGNIFICANT PROPERTIES
+The significant properties of the most common hydrocarbons include:
+     • Flammable or explosive limits
+     • Flash point
+     • Ignition temperature
+
+Flammable or Explosive Limits
+Gaseous fuels will mix with air in all proportions, but the proportions must be within certain limits before the
+mixtures will ignite. These limits are called the flammable or explosive limits.
+By definition, a flammable limit is the percentage of the fuel, by volume, in the air/fuel mixture. The flammable
+range occurs between the lower and upper flammable limits; fuel/air mixtures outside the flammable range will
+not burn or explode. The flammable limits of some hydrocarbons and hydrogen sulphide are listed in Table 1.
+
+Table 1                   Flammable Limits
+
+Fuel                      Flammable Limits in Air, %
+
+                             Lower           Upper
+Methane                        5.0            15.0
+Propane                        2.2             9.5
+Butane                         1.9             8.5
+Nautal gasoline                1.1             7.5
+Kerosene                       0.7             5.0
+Hydrogen sulphide              4.3            45.5
+
+When the percentage of fuel is lower than the lower flammable limit, the mixture is described as being
+“lean”; whereas, if the percentage of fuel is greater than the upper flammable limit, the mixture is “rich”.
+The flammable range for a hydrocarbon is much wider in oxygen than it is in air. For example, from Table 1,
+the flammable range for a propane/oxygen mixture is 2.2% to 57%, compared to a range of 2.2% to 9.5% for
+a propane/air mixture. The flammable ranges listed in Table 1 are correct only at atmospheric pressure and
+normal ambient temperature. The flammable range is wider at higher pressures and/or temperatures.
+When dealing with mixtures of hydrocarbons, the student can assume that the mixture will have the proper-
+ties of the most hazardous component. For example, a mixture of gasoline and kerosene will exhibit the fire
+hazard properties of gasoline. In actual practice, great care must be taken when using values from Table 1
+since a substantial safety factor must be used to compensate for inevitable errors in sampling.
+For combustion to occur there must be a fuel/air mixture within the flammable limits. The fuel must be in the
+vapour state or in a very finely divided liquid state. If the fuel is heated to a temperature at which vapours are
+produced, it is at or above its “flash point”.
+
+Flash Point
+The flash point of a liquid is the lowest temperature at which enough vapours are given oﬀ to form a flam-
+mable mixture of vapour and air immediately above the liquid surface. The lighter hydrocarbons are gases at
+room temperatures and, as such, are above their flash point. Hydrocarbons will not burn until changed from
+the liquid state to the vapour state (see Figure 1).
+
+
+
+                                             Fourth Class • Part A1
+478                                                         Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids
+
+
+      Figure 1            Hydrocarbon Burning
+
+
+
+
+      Table 2 gives the flash points of some liquid hydrocarbons.
+
+      Table 2           Flash Points
+
+      Hydrocarbon                  Flash Point
+      Butane                       -600C
+      Gasoline                     -450C
+      2-D diesel fuel              580C
+      Kerosene                     490C
+      Denatured alcohol            210C
+
+
+      Ignition Temperature
+      The ignition temperature is the lowest temperature at which a fuel/air mixture will burn or explode. The
+      ignition temperatures of some hydrocarbons and hydrogen sulphide are listed in Table 3.
+
+      Table 3           Ignition Temperatures
+
+      Hydrocarbon                  Ignition Temp.
+
+      Methane                      6500C
+      Propane                      4900C
+      Natural gasoline             4800C
+      Kerosene                     2950C
+      Fuel oil                     3400C
+      Hydrogen sulphide            2600C
+
+      A high ignition temperature does not mean that a liquid hydrocarbon is safe. The temperatures of common
+      ignition sources can be extremely high. For example, the flame of a match can be at a temperature of ap-
+      proximately 870°C; the temperature of an electric arc can be over 5000°C.
+      It is very important to remember that a fuel/air mixture within the flammable range will ignite if the tem-
+      perature of the mixture is raised above the ignition temperature. For example, a kerosene/air mixture within
+      the flammable range will ignite without a spark or flame if its temperature is increased beyond 295°C.
+
+
+
+
+                                                    Fourth Class • Part A1
+Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids                                                                479
+
+
+
+  O BJECTIVE 2
+    Describe the sources of ignition for a hydrocarbon.
+
+
+
+
+SOURCES OF IGNITION
+When fuel vapours mix with air in the correct proportions, the resulting flammable mixture could be ignited
+by one of many ignition sources present in the workplace.
+The following are some obvious sources of heat in or around a workplace:
+     • Welding operations
+     • Cutting with oxygen/acetylene
+     • Hot piping (steam, etc.)
+     • Furnaces
+     • Friction
+     • Overheated bearings
+     • Engine ignition systems
+     • Sparks from electrical equipment
+     • Cigarettes and matches
+     • Lightning
+The following sources of ignition may not be readily recognized:
+     • Pyrophoric iron sulphide
+     • Static electricity
+     • Autoignition
+      • Catalytic eﬀect of fresh metallic surfaces
+Iron sulphide, the product of a chemical reaction involving iron and hydrogen sulphide, is brown or black in
+color and may appear grainy, scaly, lumpy or powdered. It can be in a mixture with coke, oil or sand. If it is
+allowed to dry out, it will burst into flame in the presence of air; thus, it must be kept wet to prevent it from
+igniting.
+Static electricity is present wherever materials are in motion and in contact with other material, such as
+when hydrocarbons move through piping or filters.
+The autoignition temperature of a fuel/air mixture is the lowest temperature at which the mixture will spon-
+taneously ignite in a normal atmosphere, without an external source of ignition such as a flame or spark. The
+autoignition temperatures of some hydrocarbons are listed in Table 4.
+
+Table 4            Autoignition Temperatures
+
+  Hydrocarbon               Autoignition Temp.
+
+Gasoline                          2570C
+Diesel                            2100C
+Jet fuel                          2100C
+Hydrogen                          5710C
+Butane                            5000C
+
+
+
+
+                                           Fourth Class • Part A1
+480                                                       Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids
+
+
+      The fact that the catalytic eﬀect of fresh metallic surfaces can cause ignition has been proven under labora-
+      tory conditions which could explain why several explosions of flammable mixtures have occurred at the exact
+      time that valves were being opened.
+      It is important to ensure that none of the possible ignition sources are present in hazardous areas. Ignition
+      sources are so numerous that extreme care must be taken at all times to prevent fires from occurring.
+
+
+      THE FIRE TRIANGLE
+      The combustion process is often described using the fire triangle, as shown in Figure 2. The three sides rep-
+      resent fuel, oxygen and a source of ignition, respectively. A fire or explosion can only occur when all three
+      are present. To be absolutely safe, fuel and air should only be mixed under strictly controlled conditions since
+      there are so many sources of ignition.
+      Consider how a very small amount of oxygen in a propane stream can cause a flammable mixture. When the
+      propane is transferred to storage, some of it vaporizes above the liquid and as with the propane vapour, the
+      oxygen leaves the liquid. The vapour contains a much higher concentration of oxygen than does the liquid. If
+      the tank is further filled, the propane will return to the liquid state, but the oxygen becomes more concen-
+      trated because of the compression. Eventually, the vapour space can become small enough that the mixture
+      can be within flammable limits.
+      Since it is diﬃcult, if not impossible, to eliminate all sources of ignition, and, since the product being con-
+      sidered is hydrocarbon liquid, every eﬀort must be made to prevent oxygen from coming in contact with
+      hydrocarbon vapours.
+
+      Figure 2          The Fire Triangle
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids                                                                 481
+
+
+
+  O BJECTIVE 3
+    List the safety requirements for the loading and unloading of hydrocarbon fluids.
+
+
+
+LOADING              UNLOADING HYDROCARBON FLUIDS
+Transferring Liquids from One Container to Another
+Before pouring a flammable liquid from a dispensing container into a receiving container, the containers
+must be bonded together to ensure a good electrical contact between them. This bonding is done because a
+potential diﬀerence can be produced between the exteriors of the containers when a flammable substance
+is poured from one container to the other. A static spark “jumping” across the gap between the containers
+could result in a fire or explosion.
+
+Loading Tank Cars and Tank Trucks with Hydrocarbon Liquids
+Such liquids as: kerosene, diesel fuel, fuel oil and lubricating oil, when in tank cars or trucks, may not present
+a hazard because they have a high flash point. But, suppose a liquid with a low flash point such as gasoline
+was previously in the tank. The tank would be full of vapours from the gasoline, but they would be too rich to
+burn. A high flash point product, such as diesel fuel, being loaded will absorb some of the rich vapours from
+the gasoline and air will enter the tank to replace the gasoline vapour. The vapour space can now contain a
+flammable mixture because it is no longer too rich to burn. Combine this with the fact that highly refined
+products, having a high flash point are excellent generators of static electricity, an explosion could easily oc-
+cur.
+The loading of a product having a high flash point after a load of product having a low flash point (sometimes
+called a high proportion of switch loading) is the principal factor in loading rack fires.
+
+Loading Procedures
+Common loading procedures specified for each site must be followed:
+    1. Before a railway car is loaded, the hand brake must be applied and the wheels chocked. Other site-
+       specific laws required by the Transport Commission, such as installing flags on the track and engag-
+       ing derails, must also be observed. Transport trucks must have all sources of ignition shut oﬀ, the
+       brakes applied and the wheels chocked.
+    2. The tank car or tank truck must be suitable for the product which will be loaded. If it is necessary
+       to flush the tank, the washing steam should enter the tank slowly to reduce the risk of a spark from
+       static electricity.
+    3. The loading rack grounding connections must be in good condition. This item should be recorded on
+       a preventive maintenance list. The grounding conductors can be easily checked with an ohmmeter.
+    4. Trucks must be grounded immediately after being placed in position at the loading-rack and before
+       the loading spout is inserted. Grounding eliminates any potential charge between the truck and the
+       loading-rack, but it does not eliminate the possibility of a spark discharge from the liquid surface in
+       the tank.
+     5. The compartments must be inspected to ensure they are completely drained, if the product to be
+        loaded is diﬀerent from the previous load. Any loose foreign objects must be removed as they could
+        become spark promoters during the loading operation.
+     6. To prevent “switch loading” accidents, the tank compartments should be purged with carbon diox-
+        ide (CO2) or nitrogen (N2), or eduction equipment should be used to remove low flash point vapours
+        before loading high flash point liquids. Switch loading is responsible for 90% of loading-rack truck
+        fires.
+    7. The top-entering loading spout is extended to the bottom of the tank being loaded, as shown in Fig. 3.
+
+
+                                            Fourth Class • Part A1
+482                                                       Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids
+
+
+
+               Figure 3         Loading Spout
+
+
+
+
+          8. A proper deflector should be installed on the loading spout to prevent it from being thrown out and
+             to prevent splashing and spraying which generate mists and help to produce static electricity. A tee
+             fitting installed on the end of the spout is not satisfactory because it produces splashing and spray-
+             ing. Refer to Figure 3.
+          9. After loading a tank, a delay of one minute must be observed before withdrawing the spout. This
+             delay allows the static charge on the surface of the liquid to be reduced. A spark from the liquid
+             surface to the spout could be a source of ignition.
+          10. During loading, or for at least one minute after loading, samples must not be obtained via the top
+              opening because a spark between the liquid surface and the sample dipper could occur, possibly
+              causing an explosion.
+
+      HANDLING LIQUEFIED PETROLEUM GAS (LPG)
+      LPG must be stored and transported under pressure; therefore, proper procedures and proper equipment
+      must be used. The laws for the transportation of LPG are strictly enforced by Federal and Provincial Trans-
+      portation Departments.
+
+      Loading
+      Several important fundamentals for safe loading and unloading of LPG products are common to both trucks
+      and rail cars. Before handling LPG, loaders should be aware of the following:
+          1. Every eﬀort should be made to ensure that no truck or tank car containing air is ever loaded with
+             LPG. To ensure that the tank to be loaded contains no air, a sample of vapour must be checked for
+             acceptable oxygen content, using a portable oxygen analyzer.
+          2. Containers must be designed for the particular type of LPG product to be transported. For example,
+             propane, which has a higher vapour pressure than butane, should never be transported in a con-
+             tainer designed strictly for butane.
+          3. Before loading, a check should be made to ensure they from a previous load are not present. If liq-
+             uids are present, they be identified as acceptable or be removed.
+          4. An LPG container should never be completely filled. If the temperature of the contents of a full
+             container rises during transit, the relief valve will open due to pressure build up caused by liquid
+             expansion; as a result liquid product will be released. Very little liquid has to be released to create a
+             large cloud of vapour. The space left above the surface of the liquid is called an “outage”. Check the
+             liquid level frequently while loading to ensure that the tank car or tank truck is not overfilled.
+          5. Outages left in LPG containers must conform to local regulations. Outages must be carefully calcu-
+             lated from information given by the tank car manufacturer concerning the volume of the tank car.
+             The temperature and relative density of the loaded product must also be considered when calculat-
+             ing the outage. Accurate outage calculations must be made to take full advantage of the maximum
+             carrying capacity of the car, yet still leave a vapour space for liquid expansion. Records of outage
+             calculations must be kept.
+
+
+                                                Fourth Class • Part A1
+Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids                                                           483
+
+
+    6. Loading hoses designed for LPG service must be hydrostatically tested at least once per year. They
+       should be inspected regularly for cuts, cracks, rusted clamps and other signs of damage.
+    7. The container must not be overpressured. As the liquid LPG flows into a vessel, it compresses and
+       condenses the vapour in the tank to make room for the incoming liquid. This action produces heat
+       which increases the pressure in the receiving container. Overpressure is sometimes controlled by
+       venting the receiving vessel back to the vessel being emptied. If this method is used, the vent line
+       should not be opened until the pressure in the receiving vessel exceeds the pressure in the container
+       being emptied.
+    8. Before unloading LPG, it must be verified that the tank car or tank truck contains the correct quan-
+       tity and type of product.
+
+
+Loading Railway Tank Cars
+The purpose of Department of Transport regulations governing rail movement of LPG is to protect the public.
+Penalties for violation of the regulations can be severe.
+It is strongly recommended that persons in charge of loading LPG tank cars work from a check list and use a
+form for calculating outage of cars. Department of Transport personnel make frequent inspections of loading
+facilities and procedures.
+The following are items to be checked when loading LPG tank cars:
+    1. A pre-trip inspection of the tank car is required and any defects should be repaired.
+    2. The tank car and the relief valve test dates must be checked to ensure these dates fall within re-
+       quired test intervals.
+    3. The suitability of the car for the product to be loaded must be verified.
+    4. The hand brake must be set and the wheel chocks applied to prevent the car from moving.
+    5. The “stop” sign must be installed at the entrance to the loading siding to prevent railway crews from
+       entering the loading track when cars are being loaded. Derails, if used, must be set.
+    6. After the first five steps are completed, the vapour and liquid lines may be connected and the gauge
+       rod set for 1m.
+    7. After the loading operation is started, the sample line should be opened momentarily to remove
+       water from the car.
+    8. The gauge rod should be fitted with the liquid orifice.
+    9. The temperature of the liquid entering the car must be checked using the tank car thermowell and
+       an accurate thermometer.
+    10. The outage required for the particular car must be calculated using the relative density and tem-
+        perature of the product being loaded. Finally the gauge rod is reset to the calculated height.
+    11. Odorant should be added if required.
+    12. When loading is complete, all valves must be closed.
+    13. After 15 minutes, the gauge rod is raised a few inches and the valve checked for vapour; then the
+        gauge rod is lowered until white mist appears. The gauge is read and the gauging operation is re-
+        peated. Then the gauge level, to the nearest 6 mm, is recorded.
+    14. The gauge rod and thermometer well are secured.
+    15. The loading hoses are removed and the connections plugged. An explosive meter is used to check
+        for leaks.
+
+
+
+
+                                         Fourth Class • Part A1
+484                                                       Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids
+
+
+          16. The “after unloading” instructions are attached in the dome; then the dome cover is closed and a
+              seal installed.
+          17. The required placards are placed in the four placard holders.
+      Note:   During the loading process, a responsible person must be in continuous attendance.
+
+      Unloading Tank Cars
+      The following are the items to be checked or done when unloading tank cars:
+          1. Before a tank car is unloaded, it must be protected by flags on the track and have the brakes ap-
+             plied.
+          2. If the volume of the product in the tank is needed for accounting purposes, the temperature of the
+             contents is checked and the gauge rod is raised to full extension and slowly depressed until white
+             mist is expelled. The temperature, gauge rod reading, relative density of the product and the outage
+             tables of the tank car are used to obtain the volume of the contents.
+          3. “After unloading”, instructions contained in the dome must be followed to disconnect lines and plug
+             connections.
+          4. The placards must be changed to indicate that the car is now empty.
+      The company leasing the tank cars provides information on the suggested procedures for their loading and
+      unloading. All persons involved with the the process should become familiar with the information and keep
+      it available for quick reference.
+
+      Loading Truck Transports
+      As with rail transportation of LPG, the federal and provincial governments formulate and enforce strict regu-
+      lations concerning the safe handling of LPG being transported on highways. All persons charged with the
+      duties of loading or unloading LPG should be familiar with the regulations and realize that stiﬀ penalties may
+      be levied for violating same.
+      The following is a general procedure to be followed when loading truck transports:
+          1. No transport should be allowed to approach the loading rack while another transport is loading or
+             unloading.
+          2. Each transport should be checked by the loading rack personnel for leaks or other obvious defects
+             which should be reported to the supervisor before the transport is loaded. Loaders should also en-
+             sure that the tank is properly equipped and in good order.
+          3. The transport tanks must be level before loading or unloading to ensure that the relief valve con-
+             nection is not flooded (see Figure 4). If the tank were subjected to overpressure with the relief valve
+             flooded, liquid would be vented from the valve and a dangerous hazard created. Accurate gauging
+             of tanks also depends on the tank being level.
+               Figure 4         Trucks Must be Level
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids                                                          485
+
+
+    4. LPG transport trucks are subject to maximum loading regulations. The maximum loading is based on
+       the loading temperature and the relative density of the product. Charts, available for all transport
+       tanks, must be consulted to determine the maximum allowable loading.
+    5. The quantity loaded into the transport is determined from any of the following methods:
+        a) Reading the rotary gauge on the side of the tank
+        b) Weighing the unit before and after filling
+        c) Using temperature-corrected meters
+    6. Once the truck is in position, all electrical systems must be shut oﬀ.
+    7. Brakes must be applied and the wheels chocked to prevent the unit from accidentally moving.
+    8. The vapour and liquid hoses are connected with careful observation for leaks.
+    9. A qualified person must stand by during the entire loading or unloading operation.
+    10. Odorant must be applied to the load, if required.
+    11. Proper documentation for the load must be provided and seals installed, if required. Required plac-
+        ards must be in place.
+    12. Assurance that loading hoses are disconnected must be obtained before the truck leaves the rack.
+
+
+
+
+                                          Fourth Class • Part A1
+486                                                        Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids
+
+
+
+        O BJECTIVE 4
+          Describe the general safety issues associated with the storage and gauging of
+          hydrocarbon liquids.
+
+
+
+      STORAGE OF HYDROCARBON FLUIDS
+      Water in Storage Tanks
+      The primary function of storage tanks is to hold hydrocarbon fluids before, during or after various process
+      operations. Most storage tanks have a layer of water below the hydrocarbon fluid which must not be allowed
+      to build up to a level where it can enter the process. Water entering a fractionation tower can cause serious
+      process upsets and possibly damage the internals of the tower. When water contacts hot hydrocarbons, the
+      water immediately “flashes” into steam with a large increase in volume.
+      Water can enter a tank through open hatches, gauge board cable openings, leaking steam heater coils and
+      leaking roofs.
+      Drain lines and valves for drawing water from storage tanks must be protected from freezing which could
+      cause them to rupture. When the ice melts, the product will be lost. Also, oil flowing from such a leak could
+      create a fire hazard. Thus, it is important to check for water frequently and to drain it immediately.
+
+      Tank Foamover
+      Foam usually forms when water vaporizes below the surface of oil having a low specific gravity. Under severe
+      foaming conditions, the volume of the foam may be 20–30 times that of the oil. The foam may overflow the
+      tank and perhaps also the dike surrounding the tank. A serious fire hazard can result.
+      Loading hot heavy oil into a tank or tank truck containing water can result in a foamover. Heavy oil or asphalt
+      that is seasonally stored can collect water. When the oil is eventually heated, foamover could result if the
+      heat is not applied very slowly. Periodic checking and good maintenance of tanks and heaters will do much
+      to eliminate this hazard.
+
+      Manual Gauging and Sampling
+      Many accidents have happened while workers have been gauging or sampling storage tanks. Since most
+      companies have very strict procedures for tank gaugers to follow, accidents have usually occurred because
+      procedures were not followed. The following are some of the hazards involving the gauging of tanks:
+           • Toxic vapours existing at the gauging hatch
+           • Using faulty or incorrect equipment
+           • Not using required personal protective equipment.
+           • Inadequate training
+           • Not following correct procedures
+           • Inadequate fire precautions
+           • Damaged or unsafe structures
+           • Gauging or sampling during bad weather
+
+      General Precautions for Tank Gaugers
+      The following precautions should be observed:
+          1. If hydrogen sulphide might be present, two workers should be assigned to the job. One will do the
+             gauging while wearing self-contained breathing apparatus; the other will observe him from a safe
+             distance so that he can provide rescue aid, if necessary. Both workers must be thoroughly trained
+             in the use of, and be equipped with, approved self-contained breathing apparatus, as well as being
+             trained in gas detection procedures.
+
+
+                                                 Fourth Class • Part A1
+Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids                                                                487
+
+
+    2. Tanks should not be gauged when thunderstorms are approaching.
+    3. Any defects in ladders and stairways should be reported tools and materials, which could be a trip-
+       ping hazard, must not be left on stairways.
+    4. Smoking is not allowed within a safety zone around storage tanks. “Strike anywhere” matches and
+       single action cigarette lighters should not be carried during the gauging operation.
+    5. Thief ropes or cords, made of synthetic fibres, may be allowed in some situations. Where there is
+       the possibility of the presence of flammable mixtures, only lines made of a good electrical conductor
+       should be used. (A thief rope is a rope with a measuring scale that can be used to measure the depth
+       to the liquid surface ).
+    6. Where there is the possibility of a combustible vapour/air mixture, the gauging or sampling should
+       not be attempted until the static charge on the liquid surface has had time to be reduced. A metal
+       gauging well, which shields the gauge or thief rope from an electrostatic charge, is supplied in some
+       tanks so that the time interval is not required.
+    7. Only approved flashlights may be used for gauging operations.
+    8. A container for carrying gauging equipment should be used so the gauger will have both hands free
+       for climbing vertical ladders. Gauging equipment should be pulled up in a canvas bag or other suit-
+       able container using a lightweight cord.
+
+Gauging Procedures
+The following is a general summary of typical gauging instructions:
+    1. After climbing to the top of the tank, rest until breathing has returned to normal. Take up a position
+       upwind of the gauge hatch where there will be the least exposure to tank vapours and no interfer-
+       ence while playing out the tape.
+    2. Allow a suﬃcient time (up to 30 minutes) for the static charge to be reduced if the tank has just been
+       filled or agitated in any way. A waiting period is not required if the tank is blanketed with an inert gas
+       above the oil, is equipped with a floating roof or a full depth gauging well. A surface charge, resulting
+       from the loading process, could cause the flammable vapour/air mixture at the surface to ignite.
+    3. Bond the gauge tape to the tank to equalize the electrical potential between the tank and the tape.
+       Open the hatch about 2.5 cm and allow the pressurized vapour to escape. The gauger should avoid
+       inhaling the vapours.
+    4. Carefully lower the tape into the tank, playing it out against the side of the hatch. The tape must be
+       kept in contact with the tank at all times to permit static discharge and avoid leaving an air gap that
+       could allow sparking.
+    5. Unroll the tape using the handle on the reel. Avoid dripping liquid when raising a thermometer or
+       tape. Pour the contents of the thermometer cup back into the tank. Wipe up all spills with wipers
+       stored in containers outside the tank area.
+Other safety precautions to be followed include:
+    • Be very careful not to drop any containers into the tank as they can become spark promoters on the
+      surface of the liquid
+    • Leave gauge hatches in the closed position unless otherwise instructed
+    • Keep your hands free of oil and your gloves clean, as oil can cause dermatitis
+    • Clean oﬀ the tape with a wiper, not with your gloves
+
+
+
+
+                                           Fourth Class • Part A1
+488                                                       Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids
+
+
+
+      Storage Tanks at Low Temperatures
+      Some light hydrocarbons must have a gas blanket above the vapour space to maintain a positive pressure in
+      the storage vessel. For example, below 0°C, the vapour pressure of butane is below atmospheric pressure. To
+      prevent air from being drawn into the storage vessel, a positive pressure is produced by admitting fuel gas or
+      an inert gas such as . Air must not be allowed to enter because an explosive mixture could result.
+      Some installations divert a portion of the discharge from the unloading pump through a heat exchanger.
+      Warm vapour is then routed back to the vapour space of the container being unloaded. Propane vapour may
+      also be used to pressurize a tank of butane in cold weather, provided the propane that dissolves into the bu-
+      tane does not impede the subsequent use of the butane. Some installations use fuel gas, controlled through
+      a pressure regulator, to provide the pressure required to unload the butane.
+      A gas blanket also serves to maintain pressure when the liquid is being removed from the tank, thus prevent-
+      ing the occurrence of a partial vacuum which could damage the tank.
+
+      Overfilling Storage Vessels
+      When cylindrical horizontal tanks and spheres are being filled or emptied, each metre on the level gauge
+      does not represent the equivalent number of cubic metres stored in the vessel. Special charts are used to
+      determine the amount of product in storage and how much can be added. Serious fires have been caused by
+      overfilling storage vessels.
+      As is the case with mobile storage tanks, a vapour space must be left incase the liquid expands due to a tem-
+      perature increase. If the safety valve releases liquid, due to the tank being overfilled, a small quantity will
+      result in a large cloud of vapour.
+      Figure 5 shows how storage tanks are installed with a dike that has the capacity to contain the volume of
+      the storage vessel. Persons entering the area behind the dike must be aware that hydrocarbon vapours and
+      gases, such as hydrogen sulphide, are heavier than air and are invisible; thus, they could be present within
+      the confines of a dike. Self-contained breathing apparatus may be required by site specific procedures before
+      entering these areas.
+      Figure 5          Storage Tank Dikes
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids                                                              489
+
+
+
+  O BJECTIVE 5
+    Describe the important health and safety guidelines associated with bulk sour
+    oilfield products.
+
+
+
+
+                 IMPORTANT HEALTH AND SAFETY INFORMATION FOR PRODUCERS AND
+                          HAULERS OF “BULK SOUR OILFIELD PRODUCTS”
+
+
+    1. Sour Gas (H2S), from petroleum products and/or by-products being loaded, unloaded or handled dur-
+       ing transportation, has claimed the lives of at least four Alberta truckers over the past few years.
+    2. None was wearing breathing apparatus.
+    3. Because of these incidents and other “close calls” involving the handling and transportation of bulk
+       products, a committee representing key sectors within the industries was formed to develop guide-
+       lines for industry-wide safe operating procedures.
+    4. It is expected that all companies involved in the handling and transportation of bulk sour product
+       will adopt these guidelines for their operating procedures.
+    5. The Occupational Health & Safety Division (OHSD) acknowledges the assistance of the following
+       groups:
+     • Canadian Association of Petroleum Producers
+     • Canadian Association of Oil Drilling Contractors
+     • Independent Petroleum Association of Canada
+     • Alberta Trucking Association
+     • Several concerned individuals
+These guidelines were developed by industry members to benefit all groups. Their support is greatly appreci-
+ated. For further information and promotional materials (posters, booklets, etc.) on this topic, please contact
+your local oﬃce of Alberta Occupational Health and Safety.
+
+
+
+
+                                           Fourth Class • Part A1
+490                                                        Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids
+
+
+
+
+                       OCCUPATIONAL HEALTH AND SAFETY GUIDELINES
+                                       FOR THE
+                   HANDLING AND TRANSPORTATION OF BULK SOUR PRODUCTS
+
+      1.0   DEFINITIONS - FOR THE PURPOSES OF THESE GUIDELINES:
+            1.1         “SOUR PRODUCT” is defined as “liquid petroleum product or by-product, including pro-
+                        duced water, which contains or may contain hydrogen sulphide (H2S) in suﬃcient amounts
+                        that a worker may be exposed to more than the Occupational Exposure Limit (as prescribed
+                        by the Chemical Hazards Regulation) during loading, unloading, gauging or handling the
+                        load”.
+                        The Occupational Exposure Limit for hydrogen sulphide (H2S) currently is:
+                        10 ppm for 8 hours (time weighted average)
+                        15 ppm for 15 minutes (time weighted average)
+                        20 ppm ceiling limit.
+            1.2         “BULK” is defined as quantities of 454 litres or greater.
+      2.0   Where there is the potential for the product being handled or transported to be “sour”
+            (i) The producer, or his agent, must notify the carrier
+                  and
+            (ii) The carrier must notify his workers of the potential hazard of the sour product identified by the
+                 producer or his agent.
+      3.0   A person handling or transporting bulk sour product shall hold a valid certificate from the P.I.T.S.
+            H2S “ALIVE” course or other equivalent course acceptable to a Director of the Occupational Health
+            and Safety Division.
+      4.0   A person handling or transporting bulk sour product shall ensure that appropriate shipping
+            documentation and placarding is in place as required by law.
+      5.0   The driver of a vehicle driven to a site for the transportation of bulk sour product, shall ensure that
+            in the cab there is a checklist which identifies the precautions to be followed to ensure protection
+            from hydrogen sulphide gas (H2S).
+            5.1         The owner of the vehicle or the employer of the driver shall provide the checklist referred
+                        to in section 5.0.
+      6.0   Respiratory protective equipment, as required by Occupational Health and Safety Legislation, shall
+            be available at a work site where sour products are handled and must meet the following criteria:
+            • Is of a type that will maintain positive pressure in the face piece.
+            • Has a capacity of at least 30 minutes.
+            • Provides full face protection.
+            • In the case of remote supplied air apparatus, is fitted with an auxiliary supply of respirable air of
+              suﬃcient quantity to enable the worker to escape from the area in an emergency, and
+            • In the case of self-contained breathing apparatus, is fitted with an alarm warning.
+            6.1     Where H2S levels at the work site exceed 20ppm, workers must wear the above described
+                    breathing apparatus.
+            6.2         Where the producer or his agent intends that the carrier will provide and maintain neces-
+                        sary respiratory protective equipment, the details should be addressed in a contractual
+                        agreement.
+
+
+
+
+                                                  Fourth Class • Part A1
+Unit 7 • Chapter 34 • Handling of Hydrocarbon Fluids                                                          491
+
+
+                    Trucking Industry Checklist for Sour Product
+The following guidelines have been prepared as a basis upon which a company can develop its own specific
+or more comprehensive checklist of procedures for drivers to follow when transporting or handling bulk sour
+product.
+
+Pre-Trip Checklist
+    • Do you have a valid hydrogen sulphide (H2S) “ALIVE” Certificate or equivalent?
+    • Do you have appropriate placards?
+Do You Know
+    • The H2S concentration of the product to be handled?
+    • Where the breathing apparatus is located?
+    • The use, fitting and limitation of the breathing apparatus provided?
+    • If the breathing apparatus is operational?
+    • If the air supply is adequate?
+Upon Arrival at the Site
+    • Check for wind direction before entering.
+    • Check for (and read) all posted signs.
+    • Check all breathing apparatus for operation.
+Loading - Unloading
+    • While “in attendance” remain up-wind whenever possible.
+    • Wear breathing apparatus when:
+        a) Coupling - Uncoupling;
+        b) Checking tank levels;
+        c) Opening or closing hatches;
+        d) H2S levels exceed 20ppm.
+Post-Trip Checklist
+    • Does air supply need replenishing? If so, follow your company’s procedures for refilling.
+    • Return and secure all breathing apparatus.
+    • Report any unsafe equipment in accordance with your company policy.
+
+
+Note:   If any of the required equipment is not present or not operational, or if you are in doubt over any
+        area of this checklist, always follow your company’s sour product awareness guidelines.
+
+
+
+
+                                         Fourth Class • Part A1
+

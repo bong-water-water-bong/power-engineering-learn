@@ -1,0 +1,1900 @@
+Part A1                              CHAPTER 7
+
+        Simple Machines;
+   Pressure, Density, Flow
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. For simple machines in general, define and calculate mechanical advantage
+          (MA), velocity ratio (VR), and efficiency.
+
+       2. Calculate the efforts, loads, MA, VR, and efficiencies of wheel and axle
+          systems.
+
+       3. Calculate the efforts, loads, MA, VR, and efficiencies of various pulley
+          systems.
+
+       4. Calculate the efforts, loads, MA, VR, and efficiencies of a screw jack.
+
+       5. Define and state the relationships between mass density, relative density,
+          weight density, specific weight, and specific gravity.
+
+       6. Given unknowns, calculate the densities, relative densities, masses and/or
+          volumes of substances.
+
+       7. Calculate pressures exerted by columns of fluids and convert between gauge
+          pressure, absolute pressure, millimetres of mercury, millimetres of water.
+
+       8. Calculate the pressure and force exerted by a liquid at various levels in a tank.
+
+       9. Explain flow continuity and calculate simple flows and velocities of liquids in a
+          pipe.
+
+
+
+
+                                                                           257
+                                   Chapter 7 • Simple Machines; Pressure, Density, Flow   259
+
+
+
+
+ OBJECTIVE 1
+For simple machines in general, define and calculate mechanical
+advantage, velocity ratio, and efficiency.
+
+
+
+
+SIMPLE MACHINE: A DEFINITION
+
+
+A machine is defined as a device that receives energy and uses this energy to
+perform work.
+
+A simple machine is a machine that receives energy from a single input force,
+and then performs work by producing a single output force.
+
+Some examples of simple machines are a lever, a wheel-and-axle system, a pulley
+system, and a screw jack. Each of these is operated by applying a single input
+force from which the device produces an even greater output force.
+
+Machine Effort and Load
+
+The force that is applied (that is, the input) to a simple machine is called the
+effort. Since it is synonymous with force, effort is defined in the same units as
+force, namely newtons.
+
+The force that a simple machine produces (that is, the output) is often called the
+load. It can be thought of in terms of the “load” that the machine can lift or
+move in any given situation. Load is synonymous with force, so the units are
+newtons.
+
+Note: In some cases, the load that is lifted or moved is expressed in
+      kilograms (kg), which is actually the mass. Before performing
+      calculations, it is necessary to convert the mass to a force, using the
+      relationship:
+
+           Force or load (in newtons) = mass (kg) × 9.81 N/kg
+
+Work Input and Output
+
+Work is defined as “a force acting through a distance”, and the formula to
+calculate work is:
+                Work (Nm) = Force (N) × Distance (m)
+260   A1 •Third Class • SI Units
+
+
+
+                Using this basic formula, we can state the work input and work output for a
+                simple machine, as follows:
+
+                             Work Input (Nm) = Effort (N) × Distance moved by effort (m)
+
+                         Work Output (Nm) = Load (N) × Distance moved by load (m)
+
+                Actual Mechanical Advantage (MA)
+
+                The purpose of a machine is to perform a relatively small amount of input effort
+                while producing a relatively large amount of output load. The machine itself
+                provides an advantage. The ratio of the load divided by the effort is called the
+                actual mechanical advantage of the machine, which can be stated as:
+
+                                                                    Load (N)
+                             Actual Mechanical Advantage (MA) =
+                                                                    Effort (N)
+
+                Since the load and effort have the same units, newtons, mechanical advantage is
+                simply a number, with no units.
+
+                Example 1:
+
+                A simple machine moves a load of 1500 N when an effort of 120 N is applied to
+                the machine. What is the mechanical advantage of the machine?
+
+                Solution:
+                                                     Load
+                                            MA =
+                                                     Effort
+                                                     1500 N
+                                                 =
+                                                     120 N
+                                                 = 12.5 (Ans.)
+
+                Example 2:
+
+                How much load can be moved by a simple machine if an effort of 200 N is
+                applied and the machine has a mechanical advantage of 8.3?
+
+                Solution:
+                                                 Load
+                                        MA =
+                                                 Effort
+                therefore:             Load = MA × Effort
+                                             = 8.3 × 200 N
+                                             = 1660 N (Ans.)
+                                    Chapter 7 • Simple Machines; Pressure, Density, Flow   261
+
+
+
+Velocity Ratio (VR)
+
+To achieve mechanical advantage, the effort must be applied over a greater
+distance than the load moves. The relationship between the effort distance and
+the load distance is called the velocity ratio and is stated as:
+                                      Distance moved by effort (m)
+            Velocity Ratio (VR) =
+                                      Distance moved by load (m)
+
+Example 3:
+
+In a simple machine, an effort of 300 N is applied over a distance of 4 m to
+move a load 50 cm. What is the velocity ratio for this operation?
+
+Solution:
+                                  Effort distance (m)
+                        VR =
+                                  Load distance (m)
+
+                                  4 m
+                              =
+                                  0.5 m
+                              = 8.0 (Ans.)
+
+Example 4:
+
+A mass of 400 kg is moved a distance of 12 m using a simple machine with a
+velocity ratio of 12.0. How far must the effort move?
+
+Solution:
+                                  Effort distance (m)
+                        VR =
+                                  Load distance (m)
+
+            Effort distance = VR × Load distance
+                              = 12.0 × 12 m
+                              = 144 m (Ans.)
+
+
+EFFICIENCY
+
+
+In an ideal machine, where there are no losses within the machine, due to
+friction, etc., the amount of work (that is, effort x distance) put into the machine
+would equal the amount of work (that is, load x distance) produced by the
+machine. In reality, losses within the machine itself require that more work be
+put into the machine than is produced from the machine. That is, work out put is
+less than work input.
+262   A1 •Third Class • SI Units
+
+
+
+                The ratio between the work output and the work input is called the efficiency of
+                the machine. This efficiency has a relationship to the mechanical advantage and
+                the velocity ratio, which can be shown as follows:
+
+                                                             Work output
+                                             Efficiency =
+                                                             Work input
+
+                    however:              Work output = load × distance moved by load
+                                            Work input = effort × distance moved by effort
+                                                              load × distance moved by load
+                    therefore:               Efficiency =
+                                                             effort × distance moved by effort
+
+                                                              load   distance moved by load
+                                                         =         ×
+                                                             effort distance moved by effort
+
+                                                 load
+                    but:                                 = actual mechanical advantage (MA)
+                                                effort
+                             distance moved by load                   1
+                    and:                                 =
+                            distance moved by effort         velocity ratio (VR)
+
+                                                                                   1
+                    therefore:               Efficiency = actual MA ×
+                                                                          velocity ratio (VR)
+
+                                                             actual MA
+                    or:                      Efficiency =
+                                                                VR
+
+                This efficiency is a decimal number less than 1.0, but can be stated as a percent
+                efficiency by multiplying by 100. That is:
+                                                             actual MA
+                                   Percentage Efficiency =             × 100
+                                                                VR
+
+                Ideal Mechanical Advantage
+
+                If a machine has no losses it is referred to as an ideal machine. The efficiency
+                of such a machine will be 1.0 (or 100%) and the mechanical advantage is referred
+                to as the ideal mechanical advantage. The ideal MA = the VR, which can be
+                shown as follows:
+                                                             ideal MA
+                                   Percentage Efficiency =            × 100
+                                                                VR
+                                       Chapter 7 • Simple Machines; Pressure, Density, Flow   263
+
+
+
+                                              ideal MA
+                                       100 =             × 100
+                                                 VR
+                             ideal MA         100
+                                            =      = 1.0
+                                VR            100
+
+     therefore:               ideal MA = VR
+
+Example 5:
+
+A simple machine lifts a load of 1500 N, a distance of 5.0 m. If the actual effort
+applied is 125 N, what is the MA of the machine? How far must the effort move
+if the machine is 75% efficient?
+
+Solution:
+
+            Given:             load     =   1500 N
+                              effort    =   125 N
+                      load distance     =   5.0 m
+                         efficiency     =   75% = 0.75
+
+                                            Load
+                         Actual MA =
+                                            Effort
+                                            1500 N
+                                        =
+                                             125 N
+                                        = 12.0 (Ans.)
+
+                                            Actual MA
+                         Efficiency =
+                                               VR
+                                            Actual MA
+            therefore:          VR =
+                                            Efficiency
+
+                                             12
+                                        =
+                                            0.75
+                                        = 16.0
+
+                                            Distance moved by effort
+             but:             V. R. =
+                                            Distance moved by load
+
+   therefore:        effort distance = load distance × VR
+                                        = 5.0 m × 16.0
+                                        = 80 m (Ans.)
+264   A1 •Third Class • SI Units
+
+
+
+                Example 6:
+
+                A valve with a mass of 180 kg is raised through a height of 6.5 m by an applied
+                effort of 160 N. The effort applied to the lifting machine moves a distance of
+                82.0 m. For this operation find:
+                (a) the velocity ratio, (b) the actual mechanical advantage, (c) the machine’s %
+                efficiency.
+
+                Solution:
+
+                            Given:              load    =   180 kg
+                                               effort   =   160 N
+                                      load distance     =   6.5 m
+                                     effort distance    =   82.0 m
+
+                                                            effort distance
+                     (a)                         VR =
+                                                             load distance
+                                                            82.0 m
+                                                        =
+                                                             6.5 m
+                                                        = 12.61 (Ans.)
+
+                                                            Load
+                     (b)                Actual MA =
+                                                            Effort
+                                                            180 kg × 9.81 N/kg
+                                                        =
+                                                                   160 N
+                                                        = 11.04 (Ans.)
+
+                                                            Actual MA
+                     (c)                 Efficiency =
+                                                               VR
+                                                            11.04
+                                                        =
+                                                            12.61
+                                                        = 0.875
+                                                        = 87.5 % (Ans.)
+                                  Chapter 7 • Simple Machines; Pressure, Density, Flow   265
+
+
+Example 7:
+
+Using an ideal machine, an 800 kg I-Beam is lifted to the top of a support, 20 m
+above ground. If the VR of the machine is 9.5, how much effort must be applied
+to the machine? How many kilojoules of work are done by the effort?
+
+Solution:
+
+            Given:            load = 800 kg
+                     load distance = 20.0 m
+                               VR = 9.5
+
+                            MA = VR (since it is an ideal machine)
+
+                 Effort distance = load distance × VR
+                 Effort distance = 20.0 m × 9.5
+                 Effort distance = 190 m
+                                      Load
+                          Effort =
+                                      MA
+                                      800 kg × 9.81 N/kg
+                                  =
+                                              9.5
+                                  = 826.1 N (Ans.)
+                           Work = Effort x Distance effort moves
+                                  = 826.1 N × 190 m
+                                  = 156 959 Nm
+                                  = 156 959 J
+                                  = 156.96 kJ (Ans.)
+
+
+Self Test Problems
+1. A 380 kg object requires an effort of 450 N to lift it 14 m, using a simple
+   machine that is 92% efficient. How far must the effort move and what is the
+   mechanical advantage?
+                                                            (Ans. 126 m; 8.28)
+
+2. If a simple machine operation has a velocity ratio of 7.5 and an actual
+   mechanical advantage of 6.5, how much load can be lifted by an effort of 80
+   kN and how far does the load move if the effort moves 65 m?
+                                                      (Ans. 520 kN; 8.67 m)
+      266    A1 •Third Class • SI Units
+
+
+
+
+                        OBJECTIVE 2
+                        Calculate the efforts, loads, MA, VR, and efficiencies of wheel-and-
+                        axle systems.
+
+
+
+
+                        WHEEL-AND-AXLE
+
+
+                       A wheel-and-axle is a simple machine that obtains a mechanical advantage from
+                       the force moments created by two, connected components of different radius (or
+                       diameter).
+
+                       Fig. 1 shows a typical wheel-and-axle arrangement. The wheel has a much larger
+                       diameter than the axle, and the two components are joined solidly together,
+                       turning about the same centerline. The rope (or cable) to which the load is
+                       attached is wound around the smaller axle, while the rope to which the effort is
+                       applied is wound around the larger wheel. When an effort is applied, the wheel
+                       is caused to turn and the effort rope winds off the wheel. The axle turns at the
+                       same time and the load rope winds onto the axle, thus causing the load to move
+                       toward the axle.
+
+FIGURE 1
+Wheel and Axle
+                                    Chapter 7 • Simple Machines; Pressure, Density, Flow   267
+
+
+The operating principle of the wheel-and-axle relies on the relationship between
+clockwise moments and anticlockwise moments. In the arrangement of Fig. 1,
+the effort tends to cause anticlockwise movement of the machine. However, the
+load, if unimpeded by the effort, would tend to cause clockwise movement. In
+order for the effort to balance the load, or to just support the load, the force
+moment created by the effort (that is, effort × wheel radius) must equal the force
+moment created by the load (that is, load × axle radius).
+
+Velocity Ratio
+
+The velocity ratio for any simple machine has been defined as “the ratio of the
+effort distance to the load distance”. For a wheel-and-axle, these distances can
+be considered in terms of one revolution of the machine, which produces a
+velocity ratio that is directly related to the diameters and/or radii of the wheel
+and axle.
+
+Since the wheel and the axle are solidly attached and turn on the same centerline,
+one revolution of the wheel results in one revolution of the axle. In one
+revolution, the effort will travel a distance equal to the circumference of the
+wheel, while the load will travel a distance equal to the circumference of the axle.
+Therefore:
+
+                                Effort distance
+           Velocity Ratio =
+                                Load distance
+                                Wheel circumference
+                      VR =
+                                Load circumference
+                                π × Wheel diameter ( D )
+                            =
+                                 π × Axle diameter ( d )
+
+                                D
+           so:        VR =
+                                d
+
+Now, since D = 2 R, and d = 2 r, the velocity ratio can also be expressed in
+terms of the radii, as:
+
+                                2R
+                      VR =
+                                2r
+
+                                R
+                            =
+                                r
+268   A1 •Third Class • SI Units
+
+
+
+                Mechanical Advantage and Efficiency
+
+                In an ideal wheel-and-axle, where there are no losses (such as friction or
+                slippage), and the efficiency is 1.0 (or 100%), the basic rules of a simple machine
+                can be applied. That is:
+                                                               D    R
+                                    Ideal MA = VR =              or
+                                                               d    r
+                                                      Load
+                        and:       Actual MA =
+                                                      Effort
+
+                If the wheel-and-axle have friction, slippage, or other losses, the efficiency is less
+                than 1.0 and:
+
+                                   Actual MA = Efficiency × VR
+
+                These relationships can be further explained by taking moments about the
+                centerline of the wheel-and-axle in Fig. 1, and considering the moments of force
+                created by the load and by the effort.
+
+                           Clockwise moments = Anticlockwise moments
+                          Load x Axle radius (r) = Effort × Wheel radius (R)
+                                         Load          R
+                                                  =
+                                         Effort        r
+                                      Ideal MA = VR
+
+                Note: In any calculations, the diameters (D, d) and the radii (R, r) must be
+                      stated in the same units. These may be mm, cm, m, and so on, but they
+                      must be the same.
+
+                Example 8:
+
+                In a large wheel-and-axle system, the wheel radius is 1.25 m and axle diameter of
+                500 mm. If the efficiency of the machine is 87%, find the velocity ratio and the
+                mechanical advantage.
+                                  Chapter 7 • Simple Machines; Pressure, Density, Flow   269
+
+
+Solution:
+            Given:     wheel radius, R = 1.25 m
+                      Axle diameter, d = 500 mm = 0.5 m
+                            Efficiency = 87 % = 0.87
+                                D   2 × 1.25 m
+                       VR =       =
+                                d     0.5 m
+                            = 5.0 (Ans.)
+                      MA = Efficiency × VR
+                            = 0.87 × 5.0
+                            = 4.35 (Ans.)
+Example 9:
+A load of 850 kN is lifted with a wheel-and-axle system. The machine efficiency
+is 92%. In a large wheel-and-axle system the wheel radius is 0.9 m and axle
+radius is 12.0 cm. How much actual effort must be applied to the machine to lift
+the load?
+Solution:
+            Given:    Wheel radius, R    =   0.9 m
+                       Axle radius, r    =   12.0 cm = 0.12 m
+                          Efficiency     =   92 % = 0.92
+                                Load     =   850 kN
+                                R    0.9 m
+                       VR =       =        = 7.5
+                                r   0.12 m
+                actual MA = Efficiency × VR
+                            = 0.92 × 7.5
+                            = 6.9
+                                Load
+     but:       actual MA =
+                                Effort
+                                Load
+                     Effort =
+                                MA
+                                850 kN
+                            =
+                                  6.9
+                            = 123.2 kN (Ans.)
+270   A1 •Third Class • SI Units
+
+
+
+
+                Self Test Problems
+                4.      How efficient is a wheel-and-axle where the wheel diameter is 0.95 m, the
+                        axle diameter is. 80 mm, and a load of 700 kN is lifted 21 m by an effort
+                        of 65 kN?
+                                                                                    (Ans. 91 %)
+
+                5.      What load can be lifted by an effort of 150 kN applied to a wheel-and-
+                        axle, if the wheel diameter is 2.0 m, the axle radius is 50 mm, and the
+                        efficiency of the device is only 78%?
+                                                                                 (Ans. 2340 kN)
+
+                6.      Which of the following wheel-and-axle machines is most efficient and
+                        what is the difference in the two efficiencies?
+                        Machine A: has a wheel radius of 1.4 m and an axle diameter of 31 cm,
+                        but requires an effort of 3.5 kN to move a 3 tonne load .
+                        Machine B: lifts a load that is exactly 13 times the effort, while the wheel
+                         rope moves 14.5 times further than the load rope.
+                                                                          (Ans. Machine A; 3.5%)
+                                    Chapter 7 • Simple Machines; Pressure, Density, Flow   271
+
+
+
+
+ OBJECTIVE 3
+Calculate the efforts, loads, MA, VR, and efficiencies of various
+pulley systems.
+
+
+
+
+PULLEY SYSTEMS
+
+
+A pulley system is a simple machine that uses sets of pulleys, through which a
+single cable, rope, or chain is passed, to obtain a mechanical advantage when
+lifting or moving a load.
+
+Fig. 2 illustrates a typical pulley system in which two sets of pulleys, with a total
+of 5 pulleys, are used. This arrangement is typically referred to as a “block-and-
+tackle”. In this case, a top pulley block contains 3 pulleys, which are mounted to
+a common axle within the block. This top block is connected to an immovable
+support, capable of supporting the load to be lifted. A bottom pulley block
+contains 2 pulleys on a common axle, and this block is attached to the load. The
+bottom block is free to move with the load.
+
+The lifting cable, rope or chain is attached solidly to the bottom block and is
+then “threaded” progressively through the 5 pulleys, alternating from top to
+bottom. The free end is brought outside the blocks and becomes the cable to
+which effort is applied.
+      272     A1 •Third Class • SI Units
+
+
+
+FIGURE 2
+Typical “Block-and-
+Tackle” Pulley System
+
+
+
+
+                        A pulley system may be mounted vertically to lift a load, as shown in Fig.2, or it
+                        may be mounted horizontally (or at any required angle) to pull a load. An
+                        example of the latter would be the removal of a tube bundle from a large,
+                        horizontal heat exchanger, where a significant force is required to slide the
+                        bundle from the shell.
+
+                        Downward Effort Versus Upward Effort
+
+                        Fig. 3 demonstrates alternative arrangements for a pulley system. The same block
+                        and tackle, with four pulleys, is used in both Fig 3(a) and 3(b); however, in 3(b)
+                        the system is inverted so that the effort must be directed upwards. This upward
+                        arrangement is very common, particularly in large cranes where the effort motor
+                        is located at the top of the crane.
+
+                        The significant difference in operation between these two arrangements lies in
+                        the number of cable sections that are actually supporting (that is, applying
+                        upward lift to) the load. Notice that, in Fig. 3(a), there are four cable sections
+                        supporting the load. The effort is acting downwards from the top block so is not
+                        supplying any upward force to the load. However, in Fig.3(b), the effort cable is
+                        applying upward force to the load block, so the total number of cable sections
+                        supporting the load becomes five.
+                                  Chapter 7 • Simple Machines; Pressure, Density, Flow         273
+
+
+
+                                                                                    FIGURE 3
+                                                                                    Downward Effort
+                                                                                    Versus Upward Effort
+
+
+
+
+The significance of the above two arrangements becomes important when
+determining the velocity ratio for a pulley system.
+
+Velocity Ratio
+
+Since a pulley system is a simple machine, its velocity ratio follows the common
+definition, “distance moved by effort divided by distance moved by load”.
+
+Consider the system in Fig. 3(a), with the effort applied downward. If the load
+is lifted a distance of 1 metre, the distance between the top and bottom blocks
+must be reduced by 1 metre. This means that each of the four supporting cables
+must be shortened by 1 metre. Since the cable is continuous, the effort cable
+must, therefore, “lengthen” by 4 × 1 = 4 metres. That is, the effort must move a
+distance of 4 metres. Thus, for a 4-pulley system, with the effort directed
+downward and 4 supporting cables, the velocity ratio is 4. The velocity ratio can
+be stated for any similar arrangement as:
+
+                                 Distance moved by effort
+                       VR =
+                                 Distance moved by load
+
+                       VR = number of cables supporting the load block
+           or:         VR = number of pulleys
+274   A1 •Third Class • SI Units
+
+
+
+                Now, consider the system in Fig. 3(b), with the effort applied upward. If the
+                load is lifted a distance of 1 metre, each of the five supporting cables must be
+                shortened by 1 metre. The effort must move a distance of 5 metres. Thus, for a
+                4-pulley system, with the effort directed upward and 5 supporting cables, the
+                velocity ratio is 5. The velocity ratio can be stated for any similar arrangement as:
+                                                    Distance moved by effort
+                                         VR =
+                                                    Distance moved by load
+
+                                         VR = number of cables supporting the load block
+                            or:          VR = number of pulleys + 1
+
+
+                Mechanical Advantage and Efficiency
+                Following the rules for simple machines, a pulley system must take into account
+                any system losses, and therefore consider system efficiency.
+                                     Ideal MA = VR (when efficiency = 100%)
+                                              = number of pulleys (if effort is downward)
+                                              = number of pulleys + 1 (if effort is upward)
+                                                     Load
+                                    Actual MA =
+                                                     Effort
+                                    Actual MA = Efficiency × VR
+                Example 10:
+                A block-and-tackle system has 3 pulleys in each block with the effort applied
+                downward. What is the percent efficiency of the system if an effort of 300 N is
+                required to lift a mass of 160 kg?
+                Solution:
+                                           VR = 6 (= total number of pulleys)
+                                                     Load
+                                          MA =
+                                                     Effort
+                                                     160 kg × 9.81 N/kg
+                                                =
+                                                           300 N
+                                                = 5.23
+                                                     MA
+                                   % Efficiency =       × 100
+                                                     VR
+                                                  5.23
+                                                =      × 100
+                                                    6
+                                                = 87.17 % (Ans.)
+                                    Chapter 7 • Simple Machines; Pressure, Density, Flow   275
+
+
+Example 11:
+A force of 120 kN is applied by a crane motor to its pulley system, which
+consists of 11 pulleys. 15% of the effort is lost due to friction in the pulley
+system. How much load is the system capable of lifting with this effort and what
+is the actual mechanical advantage?
+Solution:
+                         VR = 12 (= number of pulleys + 1)
+                         MA = Efficiency × VR
+                                 = 0.85 × 12
+                                 = 10.2 (Ans.)
+                                    Load
+                         MA =
+                                    Effort
+                       Load = MA × Effort
+                                 = 10.2 × 120 kN
+                                 = 1224 kN (Ans.)
+Example 12:
+A block-and-tackle, with 4 pulleys in the load block and 3 pulleys in the support
+block, has an efficiency of 90%. The effort is applied toward the load block. If
+the load consists of an exchanger bundle, being pulled horizontally from the
+exchanger shell, and the total force required to overcome the mass and sliding
+friction is 850 kN, how much effort must be applied to the block-and-tackle?
+Solution:
+                       VR = 7 (= number of pulleys)
+                       MA = Efficiency × VR
+                             = 0.90 × 7
+                             = 6.30
+                                   Load
+                       MA =
+                                   Effort
+                                   Load
+                    Effort =
+                                   MA
+                                  850 kN
+                             =
+                                    6.3
+                             = 135 kN (Ans.)
+276   A1 •Third Class • SI Units
+
+
+
+
+                Self Test Problems
+                7.      A rope block with 4 pulleys in the top block and 3 pulleys in the bottom
+                        block lifts a piece of machinery, with mass of 1220 kg, through a height
+                        of 5 m. A downward effort of 2740 N is required. (a) What length of
+                        rope is pulled through the pulleys? (b)What is the mechanical advantage?
+                        (c) What is the efficiency?
+                                                              (Ans. (a) 35 m (b) 4.37 (c) 62.4%)
+
+                8.      A 20 tonne load is lifted by an overhead crane, which has a total of nine
+                        pulleys between the top and bottom blocks. If the actual mechanical
+                        advantage of the lift is 9.0, find the effort applied by the crane motor and
+                        the efficiency of the lift.
+                                                                                (Ans. 21.8 kN; 90%)
+                                    Chapter 7 • Simple Machines; Pressure, Density, Flow           277
+
+
+
+
+OBJECTIVE 4
+Calculate the efforts, loads, MA, VR, and efficiencies of a screw
+jack.
+
+
+
+
+THE SCREW JACK
+
+
+A screw jack is a simple machine that produces a mechanical advantage by the
+application of a turning force to a threaded spindle, allowing relatively large loads
+to be lifted with small effort. The spindle (that is, the screw) is turned by an
+effort, which is applied at the end of an attached handle. The screw threads
+produce upward force, which causes the spindle to rise against the load. Fig. 4
+shows a simple screw jack arrangement.
+
+                                                                                        FIGURE 4
+                                                                                        Screw Jack
+
+
+
+
+The pitch of a screw thread is the distance measured axially from the top of one
+thread to the top of the next thread.
+
+The lead of a screw thread is the axial distance that the screw moves when it is
+turned through one complete revolution.
+278   A1 •Third Class • SI Units
+
+
+
+                Threads are generally referred to as “single-start” and “two start”, distinguished
+                as follows:
+                          For single start threads:     lead = pitch
+                            For two start threads:      lead = 2 × pitch
+
+                Velocity Ratio of a Screw Jack
+
+                In keeping with the principles for simple machines, the velocity ratio for a screw
+                jack is the ratio of the distance traveled by the effort to the distance traveled by
+                the load.
+
+                                                      Distance moved by effort
+                                          VR =
+                                                      Distance moved by load
+
+                If we consider one revolution of the screw, for a single-start thread, the effort
+                will move a distance equal to the circumference of the circle prescribed by the
+                end of the handle. The load will move a vertical distance equal to the pitch.
+                Therefore, if the length of the handle is “L”:
+
+                                                      2πL
+                                          VR =
+                                                      pitch
+
+                Mechanical Advantage and Efficiency
+
+                The screw jack tends to have a low efficiency, due to the friction within the
+                lifting threads. The load forces the thread surfaces together, which hinders
+                motion as the threads slide over each other. The mechanical advantage and
+                efficiency are related to the velocity ratio like other simple machines:
+                                                      Load
+                                   Actual MA =
+                                                      Effort
+                                   Actual MA = Efficiency × VR
+
+                Example 13:
+
+                A screw jack has a single start thread and a pitch of 12 mm. The handle is 500
+                mm long and an effort of 250 N is applied. If the efficiency of the jack is 50%,
+                what load can be lifted?
+                                  Chapter 7 • Simple Machines; Pressure, Density, Flow   279
+
+
+Solution:
+
+       Consider one revolution of the screw:
+                             Distance moved by effort
+                    VR =
+                             Distance moved by load
+
+                             2πL
+                        =
+                             pitch
+
+                             2 × 3.1416 × 500 mm
+                        =
+                                    12 mm
+                        = 261.8
+                   MA = Efficiency × VR
+                        = 0.50 × 261.8
+                        = 130.9
+
+                   Load = MA × Effort
+                        = 130.9 × 250 N
+                        = 32 725 N
+
+            but:     1 tonne = 9.81 N/kg × 1000 kg/tonne = 9810 N
+                                       32 725 N
+            so:        Load =
+                                     9810 N/tonne
+                              = 3.33 tonnes (Ans.)
+
+
+Self Test Problems
+9.     What effort must be applied to a screw jack to lift a 5.0 tonne load if the
+       jack is 62% efficient, the handle is 90 cm long, and the pitch is 15 mm.
+                                                                    (Ans. 0.21 kN)
+
+10.    For each revolution of a screw jack, the load rises 12 mm. The velocity
+       ratio of the jack is 220. If the efficiency is 58% how much load, in
+       tonnes, can be lifted with an effort of 4.0 kN and how long is the jack
+       handle?
+                                                      (Ans. 52 tonnes; 420 mm)
+280   A1 •Third Class • SI Units
+
+
+
+
+                 OBJECTIVE 5
+                 Define and state the relationships between mass density, relative
+                 density, specific weight, and specific gravity.
+
+
+
+
+                 MASS DENSITY
+
+
+                Mass can be defined as anything that contains matter and occupies space.
+                Matter is anything that is composed of atoms, which are the building blocks of
+                matter and which are composed of protons, neutrons and electrons. The
+                characteristics of any particular material are determined by the combination,
+                arrangement and quantity of the atoms (hence the protons, neutrons and
+                electrons) that comprise the material.
+
+                To illustrate this, we can compare identically-sized blocks of steel and wood.
+                Finding the steel to be heavier and harder than the wood, we conclude that the
+                steel has a greater concentration of matter than the wood. We could say that the
+                steel is denser than the wood or that the steel contains more matter and,
+                therefore, has greater mass than the wood.
+
+                The quantity of mass contained within a unit volume of a substance is called its
+                mass density. Stated another way, the mass density of a substance is defined as
+                the mass per unit volume, which can be stated as:
+
+                                                      Mass (kg)
+                                   Density (ρ) =
+                                                     Volume (m 3 )
+
+                        Where:     ‘ρ’ is the Greek letter ‘rho’, used to denote density
+                                   Mass is measured in kilograms (kg)
+                                   Volume is measured in cubic metres (m3)
+
+                In the steel/wood comparison above, if the volume of each block is one cubic
+                metre (1 m3), it follows that the density of the steel is greater than the density of
+                the wood. That is, the steel has more mass in each cubic metre than the wood.
+
+                Note: It is common to drop “mass” from “mass density” and to realize that,
+                      unless specifically stated otherwise, the term “density” refers to the
+                      mass density.
+                                   Chapter 7 • Simple Machines; Pressure, Density, Flow         281
+
+
+
+Densities of Common Substances
+
+The densities of several, common substances are given in the following table.
+These values are quoted at standard conditions of 0ºC and atmosphere pressure.
+The student should realize that when most substances are heated they expand;
+that is, their volumes increase without increase in mass. Therefore, the density of
+the substance decreases when temperature increases.
+                                                                                      TABLE 1
+                                      Substance       Mass Density (kg/m3)            Densities of Common
+                                                                            3         Substances
+                                Wood                   (0.25 to 1.0) x 10
+                                Glass                  (2.4 to 6.0) x 103
+                                Aluminum                2.7 x 103
+                                Zinc                    6.9 x 103
+                                Steel                   7.8 x 103
+                    SOLIDS      Nickel                  8.8 x 103
+                                Copper                  8.93 x 103
+                                Silver                 10.5 x 103
+                                Lead                   11.3 x 103
+                                Uranium                18.7 x 103
+                                Gold                   19.3 x 103
+                                Tungsten               19.3 x 103
+                                Platinum               21.4 x 103
+                                Ether                   0.74 x 103
+                                Ethanol                 0.79 x 103
+                    LIQUIDS     Oil                    (0.8 to 0.95) x 103
+                                Water                   1.00 x 103
+                                Glycerol                1.26 x 103
+                                Mercury                13.60 x 103
+                                Hydrogen                0.09
+                                Helium                  0.18
+                     GASES      Ammonia                 0.77
+                                Air                     1.30
+                                Oxygen                  1.43
+                                Carbon Dioxide          2.00
+
+
+
+Alternate Units for Density
+
+Although the basic unit for density is kg/m3, densities are often stated in
+alternate units, usually reflective of the quantities of the substance being
+considered. Conversions between units may be required when performing
+calculations. Alternate units include:
+282   A1 •Third Class • SI Units
+
+
+
+                        Solids: tonnes per cubic metre (t/m3), grams per cubic centimetre
+                        (gm/cm3)
+                        Liquids: grams per millilitre (gm/mL)
+                        Gases: grams per litre (g/L)
+
+
+                 RELATIVE DENSITY
+
+
+                This comparison of many substances to a single, well-known substance becomes
+                useful in calculations and in understanding how different substances relate to
+                each other.
+
+                The densities of solids and liquids are often compared against the density of a
+                standard substance, fresh water. This comparison renders a specific number
+                (without units), called the relative density of that substance.
+
+                By definition, the relative density of a substance is “the ratio of the density of
+                the substance to the density of water”. This can be stated as:
+
+                                                          Density of substance (kg/m 3 )
+                                   Relative Density =
+                                                           Density of water (kg/m 3 )
+
+                However:
+                             Density of fresh water = 1000 kg/m3
+
+                Therefore, for calculation purposes, the relative density of any substance
+                becomes:
+
+                                                          Density of substance (kg/m 3 )
+                                   Relative Density =
+                                                                 1000 (kg/m 3 )
+
+                If provided with the relative density of a substance, the density can be
+                determined by rearranging the above equation, as follows:
+
+                              Density of Substance = Relative Density × 1000 (kg/m3)
+
+
+
+                 SPECIFIC WEIGHT AND SPECIFIC GRAVITY
+
+
+                These two terms are often heard in industry, mainly because the Imperial System
+                of measurement is still fully or partially used in many locations. Therefore, it is
+                important that a parallel be drawn between these terms and their counterpart
+                terms in the SI system.
+                                    Chapter 7 • Simple Machines; Pressure, Density, Flow   283
+
+
+In the Imperial System, substances are referred to by weight, not by mass. The
+term specific weight is used to define the weight (in lbs) of a substance per unit
+volume (in cu ft). For example, if a substance has a volume of 1 cu ft and it
+weighs 25 lbs, then it has a specific weight of 25 lbs/ft 3.
+
+                                            Weight (lbs)
+             Specific Weight (lbs/ft 3) =
+                                            Volume (ft 3 )
+
+Specific weight, therefore, is the Imperial System parallel to mass density, or
+simple density.
+
+Comparing substances to the common standard, water, is also done in the
+Imperial System. Here, the weights of substances are compared to the weights of
+an equal volume of water and this comparison is referred to as the specific
+gravity of the substance.
+
+                                            Weight of substance (lbs)
+                Specific Gravity =
+                                       Weight of equal volume of water (lbs)
+
+Now, if we consider 1 ft 3 of a substance, the specific gravity can be stated as:
+
+                                       Specific Weight of substance (lbs/ft 3 )
+                Specific Gravity =
+                                         Specific Weight of water (lbs/ft 3 )
+
+However:
+                Specific Weight of water = 62.4 lb/ft 3
+
+Therefore:
+                                       Specific Weight of substance (lbs/ft 3 )
+                Specific Gravity =
+                                                   62.4 lbs/ft 3
+
+And:
+                 Specific Weight = Specific Gravity × 62.4 lbs/ft3
+
+Note: Old terms die hard. “Specific gravity” is often used, even in the
+      SI system, in place of “relative density”. The interchangeable
+      nature of these terms is acceptable, since, for any given
+      substance, their values are identical. That is:
+
+               Relative Density (kg/m3) = Specific Gravity (lbs/ft3)
+284   A1 •Third Class • SI Units
+
+
+
+
+                 OBJECTIVE 6
+                 Given unknowns, calculate the densities, relative densities, masses
+                 and/or volumes of substances.
+
+
+
+
+                Example 14:
+
+                A vertical, cylindrical tank is 2.0 m diameter and 4.0 m high. Calculate (a) the
+                mass of water, in kilograms, that the tank can hold and (b) the number of tonnes
+                of oil the tank can hold if the relative density of the oil is 0.9.
+
+                Solution:
+                               Tank volume = 0.7854 D2 h = 0.7854 × 22 × 4 m3 = 12.566 m3
+                              Mass of water = density of water × volume
+                                               = 1000 kg/m3 × 12.566 m3
+                                               = 12 566 kg (Ans.)
+
+                                   Mass of oil = density of oil × volume
+                                               = relative density × 1000 kg/m3 × volume
+                                               = 0.9 × 1000 kg/m3 × 12.566 m3
+                                               = 11 309.4 kg
+                                               = 11.309 tonnes (Ans.)
+
+                Example 15:
+
+                Using the data from Table 1, calculate the relative density for each of the
+                following: (a) lead, (b) aluminum, (c) silver.
+
+                Solution:
+                                                         density of substance (kg/m 3 )
+                                    Relative density =
+                                                                  1000 kg/m 3
+
+                                                         11.3 × 103 kg/m 3
+                            Relative density (lead) =
+                                                           1000 kg/m 3
+
+                                                    = 11.3 (Ans.)
+                                    Chapter 7 • Simple Machines; Pressure, Density, Flow   285
+
+
+
+                                          2.7 × 103 kg/m 3
+     Relative density (aluminum) =
+                                            1000 kg/m 3
+
+                                     = 2.7 (Ans.)
+
+                                          10.5 × 10 3 kg/m 3
+            Relative density (silver) =
+                                            1000 kg/m 3
+
+                                     = 10.5 (Ans.)
+
+Example 16:
+A solid cube has a total mass of 1650 kg. If the sides of the cube are 1.5 m long,
+what is the relative density of the cube material?
+
+Solution:
+                  Volume of cube = 1.5 × 1.5 × 1.5 m3 = 3.375 m3
+                                           mass
+               Density of material =
+                                          volume
+                                          1650 kg
+                                     =
+                                          3.375 m 3
+                                     = 488.9 kg/m3
+
+                                          density of substance (kg/m 3 )
+                   Relative density =
+                                            density of water (kg/m 3 )
+
+                                          488.9 kg/m 3
+                                     =
+                                          1000 kg/m 3
+
+                                     = 0.489 (Ans.)
+
+Example 17:
+A solid sphere sits on a table, exerting a downward force of 30 kN. If the relative
+density of the material is 11.3, what is the volume of the sphere?
+
+Solution:
+                                           30 000 N
+                   Mass of sphere =                 = 3058.1 kg
+                                          9.81 N/kg
+
+               Density of material = Relative density × density of water
+                                     = 11.3 × 1000 kg/m3
+
+                                     = 11 300 kg/m3
+286   A1 •Third Class • SI Units
+
+
+
+                                                             mass (kg)
+                                       volume (m3) =
+                                                          density (kg/m 3 )
+
+                                                           3058.1 kg
+                                                     =
+                                                         11300 kg/m 3
+
+                                                     = 0.27 m3 (Ans.)
+
+                Example 18:
+
+                A solid, 1500 kg metallic object is totally submerged in a tank of ethanol. If the
+                relative density of the object is 8.5, what mass of ethanol will it displace? For
+                ethanol, ρ = 0.79 × 103 kg/m3.
+
+                Solution:
+
+                                   Density of object = relative density x density of water
+                                                     = 8.5 × 1000 kg/m3
+                                                     = 8500 kg/m3
+
+                                                           mass
+                                   Volume of object =
+                                                          density
+
+                                                           1500 kg
+                                                     =
+                                                         8500 kg/m 3
+
+                                                     = 0.176 m3 = volume of ethanol displaced
+                                    Mass of ethanol = volume × density
+                                                     = 0.176 m3 × 0.79 × 103 kg/m3
+                                                     = 139.04 kg (Ans.)
+
+
+                Self Test Problems
+                11.     A solid sphere has a radius of 200 cm and it “weighs” 2800 N. What is
+                        the relative density of the sphere’s material?
+                                                                                   (Ans. 8.52)
+
+                12.     How many tonnes of oil, with specific gravity of 0.86, can be held in a s
+                        torage tank that is 5 m diameter and 6 m high?
+                                                                            (Ans. 101.3 tonnes)
+
+                13.     What is the density of a material if it has a relative density of 8.5 and a
+                        volume of 5 m3?
+                                                                                (Ans. 8500 kg/m3)
+                                   Chapter 7 • Simple Machines; Pressure, Density, Flow   287
+
+
+
+
+ OBJECTIVE 7
+Calculate pressures exerted by columns of fluids and convert
+between gauge pressure, absolute pressure, millimetres of mercury,
+millimetres of water.
+
+
+
+
+INTRODUCTION
+
+
+Various units of measurement are used to define pressure. The choice of units
+depends upon the system of measurement being used (that is, SI, Imperial, US
+Standard) and upon the level of pressure being measured.
+
+For pressures noticeably above atmospheric pressure, measurement is generally
+indicated by a standard pressure gauge, which provides a reading in kPa
+(kilopascals) in the SI system or psi (pounds per square inch) in the Imperial and
+US Standard systems.
+
+Very low pressures above atmospheric and/or pressures below atmospheric (that
+is, vacuum) may be indicated on a pressure gauge, but the reading is usually
+indicated as “millimetres of water” or “millimetres of mercury”, in the SI system.
+The counterparts for these in the Imperial and US Standard systems are “inches
+of water” and “inches of mercury”. For testing, or when greater accuracy is
+required, these very low pressures are determined using special measuring
+devices, including manometers and barometers.
+
+Fluid Pressure
+
+A vertical column of fluid, such as that represented in Fig. 5, exerts a downward
+force (F) at the bottom of the column. This force is distributed over the cross-
+sectional area (A) of the column, resulting in pressure. The magnitude of the
+pressure is directly related to the height (h) of the column and the density of the
+fluid.
+      288     A1 •Third Class • SI Units
+
+
+
+FIGURE 5
+Column of Fluid
+
+
+
+
+                        A formula for the pressure created at the bottom of a column of fluid can be
+                        developed, as follows:
+
+                                   Volume of the column = height × area
+                                                  V (m3) = h (m) × A (m2)
+
+                                      Mass of the column = volume of the column × density of the fluid
+                                               Mass (kg) = h (m) × A (m2) × density (kg/m3)
+
+                                                           = h A ρ (kg)
+
+                        However, the downward force exerted by any mass is equal to the mass times
+                        9.81 N/kg, which is derived from the acceleration due to gravity (that is, g = 9.81
+                        m/s2) and, therefore, can be represented by the letter, ‘g’. The force due to the
+                        column of fluid, can then be given by:
+                                               Force (N) = mass (kg) × 9.81 N/kg
+
+                                or:            Force (N) = h A ρ g (N)
+                        Remembering that the definition of pressure is force divided by area (that is,
+                        force per unit area), the pressure at the bottom of the column can now be stated
+                        in terms of the height and density:
+                                                                Force (N)
+                                            Pressure (Pa) =             2
+                                                                          where 1 Pa = 1 N/m2
+                                                                Area (m )
+
+                                                                h A ρg
+                                                           =
+                                                                  A
+                                                Pressure = h ρ g (Pa)
+                                  Chapter 7 • Simple Machines; Pressure, Density, Flow   289
+
+
+Example 19:
+What is the pressure, in kPa, exerted at the bottom of a column of liquid if the
+column is 7.5 m high and the density of the liquid is 6.3 × 103 kg/m3?
+
+Solution:
+                       Given: h = 7.5 m
+                              ρ = 6.3 × 103 kg/m3
+
+                        Pressure = h ρ g (Pa)
+
+                                  = 7.5 × 6.3 × 103 × 9.81 Pa
+                                  = 463 522 Pa
+                                  = 463.5 kPa (Ans.)
+
+Millimetres of Water
+The term ‘millimetres of water’ (abbreviated as ‘mm H2O’) derives from the
+pressure exerted by a column of water one millimetre high. If, for example, a
+pressure is stated as “5 mm H2O”, this means that the pressure is five times the
+pressure exerted by a column of water one millimetre high. It appears obvious
+that these are relatively small pressures and, since ‘mm H2O’ is a common unit
+when measuring very low pressures, it is useful to know how this unit compares
+to (or can be converted into) pascals (Pa) or kilopascals (kPa).
+
+To do this, use the equation, Pressure = h ρ g, where water is the fluid with a
+density of 1000 kg/m3, and the column height is 1 mm (that is, 0.001 m), as
+follows:
+
+                    Pressure = h ρ g (Pa)
+
+                              = 0.001 m × 1000 kg/m3 × 9.81 N/kg
+                              = 9.81 N/m2
+
+                              = 9.81 Pa
+                              = 0.00981 kPa
+
+Therefore, the following comparisons can be made:
+                     1 mm H2O = 0.00981 kPa
+
+Furthermore, if both sides of the relationship are multiplied by 1000, the
+statement can be made that a column of water 1.0 metre high will create, at its
+base, a pressure of 9.81 kPa. That is:
+
+                1 metre of water = 9.81 kPa
+290   A1 •Third Class • SI Units
+
+
+
+                Inches of Water
+                Since the measurement ‘inches of water’ may still be seen, a similar calculation to
+                the above may be applied, using Imperial units, to show the relationship between
+                inches of water and psi. Using the density of water as 62.4 lb/ft3 and g = 32
+                ft/s2, the following relationships result:
+
+                                       1 in. H2O = 0.036 psi
+                                     1 ft of water = 0.4335 psi
+                                            1 psi = 2.31 feet of water
+                For comparison, it is also useful to know that:
+                                       1 in. H2O = 0.248 kPa
+                Example 20:
+                What is the pressure, in kPa, at the back end of a boiler where the draft gauge
+                indicates a reading of 230 mm H2O?
+                Solution:
+                                      1 mm H2O = 0.00981 kPa
+
+                                   230 mm H2O = 230 × 0.00981 kPa
+                                                   = 2.256 kPa (Ans.)
+                Millimetres of Mercury
+                One ‘millimetre of mercury’ (abbreviated as ‘mm Hg’) is the pressure exerted by
+                a column of mercury one millimetre high. Mercury is often used to measure
+                pressure, in a device called a mercury manometer. In the simplest version of this
+                device, the mercury is displaced vertically and a measurement of the
+                displacement is directly related to the pressure difference across the manometer.
+
+                Because the density of mercury is much greater than water, the displacement of
+                mercury, for the same pressure, is much less. This allows mercury devices to be
+                much smaller and, therefore, more practical, than water. The reading ‘mm Hg’,
+                can be compared to (or can be converted into) Pa or kPa in similar fashion as
+                the conversion with water.
+
+                In this case, use the equation, Pressure = h ρ g, with mercury as the fluid.
+                Density of mercury is 13 600 kg/m3. For a column height of 1 mm (that is,
+                0.001 m), the equation becomes:
+
+                                   Pressure = h ρ g (Pa)
+
+                                             = 0.001 m × 13600 kg/m3 × 9.81 N/kg
+                                   Chapter 7 • Simple Machines; Pressure, Density, Flow   291
+
+
+                             = 133.41 N/m2
+
+                             = 133.41 Pa
+                             = 0.133 kPa
+
+Therefore, the following comparisons can be made:
+
+                       1 mm Hg = 0.133 kPa
+
+Inches of Mercury
+
+Where pressure is indicated as ‘inches of mercury’ (in. Hg), the following
+conversions are useful:
+                        1 in. Hg = 0.492 psi
+                         1 in. Hg = 3.393 kPa
+
+Example 21:
+
+How much will the mercury in a manometer be displaced if the pressure
+difference being measured is 100 kPa? How many mm H2O is this equivalent to?
+
+Solution:
+                       1 mm Hg = 0.133 kPa
+                                           100 kPa
+                    displacement =
+                                        0.133 kPa/mm
+
+                                   = 751.8 mm (Ans.)
+
+                      1 mm H2O = 0.00981 kPa
+                                            100 kPa
+                        mm H2O =
+                                        0.00981 kPa/mm
+                                   = 10 193.7 (Ans.)
+
+
+ABSOLUTE PRESSURE VERSUS GAUGE PRESSURE
+
+
+The pressure that is seen on a pressure gauge is called “gauge pressure”. Most
+engineering calculations, however, require the use of “absolute pressure”, so it is
+imperative to understand the difference. Fig. 6 graphically represents a
+comparison of the two pressure scales.
+     292    A1 •Third Class • SI Units
+
+
+
+FIGURE 6
+Absolute Versus
+Gauge Pressures
+
+
+
+
+                      Atmospheric Pressure
+
+                      The atmosphere above the earth has mass and, therefore, subjects the earth to a
+                      slight positive pressure, which is referred to as atmospheric pressure (or
+                      ‘ambient pressure’). This pressure varies from location to location, depending on
+                      the elevation of a location above sea level. In general, atmospheric pressure
+                      increases as elevation drops below sea level and decreases as elevation rises
+                      above sea level. It will also vary at a particular location from time to time, due to
+                      changes in atmospheric conditions, as indicated by the ‘barometric pressure’ on
+                      any given day.
+
+                      The standard for atmospheric pressure at sea level is 101.3 kPa absolute. This
+                      varies by +/- 5% (approximately) with changing elevation. In Fig.6, for ease of
+                      illustration, the local atmospheric pressure is shown as 100 kPa absolute.
+
+                      Absolute Pressure
+
+                      The absolute pressure scale (the left hand scale in Fig.6) begins from zero, which
+                      can be defined as the pressure at which a perfect vacuum exists. This is the
+                      absolute minimum pressure that can occur. On this scale, pressures below
+                      atmospheric pressure are referred to as a vacuum. As absolute pressure descends
+                      below atmospheric pressure, a partial vacuum exists until a perfect vacuum is
+                      reached at zero kPa absolute. Note that absolute pressures are always a positive
+                      value.
+                                  Chapter 7 • Simple Machines; Pressure, Density, Flow   293
+
+
+
+Gauge Pressure
+
+Pressures normally indicated on pressure gauges have, as their zero point, the
+atmospheric pressure. That is, they measure the pressure from atmospheric.
+Pressures above atmospheric are positive, while those below atmospheric are
+negative. A negative gauge pressure indicates a vacuum.
+
+The relationship between absolute pressure and gauge pressure can be stated as:
+
+         Absolute Pressure = Gauge Pressure + Atmospheric Pressure
+                       Pabs = Pgauge + Patm
+
+Example 22:
+
+Express 15.5 kPa gauge as an absolute pressure if the atmospheric pressure is
+99.5 kPa abs.
+
+Solution:
+
+                         Pabs = Pgauge + Patm
+                               = 15.5 + 99.5
+                               = 115.0 kPa abs (Ans.)
+
+Example 23:
+
+On a pressure gauge a vacuum registers as -17 kPa. If ambient pressure is 101.3
+kPa abs, what is the absolute pressure?
+
+Solution:                Pabs = Pgauge + Patm
+                               = -17 + 101.3
+                               = 84.3 kPa abs (Ans.)
+
+Example 24:
+
+What pressure will be indicated on a pressure gauge if the absolute pressure is 23
+kPa and atmospheric pressure is 99.0 kPa abs?
+
+Solution::               Pabs = Pgauge + Patm
+
+                        Pgauge = Pabs − Patm
+                               = 23 − 99.0
+
+                               = −76 kPa (Ans.)
+294   A1 •Third Class • SI Units
+
+
+
+
+                Self Test Problems
+                14.     What pressure exists at the bottom of a 1.5 metre high column of a liquid
+                        that has a relative density of 6.0?
+                                                                                (Ans. 88.29 kPa)
+
+                15.     How many millimetres of mercury (mm Hg) would be equivalent to the
+                        pressure caused by a column of oil (relative density = 0.94) that is 2.0 m
+                        high?
+                                                                                   (Ans. 1386.7)
+
+                16.     A pressure gauge at the inlet to a boiler exhaust stack indicates a pressure
+                        of 3.3 kPa. If a draft gauge, calibrated for mm H2O, is connected at the
+                        same location to verify the gauge pressure, what should the reading be?
+                                                                            (Ans. 336.4 mm H2O)
+
+                17.     If atmospheric pressure at the time of the test in question 16 is 99.8 kPa,
+                        what is the absolute pressure at the inlet to the boiler stack?
+                                                                               (Ans. 103.1 kPa abs)
+                                   Chapter 7 • Simple Machines; Pressure, Density, Flow          295
+
+
+
+
+OBJECTIVE 8
+Calculate the pressure and force exerted by a liquid at various levels
+in a tank.
+
+
+
+
+FLUID PRESSURE IN A TANK
+
+
+A tank that contains a static liquid to some depth is basically a column of that
+liquid. This column simply conforms to the shape of the tank, but acts like any
+fluid column by applying pressures and forces within the tank. The pressure at
+any depth in a tank is the pressure due to the height of liquid above that point.
+
+Fig. 7 shows a vertical tank, with two pressure gauges located at different depths,
+h1 and h2, below the surface of the liquid.
+
+                                                                                      FIGURE 7
+                                                                                      Liquid Pressures in
+                                                                                      Tank
+
+
+
+
+If the tank is open to atmosphere, so the only pressure above the liquid level is
+atmospheric, then each of the pressure gauges will register the pressure due to
+the height of liquid above the gauge. If the density of the liquid is known, then
+the pressure can be found using the equation for a column of fluid. That is:
+
+                  P (kPa) = height (m) × density (kg/m3) × 9.81 N/kg
+
+     therefore:         P1 = h1 ρ g
+
+                        P2 = h2 ρ g
+      296     A1 •Third Class • SI Units
+
+
+
+                         Example 25:
+                         A storage tank is 8 m high and 3 m diameter. It is filled to within 1.5 metres of
+                         the top, with oil that has a relative density of 0.83. What is the pressure, in kPa, at
+                         the bottom of the tank and at a fitting located halfway up the side of the tank?
+                         Solution:
+
+                                                 h1 = height of oil above bottom = 8 – 1.5 m = 6.5 m
+                                                 h2 = height of oil above fitting = 8 – 4 – 1.5 m = 2.5 m
+
+                                       Pressure at bottom = h1 ρ g (Pa)
+
+                                                              = 6.5 × 0.83 × 1000 × 9.81 Pa
+                                                              = 52 925 Pa
+                                                              = 52.93 kPa (Ans.)
+
+                                           Pressure at fitting = h2 ρ g (Pa)
+
+                                                              = 2.5 × 0.83 × 1000 × 9.81 Pa
+                                                              = 20 356 Pa
+                                                              = 20.36 kPa (Ans.)
+                         Forces on Submerged Surfaces
+                         When pressure exists inside a closed body, that pressure exists in all directions.
+                         In a tank, for example, the pressure at a certain level, due to the height of the
+                         liquid, is directed not only downwards, but to the side as well. Fig. 8 illustrates
+                         this concept.
+FIGURE 8
+Surface Pressures in a
+Tank
+                                    Chapter 7 • Simple Machines; Pressure, Density, Flow            297
+
+
+The tank in Fig. 8 is filled to a certain level with a liquid. The end view shows
+that pressure is created at different levels in the fluid, represented by P1 to P4.
+The top view shows that the full pressure is directed at all four sides of the tank.
+At any given level the pressure is equal at all four sides, which is also equal to the
+downward pressure at that level. Since downward pressure is directly related to
+the height of the liquid above a point, the sideways pressure at any level is also
+related to the height of the liquid above that level.
+
+With this concept in mind, it is now possible to calculate the force (that is, load)
+that is created on a surface due to a static (non-moving) liquid. Consider the
+end of a tank, partially filled with liquid, as shown in Fig. 9. The tank end has
+width ‘W’ and height ‘H’, and the liquid level is ‘h’.
+
+                                                                                         FIGURE 9
+                                                                                         Force on Tank End
+
+
+
+
+The force (load) on the end surface of the tank can be found as follows:
+
+         Pressure at top of liquid, PT = 0 Pa
+
+     Pressure at bottom of liquid, PB = h ρ g Pa
+                                             hρ g -0
+         Average pressure on surface =               Pa
+                                               2
+                                             hρ g
+                                         =
+                                              2
+
+            but:                Force = Pressure × Area
+
+                                             hρ g
+      therefore:     Force on surface =           × Area
+                                              2
+298   A1 •Third Class • SI Units
+
+
+
+                The area to be used is the area of the surface that is covered by the liquid. In
+                Fig.9, the area is W × h. If the tank were completely full, then the area would be
+                W × H.
+
+                Example 26:
+
+                A rectangular tank 10 m long, 6 m wide and 8 m high, contains a chemical with a
+                density of 2.4 × 103 kg/m3. If the current level in the tank is 7 m, what are the
+                loadings (forces), in kN, on the bottom, the ends, and the sides of the tank?
+
+                Solution:
+
+
+
+
+                                   Pressure at top of tank = 0 Pa
+
+                             Pressure at bottom of tank = h ρ g Pa
+                                                         = 7 × 2.4 × 103 × 9.81
+                                                         = 164 808 Pa = 164.8 kPa
+                              Force on tank bottom, F3 = pressure at bottom x area of bottom
+                                                         = 164.8 kPa × 10 m × 6 m
+                                                         = 9888 kN (Ans.)
+
+                                                             hρg-0
+                       Ave. press. on tank sides & ends =          kPa
+                                                               2
+                                                             164.8 kPa
+                                                         =             = 82.4 kPa
+                                                                 2
+                                   Load on tank ends, F1 = pressure x area
+                                                         = 82.4 kPa × 6 m × 7 m
+                                                         = 3460.8 kN (Ans.)
+                                  Chapter 7 • Simple Machines; Pressure, Density, Flow   299
+
+
+                Load on tank sides, F2 = pressure × area
+                                        = 82.4 kPa × 10 m × 7 m
+                                        = 5768 kN (Ans.)
+
+Example 27:
+
+A vertical gate in a water dam is 3.5 m wide and 4 m high. The top of the dam is
+12 m above the top of the gate? The gate is opened whenever the water level
+reaches 1 m below the top of the dam. What is the water load on the gate when
+it requires opening?
+
+Solution:
+                  Water level above top of gate = 11 m
+               Water level above bottom of gate = 11 + 4 m = 15 m
+
+                Pressure at top of gate = h ρ g Pa
+
+                                        = 11 m × 1000 kg/m3 × 9.81
+
+                                        = 107 910 Pa = 107.91 kPa
+
+            Pressure at bottom of gate = h ρ g Pa
+                                        = 15 m × 1000 kg/m3 × 9.81
+                                        = 147 150 Pa = 147.15 kPa
+                                            107.91 + 147.15 kPa
+              Average pressure on gate =
+                                                     2
+                                        = 127.53 kPa
+                        Force on gate = average pressure x area of gate
+                                        = 127.53 kPa × 3.5 m × 4 m
+                                        = 1785.4 kN (Ans.)
+300   A1 •Third Class • SI Units
+
+
+
+
+                Self Test Problems
+                18.     A pressure gauge, located 1 metre from the bottom of a tank, reads 68.0
+                        kPa when the tank is completely full. If the tank is 4 m diameter and 6 m
+                        high, what is the relative density of the liquid in the tank and what will
+                        the pressure gauge reading be when the tank is half full?
+                                                                             (Ans. 1.386; 27.2 kPa)
+
+                19.     A closed, horizontal, rectangular storage tank is 5 m long, 2 m wide, and
+                        1.5 m high. A vent pipe from the top of the tank rises through the roof
+                        of the building. The tank is full of liquid, with relative density of 1.2, plus
+                        the vent pipe has a level that is 3 m above the top of the vessel. What is
+                        the force on the ends and the sides of the vessel?
+                                                          (Ans. ends = 132.4 kN; sides = 331.1 kN)
+                                    Chapter 7 • Simple Machines; Pressure, Density, Flow   301
+
+
+
+
+ OBJECTIVE 9
+Explain flow continuity and calculate simple flows and velocities of
+liquids in a pipe.
+
+
+
+
+FLOW CONTINUITY IN A PIPELINE
+
+
+When a fluid flows through a pipe the amount of flow is usually stated in terms
+of the volume of fluid passing any given point in the pipe in one second. If the
+velocity (v) of the liquid is known at any point, along with the inside cross-
+sectional area (a) of the pipe at that point, the flow can be represented by the
+letter ‘Q’, giving the flow rate in cubic metres per second.
+
+                    Flow (Q) = Internal Cross-sectional area (a) × Velocity (v)
+
+                Q (m3/sec) = a (m2) × v (m/s)
+
+       or simply:          Q = a v m3/s
+
+Within a section of piping there may be variations in the piping structure or
+dimensions, which would tend to alter the flow characteristics through the
+section. However, within any section of pipe, provided no fluid is added to or
+removed from the pipe through branch lines, drains, etc., the flow must remain
+constant and continuous. In other words, the flow (when expressed in m3/s)
+must be the same into the pipe, out of the pipe, and at any point within the pipe.
+
+Fig. 10 shows a section of pipe in which the internal size of the pipe is reduced
+from area ‘a1’ to area ‘a2’. At point 1 in the pipe the flow is represented by ‘Q1”
+and at point 2 the flow is represented by ‘Q2’.
+      302     A1 •Third Class • SI Units
+
+
+
+FIGURE 10
+Flow Continuity in Pipe
+
+
+
+
+                          Since no fluid is added or removed between the two points, it follows that:
+                                                    Q1 = Q2
+                                 or:              a1 v1 = a2 v2
+
+                          The equation, Q = a v, is known as the Equation of Continuity. At all points in
+                          a closed pipe system the flow must be constant and, therefore, the product of
+                          area and velocity must be constant at all points. This equation allows us to
+                          calculate unknown flows, areas, diameters, or velocities within a pipeline.
+
+                          Mass Flow
+
+                          If we know the flow quantity (m3/s), and the density (kg/m3) of the liquid in a
+                          pipe, we can determine the mass flow (kg/s) within the pipe, using the
+                          relationship:
+                                                 Mass = volume × density
+                             from which:
+                                       Mass flow (kg/s) = volume flow (m3/s) × density (kg/m3)
+
+                          Note: When applying this relationship, it is important to consider the density of
+                                the fluid at the operating conditions, since density does change with
+                                pressure and temperature. In problems involving liquids, unless stated
+                                otherwise the standard density may be used.
+
+                          Example 28:
+
+                          A water pipeline with inside diameter of 35 cm delivers 4000 cubic metres per
+                          hour to a storage tank. What is the velocity of the water within the pipe?
+                                  Chapter 7 • Simple Machines; Pressure, Density, Flow   303
+
+
+Solution:
+
+                    Inside area of pipe = 0.7854 D2
+                                        = 0.7854 (0.35 m)2 = 0.0962 m2
+                              Flow, Q = 4000 m3/h
+
+                                            4000 m 3/h
+                                        =              = 1.11 m3/s
+                                             3600 s/h
+                              Flow, Q = area × velocity
+
+                                            flow (m 3/s)
+                              velocity =
+                                              area (m 2 )
+
+                                            1.11 m 3/s
+                                        =
+                                            0.0962 m 2
+                                        = 11.54 m/s (Ans.)
+
+Example 29:
+The main section of an oil pipeline is 25 cm diameter and carries 20 000 kg/min.
+A short section of the line then reduces to 22 cm diameter. What is the velocity
+in the reduced section if the relative density of the oil is 0.9? Also, show that
+a1v1 = a2v2.
+Solution:
+            Mass flow in main section = 20 000 kg/m = 333.33 kg/s
+                                            mass flow
+       therefore:     Volume flow, Q =
+                                             density
+
+                                               333.33 kg/s
+                                        =
+                                            0.9 × 1000 kg/m 3
+
+                                        = 0.37 m3/s = flow in both sections
+               In reduced section, (Q) = velocity × area
+
+                                            flow (m 3/s)
+            velocity in reduced section =
+                                              area (m 2 )
+
+                                                0.37 m 3/s
+                                        =
+                                            0.7854 × (0.22 m)2
+
+                                        = 9.73 m/s (Ans.)
+304   A1 •Third Class • SI Units
+
+
+
+                                                                    0.37 m 3/s
+                                   velocity in main section =                      = 7.54 m/s
+                                                                0.7854 × (0.25 m)2
+
+                                       a1 v1 (main section) = a2 v2 (reduced section)
+                            0.7854 × (0.25)2 × 7.54 m/s = 0.7854 × (0.22)2 × 9.73 m/s
+                                                     0.37 = 0.37 (Ans.)
+
+
+                Self Test Problems
+                20.     How many kilograms of water per minute are passing through a pipeline
+                        valve if the velocity is 11.5 m/s in the pipe, which has an I.D. of 254
+                        mm?
+                                                                                (Ans. 34 980 kg)
+                21.     An orifice in a water pipe restricts the flow diameter to 2/3 of the pipe
+                        diameter. If the flow in the pipe is 1.2 m3/s and the velocity is 2.7 m/s,
+                        what is the velocity through the orifice?
+                                                                                  (Ans. 6.13 m/s)
+                22.     Oil, with relative density = 0.85, flows through a 20 km section of
+                        pipeline in one hour. If the pipeline I.D is 300 mm, find Q and the mass
+                        flow per minute of the oil.
+                                              (Ans. Q = 0.392 m3/s; mass flow = 19 992 kg/min)
+

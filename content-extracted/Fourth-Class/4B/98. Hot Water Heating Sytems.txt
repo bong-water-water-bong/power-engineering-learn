@@ -1,0 +1,455 @@
+                                                                         4th Class • Part B1
+
+                                                         CHAPTER 98
+
+                             Hot Water Heating Systems
+
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Describe the various designs of hot water heating systems.
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe the standard piping and circulation layouts of hot water heating systems.
+
+    2. Compare the advantages and disadvantages of hot water and steam heating systems.
+
+    3. Describe various types of special hot water heating systems.
+
+
+
+
+                                                                                               517
+                                                             Unit 22 • Chapter 98 • Hot Water Heating Systems
+518
+
+
+      INTRODUCTION
+      A hot water heating system (also known as a hydronic heating system) is similar in many respects to a steam
+      heating system. It uses a boiler to transfer heat, generated from the combustion of a fuel in a furnace, to
+      the water. In the space that is heated, the same heat transfer devices such as radiators, convectors, and unit
+      heaters are used in addition to baseboard wall fin, reheat coils, and in-floor heating panels. These heating
+      units are connected by a piping system to the boiler.
+      The hot water heating system diﬀers, however, from a steam heating system in that the temperature of the
+      water in the boiler is not raised to its boiling point, thus no steam is produced. Also, the entire system –
+      boiler, piping, and heating units – is completely filled with water or a glycol/water mixture except for some
+      air space in a conventional expansion tank.
+      The water is heated in the boiler and is then circulated through the supply piping to the heating units where
+      it gives up part of its heat. The cooler water is returned to the boiler through the return piping and is heated
+      again. The hot water heating system temperature diﬀerence from the boiler outlet through the system piping
+      and back to the boiler return connection is usually 11°C (20°F).
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 22 • Chapter 98 • Hot Water Heating Systems                                                                    519
+
+
+
+  O BJECTIVE 1
+    Describe the standard piping and circulation layouts of hot water heating systems.
+
+
+
+The following types of hot water heating systems will be discussed:
+     • Gravity circulation
+     • Forced circulation
+
+GRAVITY CIRCULATION SYSTEMS
+In early hot water heating systems, many of which are still operating satisfactorily today, the circulation of
+the water was produced by gravity acting on the diﬀerence in density of the hot water in the supply main and
+the cooler water in the return main; in other words, by natural convection.
+Although the gravity hot water system had the advantages of simple operation and low maintenance, it is no
+longer installed because of the following disadvantages:
+     • Large pipe sizes are necessary in order to keep flow resistance to a minimum since flow depends only
+       upon gravity.
+     • Circulation is diﬃcult to maintain to radiators on the same level as the boiler.
+     • There is a slow response to changes in heat demand.
+     • The maximum water temperature is limited to approximately 77°C (171°F).
+
+
+FORCED CIRCULATION SYSTEMS
+The disadvantages listed for the gravity circulation system can be overcome by using a closed expansion tank
+and a pump to force the water through the system.
+With forced circulation, smaller pipes may be used and positive circulation can be established to all heating
+units. In addition, the response to changes in heating load is more rapid than with gravity systems. The use
+of a pump, however, means noisier operation, increased power costs, and increased maintenance.
+The closed expansion tank, besides allowing for expansion and contraction of the water, also provides a
+cushion of air above the water level in the tank and allows the system to operate at pressures well above
+that of the atmosphere. For domestic and commercial applications, the working pressure of most hydronic
+systems is between 85 kPa and 140 kPa (12 psi and 20 psi). The temperature of the water in the system may
+vary from 70ºC to 94ºC (158ºF to 201ºF).
+Forced circulation hot water systems are classified according to the arrangement of piping. There are two
+general types of systems: upfeed and downfeed.
+The supply main of the upfeed system is installed at a low level and feeds the various risers upward. The ris-
+ers, in turn, feed the heating units on the floors above. The return main is installed at the level of the supply
+main and receives the water returning from the heating units through the return risers.
+The downfeed system has its supply main installed overhead in the mechanical room or pipe space and
+supplies the risers which feed the heating units on the various floors – downward. The return risers usually
+feed downward to the return main installed at a low level which then returns the water to the boilers.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                              Unit 22 • Chapter 98 • Hot Water Heating Systems
+520
+
+      These systems may be further classified into the following types:
+           • Series loop system
+           • One-pipe system
+           • Two-pipe direct return system
+           • Two-pipe reverse return system
+           • Multi-zone system
+      Heating piping systems today are variations and/or combinations of the above types.
+
+      Series Loop System
+      In the series loop system, the heating units (usually of the baseboard or finned tube convector type) are
+      connected in series so the water circulates from the hot water supply main directly through all the convec-
+      tors to the return main.
+      This is the cheapest piping system possible. Its application is restricted to fairly low heating capacities since
+      the water passes through the entire loop getting progressively cooler, and the heat emission from each
+      consecutive section decreases. Where more capacity is needed, two or more loops are supplied by a trunk
+      main, as shown in Figure 1. This type of system is called a split series loop. The diagram also shows the circu-
+      lating pump (usually called the circulator) installed in the return main.
+
+      Figure 1          Split Series Loop System
+
+
+
+
+                                                (Courtesy of Dunham-Bush)
+
+      The disadvantage of a series loop system is that individual convectors cannot be shut oﬀ. However, when
+      dampers are fitted on the convector casings, room temperatures can be suﬃciently regulated.
+
+      One-Pipe System
+      No longer used, the one-pipe system, also called a “mono-flow system,” used a pump to circulate the
+      water through the boiler, through a single main, and back to the boiler again. The water supply to each
+      convector was tapped oﬀ the main and the return from each convector was connected back to the main again
+      downstream from the supply connection. Special diverter/venturi tee fittings were used to ensure adequate
+      flow through each convector. A basic diagram of this system is shown in Figure 2.
+      This diagram also shows how the closed expansion tank was connected to the system by means of an air
+      separator in the supply main near the boiler outlet. The separator is a fitting which removes any air entrained
+      in the water leaving the boiler and releases it into the expansion tank.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 22 • Chapter 98 • Hot Water Heating Systems                                                                     521
+
+
+The one-pipe system was quite simple in design. Zone temperature control was achieved by installing
+thermostatically controlled valves on individual convectors. However, it had the disadvantage that the
+water entering each following convector was somewhat cooler than the previous one. To compensate for
+this temperature drop, it was sometimes necessary to increase the size of the convectors toward the end of
+the system.
+Figure 2          One-Pipe System
+
+
+
+
+                        (Courtesy of Dunham-Bush)
+
+
+Two-Pipe Direct Return System
+This system, illustrated in Figure 3, uses two mains: a supply main and a return main. Each convector is
+directly connected to these mains, and the temperature of the water entering each convector is the same
+for them all. It is referred to as a direct return system because the return from each convector flows by the
+shortest and most direct route back to the boiler. It is best described as “the first radiator fed is the first to
+return to the boiler, or the last radiator fed is the last to return to the boiler.”
+
+Figure 3          Direct Return System
+
+
+
+
+                       (Courtesy of Dunham-Bush)
+As in the one-pipe system, a pump is used to circulate the water through the boiler and around the system,
+and the expansion tank is connected to the air separator installed in the supply main near the boiler.
+
+
+
+
+                                            Fourth Class • Part B1
+                                                             Unit 22 • Chapter 98 • Hot Water Heating Systems
+522
+
+      The direct return system is diﬃcult to balance because of the diﬀerent circuit lengths to each convector. For
+      example, the water circuit in Figure 3 from the boiler through number 1 convector and back to the boiler
+      again is much shorter than the circuits to the other convectors. Similarly, number 2 convector circuit is short-
+      er than numbers 3, 4, and 5. It is therefore necessary to size the system piping carefully in order to obtain
+      equal flow through each convector.
+      Because of the diﬃcult balancing and the requirement for balancing valves and special piping connections,
+      the direct return system is seldom used unless other factors such as the cost of installation play a more
+      important role.
+
+      Two-Pipe Reverse Return System
+      The reverse return system shown in Figure 4 uses both a supply main and a return main, as does the direct
+      return system. The diﬀerence between the two systems is that in the reverse system the return from each
+      convector takes the long way around to return to the boiler. This method has the advantage that all circuits
+      have the same length. For example, the total distance travelled by the water in flowing through number 1
+      convector and then back to the boiler is the same as the distance travelled by the water flowing through each
+      of the other convectors. This feature means that the system tends to be self-balancing, thus all connectors
+      receive the same amount of water and at the same temperature. Also, pipe sizing is not as critical as in the
+      direct return system.
+
+      Figure 4          Reverse Return System
+
+
+
+
+                                (Courtesy of Dunham-Bush)
+
+      As with other forced systems described this far, the pump is located in the return line and discharges into the
+      boiler. The expansion tank is the closed type, installed with an air separator.
+      The reverse return system is suitable for heating systems in multi-story buildings as shown in the piping
+      arrangements illustrated in Figures 5 and 6.
+      The supply main and the return main of the system in Figure 5 are located in the basement. The supply risers
+      are fed upwards by the supply main. The system in Figure 6 has an overhead supply main feeding downward
+      into the risers.
+
+
+
+
+                                                 Fourth Class • Part B1
+Unit 22 • Chapter 98 • Hot Water Heating Systems                                                                523
+
+
+Figure 5          Multi-Story Upfeed Reverse Return System
+
+
+
+
+                  (Courtesy of Dunham-Bush)
+
+Figure 6          Multi-Story Downfeed Reverse Return System
+
+
+
+
+                  (Courtesy of Dunham-Bush)
+
+In both systems, the circulating pump is located on the supply main near the boiler in order to obtain
+maximum pressure in the supply main.
+The branch circuits in both diagrams are indicated by single convectors connected between supply and re-
+turn risers. In reality, each branch circuit may contain several heating units serving a number of rooms in a
+suite or oﬃce. When a branch circuit contains only a small number of heating units, it is usually arranged as
+a series loop system. For a larger number of units, the branch circuit should be arranged as a reverse return
+system.
+
+
+
+                                          Fourth Class • Part B1
+                                                               Unit 22 • Chapter 98 • Hot Water Heating Systems
+524
+
+
+      Multi-Zone Systems
+      In many buildings, the hot water heating system is divided into several separate circuits, each supplying heat
+      to a diﬀerent section or zone of the building.
+      The flow of water through each zone is then controlled in one of the following ways:
+           • Each zone circuit is equipped with its own circulating pump; a zone thermostat controls the opera-
+             tion of the pump.
+           • A single circulator is used for the entire system, but the flow through each circuit is regulated by a
+             thermostatically controlled motorized valve.
+           • A primary pump circulates the hot water through the main headers continuously, and each zone
+              draws the water oﬀ the main when needed by means of a secondary or zone pump controlled by the
+              zone thermostat.
+      Figure 7 shows a diagram of a three-zone heating system for a three-story building, each floor having its own
+      one-pipe circuit.
+
+       Figure 7          Three-Zone, Multi-Circuit, One-Pipe System
+
+
+
+
+      The hot water supply of each circuit is controlled by a zone thermostat which starts and stops the
+      circulating pump for that particular zone. Thus, the supply to each zone is completely independent from the oth-
+      er zones. Any or all of the zones may be operating at one time. The boiler maintains the water temperature at the
+      required setting. Each circuit also contains flow control valves which close when the pump is not running,
+      preventing natural circulation which could cause overheating of that zone.
+      The advantage of such a multi-zone system is that each zone can be heated to a diﬀerent temperature
+      depending on the occupancy requirements. For instance, if the system shown in Figure 7 applies to a
+      building where the basement is used for storage, the first floor as oﬃce space, occupied only during the
+      daytime for five days a week, while the second floor contains living quarters, it should be obvious that the heating
+      requirements for each floor are quite diﬀerent.
+
+
+
+
+                                                  Fourth Class • Part B1
+Unit 22 • Chapter 98 • Hot Water Heating Systems                                                             525
+
+
+Figure 8 shows a basic diagram of a multi-zone system with primary and secondary pumping circuits indicat-
+ing the many types of secondary zones that may be used.
+Figure 8         Multi-Zone Hot Water System with Primary and Secondary Pumping Circuits
+
+
+
+
+                                  (Courtesy of Bell and Gossett)
+
+
+
+
+                                         Fourth Class • Part B1
+                                                           Unit 22 • Chapter 98 • Hot Water Heating Systems
+526
+
+
+
+       O BJECTIVE 2
+        Compare the advantages and disadvantages of hot water and steam heating systems.
+
+
+
+
+      HOT WATER HEATING COMPARED TO STEAM HEATING
+      Advantages
+        • The temperature of the supply water can be varied in relation to the changing outdoor temperature
+          much more readily than steam temperature can be varied. This allows for variations in load without
+          shutting oﬀ and opening up the supply to the radiators.
+        • A hot water boiler is smaller and more compact than a steam boiler of the same output, since no
+          boiler steam space is required. In addition, pipe sizes are generally smaller in a hot water system than
+          in a steam system, and fewer and less expensive fittings are required.
+        • The piping pitch or slope is not as critical in a forced circulation hot water system as in a steam system
+          where proper drainage of condensate is important.
+        • Maintenance costs are usually less in a hot water system, due to the fact that traps are not required
+          and also because there is less corrosion in the piping.
+
+      Disadvantages
+        • When a hot water system is used in a multi-story building and the boiler has to be located in the
+          basement, the boiler must be designed to withstand high pressure due to the high head of water in
+          the system.
+        • In a large hot water system, considerable power is required to circulate the water.
+        • There is a greater danger of damage due to freezing in a hot water system. It should contain a food
+          grade glycol/water mixture.
+        • If a leak does occur, more damage will result with a hot water system than with a steam system.
+        • Hot water heating systems must be piped in a fashion to prevent air pockets in the piping system.
+          Mains and branches are graded to system high points where air vents are located. If a pocket of air
+          grows into an air lock in a hot water heating system will block the circulation.
+
+
+
+
+                                              Fourth Class • Part B1
+Unit 22 • Chapter 98 • Hot Water Heating Systems                                                                  527
+
+
+
+  O BJECTIVE 3
+    Describe various types of special hot water heating systems.
+
+
+
+
+SPECIAL HEATING SYSTEMS
+Radiant Panel Heating
+Heating rooms by means of warmed sections of ceilings, walls, or floor panels is known as radiant panel
+heating.
+In contrast with steam and hot water heating systems which supply heat to the spaces to be warmed mainly
+by convection, the radiant panel system supplies the larger part of the heat by radiation and only a small part
+by convection.
+To warm these sections or panels, several methods can be used such as:
+     • Passage of warm air, heated by unit heaters, through hollow floor tiles or through the space above
+       hung ceilings.
+     • Electrical heating cables embedded in the panels.
+     • Piping or tubing, embedded in the panels, through which hot water is circulated.
+Since the last method is most frequently used, only this method will be discussed.
+Temperatures used in panel heating are limited in order to prevent discomfort to occupants and cracking of
+plaster in walls and ceilings. The surface temperature of ceilings should not exceed 46ºC (115ºF), walls should
+not exceed 38ºC (100ºF), and floors should be held below 30ºC (86ºF).
+The panels are usually heated by continuous serpentine coils made of plastic or thin copper tubing. In the
+past, where greater strength was required, as in concrete floor slabs, steel piping laid out in a grid pattern
+was used. Today special plastic tubing (PEX) is used in most residential, commercial, and industrial in-floor
+heating installations.
+The temperature of the water in the coils is generally lower than that used in conventional hot water heating
+systems. It should not be higher than 80ºC (176ºF) for ceilings and 60ºC (140ºF) for floors.
+A basic diagram of a two-zone panel heating system is shown in Figure 9.
+
+
+
+
+                                           Fourth Class • Part B1
+                                                              Unit 22 • Chapter 98 • Hot Water Heating Systems
+528
+
+
+      Figure 9          Two-Zone Panel Heating System
+
+
+
+
+      Note:   The supply and return piping is basically similar to that used in other hot water systems. The supply
+              and return piping of the zone containing panels 2, 3 and 4 is reverse return as is the piping of the
+              other zone containing panels 1 and 5. All panels are equipped with a balancing fitting to obtain
+              even heat distribution.
+      Although not shown in Figure 9, you should be advised that the heated water from the boiler does not go
+      directly to the panel heating supply mains. Boiler water temperature is typically above 66ºC (151ºF) which is
+      too high for the flooring material. The heating panel water is usually tempered by a mixing valve or a heat
+      exchanger.
+      The advantages of radiant panel heating over a conventional heating system are:
+           • A more even heat distribution throughout the rooms.
+           • More comfort for buildings built on concrete slabs without a crawl space or cellar when heated floor
+             panels are used.
+           • Heating elements are completely out of sight and do not interfere with decorations, furniture, etc.
+      However, there are also some disadvantages, which make the system unsuitable for use in certain types of
+      buildings. These disadvantages are:
+           • Due to their large heat storage capacity, the panels are fairly slow in heating up and cooling down.
+             This causes problems maintaining a steady room temperature when outside temperatures change
+             quickly.
+           • Any leakage in the panels is costly to repair.
+           • Changes in the heating system are diﬃcult to make.
+
+      Snow Melting Systems
+      Snow melting on driveways, sidewalks, parkade ramps, etc. is becoming more and more popular. In addition
+      to doing away with the need for snow removal, it makes for greater safety for pedestrians and vehicles.
+      When the system is in operation, a heat transfer solution is heated in a converter by either steam or hot
+      water supplied by the boiler of the building heating system, and is then pumped through the coils in the
+      sidewalk by a circulator. This solution transfers the heat to the sidewalk and melts any acumulating snow or
+      ice.
+      Other types of snow melting equipment include electric resistance heating cables buried in concrete ramps
+      or sidewalks, as well as infrared radiant lamps mounted above the ramps or sidewalks.
+      Operators should be aware that snow melting systems can use large amounts of energy, hence every eﬀort
+      should be made to ensure that such systems are only run when absolutely necessary.
+
+
+
+
+                                                Fourth Class • Part B1
+Unit 22 • Chapter 98 • Hot Water Heating Systems                                                                  529
+
+
+Figure 10 shows an example of the layout of the coils for a sidewalk snow melting system. The coils are
+embedded at least 5 cm (2 in) below the surface of the concrete. Note the balancing valves in the return
+piping of the coils.
+
+Figure 10         Sidewalk Snow Melter
+
+
+
+
+A basic piping diagram of this system with details of the heating equipment is shown in Figure 11. In the
+figure, the heater is connected to the boiler. As there is no direct water line connection in this design, snow
+melting systems are usually filled with an antifreeze solution (ethylene glycol) to prevent freezing when the
+system is not in operation while the outside temperature is below the freezing point.
+The system in Figure 11 is equipped with an open expansion tank placed above the level of the coils. How-
+ever, when the tank has to be placed below the level of the coils, a closed expansion tank must be used.
+
+Figure 11         Piping Detail for Snow Removal Panel
+
+
+
+
+                                          (Courtesy Taco Inc.)
+
+
+
+
+                                           Fourth Class • Part B1
+

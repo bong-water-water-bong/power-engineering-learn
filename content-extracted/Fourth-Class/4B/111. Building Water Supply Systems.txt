@@ -1,0 +1,631 @@
+                                                                         4th Class • Part B2
+
+                                                       C H A P T E R 111
+
+                                                          Building Water
+                                                         Supply Systems
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Explain the various water supply systems used in buildings.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+
+    1. Describe the cold water distribution system in a building.
+
+    2. Describe the hot water distribution system in a building.
+
+    3. Describe the construction and operation of building system hot water heaters,
+       including temperature regulation.
+
+    4. Explain what is meant by “backflow prevention” and describe the common
+       methods used.
+
+    5. List and describe the construction and operation of water system protective devices i
+       n buildings.
+
+
+
+
+                                                                                               107
+                                                        Unit 24 • Chapter 111 • Building Water Supply Systems
+108
+
+
+      INTRODUCTION
+      Most municipal water systems distribute water at pressures between 350 kPa and 490 kPa. In low rise build-
+      ings, this supply pressure is suﬃcient to perform all building functions adequately. Where local regulations
+      require that a higher pressure must be available for fire protection, or if the building height is too great, a
+      booster pump is needed to increase the pressure to that required.
+      Building codes generally limit the highest pressure permissible in plumbing systems to 560 kPa. It is also rec-
+      ommended that nowhere in a building plumbing system should the pressure fall below 175 kPa.
+      The maximum flow rate or exact demand load for water is impossible to determine during the building design
+      stage because the use of water in the building will be intermittent. It is very costly and ineﬃcient to design
+      a piping system that will be able to supply suﬃcient pressure at the most remote point when all fixtures are
+      using water simultaneously (which is highly improbable.) To cope with this design problem, the total number
+      of plumbing fixture units in a building must be calculated and an estimate of the maximum probable water
+      flow can be determined from an “Estimate Curve for Demand Load”.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 24 • Chapter 111 • Building Water Supply Systems                                                                109
+
+
+
+  O BJECTIVE 1
+    Describe the cold water distribution system in a building.
+
+
+
+
+COLD WATER DISTRIBUTION SYSTEMS
+Water may be distributed throughout a building by either:
+     • Upfeed systems
+     • Downfeed (gravity) systems
+
+Upfeed Systems
+Four common upfeed water systems include:
+     • Direct pressure
+     • Tankless constant pressure
+     • Constant pressure with a suction tank
+     • Constant pressure with a pneumatic tank
+Direct Pressure System
+With this method, water is obtained directly from a municipal distribution system or from a private supply, at
+approximately 350 kPa. After entering a building, it flows through a meter in the basement and then through
+a horizontal main that supplies a hot water heater and cold water risers to the upper floors. Hot water from
+the heater passes to the upper floors by separate risers. Branch lines from both risers then supply the vari-
+ous plumbing fixtures on each floor. Application of this system is limited to low rise buildings of a fairly small
+floor area.
+
+Tankless Constant Pressure System
+This system is used when the following conditions exist:
+     • Maximum building demand for water is always less than the maximum flow available from a munici-
+       pal or local distribution system
+     • Supply pressure to the building is not high enough to provide suﬃcient operating pressures on the
+         upper floors
+In this system, the city water enters the building at 525 kPa. A water meter creates a 21 kPa pressure drop,
+leaving a pressure of 504 kPa to service the lower 9 floors (including the basement) directly, so a minimum
+of 175 kPa is available on the eighth floor.
+The building water supply also passes directly to the suction of each booster pump whose discharge is
+connected to the building supply main. This design reduces energy consumption because less work is needed
+to maintain the required pressure. A pressure reducing valve (PRV) maintains a constant pressure of 1386
+kPa at the bottom of the vertical building water main. Using a 25-floor building as an example, additional
+pressure reducing valves are installed at the 9th, 17th and 25th floors, with each valve supplying cold water
+to eight floors. A pressure reducing valve supplies suﬃcient water pressure to each section of the building,
+so that an operating pressure of 175 kPa is available at the 16th, 24th and penthouse floors.
+Water for the building fire system, which includes a fire pump, is taken directly from the city water supply
+before it reaches the water meter.
+Since the inlet pressure from the public water main varies, the pumps must be designed to maintain the
+maximum required flow when the suction pressure drops to the lowest anticipated value. When two pumps
+are used, each pump must be capable of supplying 70% of the maximum flow demand. With a three pump
+system, two pumps must each have suﬃcient capacity to supply 55% of the maximum demand, and the third
+25%.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                        Unit 24 • Chapter 111 • Building Water Supply Systems
+110
+
+      In a two pump system, one pump is usually in continuous service while the second is on standby. If the suc-
+      tion pressure drops and the demand for water increases, a pressure switch will energize the second pump
+      when the pump discharge pressure drops below a preset value.
+      In a three pump system, one 55% pump will be in continuous service. When the discharge pressure drops to
+      a preset value, the 25% pump will be activated. Under still further demand for water, the third pump will be
+      placed into service. When the demand for water decreases and the discharge pressure increases, the pres-
+      sure switches stop the two standby pumps in the reverse order of that in which they were started.
+
+      Constant Pressure System with Suction Tank
+      If the water flow from the supply source is not adequate to meet the maximum demand for cold water in a
+      building, or if the maximum building demand could cause the water pressure in the supply source to drop
+      too low, a surge or suction tank should be used.
+      Water from the supply source flows by gravity into the supply tank, to which the suction of each pump is con-
+      nected. In this system, the tank will fill during periods of low demand and still maintain a suﬃcient supply for
+      the pumps during periods of high water demand. The level in the supply tank may be maintained by a level
+      controller; possibly a simple float.
+      The pump capacities are similar to those in the system explained previously with one pump operating con-
+      tinuously. During periods of extremely low flow, a temperature relief device is provided to bypass the flow
+      back into the tank, and prevent the pump becoming overheated. Since there is a very low positive pressure at
+      the pump suction, the pumps in the system must be capable of providing a greater discharge head, resulting
+      in higher electric power consumption.
+      The pump suction should always be above the bottom of the tank to prevent sediment from being discharged
+      into the system. Sediment accumulations in the tank should be removed during periods of low building de-
+      mand. Quite often, the supply tank has a partition that allows one part of the tank to be cleaned while the
+      other section is in service.
+
+      Constant Pressure System with Pneumatic Tank
+      The constant pressure system with a pneumatic tank, shown in Figure 1, is also used when the building water
+      demand exceeds the supply from a municipal system and when the source pressure is insuﬃcient to supply
+      the required pressure at the most remote point of water demand.
+
+      Figure 1          Hydropneumatic Storage Tank and Intermittent Pump
+
+
+
+
+      Water entering directly into the pump suction is pumped into a pressurized tank from where it flows into
+      the building cold water system. A level controller operates the service pump, on an intermittent basis, to
+      maintain the water level in the tank within preset minimum and maximum limits by measuring the diﬀeren-
+      tial pressure between the air space and point of minimum water level. The electrical output of the control-
+      ler operates the pump switching device to start and stop the pump. If the pump in service should fail, the
+      controller will automatically start a standby pump. A pressure regulator maintains a constant air pressure
+      above the surface of the water. Air must be continuously introduced into the tank because some air will be
+      absorbed by the water.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 24 • Chapter 111 • Building Water Supply Systems                                                               111
+
+
+Use of this system is limited to smaller buildings because it becomes quite expensive when higher pressures
+and larger storage volumes are required in buildings of greater height and larger floor area. Since the water
+storage tank is a pressurized vessel, it is subject to construction and inspection regulations of the ASME
+Code.
+The discharge pressure will vary slightly as the water level changes in the tank.
+
+Downfeed or Gravity Systems
+These systems have a storage or “house” tank above the highest fixture in the building to provide storage
+capacity for the cold water system in situations where the supply flow may not be adequate. The building
+storage tank supplies a constant pressure to each floor through a downfeed line. Pressure reducing valves are
+placed on each lower floor where the pressure exceeds 560 kPa. Domestic water is drawn oﬀ at the middle of
+the tank so that a reserve of water is always available for fire protection. Water supply to the heaters is drawn
+oﬀ near the top of the vertical supply line, maintaining a constant pressure at the heater.
+Multiple gravity feed tanks located at diﬀerent intermediate levels are used on high buildings.
+A multiple pump system, connected directly to the municipal supply, is used to maintain the proper level of
+water in the house tank. Suction tanks may also be used. The levels in the suction and house tanks are usu-
+ally controlled by a float control system, but other control systems may also be used. Float switches are often
+used to start and stop pumps, as described previously.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                       Unit 24 • Chapter 111 • Building Water Supply Systems
+112
+
+
+
+        O BJECTIVE 2
+          Describe the hot water distribution system in a building.
+
+
+
+
+      HOT WATER SUPPLY SYSTEMS
+      Hot water supply systems for buildings may be the non-circulating or the circulating type.
+
+      Non-Circulating Hot Water System
+      This system is normally used in small residential buildings where only short runs of piping are required. It
+      consists of a single pipe system in which the heated water passes from a water heater to each fixture in the
+      building. Since the hot water is dead ended at each fixture, it drops in temperature when the fixtures are
+      not used for long periods of time. Thus, a large amount of water must be wasted before hot water becomes
+      available at each fixture. Most building regulations prohibit single pipe systems over 15.2 metres in length
+      from a water heater or a hot water recirculating line.
+
+      Circulating Hot Water System
+      Circulating hot water systems have a return line connected near the end of each hot water main leading back
+      to the water heater. This design eliminates hot water stagnation and allows hot water to be available at the
+      fixture sooner and with much less waste than is the case in a non-recirculating system.
+      This system can be applied to all types of buildings where the fixtures are a long distance from the central
+      heating source. Circulation of hot water may be induced either by gravity or by the use of pumps. Many large,
+      new buildings may have individual water heaters for every two to four floors to conserve energy by reducing
+      heat losses in piping and energy consumption by large circulating pumps.
+
+      Principle of Operation of a Hot Water Recirculating System
+      Water expands and becomes less dense when heated. This induces natural circulation (also known as
+      convection) as shown in Figure 2.
+
+      Figure 2          Water Circulation
+
+
+
+
+                                                Fourth Class • Part B2
+Unit 24 • Chapter 111 • Building Water Supply Systems                                                                 113
+
+
+In Figure 2, a glass tube is connected to a container and heat is applied to the lower portion of the loop
+between the points 1 and 2, causing the heated water between these points to become less dense. The
+column of cold water between points 4 and 1 is heavier and denser than the lighter, hot water between points
+1 and 3. The lighter hot water between points 1 and 3 rises and is displaced by the heavier cold water between
+points 4 and 1. Thus, a natural circulation from 1 to 2 to 3 to the container to 4 to 1 is set up. If the height of
+cold water between points 4 and 1 becomes greater, water circulation in the glass tube will increase. Like-
+wise, circulation of the water is increased if its temperature between points 1 and 2 is raised. This principle of
+natural hot water circulation by means of gravity can be applied to building systems.
+Any hot water system consists of a heater, with or without a storage tank, supply piping to carry the hot wa-
+ter to the fixtures and return piping to return the unused water back to the heater. A simple system with a
+storage tank is illustrated in Figure 3. Circulation is maintained because the water in the return main is cooler
+and denser, therefore exerting a greater pressure than the same height of water in the hotter supply main. A
+check or backflow valve must be installed in the return line, so that no colder water can enter the hot water
+lines when there is maximum flow from the fixtures at the end of the hot water supply. Cold water from a
+municipal distribution system or a domestic storage tank is used to supply the water heater.
+
+ Figure 3          Simple Hot Water System
+
+
+
+
+In many large hot water systems, it is impossible to develop adequate circulation by means of gravity. Thus,
+pumps are used to improve circulation in both high and low buildings. A pump keeps the hot water circulat-
+ing through the system and back to the heater. Automatic air vents are usually located at the top of hot water
+risers to remove air released when water is heated. If the hot water riser ends below the top floor fixtures,
+the latter may be used to vent air from the system.
+
+
+
+
+                                            Fourth Class • Part B2
+                                                        Unit 24 • Chapter 111 • Building Water Supply Systems
+114
+
+      Figure 4 illustrates an upfeed cold water distribution system with a multiple heater hot water system in which
+      each heater supplies ten floors. This system, used in large, multi-storey buildings, limits the maximum pres-
+      sure in the hot water system and reduces maintenance costs.
+
+      Figure 4          Hot and Cold Water Distribution
+
+
+
+
+                                                                                                                  In
+
+
+
+
+      Figure 4, booster pumps supply the total water (cold and hot) requirements. A pressure reducing valve (PRV)
+      reduces the water pressure from 539 kPa (77 psi) to 175 kPa (25 psi) on the tenth floor. Since the supply pres-
+      sure for both hot and cold water increases again (due to head pressure) to 539 kPa as the water moves from
+      the tenth floor down to the first floor, pressure reducing valves may also be used on lower floors where the
+      pressure is excessive. A hot water circulating pump is used at each heater to maintain a constant hot water
+      temperature at each floor. An electrical water heater with a hot water storage tank is used in this design, but
+      in other buildings the water may be heated by steam coils submerged in the hot water storage tank. The wa-
+      ter temperature is controlled by a thermostat that operates electrical relays or a thermostatically controlled
+      steam valve.
+      The hot and cold water supply is taken directly oﬀ the booster pump every ten stories of the building. If the
+      building exceeds twenty stories, the discharge pressure from the booster pumps must be increased to supply
+      a pressure of 175 kPa at the top floor. Higher building also have additional water heaters installed with each
+      heater having a separate hot water return and a circulating pump
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 24 • Chapter 111 • Building Water Supply Systems                                                             115
+
+
+
+  O BJECTIVE 3
+    Describe the construction and operation of building system hot water heaters, including
+    temperature regulation.
+
+
+
+HOT WATER HEATERS
+Hot water heaters in commercial buildings may be classified as either direct or indirect. In the former, the
+water is heated by a burning fuel or an electric element. In the latter, the water is heated by a tube arrange-
+ment utilizing the heat energy in steam or high temperature water.
+
+Direct Hot Water Heaters
+A common type of direct water heater is an automatic gas-fired storage heater, which features a single tank
+used for both heating and storing the water. Figure 5 shows a single flue design suitable for small buildings.
+In this heater, the gas burner is located beneath a centrally located flue. The hot products of combustion
+pass through the flue to heat the surrounding water. A spiral baﬄe in the flue increases the heat transfer ef-
+ficiency. A multiple flue, multiple burner heater is used for larger buildings.
+
+Figure 5          Single Flue Heater
+
+
+
+
+                                           Fourth Class • Part B2
+                                                        Unit 24 • Chapter 111 • Building Water Supply Systems
+116
+
+      Figure 6 shows a direct fired heater not requiring a storage tank. This type is known as an instantaneous wa-
+      ter heater because the water is heated instantaneously as it flows through the tubes. In some applications,
+      the water tubes may be located directly in a boiler to conserve energy.
+
+      Figure 6          Instantaneous Water Heater
+
+
+
+
+      Since instantaneous water heaters are used wherever there is a continuous demand for hot water, a circulat-
+      ing pump should be installed at the heater inlet. A thermostatically controlled mixing valve should also be
+      used on the hot water outlet to maintain a safe temperature at the water fixtures to prevent scalding of hot
+      water users. This mixing valve reduces the outlet water temperature by mixing recirculating or cold water
+      with the hot water from the heater.
+      A thermostat is used to control the burner output as water flow increases.
+      Figure 7 shows a similar hot water heater connected by piping to a hot water storage tank. This water heating
+      system is adaptable to buildings requiring hot water at two diﬀerent temperatures. Water at approximately
+      80°C flows from the storage tank directly to a kitchen and laundry where hot water is required at the higher
+      temperature for sterilization. A three-way mixing valve blends the hot water at 80°C with cooler water from
+      the return and cold water to create supply water between 50°C and 60°C to other fixtures in the building.
+      A thermostatic controlling device, commonly called an “aquastat”, regulates the ratio of the two flows at
+      the mixing valve so that the proper hot water temperature is maintained. Another temperature controller
+      regulates the fuel and air supply to the heater in order to maintain the hot water from the heater at approxi-
+      mately 80°C.
+      A circulation pump is located at the heater inlet in order to maintain positive water circulation.
+
+      Figure 7          Hot Water System With Mixing Valve
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 24 • Chapter 111 • Building Water Supply Systems                                                               117
+
+
+Indirect Hot Water Heaters
+Indirect hot water heaters, of the storage or instantaneous type, are those heated by steam or high tempera-
+ture water from a heating system.
+Figure 8 shows an indirect heater with a storage tank around the heating coils. Water is heated by means of
+steam flowing through the tubes. The flow of steam is regulated by a thermostatically controlled valve which
+increases the steam flow when the water temperature drops below the desired value. As the steam leaves
+the tubes, its heat is transferred to the water and the steam condenses. A steam trap removes the conden-
+sate from the heater.
+
+Figure 8          Indirect Heater with Storage Tank
+
+
+
+
+Figure 9 illustrates the general layout of a system using an indirect heater. This system could be applied in the
+building system shown in Figure 4.
+
+Figure 9          Indirectly Heated Hot Water System
+
+
+
+
+Safety or relief valves are installed on the uppermost part of heaters to release the water pressure if the
+temperature of the water becomes too high due to a malfunction of the control system.
+An instantaneous indirect heater, which uses steam to heat the water, is shown in Figure 10. This type has
+water flowing through tubes surrounded by steam in the tank. The steam flow to the heater is controlled by
+a thermostatically controlled regulating valve.
+
+
+
+
+                                           Fourth Class • Part B2
+                                                         Unit 24 • Chapter 111 • Building Water Supply Systems
+118
+
+
+      Figure 10         Instantaneous Indirect Heater
+
+
+
+
+      Some instantaneous indirect heaters in larger buildings may be connected to a storage tank as shown in
+      Figure 11. A circulation pump is installed between the heater and the storage tank to maintain a positive flow
+      in the proper direction. The flow of steam or hot water to the heat exchanger is controlled by a thermostat
+      and control valve.
+
+      Figure 11         Indirect Instantaneous Heater with Storage Tank
+
+
+
+
+      TEMPERATURE REGULATION
+      A typical self-operating temperature regulator is illustrated in Figure 12. It consists of a bulb, capillary and a
+      valve actuating bellows that are filled with a volatile fluid (a fluid that readily expands on the application of
+      heat). The bulb can be immersed directly into the hot water tank or into a thermowell screwed into a heater.
+      Use of a thermowell permits removal of the bulb without draining the heater.
+      When the bulb senses changes in hot water temperature, the volatile fluid will either expand or contract,
+      causing an increase or decrease in pressure in the control system. This causes the bellows to expand or con-
+      tract to reposition the valve plug and change the heat input to the heater. With the valve plug in the position
+      shown in Figure 12, the valve is closed; no steam flows in the heating coil. This condition would occur only
+      when there is no demand for hot water and the water temperature is at the desired maximum. When the
+      bulb senses a decrease in hot water temperature, the pressure of the volatile fluid in the control system de-
+      creases, causing the upward force of the valve spring to compress the bellows, and pulling the valve plug oﬀ
+      the seat to allow more steam or hot water to flow into the heater.
+
+
+
+
+                                                  Fourth Class • Part B2
+Unit 24 • Chapter 111 • Building Water Supply Systems                                                          119
+
+
+Figure 12        Self-Regulation Valve
+
+
+
+
+During normal operation, the valve will always be partially open to maintain suﬃcient steam flow to heat the
+water. At peak demand for hot water, the valve will be nearly fully open. Increasing the compression of the
+spring will increase the regulated temperature.
+Another common installation is shown in Figure 13. This regulator will keep the hot water at an almost
+constant temperature. Note that the steam line contains a strainer and the condensate line has a trap. Both
+must be maintained in good working order for eﬃcient operation of the heater.
+
+Figure 13        Heater Temperature Control System
+
+
+
+
+                                         Fourth Class • Part B2
+                                                         Unit 24 • Chapter 111 • Building Water Supply Systems
+120
+
+
+
+        O BJECTIVE 4
+          Explain what is meant by “backflow prevention” and describe the common
+          methods used.
+
+
+
+      BACKFLOW PREVENTION
+      Backflow can be defined as a backwards flow of water or other liquid, gas, mixture or other substance into
+      the distributing pipes of a potable water supply from any source. Backflow is caused by back syphonage
+      caused by a negative or sub-atmospheric pressure in the line, and back pressure resulting from a down-
+      stream pressure in the piping system that is higher than the upstream or supply pressure.
+      Cross connection is any actual or potential connection between the potable water supply and any other
+      source or system through which it is possible to introduce into the potable water system any used water, in-
+      dustrial fluid, gas or other substance other than potable water. Any temporary or permanent device through
+      which a backflow can or may occur is considered to be a cross connection.
+      There are five diﬀerent methods employed to prevent backflow. The type used is determined by whether
+      there is back pressure or back syphonage and by the degree of hazard presented.
+
+      Air Gap Backflow Prevention
+      An air gap is a physical separation between the free flowing discharge end of a potable water pipe and an
+      open or non-pressure receiving vessel.
+      Every plumbing fixture in a building receives pure water and usually discharges it at some lower point. These
+      two points are often close to each other, thus it is possible for sewage water intended for the drain to be
+      syphoned accidentally into a pipe carrying pure water.
+      Figure 14 (a) and 14 (b) show an air gap between supply and drain, which prevents unsanitary, germ laden
+      water from being syphoned back into any pipe when the system is shut down and opened for repairs.
+      In the flushometer of Figure 14 (c), fresh water enters the bowl below the rim, which is an unsanitary area. To
+      prevent even a small amount of waste flowing back, a vacuum breaker is placed immediately below the flush
+      valve. This device is a type of valve which closes to water pressure, but opens to allow entry of air if there is
+      a partial vacuum in the water pipe. This process eliminates syphoning in a similar way that a vent prevents
+      syphoning in a trap.
+
+      Figure 14         Air Gap Backflow Prevention
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 24 • Chapter 111 • Building Water Supply Systems                                                          121
+
+
+Reduced Pressure Principal Device
+This device, also known as an RP or RPP, consists of two independently acting check valves with an automat-
+ic operating pressure diﬀerential relief valve located between them. The pressure between the two check
+valves is kept lower than the supply pressure by the first check valve. If for any reason either check valve
+leaks, the relief valve will discharge to atmosphere, maintaining the pressure in the area between the two
+check valves at lower than the supply pressure.
+
+Double Check Valve
+Double check valves are simply two independently acting check valves that will close in a pressure diﬀeren-
+tial if the supply pressure is lower than the downstream pressure.
+
+Pressure Vacuum Breaker (PVB)
+Pressure vacuum breakers consist of a single body containing a spring loaded check valve that opens to admit
+air whenever the pressure within the body approaches atmospheric pressure.
+
+Atmospheric Vacuum Breaker (AVB)
+Atmospheric vacuum breakers have a moving element inside that prevents water from spilling from the
+device during flow. If the flow should stop, the device drops down to provide a vent opening.
+
+
+
+
+                                         Fourth Class • Part B2
+                                                         Unit 24 • Chapter 111 • Building Water Supply Systems
+122
+
+
+
+        O BJECTIVE 5
+          List and describe the construction and operation of water system protective devices
+          in buildings.
+
+
+
+      PROTECTION DEVICES
+      Hot water systems must be provided with safety devices to prevent dangerously high pressures and tempera-
+      tures from developing in the system.
+
+      Pressure Relief Valve
+      When the water is heated, it expands and causes an increase in pressure in the system. If the hot water is
+      able to expand back into the cold water supply pipe, the pressure increase will be relieved. However, if a
+      check valve or a pressure reducing valve is installed in the cold water supply line, the hot water will not be
+      able to expand and dangerously high pressures could occur, resulting in the bursting of pipes, storage tanks
+      or other system components. This hazardous condition can be prevented by the installation of a pressure
+      relief valve.
+      A pressure relief valve (Figure 15), suitable for installation in a hot water system, consists of a poppet valve
+      held down upon its seat by a spring preset to give the required opening pressure (usually about 175 kPa (25
+      psi) above normal line pressure). If the hot water pressure builds up to the preset pressure, the valve opens,
+      allowing water to escape to relieve the pressure build-up. When the pressure drops below the preset pres-
+      sure, the valve closes again.
+
+      Figure 15         Pressure Relief Valve
+
+
+
+
+      The pressure relief valve may be installed anywhere in the hot water system reasonably close to the heater
+      or tank. Frequently, the relief valve is installed in the hot water discharge line. There must not be any valve
+      (shut-oﬀ, check or any other type) installed between the relief valve and the heater or tank.
+      The drain or drip line from the relief valve should be piped to some point over a fixture or floor drain and kept
+      above the top rim of such a fixture. It must never be connected directly to any drain or vent pipe.
+
+
+
+
+                                                 Fourth Class • Part B2
+Unit 24 • Chapter 111 • Building Water Supply Systems                                                                123
+
+
+Frequent opening or spilling of the relief valve may be due to the following causes:
+     • Scale has accumulated on the valve seat and the valve cannot close tightly. If the water is hard, then
+       scale will form if the temperature of the heater is carried above 65°C (150°F).
+     • Pressure in the supply line varies and at times exceeds the setting of the valve.
+      • The relief valve is defective or designed for the wrong pressure range.
+If the relief valve does open frequently, then the cause must be found and remedied.
+Note:   Never, under any condition, attempt to plug the outlet of the relief valve.
+
+Temperature Relief Device
+Another dangerous condition could occur if the water is heated to an excessively high temperature. Water
+boils at 100°C at atmospheric pressure. When heated to higher temperatures in a closed pressurized system,
+the water becomes superheated and will suddenly expand or flash into steam upon being discharged from
+faucets or other openings. This may result in people being scalded when they use the faucets. Furthermore, a
+small leak in a storage tank or other component containing water above 100°C will result in the leakage flash-
+ing into a jet of steam. If the tank is in a weakened condition, it may tear open or rupture in an explosion.
+The formation of high temperatures in the system can be prevented by automatic control of the heat source.
+However, there is always the possibility of the control apparatus failing to function properly. Therefore, all
+hot water systems should be equipped with a suitable temperature relief device.
+The temperature relief device protects the system from dangerously high water temperatures. By opening
+when the water temperature rises to about 99°C , allowing hot water to escape from the system and cold
+water from the supply to enter and reduce the temperature.
+Various types of temperature relief devices are used. Sometimes a fusible plug, made of material such as
+lead, tin or bismuth, which melts at 99°C, is used to allow the hot water to escape when the maximum safe
+temperature is reached. This method is often unsatisfactory because the water continues to flow until a new
+plug is installed.
+Figure 16 illustrates a combination pressure and temperature relief valve which will open when either the
+maximum pressure or temperature is reached. Should the pressure in the system reach the maximum safe
+level, the valve plug will be forced oﬀ its seat. If the pressure should remain normal, but the water tempera-
+ture rises to 99°C, the wax filled sensor probe will expand and open the valve by means of the piston. When
+the pressure and/or temperature decreases, this valve will close and normal operation will continue.
+If the water in the system is quite hard, scale deposits will form; these may either cause the valve to leak or to
+be stuck in the closed position. To avoid these conditions, the manual relief lever should be used to periodi-
+cally open the valve to break loose any scale deposits before they build up.
+While pressure relief valves may be located anywhere in the system, the temperature relief device and the
+combination pressure-temperature relief device must be located at the point of maximum water tempera-
+ture, usually at the top of the storage tank or in the hot water outlet from the tank.
+
+Figure 16         Combination Pressure-Temperature Relief Valve
+
+
+
+
+                                            Fourth Class • Part B2
+                                                       Unit 24 • Chapter 111 • Building Water Supply Systems
+124
+
+
+      Storage Tank Drain
+      If the hot water system includes a hot water storage tank, it will be equipped with a drain valve at the bot-
+      tom. In order to remove excess scale deposits from the tank, two or three pails of water should be drained
+      out through the drain valve every two or three months.
+
+      High Limit Energy Cut-Off
+      This cut-oﬀ is simply a thermostat that will cut oﬀ the heating medium to the water heater when the maxi-
+      mum temperature has been reached.
+
+
+
+
+                                                Fourth Class • Part B2
+

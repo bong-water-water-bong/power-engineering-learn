@@ -1,0 +1,1894 @@
+Part A1                              CHAPTER 3
+
+                                        Mensuration
+
+
+    Here is what you will be able to do when you complete each objective:
+       1. Convert between Imperial and SI units of measure; convert unit magnitudes
+          for area and volume within the SI system.
+
+       2. Calculate the areas of triangles given altitude and height, or the lengths of the
+          sides.
+
+       3. Define the following quadrilaterals and calculate their areas: rectangle,
+          square, rhomboid, rhombus, trapezoid, and trapezium.
+
+       4. Define the following polygons and calculate their areas: hexagon, octagon.
+
+       5. Define and calculate areas of: a circle, a segment of a circle, a sector of a
+          circle, and an ellipse.
+
+       6. Solve problems involving the surface areas and volumes of cylinders and
+          spheres.
+
+       7. Define terms and solve problems involving the surface areas and volumes of
+          pyramids, cones, and frustums.
+
+
+
+
+                                                                            79
+                                                                Chapter 3 • Mensuration   81
+
+
+
+ OBJECTIVE 1
+Convert between Imperial and SI units of measure; convert unit
+magnitudes for area and volume within the SI system.
+
+
+
+
+STANDARD UNITS OF MEASUREMENT IN MENSURATION
+
+
+“Mensuration”, the title of this module, is a term that generally applies to the
+measurement and determination of lengths (or distances), areas and volumes.
+
+There are three common systems of units, which may be encountered on a daily
+basis and when faced with problem solving. These are the SI System, the
+Imperial System, and the U.S. Standard System.
+
+       •   The SI System is the primary and standardized system in Canada and
+           much of the world, the “SI” standing for “Systeme Internationale”.
+           Distance measurement in this system is based on the metre. Mass,
+           weight and force measurements are based on the kilogram and the
+           tonne, and liquid volume measurement is based on the litre.
+
+The SI System simplifies measurements to some degree by providing a simple
+relationship between similar units, such as mensuration units. All units are based
+on multiplying the basic unit, the metre, by a factor of ten. The resulting unit is
+given a name that represents that factor of ten. In particular, the most common
+mensuration units can be defined as follows:
+
+        1 millimetre (mm) = 1/1000 of a metre = 0.001 m = 10-3 m
+         1 centimetre (cm) = 1/100 of a metre = 0.01 m = 10-2 m
+          1 decimetre (dm) = 1/10 of a metre = 0.1 m=10-1 m
+        1 decametre (dam) = 10 metres
+        1 hectometre (hm) = 100 metres = 102 m
+          1 kilometre (km) = 1000 metres = 103 m
+
+       •   The Imperial System was replaced in Canada many years ago as the
+           standard of measurement. However, many situations still arise where
+           measurements are indicated in Imperial units. Distance measurement
+           in this system is based on the foot; weight and force measurements
+           are based on the pound (lb) and the ton; and liquid measurements are
+           based on the imperial gallon.
+82   A1 •Third Class • SI Units
+
+
+
+               The most common mensuration units in the Imperial System are related as
+               follows:
+
+                                   1 foot (ft) = 12 inches (in.)
+                                  1 yard (yd) = 3 feet (ft)
+                                  1 mile (mi) = 5280 feet (ft)
+                                  1 mile (mi) = 1760 yards (yd)
+
+                       •   The U.S. Standard System is very similar to the Imperial System in
+                           that measurement units are the same in most cases. Linear
+                           measurements are identical and are also based on the foot. Weight
+                           and force measurements are based on the same pound and ton.
+                           HOWEVER, in liquid volume measurement, while the “gallon” is
+                           the unit of measure it is a smaller gallon than the Imperial gallon. 1
+                           U.S gallon = 4/5 of an Imperial gallon.
+
+               Converting Units Between Systems
+
+               The differences in measurement units between the systems often require that
+               conversions be made from one unit to another. In order to perform accurate and
+               meaningful calculations, all units of measurement in a particular problem must be
+               in the same unit system. Some basic conversion factors between units are as
+               follows:
+
+                                      1 inch = 2.54 centimetres
+                                      1 inch = 25.4 millimetres
+                                     1 metre = 39.37 inches
+                                     1 metre = 3.28 feet
+                                      1 mile = 1.61 kilometres
+
+               Note: It is not necessary to remember ALL of these conversion factors. The
+                     most important one to remember is “1 inch = 2.54 centimetres”. If this
+                     is known, plus the relationships between the units within each individual
+                     system, then all other conversions can be made.
+
+               Example 1:
+
+               Which is the longer distance: 5 yards, 2 feet, and 7 inches, or 5.42 metres?
+
+               Solution:
+
+               Convert the Imperial units into SI units, then compare with the 5.42 metres.
+
+                                        5 yd = 5 yd × 3 ft/yd × 12 in./ft = 180 in.
+                                         2 ft = 2 ft × 12 in./ft = 24 in.
+                                        7 in. = 7 in.
+                                                                Chapter 3 • Mensuration   83
+
+
+
+therefore:   5 yd, 2 ft, 7 in. = (180 + 24 + 7) in. = 211 in.
+
+and:                  211 in. = 211 in. × 2.54 cm/in. = 535.9 cm
+
+but:               535.9 cm = 535.9 cm × 0.01 m/cm = 5.359 m
+
+Therefore, by comparison, the 5.42 metres is longer. (Ans.)
+
+Example 2:
+
+Convert 4 miles, 340 yards into kilometres.
+
+Solution:
+
+                     4 miles = 4 mi × 5280 ft/mi × 12 in./ft = 253,440 in.
+                      340 yd = 340 yd × 3 ft/yd × 12 in./ft = 12,240 in.
+
+therefore:       5mi, 340 yd = (253,440 + 12,240) in. = 265,680 in.
+
+and               265,680 in. = 265,680 in. × 2.54 cm/in. = 674 827 cm
+
+but:             674 827 cm = 674 827 cm × 0.01 m/cm × 0.001 km/m
+
+                             = 6.75 km (Ans.)
+
+Alternatively:
+
+                      340 yd = 340 yd/1760 yd/mi = 0.193 mi
+
+so:              4 mi, 340 yd = 4.193 mi
+
+and:                4.193 mi = 4.193 mi × 1.61 km/mi
+
+                             = 6.75 km (Ans.)
+
+Note: This example shows that there are acceptable and accurate alternate
+      methods of conversion. The method chosen simply depends on the
+      conversion factors that are available, either by memory or from available
+      documents (such as the “Handbook of Formulae” provided with the
+      course).
+
+Important Note: The above discussion is intended only to provide a
+                comparison of units between systems, plus a method of
+                making conversions. All subsequent calculations in this
+                course will be done (and must be done) in SI Units, unless
+                specifically indicated otherwise for a particular purpose.
+       84     A1 •Third Class • SI Units
+
+
+
+                         Areas and Volumes
+
+                         Fig.1 illustrates the concept of area. Each of the three figures, a square, a circle,
+                         and a triangle, is classed as a plane figure, which is a figure that exists in two
+                         dimensions only. Each figure can be divided into many small, identical, square
+                         sections. Each of these squares has measurements of 1 unit by 1 unit and the
+                         total number of these squares determines the total area of the figure.
+
+                         For example, Fig. 1(a), which happens to be a square, is divided into 10 units
+                         wide and 10 units long. The total number of small squares is 10 x 10 = 100. The
+                         large square, therefore, has an area of 10 squared units. If the length of 1 unit is 1
+                         mm, 1 cm, or 1 m, then the total area of the large square would be stated,
+                         respectively as:
+
+                         Area = 10 mm × 10mm = 100 mm2 (100 square millimetres)
+
+                         Area = 10 cm × 10 cm = 100 cm2 (100 square centimetres)
+
+                         Area = 10 m × 10 m = 100 m2 (100 square metres)
+
+FIGURE 1
+Areas of Plane Figures
+
+
+
+
+                         From the above discussion, we can state the formula for the area of any square
+                         or rectangle as:
+
+                                                Area = Length × Width
+
+                                       or:         A = L×W
+
+                         For a square, since L = W, this formula can be simplified. If the length of the
+                         side is denoted by “S”, then the area of the square can be stated as:
+
+                                                   A = S×S
+
+                                       or:         A = S2
+                                                                  Chapter 3 • Mensuration           85
+
+
+The concept of area can be applied to ANY plane figure, such as the circle and
+triangle shown in Fig. 1(b) and (c). The formulae for calculating the areas of
+these and other plane figures are given later in this module.
+
+Fig. 2 illustrates the concept of volume. Here a third dimension is added
+creating an object that has length, width and height. It is now referred to as a
+solid figure. If the third dimension is also divided into the same single units, the
+solid becomes composed of small “cubes”. The number of complete cubes
+contained in the figure defines the volume of the figure.
+
+                                                                                         FIGURE 2
+                                                                                         Volume of a Cube
+
+
+
+
+The solid in Fig. 2 represents a regular figure with perpendicular sides, each
+forming a perfect rectangle. The formula for the volume of any rectangular solid
+can be stated as:
+
+                    Volume = Length × Width × Height
+
+              or:         V = L×W×H
+
+If all sides of a rectangular solid are identical squares, the solid is called a cube.
+For a cube, since L = W = H, the volume formula can be simplified. If the
+length of each side is denoted by “S”, then the volume of the cube becomes:
+
+                          A = S×S×S
+
+              or:         A = S3
+86   A1 •Third Class • SI Units
+
+
+
+               If the length of 1 unit is 1 mm, 1 cm, or 1 m, then the total volume of the large
+               solid can be stated, respectively as:
+                      Area = 10 mm × 10mm × 10 mm = 1000 mm3 (1000 cubic millimetres)
+
+                      Area = 10 cm × 10 cm × 10 cm = 1000 cm3 (1000 cubic centimetres)
+
+                      Area = 10 m × 10 m × 10 m = 1000 m3 (1000 cubic metres)
+
+               The concept of volume can be applied to ANY solid figure, such as a cylinder,
+               sphere, or pyramid. The formulae for calculating the volumes of these solids are
+               given later in this module.
+
+               Maintaining Consistent Units
+               Calculating areas and volumes of objects in SI units often involves the
+               conversion of one SI unit into another, related SI unit. The purpose of this is to
+               ensure that a particular calculation is performed in consistent units throughout.
+               Failure to use consistent units will create inaccurate and meaningless results.
+
+               All measurements of length, width, radius, and so on, must be in identical units,
+               whether they be millimetres, centimetres, metres, kilometres, and so on, before
+               the calculation is performed.
+
+               Example 3:
+               Find the area, in m2, of a rectangle that measures 900 mm by 1500 cm.
+
+               Solution:
+               The area is required in m2, but the measurements are given in mm and in cm.
+               The easiest approach is to convert all measurements to metres (m), then proceed
+               with the calculations.
+
+                                  900 mm = 900 mm × 0.001 m/mm = 0.9 m
+
+                                  1500 cm = 1500 cm × 0.01 m/cm = 15.0 m
+
+                                        A = L×W
+
+                                           = 15.0 m × 0.9 m
+
+                                           = 13.5 m2 (Ans.)
+
+               Example 4:
+
+               How many cm3 are there in a rectangular solid that measures 0.2 m by 80 mm by
+               50 cm?
+                                                             Chapter 3 • Mensuration   87
+
+
+Solution:
+
+The volume is required in cm3, so the easiest approach is to first convert all
+measurements to centimetres (cm).
+
+                    0.2 m = 0.2 m × 100 cm/m = 20 cm
+
+                   80 mm = 80 mm × 0.10 cm/mm = 8.0 cm
+
+                        V = L×W×H
+
+                           = 20 cm × 8 cm × 50 cm
+
+                           = 8 000 cm3 (Ans.)
+
+Example 5:
+How many square centimetres are there in 25 square metres?
+Solution:
+                      1 m = 100 cm
+so:             1 m x 1 m = 100 cm × 100 cm
+or:                  1 m2 = 10 000 cm2
+therefore:          25 m2 = 25 × 10 000 cm2
+                           = 250 000 cm2 (Ans.)
+Example 6:
+Convert 550 000 cubic centimetres into cubic metres.
+Solution:
+                     1 cm = 0.01 m
+so:                (1 cm)3 = (0.01 m)3
+                    1 cm3 = 0.01 m × 0.01 m × 0.01 m
+                           = 0.000001 m3 = 10-6 m3
+therefore:    550 000 cm3 = 550 000 × 10-6 m3
+                           = 0.55 m2 (Ans.)
+88   A1 •Third Class • SI Units
+
+
+
+
+               Self Test Problems
+               1. Convert each of the following:
+                  (a) 3 miles, 250 yards into metres                            (Ans. 5 057 m)
+                  (b) 500 km, 800 metres into yards                          (Ans. 547,458 yd)
+                  (c) 19 yards, 8 feet, 8 inches into centimetres            (Ans. 2 001.5 cm)
+                  (d) 65 000 mm2 into cm2                                       (Ans. 650 cm2)
+                  (e) 750 square inches into square centimetres             (Ans. 4 838.7 cm2)
+                  (f) 65 km2 into m2                                        (Ans. 65 × 106 m2)
+                  (g) 67 890 mm3 into cm3                                     (Ans. 67.89 cm3)
+
+               2. Calculate the volume, in m3, of a rectangular solid that measures 60 mm by
+                  2000 cm by 800 cm.                                             (Ans. 9.6 m3)
+               3. What is the area, in mm2 and in cm2, of a rectangle with sides of 2.3 m and
+                  110 cm?
+                                                        (Ans. 2.53 × 106 mm2; 2.53 × 104 cm2)
+                                                                 Chapter 3 • Mensuration       89
+
+
+
+
+ OBJECTIVE 2
+ Calculate the areas of triangles, given altitude and height, or given
+ the lengths of the sides.
+
+
+
+
+TYPES OF TRIANGLES
+
+Any plane figure bounded by three straight lines is called a triangle. Based on
+the lengths of the three sides, triangles can be classified into three types, as
+shown in Fig. 3.
+       Equilateral triangle – all sides are the same length
+       Isosceles triangle – two sides are the same length
+       Scalene triangle – all three sides are of different length.
+
+                                                                                    FIGURE 3
+                                                                                    Types of Triangles
+
+
+
+
+Finding Areas of Triangles
+There are formulae available which allow the areas of all triangles to be
+calculated. The exact formula to be applied in each case depends on the type of
+triangle being considered and the information available about the triangle. There
+are three basic formulae, each one applicable to one of the following situations:
+
+       • The height (often called ‘altitude’) and the length of the base of the
+         triangle are known. This can be applied to any triangle.
+
+       • The length of the side of an equilateral triangle is known.         This
+         formula is only applicable to an equilateral triangle.
+
+       • The lengths of the three sides are known. This can be applied to any
+         triangle.
+      90   A1 •Third Class • SI Units
+
+
+
+                     Area of Triangle, Given Height and Base
+
+                     For the purpose of finding area, the base of a triangle is any one of the three
+                     sides of the triangle. For simplicity, however, it is usual to consider, or visualize,
+                     the base as being the side on the horizontal plane upon which the triangle
+                     “rests”.
+
+                     The height of a triangle is the perpendicular distance to the base from the angle
+                     that is directly opposite the base. Fig. 4 shows examples of bases and heights for
+                     various triangles. Notice that in Fig.4(c), the height must be shown outside the
+                     triangle, due to the obtuse angle at the base.
+
+FIGURE 4
+
+
+
+
+                     Fig. 5 shows a single triangle in which each of the three sides has been designated
+                     as the base. The height in each case is the perpendicular distance to the opposite
+                     corner. In the formula for area, which follows, it is important to realize that the
+                     same area will be arrived at, regardless of which height/base combination is
+                     applied.
+
+FIGURE 5
+
+
+
+
+                     When the base (b) and the height (h) of a triangle are known, the area (A), can be
+                     calculated, using the formula:
+                                                                Chapter 3 • Mensuration   91
+
+
+
+
+                                 1
+                       Area =      × base × height
+                                 2
+
+                                 1      b× h
+or:                       A =      bh =
+                                 2       2
+
+Example 7:
+
+What is the area of a triangle that has a height of 6 m and a base of 4 m?
+
+Solution:
+
+Sketch the triangle and label the given data.
+
+Note: There can be any number of triangles with a base of 4 m and a height of
+      6 m. Three such triangles are shown here. However, realize that all of
+      these triangles will have the same area.
+
+
+
+
+                                 b × h
+                          A =
+                                   2
+
+                                 4m × 6m
+                             =
+                                    2
+
+                             = 12 m2 (Ans.)
+
+
+Area of an Equilateral Triangle
+
+When the lengths of the side(s) of an equilateral triangle are known, the area of
+the triangle can be calculated using the following formula. If ‘s’ represents the
+length of the side(s), then the area is given by:
+
+
+                          A = 0.433 s2
+       92      A1 •Third Class • SI Units
+
+
+
+FIGURE 6
+Equilateral Triangle
+
+
+
+
+                         Example 8:
+
+                         Find the area of an equilateral triangle if the sides of the triangle are 3 m long.
+
+                         Solution:
+
+                                                    A = 0.433 s2
+
+                                                       = 0.433 × (3 m)2
+
+                                                       = 0.433 × 9 m2
+
+                                                       = 3.897 m2 (Ans.)
+
+                         Area of a Triangle, Given the Lengths of the Sides
+
+                         Fig. 7 shows a triangle with sides having lengths of ‘a’, ‘b’, and ‘c’.
+
+FIGURE 7
+Triangle With Unequal
+Sides
+
+
+
+
+                         When all that is known about a triangle is the length of the three sides, the area
+                         of the triangle can be determined as follows:
+
+                         Let the lengths of the sides be ‘a’, ‘b’, and ‘c’, as shown in Fig. 7.
+
+                         Let ‘s’ represent “ ½ the sum of the three sides”
+
+                                                           a+b+c
+                         or:                         s =
+                                                             2
+                                                                  Chapter 3 • Mensuration   93
+
+
+
+
+The area of the triangle can then be determined, using the following formula:
+
+                          A =      s (s - a) (s - b) (s - c)
+
+Example 9:
+
+Find the area of a triangle if the sides are 17 m, 16 m and 15 m long.
+
+Solution:
+
+First, find the value of ‘s’, given the known lengths of the three sides:
+
+                          A = 15 m, b = 16 m, c = 17 m
+
+                                 a+b+c
+so:                        s =
+                                   2
+
+                                 15 m + 16 m + 17 m
+                             =                      = 24 m
+                                          2
+
+therefore:                A =      s (s - a) (s - b) (s - c) m2
+
+                             =     24 (24 - 15) (24 - 16) (24 - 17) m2
+
+                             =     24 × 9 × 8 × 7 m2
+
+                             =     12 096 m2
+
+                             = 109.98 m2 (Ans.)
+
+Self Test Problems
+4. Calculate the area for each of the following triangles
+   (a) An equilateral triangle with one side = 50 cm            (Ans. 1082.5 cm2)
+   (b) An isosceles triangle with side a = 30 m, b = 30 m, c = 20 m
+                                                                   (Ans. 282.8 m2)
+   (c) A scalene triangle with sides of 21 cm, 31 cm, and 41 cm (Ans. 317.9 cm2)
+   (d) A triangle with base of 60 cm and height of 45 cm          (Ans. 1350 cm2)
+   (e) A right angled triangle with sides of 25 m, 16 m, and 9 m     (Ans. 72 m2)
+   (f) A triangle with one obtuse angle and sides of 20, 40, and 50 cm
+                                                               (Ans. 379.97 cm2)
+   (g) A triangle with all 3 sides equal to 7 km                   (Ans. 21.2 km2)
+      94    A1 •Third Class • SI Units
+
+
+
+
+                       OBJECTIVE 3
+                       Define the following quadrilaterals and calculate their areas:
+                       rectangle, square, rhomboid, rhombus, trapezoid, and trapezium.
+
+
+
+
+                       AREAS OF QUADRILATERALS
+
+
+                      A quadrilateral is any plane (two dimensional) figure that is bounded by four
+                      straight sides. The four sides can be arranged in several different configurations,
+                      forming quadrilaterals that are given specific names. Each of these quadrilaterals
+                      has a specific formula, which allows the area to be calculated.
+
+                      Area of a Rectangle
+                      A rectangle, as shown in Fig. 8, may be defined as a four-sided figure in which
+                      opposite sides are parallel and all angles are right angles. The area of a rectangle
+                      is found by multiplying the length by the width, where the length is generally
+                      considered to be the longest side. That is:
+                                             Area = Length × Width
+                                                A = L×W
+FIGURE 8
+Rectangle
+
+
+
+
+                      Example 10:
+                      A rectangular parcel of land is 970 m by 1.5 km. Find its area in square
+                      kilometres.
+                      Solution:
+                      Note: The length and width must be in the same units.
+                                                L = 1.5 km, W = 970 m = 0.970 km
+                                                              Chapter 3 • Mensuration   95
+
+
+therefore:               A = L×W
+
+                            = 1.5 km × 0.970 km
+
+                            = 1.455 km2 (Ans.)
+
+Area of a Square
+
+A square may be defined as a rectangle in which all four sides are equal length.
+We can say that the length and the width of the square are equal, but rather than
+refer to length and width, we simply refer to the ‘side’ of the square. As shown
+in Fig. 9, the side is designated by the letter, ‘s’.
+
+Since the area of any rectangle is given by ‘A = L × W’, the area of a square can
+be stated as:
+
+                         A = s×s
+
+or simply:               A = s2
+
+
+
+
+Example 11:
+A square has a side length of 2000 mm. What is its area in square metres?
+
+Solution:
+
+                          s = 2000 mm = 2 m
+
+therefore:               A = s2
+
+                            = (2 m)2
+
+                            = 4 m2 (Ans.)
+      96    A1 •Third Class • SI Units
+
+
+
+                      Area of a Rhomboid
+
+                      A rhomboid may be defined as a four-sided figure in which opposite sides are
+                      parallel and opposite angles are equal. ‘Opposite angles’ means angles that are
+                      diagonally opposite to each other. The rhomboid is distinguished from a
+                      rectangle in that none of the angles is a right angle.
+
+                      Fig. 10 shows a rhomboid, with base, ‘b’, and height, ‘h’. The height is the
+                      perpendicular distance between the base and its parallel side. By definition, AB is
+                      parallel to DC, AD is parallel to BC, and the opposite angles are equal (as shown
+                      by θ and α).
+
+FIGURE 10
+Rhomboid
+
+
+
+
+                      The area of a rhomboid is found by multiplying the length of the base times the
+                      height. That is:
+
+                                            Area = base × height
+
+                      or:                      A = b×h
+
+                      Example 12:
+
+                      The base of a rhomboid is 12 cm long and its height is 8 cm. What is its area?
+
+                      Solution:
+
+                                               A = b×h
+
+                                                  = 12 cm × 8 cm
+
+                                                  = 96 cm2 (Ans.)
+
+                      Area of a Rhombus
+                      A rhombus may be defined as a rhomboid in which all four sides are of equal
+                      length.
+
+                      The formula for the area of a rhomboid may be applied to a rhombus. That is:
+
+                                               A = b·h
+                                                                  Chapter 3 • Mensuration   97
+
+
+
+
+An alternate method for finding the area of a rhombus involves the diagonal
+distances between the corners (see D1 and D2 in Fig. 11). If the lengths of these
+diagonals are known, the area may be calculated as follows:
+                                 D1 × D2
+                          A =
+                                    2
+Example 13:
+A rhombus has diagonals of 14 cm and 18 cm respectively. Find its area.
+Solution:
+                                 D1 × D2
+                          A =
+                                    2
+                                 14 cm × 18 cm
+                             =
+                                       2
+                             = 126 cm2 (Ans.)
+Area of a Trapezoid
+A trapezoid may be defined as a four-sided figure in which only two sides are
+parallel. The area of a trapezoid can be found by multiplying the height by the
+average length of the two parallel sides. If ‘a’ and ‘b’ are the lengths of the
+parallel sides, as shown in Fig. 12, and ‘h’ is the height, then the area is given as:
+                                 a+b
+                          A =        ×h
+                                  2
+      98    A1 •Third Class • SI Units
+
+
+
+                      Example 14:
+                      A trapezoid has parallel sides of 3 m and 5 m and a height of 6 m. Find its area.
+                      Solution:
+                                                      a+b
+                                           A      =       ×h
+                                                       2
+                                                      3m+5m
+                                                  =         ×6m
+                                                        2
+                                                  = 24 m2 (Ans.)
+
+                      Area of a Trapezium
+
+                      A trapezium is defined as a four-sided figure in which no two sides are parallel.
+                      The area of a trapezium is found by dividing the trapezium into two triangles,
+                      using a diagonal line as shown in Fig. 13. Then, if sufficient information is
+                      provided, calculate the area of each triangle and add the two areas.
+
+FIGURE 13
+Trapezium
+
+
+
+
+                      Example 15:
+
+                      A trapezium is divided into two triangles by a diagonal that is 5 cm long. If the
+                      heights of the two triangles are 3 cm and 2 cm, find the area of the trapezium.
+
+                      Solution:
+
+                      Sketch any trapezium that will satisfy the given measurements.
+                                                              Chapter 3 • Mensuration   99
+
+
+              Area of triangle ABC = ½ b·h
+
+                                   = ½ × 5 cm × 3 cm = 7.5 cm2
+
+             Area of triangle ACD = ½ b·h
+
+                                   = ½ x 5 cm × 2 cm = 5 cm2
+
+therefore:       Area of trapezium = 7.5 cm2 + 5 cm2
+
+                                   = 12.5 cm2 (Ans.)
+
+
+Areas of Combined Shapes
+The area of an irregularly shaped object can often be determined by dividing the
+object into two or more familiar shapes. The areas of these familiar shapes can
+then be calculated individually then added together to determine the area of the
+overall surface.
+Example 16:
+The end wall of a turbine building is a square with sides of 8 m. Above the
+square, the roof tapers evenly to a point, which is 14 m above the ground.
+Calculate the total area of the wall.
+
+
+
+
+Solution:
+             Area of square section = s2
+                                   = (8 m)2
+                                   = 64 m2
+         Area of triangular section = ½ b·h (where h = 14 m – 8 m)
+                                   = ½ (8 m × 6 m)
+                                   = 24 m2
+100   A1 •Third Class • SI Units
+
+
+
+                therefore:                total area = area of the square + area of the triangle
+                                                     = 64 m2 + 24 m2
+                                                     = 88 m2 (Ans.)
+                Example 17:
+                Find the area of the concrete pump pad having the shape and dimensions as
+                shown below.
+
+
+
+
+                Solution:
+
+                                                         a+b
+                              Area of the trapezoid =        ×h
+                                                          2
+
+                                                         1.4 m + 0.5 m
+                                                     =                 × 0.7 m = 0.665 m2
+                                                               2
+
+                               Area of the rectangle = L × W
+
+                                                     = 2 m × 1.4 m = 2.8 m2
+
+                         Area of equilateral triangle = 0.433 s2
+
+                                                     = 0.433 × (1.4 m)2 = 0.849 m2
+
+                therefore:               Total area = 0.665 m2 + 2.8 m2 + 0.849 m2
+
+                                                     = 4.314 m2 (Ans.)
+                                                               Chapter 3 • Mensuration   101
+
+
+
+
+Self Test Problems
+5. A symmetrical “V” is cut from a steel plate to the dimensions shown.
+   Calculate the remaining area of the plate.
+
+
+
+
+                                                                  (Ans. 7.125 m2)
+6. What area of tin remains if a trapezoid is cut from the 8 cm by 6 cm sheet, to
+   the dimensions shown below?
+
+
+
+
+                                                                    (Ans. 37 cm2)
+7. Find the area of each of the following figures:
+   (a) Rhomboid with a base of 14 m and a height of 9 m              (Ans. 126 m2)
+   (b) Trapezoid with parallel sides of 6m and 10 m and a height of 5m
+                                                                      (Ans. 40 m2)
+   (c) Rhombus with diagonals of 30 cm and 50 cm                    (Ans. 750 cm2)
+   (d) Square, s = 18 cm, with equilateral triangle, s = 20 cm, removed
+                                                                  (Ans. 150.8 cm2)
+     102    A1 •Third Class • SI Units
+
+
+
+
+                       OBJECTIVE 4
+                       Define the following polygons and calculate their areas: hexagon,
+                       octagon.
+
+
+
+
+                       POLYGON
+
+
+                      A polygon is defined as any closed, plane figure that is bounded by straight lines.
+                      Triangles and quadrilaterals are polygons with three and four sides respectively.
+                      When a polygon is bounded by sides that are equal in length, plus all the angles
+                      between adjacent sides are equal, the polygon is referred to as a regular
+                      polygon. The square and the equilateral triangle are examples of regular
+                      polygons. Other common regular polygons are the hexagon and the octagon.
+
+                      Area of a Hexagon
+
+                      A hexagon may be defined as a six-sided figure in which all sides are equal
+                      length, all angles are equal, and opposite sides are parallel. Fig. 14(a) shows a
+                      hexagon with sides designated as ‘s’. In Fig. 14(b), diagonals are drawn between
+                      opposite angles, showing that the hexagon can be divided into six identical
+                      equilateral triangles. Notice that each angle of the hexagon is 120º.
+
+FIGURE 14
+Hexagon
+
+
+
+
+                      Since the area of an equilateral triangle is given by the formula, A = 0.433 s2, it
+                      follows that the area of a hexagon can be given as A = 6 × 0.433 s2. This can be
+                      reduced to:
+
+                                                       A = 2.6 s2
+                                                                 Chapter 3 • Mensuration       103
+
+
+Example 18:
+
+Calculate the area of a hexagon with sides that are 4 m long.
+
+Solution:
+
+                         A = 2.6 s2
+                            = 2.6 × (4 m)2
+                            = 41.6 m2 (Ans.)
+
+Area of an Octagon
+
+An octagon may be defined as an eight-sided figure in which all sides are equal
+length, all angles are equal, and opposite sides are parallel. Fig. 15(a) shows an
+octagon with sides designated as ‘s’. In Fig. 15(b), diagonals are drawn between
+opposite angles, showing that the hexagon can be divided into six identical,
+isosceles triangles. Notice that each angle of the octagon is 135º.
+                                                                                     FIGURE 15
+                                                                                     Octagon
+
+
+
+
+The area of an octagon is given by the formula:
+                         A = 4.83 s2
+
+Example 19:
+Calculate the area of an octagon with sides that are 7 m long.
+
+Solution:
+                         A = 4.83 s2
+                            = 4.83 × (7 m)2
+                            = 236.7 m2 (Ans.)
+         104   A1 •Third Class • SI Units
+
+
+
+
+                          OBJECTIVE 5
+                          Define and calculate areas and dimensions of a circle, a segment of
+                          a circle, a sector of a circle, and an ellipse.
+
+
+
+
+                          CIRCUMFERENCE AND AREA OF A CIRCLE
+
+                         A circle is defined as a plane figure bounded by a curved line, which is equal
+                         distance throughout its length from a center point.
+                         Fig. 16 shows the main components of a circle, defined as follows:
+                                 Radius - a straight line from the center to the outside edge of the circle.
+                                          The length of the radius is represented by the letter ‘r’.
+                                 Diameter - a straight line from one side of the circle to the other,
+                                            passing through the center. The length of the diameter is
+                                            represented by ‘D’. The diameter is equal to twice the length
+                                            of the radius, or D = 2 r
+                                 Circumference - the distance around the circle, represented by the letter
+                                                 ‘C’.
+FIGURE 16
+Circle
+
+
+
+
+                         The length of the circumference of any circle can be calculated with the
+                         formula:
+
+                                      Circumference = π x Diameter
+
+                         or:                       C = π D where ‘π’ is the Greek letter, ‘pi’, and π = 3.1416
+                         Since D = 2 r, the circumference can also be stated as:
+
+                                                   C = 2πr
+                                                                 Chapter 3 • Mensuration   105
+
+
+The area (A) of any circle can be calculated with the formula:
+
+                          A = π r2
+
+                  D
+Also, since r =     , the area can also be expressed in terms of the diameter, as
+                  2
+follows:
+                                                2
+                                     ⎛D⎞               ⎛ D2 ⎞   ⎛π⎞ 2
+                          A = πr = π ⎜ ⎟
+                                   2
+                                                    = π⎜    ⎟ = ⎜ ⎟D
+                                     ⎝2⎠               ⎝ 4 ⎠    ⎝4⎠
+
+                    ⎛π⎞ 2  ⎛ 3.1416 ⎞ 2           2
+but:                ⎜ ⎟D = ⎜        ⎟ D = 0.7854 D
+                    ⎝ ⎠
+                     4     ⎝    4   ⎠
+
+so:                       A = 0.7854 D2
+
+Example 20:
+
+Calculate the circumference and the area of a circle, given that the circle’s radius
+is 5 cm.
+
+Solution:
+
+                            C= 2 π r
+
+                             = 2 × 3.1416 × 5 cm
+
+                             = 31.4 cm (Ans.)
+
+                          A = π r2
+
+                             = 3.1416 × (5 cm)2
+
+                             = 78.54 cm2 (Ans.)
+
+Alternatively:
+
+                          A = 0.7854 D2
+
+                             = 0.7854 × (10 cm)2
+
+                             = 78.54 cm2 (Ans.)
+
+Example 21:
+
+Find the diameter and the circumference of a circle if the area of the circle is 300
+cm2.
+         106   A1 •Third Class • SI Units
+
+
+
+                         Solution:
+
+                                                    A = 0.7854 D2
+
+                                                             A
+                         so:                       D2 =
+                                                          0.7854
+
+                                                              A            300 cm 2
+                          therefore:               D =             =                =      382cm 2
+                                                            0.7854         0 .7854
+
+                                                      = 19.54 cm (Ans.)
+
+                                                    C = π D = 3.1416 × 19.54
+
+                                                      = 61.4 cm (Ans.)
+
+                         Area of a Sector
+
+                         A sector may be defined as a section of a circle that is bounded by two radii and
+                         the arc between the radii. Fig. 17 shows a sector.
+
+FIGURE 17
+Sector
+
+
+
+
+                         Two methods for calculating the area of a sector are as follows:
+                               1. If the length of the radius and the length of the arc are both known, the
+                                  area of the sector can be calculated from:
+                                                          arc length × radius
+                                                    A =
+                                                                    2
+                               2. If the length of the radii and the angle, θ, between the radii are both
+                                  known, the area of the sector can be calculated from:
+
+                                                        ⎛ θ ⎞
+                                                               ⎟ πr
+                                                                    2
+                                                    A = ⎜
+                                                        ⎝ 360° ⎠
+                                                              Chapter 3 • Mensuration   107
+
+
+Example 22:
+A circle has a radius of 20 cm. What is the area of a sector of the circle if the
+length of the sector’s arc is 30 cm?
+
+Solution:
+
+                                arc length × radius
+                         A =
+                                          2
+
+                                30 cm × 20 cm
+                            =
+                                      2
+
+                            = 300 cm2 (Ans.)
+
+Example 23:
+
+A pendulum is 60 cm long and sweeps through an angle of 25°. What area does
+the pendulum sweep out?
+
+Solution:
+
+                             ⎛ θ ⎞
+                                     ⎟ πr
+                                          2
+                         A = ⎜
+                             ⎝ 360 ° ⎠
+
+                              ⎛ 25o ⎞
+                            = ⎜    o ⎟
+                                       × 3.1416 × (60 cm)2
+                              ⎝ 360 ⎠
+
+                            = 785 cm2 (Ans.)
+
+Example 24:
+
+If a sector has an area of 65 cm2 and an arc length of 15 cm, find the sector’s
+radius and angle.
+
+Solution:
+                                arc length × radius
+                         A =
+                                          2
+     108    A1 •Third Class • SI Units
+
+
+
+                                                       2 × A       2 × 65 cm 2
+                      so:                  radius =              =
+                                                      arc length     15 cm
+
+                                                  = 8.67 cm (Ans.)
+
+                                                   ⎛ θ ⎞
+                                                           ⎟ πr
+                                                                2
+                      also:                    A = ⎜
+                                                   ⎝ 360 ° ⎠
+
+                                                      360° × A        360° × 65 cm 2
+                      so:                       θ =            =
+                                                         π r2    3.1416 × 8.67 × 8.67 cm 2
+
+                                                  = 99.1° (Ans.)
+                      Area of a Segment
+                      A segment is defined as a section of a circle that is bounded by a chord and the
+                      arc between the chord ends. A ‘chord’ is a straight line that joins two points on
+                      the circumference of the circle. Fig. 18(a) shows a chord, an arc, and the
+                      corresponding segment.
+
+FIGURE 18
+Segment
+
+
+
+
+                      Two methods for calculating the area of a segment are as follows:
+                              1. The area of the segment is equal to the area of the sector formed by
+                                 the two radius lines and the arc, minus the area of the triangle formed
+                                 by the two radius lines and the chord. In Fig. 18(b), for example, the
+                                 area of segment A-B-A is equal to the area of sector
+                                 A-B-C-A minus the area of triangle A-B-C.
+                              2. If the diameter (d) of the circle and the maximum perpendicular
+                                 distance (h) from the circle to the chord are known, as shown in Fig.
+                                 18(b), the area of the segment may be approximated using the
+                                 following formula:
+
+                                            Area = 4/3 h2      (d/h) - 0.608
+                                                                 Chapter 3 • Mensuration   109
+
+
+Example 25:
+The diameter of a cylindrical tank with flat ends is 4 m. If the tank is lying on its
+side and contains water to a depth of 1.5 m, what area on each end of the tank is
+covered with water?
+Solution:
+
+                       Area = 4 / 3 h2      (d/h) - 0.608
+
+                             = 4 / 3 × (1.5 m)2 ×     (4 m / 1.5 m) - 0.608
+
+                             = 4.31 m2 (Ans.)
+Example 26:
+
+Find the area of the segment formed by a chord 5 cm long in a circle of 3 cm
+radius. The perpendicular distance from the chord to the center of the circle is
+1.5 cm and the angle formed by the radius lines is 120º.
+
+
+
+
+Solution:
+
+                               ⎛ θ ⎞
+                                      ⎟ πR
+                                          2
+              Area of sector = ⎜
+                               ⎝ 360° ⎠
+
+                               ⎛ 120o ⎞
+                             = ⎜    o ⎟
+                                        × 3.1416 × (3 cm)2
+                               ⎝ 360 ⎠
+                             = 9.42 cm2
+            Area of triangle = ½ b h
+                             = ½ × 5 cm × 1.5 cm = 3.75 cm2
+            Area of segment = area of sector – area of triangle
+
+                             = 9.42 cm2 − 3.75 cm2
+
+                             = 5.67 cm2 (Ans.)
+          110   A1 •Third Class • SI Units
+
+
+
+                          Alternate method:
+
+                                             A (approx.) = 4/3 h2   (d / h) − 0.608
+
+                                                      h = 3 cm - 1.5 cm = 1.5 cm
+
+                                                     A = 4/3 × (1.5 cm)2 ×     6 cm / 1.5 cm - 0.608
+
+                                                        = 4/3 × 2.25 cm2 ×     3.392
+
+                                                        = 5.53 cm2 (Ans.)
+
+                          Area of an Ellipse
+                          An ellipse, as shown in Fig. 19, is a plane, curved figure that could be described
+                          as a flattened circle, which is symmetrical about two perpendicular center lines.
+                          One centerline is longer than the other and is called the major axis. The shorter
+                          centerline is called the minor axis.
+FIGURE 19
+Ellipse
+
+
+
+
+                          The area of an ellipse is calculated from the following formula:
+
+                                                     A = πab
+
+                                  where: a = ½ the major axis, and b = ½ the minor axis (see Fig 19(b))
+
+                          This formula may also be stated with direct reference to ‘D’, the major axis and
+                          ‘d’, the minor axis.
+
+                                                     A = πAB
+
+                                                        = π × (½ D ) × (½ d)
+
+                                                        = π×¼×D×d
+
+                                                         ⎛π⎞
+                                                     A = ⎜ ⎟ Dd
+                                                         ⎝4⎠
+                                                                 Chapter 3 • Mensuration   111
+
+
+Example 27:
+An ellipse has a major axis that is 10 cm long and a minor axis of 6 cm. What is
+its area?
+
+Solution:
+
+                           a = ½ major axis = 5 cm
+
+                          b = ½ minor axis = 3 cm
+
+                           a = πab
+
+                             = 3.1416 × 5 cm × 3 cm
+
+                             = 47.1 cm2 (Ans.)
+
+Example 28:
+An elliptical manway opening is 280 mm by 380 mm. Find the area of the
+opening, in cm2.
+
+Solution:
+
+                          D = 380 mm = 38 cm
+
+                          d = 280 mm = 28 cm
+
+                              ⎛π⎞
+                          A = ⎜ ⎟ Dd
+                              ⎝4⎠
+
+                               ⎛ 3.1416 ⎞
+                             = ⎜        ⎟ × 38 cm × 28 cm
+                               ⎝ 4 ⎠
+
+                             = 835.7 cm2 (Ans.)
+
+Example 29:
+
+An ellipse is to be cut out of a steel plate that is 90 cm long. If the major axis of
+the ellipse must be 85 cm and the area must be 0.4 m2, what is the minimum
+width of steel plate required?
+
+Solution:
+
+Note: the minimum plate width will be the minor axis length (d) of the ellipse.
+
+                          A = 0.4 m2 = 4 000 cm2
+112   A1 •Third Class • SI Units
+
+
+
+                                              ⎛π⎞
+                                          A = ⎜ ⎟ Dd
+                                              ⎝4⎠
+
+                                                 4A
+                            so:           d =
+                                                 πD
+
+                                                 4 × 4000 cm 2
+                                             =
+                                                 3.1416 × 85 cm
+
+                                             = 59.9 cm (Ans.)
+
+
+                Self Test Problems
+                8. Find the area of each of the following figures:
+                    (a) Sector with radius of 5 km and arc of 9 km                 (Ans. 22.5 km2)
+                    (b) Ellipse with major axis of 18 m and minor axis of 9 m      (Ans. 127.2 m2)
+                    (c) Segment with height of 40 cm, in circle with radius of 55 cm
+                                                                               (Ans. 3122.25 cm2)
+                    (d) Sector with radius = 30 cm and angle = 110º               (Ans. 863.9 cm2)
+
+                9. Find the required dimension in each of the following:
+
+                    (a) Sector: area = 80 m2; radius = 28 m; arc length =?            (Ans. 5.7 m)
+                    (b) Ellipse: area = 90 cm2; minor axis = 8 cm; major axis =?    (Ans. 14.3 cm)
+                    (c) Circle: area = 112 cm2; circumference =?                    (Ans. 37.5 cm)
+                    (d) Sector: area = 3 000 mm2; radius = 20 cm; angle =?              (Ans. 8.6º)
+
+                10. A shaft sits horizontally in an oil bath. If the shaft is 8 cm diameter and the
+                    bottom 3 cm of the shaft is covered in oil, what is the cross-sectional area of
+                    the shaft above the oil?
+                                                                                     (Ans. 33.1 cm2)
+
+                11. Two shapes are cut out of identical steel plates, which are 2 m wide and 2.7
+                    m long. Plate A has an ellipse removed, with axis dimensions of 1.6 m and
+                    2.2 m, while plate B has a sector removed with straight sides of 1.8 m and arc
+                    length of 2.9 m. Which plate has the most metal remaining and by how
+                    much?
+                                                               (Ans. Plate B has most by 2.79 m2)
+                                                                    Chapter 3 • Mensuration   113
+
+
+
+
+OBJECTIVE 6
+Solve problems involving the surface areas and volumes of
+cylinders and spheres.
+
+
+
+
+SURFACE AREA AND VOLUME OF A CYLINDER
+
+
+A perfect cylinder is a three-dimensional figure, with flat, parallel ends and a
+circular cross-section throughout its length. Often it is useful to determine the
+outside surface area of a cylinder, since this is the shape of many objects, such as
+storage tanks, pipes, shafts, and so on.
+
+Fig. 20 shows a vertical cylinder, on the left, with height ‘h’ and diameter ‘D’. If
+this is a solid cylinder, the surface area consists of three parts - the top, the
+bottom, and the vertical side. The top and bottom are circles, with diameter, D.
+Their areas are found by:
+
+                Area of top = 0.7854 D2
+
+            Area of bottom = 0.7854 D2
+
+The side (also called the lateral surface), if stretched out flat (as illustrated in the
+figure), would form a rectangle, with height ‘h’ and length equal to the
+circumference of the cylinder, therefore the area of the side is equal to the area of
+this rectangle.
+
+                Area of side = circumference x height = π D h
+
+Note: When a cylinder is horizontal, as shown on the right in Fig. 20, it is
+      common to refer to the side as the length, “L”, and to the ‘ends’, rather
+      than the top and bottom. In the horizontal position, then, the area of the
+      side may be expressed as:
+
+                Area of side = circumference x length = π D L
+      114       A1 •Third Class • SI Units
+
+
+
+FIGURE 20
+Cylinder Area
+
+
+
+
+                          The volume of a cylinder is the area of the circular cross-section times the height
+                          or length. For a vertical cylinder, this is sometimes stated as ‘the area of the base
+                          times the height’. This can be stated as:
+                                                 Volume = circular cross-sectional area x height
+                          or:                          V = 0.7854 D2 h
+                          Example 30:
+                          A solid, cylindrical metal billet is 9.0 cm long and 5.0 cm diameter. Calculate the
+                          surface area and the volume of the billet.
+                          Solution:
+                                             Surface area = lateral area + twice the end area
+
+                                                          = π D L + 2 x 0.7854 D2
+                                                          = 3.1416 × 5 cm x 9 cm + 2 × 0.7854 × (5 cm)2
+                                                          = 141.37 cm2 + 39.27 cm2
+                                                          = 180.64 cm2 (Ans.)
+                                                 Volume = 0.7854 D2 L
+                                                          = 0.7854 × (5 cm)2 × 9 cm
+                                                          = 176.7 cm3 (Ans.)
+                                                                Chapter 3 • Mensuration       115
+
+
+Example 31:
+A vertical storage tank, with no top, is 12 m high and 6 m diameter. How much
+sheet metal is required to construct the tank and what volume of water does the
+tank hold when two-thirds (⅔) full?
+
+Solution:
+                 Metal area = area of side + area of bottom
+
+                            = π D h + 0.7854 D2
+                            = 3.1416 × 6 m × 12 m + 0.7854 × (6 m)2
+                            = 226.2 m2 + 28.3 m2
+                            = 254.5 m2 (Ans.)
+            Volume of water = 0.7854 D2 h, where h = 2/3 × 12 m = 8 m
+                            = 0.7854 × (6 m)2 × 8 m
+                            = 226.2 m3 (Ans.)
+
+Surface Area and Volume of a Sphere
+
+A sphere may be defined as a three-dimensional figure that is bounded by a
+curved surface (called the circumference), which is equal distance at all points
+from a center point. The diameter of a sphere is a straight line across the sphere,
+passing through the center point. The radius is a straight line from the center
+point to the circumference, which is one half of the diameter. A hemisphere is
+exactly one half of a sphere, as shown in Fig. 21.
+                                                                                      FIGURE 21
+                                                                                      Sphere and
+                                                                                      Hemisphere
+
+
+
+
+The surface area of a sphere can be found using the following formula:
+
+                         A = 4 π r2
+116   A1 •Third Class • SI Units
+
+
+
+                The volume of a sphere can be found using the following formula:
+
+                                                4
+                                         V =      π r3
+                                                3
+                Example 32:
+                A large propane storage sphere has a diameter of 15 m. Calculate the surface area
+                and the volume of the sphere.
+                Solution:
+
+                                      Area = 4 π r2
+                                            = 4 × 3.1416 (7.5 m)2
+                                            = 706.9 m2 (Ans.)
+
+                                                4 π r3
+                                   Volume =
+                                                  3
+
+                                              4 × 3.1416 × ( 7.5 m )
+                                                                       3
+
+                                            =
+                                                        3
+                                            = 1767.2 m3 (Ans.)
+
+                Example 33:
+
+                Find the surface area and volume of a cylindrical storage vessel with
+                hemispherical heads if the overall length of the vessel is 12 m and the diameter is
+                3 m.
+
+                Solution:
+
+                Note: In effect, this vessel consists of two hemispheres, with a cylinder between
+                      them. This equates to one complete sphere and one cylinder. The
+                      diameter of the cylinder is 3 m, which must also be the diameter of the
+                      sphere. The length of the cylindrical section is the overall length minus
+                      the diameter of the sphere. Draw a simple sketch.
+                                                                 Chapter 3 • Mensuration   117
+
+
+                Total Area = area of cylinder + area of sphere
+
+                             = π D L + 4 π r2
+
+                             = 3.1416 × 3 m × 9 m + 4 × 3.1416 × (1.5 m)2
+
+                             = 84.8 m2 + 28.3 m2
+
+                             = 113.1 m2 (Ans.)
+
+             Total Volume = volume of cylinder + volume of sphere
+
+                             = 0.7854 D2 L + 4/3 π r3
+
+                             = 0.7854 × (3 m)2 × 9 m + 4/3 × 3.1416 × (1.5 m)3
+
+                             = 63.6 m3 + 14.1 m3
+
+                             = 77.7 m3 (Ans.)
+
+
+Self Test Problems
+12. Find the outside surface area and volume for each of the following:
+   (a) Solid hemisphere with radius of 30 cm       (Ans. 8482 cm2; 56 549 cm3)
+   (b) 10 m of pipe with outside diameter of 91 cm       (Ans. 28.6 m2; 6.5 m3)
+   (c) Sphere with a circumference of 28 m           (Ans. 248.8 m2; 369.1 m3)
+
+13. A vertical pressure vessel with hemispherical heads, top and bottom, is being
+    filled for a hydro test. The vessel is 8 m tall overall, and has an internal
+    diameter of 250 cm. If all internals are removed, what volume of water does
+    the vessel hold when filled to three-quarters (¾) of its overall height?
+                                                                      (Ans. 27.4 m3)
+
+14. Which of these vertical tanks contains the greater volume of oil and by how
+    much: Tank A, with a diameter of 11 m and oil level of 2.5 m, or Tank B,
+    with a diameter of 7 m, height of 6 m, and overflowing?
+                                            (Ans. Tank A contains 6.67 m3 more)
+     118    A1 •Third Class • SI Units
+
+
+
+
+                       OBJECTIVE 7
+                       Define terms and solve problems involving the surface areas and
+                       volumes of pyramids, cones, and frustums.
+
+
+
+
+                       SURFACE AREA AND VOLUME OF A PYRAMID
+
+
+                      A pyramid may be defined as a three-dimensional figure with a base that is a
+                      plane geometrical figure and with triangular, slanted sides, which meet at a single
+                      point, called the vertex. Fig. 22 shows two pyramids, one with a square base and
+                      one with a triangular base. The following definitions apply to pyramids.
+                              Regular Pyramid - a pyramid in which the base is a regular polygon (all
+                                                  sides are equal and all angles are equal), and the vertex
+                                                  is directly above the geometrical center of the base.
+                                                  The sides of a regular polygon form identical,
+                                                  equilateral triangles.
+                              Altitude - represented by the letter, ‘h’, this is the perpendicular distance
+                                         from the vertex to the base. It is often called the ‘height’ or
+                                         the ‘perpendicular height’.
+                              Slant Height - represented by the letter, ‘L’, this is the perpendicular
+                                             distance from the vertex to the base of the triangular side.
+                                             Note, that in a regular polygon, the slant height is the
+                                             same for all sides.
+
+FIGURE 22
+Pyramids
+                                                               Chapter 3 • Mensuration   119
+
+
+The surface area of a pyramid is the sum of the areas of the base and the sides.
+That is:
+
+             Area of Pyramid = Base Area + Total Area of Sides
+
+This can be considered a general formula, which applies to all pyramids. In
+determining area, however, each pyramid must be considered individually, since
+the area will depend on the base polygon and whether or not it is a regular
+pyramid.
+
+The volume of a pyramid may be calculated, using the following formula:
+
+                                 1
+                     Volume =      × area of base × altitude
+                                 3
+
+Example 34:
+
+A regular pyramid has a base that is 6 m square, an altitude of 4 m and a slant
+height of 5 m. Find the surface area and the volume of the pyramid.
+
+Solution:
+
+                Area of base = 6 m × 6 m = 36 m2
+
+             Area of one side = ½ × base × slant height
+
+                             = ½ × 6 m × 5 m = 15 m2
+
+therefore:          total area = 36 m2 + 4 × 15 m2
+
+                             = 96 m2 (Ans.)
+
+                     volume = 1/3 × base area × altitude
+
+                             = 1/3 × 36 m2 × 4 m
+
+                             = 48 m3 (Ans.)
+
+Surface Area and Volume of a Cone
+
+A cone may be defined as a pyramid with a circular base. All of the terminology
+that applies to a pyramid also applies to a cone, as shown in Fig. 23.
+       120   A1 •Third Class • SI Units
+
+
+
+FIGURE 23
+Cone
+
+
+
+
+                       The surface area of a cone can be found by adding the area of the circular base
+                       and the area of the lateral surface. The lateral surface can be considered as the
+                       sector of a circle, which would be formed if the cone were stretched out flat. The
+                       arc of this sector is equal to the circumference of the base and the radius is equal
+                       to the slant height (L). Therefore, the total surface area of a cone can be stated
+                       as:
+
+                                              Area = base area + lateral surface area
+
+                                                    = circle area + sector area
+
+                                                                    πDL
+                                                 A = 0.7854 D2 +
+                                                                     2
+
+                       The volume of a cone, since it is a form of pyramid, may be calculated using the
+                       pyramid volume formula:
+
+                                                       1
+                                          Volume =       × area of base × altitude
+                                                       3
+
+                       Example 35:
+
+                       Find the surface area and the volume of a solid cone, if the radius of the base is
+                       10 cm, the altitude is 15 cm, and the distance from circumference to vertex is 18
+                       cm.
+                                                                 Chapter 3 • Mensuration        121
+
+
+Solution:
+                                             πDL
+                       Area = 0.7854 D2 +
+                                              2
+
+                                                   3.1416 × 20 cm × 18 cm
+                             = 0.7854 × (20 cm)2 +
+                                                              2
+                             = 314.16 cm2 + 565.49 cm2
+
+                             = 879.65 cm2 (Ans.)
+
+                   Volume = 1/3 × base area x altitude
+
+                             = 1/3 × 0.7854 D2 cm2 × 15 cm
+
+                             = 1/3 × 314.16 cm2 × 15 cm
+
+                             = 1570.8 cm3 (Ans.)
+
+Surface Areas and Volumes of Frustums
+A frustum is a section of pyramid or cone that is created by slicing the pyramid
+or cone on a plane parallel to the base. The resulting figure has two parallel, flat
+surfaces and no vertex. Fig. 24 shows an example of the frustum of a pyramid,
+and Fig. 25 shows the frustum of a cone. The altitude (h) of a frustum is the
+perpendicular distance between the two parallel planes. The slant height (L) is the
+length of the side, measured perpendicular to the base.
+
+                                                                                       FIGURE 24
+                                                                                       Frustum of a Pyramid
+
+
+
+
+The area of the frustum of a pyramid is simply the sum of the areas of the two
+parallel surfaces plus the sides. Notice that each side of the frustum forms a
+trapezoid, so the trapezoid area formula should be applied.
+
+     Pyramid frustum area = area of base + area of top + total area of trapezoids
+      122    A1 •Third Class • SI Units
+
+
+
+                       For example, if the pyramid is a square pyramid, in which all four sides are
+                       identical and the top and bottom are squares, with side lengths equal to ‘s’ and ‘S’
+                       respectively, this formula can be written as:
+
+                                                                   ⎛S+s         ⎞
+                                                A = S2 + s2 + 4 ⎜           × L⎟
+                                                                   ⎝ 2          ⎠
+                       The volume of the frustum of a pyramid is calculated using the following
+                       formula, where ‘a’ is the area of the smaller surface, ‘A’ is the area of the base,
+                       and ‘h’ is the altitude.
+
+                                                 V =
+                                                       h
+                                                       3
+                                                           (
+                                                         A+a+          Aa   )
+                       The area of the frustum of a cone may be found by calculating the area of the
+                       lateral side and the areas of the top and bottom circles. The area of the lateral
+                       side, if stretched out and flattened, is a partial sector (see Fig. 25) in which the
+                       top arc is equal to the circumference of the frustum top, the bottom arc is equal
+                       to the circumference of the frustum base, and the side length is equal to the slant
+                       height, L. The total frustum area is the sum of the two circles plus the lateral
+                       surface.
+                                 Cone frustum area = area of base + area of top + area of lateral surface
+
+                                                                                 π L (D + d)
+FIGURE 25                                        A = 0.7854 d2 + 0.7854 D2 +
+                                                                                      2
+Frustum of Cone
+
+
+
+
+                       The volume of the frustum of a cone is calculated using the same formula as
+                       the pyramid frustum, but the formula can be re-stated in terms of the radii,
+                       where ‘r’ is the radius of the smaller surface and ‘R’ is the radius of the base.
+
+                                                 V =
+                                                       h
+                                                       3
+                                                           (
+                                                         A+a+          Aa   )
+                                                 V =
+                                                       h
+                                                       3
+                                                           (π R + π r +
+                                                               2        2
+                                                                                π R 2 × π r2   )
+                                                               Chapter 3 • Mensuration   123
+
+
+
+                                  πh
+or:                      V =
+                                   3
+                                     ( R2 + r2 + R r )
+
+Example 36:
+
+The base of a solid square frustum is 11 m by 11 m and the top is 5 m by 5 m.
+The perpendicular distance between top and bottom is 4 m and the height of
+each side is 5 m. What are the surface area and the volume of the frustum?
+
+Solution:
+
+              Area = base area + top area + 4 x side area
+
+                                  ⎛S+s    ⎞
+                    = S2 + s2 + 4 ⎜    × L⎟
+                                  ⎝ 2     ⎠
+
+                                           ⎛ 11 m + 5 m      ⎞
+                    = (11 m)2 + (5 m)2 + 4 ⎜            × 5 m⎟
+                                           ⎝      2          ⎠
+
+                    = 121 m2 + 25 m2 + 160 m2
+
+                    = 306 m2 (Ans.)
+
+            Volume =
+                        h
+                        3
+                          (
+                          A+a+          Aa   )
+
+                    =
+                        4m
+                         3
+                              (
+                           121 m 2 + 25 m 2 +        121 m 2 × 25 m 2   )
+                        4
+                    =     (121 + 25 + 55 ) m3
+                        3
+
+                    = 268 m3 (Ans.)
+
+Example 37:
+A solid circular frustum is 6 m high and has a slant height of 7.5 m. If the
+diameter of the bottom is 21 m and the diameter of the top is 12 m, what are the
+surface area and volume of the frustum?
+124   A1 •Third Class • SI Units
+
+
+
+                Solution:
+
+                               Area = base area + top area + lateral area
+
+                                                                  ⎛D+d⎞
+                                    = 0.7854 D2 + 0.7854 d2 + π L ⎜   ⎟
+                                                                  ⎝ 2 ⎠
+
+                                    = 0.7854 x (21 m)2 + 0.7854 × (12 m)2 + 3.1416
+                                                ⎛ 21 m + 12 m ⎞
+                                       × 7.5 m ⎜              ⎟
+                                                ⎝      2      ⎠
+
+                                    = 346.4 m2 + 113.1 m2 + 388.8 m2
+
+                                    = 848.3 m2 (Ans.)
+
+                                        πh
+                      Volume        =
+                                         3
+                                           (R2 + r2 + R r )
+                                        3.1416 x 6 m
+                                    =                ⎡⎣(10.5 m)2 + (6 m)2 + (10.5 m) (6 m)⎤⎦
+                                             3
+
+                                    = 1314.8 m3 (Ans.)
+
+                Example 38:
+
+                A vertical water chute is circular in cross-section and has a side view as shown.
+                What is the capacity of the chute, in litres, if 1 m3 = 1000 litres?
+
+
+
+
+                Solution:
+
+                The chute is circular, so is composed of two sections, the top section being a
+                cylinder and the bottom section being the frustum of a cone.
+                         Vol. of top section = 0.7854 D2 h
+                                            = 0.7854 × (10 m)2 × 4 m = 314.16 m3
+                                                               Chapter 3 • Mensuration   125
+
+
+
+                              πh
+    Vol. of bottom section =
+                               3
+                                  ( R2 + r2 + R r )
+
+                              3.1416 × 5 m
+                            =                ⎡⎣(5 m)2 + (2 m)2 + (5 m) (2 m)⎤⎦
+                                    3
+
+                            = 204.2 m3
+
+             Total volume = 314.16 m3 + 204.2 m3 = 518.36 m3
+
+therefore:        Capacity = 518.36 m3 × 1000 litres/m3
+
+                            = 518 360 litres (Ans.)
+
+
+Self Test Problems
+15. Find the volume and outside surface area for each of the following:
+    (a) Regular pyramid: triangular base = 8 cm, height = 12 cm, and slant
+        height = 14.4 cm                               (Ans. 200.5 cm2; 110.8 cm3)
+    (b) Cone: Diameter of base = 20 cm, height = 17.3 cm, slant height = 20 cm
+                                                     (Ans. 942.5 cm2; 1811.7 cm3)
+    (c) Frustum of a cone: radius at bottom = 6 cm, radius at top = 9 cm,
+        altitude = 4 cm, slant height = 5 cm           (Ans. 603.2 cm2; 716.3 cm3)
+    (d) Rectangular frustum: altitude = 3 m, base = 11 m by 9 m, top = 7 m by 5
+        m, and the slant height of each side and end is 3.6 m
+                                                         (Ans. 249.2 m2; 192.9 m3)
+
+16. What volume of coal can be held by this hopper, assuming the coal is level
+    with the top?
+
+
+
+
+                                                                  (Ans. 25.88 m3)
+

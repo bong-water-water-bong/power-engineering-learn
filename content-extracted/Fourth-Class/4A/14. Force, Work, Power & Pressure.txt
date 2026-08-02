@@ -1,0 +1,564 @@
+                                                                         4th Class • Part A1
+
+                                                         CHAPTER 14
+
+                                       Force, Work, Pressure,
+                                              Power & Energy
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Differentiate among force, work, power, pressure, and energy and perform calculations
+    involving the relationships between these mechanical terms.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Perform calculations involving force and work.
+
+    2. Differentiate between and perform calculations involving gauge, atmospheric and
+       absolute pressure.
+
+    3. Differentiate between and perform calculations involving power and different forms of
+       mechanical energy.
+
+
+
+
+                                                                                               187
+      Unit 2 • Chapter 14 • Force, Work, Pressure, Power & Energy
+188
+
+
+
+
+      Fourth Class • Part A1
+Unit 2 • Chapter 14 • Force, Work, Pressure, Power & Energy                                                         189
+
+
+
+  O BJECTIVE 1
+    Perform calculations involving force and work.
+
+
+
+
+FORCE
+A force is a push or pull exerted on an object. When a force is applied to an object, it may change the state
+of motion or rest, the location, the shape or the size of it. For example, suﬃcient force on a door will cause it
+to open; greater force causes it to open faster. If the door does not have a spring type closer or a doorstop,
+another force will have to be applied to stop the door from banging into a fixed object such as the wall. A
+bowling ball can apply a force to stationary bowling pins which sends them flying. The force of brakes can
+reduce the speed of an automobile. The force of a finger pressed against an inflated balloon can cause the
+balloon to become deformed.
+In the SI system, the unit of force is called the newton (N).
+        1 N = 1 kgm/s2
+
+Variable Force
+In practice, the force is not always applied at one value and may vary in magnitude during the movement.
+The force necessary continuous to keep a vehicle moving will be constant when all conditions are constant,
+but considering the normal highway, there are level areas and hills. The added force required to move a
+vehicle up a hill is evidenced by the necessity to press on the accelerator. Downhill travel requires less force
+and in extreme cases, braking. Pedaling a bicycle into a strong head wind requires more force than pedaling
+with the wind. These are examples of variable force.
+
+
+WORK
+If force is applied to a body and causes it to move through a distance, work is done by the force. Work done
+by a force is the product of the force applied and the distance through which the force moves.
+        Work done = Force x Distance
+The work done when a force of one newton moves through a distance of 1 metre is one newton metre (Nm).
+This unit of work is called the joule (J).
+        1 joule = 1 Newton metre (Nm)
+
+
+
+
+                                           Fourth Class • Part A1
+                                                    Unit 2 • Chapter 14 • Force, Work, Pressure, Power & Energy
+190
+
+      If a graph of force against distance moved is plotted, then the work done is represented by the area of the
+      graph (Figure 1). Graphical representation very often simplifies work calculations.
+
+      Example 1:
+      A force is uniformly increased from 0 N to 100 N to keep a body moving a distance of 20 m at uniform veloc-
+      ity. Calculate the work done and check results graphically.
+
+      Numerical Solution:
+                               0 N + 100 N
+              Average force = ___________
+                                    2
+                              100
+                            = _____N
+                                 2
+                               = 50 N
+
+                   Work done = Force x Distance
+                               = 50 N x 20 m
+                               = 1000 Nm
+                               = 1000 J
+                               = 1 kJ (Ans.)
+      Graphical Solution:
+      Figure 1          Force Distance Graph for Example 1
+
+
+
+
+                                         1 base x height
+              Area of graph (triangle) = __
+                                         2
+                                       =1__ x 20 m x 100 N
+                                          2
+                                          2000 Nm
+                                        = _____
+                                            2
+                                         = 1000 J
+
+                                         = 1 kJ (Ans.)
+      Example 2:
+      A force of 100 N acting on a body moves it a distance of 10 m. What is the work done by the force on the
+      body?
+
+      Solution:
+              Work done = Force x Distance
+                            = 1000 N x 10 m
+                            = 1000 Nm
+                            = 1 kJ (Ans.)
+
+
+
+
+                                                    Fourth Class • Part A1
+Unit 2 • Chapter 14 • Force, Work, Pressure, Power & Energy                                                         191
+
+Example 3:
+A mass of 50 kg is moved a vertical distance of 20 m. What work will be required?
+The force applied is what is necessary to overcome the force of gravity. (50 kg × 9.81 m/s2)
+
+Solution:
+        Work done = Force (N) x Distance (m)
+                       = (50 kg x 9.81 m/s2 ) x 20 m
+                      = (490.5 N) x 20 m
+                      = 9810 Nm
+                      = 9.81 kJ (Ans.)
+Example 4:
+A pump is required to raise 500 litres of fresh water a vertical distance of 100 m.
+            a) How much work will be done by the pump in raising the water?
+            b) If the pump has an eﬃciency of 50%, how much work must be done on the pump to raise the
+               water?
+
+Solution:
+
+            a) 1 litre of fresh water has a mass of 1 kg. 500 litres have a mass of 500 kg which exert a “weight”
+               or gravitational force of 500 kg × 9.81 m/s2 = 4905 N downwards.
+
+
+        Work done = Force (N) x Distance (m)
+                       = (500 kg x 9.81 m/s2 ) x 100 m
+                      = (4950 N) x 100 m
+                      = 490 500 Nm
+                      = 490.5 kJ (Ans.)
+
+
+                               Work output (Work done by pump)
+            b) % Eﬃciency = ___________________________________
+                            Work input (Work put into pump) x 100 m
+
+                                                 Work output (Work done by pump)
+              Work input (Work put into pump) = ______________________________ x 100 m
+                                                          % Eﬃciency
+
+                                                  = 490.5 kJ x 100 m
+                                                    _______
+                                                       50%
+                                                 = 981 kJ (Ans.)
+
+
+Note:   Twice as much work is put into the pump as is done by the pump.
+
+
+
+
+                                             Fourth Class • Part A1
+                                                Unit 2 • Chapter 14 • Force, Work, Pressure, Power & Energy
+192
+
+      It should be noted here that the work done in pumping water uphill (Figure 2) is not a function of how long
+      the pipe is, but only of the height of the point of pipe discharge measured vertically above the pump out-
+      let.
+      Excessively long pipes or high velocity may reduce the eﬃciency of the system because of friction in the
+      pipe.
+
+      Figure 2          Work Done by Pump
+
+
+
+
+      The actual work done by raising an oil drum from the floor to a loading dock is a function of the drum’s mass
+      and the vertical height of the dock above the floor. A ramp from the floor could be four times as long as the
+      vertical height of the dock, but the actual work performed in rolling a drum up the ramp is not four times as
+      much as the vertical lift. The inclined plane of the ramp helps to raise the drum more slowly and with less
+      force, but the work accomplished is still the same (neglecting small frictional losses).
+      A heavily loaded truck may travel at 100 km/h along flat countryside. When the truck comes to a steep hill,
+      the driver uses lower gears to move the heavy load up the hill, but at a much slower rate. Road, mechanical
+      and wind resistance all play a part in how eﬃciently the truck changes elevation. The end result is still that
+      the mass is raised the vertical height of the hill regardless of how long the road is.
+
+
+
+
+                                                Fourth Class • Part A1
+Unit 2 • Chapter 14 • Force, Work, Pressure, Power & Energy                                                    193
+
+
+
+     O BJECTIVE 2
+     Differentiate between and perform calculations involving gauge, atmospheric and
+     absolute pressure.
+
+
+
+PRESSURE
+The pascal (Pa) is the SI unit for pressure measurement; pressure is a measure of force per unit area. Since
+force is measured in newtons and area is measured in m2, one newton per square metre equals one pascal:
+             1 N/m2 = 1 Pa
+Or          1 kN/m2 = 1 kPa
+
+Example 5:
+If 350 N acts on an area of 0.25 m2, what is the resulting pressure?
+
+Solution:
+
+        Pressure = Force
+                   _____
+                   Area
+                    = 350 N
+                     _______
+                     0.25 m2
+                    = 1400 Pa
+
+                    = 1.4 kPa (Ans.)
+Example 6:
+What force is produced on a rectangular tank wall 1.3 m long and 0.75 m high when a pressure of 150 kPa
+acts upon it?
+Solution:
+        F=PxA
+             = 150 kPa x (1.3 m x 0.75)
+             = 150 kPa x (0.975 m6)
+             = 150 kN/m6 x 0.975 m6
+
+
+
+
+                                          Fourth Class • Part A1
+                                                 Unit 2 • Chapter 14 • Force, Work, Pressure, Power & Energy
+194
+
+
+      ABSOLUTE               GAUGE PRESSURE
+      The force due to the weight of the atmosphere above us produces atmospheric pressure. Assuming that the
+      atmosphere forms an almost perfect sphere around the earth, the higher the elevation, the less atmosphere
+      is above us. Thus, atmospheric pressure decreases with elevation. Obviously, this pressure will also be af-
+      fected by a number of other factors relating to air conditions, such as:
+           • Moisture content (humidity)
+           • Density
+            • Temperature
+      However, on average, the pressure due to the atmosphere at sea level has been measured as 101.3 kPa. This
+      pressure is measured relative to a theoretical “absolute zero” of pressure and to be precise, atmospheric
+      pressure is 101.3 kPa absolute, although, in practice, this term is usually omitted. Since atmospheric pressure
+      is always present on earth, this presence is discounted. Usually, pressure gauges are calibrated to a value of
+      0 kPa; pressures measured with these gauges are actually gauge pressures. Thus, if the absolute pressure of
+      a substance is required, the following equation can be applied:
+              Absolute pressure = Gauge pressure + Atmospheric pressure
+      In thermodynamics, it is important to know the absolute pressure of a system as all pressure tables are
+      quoted in these units.
+
+      Example 7:
+      If the pressure gauge on a steam drum reads 1200 kPa, what is the absolute pressure inside the drum?
+
+      Solution:
+              Absolute pressure = Gauge pressure + Atmospheric pressure
+                                 = 1200 kPa + 101.3 kPa
+                                 = 1301 kPa (Ans.)
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 2 • Chapter 14 • Force, Work, Pressure, Power & Energy                                            195
+
+
+
+  O BJECTIVE 3
+    Differentiate between and perform calculations involving power and different forms of
+    mechanical energy.
+
+
+
+POWER
+Power is the rate of doing work or the quantity of work done per unit of time.
+
+        Power = Work   done
+                __________
+                    Time
+                Nm
+              = ____
+                  s
+              = Joule
+                _____
+                   s
+The unit of power, J/s is called the watt (W).
+
+        1 J/s = 1 watt
+
+As the watt is a small unit of power, the usual unit of power for most applications is the kilowatt.
+
+        1 kilowatt (kW) = 1000 watts
+
+A megawatt is used for very large power outputs.
+
+        1 megawatt (MW) = 1 000 000 watts
+
+                           = 1 000 kW
+Example 8:
+A mass of 50 kg is moved a vertical distance of 20 m in 10 s. What is the power developed?
+
+Solution:
+               Work done = Force (N) x Distance (m)
+                           = (50 kg x 9.81 m/s2 ) x 20 m
+                           = (490.5 N) x 20 m
+                           = 9810 Nm
+                           = 9810 J (Ans.)
+
+        Power developed = Work  done
+                          __________
+                             Time
+                           = 9810 J/10 s
+                           = 981 J/s
+                           = 981 W (Ans.)
+
+
+
+
+                                            Fourth Class • Part A1
+                                                 Unit 2 • Chapter 14 • Force, Work, Pressure, Power & Energy
+196
+
+      Example 9:
+      A pump raises 200 tonnes of fresh water a height of 10 m in 1 hour. What is the power output of the
+      pump?
+
+      Solution:
+                             1 h = 60 min x 60 s/min
+                                 = 3600 s
+                  Distance moved = 10 m
+
+
+                     Work done = Force (N) x Distance (m)
+                                = (200 000 kg x 9.81 m/s2) x 10 m
+                                = 1 962 000 N x 10 m
+                                = 19 620 000 Nm
+                                = 19 620 000 J
+                                = 19 620 kJ
+
+
+                                   Work done
+                   Power output = __________
+                                      Time
+                                  1960  kJ
+                                = _______
+                                   3600 s
+                                = 5.45 kJ/s
+                                = 5.45 kW (Ans.)
+      Example 10:
+      If the eﬃciency of the pump in Example 9 is 80%, what is the power required to drive the pump?
+
+      Solution:
+                            Power output
+               % Eﬃciency = ____________ x 100%
+                             Power input
+                            Power output
+                            ____________
+              Power input =              x 100%
+                             % Eﬃciency
+                          = 5.45 kW X 100%
+                            _______
+                              80%
+                            = 6.81 kW (Ans.)
+      In the Imperial system, the unit of power is called the horsepower. This unit is still sometimes used for elec-
+      tric motor rating.
+              1 horsepower = 746 W
+      Since                  Work , then
+                     Power = _____
+                             Time
+                      Work = Power x Time
+      Work is sometimes expressed in terms of Power x Time.
+      For example:
+              1 Kilowatt hour = Work done when 1 kilowatt of power is exerted for 1 hour
+                        1 kWh = 1 kWh x 1 h
+                               = 1000 W x 3600 s
+                               = 1000 J/s x 3600 s
+                               = 3 600 000 J
+                               = 3.6 MJ
+
+
+                                                 Fourth Class • Part A1
+Unit 2 • Chapter 14 • Force, Work, Pressure, Power & Energy                                                     197
+
+
+ENERGY
+A body possesses energy when it is capable of doing work; thus, energy is the capacity to do work. The basic
+SI unit of energy is the joule, the unit of work when dealing with such forms of energy as:
+     • Thermal
+     • Mechanical
+
+Thermal Energy
+Thermal energy is expressed in J, kJ, MJ or GJ in the SI system.
+
+Mechanical Energy
+There are two forms of mechanical energy:
+     • Potential
+     • Kinetic
+Potential Energy
+Potential energy (PE) is the ability of a body to do work due to its position. For example, water stored in a
+dam contains potential energy due to its position and can be made to do such work as turning a hydroelectric
+alternator. If the water is released, it will flow to a lower point due to the force of gravity.
+            PE = Gravitational force (newtons) x Vertical height (metres)
+              = Mass x g x h, where g is the acceleration due to gravity
+Example 11:
+An object with a mass of 100 kg is at a height of 10 m above the ground. What is its potential energy?
+
+Solution:
+        PE = Mass x Acceleration due to gravity x height
+            = 100 kg x 9.81 m/s2 x 10 m
+            = 9810 Nm
+            = 9810 J (Ans.)
+
+Kinetic Energy
+Kinetic energy (KE) is the ability of a body to do work due to its motion.
+            Mass of the body = m(kg)
+        Velocity of the body = v(m/s)
+Then                           1 mv2(J)
+                          KE = __
+                               2
+
+
+
+
+                                           Fourth Class • Part A1
+                                                    Unit 2 • Chapter 14 • Force, Work, Pressure, Power & Energy
+198
+
+      Example 12:
+      A body with a mass of 100 kg is moving at a velocity of 100 km/h. What is the kinetic energy?
+
+      Solution:
+                  m = 100 kg
+                        100 km x 1000 m/km
+                  v = _____________________
+                      1 h x 60 min/h x 60 s/min
+
+                    = 100 x 1000 m
+                      ____________
+                         3600 s
+                    = 27.78 m/s
+
+                   1 mv2
+              KE = __
+                   2
+                    =1
+                     __ x 100 kg x (27.78 m/s)2
+                     2
+                    =1__ x 100 kg x 771.73 m2s2
+                      2
+                    = 38 586.5 J
+                    = 38.5865 kJ (Ans.)
+
+      Transformation of Mechanical Energy
+      Potential energy can be transformed to kinetic energy; the law of conservation of energy states that energy
+      cannot be created or destroyed but can change its form.
+              Loss in PE = Gain in KE (or vice versa)
+      This is a useful relationship for solving many problems.
+
+      Example 13:
+      A resting block with a mass of 50 kg is allowed to fall from rest from a height of 10 m. What will be its velocity
+      upon striking the ground?
+
+      Solution:
+              Potential energy = Mass x Acceleration due to gravity x Height
+                                  = 50 kg x 9.81 m/s2 x 10 m
+                                  = 4905 Nm
+                                  = 4905 J (Ans.)
+
+
+
+
+                                                    Fourth Class • Part A1
+Unit 2 • Chapter 14 • Force, Work, Pressure, Power & Energy                                                   199
+
+
+After falling, its entire PE is transformed into KE due to the block being at zero height above the ground.
+              Loss in PE = Gain in KE
+                           1 mv2
+                 4905 J = __
+                           2
+
+                           =1
+                            __ x 50 kg x v2
+                            2
+
+               4905  J x 2 = v2
+               _________
+                  50 kg
+                  ______J = v2
+                   9810
+                   50 kg
+                  196.2 J = v2
+                 _______
+                    kg
+                        v2 = 196.2 J/kg
+                           = 196.2 Nm/kg
+                           = 196.2 kgm2/s2/kg
+                           = 196.2 m2/s2
+                                __________
+                            √
+                       v = 196.2 m2/s2
+                           = 14.01 m/s (Ans.)
+At the moment of striking the ground, the PE will be zero and the KE at maximum. The velocity will be
+14.01 m/s when the block strikes the ground.
+At 5 m above the ground, half of its PE will have been converted into KE. Thus, at 5 m:
+        PE = KE
+        PE = 1
+             __ x 4905 J
+             2
+        PE = 2452.5 J
+
+
+Example 14:
+A body with a mass of 60 kg is moving upward at 10 m/s. What is the height that this body could attain to
+before it comes to rest (ceases climbing)?
+
+Solution:
+              Mass = 60 kg
+        Gain in PE = Loss in KE
+               PE = m x Acceleration due to gravity x Height
+                   = 3000 J
+                                   PE
+            Height = __________________________
+                     m x Acceleration due to gravity
+                  =        3000 J
+                    _______________
+                     60 kg x 9.81 m/s2
+                      3000 kgm/s2m
+                  = ______________2
+                     60 x 9.81 kgm/s
+                  =  3000
+                    _______m
+                      588.6
+                  = 5.10 m (Ans.)
+
+
+
+
+                                              Fourth Class • Part A1
+

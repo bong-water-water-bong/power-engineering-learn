@@ -1,0 +1,1127 @@
+Part B2                              CHAPTER 1
+
+             Steam Turbine
+      Principles and Design
+
+
+    Here is what you w i l l be able to do when you complete each objective:
+
+       1. Explain impulse turbine operating principles. Describe convergent and
+          divergent nozzles, and the pressure-velocity profiles through an impulse
+          section.
+       2. Explain reaction turbine operating principles and describe the pressure-
+          velocity profiles through reaction blading.
+       3. Explain pressure, velocity, and pressure-velocity compounding of impulse
+          turbines. Describe the pressure-velocity profiles and the purpose and
+          applications of each.
+       4. Explain the purpose, general operating principles and arrangement for each of
+          the following turbine types: condensing, condensing-bleeder, backpressure,
+          extraction, topping, mixed-pressure, cross-compounded and tandem
+          compounded.
+       5. Describe the designs of typical turbine casings and state the purpose and
+          location of casing fittings, including drains and sentinel valves. Describe the
+          designs and principles of casing/shaft seals.
+       6. Describe the designs and applications of disc and drum rotors. Describe
+          methods of rotor and casing blade attachment and explain blade-sealing
+          arrangements.
+       7. Explain thrust in a large turbine and describe methods to offset thrust,
+          including thrust bearings, dummy piston, and thrust-adjusting gear.
+       8. Identify typical designs and components for small and large industrial turbines.
+          Explain typical size/capacity rating specifications and explain typical
+          applications.
+
+                                                                            1
+                                         Chapter 1 • Steam Turbine Principles and Design          3
+
+
+
+
+ OBJECTIVE 1
+Explain impulse turbine operating principles. Describe convergent
+and divergent nozzles, and the pressure-velocity profiles through an
+impulse section.
+
+
+
+
+IMPULSE TURBINE OPERATING PRINCIPLES
+
+
+If steam at high pressure is allowed to expand through a stationary nozzle, the
+result will be a drop in the steam pressure and an increase in steam velocity. In
+fact, the steam will issue from the nozzle in the form of a high-speed jet. If this
+high velocity steam is applied to a properly shaped turbine blade, it will change in
+direction due to the shape of the blade, which is shown in Fig. 1. The effect of
+this change, in direction of the steam flow, will be to produce an impulse force,
+marked “F” in Fig. 1, on the blade, causing it to move. If the blade is attached to
+the rotor of a turbine, then the rotor will revolve.
+
+                                                                                       FIGURE 1
+                                                                                       Impulse Turbine Blade
+                                                                                       Section
+
+
+
+
+In Fig. 1, a force applied to the blade is developed by causing the steam to
+change direction of flow (Newton's 2nd Law - change of momentum). The
+change of momentum produces the impulse force. In an actual impulse turbine,
+there are a number of stationary nozzles and the moving blades are arranged
+completely around the rotor.
+
+Impulse Turbine Nozzles and Buckets
+
+Fig. 2 shows a cutaway of impulse turbine nozzles and buckets. The bucket or
+moving blade on the rotor converts the kinetic energy of the steam into
+mechanical energy, which causes a rotation of the shaft.
+       4      B2 • Third Class • SI Units
+
+
+
+FIGURE 2
+Impulse Turbine
+Nozzles And Buckets
+
+
+
+
+                       This turbine has the disadvantages of very high speed with extremely high
+                       centrifugal force, and high friction losses due to the high steam velocity.
+
+                        STEAM NOZZLES
+
+
+                       Nozzles are usually constructed of Monel metal formed over special dies. Monel
+                       metal is a high tensile strength nickel-copper alloy. Each nozzle is individually
+                       designed for proper expansion of steam at the pressure and temperature
+                       specified. Steam passages to the nozzles are outside the casing. The following
+                       two types of nozzles are used for steam turbines:
+
+                               • Convergent
+                               • Convergent-divergent
+
+                       Convergent Nozzle
+
+                       The convergent nozzle, as shown in Fig. 3, is used for small pressure drops. As
+                       the pressure drop across the nozzle is increased, the steam velocity also increases,
+                       but only to a specific exit pressure called the “critical pressure”, which is 0.577
+                       times the inlet pressure. With a decrease in the exit pressure to a pressure below
+                       the critical pressure, any extra energy that is added goes into the formation of
+                       eddy currents at the nozzle exit, rather than increasing steam velocity.
+                                        Chapter 1 • Steam Turbine Principles and Design        5
+
+
+
+                                                                                    FIGURE 3
+                                                                                    Convergent Nozzle
+
+
+
+
+Convergent-Divergent Nozzle
+
+When large pressure drops are required, a convergent-divergent nozzle, Fig. 4, is
+used. The pressure at the narrowest part of the nozzle, the throat of the nozzle,
+should be at the critical pressure. The pressure continues to drop in the
+divergent part of the nozzle, which is designed so it has increasing volume to
+match the increase in steam volume as the pressure decreases. A properly
+designed convergent-divergent nozzle can handle any pressure drop, to produce
+the calculated steam velocity, without eddy currents.
+
+                                                                                    FIGURE 4
+                                                                                    Convergent-Divergent
+                                                                                    Nozzle
+       6      B2 • Third Class • SI Units
+
+
+
+
+                        IMPULSE TURBINE PRESSURE-VELOCITY PROFILE
+
+
+                       Fig. 5 shows the nozzle and blade arrangement in a simple impulse turbine and
+                       the graph in the figure indicates how the pressure and the velocity of the steam
+                       change as the steam passes through first the stationary nozzles and then the
+                       moving blades. Note that the pressure drops and the velocity increases as the
+                       steam passes through the nozzles. Then, as the steam passes through the
+                       moving blades, the velocity drops but the pressure remains the same.
+
+                       The fact that the pressure does not drop across the moving blades is the
+                       distinguishing feature of the impulse turbine. The pressure, at the inlet to the
+                       moving blades, is the same as the pressure at the outlet from the moving blades.
+
+FIGURE 5
+Impulse Turbine
+                                         Chapter 1 • Steam Turbine Principles and Design         7
+
+
+
+
+OBJECTIVE 2
+Explain reaction turbine operating principles and describe the
+pressure-velocity profiles through reaction blading.
+
+
+
+
+REACTION TURBINE OPERATING PRINCIPLES
+
+
+If the moving blades of a turbine are shaped in such a way that the steam
+expands and drops in pressure as it passes through them, then a reaction will be
+produced which gives a force to the blades. This reaction effect can be
+illustrated by considering a container filled with high-pressure steam, as shown in
+Fig. 6. If there is not an escape opening or nozzle for the steam, then the
+pressure will be the same on all walls of the container and the container will
+remain at rest. If, however, the container has an escape opening or nozzle, then
+steam will expand through the opening and drop in pressure. As a result, there
+will be an unbalanced pressure on the wall opposite to the opening and a
+reaction force “R” will be produced, causing the container to move.
+
+                                                                                      FIGURE 6
+                                                                                      Reaction Effect
+       8         B2 • Third Class • SI Units
+
+
+
+                          Fig. 7 shows a diagram of this principle applied to a turbine drive.
+
+FIGURE 7
+Pure Reaction Turbine
+
+
+
+
+                          A reaction turbine has rows of stationary blades alternating with rows of moving
+                          blades. The steam expands first in the stationary blades where it gains some
+                          velocity as it drops in pressure. It then enters the moving blades where its
+                          direction of flow is changed, thus producing a force on the blades. This force is
+                          produced in accordance with Newton’s Third Law of Motion, which states that
+                          every action has an equal and opposite reaction. This sequence is repeated as the
+                          steam passes through additional rows of stationary and moving blades.
+
+                          Reaction Blading
+
+                          Referring to Fig. 8, steam turbine reaction blading has a more rounded form than
+                          impulse blading. A reaction blade is characterized by a large entrance angle of
+                          almost 90° and a small discharge angle. The leading edge is rounded in
+                          distinction to the sharp leading edge of impulse blading, as shown in Fig. 1. The
+                          blade has a long, tapering trailing edge, with the convex side becoming straight,
+                          or nearly so.
+FIGURE 8
+Reaction Blade
+                                       Chapter 1 • Steam Turbine Principles and Design        9
+
+
+
+REACTION TURBINE PRESSURE-VELOCITY PROFILE
+
+
+Fig. 9 shows the blade arrangement and the pressure and velocity changes of the
+steam in a reaction turbine. The steam pressure drops across both the stationary
+and the moving blades while the absolute velocity rises in the stationary blades
+and drops in the moving blades.
+
+The distinguishing feature of the reaction turbine is the fact that the pressure
+does drop across the moving blades. In other words, there is a pressure
+difference between the inlet to the moving blades and the outlet from the
+moving blades.
+
+                                                                                   FIGURE 9
+                                                                                   Reaction Turbine
+
+
+
+
+Special Aspects of Reaction Turbines
+       •   There is a difference in pressure across the moving blades. The
+           steam will therefore tend to leak around the edges of the blades
+           instead of passing through them. Blade clearances therefore must be
+           kept to a minimum.
+
+       •   Due to pressure drop across the moving blades, an unbalanced thrust
+           will be developed upon the rotor and some arrangement must be
+           made to balance this.
+10   B2 • Third Class • SI Units
+
+
+
+
+               OBJECTIVE 3
+               Explain pressure, velocity, and pressure-velocity compounding of
+               impulse turbines. Describe the velocity/pressure profiles and the
+               purpose and applications of each.
+
+
+
+               IMPULSE TURBINE STAGING
+
+
+              In order for the steam to give up all its kinetic energy to the moving blades in an
+              impulse turbine, the steam should leave the moving blades at the lowest possible
+              velocity, ideally at zero absolute velocity. This condition occurs if the blade
+              velocity is equal to one-half the steam velocity.
+              If the steam is expanded from admission pressure down to the final exhaust
+              pressure in a single set of nozzles (single stage), the velocity of the steam leaving
+              the nozzles could be approximately 1100 m/s. In order to be efficient, the blade
+              velocity would have to be about 550 m/s. This would require excessively high
+              rotational speed of the turbine rotor and failure, due to high centrifugal forces, is
+              likely. High friction losses in the nozzles and blading would occur due to the
+              excessively high steam velocity.
+              In order to reduce the steam and blade velocity, the following methods may be
+              used:
+
+                      •   Pressure Compounding
+                      •   Velocity Compounding
+                      •   Pressure-Velocity Compounding
+              Pressure Compounding
+              Pressure compounding reduces the steam and blade velocity by allowing the
+              steam pressure to drop in two or more stages. Two or more impulse turbines are
+              used inside a single casing. A set of stationary nozzles followed by a rotor disc
+              with blades is called a pressure-compounded stage.
+              The nozzle and blade arrangement for a pressure compounded impulse turbine is
+              shown in Fig. 10. As the steam passes through the first set of nozzles, the
+              pressure drops and the velocity increases. The steam next passes through the
+              moving blades, where the pressure will remain near constant and the steam
+              velocity will drop to near zero. The second set of stationary nozzles will result in
+              a further drop in pressure and an increase in velocity of the steam. The second
+              set of moving blades will again cause a drop in steam velocity while the pressure
+              remains constant.
+                                         Chapter 1 • Steam Turbine Principles and Design        11
+
+
+The expansion of the steam from boiler pressure to exhaust pressure is carried
+out in a number of stages. Thus, each stage has a set of nozzles and a row of
+moving blades. The rows of moving blades are separated from each other by
+partitions or diagrams, into which the nozzles are set.
+
+The advantages of these types of turbines are increased efficiency due to
+decreased friction losses, and reduced centrifugal forces. As well, for a given
+rotational speed, it can be designed for a wide range of inlet steam conditions.
+
+                                                                                       FIGURE 10
+                                                                                       Pressure Compounded
+                                                                                       Impulse Turbine With
+                                                                                       Pressure Velocity
+                                                                                       Graph
+
+
+
+
+Velocity Compounding
+
+The velocity-compound turbine, as shown in Fig. 11, consists of a set of
+stationary nozzles, and a rotor with two sets of rotating blades, separated by a set
+of stationary blades. The total steam pressure drop occurs in the set of stationary
+nozzles. The first set of rotating blades reduces the steam velocity by
+approximately one half. The stationary blades then redirect the steam, with little
+loss of velocity, to the second set of rotating blades. As the steam passes
+through the second set of rotating blades, the velocity drops to the exit velocity.
+The pressure remains constant across the three sets of blades.
+      12      B2 • Third Class • SI Units
+
+
+
+                       The result of reducing the velocity of the steam in two stages is that the speed of
+                       the rotating blades is one half the speed of the blades of a simple impulse turbine
+                       (assuming that all other factors are unchanged). The blades of the second
+                       rotating set are approximately twice the size of the first set. Since the same
+                       volume of steam passes through both sets of blades, the velocity of the steam
+                       entering the second set of blades is one half of the velocity entering the first set.
+
+FIGURE 11
+
+Velocity Compounded
+Impulse Turbine With
+Pressure Velocity
+Graph
+
+
+
+
+                       Pressure-Velocity Compounding
+
+                       A pressure-velocity compounded turbine reduces the steam pressure and velocity
+                       in two or more steps. The pressure-velocity compounded impulse turbine is a
+                       number of pressure-velocity turbines, in series in a single casing, as shown in Fig.
+                       12. As the graph shows, the pressure drop, from inlet to condenser, is divided
+                       between two sets of nozzles, with each set of nozzles supplying a velocity-
+                       compounded turbine. The pressure and velocity graphs are the same, for the
+                       two velocity compounded stages, except for the pressure drop between the
+                       stages.
+
+                       The advantage of pressure-velocity compounding is that high steam pressures
+                       can be used to obtain relatively low rotational speeds.
+                                        Chapter 1 • Steam Turbine Principles and Design       13
+
+
+
+                                                                                     FIGURE 12
+                                                                                     Pressure Velocity
+                                                                                     Compounded Impulse
+                                                                                     Turbine With Pressure
+                                                                                     Velocity Graph
+
+
+
+
+IMPULSE TURBINE APPLICATIONS
+
+
+For large impulse turbines, it is very common to have a velocity compounded
+first stage, followed by several pressure-compounded stages in the same casing.
+The design, shown in Fig. 12, is a combination of velocity compounding and
+pressure compounding. Each element of the pressure compounding or stage
+contains a complete example of velocity compounding.
+
+The portion of the turbine, shown in Fig. 13, has one velocity and four pressure
+stages. The graph above the cross-section of the nozzles and blades shows how
+the pressure and velocity change as the steam passes through the turbine. The
+pressure drops as the steam expands in the nozzles but remains constant as it
+passes through the moving blades.
+
+The first stage is designed for greater pressure drop than the remaining stages,
+therefore, the velocity of the steam leaving the first nozzle is much higher. This
+higher velocity can be used to produce work if it is reduced in two steps. Hence,
+in this stage there are usually two rows of moving blades and an intermediate
+row of stationary guide blades. The steam velocity decreases in both rows of
+moving blades and remains constant in the guide vanes.
+      14       B2 • Third Class • SI Units
+
+
+
+FIGURE 13
+Impulse Turbine With
+Velocity And Pressure
+Stages
+                                    Chapter 1 • Steam Turbine Principles and Design        15
+
+
+
+
+OBJECTIVE 4
+Explain the purpose, general operating principles and arrangement
+for each of the following turbine types: condensing, condensing-
+bleeder, backpressure, extraction, topping, mixed-pressure, cross-
+compounded and tandem compounded.
+
+
+
+TYPES OF TURBINES
+
+
+Turbines fall into two major categories, condensing and non-condensing (or
+back-pressure). Condensing turbines exhaust steam at pressures below
+atmospheric, and non-condensing turbines exhaust at or above atmospheric
+pressure. Four basic types of turbines are shown in Fig. 14.
+
+                                                                               FIGURE 14
+                                                                               Basic Types of
+                                                                               Turbines
+                                                                               (Courtesy of United
+                                                                               Technologies – Elliott)
+
+
+
+
+Many arrangements are possible when installing turbines in power plant
+applications. Fig. 15 illustrates some of the common applications.
+16   B2 • Third Class • SI Units
+
+
+
+              Non-Condensing (Back Pressure) Turbine (Fig. 15A)
+
+              This type of turbine is used when all, or practically all the exhaust steam from the
+              turbine, can be used for process or heating. This design is used primarily in
+              process plants and acts as a reducing station between a boiler and a process
+              steam header. A regulating station, maintaining the process steam header at the
+              required pressure, controls the exhaust steam pressure. The process steam
+              pressure is kept constant and the generator output depends upon the demand for
+              process steam. The turbine may also have bleed points (points at which steam is
+              drawn off before the turbine exhaust), and if so, it is called a backpressure
+              bleeder turbine.
+
+              Condensing Turbine (Fig. 15B, I)
+
+              This type of steam turbine is used when exhaust steam from the turbine cannot
+              be utilized and power must be generated on a minimum amount of steam.
+              Condensing turbines are used primarily as a drive for an electric generator in a
+              power plant. These units exhaust steam, at less than atmospheric pressure, to a
+              condenser where the steam is condensed by cooling water. The condensate is
+              returned to the boiler, as feed water.
+
+              Condensing Bleeder Turbine (Fig. 15C)
+
+              The condensing bleeder turbine reduces condenser losses by bleeding off steam
+              at one or more points of the turbine. The bleed steam is used to heat the feed
+              water. Up to 2% of the total steam may be bled off.
+
+              Mixed Pressure Condensing Turbine (Fig. 15D)
+
+              Mixed pressure turbines have excess process steam applied to the low-pressure
+              part of the turbine. These turbines may have steam, at boiler pressure, added to
+              the high-pressure part of the turbine, as required to handle the generator load.
+
+              Extraction Turbines (Fig. 15 E, F, G)
+
+              This design is used primarily in process plants where the exhaust steam from the
+              turbine, can be used for process or heating. In extraction turbines, steam is
+              extracted at one or more points, at constant pressure. Extraction turbines may
+              be single or double extraction condensing turbines, or single or double extraction
+              backpressure turbines. The turbines may also have bleed points for feed water
+              heating.
+
+              Topping Turbines (Fig. 15 H)
+              Topping turbines have been used when old, low-pressure boilers are replaced
+              with new high-pressure boilers. The turbine is a backpressure turbine for
+              mechanical drive or electrical power generation and is usually custom built for
+              specific customer requirements.
+                                        Chapter 1 • Steam Turbine Principles and Design      17
+
+
+
+                                                                                    FIGURE 15
+                                                                                    Turbine Types
+
+
+
+
+Cross Compound Turbines
+
+Cross compound turbines, are large turbines with a generator on each turbine
+shaft. The steam flows through the high-pressure turbine, as shown in Fig. 16
+and then exhausts to the low-pressure turbine. Cross compounding for large
+units have the advantage of being easier to construct two half-sized generators
+than one large unit. Fig. 17 is also a cross-compound turbine, but with the steam
+entering the middle of the low-pressure turbine and flowing to each end.
+
+                                                                                    FIGURE 16
+                                                                                    Cross-Compound
+                                                                                    Turbine
+
+
+
+
+                                                                                    FIGURE 17
+                                                                                    Cross-Compound
+                                                                                    Turbine With Double
+                                                                                    Flow Low Pressure
+                                                                                    Turbine
+      18    B2 • Third Class • SI Units
+
+
+
+                     Tandem Compound Turbines
+
+                     Tandem compound turbines, as shown in Fig. 18, are large turbines coupled
+                     together on a single shaft and applied to one generator. The steam flows
+                     through the turbines from high-pressure turbine to low-pressure turbine.
+FIGURE 18
+Tandem-Compound
+Turbine
+                                         Chapter 1 • Steam Turbine Principles and Design   19
+
+
+
+
+ OBJECTIVE 5
+Describe the designs of typical turbine casings and state the
+purpose and location of casing fittings, including drains and sentinel
+valves. Describe the designs and principles of casing/shaft seals.
+
+
+
+TURBINE CASINGS
+
+
+Turbine casings must resist distortion under the operating conditions of high
+pressures and temperatures so that the small running clearances of the blading
+and labyrinth glands will remain constant, and that the alignment of the turbine
+rotor will not be adversely affected.
+
+Split Casings
+
+Horizontal split casings or cylinders are used to facilitate assembly and
+inspection. This is not ideal as the heavy flanges of the joints are slow to follow
+the temperature changes of the cylinder walls.
+
+The casings are made of thick material in order to withstand the high pressures
+and temperatures to which they are exposed. It is general practice to let the
+thickness of walls and flanges decrease from inlet to the exhaust end.
+
+Large casings, for low-pressure turbines, are welded plate construction. Smaller
+low-pressure casings are cast iron, which may be used for temperatures up to
+230°C. Casings for intermediate pressures are made of cast carbon steel able to
+withstand temperatures up to 425°C. The high pressure, high temperature
+casings used with temperatures above 550°C, are made of cast alloy steel with
+3% chromium and 1% molybdenum.
+
+The reason for using different casing materials is that materials, at the given
+maximum temperatures and under constant pressure, continue to deform with
+very slowly increasing strain of the material. This phenomenon is called “creep”.
+
+The casing joints are made steam tight without the use of gaskets by matching
+the machined flange faces very closely. The bolt holes in the flanges are drilled
+for smoothly fitting bolts, but dowel pins are often used to secure exact
+alignment of the flange joint. A boring mill then machines the assembled casing
+inside; grooves are made for the diaphragms (for impulse turbines) or for
+stationary blades (reaction turbines). The casing is also bored for shaft seals and
+in many cases for the bearings also.
+      20      B2 • Third Class • SI Units
+
+
+
+                       For high-pressure casings, the flanges must be very thick. Consequently, they
+                       will heat up much more slowly than the casing walls. Flange heating is often
+                       used in order to assist the heating of these flanges. Steam flows through
+                       machined channels between the flanges or through holes drilled axially through
+                       the upper and lower flanges.
+
+                       Fig. 19 shows the lower section of a horizontally split casing. The centerline
+                       support allows the casing to expand and contract evenly while maintaining
+                       alignment, at all times.
+
+FIGURE 19
+Turbine Lower Casing
+and Support
+
+
+
+
+                       Double Casings
+
+                       Double casings are used for very high steam pressure applications. The high
+                       pressure is applied to the inner casing, which is open at the exhaust end, letting
+                       the turbine exhaust to the outer casing. The pressure is divided between the
+                       casings, and more importantly, so is the temperature. Therefore, the thermal
+                       stresses on casings and flanges are greatly reduced. Fig. 20 shows a double shell
+                       HP turbine casing.
+
+FIGURE 20
+Double-Shell HP
+Casing
+                                        Chapter 1 • Steam Turbine Principles and Design        21
+
+
+
+CYLINDER CASING DRAINS
+
+
+Increased steam pressure and the higher temperatures of modern turbines have
+decreased the percentage of wetness of the steam at the exhaust end. 14%
+wetness is generally taken as the maximum allowable. The shape of the cylinder
+casing allows this water to drain to the condenser but special draining grooves
+are arranged in the cylinder casing to help remove this water more effectively.
+An example of this type of draining arrangement is illustrated in Fig. 21.
+
+                                                                                     FIGURE 21
+                                                                                     Cylinder Casing
+                                                                                     Drainage
+
+
+
+
+SENTINEL VALVES
+
+
+Fig. 22 illustrates a non-condensing steam turbine, which has found wide
+application in the petroleum and pulp and paper industry as a prime mover. A
+sentinel valve, located on top of the casing, will discharge steam to the
+atmosphere when excessive backpressure exists within the casing. This will
+prevent the possibility of a failure due to the exhaust valve being closed, during
+startup.
+
+Drains are provided on the steam chest and casing for removal of condensate,
+during startup.
+       22      B2 • Third Class • SI Units
+
+
+
+FIGURE 22
+Industrial Steam
+Turbine
+
+
+
+
+                         SHAFT SEALS
+
+
+                        Shaft seals must be provided in order to prevent, or at least, reduce steam leakage
+                        where the shafts extend through the casings. Also, when low-pressure turbines
+                        are under vacuum, the seals must prevent air from leaking into the casing.
+
+                        Carbon Ring Seal
+
+                        On small turbines, ordinary soft packing or carbon rings may be used. The
+                        carbon ring, shown in Fig. 23, is made up of three segments, butting together
+                        tightly, under the pressure of a garter spring. The spring encircles the ring,
+                        allowing some radical adjustment, but preventing axial movement.
+                                           Chapter 1 • Steam Turbine Principles and Design          23
+
+
+
+                                                                                          FIGURE 23
+                                                                                          Carbon Ring Seal
+
+
+
+
+Labyrinth Seals
+
+The rings may also create heat, when riding on the shaft. Because of this, carbon
+rings are limited to shafts less than 150 mm in diameter. For large turbines,
+labyrinth seals are used. The labyrinth seal has a number of rings, 1 to 2 mm
+thick, stationary only to the shaft and tapered at the outer periphery to a sharp
+edge with a minute clearance to the casing. The rings are made of either brass or
+stainless steel. The sharp edge gives better sealing and rubs off easily without
+excessive heating, in case of a slightly eccentric shaft. Fig. 24 illustrates different
+types of labyrinth seals.
+
+                                                                                          FIGURE 24
+                                                                                          Different Types of
+                                                                                          Labyrinth Seals
+
+
+
+
+Water Seals
+
+High pressure turbines, which operate at pressures above 10 000 kPa, have a
+sealing problem since a straight labyrinth seal for this pressure would be
+extremely long or have excessive steam leaking through. This problem can be
+solved by using a series of steam pockets between sets of labyrinth seals. The
+steam pockets are exhausted to several different locations, such as feed water
+heater steam extraction lines and the turbine exhaust.
+
+Neither the carbon rings nor labyrinth shaft seals prevent all leakage. If a
+positive or leak proof seal is needed, a water seal, as shown in Fig. 25, may be
+installed. The water seal consists of an impeller on the turbine shaft, which
+rotates in a casing, which is filled with water. The water is thrown out from the
+impeller and forms a leak proof water barrier. Water seals are mainly applied to
+      24      B2 • Third Class • SI Units
+
+
+
+                       low-pressure glands to guard against air infiltration, but they may also be applied
+                       as the final seal for high pressure and intermediate pressure glands.
+
+                       The water seal cannot operate properly at low speed. Therefore, gland steam
+                       must be applied for sealing during start up until the turbine speed is high enough
+                       for the water impeller to produce sufficient pressure for sealing. Water seals are
+                       supplied with clean, cool condensate from the condensate extraction pump
+                       discharge. The water may be supplied directly or via a head tank with an
+                       automatic level control. Labyrinth packing is attached to the casing to reduce
+                       water leakage and also to reduce steam turbine leakage, in case of seal failure.
+
+FIGURE 25
+Water Sealed Gland
+                                         Chapter 1 • Steam Turbine Principles and Design   25
+
+
+
+
+OBJECTIVE 6
+Describe the designs and applications of disc and drum rotors.
+Describe methods of rotor and casing blade attachment and explain
+blade-sealing arrangements.
+
+
+
+DISC ROTORS
+
+
+The impulse turbine, which operates with a pressure drop across the stationary
+blades, must have seals between stationary blades and the rotor. The smaller the
+sealing areas the smaller the leakage, therefore, the stationary blades are mounted
+in diaphragms with labyrinth seals around the shaft. This type of construction
+requires a disc rotor design.
+
+The disc rotor is made up of a number of separately-forged discs or wheels and
+the hubs of these wheels are shrunk or keyed onto the central shaft. The outer
+rims of the wheels have suitable grooves machined to allow for attaching the
+blades. The shaft is sometimes stepped so that the wheel hubs can be threaded
+along to their correct positions. Suitable clearances are left between the hubs to
+allow for expansion axially along the line of the shaft.
+
+Under operating conditions, the temperature of the wheels may rise quicker than
+that of the shaft and this might tend to make the wheel hubs become loose. To
+avoid any such danger, considerable care is taken during construction of the
+rotor to ensure that the wheels are shrunk on tight and correctly stressed. Fig. 26
+illustrates a disc type of rotor which is the type used in the LP (Low Pressure)
+cylinder of most designs of large turbines.
+      26          B2 • Third Class • SI Units
+
+
+
+FIGURE 26
+Disc Type Rotor
+
+
+
+
+                           All large disc rotors are machined from a solid forging of nickel steel, as shown
+                           in Fig. 27. This produces a strong, fully balanced rotor. But, this type of
+                           construction is expensive, as the weight of the final rotor is approximately 50%
+                           of the initial forging. Small disc rotors have shaft and discs made in separate
+                           pieces with the discs shrunk onto the shaft. The bore of the disc is made 0.1%
+                           smaller in diameter than the shaft. The discs are then heated until they easily
+                           slide along the shaft and are located in their final position on the shaft and shaft
+                           key. A small clearance between the discs prevents thermal stress in the shaft.
+                                          Chapter 1 • Steam Turbine Principles and Design         27
+
+
+
+                                                                                        FIGURE 27
+                                                                                        Solid Forged Disc
+                                                                                        Rotor
+
+
+
+
+DRUM ROTORS
+
+
+The reaction turbine has a pressure drop across both the moving blades and the
+stationary blades. The use of a disc rotor would create a large axial thrust across
+each disc. The application of a drum rotor, as shown in Fig. 28, eliminates the
+axial thrust caused by the discs, but not the axial thrust caused by the differential
+pressure across the moving blades.
+
+The hollow drum rotor, as shown in Fig. 28, is made of two or more pieces. For
+good balance, the drum must be machined both outside and inside and the drum
+must be opened at one end. The second part of the rotor is the drum end cover
+with shaft. The end cover is made with a shrink fit and welded.
+
+                                                                                        FIGURE 28
+                                                                                        Hollow Drum Rotor
+
+
+
+
+A fairly light and rigid drum rotor may be manufactured from discs welded
+together to form a drum, as shown in Fig. 29. Before welding, the rotor is
+heated by induction heating. Then the welding is performed with automatic
+welding machines using the “Argon Arc” process, where the arc burns in an
+argon atmosphere.
+      28      B2 • Third Class • SI Units
+
+
+
+FIGURE 29
+Welded Drum Turbine
+Rotor
+
+
+
+
+                        BLADE ATTACHMENT
+
+
+                       The stationary blades or nozzles, in an impulse turbine, are mounted in
+                       diaphragms, as shown in Fig. 30. The diaphragm is made in two halves, one half
+                       being stationary to the upper half of the cylinder casing and the other half
+                       diaphragm to the lower half cylinder casing. The diaphragms are secured in the
+                       cylinder casing by means of keys.
+
+FIGURE 30
+Built-Up Diaphragm
+                                         Chapter 1 • Steam Turbine Principles and Design       29
+
+
+The HP (High Pressure) moving blades, for impulse type turbines are machined
+from a solid bar and the roots and spacers formed with the blade. This is
+illustrated in Fig. 31. This type of construction avoids the use of distance pieces
+or packers when assembling the blades to the wheels. Tangs are left at the tips
+of the blades so that when fitted in position in the wheel the shrouding can be
+attached. The shrouding is made from sections of metal strip punched with
+holes to correspond with the tangs. The strip is passed over the tangs, which are
+then splayed out to secure the strip in position. The shrouding is fitted in
+separate sections to allow for expansion.
+
+There is not any pressure drop across the moving blades of an impulse type
+turbine. Therefore, the sealing arrangements are not of such great importance as
+in the reaction type. The shrouding on the impulse blading helps to guide the
+steam through the moving blades, allowing larger radial clearance, as well as
+strengthening the assembly.
+
+                                                                                      FIGURE 31
+                                                                                      Stages In The
+                                                                                      Manufacture Of HP
+                                                                                      Impulse Type Moving
+                                                                                      Blades
+
+
+
+
+BLADE SEALING
+
+
+The stationary blades in reaction turbines are fitted into grooves in the casing
+halves with the use of keys, as shown in Fig. 32 and Fig. 33, which lock the
+blades in place. In some cases, the blades have keys or serrations on one side of
+the root. A calking strip, on the other side of the root, is used to tighten the
+blades solidly in the grooves. The blades are often supplied with a shroud band
+with radial and/or axial sealing strips, to minimize leakage losses.
+      30      B2 • Third Class • SI Units
+
+
+
+FIGURE 32
+Drum Type Rotor With
+Shrouded Blades
+
+
+
+
+FIGURE 33
+Drum-Type Rotor With
+Tip-Sealed Blades
+
+
+
+
+                       Blade seals may be used on impulse turbines to help direct steam flow in high-
+                       pressure stages and prevent leakage across the stages. Blade sealing is used
+                       principally in reaction turbines to retard leakage across the blade tips, as there is a
+                       pressure difference across this type of blade. The thin edges and sealing strips
+                       permit close running clearances with little hazard from accidental contact. In
+                       effect, the seals allow close running clearances with relatively large clearances
+                       between heavy parts. Seal strips are often of chrome-iron alloy; the strips are
+                       rolled to shape and held in grooves by soft steel caulking strips.
+                                          Chapter 1 • Steam Turbine Principles and Design   31
+
+
+
+
+ OBJECTIVE 7
+Explain thrust in a large turbine and describe methods to offset
+thrust, including thrust bearings, dummy piston, and thrust-adjusting
+gear.
+
+
+
+
+TURBINE THRUST
+
+
+In an impulse turbine, the pressure of the steam drops in the stationary nozzles
+and therefore, theoretically, the steam pressures on both sides of the moving
+blades are equal. For this reason, there is little tendency for the steam to exert an
+axial thrust on the shaft. However, there is always a small thrust in an impulse
+turbine, which tends to displace the shaft in an axial direction. This thrust must
+of course be counteracted since failure to do so would result in contact between
+the moving and stationary parts of the turbine with disastrous results.
+
+The reaction turbine presents an entirely different picture. In this instance, there
+is a considerable pressure drop across each row of moving blades. As a result, an
+end thrust is imparted to the turbine shaft by each row of blades. This thrust is
+in addition to the thrust that is developed by the rotation of the shaft. One
+method of reducing the end thrust to zero is the double-flow principle of turbine
+design in which steam is admitted to a point midway along the turbine casing,
+after which it divides and flows axially in both directions. Opposing rows of
+blading are mounted on either side of the steam inlet and hence the equal end
+thrusts developed in these blades counteract each other since they are in
+opposing directions.
+
+There are various methods that are employed to offset this thrust. They include
+the use of:
+
+        •   Thrust bearings
+        •   Dummy pistons
+        •   Thrust adjusting gear
+
+Thrust Bearings
+
+The main purposes of the thrust bearing are:
+
+        •   To keep the rotor in an exact position in the casing
+        •   To absorb any axial thrust on the rotor
+       32      B2 • Third Class • SI Units
+
+
+
+                        From the thrust bearing the shaft must be free to expand in either direction,
+                        thus, the shaft can have only one thrust bearing. The thrust bearing should be
+                        located at the steam inlet where the blade clearances are most critical. When
+                        shafts of a tandem compound turbine are joined together by a solid coupling,
+                        only one thrust bearing can be used. If flexible couplings take up axial
+                        expansion, then each shaft must have a thrust bearing.
+
+                        The axial thrust is very small for impulse turbines as the pressure is equal across
+                        the rotor discs. Therefore, a simple thrust bearing such as a ball bearing or
+                        sleeve bearing with a radial Babbitt facing, is commonly used. In small turbines,
+                        the thrust and radial bearings are often combined in one single design, as shown
+                        in Fig. 34. The bearing metal is extended radially over the ends of the bearing
+                        shell to form thrust bearing surfaces which are sometimes provided with oil
+                        grooves to permit a more efficient distribution of the lubricating oil.
+
+FIGURE 34
+Ring Oiled Radial
+Bearings
+
+
+
+
+                        The pressure drop across the moving blades of reaction turbines creates a large
+                        axial thrust on the rotor in the direction of steam flow through the turbine.
+                        Therefore, a thrust bearing suitable for the large axial thrust loading is required.
+                        The tilting pad Kingsbury or Michel thrust bearings, as shown in Fig. 35, are
+                        used. The bearing is assembled around a collar on the shaft, which faces a
+                        number of thrust shoes or pads. These shoes are supported on pivots, which
+                        allow the shoes to tilt and form an oil wedge between the collar and the tilting
+                        shoes. The thrust load is carried on the oil wedges.
+                                         Chapter 1 • Steam Turbine Principles and Design        33
+
+
+
+                                                                                      FIGURE 35
+                                                                                      Journal Bearing With
+                                                                                      Kingsbury Thrust
+                                                                                      Bearing
+
+
+
+
+Dummy Pistons
+There is a pressure drop across each row of blades in a reaction type turbine and
+a considerable force is set up, which acts on the rotor in the direction of the
+steam flow. In order to counteract this force and reduce the load on the thrust
+bearings, dummy pistons, as shown in Fig. 36, are machined out of the rotor
+forging at the steam inlet end.
+The dummy piston diameter is calculated so that the steam pressure acting upon
+it in the opposite direction to the steam flow, balances out the force on the rotor
+blades in the direction of the steam flow. It is preferable that the size of the
+dummy piston be arranged so as to keep a small but definite thrust towards the
+exhaust end of the turbine. To help maintain this condition at all loads, a
+balance pipe is usually connected from the casing, on the outer side of the
+balance piston, to some tap-off point down the cylinder.
+                                                                                      FIGURE 36
+                                                                                      Balancing Axial Thrust
+                                                                                      With A Dummy Piston
+      34         B2 • Third Class • SI Units
+
+
+
+                          Thrust Adjusting Gear
+
+                          The efficiency of reaction turbines depends upon the very close clearances
+                          between the stationary and moving blades. As protection for the axial seals, an
+                          adjustable thrust bearing, as shown in Fig. 37, is fitted. The whole thrust block is
+                          cylindrical and fits like a piston in the cylinder with the thrust block able to be
+                          axially located. This enables the axial position of the rotor to be controlled
+                          within strictly defined limits. During startup, the thrust block is pushed against a
+                          stop in the direction of exhaust for maximum clearance between the stationary
+                          and moving blades to avoid any danger of rubbing, due to uneven temperatures.
+                          When the turbine is heated up and has been on load, the clearances can be
+                          reduced by adjusting the thrust block for minimum clearance and, therefore,
+                          maximum blade efficiency.
+
+FIGURE 37
+Turbine Thrust
+Adjusting Gear
+                                        Chapter 1 • Steam Turbine Principles and Design         35
+
+
+
+
+OBJECTIVE 8
+Identify typical designs and components for small and large
+industrial turbines. Explain typical size/capacity rating specifications
+and explain typical applications.
+
+
+
+
+TYPICAL TURBINE DESIGNS
+
+
+Fig. 38 is an illustration of a General Electric Company mechanical drive turbine.
+These turbines are built in ratings from 7.5 to 900 kW, running at speeds from
+1000 to 6500 r/min. They are used to drive pumps, compressors, fans, blowers,
+and similar equipment.
+
+The turbine illustrated is a single stage, velocity compounded impulse type. Two
+rows of blades are arranged in the one stage with a row of stationary blades
+between them.
+                                                                                     FIGURE 38
+                                                                                     Single Stage
+                                                                                     Mechanical Drive
+                                                                                     Turbine
+                                                                                     (Courtesy of General
+                                                                                     Electric)
+
+
+
+
+Fig. 39 shows an “opened up” view of a small industrial, mechanical drive
+turbine, manufactured by Skinner Engine Co. Dean Hill Turbine Division.
+These turbines are built in ratings from 90 to 900 kW, consuming steam at 4200
+kPa and 400°C. This 90-kilowatt turbine has a blade wheel diameter of 28 cm,
+running at 1000 to 4000 r/min.
+      36       B2 • Third Class • SI Units
+
+
+
+FIGURE 39
+Mechanical Drive
+Turbine
+
+
+
+
+                        Fig. 40 illustrates a mechanical drive turbine, widely used in industry. It is a
+                        single stage, impulse type turbine with a two-row velocity stage wheel and a row
+                        of stationary reversing blades between the rows of rotating blades.
+                                        Chapter 1 • Steam Turbine Principles and Design     37
+
+
+
+                                                                                   FIGURE 40
+                                                                                   Mechanical Drive
+                                                                                   Turbine
+
+
+
+
+1. Governor coupling                             9. True centerline support
+2. Non-sparking, bolt type overspeed trip        10 Standard mechanical shaft governor
+3. High capacity, anti-friction thrust bearing   11. Internal oil reservoirs
+   for positive rotor location                   12. Governor lubrication (no oil cup)
+4. Steel backed-babbitt lined journal bearings   13. Hand operated nozzle control
+5. Stationary, labyrinth bearing case seals      14. Metric fasteners used throughout
+6. Angle type carbon ring packing                15. Water cooling jackets
+7. Built-up rotor construction                   16. Overspeed trip adjusting port
+8. High efficiency blading
+
+
+The turbine, shown in Fig. 41, is an Allis-Chalmers with two extraction points.
+Two impulse wheels are used, one before the HP (High Pressure) reaction
+staging and one before the LP (Low Pressure) staging. Typical of the extraction
+type of turbine, it is rated at 4000 kW at 3600 r/min.
+      38       B2 • Third Class • SI Units
+
+
+
+FIGURE 41
+Automatic Extraction
+or Mixed Pressure
+Type Turbine
+
+
+
+
+                        Fig. 42 illustrates a straight non-condensing turbine of 1100 kW. This is an
+                        impulse type turbine. The first wheel is velocity compounded with the remaining
+                        eight stages of the pressure compounded impulse type. This is a very common
+                        type of turbine and is used where there is a large demand for lower pressure
+                        steam. The unit can be paralleled so that its output can vary directly with
+                        changes in the process steam requirements. Its governing system is sensitive
+                        only to low process steam pressure so that if steam requirements fall below the
+                        electrical load, the extra electrical load must be made up from another source.
+
+FIGURE 42
+Nine Stage Type GZF
+Turbine
+

@@ -1,0 +1,579 @@
+                                                                          4th Class • Part A2
+
+                                                          CHAPTER 50
+
+
+                                          Introduction to Valves
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Discuss the design and uses of the valve designs most commonly used in industry and
+    on boilers.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Describe standard valve designs.
+
+    2. Describe design and operation of specialized boiler valves.
+
+    3. Describe piping arrangements and the design and operation of steam system pressure-
+       reducing valves.
+
+    4. Discuss valve details, including materials of construction and identification markings.
+
+    5. Describe typical valve maintenance requirements.
+
+
+
+
+                                                                                                 151
+                                                                   Unit 11 • Chapter 50 • Introduction to Valves
+152
+
+
+      INTRODUCTION
+      Various types of valves are required in any piping system to regulate the fluid flow within that system.
+      Valves can be manually operated or have an actuator to change and control the valve opening. The actuator
+      may be pneumatically, hydraulically or electrically operated. The valves represent a considerable percentage
+      of the overall cost of the system; therefore, they must be carefully selected. Consideration must be given to
+      the following details:
+           • Working pressure and temperature
+           • Type of fluid (corrosive or erosive)
+           • Rate of flow
+           • Valve characteristics desired (percentage valve travel to rate of flow)
+           • Valve being used for isolation purposes only (wide open or closed)
+           • Cost of installation and maintenance
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 11 • Chapter 50 • Introduction to Valves                                                                    153
+
+
+
+  O BJECTIVE 1
+    Describe standard valve designs.
+
+
+
+
+VALVE DESIGN
+There are a number of basic designs of valves, including:
+     • Gate
+     • Globe
+     • Needle
+     • Butterfly
+     • Ball
+     • Plug
+     • Check
+
+Gate Valve
+The gate valve, illustrated in Figure 1, consists of a gate-like disk actuated by a screwed stem and handwheel
+which moves up and down at right angles to the path of flow. In the closed position, the disk seats against
+two faces to shut oﬀ the flow.
+Gate valves are not suitable for throttling service because excessive wear due to wire drawing (erosion)
+occurs on the gate and gate seats. However they are suitable as stop (or isolating) valves, where conditions
+require either full or no flow. They have the advantage that, when fully opened, the resistance to flow is low
+with a minimum of pressure drop as the fluid flow moves in a straight line.
+
+Figure 1           Gate Valve
+
+
+
+
+                                          Fourth Class • Part A2
+                                                                   Unit 11 • Chapter 50 • Introduction to Valves
+154
+
+
+      Globe Valve
+      The globe valve, shown in Figure 2, is constructed to cause the flow of the fluid passing through it to change
+      direction twice. The disk and seat are parallel to the main flow path; the disk is moved toward, or away from,
+      the seat by means of a threaded stem.
+      Due to its construction, the globe valve is ideal for throttling or regulating flow with a minimum of wire
+      drawing and seat erosion. Another advantage it has compared to the gate valve is that it is cheaper to
+      manufacture. On the other hand, the globe valve oﬀers much more resistance to flow than does the gate
+      valve. The unbalanced single disk type of globe valve, shown in Figure 2, is seldom used in sizes larger than
+      305 mm due to diﬃculty in opening and closing against fluid pressure.
+
+      Figure 2          Globe Valve
+
+
+
+
+      Needle Valve
+      Needle valves are designed to allow precise flow control. Their name is derived from the sharp pointed disk
+      and matching seat. They are extensively used for continuous blowoﬀ or chemical feed control services. The
+      stem threads are finer than usual so that considerable movement of the hand wheel is required to increase
+      or decrease the opening through the seat.
+      Usually, these valves have a reduced seat diameter in relation to the pipe size. See Figure 3.
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 11 • Chapter 50 • Introduction to Valves                                                                       155
+
+
+Figure 3          Needle Valve
+
+
+
+
+Butterfly Valve
+The butterfly valve is often used as a final control element in air or large water piping systems. It comes in
+sizes from 25 to 3800 mm and is designed for pressures and temperatures up to 13 800 kPa and 1100°C,
+respectively.
+Butterfly valves are often lined with a resilient material so the rotating disk seats tight when closed. They
+provide a bubble tight seal with low operating torque and operate by the wing-like action of the disk; when
+open, the disk is parallel to the flow. The flat disk can be rotated through 90° from wide open to the fully
+closed position.
+Butterfly valves fit into the piping in two ways: the two-flange (or double ported type) and the wafer type.
+Referring to Figure 4 (a), the double-ported type has a flanged body and the liner terminates within the body.
+The small port works independently and can increase the control range considerably at low flows. The body
+is frequently a solid ring type mounted between pipe flanges. The disk is generally cast in one piece. Correct
+alignment of this valve is required to prevent binding of the swing-through disk. The thickness of the disk is
+determined by the pressure drop across the valve (throttling or closed position).
+The wafer body type, shown in Figure 4 (b), does not have flanges. It is installed by sliding it between two
+flanges in the piping. It has a sealing surface which matches up with the sealing surfaces of the piping flanges.
+The wafer valve often has a molded in-seat for extra life and a better seal.
+The valves, shown in Figure 4, are fitted with levers for manual operation. A power actuator is required to
+position the disk for bigger sizes because large pressure diﬀerentials can exist across the disk.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                                    Unit 11 • Chapter 50 • Introduction to Valves
+156
+
+
+      Figure 4          Butterfly Valves
+
+
+
+
+                            (Courtesy of DeZurik)
+
+
+      The valve shown in Figure 5 can be manually or electrically operated.
+
+      Figure 5          Power Operated Butterfly Valve
+
+
+
+
+              (Courtesy of Rockwell Manufacturing)
+
+      Butterfly valves are used in the following:
+           • Thermal and hydroelectric power stations
+           • Oil and gas processing industries
+           • Oil and gas transmission
+          • Water and sewage plants
+      They have the following advantages:
+           • Relatively light weight
+           • Ease of operation self cleaning
+           • Negligible pressure drop across the valve when it is fully open
+
+
+                                                    Fourth Class • Part A2
+Unit 11 • Chapter 50 • Introduction to Valves                                                                       157
+
+
+Ball Valve
+The ball valve, illustrated in Figure 6, contains a spherical plug with a passage bored through it which controls
+the fluid flow through the valve body. The basic type of ball valve requires a quarter turn to move from fully
+open to the fully closed position. The valve can be operated by means of a lever, which also serves as an open
+or shut indicator, or by using an automatic actuator.
+Figure 6          Ball Valve
+
+
+
+
+The spherical plug not only allows precise control of the flow through the valve, but also gives a tight shut-
+oﬀ when in the closed position. The valves are designed so that internal lubrication is not required and the
+torque to rotate the ball is negligible. The ball and stem are generally machined from one piece.
+For larger sizes and higher pressure ratings, the ball is constructed with a double stem and is supported by
+bearings. This construction requires a seal for one end and packing box for the opposite end. Figure 7 shows
+the arrangement of a “V” ball valve.
+
+Figure 7          “V” Ball Valve
+
+
+
+
+Figure 8 illustrates the alternative manual-automatic operation for this particular valve. Ball valves are
+manufactured in sizes from 3 to 1000 mm and for pressures up to 69 000 kPa with service temperatures from
+-185°C to 550°C.
+Ball valves are suitable for handling slurries and fluids with a high solid content and, for this reason, have
+found wide applications in the paper industry, chemical plants and sewage treatment plants.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                                    Unit 11 • Chapter 50 • Introduction to Valves
+158
+
+
+      Figure 8          Manual-Automatic Positioning
+
+
+
+
+                  (Courtesy of Fisher Controls)
+
+      Plug Valve
+      The plug valve is a quarter turn valve, as are butterfly and ball valves. It consists of a tapered or straight
+      cylinder containing a hole inserted into the cavity of the valve body. The hole in the plug lines up with the
+      axis and opening in the valve body. The valve illustrated in Figure 9 has a tapered plug secured in the valve
+      body by the valve cover. A packing box is recessed in this cover, with packing held in place by the gland, thus
+      preventing leakage along the valve stem.
+      The tapered plug has a tendency to jam in the tapered seat and can cause scoring if forced to turn. Most plug
+      valves are lubricated to eliminate this problem. The lubricant is supplied through the center of the stem and
+      is distributed through channels to the seating surfaces. Other valves are equipped with a flexible, smooth lin-
+      er which eliminates the need for lubrication. The pressure drop across this valve, when it is in the wide open
+      position, is very low. This valve is also self-cleaning.
+      Plug valves are used as quick opening valves in the following:
+           • Gas supply lines
+           • Low pressure steam lines
+           • Water treatment plants
+           • Pulp and paper and chemical industries
+
+
+
+
+                                                  Fourth Class • Part A2
+Unit 11 • Chapter 50 • Introduction to Valves                                                                     159
+
+
+Figure 9          Plug Valve
+
+
+
+
+                                   (Courtesy of Flowserve)
+
+Check Valve
+The check valve prevents reversal of flow in piping. The flow of fluid keeps the check valve open while
+gravity and reversal of flow cause the valve to close. The two basic types of check valves are the swing check
+(Figure 10) and the lift check (Figure 11).
+
+Figure 10         Swing Check Valve
+
+
+
+
+Referring to Figure 10, the swing check valve consists of a flap or disk of the same diameter as the pipe bore
+which hangs down in the flow path. With flow in the forward direction, the pressure of the fluid forces the
+disk to hinge upwards, allowing flow through the valve.
+A reversal in flow causes the disk to shut against the seat and stop the fluid from going back down the pipe.
+In the absence of flow, the weight of the flap is responsible for the closure of the valve.
+Swing check valves produce relatively high resistance to flow in the open position, due to the weight of the
+disk. In addition, they create turbulence, because the flap ‘floats’ on the fluid stream which typically causes
+a larger pressure drop across a swing check valve than across other types.
+With abrupt changes in flow, the disk can slam against the valve seat which can cause significant wear of the
+seat and generate water hammer along the pipe system. This problem can be overcome by fitting a damping
+mechanism to the disk and by using metal seats to limit the amount of seat wear.
+
+
+
+
+                                           Fourth Class • Part A2
+                                                                     Unit 11 • Chapter 50 • Introduction to Valves
+160
+
+      The flow through the lift check valve, undergoes two changes in direction as it passes through a horizontal
+      section upon which the disk seats. The disk moves upward to allow the fluid to pass through and moves
+      downward to close if the flow should reverse. A dashpot is used to cushion the action of the disk in this
+      design.
+      Lift check valves are similar in configuration to globe valves, except that the disk or plug is automatically
+      operated. The inlet and outlet ports are separated by a cone shaped plug that rests on a seat typically made
+      of metal. In some valves, the plug may be held on its seat using a spring. When the flow into the valve is in
+      the forward direction, the fluid pressure lifts the cone oﬀ its seat, opening the valve. With a reversal in flow,
+      the cone returns to its seat and is held in place by the reverse flow pressure.
+      If a metal seat is used, the lift check valve is only suitable for applications where a small amount of leakage
+      under reverse flow conditions is acceptable. Since the design of a lift check valve generally limits its use to
+      water applications, it is used to prevent reverse flow of condensate in steam traps.
+      The main advantage of the lift check valve is its simplicity. As the cone is the only moving part, the valve is
+      robust and requires little maintenance. In addition, the use of a metal seat limits the amount of seat wear.
+      The valve is designed only for installation in horizontal pipelines.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 11 • Chapter 50 • Introduction to Valves                                                                         161
+
+
+
+  O BJECTIVE 2
+    Describe design and operation of specialized boiler valves.
+
+
+
+
+BOILER VALVE TYPES
+ASME Code, Section I, states that each outlet from a power boiler (except safety valve connections) is to be
+fitted with a stop valve located as close as is practical to the boiler.
+The two types of valves commonly used on the steam outlet of a boiler are the gate valve and the globe valve,
+as illustrated in Figures 11 and 12, respectively. The connections may be threaded, flanged or welded. The
+gate valve is more likely to be used since it oﬀers the least resistance to flow and because it will be wide open
+during operation, no throttling is involved.
+It is recommended to use a stop valve of the outside-screw-and-yoke type with rising spindle when the outlet
+is 51 mm pipe size and larger. This type has the advantage that the operator can see, even from a distance,
+whether the valve is open or closed. Also, since the threaded part of the spindle is outside the valve body, it
+is not exposed to the corrosive action of steam or water, and the thread can be easily lubricated.
+The stop valve (gate valve) in Figure 11 features an outside-screw-and-yoke with rising spindle. The hand-
+wheel is carried on the yoke and does not rise with the spindle.
+The stop valve (globe valve) in Figure 12 also features an outside-screw-and-yoke with a rising spindle.
+However, the handwheel is carried on the spindle and rises with it.
+
+Non-Return Stop Valve
+The non-return stop valve, also referred to as a stop-and-check valve, is installed at the boiler outlet in cases
+where the boiler is connected to a common main with other boilers.
+In principle, it is a stop valve which includes a device for preventing a reversal of flow through the pipe line
+when the valve is open. The check valve will prevent a reverse flow of steam into the boiler from the com-
+mon main.
+When the valve is opened, the valve head or piston not being connected to the spindle is lifted from its seat
+by the steam pressure at the inlet, and is free to reseat itself independently. In the event of a reversal of flow,
+as illustrated in Figure 12, the pressure in the header is greater than that in the boiler, thus the valve or disk
+is shown in the closed position.
+This valve is designed for one-way flow only. If a boiler tube were to rupture, the pressure in the damaged
+boiler would drop and the non-return stop valve would automatically close, thus preventing steam from the
+other boilers connected to the header from entering the damaged boiler. The non-return stop valve may be
+secured in the closed position by turning the spindle down against the valve.
+
+
+
+
+                                            Fourth Class • Part A2
+                                                                  Unit 11 • Chapter 50 • Introduction to Valves
+162
+
+
+      Figure 11         Non-return Stop Valve (gate)
+
+
+
+
+      The stop valve in Figure 12 features an outside-screw-and-yoke with rising spindle.
+
+      Figure 12         Non-Return Stop Valve
+
+
+
+
+                                                Fourth Class • Part A2
+Unit 11 • Chapter 50 • Introduction to Valves                                                                      163
+
+
+
+  O BJECTIVE 3
+    Describe piping arrangements and the design and operation of steam system
+    pressure-reducing valves.
+
+
+
+
+PIPING ARRANGEMENTS
+Various arrangements of piping from boiler to header are illustrated in Figure 13. Each arrangement features
+a non-return valve closest to the boiler and a stop valve at the header. Drains are provided in each case to
+drain the piping between the two valves. (Ref. ASME Code, Section I).
+Figure 13         Non-Return Stop Valves and Header Valve Arrangements
+
+
+
+
+PRESSURE REDUCING VALVES
+Quite often, the supply pressure of such utilities as city water, natural gas and compressed air is considerably
+higher than the service pressure desired for certain types of equipment. Pressure reducing valves are used
+to lower the supply pressure to the equipment and maintain it at the required pressure.
+A description of two of the many diﬀerent types of pressure reducing valves is as follows:
+     • Spring operated reducing valve (internal diaphragm)
+     • Spring-operated reducing valve (external diaphragm)
+
+
+
+
+                                           Fourth Class • Part A2
+                                                                    Unit 11 • Chapter 50 • Introduction to Valves
+164
+
+
+      Spring-Operated Reducing Valve (Internal Diaphragm)
+      This valve, illustrated in Figure 14, consists of two main parts, the valve housing and the bonnet, separated
+      by a flexible diaphragm.
+      The bonnet is open to the atmosphere. A compression spring acts downward on the diaphragm forcing the
+      valve to open. The space below the diaphragm is connected to the low pressure side of the valve and the
+      fluid (liquid or gas) exerts an upward force against the diaphragm counteracting the force of the spring. At
+      a set outlet pressure, these two forces are balanced and the valve is held open a certain distance allowing a
+      certain level of flow through the valve. When the demand for fluid increases, the pressure on the outlet side
+      drops slightly resulting in a reduced upward force on the diaphragm. The spring force moves the diaphragm
+      downwards which, in turn, forces the valve to open more. More fluid is allowed to pass through and the
+      outlet pressure is restored. The opposite happens when the demand for fluid decreases.
+      The outlet pressure can be adjusted by changing the compression of the spring by means of the adjusting
+      screw through the top of the bonnet. Turning the screw downwards increases the spring compression and
+      raises the outlet pressure; turning the screw upwards results in a reduced outlet pressure. The adjusting
+      screw is secured by a locknut after the final adjustment has been made.
+      The valve can either be directly connected to the diaphragm or, as is illustrated in Figure 14, be separate from
+      the diaphragm, in which case a small spring plus the pressure of the fluid on the high pressure side of the
+      valve force the valve to follow the upward movement of the diaphragm.
+
+      Figure 14         Spring-Operated Pressure Reducing Valve
+                        (Internal Diaphragm)
+
+
+
+
+      Spring-Operated Reducing Valve (External Diaphragm)
+      The reducing valve, illustrated in Figure 15, operates on the same principle as a valve with an internal
+      diaphragm. However, it diﬀers in basic design in that the diaphragm and spring are mounted outside the valve
+      housing on a yoke and they operate the valve by means of an extended valve stem. A control line connects
+      one side of the diaphragm casing to the low pressure side of the valve. With this arrangement, the diaphragm
+      is not aﬀected by the temperature of the fluid which can have a harmful eﬀect on the condition and life span
+      of the diaphragm. The fluid in the control line and the diaphragm casing assumes the temperature of the
+      surrounding air. When used in steam lines, the line and casing are filled with condensate.
+      All reducing valves should be installed with isolating valves on either side and with a by-pass valve and line
+      so that the valve can be removed for repairs without a complete interruption of the supply. They should also
+      be equipped with a pressure gauge and safety valve on the low-pressure side. This equipment is needed to
+      ensure safe and continuous operation of the system.
+      Since the isolating valves are either wide open or fully closed (not subjected to throttling), gate valves are
+      preferred since they oﬀer minimum resistance to flow. The by-pass valve, which throttles the flow when the
+      reducing valve is out of service for maintenance or repair, should be a globe valve.
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 11 • Chapter 50 • Introduction to Valves                                                                   165
+
+
+
+  O BJECTIVE 4
+    Discuss valve details, including materials of construction and identification markings.
+
+
+
+
+VALVE DETAILS
+Materials of Construction
+Materials of construction for valve bodies will be determined mainly by the pressure, temperature and type
+of fluid in the application. For example:
+     • Cast iron is used for low pressure and temperature applications
+     • Bronze is used for moderate pressures and temperatures up to 280°C
+     • Carbon steel is used for services up to 425°C
+     • Alloy steel is used for high pressure applications and temperatures up to 650°C
+     • Special alloy steels are used for temperatures in excess of 650°C
+     • Stainless steel is used for corrosive surfaces
+The body can have screwed or flanged ends or be welded into the piping system.
+Valve trim, consisting of the disk, seat ring, valve stem and guide bushings, if applicable, are manufactured
+from bronze, mild steel, alloy or stainless steel.
+Valve packing material, depending on the service, is made of Teflon, Teflon impregnated asbestos, graphi-
+tized asbestos or semi-metallic packing.
+
+Non-Rising Stem
+In the case where a gate valve is to be used and head room is limited, the non-rising stem, inside screw de-
+sign (Figure 16) is used.
+With this type, as the stem is turned, the gate climbs up the threaded part of the stem which is inside the
+valve body.
+Figure 15           Non-Rising Stem Valve
+
+
+
+
+                                          Fourth Class • Part A2
+                                                                    Unit 11 • Chapter 50 • Introduction to Valves
+166
+
+
+      IDENTIFICATION OF VALVES
+      It is extremely important that the proper type of valve be used for a particular service. Accidents have
+      frequently occurred when a valve made of the wrong material has been installed in a pipe line.
+      Therefore, all valves must be properly identified as to the material of construction and service conditions for
+      which they are designed. All valves not properly or clearly identified should be rejected.
+      All markings shall be legible and must indicate at least the following:
+           • Manufacturer’s name or trademark
+           • Service designation, i.e., pressure-temperature for which the fitting is designated
+           • Material designation, i.e., steel or cast iron, ASTM Number, etc
+
+
+
+
+                                                 Fourth Class • Part A2
+Unit 11 • Chapter 50 • Introduction to Valves                                                                        167
+
+
+
+  O BJECTIVE 5
+    Describe typical valve maintenance requirements.
+
+
+
+
+VALVE MAINTENANCE
+Valve Leaks
+Visually inspect valves frequently and repair small leaks immediately. A leak in a valve often can be remedied
+in a simple and fast way. Neglect in doing so can result in a mess and may lead to damage to bonnet and
+flange surfaces which, in turn, may require costly and time consuming repairs. Valve leaks usually occur in
+the:
+     • stem
+     • bonnet and flange
+Stem Leaks
+Stem leaks can normally be fixed by slightly tightening the packing nut or gland. Always tighten up bolted
+glands evenly; otherwise, the gland will bind the valve stem. If insuﬃcient packing is left to stop leakage, renew
+the packing. The procedure for renewal of packing in stuﬃng boxes of valve stems is similar to that of pump
+shafts. The only diﬀerence is that the valve stem packing may be tightened enough to stop all leakage since no
+constant flow of liquid is required for lubrication. Never tighten more than necessary to stop leakage since
+over tightening causes extra friction resulting in wear and added eﬀort in opening and closing the valve.
+Wear on stem packing is mainly due to the rising and turning motion of the valve stem. New packing contains
+suﬃcient lubricant to reduce the friction to a minimum, but older packing may have exhausted its lubricant.
+A few drops of oil applied occasionally to the valve stem will reduce friction and extend the life of the pack-
+ing.
+
+Bonnet and Flange Leaks
+These leaks can be caused by insuﬃcient tightening of the bolts or by bolts loosening under service strain.
+Try tightening the bolts first to stop the leak, but do not overstress them. If tightening the joint does not
+stop the leak, the gasket should be replaced as soon as possible. Neglecting to stop flange leaks will result in
+“wiredrawing” on the faces of the flanges. Wiredrawing is the forming of deep grooves, running from the
+center of the flange to the outside, caused by the scouring action of the escaping fluid.
+Lubricating the external thread of the valve stem will cut down friction, wear and eﬀort in operating the valve.
+Valves equipped with a grease nipple should receive a shot of grease periodically to supply the threaded
+bushing in the top part of the yoke with lubricant.
+
+Internal Inspection
+Most valves are designed to permit internal inspection without removing the valve body from the line.
+Periodic inspection of the valve disk and seat is the best preventive maintenance. The complete bonnet and
+disk assembly can be removed for cleaning and inspection. Check the seating surfaces in the body at the
+same time.
+If inspection of the valve disk (or the wedge) and the seat shows damage, such as grooving and wire-drawing,
+the seating surfaces should be refaced.
+Globe valves equipped with a composition disk should have the disk replaced as soon as a seat leak is
+discovered. It is a simple procedure and early replacement will prevent damage to the seat.
+
+
+
+
+                                            Fourth Class • Part A2
+                                                                 Unit 11 • Chapter 50 • Introduction to Valves
+168
+
+      To repair damaged valve disks and seats of globe valves, the following procedures can be used:
+          1. Slightly damaged surfaces can be refaced by grinding the valve disk in on the valve seat in combina-
+             tion with a grinding compound.
+          2. If damage is more extensive, the seat should be refaced with a reseating tool. The valve disk should
+             be refaced either by carefully filing down the damaged seating surface or by taking a slight cut oﬀ
+             on the lathe or grinding machine. Then the disk and seat should be ground in together to obtain
+             matching seating surfaces.
+          3. When the valve is equipped with a renewable seat and the disk and seat are extensively damaged,
+             it will be cheaper to replace both rather than to repair.
+      The seating surfaces of gate valves are much harder to reface than those of globe valves. Special equipment
+      is required to do a satisfactory job.
+
+
+
+
+                                               Fourth Class • Part A2
+

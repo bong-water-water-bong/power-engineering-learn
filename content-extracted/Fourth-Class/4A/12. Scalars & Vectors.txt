@@ -1,0 +1,191 @@
+                                                                           4th Class • Part A1
+
+                                                           CHAPTER 12
+
+
+                                                     Scalars & Vectors
+  L EARNING O UTCOME
+When you complete this chapter you should be able to:
+    Define and identify scalar and vector quantities and solve simple vector
+    problems graphically.
+
+
+  L EARNING O BJECTIVES
+Here is what you should be able to do when you complete each objective:
+
+    1. Define scalar and vector quantities and draw a vector diagram to scale.
+
+
+
+
+                                                                                                 161
+                           Unit 2 • Chapter 12 • Scalars & Vectors
+162
+
+
+
+
+      Fourth Class • Part A1
+Unit 2 • Chapter 12 • Scalars & Vectors                                                                           163
+
+
+
+  O BJECTIVE 1
+    Define scalar and vector quantities and draw a vector diagram to scale.
+
+
+
+
+SCALAR QUANTITIES
+A scalar quantity is one that has magnitude only and can be completely described by a number with the
+necessary unit. Quantities such as length, area, volume, time and mass are scalars. For example, 3 metres
+describes a scalar quantity of length, 5 minutes a scalar quantity of time and 4 cubic centimeters, a scalar
+quantity of volume.
+
+
+VECTOR QUANTITIES
+A vector quantity is a quantity that has magnitude and direction:
+     • Magnitude, the numerical size of the quantity must be specified
+     • Direction, the direction of the action must be specified to describe a vector and can be stated in
+        degrees, points of the compass, right, left, up or down
+A vector is often represented by an arrow, where the length of the line is a scale representation of the magni-
+tude and the direction in which the head points represents the direction of action. Some examples of vector
+quantities are:
+     • Force
+     • Velocity
+     • Displacement
+
+Force
+A force of 3 newtons (magnitude) acting at 45° to the horizontal (direction) can be represented as shown in
+Figure 1.
+
+Figure 1          Vector Representation of a Force
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                         Unit 2 • Chapter 12 • Scalars & Vectors
+164
+
+
+      Velocity
+      An aircraft flying west (direction) at a speed of 400 kilometers per hour (magnitude) could be represented by
+      a vector as shown in Figure 2.
+
+      Figure 2          Vector Representation of a Velocity
+
+
+
+
+      Displacement
+      If a man walks east (direction) a distance of 200 m (magnitude) from point A to point B, this act could be
+      represented by a displacement vector as shown in Figure 3.
+
+      Figure 3          Displacement Vector
+
+
+
+
+      Space Diagrams
+      A space diagram illustrates a system of vectors. To draw a space diagram, a convenient scale is chosen so
+      the diagram is a suitable size. The angles must be accurately drawn. In problems where the compass points
+      are used to specify direction, the student should always state which direction is north. Figure 4 illustrates a
+      common method.
+
+      Figure 4          Space Diagram
+
+
+
+
+      Example 1:
+      Draw a space diagram for three forces (in the same plane) all acting outwards from one point. The forces are
+      90 N due east, 120 N at 30° east of north and 60 N at 20° east of south.
+
+      Solution:
+      Specifying which direction is to be taken as north, choose a suitable scale for the length of the force vectors
+      (be sure to state the scale used) and draw the space diagram.
+
+
+
+
+                                                 Fourth Class • Part A1
+Unit 2 • Chapter 12 • Scalars & Vectors                                                                           165
+
+
+Figure 5          Space Diagram for Example 1
+
+
+
+
+Coplanar Vectors
+If the vectors are all in the same plane, they are called coplanar vectors.
+
+Concurrent Vectors
+Vectors whose lines of action meet at one point are called concurrent vectors. The forces shown in Figure 5
+are coplanar, concurrent forces.
+
+Resultant
+The resultant of a system of vectors is the single vector that can replace the system of vectors and have the
+same eﬀect. The resultant may be found by drawing a vector diagram and measuring the resultant (graphical
+method), or by calculation (analytical method).
+
+Drawing a Vector Diagram
+A vector diagram shows the vectors to scale with the angles accurately drawn, as in a space diagram. How-
+ever, the positions of the vectors are shifted so that the head of one vector joins the tail of the next vector
+to form a continuous path.
+To draw a vector diagram:
+    a) Select a suitable scale.
+    b) Take the vectors in order and draw them head to tail in a continuous path.
+
+Example 2:
+Find the resultant of 3 concurrent coplanar forces of:
+     • 120 N acting 30° east of north
+     • 90 N acting east
+    • 60 N acting 20° east of south
+These are shown in the space diagram in Figure 6.
+
+
+
+
+                                           Fourth Class • Part A1
+                                                                          Unit 2 • Chapter 12 • Scalars & Vectors
+166
+
+
+      Figure 6          Space Diagram for Example 2
+
+
+
+
+      Figure 7          Vector Diagram for Example 2
+
+
+
+
+      Solution:
+      Refer to Figures 6 and 7 for illustrations of the solution for Example 2.
+          1. A scale of 1 mm = 3 N is chosen for the vector diagram.
+          2. Show which direction is north in the diagram.
+          3. To draw the vector diagram, start at point O. A line is drawn angled 30° east of north and a distance
+             of 40 mm is marked oﬀ to represent the 120 N force. An arrowhead is placed at the end of the vector
+             to show the direction. The end of this arrow is the starting point for the next vector.
+          4. The next force is the 90 N force. A line is drawn, directed to the east, starting from the finishing point
+              of the 120 N vector. A length of 30 mm is marked oﬀ to represent 90 N, and the arrowhead is drawn
+              to show the direction of the force.
+          5. A line is then drawn starting from the finishing point of the 90 N vector and directed at an angle of
+             20° south of east. A length of 20 mm is marked oﬀ to represent 60 N. The arrowhead is drawn to
+             show the direction of the force.
+          6. The resultant (shown dashed) is drawn from the starting point O, to the head of the last vector. Its
+             measured length is 59 mm, which represents a magnitude of 177 N(59 x 3 N = 177 N). Its direction
+             is 16° north of east from O, as measured with a protractor. The resultant’s arrowhead must meet the
+             last force’s arrowhead, while the resultant’s tail must be at the point of origin.
+      Note:   Any of the forces could have been selected to start the vector diagram and the forces could have
+              been taken in any order. As long as the arrows follow head to tail, the result will be the same.
+              This method of finding the resultant by drawing a scale diagram is useful when checking the value of
+              a resultant; however, it is not suﬃciently accurate in most cases for problem solving.
+
+
+
+                                                 Fourth Class • Part A1
+
